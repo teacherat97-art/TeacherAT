@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% set title = "الأداة التعليمية TeacherAT" %}
+{% block content %}
+<section class="page-hero">
+  <div>
+    <h1>الأداة التعليمية TeacherAT</h1>
+    <p>نفس تقسيم الدروس والدورات: ابتدائي، متوسط، ثانوي، والدورة التأسيسية. البكالوريا لا تظهر هنا كقسم مستقل.</p>
+    <form class="search-box" action="{{ url_for('search') }}" method="get">
+      <input name="q" placeholder="ابحث عن مادة أو درس..." required>
+      <button>بحث ذكي</button>
+    </form>
+  </div>
+  <div class="alpha-guide alpha-{{ alpha_state or 'welcome' }}">
+    <div class="alpha-bubble">{{ alpha_states.get(alpha_state or 'welcome', alpha_states.welcome) }}</div>
+    <img src="{{ url_for('static', filename=alpha_image_for_state(alpha_state or 'welcome')) }}" alt="Alpha AT">
+  </div>
+</section>
+
+<section class="section">
+  <h2>اختر القسم</h2>
+  <div class="cards">
+    <a class="card magnetic" href="{{ url_for('content_stage', stage_key='primary') }}">
+      <span class="lesson-label">📚</span><h3>الابتدائي</h3><p>السنة الأولى إلى الخامسة ابتدائي.</p>
+    </a>
+    <a class="card magnetic" href="{{ url_for('content_stage', stage_key='middle') }}">
+      <span class="lesson-label">🎓</span><h3>المتوسط</h3><p>السنة الأولى إلى الرابعة متوسط.</p>
+    </a>
+    <a class="card magnetic" href="{{ url_for('content_stage', stage_key='secondary') }}">
+      <span class="lesson-label">🏫</span><h3>الثانوي</h3><p>السنة الأولى، الثانية، والثالثة ثانوي.</p>
+    </a>
+    <a class="card magnetic" href="{{ url_for('content_foundation_levels') }}">
+      <span class="lesson-label">CEFR</span><h3>الدورة التأسيسية</h3><p>A0 إلى C2.</p>
+    </a>
+  </div>
+</section>
+{% endblock %}

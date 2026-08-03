@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% set title = title %}
+{% block content %}
+<section class="page-hero">
+  <div>
+    <h1>{{ title }}</h1>
+  </div>
+  
+<div class="alpha-guide alpha-{{ alpha_state or 'welcome' }}">
+  <div class="alpha-bubble">
+    {{ alpha_states.get(alpha_state or 'welcome', alpha_states.welcome) }}
+  </div>
+  <img src="{{ url_for('static', filename=alpha_image_for_state(alpha_state or 'welcome')) }}" alt="Alpha AT">
+</div>
+
+</section>
+<section class="section">
+  <div class="panel">
+    <p>{{ content }}</p>
+  </div>
+</section>
+{% endblock %}

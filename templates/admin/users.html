@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% set title = "إدارة المستخدمين" %}
+{% block content %}
+<section class="page-hero"><div><h1>إدارة المستخدمين</h1><p>تفعيل الحسابات وإعادة تعيين كلمات المرور للتلاميذ والأساتذة.</p></div></section>
+<section class="section">
+{% if users %}
+  {% for user in users %}
+  <div class="panel">
+    <h2>{% if user.role == 'admin' %}مدير{% elif user.role == 'teacher' %}أستاذ{% else %}تلميذ{% endif %}</h2>
+    <p><strong>البريد:</strong> {{ user.email or 'لا يوجد' }}</p>
+    <p><strong>الهاتف:</strong> {{ user.phone or 'لا يوجد' }}</p>
+    <p><strong>الحالة:</strong> {% if user.is_active_account %}نشط{% else %}معطل{% endif %}</p>
+    {% if user.student_profile %}<p><strong>الاسم:</strong> {{ user.student_profile.full_name }} — <strong>المستوى:</strong> {{ user.student_profile.grade }}</p>{% endif %}
+    {% if user.teacher_profile %}<p><strong>الاسم:</strong> {{ user.teacher_profile.full_name }} — <strong>حالة الأستاذ:</strong> {{ user.teacher_profile.approval_status }}</p>{% endif %}
+    <div class="hero-actions">
+      <form method="POST" action="{{ url_for('admin_reset_user_password', user_id=user.id) }}" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <input class="text-answer" type="text" name="new_password" minlength="8" placeholder="كلمة مرور جديدة" required style="min-width:220px;">
+        <button class="btn primary" type="submit">تعيين كلمة المرور</button>
+      </form>
+      {% if user.role != 'admin' %}
+      <form method="POST" action="{{ url_for('admin_toggle_user', user_id=user.id) }}" style="display:inline;"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn ghost" type="submit">{% if user.is_active_account %}تعطيل{% else %}تفعيل{% endif %}</button></form>
+      {% endif %}
+    </div>
+  </div>
+  {% endfor %}
+{% else %}<div class="empty-state"><h3>لا يوجد مستخدمون حالياً.</h3></div>{% endif %}
+</section>
+{% endblock %}

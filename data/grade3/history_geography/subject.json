@@ -1,0 +1,39 @@
+{
+  "schema_version": "teacherat_subject_index_v2",
+  "grade_id": "grade3",
+  "grade_number": 3,
+  "grade_name_ar": "السنة الثالثة ابتدائي",
+  "subject_id": "history_geography",
+  "subject_name_ar": "التاريخ والجغرافيا",
+  "subject_name_en": "History and Geography",
+  "aliases": [
+    "التاريخ والجغرافيا",
+    "تاريخ وجغرافيا",
+    "التاريخ",
+    "الجغرافيا",
+    "تاريخ",
+    "جغرافيا",
+    "history",
+    "geography"
+  ],
+  "terms": [
+    {
+      "term_id": "term1",
+      "term_number": 1,
+      "name_ar": "الفصل الأول",
+      "path": "data/grade3/history_geography/term1"
+    },
+    {
+      "term_id": "term2",
+      "term_number": 2,
+      "name_ar": "الفصل الثاني",
+      "path": "data/grade3/history_geography/term2"
+    },
+    {
+      "term_id": "term3",
+      "term_number": 3,
+      "name_ar": "الفصل الثالث",
+      "path": "data/grade3/history_geography/term3"
+    }
+  ]
+}

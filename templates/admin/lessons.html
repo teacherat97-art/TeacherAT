@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% set title = "إدارة الدروس" %}
+
+{% block content %}
+
+<section class="page-hero">
+    <div>
+        <h1>إدارة الدروس</h1>
+        <p>عرض الدروس المضافة من داخل قاعدة البيانات.</p>
+    </div>
+</section>
+
+<section class="section">
+
+{% if lessons %}
+
+    {% for lesson in lessons %}
+    <div class="panel">
+
+        <h2>{{ lesson.title_ar }}</h2>
+
+        <p dir="ltr">{{ lesson.title_en }}</p>
+        <p><strong>رقم الدرس:</strong> {{ lesson.lesson_order }}</p>
+        <p><strong>نوع الوصول:</strong> {{ lesson.access_type }}</p>
+        <p><strong>الحالة:</strong> {{ lesson.publish_status }}</p>
+
+        {% if lesson.short_description %}
+        <p>{{ lesson.short_description }}</p>
+        {% endif %}
+
+        <div class="hero-actions">
+
+            <a class="btn ghost"
+               href="{{ url_for('admin_view_lesson', lesson_id=lesson.id) }}">
+                عرض
+            </a>
+
+            <a class="btn ghost"
+               href="{{ url_for('edit_lesson', lesson_id=lesson.id) }}">
+                تعديل
+            </a>
+
+            <form method="POST" action="{{ url_for('delete_lesson', lesson_id=lesson.id) }}" style="display:inline;" onsubmit="return confirm('هل أنت متأكد من حذف هذا الدرس؟')"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn ghost" type="submit">حذف</button></form>
+
+        </div>
+
+    </div>
+    {% endfor %}
+
+{% else %}
+
+    <div class="empty-state">
+        <h3>لا توجد دروس مضافة حالياً.</h3>
+    </div>
+
+{% endif %}
+
+</section>
+
+{% endblock %}

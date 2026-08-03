@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="page-hero"><div><h1>تسجيل أستاذ جديد</h1><p>انضم إلى TeacherAT كأستاذ، وحدد المرحلة والمادة.</p></div></section>
+<section class="section"><div class="panel" style="max-width:750px;margin:auto;">
+<form method="POST" enctype="multipart/form-data">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+<label>الاسم الكامل</label><input type="text" name="full_name" class="text-answer" required><br><br>
+<label>البريد الإلكتروني</label><input type="email" name="email" class="text-answer" required><br><br>
+<label>رقم الهاتف</label><input type="text" name="phone" class="text-answer" required><br><br>
+<label>المرحلة</label>
+<select name="teaching_stage" class="text-answer" required>
+<option value="primary">التعليم الابتدائي</option><option value="middle">التعليم المتوسط</option><option value="secondary">التعليم الثانوي</option><option value="foundation">الدورة التأسيسية في اللغة الإنجليزية</option>
+</select><br><br>
+<label>المواد التي تدرّسها</label>
+<select name="teaching_subjects" class="text-answer" multiple required size="10">
+<option value="arabic">اللغة العربية</option><option value="math">الرياضيات</option><option value="french">اللغة الفرنسية</option><option value="english">اللغة الإنجليزية</option><option value="science_technology">التربية العلمية والتكنولوجية</option><option value="physics">العلوم الفيزيائية</option><option value="physics_technology">العلوم الفيزيائية والتكنولوجية</option><option value="natural_science">علوم الطبيعة والحياة</option><option value="history_geography">التاريخ والجغرافيا</option><option value="islamic">التربية الإسلامية</option><option value="civic">التربية المدنية</option><option value="philosophy">الفلسفة</option><option value="economics_management">الاقتصاد والمناجمنت</option><option value="accounting_finance">التسيير المحاسبي والمالي</option><option value="law">القانون</option>
+</select><br><small>في الابتدائي يمكن اختيار أكثر من مادة. في المتوسط والثانوي تراجع الإدارة التخصص قبل القبول.</small><br><br>
+<label>المستويات أو الشعب التي يمكنك تدريسها</label>
+<select name="teaching_grades" class="text-answer" multiple size="10">
+<option value="primary_1">الأولى ابتدائي</option><option value="primary_2">الثانية ابتدائي</option><option value="primary_3">الثالثة ابتدائي</option><option value="primary_4">الرابعة ابتدائي</option><option value="primary_5">الخامسة ابتدائي</option>
+<option value="middle_1">الأولى متوسط</option><option value="middle_2">الثانية متوسط</option><option value="middle_3">الثالثة متوسط</option><option value="middle_4">الرابعة متوسط</option>
+<option value="secondary_1_science_tech">1 ثانوي - علوم وتكنولوجيا</option><option value="secondary_1_letters">1 ثانوي - آداب</option><option value="secondary_2_experimental_science">2 ثانوي - علوم تجريبية</option><option value="secondary_2_mathematics">2 ثانوي - رياضيات</option><option value="secondary_2_technical_math">2 ثانوي - تقني رياضي</option><option value="secondary_2_management_economy">2 ثانوي - تسيير واقتصاد</option><option value="secondary_2_letters_philosophy">2 ثانوي - آداب وفلسفة</option><option value="secondary_2_foreign_languages">2 ثانوي - لغات أجنبية</option>
+<option value="secondary_3_experimental_science">3 ثانوي - علوم تجريبية</option><option value="secondary_3_mathematics">3 ثانوي - رياضيات</option><option value="secondary_3_technical_math">3 ثانوي - تقني رياضي</option><option value="secondary_3_management_economy">3 ثانوي - تسيير واقتصاد</option><option value="secondary_3_letters_philosophy">3 ثانوي - آداب وفلسفة</option><option value="secondary_3_foreign_languages">3 ثانوي - لغات أجنبية</option>
+<option value="english_foundation_a0">الدورة التأسيسية - A0</option>
+<option value="english_foundation_a1">الدورة التأسيسية - A1</option>
+<option value="english_foundation_a2">الدورة التأسيسية - A2</option>
+<option value="english_foundation_b1">الدورة التأسيسية - B1</option>
+<option value="english_foundation_b2">الدورة التأسيسية - B2</option>
+<option value="english_foundation_c1">الدورة التأسيسية - C1</option>
+<option value="english_foundation_c2">الدورة التأسيسية - C2</option>
+</select><br><br>
+<label>التخصص</label><input type="text" name="specialization" class="text-answer" placeholder="مثال: أستاذ لغة إنجليزية"><br><br>
+<label>تاريخ الميلاد</label><input type="date" name="birth_date" class="text-answer"><br><br>
+<label>نبذة تعريفية قصيرة</label><textarea name="bio" class="text-answer" rows="5"></textarea><br><br>
+<label>رفع السيرة الذاتية PDF</label><input type="file" name="cv_pdf" class="text-answer" accept="application/pdf"><br><br>
+<label>كلمة المرور</label><input type="password" name="password" class="text-answer" required><br><br>
+<button type="submit" class="btn primary">إنشاء حساب أستاذ</button>
+</form></div></section>{% endblock %}

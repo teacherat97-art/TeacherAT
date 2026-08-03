@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+{% set title = "من نحن | TeacherAT" %}
+
+{% block content %}
+
+<section class="page-hero">
+  <div>
+    <h1>من نحن</h1>
+    <p>
+      TeacherAT منصة تعليمية جزائرية تهدف إلى تنظيم التعلم الرقمي للتلاميذ
+      بطريقة واضحة، آمنة، ومناسبة لمستوياتهم الدراسية.
+    </p>
+
+    <div class="hero-actions">
+      <a class="btn primary" href="{{ url_for('courses') }}">تصفح الدروس والدورات</a>
+      <a class="btn ghost" href="{{ url_for('contact') }}">تواصل معنا</a>
+    </div>
+  </div>
+
+  <div class="alpha-guide alpha-{{ alpha_state or 'welcome' }}">
+    <div class="alpha-bubble">
+      {{ alpha_states.get(alpha_state or 'welcome', alpha_states.welcome) }}
+    </div>
+    <img src="{{ url_for('static', filename=alpha_image_for_state(alpha_state or 'welcome')) }}" alt="Alpha AT">
+  </div>
+</section>
+
+<section class="section">
+  <div class="cards">
+    <div class="card">
+      <span class="lesson-label">🎯 رسالتنا</span>
+      <h3>تعليم منظم وواضح</h3>
+      <p>تقديم دروس وملخصات وتمارين منظمة حسب السنة، الفصل، المادة، والوحدة.</p>
+    </div>
+
+    <div class="card">
+      <span class="lesson-label">🚀 رؤيتنا</span>
+      <h3>تعليم رقمي موثوق</h3>
+      <p>أن تكون TeacherAT منصة تعليمية جزائرية مساعدة للتلاميذ والأولياء والأساتذة.</p>
+    </div>
+
+    <div class="card">
+      <span class="lesson-label">🧠 طريقتنا</span>
+      <h3>تعلم خطوة بخطوة</h3>
+      <p>تنظيم المحتوى حسب المستوى الدراسي مع أدوات تعليمية للمراجعة والتدريب.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="panel">
+    <h2>ماذا تقدم TeacherAT؟</h2>
+    <div class="chips">
+      <div class="chip"><strong>📚</strong><span>دروس منظمة حسب المستوى الدراسي</span></div>
+      <div class="chip"><strong>📝</strong><span>ملخصات ومراجعات وتمارين</span></div>
+      <div class="chip"><strong>🎓</strong><span>تحضير لشهادة التعليم المتوسط والبكالوريا</span></div>
+      <div class="chip"><strong>👨‍🏫</strong><span>فضاء خاص للأساتذة لإضافة المحتوى</span></div>
+      <div class="chip"><strong>🔐</strong><span>محتوى مجاني ومحتوى خاص بالمشتركين</span></div>
+      <div class="chip"><strong>🧩</strong><span>أداة تعليمية للتمارين والاختبارات</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="panel">
+    <h2>لمن صُممت المنصة؟</h2>
+    <p>
+      صُممت TeacherAT للتلاميذ في التعليم الابتدائي، المتوسط، والثانوي،
+      وللمقبلين على شهادة التعليم المتوسط وشهادة البكالوريا.
+      كما توفر المنصة فضاءً للأساتذة الراغبين في تقديم محتوى تعليمي منظم.
+    </p>
+
+    <div class="hero-actions">
+      <a class="btn primary" href="{{ url_for('register_student') }}">تسجيل تلميذ</a>
+      <a class="btn ghost" href="{{ url_for('register_teacher') }}">تسجيل أستاذ</a>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "teacherat_subject_index_v2",
+  "grade_id": "grade4",
+  "grade_number": 4,
+  "grade_name_ar": "السنة الرابعة ابتدائي",
+  "subject_id": "english",
+  "subject_name_ar": "اللغة الإنجليزية",
+  "subject_name_en": "English",
+  "aliases": [
+    "اللغة الإنجليزية",
+    "الانجليزية",
+    "الإنجليزية",
+    "انجليزي",
+    "english",
+    "anglais"
+  ],
+  "terms": [
+    {
+      "term_id": "term1",
+      "term_number": 1,
+      "name_ar": "الفصل الأول",
+      "path": "data/grade4/english/term1"
+    },
+    {
+      "term_id": "term2",
+      "term_number": 2,
+      "name_ar": "الفصل الثاني",
+      "path": "data/grade4/english/term2"
+    },
+    {
+      "term_id": "term3",
+      "term_number": 3,
+      "name_ar": "الفصل الثالث",
+      "path": "data/grade4/english/term3"
+    }
+  ]
+}

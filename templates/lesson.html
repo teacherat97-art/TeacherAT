@@ -1,0 +1,141 @@
+{% extends "base.html" %}
+{% set title = lesson.lesson_title_ar %}
+{% block content %}
+
+<section class="page-hero lesson-hero">
+  <div>
+    <h1>{{ lesson.lesson_title_ar }}</h1>
+    <p dir="ltr">{{ lesson.lesson_title_en }}</p>
+  </div>
+
+  <div class="alpha-guide alpha-{{ alpha_state or 'welcome' }}">
+    <div class="alpha-bubble">
+      {{ alpha_states.get(alpha_state or 'welcome', alpha_states.welcome) }}
+    </div>
+    <img src="{{ url_for('static', filename=alpha_image_for_state(alpha_state or 'welcome')) }}" alt="Alpha AT">
+  </div>
+</section>
+
+<section class="lesson-layout">
+
+  {% if lesson.objectives_ar %}
+  <div class="panel">
+    <h2>أهداف الدرس</h2>
+    {% for objective in lesson.objectives_ar %}
+    <div class="language-line">
+      <p>{{ objective }}</p>
+    </div>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  {% if lesson.vocabulary %}
+  <div class="panel">
+    <h2>المفردات</h2>
+    <div class="chips">
+      {% for item in lesson.vocabulary %}
+      <div class="chip">
+        <strong dir="ltr">{{ item.word_en }}</strong>
+        <span>{{ item.meaning_ar }}</span>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+  {% endif %}
+
+  {% if lesson.structures %}
+  <div class="panel">
+    <h2>التراكيب</h2>
+    {% for item in lesson.structures %}
+    <div class="language-line">
+      <p dir="ltr">{{ item.sentence_en }}</p>
+      <span>{{ item.meaning_ar }}</span>
+    </div>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  {% if lesson.reading %}
+  <div class="panel">
+    <h2>{{ lesson.reading.title_ar }}</h2>
+    <div class="reading-box" dir="ltr">{{ lesson.reading.text_en }}</div>
+  </div>
+  {% endif %}
+
+  {% if lesson.listening_prompts %}
+  <div class="panel">
+    <h2>الاستماع والتكرار</h2>
+    {% for item in lesson.listening_prompts %}
+    <div class="language-line">
+      <p>{{ item.instruction_ar }}</p>
+      <strong dir="ltr">{{ item.text_en }}</strong>
+    </div>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  {% if lesson.speaking and lesson.speaking["items"] %}
+  <div class="panel">
+    <h2>{{ lesson.speaking.title_ar }}</h2>
+    {% for item in lesson.speaking["items"] %}
+    <div class="language-line">
+      <p>{{ item.instruction_ar }}</p>
+      <strong dir="ltr">{{ item.prompt_en }}</strong>
+    </div>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  {% if lesson.exercises and lesson.exercises.matching %}
+  <div class="panel">
+    <h2>تمارين المطابقة</h2>
+    {% for item in lesson.exercises.matching %}
+    <div class="language-line">
+      <p>{{ item.instruction_ar }}</p>
+      <strong dir="ltr">{{ item.left_en }}</strong>
+      <span>← {{ item.right_ar }}</span>
+    </div>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  {% if lesson.exercises and lesson.exercises.writing %}
+  <div class="panel">
+    <h2>تدريب الكتابة</h2>
+    {% for item in lesson.exercises.writing %}
+    <div class="language-line">
+      <p>{{ item.instruction_ar }}</p>
+      <strong dir="ltr">{{ item.prompt_en }}</strong>
+    </div>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  {% if lesson.mini_quiz %}
+  <div class="panel">
+    <h2>{{ lesson.mini_quiz.title_ar }}</h2>
+    <div class="language-line">
+      <p>مجموع النقاط: {{ lesson.mini_quiz.total_points }}</p>
+    </div>
+  </div>
+  {% endif %}
+
+  {% if lesson.achievements %}
+  <div class="panel">
+    <h2>الإنجازات</h2>
+    {% for item in lesson.achievements %}
+    <div class="language-line">
+      <p>{{ item.title_ar }}</p>
+      <span>الشرط: {{ item.condition }}</span>
+    </div>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  <a class="btn primary lesson-btn" href="{{ url_for('quiz_page', grade_id=grade.grade_id, subject_id=subject.subject_id, term_id=term.term_id, unit_id=unit.unit_id, lesson_id=lesson.lesson_id) }}">
+    ابدأ التمارين
+  </a>
+
+</section>
+
+{% endblock %}

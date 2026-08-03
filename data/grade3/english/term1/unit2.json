@@ -1,0 +1,1288 @@
+{
+  "unit_id": "u2",
+  "unit_title_en": "Me and My School",
+  "unit_title_ar": "أنا ومدرستي",
+  "term": 1,
+  "estimated_lessons_count": 4,
+  "skills": [
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing"
+  ],
+  "lessons": [
+    {
+      "lesson_id": "u2_l1",
+      "lesson_order": 1,
+      "lesson_title_en": "My Classroom",
+      "lesson_title_ar": "قسمي",
+      "is_revision": false,
+      "language_directions": {
+        "title_ar": "rtl",
+        "title_en": "ltr",
+        "content_ar": "rtl",
+        "content_en": "ltr"
+      },
+      "objectives_ar": [
+        "يتعرف التلميذ على مفردات الدرس.",
+        "ينطق الكلمات والجمل الإنجليزية نطقاً صحيحاً.",
+        "يستعمل التراكيب البسيطة في وضعيات تواصلية قصيرة.",
+        "يجيب عن تمارين قصيرة باستعمال ما تعلمه."
+      ],
+      "vocabulary": [
+        {
+          "id": "u2_l1_vocab_001",
+          "word_en": "classroom",
+          "meaning_ar": "قسم",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l1_vocab_002",
+          "word_en": "desk",
+          "meaning_ar": "مكتب أو طاولة",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l1_vocab_003",
+          "word_en": "chair",
+          "meaning_ar": "كرسي",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l1_vocab_004",
+          "word_en": "board",
+          "meaning_ar": "سبورة",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l1_vocab_005",
+          "word_en": "teacher",
+          "meaning_ar": "أستاذ",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l1_vocab_006",
+          "word_en": "pupil",
+          "meaning_ar": "تلميذ",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        }
+      ],
+      "structures": [
+        {
+          "id": "u2_l1_str_001",
+          "sentence_en": "This is my classroom.",
+          "meaning_ar": "هذا قسمي.",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l1_str_002",
+          "sentence_en": "This is a desk.",
+          "meaning_ar": "هذه طاولة.",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l1_str_003",
+          "sentence_en": "This is a chair.",
+          "meaning_ar": "هذا كرسي.",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l1_str_004",
+          "sentence_en": "I am a pupil.",
+          "meaning_ar": "أنا تلميذ.",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        }
+      ],
+      "reading": {
+        "id": "u2_l1_reading_001",
+        "title_ar": "اقرأ النص",
+        "text_en": "This is my classroom. This is a desk. This is a chair. This is a board. I am a pupil. This is my teacher.",
+        "dir": "ltr"
+      },
+      "speaking": {
+        "id": "u2_l1_speaking_001",
+        "title_ar": "تدرب على الكلام",
+        "items": [
+          {
+            "id": "u2_l1_speak_001",
+            "instruction_ar": "صف قسمك بجملة بسيطة.",
+            "prompt_en": "This is my classroom.",
+            "dir_ar": "rtl",
+            "dir_en": "ltr"
+          },
+          {
+            "id": "u2_l1_speak_002",
+            "instruction_ar": "عرّف بالطاولة.",
+            "prompt_en": "This is a desk.",
+            "dir_ar": "rtl",
+            "dir_en": "ltr"
+          },
+          {
+            "id": "u2_l1_speak_003",
+            "instruction_ar": "قل: أنا تلميذ.",
+            "prompt_en": "I am a pupil.",
+            "dir_ar": "rtl",
+            "dir_en": "ltr"
+          }
+        ]
+      },
+      "listening_prompts": [
+        {
+          "id": "u2_l1_listen_001",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "classroom",
+          "dir": "ltr"
+        },
+        {
+          "id": "u2_l1_listen_002",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "desk",
+          "dir": "ltr"
+        },
+        {
+          "id": "u2_l1_listen_003",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "chair",
+          "dir": "ltr"
+        },
+        {
+          "id": "u2_l1_listen_004",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "board",
+          "dir": "ltr"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "u2_l1_mcq_001",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى classroom؟",
+            "question_dir": "rtl",
+            "options": [
+              "قسم",
+              "حديقة",
+              "بيت"
+            ],
+            "answer": "قسم",
+            "points": 5
+          },
+          {
+            "id": "u2_l1_mcq_002",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "كيف نقول: أنا تلميذ؟",
+            "question_dir": "rtl",
+            "options": [
+              "I am a pupil.",
+              "This is a chair.",
+              "This is my teacher."
+            ],
+            "answer": "I am a pupil.",
+            "points": 5
+          }
+        ],
+        "matching": [
+          {
+            "id": "u2_l1_match_001",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "classroom",
+            "right_ar": "قسم",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          },
+          {
+            "id": "u2_l1_match_002",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "chair",
+            "right_ar": "كرسي",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          },
+          {
+            "id": "u2_l1_match_003",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "teacher",
+            "right_ar": "أستاذ",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          }
+        ],
+        "true_false": [
+          {
+            "id": "u2_l1_tf_001",
+            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
+            "sentence_en": "This is my classroom.",
+            "dir": "ltr",
+            "answer": true,
+            "points": 5
+          },
+          {
+            "id": "u2_l1_tf_002",
+            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
+            "sentence_en": "Chair means سبورة.",
+            "dir": "ltr",
+            "answer": false,
+            "points": 5
+          }
+        ],
+        "fill_blanks": [
+          {
+            "id": "u2_l1_fill_001",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "This is my ____.",
+            "dir": "ltr",
+            "answer": "classroom",
+            "points": 5
+          },
+          {
+            "id": "u2_l1_fill_002",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "I am a ____.",
+            "dir": "ltr",
+            "answer": "pupil",
+            "points": 5
+          }
+        ],
+        "writing": [
+          {
+            "id": "u2_l1_write_001",
+            "instruction_ar": "اكتب الجملة.",
+            "prompt_en": "This is my classroom.",
+            "dir_en": "ltr",
+            "points": 10
+          },
+          {
+            "id": "u2_l1_write_002",
+            "instruction_ar": "أكمل الجملة.",
+            "prompt_en": "This is a __________.",
+            "dir_en": "ltr",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u2_l1_quiz_001",
+        "title_ar": "اختبار قصير",
+        "total_points": 20,
+        "question_ids": [
+          "u2_l1_mcq_001",
+          "u2_l1_mcq_002",
+          "u2_l1_tf_001",
+          "u2_l1_fill_001"
+        ]
+      },
+      "answers": {
+        "auto_correct": true,
+        "notes_ar": "يمكن تصحيح الاختيار من متعدد، الصحيح والخطأ، المطابقة، وملء الفراغات آلياً. الكتابة والتحدث يحتاجان تصحيحاً مرناً."
+      },
+      "ai_support": {
+        "can_explain": true,
+        "can_generate_more_examples": true,
+        "can_correct_student_answer": true,
+        "can_simplify_in_arabic": true,
+        "allowed_languages": [
+          "ar",
+          "en"
+        ],
+        "teacher_prompt_ar": "اشرح للتلميذ بالعربية البسيطة، واستعمل الكلمات والجمل الإنجليزية كما هي."
+      },
+      "progress_tracking": {
+        "lesson_points": 100,
+        "passing_score": 60,
+        "skills": [
+          "vocabulary",
+          "speaking",
+          "reading",
+          "writing"
+        ],
+        "save_attempts": true,
+        "save_best_score": true
+      },
+      "achievements": [
+        {
+          "id": "u2_l1_badge_001",
+          "title_ar": "بطل القسم",
+          "condition": "score >= 80",
+          "reward_points": 10
+        }
+      ]
+    },
+    {
+      "lesson_id": "u2_l2",
+      "lesson_order": 2,
+      "lesson_title_en": "School Things",
+      "lesson_title_ar": "أدوات المدرسة",
+      "is_revision": false,
+      "language_directions": {
+        "title_ar": "rtl",
+        "title_en": "ltr",
+        "content_ar": "rtl",
+        "content_en": "ltr"
+      },
+      "objectives_ar": [
+        "يتعرف التلميذ على مفردات الدرس.",
+        "ينطق الكلمات والجمل الإنجليزية نطقاً صحيحاً.",
+        "يستعمل التراكيب البسيطة في وضعيات تواصلية قصيرة.",
+        "يجيب عن تمارين قصيرة باستعمال ما تعلمه."
+      ],
+      "vocabulary": [
+        {
+          "id": "u2_l2_vocab_001",
+          "word_en": "book",
+          "meaning_ar": "كتاب",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l2_vocab_002",
+          "word_en": "notebook",
+          "meaning_ar": "دفتر",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l2_vocab_003",
+          "word_en": "pen",
+          "meaning_ar": "قلم حبر",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l2_vocab_004",
+          "word_en": "pencil",
+          "meaning_ar": "قلم رصاص",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l2_vocab_005",
+          "word_en": "ruler",
+          "meaning_ar": "مسطرة",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l2_vocab_006",
+          "word_en": "school bag",
+          "meaning_ar": "محفظة مدرسية",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        }
+      ],
+      "structures": [
+        {
+          "id": "u2_l2_str_001",
+          "sentence_en": "This is my book.",
+          "meaning_ar": "هذا كتابي.",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l2_str_002",
+          "sentence_en": "This is my pen.",
+          "meaning_ar": "هذا قلمي.",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l2_str_003",
+          "sentence_en": "I have a school bag.",
+          "meaning_ar": "لدي محفظة مدرسية.",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        }
+      ],
+      "reading": {
+        "id": "u2_l2_reading_001",
+        "title_ar": "اقرأ النص",
+        "text_en": "This is my school bag. I have a book, a notebook, a pen, a pencil and a ruler. I like my school things.",
+        "dir": "ltr"
+      },
+      "speaking": {
+        "id": "u2_l2_speaking_001",
+        "title_ar": "تدرب على الكلام",
+        "items": [
+          {
+            "id": "u2_l2_speak_001",
+            "instruction_ar": "عرّف بكتابك.",
+            "prompt_en": "This is my book.",
+            "dir_ar": "rtl",
+            "dir_en": "ltr"
+          },
+          {
+            "id": "u2_l2_speak_002",
+            "instruction_ar": "عرّف بقلمك.",
+            "prompt_en": "This is my pen.",
+            "dir_ar": "rtl",
+            "dir_en": "ltr"
+          },
+          {
+            "id": "u2_l2_speak_003",
+            "instruction_ar": "قل: لدي محفظة مدرسية.",
+            "prompt_en": "I have a school bag.",
+            "dir_ar": "rtl",
+            "dir_en": "ltr"
+          }
+        ]
+      },
+      "listening_prompts": [
+        {
+          "id": "u2_l2_listen_001",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "book",
+          "dir": "ltr"
+        },
+        {
+          "id": "u2_l2_listen_002",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "notebook",
+          "dir": "ltr"
+        },
+        {
+          "id": "u2_l2_listen_003",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "pen",
+          "dir": "ltr"
+        },
+        {
+          "id": "u2_l2_listen_004",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "pencil",
+          "dir": "ltr"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "u2_l2_mcq_001",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى ruler؟",
+            "question_dir": "rtl",
+            "options": [
+              "مسطرة",
+              "كتاب",
+              "كرسي"
+            ],
+            "answer": "مسطرة",
+            "points": 5
+          },
+          {
+            "id": "u2_l2_mcq_002",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "كيف نقول: هذا قلمي؟",
+            "question_dir": "rtl",
+            "options": [
+              "This is my pen.",
+              "This is my book.",
+              "I have a school bag."
+            ],
+            "answer": "This is my pen.",
+            "points": 5
+          }
+        ],
+        "matching": [
+          {
+            "id": "u2_l2_match_001",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "book",
+            "right_ar": "كتاب",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          },
+          {
+            "id": "u2_l2_match_002",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "pencil",
+            "right_ar": "قلم رصاص",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          },
+          {
+            "id": "u2_l2_match_003",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "school bag",
+            "right_ar": "محفظة مدرسية",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          }
+        ],
+        "true_false": [
+          {
+            "id": "u2_l2_tf_001",
+            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
+            "sentence_en": "I have a school bag.",
+            "dir": "ltr",
+            "answer": true,
+            "points": 5
+          },
+          {
+            "id": "u2_l2_tf_002",
+            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
+            "sentence_en": "Notebook means كرسي.",
+            "dir": "ltr",
+            "answer": false,
+            "points": 5
+          }
+        ],
+        "fill_blanks": [
+          {
+            "id": "u2_l2_fill_001",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "This is my ____.",
+            "dir": "ltr",
+            "answer": "book",
+            "points": 5
+          },
+          {
+            "id": "u2_l2_fill_002",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "I have a school ____.",
+            "dir": "ltr",
+            "answer": "bag",
+            "points": 5
+          }
+        ],
+        "writing": [
+          {
+            "id": "u2_l2_write_001",
+            "instruction_ar": "اكتب الجملة.",
+            "prompt_en": "This is my pen.",
+            "dir_en": "ltr",
+            "points": 10
+          },
+          {
+            "id": "u2_l2_write_002",
+            "instruction_ar": "أكمل الجملة.",
+            "prompt_en": "I have a __________.",
+            "dir_en": "ltr",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u2_l2_quiz_001",
+        "title_ar": "اختبار قصير",
+        "total_points": 20,
+        "question_ids": [
+          "u2_l2_mcq_001",
+          "u2_l2_mcq_002",
+          "u2_l2_tf_001",
+          "u2_l2_fill_001"
+        ]
+      },
+      "answers": {
+        "auto_correct": true,
+        "notes_ar": "يمكن تصحيح الاختيار من متعدد، الصحيح والخطأ، المطابقة، وملء الفراغات آلياً. الكتابة والتحدث يحتاجان تصحيحاً مرناً."
+      },
+      "ai_support": {
+        "can_explain": true,
+        "can_generate_more_examples": true,
+        "can_correct_student_answer": true,
+        "can_simplify_in_arabic": true,
+        "allowed_languages": [
+          "ar",
+          "en"
+        ],
+        "teacher_prompt_ar": "اشرح للتلميذ بالعربية البسيطة، واستعمل الكلمات والجمل الإنجليزية كما هي."
+      },
+      "progress_tracking": {
+        "lesson_points": 100,
+        "passing_score": 60,
+        "skills": [
+          "vocabulary",
+          "speaking",
+          "reading",
+          "writing"
+        ],
+        "save_attempts": true,
+        "save_best_score": true
+      },
+      "achievements": [
+        {
+          "id": "u2_l2_badge_001",
+          "title_ar": "خبير أدوات المدرسة",
+          "condition": "score >= 80",
+          "reward_points": 10
+        }
+      ]
+    },
+    {
+      "lesson_id": "u2_l3",
+      "lesson_order": 3,
+      "lesson_title_en": "Classroom Instructions",
+      "lesson_title_ar": "تعليمات القسم",
+      "is_revision": false,
+      "language_directions": {
+        "title_ar": "rtl",
+        "title_en": "ltr",
+        "content_ar": "rtl",
+        "content_en": "ltr"
+      },
+      "objectives_ar": [
+        "يتعرف التلميذ على مفردات الدرس.",
+        "ينطق الكلمات والجمل الإنجليزية نطقاً صحيحاً.",
+        "يستعمل التراكيب البسيطة في وضعيات تواصلية قصيرة.",
+        "يجيب عن تمارين قصيرة باستعمال ما تعلمه."
+      ],
+      "vocabulary": [
+        {
+          "id": "u2_l3_vocab_001",
+          "word_en": "stand up",
+          "meaning_ar": "قف",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l3_vocab_002",
+          "word_en": "sit down",
+          "meaning_ar": "اجلس",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l3_vocab_003",
+          "word_en": "open",
+          "meaning_ar": "افتح",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l3_vocab_004",
+          "word_en": "close",
+          "meaning_ar": "أغلق",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l3_vocab_005",
+          "word_en": "read",
+          "meaning_ar": "اقرأ",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l3_vocab_006",
+          "word_en": "write",
+          "meaning_ar": "اكتب",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        }
+      ],
+      "structures": [
+        {
+          "id": "u2_l3_str_001",
+          "sentence_en": "Stand up.",
+          "meaning_ar": "قف.",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l3_str_002",
+          "sentence_en": "Sit down.",
+          "meaning_ar": "اجلس.",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l3_str_003",
+          "sentence_en": "Open your book.",
+          "meaning_ar": "افتح كتابك.",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l3_str_004",
+          "sentence_en": "Close your book.",
+          "meaning_ar": "أغلق كتابك.",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l3_str_005",
+          "sentence_en": "Read.",
+          "meaning_ar": "اقرأ.",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l3_str_006",
+          "sentence_en": "Write.",
+          "meaning_ar": "اكتب.",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        }
+      ],
+      "reading": {
+        "id": "u2_l3_reading_001",
+        "title_ar": "اقرأ النص",
+        "text_en": "In the classroom, the teacher says: Stand up. Sit down. Open your book. Read and write.",
+        "dir": "ltr"
+      },
+      "speaking": {
+        "id": "u2_l3_speaking_001",
+        "title_ar": "تدرب على الكلام",
+        "items": [
+          {
+            "id": "u2_l3_speak_001",
+            "instruction_ar": "نفّذ الأمر: قف.",
+            "prompt_en": "Stand up.",
+            "dir_ar": "rtl",
+            "dir_en": "ltr"
+          },
+          {
+            "id": "u2_l3_speak_002",
+            "instruction_ar": "نفّذ الأمر: اجلس.",
+            "prompt_en": "Sit down.",
+            "dir_ar": "rtl",
+            "dir_en": "ltr"
+          },
+          {
+            "id": "u2_l3_speak_003",
+            "instruction_ar": "قل: افتح كتابك.",
+            "prompt_en": "Open your book.",
+            "dir_ar": "rtl",
+            "dir_en": "ltr"
+          }
+        ]
+      },
+      "listening_prompts": [
+        {
+          "id": "u2_l3_listen_001",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "stand up",
+          "dir": "ltr"
+        },
+        {
+          "id": "u2_l3_listen_002",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "sit down",
+          "dir": "ltr"
+        },
+        {
+          "id": "u2_l3_listen_003",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "open",
+          "dir": "ltr"
+        },
+        {
+          "id": "u2_l3_listen_004",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "close",
+          "dir": "ltr"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "u2_l3_mcq_001",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Stand up؟",
+            "question_dir": "rtl",
+            "options": [
+              "قف",
+              "اجلس",
+              "اكتب"
+            ],
+            "answer": "قف",
+            "points": 5
+          },
+          {
+            "id": "u2_l3_mcq_002",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "كيف نقول: افتح كتابك؟",
+            "question_dir": "rtl",
+            "options": [
+              "Open your book.",
+              "Close your book.",
+              "Write."
+            ],
+            "answer": "Open your book.",
+            "points": 5
+          }
+        ],
+        "matching": [
+          {
+            "id": "u2_l3_match_001",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "stand up",
+            "right_ar": "قف",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          },
+          {
+            "id": "u2_l3_match_002",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "sit down",
+            "right_ar": "اجلس",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          },
+          {
+            "id": "u2_l3_match_003",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "write",
+            "right_ar": "اكتب",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          }
+        ],
+        "true_false": [
+          {
+            "id": "u2_l3_tf_001",
+            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
+            "sentence_en": "Open your book means افتح كتابك.",
+            "dir": "ltr",
+            "answer": true,
+            "points": 5
+          },
+          {
+            "id": "u2_l3_tf_002",
+            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
+            "sentence_en": "Read means أغلق.",
+            "dir": "ltr",
+            "answer": false,
+            "points": 5
+          }
+        ],
+        "fill_blanks": [
+          {
+            "id": "u2_l3_fill_001",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "Open your ____.",
+            "dir": "ltr",
+            "answer": "book",
+            "points": 5
+          },
+          {
+            "id": "u2_l3_fill_002",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "Sit ____.",
+            "dir": "ltr",
+            "answer": "down",
+            "points": 5
+          }
+        ],
+        "writing": [
+          {
+            "id": "u2_l3_write_001",
+            "instruction_ar": "اكتب الأمر.",
+            "prompt_en": "Stand up.",
+            "dir_en": "ltr",
+            "points": 10
+          },
+          {
+            "id": "u2_l3_write_002",
+            "instruction_ar": "اكتب الأمر.",
+            "prompt_en": "Open your book.",
+            "dir_en": "ltr",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u2_l3_quiz_001",
+        "title_ar": "اختبار قصير",
+        "total_points": 20,
+        "question_ids": [
+          "u2_l3_mcq_001",
+          "u2_l3_mcq_002",
+          "u2_l3_tf_001",
+          "u2_l3_fill_001"
+        ]
+      },
+      "answers": {
+        "auto_correct": true,
+        "notes_ar": "يمكن تصحيح الاختيار من متعدد، الصحيح والخطأ، المطابقة، وملء الفراغات آلياً. الكتابة والتحدث يحتاجان تصحيحاً مرناً."
+      },
+      "ai_support": {
+        "can_explain": true,
+        "can_generate_more_examples": true,
+        "can_correct_student_answer": true,
+        "can_simplify_in_arabic": true,
+        "allowed_languages": [
+          "ar",
+          "en"
+        ],
+        "teacher_prompt_ar": "اشرح للتلميذ بالعربية البسيطة، واستعمل الكلمات والجمل الإنجليزية كما هي."
+      },
+      "progress_tracking": {
+        "lesson_points": 100,
+        "passing_score": 60,
+        "skills": [
+          "vocabulary",
+          "speaking",
+          "reading",
+          "writing"
+        ],
+        "save_attempts": true,
+        "save_best_score": true
+      },
+      "achievements": [
+        {
+          "id": "u2_l3_badge_001",
+          "title_ar": "بطل التعليمات",
+          "condition": "score >= 80",
+          "reward_points": 10
+        }
+      ]
+    },
+    {
+      "lesson_id": "u2_l4",
+      "lesson_order": 4,
+      "lesson_title_en": "School Communication",
+      "lesson_title_ar": "التواصل في المدرسة",
+      "is_revision": false,
+      "language_directions": {
+        "title_ar": "rtl",
+        "title_en": "ltr",
+        "content_ar": "rtl",
+        "content_en": "ltr"
+      },
+      "objectives_ar": [
+        "يتعرف التلميذ على مفردات الدرس.",
+        "ينطق الكلمات والجمل الإنجليزية نطقاً صحيحاً.",
+        "يستعمل التراكيب البسيطة في وضعيات تواصلية قصيرة.",
+        "يجيب عن تمارين قصيرة باستعمال ما تعلمه."
+      ],
+      "vocabulary": [
+        {
+          "id": "u2_l4_vocab_001",
+          "word_en": "borrow",
+          "meaning_ar": "يستعير",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l4_vocab_002",
+          "word_en": "sorry",
+          "meaning_ar": "آسف",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l4_vocab_003",
+          "word_en": "thank you",
+          "meaning_ar": "شكراً",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l4_vocab_004",
+          "word_en": "please",
+          "meaning_ar": "من فضلك",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l4_vocab_005",
+          "word_en": "help",
+          "meaning_ar": "مساعدة",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        }
+      ],
+      "structures": [
+        {
+          "id": "u2_l4_str_001",
+          "sentence_en": "Can I borrow your pen?",
+          "meaning_ar": "هل يمكنني استعارة قلمك؟",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l4_str_002",
+          "sentence_en": "Thank you.",
+          "meaning_ar": "شكراً.",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l4_str_003",
+          "sentence_en": "You are welcome.",
+          "meaning_ar": "على الرحب والسعة.",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u2_l4_str_004",
+          "sentence_en": "I am sorry.",
+          "meaning_ar": "أنا آسف.",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        }
+      ],
+      "reading": {
+        "id": "u2_l4_reading_001",
+        "title_ar": "اقرأ النص",
+        "text_en": "Amina says: Can I borrow your pen, please? Sara says: Yes, of course. Amina says: Thank you. Sara says: You are welcome.",
+        "dir": "ltr"
+      },
+      "speaking": {
+        "id": "u2_l4_speaking_001",
+        "title_ar": "تدرب على الكلام",
+        "items": [
+          {
+            "id": "u2_l4_speak_001",
+            "instruction_ar": "اطلب استعارة قلم بأدب.",
+            "prompt_en": "Can I borrow your pen, please?",
+            "dir_ar": "rtl",
+            "dir_en": "ltr"
+          },
+          {
+            "id": "u2_l4_speak_002",
+            "instruction_ar": "قل: شكراً.",
+            "prompt_en": "Thank you.",
+            "dir_ar": "rtl",
+            "dir_en": "ltr"
+          },
+          {
+            "id": "u2_l4_speak_003",
+            "instruction_ar": "اعتذر بأدب.",
+            "prompt_en": "I am sorry.",
+            "dir_ar": "rtl",
+            "dir_en": "ltr"
+          }
+        ]
+      },
+      "listening_prompts": [
+        {
+          "id": "u2_l4_listen_001",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "borrow",
+          "dir": "ltr"
+        },
+        {
+          "id": "u2_l4_listen_002",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "sorry",
+          "dir": "ltr"
+        },
+        {
+          "id": "u2_l4_listen_003",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "thank you",
+          "dir": "ltr"
+        },
+        {
+          "id": "u2_l4_listen_004",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "please",
+          "dir": "ltr"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "u2_l4_mcq_001",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى thank you؟",
+            "question_dir": "rtl",
+            "options": [
+              "شكراً",
+              "قف",
+              "كتاب"
+            ],
+            "answer": "شكراً",
+            "points": 5
+          },
+          {
+            "id": "u2_l4_mcq_002",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "كيف نقول: أنا آسف؟",
+            "question_dir": "rtl",
+            "options": [
+              "I am sorry.",
+              "You are welcome.",
+              "Read."
+            ],
+            "answer": "I am sorry.",
+            "points": 5
+          }
+        ],
+        "matching": [
+          {
+            "id": "u2_l4_match_001",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "thank you",
+            "right_ar": "شكراً",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          },
+          {
+            "id": "u2_l4_match_002",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "sorry",
+            "right_ar": "آسف",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          },
+          {
+            "id": "u2_l4_match_003",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "please",
+            "right_ar": "من فضلك",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          }
+        ],
+        "true_false": [
+          {
+            "id": "u2_l4_tf_001",
+            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
+            "sentence_en": "Can I borrow your pen? is a polite request.",
+            "dir": "ltr",
+            "answer": true,
+            "points": 5
+          },
+          {
+            "id": "u2_l4_tf_002",
+            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
+            "sentence_en": "You are welcome means أنا آسف.",
+            "dir": "ltr",
+            "answer": false,
+            "points": 5
+          }
+        ],
+        "fill_blanks": [
+          {
+            "id": "u2_l4_fill_001",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "Can I borrow your ____?",
+            "dir": "ltr",
+            "answer": "pen",
+            "points": 5
+          },
+          {
+            "id": "u2_l4_fill_002",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "Thank ____.",
+            "dir": "ltr",
+            "answer": "you",
+            "points": 5
+          }
+        ],
+        "writing": [
+          {
+            "id": "u2_l4_write_001",
+            "instruction_ar": "اكتب الجملة.",
+            "prompt_en": "Can I borrow your pen?",
+            "dir_en": "ltr",
+            "points": 10
+          },
+          {
+            "id": "u2_l4_write_002",
+            "instruction_ar": "اكتب الجملة.",
+            "prompt_en": "You are welcome.",
+            "dir_en": "ltr",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u2_l4_quiz_001",
+        "title_ar": "اختبار قصير",
+        "total_points": 20,
+        "question_ids": [
+          "u2_l4_mcq_001",
+          "u2_l4_mcq_002",
+          "u2_l4_tf_001",
+          "u2_l4_fill_001"
+        ]
+      },
+      "answers": {
+        "auto_correct": true,
+        "notes_ar": "يمكن تصحيح الاختيار من متعدد، الصحيح والخطأ، المطابقة، وملء الفراغات آلياً. الكتابة والتحدث يحتاجان تصحيحاً مرناً."
+      },
+      "ai_support": {
+        "can_explain": true,
+        "can_generate_more_examples": true,
+        "can_correct_student_answer": true,
+        "can_simplify_in_arabic": true,
+        "allowed_languages": [
+          "ar",
+          "en"
+        ],
+        "teacher_prompt_ar": "اشرح للتلميذ بالعربية البسيطة، واستعمل الكلمات والجمل الإنجليزية كما هي."
+      },
+      "progress_tracking": {
+        "lesson_points": 100,
+        "passing_score": 60,
+        "skills": [
+          "vocabulary",
+          "speaking",
+          "reading",
+          "writing"
+        ],
+        "save_attempts": true,
+        "save_best_score": true
+      },
+      "achievements": [
+        {
+          "id": "u2_l4_badge_001",
+          "title_ar": "بطل التواصل",
+          "condition": "score >= 80",
+          "reward_points": 10
+        }
+      ]
+    }
+  ],
+  "unit_test": {
+    "id": "u2_test_001",
+    "title_ar": "اختبار الوحدة الثانية",
+    "included_lessons": [
+      "u2_l1",
+      "u2_l2",
+      "u2_l3",
+      "u2_l4"
+    ],
+    "total_points": 100,
+    "passing_score": 60,
+    "sections": [
+      {
+        "type": "multiple_choice",
+        "count": 8,
+        "points": 40
+      },
+      {
+        "type": "matching",
+        "count": 5,
+        "points": 20
+      },
+      {
+        "type": "fill_blanks",
+        "count": 4,
+        "points": 20
+      },
+      {
+        "type": "writing",
+        "count": 2,
+        "points": 20
+      }
+    ]
+  },
+  "schema_version": "teacherat_unit_v2",
+  "unit_order": 2
+}

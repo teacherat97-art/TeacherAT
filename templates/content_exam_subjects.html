@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% set title = stage.title %}
+{% block content %}
+<section class="page-hero"><div><h1>{{ stage.title }}</h1><p>{{ stage.description }}</p></div></section>
+<section class="section">
+{% if subjects %}
+<div class="cards">
+{% for subject in subjects %}
+<a class="card magnetic" href="{{ url_for('content_exam_subject_units', subject_id=subject.id) }}">
+<span class="lesson-label">📖 مادة الشهادة</span><h3>{{ subject.name_ar }}</h3>
+{% if subject.name_en %}<p dir="ltr">{{ subject.name_en }}</p>{% endif %}
+</a>
+{% endfor %}
+</div>
+{% else %}
+<div class="empty-state"><h3>لا توجد مواد مضافة لهذا القسم حالياً.</h3></div>
+{% endif %}
+</section>
+{% endblock %}

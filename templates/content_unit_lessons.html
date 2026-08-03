@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% set title = unit.title_ar %}
+{% block content %}
+<section class="page-hero">
+  <div>
+    <h1>{{ unit.title_ar }}</h1>
+    <p>{{ grade.name_ar }} — {{ term.name_ar }} — {{ subject.name_ar }}</p>
+  </div>
+</section>
+
+<section class="section">
+  {% if can_add_unit_or_lesson %}
+  <div class="hero-actions">
+    <a class="btn primary" href="{{ url_for('admin_add_lesson', unit_id=unit.id) }}">+ إضافة درس داخل هذه الوحدة</a>
+  </div>
+  {% endif %}
+
+  {% if lessons %}
+  <div class="cards">
+    {% for lesson in lessons %}
+    <div class="card magnetic">
+      {% if lesson.access_type == "free" %}
+        <span class="lesson-label">🔓 Lesson {{ lesson.lesson_order }}</span>
+      {% else %}
+        <span class="lesson-label">🔒 Lesson {{ lesson.lesson_order }}</span>
+      {% endif %}
+      <h3>{{ lesson.title_ar }}</h3>
+      {% if lesson.title_en %}<p dir="ltr">{{ lesson.title_en }}</p>{% endif %}
+      {% if lesson.short_description %}<small>{{ lesson.short_description }}</small>{% endif %}
+      <div class="hero-actions">
+        <a class="btn ghost" href="{{ url_for('learn_lesson', lesson_id=lesson.id) }}">فتح الدرس</a>
+        {% if is_admin or (active_teacher and lesson.teacher_id == active_teacher.id) %}
+          <a class="btn ghost" href="{{ url_for('edit_lesson', lesson_id=lesson.id) }}">تعديل</a>
+        {% endif %}
+        {% if is_admin %}
+          <form method="POST" action="{{ url_for('delete_lesson', lesson_id=lesson.id) }}" style="display:inline;" onsubmit="return confirm('هل أنت متأكد من حذف الدرس؟')"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn danger" type="submit">حذف</button></form>
+        {% elif active_teacher and lesson.teacher_id == active_teacher.id %}
+          <form method="POST" action="{{ url_for('request_delete_lesson', lesson_id=lesson.id) }}" style="display:inline;">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+            <input type="hidden" name="reason" value="طلب حذف من الأستاذ">
+            <button class="btn ghost" type="submit">طلب حذف</button>
+          </form>
+        {% endif %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="empty-state"><h3>لا توجد دروس داخل هذه الوحدة حالياً.</h3></div>
+  {% endif %}
+</section>
+{% endblock %}

@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% set title = "لوحة المدير" %}
+{% block content %}
+<section class="page-hero"><div><h1>لوحة المدير</h1><p>المركز الرئيسي لإدارة TeacherAT.</p></div></section>
+<section class="section">
+<div class="cards">
+  <a class="card magnetic" href="{{ url_for('admin_users') }}"><span class="card-number">{{ stats.students + stats.teachers }}</span><h3>المستخدمون</h3><p>إدارة الحسابات وكلمات المرور.</p></a>
+  <a class="card magnetic" href="{{ url_for('admin_students') }}"><span class="card-number">{{ stats.students }}</span><h3>التلاميذ</h3><p>تفعيل الاشتراكات ومتابعة الحسابات.</p></a>
+  <a class="card magnetic" href="{{ url_for('admin_teachers') }}"><span class="card-number">{{ stats.pending_teachers }}</span><h3>الأساتذة</h3><p>مراجعة وقبول طلبات الأساتذة.</p></a>
+  <a class="card magnetic" href="{{ url_for('content_library') }}"><span class="card-number">{{ stats.lessons }}</span><h3>المحتوى</h3><p>صفحة واحدة منظمة للسنوات والفصول والمواد والوحدات والدروس.</p></a>
+  <a class="card magnetic" href="{{ url_for('admin_subscriptions') }}"><span class="card-number">{{ stats.pending_subscriptions }}</span><h3>طلبات الدفع</h3><p>قبول أو رفض الاشتراكات.</p></a>
+  <a class="card magnetic" href="{{ url_for('admin_payments') }}"><span class="card-number">{{ stats.active_subscriptions }}</span><h3>المالية</h3><p>متابعة المدفوعات والاشتراكات النشطة.</p></a>
+</div>
+</section>
+{% endblock %}

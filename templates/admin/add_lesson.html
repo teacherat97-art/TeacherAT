@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% set title = "إضافة درس جديد" %}
+{% block content %}
+<section class="page-hero"><div><h1>إضافة درس جديد</h1><p>أضف الدرس داخل الوحدة المختارة.</p></div></section>
+<section class="section"><div class="panel" style="max-width:900px;margin:auto;">
+<form method="POST">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+<label>اختر الوحدة</label>
+<select name="unit_id" class="text-answer" required>
+{% for unit in units %}
+<option value="{{ unit.id }}" {% if selected_unit_id == unit.id %}selected{% endif %}>
+{{ unit.term.subject.grade.name_ar }} - {{ unit.term.name_ar }} - {{ unit.term.subject.name_ar }} - {{ unit.title_ar }}
+</option>
+{% endfor %}
+</select><br><br>
+
+{% if is_admin %}
+<label>اختر الأستاذ المسؤول عن الدرس</label>
+<select name="teacher_id" class="text-answer">
+<option value="">بدون أستاذ / إدارة المنصة</option>
+{% for teacher in teachers %}
+<option value="{{ teacher.id }}">{{ teacher.full_name }}{% if teacher.specialization %} - {{ teacher.specialization }}{% endif %}</option>
+{% endfor %}
+</select><br><br>
+{% endif %}
+
+<label>عنوان الدرس بالعربية</label><input type="text" name="title_ar" class="text-answer" required><br><br>
+<label>عنوان الدرس بالإنجليزية</label><input type="text" name="title_en" class="text-answer"><br><br>
+<label>رقم الدرس</label><input type="number" name="lesson_order" class="text-answer" value="1" required><br><br>
+<label>نوع الوصول</label><select name="access_type" class="text-answer" required><option value="free">مجاني</option><option value="premium">خاص بالمشتركين</option></select><br><br>
+<label>وصف قصير</label><textarea name="short_description" class="text-answer" rows="3"></textarea><br><br>
+<label>نص الدرس</label><textarea name="lesson_text" class="text-answer" rows="8"></textarea><br><br>
+<button type="submit" class="btn primary">حفظ الدرس</button>
+<a class="btn ghost" href="{{ url_for('content_library') }}">العودة إلى الدروس والدورات</a>
+</form></div></section>
+{% endblock %}

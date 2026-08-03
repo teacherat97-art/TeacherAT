@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% set title = "إنشاء دورة جديدة" %}
+{% block content %}
+<section class="page-hero"><div><h1>إنشاء دورة جديدة</h1><p>أنشئ دورة ثم أضف إليها حصص Zoom مباشرة.</p></div></section>
+<section class="section"><div class="panel" style="max-width:850px;margin:auto;">
+<form method="POST">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+<label>عنوان الدورة</label>
+<input type="text" name="title" class="text-answer" placeholder="مثال: English 3AP - الفصل الأول" required><br><br>
+<label>المستوى الدراسي</label>
+<select name="grade" class="text-answer" required>{% for grade in grades %}<option value="{{ grade.grade_id }}">{{ grade.name_ar }}</option>{% endfor %}</select><br><br>
+<label>المادة</label>
+<select name="subject" class="text-answer" required>{% for subject in subjects %}<option value="{{ subject.subject_id }}">{{ subject.name_ar }}</option>{% endfor %}</select><br><br>
+<label>نوع الدورة</label>
+<select name="access_type" class="text-answer" required><option value="paid">مدفوعة</option><option value="free">مجانية</option></select><br><br>
+<button class="btn primary" type="submit">حفظ الدورة</button>
+<a class="btn ghost" href="{{ url_for('teacher_dashboard') }}">رجوع</a>
+</form></div></section>
+{% endblock %}

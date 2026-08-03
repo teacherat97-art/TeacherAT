@@ -1,0 +1,17 @@
+TeacherAT Vercel production hardening — 2026-08-03
+
+- Removed reliance on local SQLite in Vercel production; DATABASE_URL/PostgreSQL is mandatory on Vercel.
+- Added one-time SQLite -> PostgreSQL migration utility with forced production admin password reset.
+- Added private storage abstraction; new CVs, payment proofs and lesson files use Private Vercel Blob in production.
+- Moved legacy teacher CV out of public /static and protected it behind an admin-only route.
+- Fixed the missing protected_lesson_file route and protected premium lesson files by account/grade/subscription permissions.
+- Added CSRF protection and changed sensitive admin actions from GET to POST.
+- Added account-session invalidation when an administrator disables a user.
+- Removed insecure automatic admin password creation from app.py.
+- Added safe create_admin.py requiring ADMIN_PASSWORD >= 12 characters.
+- Added validation for teacher teaching scope, lesson file type/signature, payment proofs and CV PDFs.
+- Added storage/DB/Zoom system status page for administrators and /healthz.
+- Zoom now requires an explicit ZOOM_HOST_USER_ID in addition to Server-to-Server OAuth credentials.
+- Added password reset request tracking for the existing manual WhatsApp verification workflow.
+- Added Vercel/Python production environment template and deployment notes.
+- No Render.com configuration or dependency remains. Flask render_template() is unrelated to Render.com.

@@ -1,0 +1,132 @@
+{% extends "base.html" %}
+{% set title = "تعديل الدرس" %}
+
+{% block content %}
+
+<section class="page-hero">
+    <div>
+        <h1>تعديل الدرس</h1>
+        <p>عدّل بيانات الدرس، نوع الوصول، وأضف الملفات المرتبطة به.</p>
+    </div>
+</section>
+
+<section class="section">
+
+<div class="panel" style="max-width:800px;margin:auto;">
+
+<form method="POST">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+    <label>عنوان الدرس بالعربية</label>
+    <input type="text" name="title_ar" class="text-answer" value="{{ lesson.title_ar }}" required>
+
+    <br><br>
+
+    <label>عنوان الدرس بالإنجليزية</label>
+    <input type="text" name="title_en" class="text-answer" value="{{ lesson.title_en }}">
+
+    <br><br>
+
+    <label>رقم الدرس</label>
+    <input type="number" name="lesson_order" class="text-answer" value="{{ lesson.lesson_order }}" required>
+
+    <br><br>
+
+    <label>نوع الوصول</label>
+    <select name="access_type" class="text-answer" required>
+        <option value="free" {% if lesson.access_type == "free" %}selected{% endif %}>مجاني</option>
+        <option value="premium" {% if lesson.access_type == "premium" %}selected{% endif %}>خاص بالمشتركين</option>
+    </select>
+
+    <br><br>
+
+    <label>وصف قصير</label>
+    <textarea name="short_description" class="text-answer" rows="3">{{ lesson.short_description or "" }}</textarea>
+
+    <br><br>
+
+    <label>نص الدرس</label>
+    <textarea name="lesson_text" class="text-answer" rows="8">{{ lesson.lesson_text or "" }}</textarea>
+
+    <br><br>
+
+    <button type="submit" class="btn primary">
+        حفظ التعديلات
+    </button>
+
+    <a class="btn ghost" href="{{ url_for('admin_lessons') }}">
+        العودة إلى الدروس
+    </a>
+
+</form>
+
+</div>
+
+<div class="panel" style="max-width:800px;margin:30px auto;">
+
+    <h2>ملفات الدرس</h2>
+
+    {% if lesson.files %}
+        {% for file in lesson.files %}
+            <div class="question-card">
+                <h3>{{ file.title }}</h3>
+                <p><strong>النوع:</strong> {{ file.file_type }}</p>
+                <p><strong>الوصول:</strong> {{ file.access_type }}</p>
+                <p dir="ltr">{{ file.file_path }}</p>
+            </div>
+        {% endfor %}
+    {% else %}
+        <p>لا توجد ملفات مرفوعة لهذا الدرس بعد.</p>
+    {% endif %}
+
+</div>
+
+<div class="panel" style="max-width:800px;margin:30px auto;">
+
+    <h2>رفع ملف جديد</h2>
+
+    <form method="POST"
+          action="{{ url_for('upload_lesson_file', lesson_id=lesson.id) }}"
+          enctype="multipart/form-data">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+        <label>عنوان الملف</label>
+        <input type="text" name="file_title" class="text-answer" required>
+
+        <br><br>
+
+        <label>نوع الملف</label>
+        <select name="file_type" class="text-answer" required>
+            <option value="pdf">PDF</option>
+            <option value="video">فيديو</option>
+            <option value="image">صورة</option>
+            <option value="audio">صوت</option>
+        </select>
+
+        <br><br>
+
+        <label>نوع الوصول للملف</label>
+        <select name="access_type" class="text-answer" required>
+            <option value="free">مجاني</option>
+            <option value="premium">خاص بالمشتركين</option>
+        </select>
+
+        <br><br>
+
+        <label>اختر الملف</label>
+        <input type="file" name="lesson_file" class="text-answer" required>
+        <small>في نسخة Vercel: الرفع المباشر من هذه الصفحة مخصص للملفات الصغيرة (حوالي 4MB كحد أقصى). لا ترفع فيديو كبير عبر هذا النموذج.</small>
+
+        <br><br>
+
+        <button type="submit" class="btn primary">
+            رفع الملف
+        </button>
+
+    </form>
+
+</div>
+
+</section>
+
+{% endblock %}

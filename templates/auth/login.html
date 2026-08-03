@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="page-hero">
+    <div>
+        <h1>تسجيل الدخول</h1>
+        <p>مرحباً بك في TeacherAT</p>
+    </div>
+</section>
+
+<section class="section">
+
+    <div class="panel" style="max-width:600px;margin:auto;">
+
+        <form method="POST">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+            <div class="form-group">
+                <label>البريد الإلكتروني أو رقم الهاتف</label>
+                <input
+                    type="text"
+                    name="email_or_phone"
+                    class="text-answer"
+                    required>
+            </div>
+
+            <br>
+
+            <div class="form-group">
+                <label>كلمة المرور</label>
+                <input
+                    type="password"
+                    name="password"
+                    class="text-answer"
+                    required>
+            </div>
+
+            <br>
+
+            <button type="submit" class="btn primary">
+                تسجيل الدخول
+            </button>
+            <a class="btn ghost" href="{{ url_for('forgot_password') }}" style="margin-top:10px;">نسيت كلمة المرور؟</a>
+
+        </form>
+
+    </div>
+
+</section>
+
+{% endblock %}

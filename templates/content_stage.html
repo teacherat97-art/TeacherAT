@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% set title = stage.title %}
+{% block content %}
+<section class="page-hero">
+  <div>
+    <h1>{{ stage.title }}</h1>
+    <p>{{ stage.description }}</p>
+  </div>
+</section>
+
+<section class="section">
+  {% if is_admin %}
+  <div class="hero-actions">
+    <a class="btn primary" href="{{ url_for('admin_add_grade') }}">+ إضافة سنة داخل هذه المرحلة</a>
+  </div>
+  {% endif %}
+
+  {% if grades %}
+  <div class="cards">
+    {% for grade in grades %}
+    <a class="card magnetic" href="{{ url_for('content_grade_terms', grade_db_id=grade.id) }}">
+      <span class="lesson-label">📘 سنة دراسية</span>
+      <h3>{{ grade.name_ar }}</h3>
+      {% if grade.name_en %}<p dir="ltr">{{ grade.name_en }}</p>{% endif %}
+    </a>
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="empty-state"><h3>لا توجد سنوات مضافة في هذه المرحلة حالياً.</h3></div>
+  {% endif %}
+</section>
+{% endblock %}

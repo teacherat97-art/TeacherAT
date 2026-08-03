@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% set title = "إضافة فصل" %}
+
+{% block content %}
+
+<section class="page-hero">
+    <div>
+        <h1>إضافة فصل دراسي</h1>
+        <p>أضف الفصل الأول أو الثاني أو الثالث داخل مادة معينة.</p>
+    </div>
+</section>
+
+<section class="section">
+
+<div class="panel" style="max-width:800px;margin:auto;">
+
+<form method="POST">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+    <label>اختر المادة</label>
+    <select name="subject_id" class="text-answer" required>
+        {% for subject in subjects %}
+        <option value="{{ subject.id }}" {% if selected_subject_id == subject.id %}selected{% endif %}>
+            {{ subject.grade.name_ar }} - {{ subject.name_ar }}
+        </option>
+        {% endfor %}
+    </select>
+
+    <br><br>
+
+    <label>معرّف الفصل</label>
+    <input type="text" name="term_id" class="text-answer" placeholder="term1" required>
+
+    <br><br>
+
+    <label>اسم الفصل بالعربية</label>
+    <input type="text" name="name_ar" class="text-answer" placeholder="الفصل الأول" required>
+
+    <br><br>
+
+    <label>اسم الفصل بالإنجليزية</label>
+    <input type="text" name="name_en" class="text-answer" placeholder="Term 1">
+
+    <br><br>
+
+    <button type="submit" class="btn primary">
+        حفظ الفصل
+    </button>
+
+    <a class="btn ghost" href="{{ url_for('content_library') }}">
+        العودة إلى الدروس والدورات
+    </a>
+
+</form>
+
+</div>
+
+</section>
+
+{% endblock %}

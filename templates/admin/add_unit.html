@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% set title = "إضافة وحدة" %}
+{% block content %}
+<section class="page-hero"><div><h1>إضافة وحدة جديدة</h1><p>أضف وحدة داخل الفصل المختار.</p></div></section>
+<section class="section"><div class="panel" style="max-width:800px;margin:auto;">
+<form method="POST">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+<label>اختر الفصل</label>
+<select name="term_id" class="text-answer" required>
+{% for term in terms %}
+<option value="{{ term.id }}" {% if selected_term_id == term.id %}selected{% endif %}>
+{{ term.subject.grade.name_ar }} - {{ term.subject.name_ar }} - {{ term.name_ar }}
+</option>
+{% endfor %}
+</select><br><br>
+<label>ترتيب الوحدة</label><input type="number" name="unit_order" class="text-answer" value="1" required><br><br>
+<label>عنوان الوحدة بالعربية</label><input type="text" name="title_ar" class="text-answer" required><br><br>
+<label>عنوان الوحدة بالإنجليزية</label><input type="text" name="title_en" class="text-answer"><br><br>
+<label>وصف الوحدة</label><textarea name="description_ar" class="text-answer" rows="4"></textarea><br><br>
+<button type="submit" class="btn primary">حفظ الوحدة</button>
+<a class="btn ghost" href="{{ url_for('content_library') }}">العودة إلى الدروس والدورات</a>
+</form>
+</div></section>
+{% endblock %}

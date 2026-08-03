@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% set title = term.name_ar %}
+{% block content %}
+<section class="page-hero">
+  <div>
+    <h1>{{ term.name_ar }}</h1>
+    <p>{{ grade.name_ar }} — {{ subject.name_ar }}</p>
+  </div>
+  
+<div class="alpha-guide alpha-{{ alpha_state or 'welcome' }}">
+  <div class="alpha-bubble">
+    {{ alpha_states.get(alpha_state or 'welcome', alpha_states.welcome) }}
+  </div>
+  <img src="{{ url_for('static', filename=alpha_image_for_state(alpha_state or 'welcome')) }}" alt="Alpha AT">
+</div>
+
+</section>
+
+<section class="section">
+  {% if units %}
+  <h2>الوحدات</h2>
+  <div class="cards">
+    {% for unit in units %}
+    <a class="card magnetic" href="{{ url_for('unit_page', grade_id=grade.grade_id, subject_id=subject.subject_id, term_id=term.term_id, unit_id=unit.unit_id) }}">
+      <span class="card-number">{{ unit.unit_order or loop.index }}</span>
+      <h3>{{ unit.unit_title_ar }}</h3>
+      <p dir="ltr">{{ unit.unit_title_en }}</p>
+    </a>
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="empty-state">
+    <h3>لم تتم إضافة وحدات هنا بعد.</h3>
+    <p>أضف ملفات JSON داخل: data/{{ grade.grade_id }}/{{ subject.subject_id }}/{{ term.term_id }}/</p>
+  </div>
+  {% endif %}
+</section>
+{% endblock %}

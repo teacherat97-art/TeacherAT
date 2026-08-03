@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% set title = level.name_ar %}
+{% block content %}
+<section class="page-hero">
+  <div>
+    <h1>{{ level.name_ar }}</h1>
+    <p>دروس هذا المستوى من الدورة التأسيسية.</p>
+  </div>
+</section>
+
+<section class="section">
+  {% if is_admin %}
+  <div class="hero-actions">
+    <a class="btn primary" href="{{ url_for('admin_add_foundation_lesson', grade_db_id=level.id) }}">+ إضافة درس لهذا المستوى</a>
+    <a class="btn ghost" href="{{ url_for('admin_add_subject', grade_id=level.id) }}">تعيين/إضافة قسم أو أستاذ للمستوى</a>
+  </div>
+  {% endif %}
+
+  {% if lessons %}
+  <div class="cards">
+    {% for lesson in lessons %}
+    <div class="card magnetic">
+      <span class="lesson-label">Lesson {{ lesson.lesson_order }}</span>
+      <h3>{{ lesson.title_ar }}</h3>
+      {% if lesson.title_en %}<p dir="ltr">{{ lesson.title_en }}</p>{% endif %}
+      {% if lesson.short_description %}<small>{{ lesson.short_description }}</small>{% endif %}
+      <div class="hero-actions">
+        <a class="btn ghost" href="{{ url_for('learn_lesson', lesson_id=lesson.id) }}">فتح الدرس</a>
+        {% if is_admin %}
+          <a class="btn ghost" href="{{ url_for('edit_lesson', lesson_id=lesson.id) }}">تعديل</a>
+          <form method="POST" action="{{ url_for('delete_lesson', lesson_id=lesson.id) }}" style="display:inline;" onsubmit="return confirm('هل أنت متأكد من حذف الدرس؟')"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn danger" type="submit">حذف</button></form>
+        {% endif %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="empty-state"><h3>لا توجد دروس في هذا المستوى حالياً.</h3></div>
+  {% endif %}
+</section>
+{% endblock %}

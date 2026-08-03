@@ -1,0 +1,78 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="page-hero">
+    <div>
+        <h1>لوحة الأستاذ</h1>
+        <p>مرحباً {{ teacher.full_name }}</p>
+        <div class="hero-actions">
+            <a class="btn primary" href="{{ url_for('teacher_create_course') }}">إنشاء دورة جديدة</a>
+            <a class="btn ghost" href="{{ url_for('english_foundation') }}">الدورة التأسيسية الإنجليزية</a>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+
+    <div class="panel">
+        <h2>نظام الاشتراك</h2>
+        <p><strong>محتوى الأستاذ:</strong> 3000 دينار شهرياً (300 ألف).</p>
+        <p><strong>الحصص المباشرة Zoom:</strong> 2000 دينار شهرياً لكل مادة (200 ألف).</p>
+        <p>كل المدفوعات تتم في حساب TeacherAT، والإدارة تتولى قبول الاشتراكات ودفع مستحقات الأساتذة لاحقاً.</p>
+    </div>
+
+    <div class="panel">
+        <h2>دوراتي</h2>
+        {% if courses %}
+            {% for course in courses %}
+            <div class="question-card">
+                <h3>{{ course.title }}</h3>
+                <p><strong>المستوى:</strong> {{ grade_display_name(course.grade) }}</p>
+                <p><strong>المادة:</strong> {{ subject_display_name(course.subject) }}</p>
+                <p><strong>النوع:</strong> {{ course.access_type }}</p>
+                <div class="hero-actions">
+                    <a class="btn primary" href="{{ url_for('teacher_create_zoom_meeting', course_id=course.id) }}">إنشاء حصة Zoom</a>
+                </div>
+            </div>
+            {% endfor %}
+        {% else %}
+            <p>لا توجد دورات بعد. أنشئ دورة أولاً ثم أضف إليها حصص Zoom.</p>
+        {% endif %}
+    </div>
+
+    <div class="panel">
+        <h2>حصص Zoom</h2>
+        {% if meetings %}
+            {% for meeting in meetings %}
+            <div class="question-card">
+                <h3>{{ meeting.topic }}</h3>
+                <p><strong>الوقت:</strong> {{ meeting.start_time }}</p>
+                <p><strong>الدورة:</strong> {{ meeting.course.title }}</p>
+                <p><strong>Meeting ID:</strong> {{ meeting.zoom_meeting_id }}</p>
+                {% if meeting.zoom_start_url %}<a class="btn primary" href="{{ meeting.zoom_start_url }}" target="_blank">ابدأ الحصة كأستاذ</a>{% endif %}
+                {% if meeting.zoom_join_url %}<a class="btn ghost" href="{{ meeting.zoom_join_url }}" target="_blank">رابط دخول التلاميذ</a>{% endif %}
+            </div>
+            {% endfor %}
+        {% else %}
+            <p>لا توجد حصص Zoom بعد.</p>
+        {% endif %}
+    </div>
+
+    <div class="panel">
+        <h2>دروسي</h2>
+        {% if lessons %}
+            {% for lesson in lessons %}
+            <div class="question-card">
+                <h3>{{ lesson.title_ar }}</h3>
+                <p><strong>الوحدة:</strong> {{ lesson.unit.title_ar }}</p>
+                <a class="btn ghost" href="{{ url_for('edit_lesson', lesson_id=lesson.id) }}">تعديل</a>
+            </div>
+            {% endfor %}
+        {% else %}
+            <p>لا توجد دروس مرتبطة بحسابك حالياً.</p>
+        {% endif %}
+    </div>
+</section>
+
+{% endblock %}

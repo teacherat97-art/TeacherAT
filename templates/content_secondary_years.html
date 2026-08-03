@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% set title = stage.title %}
+{% block content %}
+<section class="page-hero"><div><h1>{{ stage.title }}</h1><p>{{ stage.description }}</p></div></section>
+<section class="section"><div class="cards">
+{% for year in years %}
+<a class="card magnetic" href="{{ url_for('content_secondary_tracks', year_key=year.year_key) }}">
+<span class="lesson-label">🎓 سنة ثانوية</span><h3>{{ year.title_ar }}</h3><p>{{ year.description }}</p>
+</a>
+{% endfor %}
+</div></section>
+{% endblock %}

@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% set title = "البحث" %}
+{% block content %}
+<section class="page-hero">
+  <div>
+    <h1>نتائج البحث</h1>
+    <p>بحثت عن: {{ query }}</p>
+  </div>
+  
+<div class="alpha-guide alpha-{{ alpha_state or 'welcome' }}">
+  <div class="alpha-bubble">
+    {{ alpha_states.get(alpha_state or 'welcome', alpha_states.welcome) }}
+  </div>
+  <img src="{{ url_for('static', filename=alpha_image_for_state(alpha_state or 'welcome')) }}" alt="Alpha AT">
+</div>
+
+</section>
+
+<section class="section">
+  <div class="cards">
+    {% for item in results %}
+    <a class="card magnetic" href="{{ url_for('subject_page', grade_id=item.grade.grade_id, subject_id=item.subject.subject_id) }}">
+      <h3>{{ item.subject.name_ar }}</h3>
+      <p>{{ item.grade.name_ar }}</p>
+      <span dir="ltr">{{ item.subject.name_en }}</span>
+    </a>
+    {% else %}
+    <div class="empty-state">
+      <h3>لم نجد نتيجة مناسبة.</h3>
+      <p>جرّب كتابة اسم المادة بطريقة أخرى.</p>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

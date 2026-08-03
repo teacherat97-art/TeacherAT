@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% set title = "الدروس والدورات" %}
+{% block content %}
+<section class="page-hero">
+  <div>
+    <h1>الدروس والدورات</h1>
+    <p>صفحة واحدة لتصفح المحتوى وإدارته حسب الصلاحيات.</p>
+  </div>
+</section>
+
+<section class="section">
+  {% if is_admin %}
+  <div class="hero-actions">
+    <a class="btn primary" href="{{ url_for('admin_add_grade') }}">+ إضافة سنة/مستوى</a>
+  </div>
+  {% endif %}
+
+  <div class="cards">
+    <a class="card magnetic" href="{{ url_for('content_stage', stage_key='primary') }}">
+      <span class="lesson-label">📚 المرحلة الابتدائية</span>
+      <h3>الابتدائي</h3>
+      <p>من السنة الأولى إلى السنة الخامسة ابتدائي.</p>
+    </a>
+
+    <a class="card magnetic" href="{{ url_for('content_stage', stage_key='middle') }}">
+      <span class="lesson-label">🎓 المرحلة المتوسطة</span>
+      <h3>المتوسط</h3>
+      <p>من السنة الأولى إلى السنة الرابعة متوسط.</p>
+    </a>
+
+    <a class="card magnetic" href="{{ url_for('content_stage', stage_key='secondary') }}">
+      <span class="lesson-label">🏫 المرحلة الثانوية</span>
+      <h3>الثانوي</h3>
+      <p>السنة الأولى، الثانية، والثالثة ثانوي.</p>
+    </a>
+
+    <a class="card magnetic" href="{{ url_for('content_foundation_levels') }}">
+      <span class="lesson-label">CEFR</span>
+      <h3>الدورة التأسيسية في اللغة الإنجليزية</h3>
+      <p>A0, A1, A2, B1, B2, C1, C2.</p>
+    </a>
+  </div>
+</section>
+{% endblock %}

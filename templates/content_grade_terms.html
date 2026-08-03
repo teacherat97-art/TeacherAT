@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% set title = grade.name_ar %}
+{% block content %}
+<section class="page-hero">
+  <div>
+    <h1>{{ grade.name_ar }}</h1>
+    <p>اختر الفصل الدراسي.</p>
+  </div>
+</section>
+
+<section class="section">
+  {% if is_admin %}
+  <div class="hero-actions">
+    <a class="btn primary" href="{{ url_for('admin_add_subject', grade_id=grade.id) }}">+ إضافة مادة داخل هذه السنة</a>
+    <a class="btn ghost" href="{{ url_for('admin_add_term') }}">+ إضافة فصل</a>
+  </div>
+  {% endif %}
+
+  {% if terms %}
+  <div class="cards">
+    {% for term in terms %}
+    <a class="card magnetic" href="{{ url_for('content_grade_term_subjects', grade_db_id=grade.id, term_id=term.term_id) }}">
+      <span class="lesson-label">📂 فصل دراسي</span>
+      <h3>{{ term.name_ar }}</h3>
+      {% if term.name_en %}<p dir="ltr">{{ term.name_en }}</p>{% endif %}
+    </a>
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="empty-state"><h3>لا توجد فصول مضافة لهذه السنة حالياً.</h3></div>
+  {% endif %}
+</section>
+{% endblock %}

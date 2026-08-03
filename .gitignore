@@ -1,0 +1,40 @@
+# ==============================
+# TeacherAT - Git Ignore
+# ==============================
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Vercel local files
+.vercel/
+
+# Local databases
+instance/
+*.db
+*.sqlite
+*.sqlite3
+
+# Private user uploads
+# CVs, payment proofs, lesson uploads, etc.
+private_uploads/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# VS Code local settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.log

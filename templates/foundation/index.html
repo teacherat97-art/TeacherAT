@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% set title = "الدورة التأسيسية في اللغة الإنجليزية" %}
+{% block content %}
+<section class="page-hero">
+  <div>
+    <h1>الدورة التأسيسية في اللغة الإنجليزية</h1>
+    <p>مسار مستقل حسب CEFR من A0 إلى C2. داخل كل مستوى يستطيع المدير إضافة الدروس وتعيين الأستاذ المسؤول.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="{{ url_for('english_placement_test') }}">اختبار تحديد المستوى</a>
+      {% if is_admin %}
+      <a class="btn ghost" href="{{ url_for('admin_add_grade') }}">+ إضافة مستوى CEFR</a>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  {% if levels %}
+  <div class="cards">
+    {% for level in levels %}
+    <a class="card magnetic" href="{{ url_for('content_grade_terms', grade_db_id=level.id) }}">
+      <span class="lesson-label">English Foundation</span>
+      <h3>{{ level.name_ar }}</h3>
+      {% if level.name_en %}<p dir="ltr">{{ level.name_en }}</p>{% endif %}
+    </a>
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="empty-state"><h3>لم يتم إنشاء مستويات الدورة التأسيسية بعد.</h3></div>
+  {% endif %}
+</section>
+{% endblock %}

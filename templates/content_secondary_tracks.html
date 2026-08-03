@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% set title = title %}
+{% block content %}
+<section class="page-hero"><div><h1>{{ title }}</h1><p>اختر الشعبة أو الجذع المشترك.</p></div></section>
+<section class="section">
+{% if tracks or old_grade %}
+<div class="cards">
+{% for track in tracks %}
+<a class="card magnetic" href="{{ url_for('content_grade_terms', grade_db_id=track.id) }}">
+<span class="lesson-label">🎯 شعبة / جذع مشترك</span><h3>{{ track.name_ar }}</h3>
+{% if track.name_en %}<p dir="ltr">{{ track.name_en }}</p>{% endif %}
+</a>
+{% endfor %}
+{% if old_grade %}
+<a class="card magnetic" href="{{ url_for('content_grade_terms', grade_db_id=old_grade.id) }}">
+<span class="lesson-label">📘 مسار عام</span><h3>{{ old_grade.name_ar }}</h3>
+{% if old_grade.name_en %}<p dir="ltr">{{ old_grade.name_en }}</p>{% endif %}
+</a>
+{% endif %}
+</div>
+{% else %}
+<div class="empty-state"><h3>لا توجد شعب مضافة لهذه السنة حالياً.</h3></div>
+{% endif %}
+</section>
+{% endblock %}

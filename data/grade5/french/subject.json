@@ -1,0 +1,38 @@
+{
+  "schema_version": "teacherat_subject_index_v2",
+  "grade_id": "grade5",
+  "grade_number": 5,
+  "grade_name_ar": "السنة الخامسة ابتدائي",
+  "subject_id": "french",
+  "subject_name_ar": "اللغة الفرنسية",
+  "subject_name_en": "French",
+  "aliases": [
+    "اللغة الفرنسية",
+    "الفرنسية",
+    "فرنسية",
+    "فرنسي",
+    "french",
+    "français",
+    "francais"
+  ],
+  "terms": [
+    {
+      "term_id": "term1",
+      "term_number": 1,
+      "name_ar": "الفصل الأول",
+      "path": "data/grade5/french/term1"
+    },
+    {
+      "term_id": "term2",
+      "term_number": 2,
+      "name_ar": "الفصل الثاني",
+      "path": "data/grade5/french/term2"
+    },
+    {
+      "term_id": "term3",
+      "term_number": 3,
+      "name_ar": "الفصل الثالث",
+      "path": "data/grade5/french/term3"
+    }
+  ]
+}

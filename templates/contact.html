@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% set title = "اتصل بنا | TeacherAT" %}
+{% block content %}
+<section class="page-hero">
+  <div>
+    <h1>اتصل بنا</h1>
+    <p>يسعدنا تواصلكم معنا بخصوص التسجيل، الاشتراك، التعاون، أو أي استفسار متعلق بمنصة TeacherAT.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="https://wa.me/213559462344" target="_blank">تواصل عبر واتساب</a>
+      <a class="btn ghost" href="{{ url_for('courses') }}">العودة إلى الدروس</a>
+    </div>
+  </div>
+  <div class="alpha-guide alpha-{{ alpha_state or 'welcome' }}">
+    <div class="alpha-bubble">{{ alpha_states.get(alpha_state or 'welcome', alpha_states.welcome) }}</div>
+    <img src="{{ url_for('static', filename=alpha_image_for_state(alpha_state or 'welcome')) }}" alt="Alpha AT">
+  </div>
+</section>
+<section class="section contact-grid">
+  <div class="panel"><h2>واتساب</h2><p>للتسجيل، الاستفسار، أو طلب تفاصيل الاشتراك.</p><a class="btn primary" href="https://wa.me/213559462344" target="_blank">+213 559 46 23 44</a></div>
+  <div class="panel"><h2>البريد الإلكتروني</h2><p>للتواصل الإداري أو عروض التعاون.</p><a class="btn ghost" href="mailto:Abdelbassetbachiri@gmail.com">Abdelbassetbachiri@gmail.com</a></div>
+</section>
+<section class="section">
+  <h2>تابعنا على مواقع التواصل</h2>
+  <div class="cards">
+    <a class="card magnetic" href="https://www.facebook.com/share/18hEDAygd8/?mibextid=wwXIfr" target="_blank"><span class="lesson-label">Facebook</span><h3>صفحتنا على فيسبوك</h3><p>تابع أخبار المنصة والإعلانات الجديدة.</p></a>
+    <a class="card magnetic" href="https://www.instagram.com/teacherat_1" target="_blank"><span class="lesson-label">Instagram</span><h3>حسابنا على إنستغرام</h3><p>مقتطفات، إعلانات، ومحتوى تعليمي قصير.</p></a>
+    <a class="card magnetic" href="https://youtube.com/@teacherat1" target="_blank"><span class="lesson-label">YouTube</span><h3>قناتنا على يوتيوب</h3><p>فيديوهات تعليمية وشروحات منظمة.</p></a>
+    <a class="card magnetic" href="https://www.tiktok.com/@teacherat1" target="_blank"><span class="lesson-label">TikTok</span><h3>حسابنا على تيك توك</h3><p>مقاطع قصيرة مفيدة للتلاميذ والأولياء.</p></a>
+  </div>
+</section>
+<section class="section">
+  <div class="panel">
+    <h2>دعم تطوير المنصة</h2>
+    <p>إذا كنت ترغب في المساهمة في تطوير منصة TeacherAT والمساعدة في إنتاج محتوى تعليمي جديد ومفيد للتلاميذ، يمكنك التواصل معنا مباشرة عبر واتساب للحصول على التفاصيل المناسبة.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="https://wa.me/213559462344" target="_blank">طلب تفاصيل الدعم</a>
+      <a class="btn ghost" href="{{ url_for('about') }}">تعرف على TeacherAT</a>
+    </div>
+  </div>
+</section>
+{% endblock %}

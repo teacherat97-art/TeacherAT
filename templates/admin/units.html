@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% set title = "إدارة الوحدات" %}
+
+{% block content %}
+
+<section class="page-hero">
+    <div>
+        <h1>إدارة الوحدات</h1>
+        <p>عرض الوحدات الموجودة داخل قاعدة البيانات.</p>
+    </div>
+</section>
+
+<section class="section">
+
+    <div class="hero-actions">
+        <a class="btn primary" href="{{ url_for('admin_add_unit') }}">
+            إضافة وحدة جديدة
+        </a>
+    </div>
+
+    {% if units %}
+        {% for unit in units %}
+        <div class="panel">
+            <h2>{{ unit.title_ar }}</h2>
+            <p dir="ltr">{{ unit.title_en }}</p>
+            <p><strong>ترتيب الوحدة:</strong> {{ unit.unit_order }}</p>
+            <p><strong>عدد الدروس:</strong> {{ unit.lessons|length }}</p>
+        </div>
+        {% endfor %}
+    {% else %}
+        <div class="empty-state">
+            <h3>لا توجد وحدات حالياً.</h3>
+        </div>
+    {% endif %}
+
+</section>
+
+{% endblock %}

@@ -1,0 +1,12 @@
+TeacherAT final static verification - 2026-08-03
+
+[PASS] Python syntax: 18 files
+[PASS] Jinja syntax: 64 templates
+[PASS] Route references: 76 routes; missing=[]
+[PASS] POST form CSRF: 31 POST forms; missing=[]
+[PASS] Bundled SQLite integrity: integrity=ok; foreign_key_errors=0
+[PASS] Render.com bindings: code/config refs=[]; render files=[]
+[PASS] Insecure legacy admin password string: found=[]
+[PASS] Legacy CV not public static: found=[]
+
+External-service note: PostgreSQL, Private Vercel Blob and Zoom require real production credentials. Their live API connectivity must be confirmed after those services are connected in Vercel; the admin /admin/system-status page was added for that purpose.

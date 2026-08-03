@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% set title = "الدروس والدورات" %}
+{% block content %}
+<section class="page-hero">
+  <div>
+    <h1>الدروس والدورات</h1>
+    <p>اختر المرحلة أو الدورة التأسيسية. الإدارة تتم من نفس الشجرة للمدير والأستاذ حسب الصلاحيات.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="cards">
+    <a class="card magnetic" href="{{ url_for('content_stage', stage_key='primary') }}">
+      <span class="lesson-label">📚</span>
+      <h3>الابتدائي</h3>
+      <p>السنة الأولى إلى الخامسة ابتدائي.</p>
+    </a>
+    <a class="card magnetic" href="{{ url_for('content_stage', stage_key='middle') }}">
+      <span class="lesson-label">🎓</span>
+      <h3>المتوسط</h3>
+      <p>السنة الأولى إلى الرابعة متوسط.</p>
+    </a>
+    <a class="card magnetic" href="{{ url_for('content_stage', stage_key='secondary') }}">
+      <span class="lesson-label">🏫</span>
+      <h3>الثانوي</h3>
+      <p>السنة الأولى، الثانية، والثالثة ثانوي.</p>
+    </a>
+    <a class="card magnetic" href="{{ url_for('content_foundation_levels') }}">
+      <span class="lesson-label">CEFR</span>
+      <h3>الدورة التأسيسية</h3>
+      <p>A0 إلى C2.</p>
+    </a>
+  </div>
+</section>
+{% endblock %}

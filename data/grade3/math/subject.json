@@ -1,0 +1,38 @@
+{
+  "schema_version": "teacherat_subject_index_v2",
+  "grade_id": "grade3",
+  "grade_number": 3,
+  "grade_name_ar": "السنة الثالثة ابتدائي",
+  "subject_id": "math",
+  "subject_name_ar": "الرياضيات",
+  "subject_name_en": "Mathematics",
+  "aliases": [
+    "الرياضيات",
+    "رياضيات",
+    "الرياضات",
+    "رياضات",
+    "math",
+    "maths",
+    "mathematics"
+  ],
+  "terms": [
+    {
+      "term_id": "term1",
+      "term_number": 1,
+      "name_ar": "الفصل الأول",
+      "path": "data/grade3/math/term1"
+    },
+    {
+      "term_id": "term2",
+      "term_number": 2,
+      "name_ar": "الفصل الثاني",
+      "path": "data/grade3/math/term2"
+    },
+    {
+      "term_id": "term3",
+      "term_number": 3,
+      "name_ar": "الفصل الثالث",
+      "path": "data/grade3/math/term3"
+    }
+  ]
+}

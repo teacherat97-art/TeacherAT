@@ -1,0 +1,1324 @@
+{
+  "unit_id": "u3",
+  "unit_title_en": "My Home",
+  "unit_title_ar": "بيتي",
+  "term": 2,
+  "estimated_lessons_count": 4,
+  "skills": [
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing"
+  ],
+  "lessons": [
+    {
+      "lesson_id": "u3_l1",
+      "lesson_order": 1,
+      "lesson_title_en": "Parts of the House",
+      "lesson_title_ar": "أجزاء البيت",
+      "is_revision": false,
+      "language_directions": {
+        "title_ar": "rtl",
+        "title_en": "ltr",
+        "content_ar": "rtl",
+        "content_en": "ltr"
+      },
+      "objectives_ar": [
+        "يتعرف التلميذ على مفردات الدرس.",
+        "ينطق الكلمات والجمل الإنجليزية نطقاً صحيحاً.",
+        "يستعمل التراكيب البسيطة في وضعيات تواصلية قصيرة.",
+        "يجيب عن تمارين قصيرة باستعمال ما تعلمه."
+      ],
+      "vocabulary": [
+        {
+          "id": "u3_l1_vocab_001",
+          "word_en": "house",
+          "meaning_ar": "بيت",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l1_vocab_002",
+          "word_en": "bedroom",
+          "meaning_ar": "غرفة النوم",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l1_vocab_003",
+          "word_en": "living room",
+          "meaning_ar": "غرفة الجلوس",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l1_vocab_004",
+          "word_en": "kitchen",
+          "meaning_ar": "مطبخ",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l1_vocab_005",
+          "word_en": "bathroom",
+          "meaning_ar": "حمام",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l1_vocab_006",
+          "word_en": "dining room",
+          "meaning_ar": "غرفة الطعام",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l1_vocab_007",
+          "word_en": "garden",
+          "meaning_ar": "حديقة",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l1_vocab_008",
+          "word_en": "garage",
+          "meaning_ar": "مرآب",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l1_vocab_009",
+          "word_en": "hallway",
+          "meaning_ar": "ممر",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l1_vocab_010",
+          "word_en": "stairs",
+          "meaning_ar": "سلالم",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        }
+      ],
+      "structures": [
+        {
+          "id": "u3_l1_str_001",
+          "sentence_en": "This is my house.",
+          "meaning_ar": "هذا بيتي.",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l1_str_002",
+          "sentence_en": "This is the kitchen.",
+          "meaning_ar": "هذا هو المطبخ.",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l1_str_003",
+          "sentence_en": "This is the bedroom.",
+          "meaning_ar": "هذه هي غرفة النوم.",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        }
+      ],
+      "reading": {
+        "id": "u3_l1_reading_001",
+        "title_ar": "اقرأ النص",
+        "text_en": "This is my house. This is the kitchen. This is the bedroom. This is the living room. I like my house.",
+        "dir": "ltr"
+      },
+      "speaking": {
+        "id": "u3_l1_speaking_001",
+        "title_ar": "تدرب على الكلام",
+        "items": [
+          {
+            "id": "u3_l1_speak_001",
+            "instruction_ar": "عرّف ببيتك.",
+            "prompt_en": "This is my house.",
+            "dir_ar": "rtl",
+            "dir_en": "ltr"
+          },
+          {
+            "id": "u3_l1_speak_002",
+            "instruction_ar": "عرّف بالمطبخ.",
+            "prompt_en": "This is the kitchen.",
+            "dir_ar": "rtl",
+            "dir_en": "ltr"
+          },
+          {
+            "id": "u3_l1_speak_003",
+            "instruction_ar": "عرّف بغرفة النوم.",
+            "prompt_en": "This is the bedroom.",
+            "dir_ar": "rtl",
+            "dir_en": "ltr"
+          }
+        ]
+      },
+      "listening_prompts": [
+        {
+          "id": "u3_l1_listen_001",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "house",
+          "dir": "ltr"
+        },
+        {
+          "id": "u3_l1_listen_002",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "bedroom",
+          "dir": "ltr"
+        },
+        {
+          "id": "u3_l1_listen_003",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "living room",
+          "dir": "ltr"
+        },
+        {
+          "id": "u3_l1_listen_004",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "kitchen",
+          "dir": "ltr"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "u3_l1_mcq_001",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى kitchen؟",
+            "question_dir": "rtl",
+            "options": [
+              "مطبخ",
+              "غرفة النوم",
+              "حديقة"
+            ],
+            "answer": "مطبخ",
+            "points": 5
+          },
+          {
+            "id": "u3_l1_mcq_002",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "كيف نقول: هذا بيتي؟",
+            "question_dir": "rtl",
+            "options": [
+              "This is my house.",
+              "This is the kitchen.",
+              "This is the bedroom."
+            ],
+            "answer": "This is my house.",
+            "points": 5
+          }
+        ],
+        "matching": [
+          {
+            "id": "u3_l1_match_001",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "house",
+            "right_ar": "بيت",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          },
+          {
+            "id": "u3_l1_match_002",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "bedroom",
+            "right_ar": "غرفة النوم",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          },
+          {
+            "id": "u3_l1_match_003",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "garden",
+            "right_ar": "حديقة",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          },
+          {
+            "id": "u3_l1_match_004",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "garage",
+            "right_ar": "مرآب",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          }
+        ],
+        "true_false": [
+          {
+            "id": "u3_l1_tf_001",
+            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
+            "sentence_en": "This is my house.",
+            "dir": "ltr",
+            "answer": true,
+            "points": 5
+          },
+          {
+            "id": "u3_l1_tf_002",
+            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
+            "sentence_en": "Bathroom means مطبخ.",
+            "dir": "ltr",
+            "answer": false,
+            "points": 5
+          }
+        ],
+        "fill_blanks": [
+          {
+            "id": "u3_l1_fill_001",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "This is my ____.",
+            "dir": "ltr",
+            "answer": "house",
+            "points": 5
+          },
+          {
+            "id": "u3_l1_fill_002",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "This is the ____.",
+            "dir": "ltr",
+            "answer": "kitchen",
+            "points": 5
+          }
+        ],
+        "writing": [
+          {
+            "id": "u3_l1_write_001",
+            "instruction_ar": "اكتب الجملة.",
+            "prompt_en": "This is my house.",
+            "dir_en": "ltr",
+            "points": 10
+          },
+          {
+            "id": "u3_l1_write_002",
+            "instruction_ar": "أكمل الجملة.",
+            "prompt_en": "This is the __________.",
+            "dir_en": "ltr",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u3_l1_quiz_001",
+        "title_ar": "اختبار قصير",
+        "total_points": 20,
+        "question_ids": [
+          "u3_l1_mcq_001",
+          "u3_l1_mcq_002",
+          "u3_l1_tf_001",
+          "u3_l1_fill_001"
+        ]
+      },
+      "answers": {
+        "auto_correct": true,
+        "notes_ar": "يمكن تصحيح الاختيار من متعدد، الصحيح والخطأ، المطابقة، وملء الفراغات آلياً. الكتابة والتحدث يحتاجان تصحيحاً مرناً."
+      },
+      "ai_support": {
+        "can_explain": true,
+        "can_generate_more_examples": true,
+        "can_correct_student_answer": true,
+        "can_simplify_in_arabic": true,
+        "allowed_languages": [
+          "ar",
+          "en"
+        ],
+        "teacher_prompt_ar": "اشرح للتلميذ بالعربية البسيطة، واستعمل الكلمات والجمل الإنجليزية كما هي."
+      },
+      "progress_tracking": {
+        "lesson_points": 100,
+        "passing_score": 60,
+        "skills": [
+          "vocabulary",
+          "speaking",
+          "reading",
+          "writing"
+        ],
+        "save_attempts": true,
+        "save_best_score": true
+      },
+      "achievements": [
+        {
+          "id": "u3_l1_badge_001",
+          "title_ar": "بطل البيت",
+          "condition": "score >= 80",
+          "reward_points": 10
+        }
+      ]
+    },
+    {
+      "lesson_id": "u3_l2",
+      "lesson_order": 2,
+      "lesson_title_en": "Furniture",
+      "lesson_title_ar": "الأثاث",
+      "is_revision": false,
+      "language_directions": {
+        "title_ar": "rtl",
+        "title_en": "ltr",
+        "content_ar": "rtl",
+        "content_en": "ltr"
+      },
+      "objectives_ar": [
+        "يتعرف التلميذ على مفردات الدرس.",
+        "ينطق الكلمات والجمل الإنجليزية نطقاً صحيحاً.",
+        "يستعمل التراكيب البسيطة في وضعيات تواصلية قصيرة.",
+        "يجيب عن تمارين قصيرة باستعمال ما تعلمه."
+      ],
+      "vocabulary": [
+        {
+          "id": "u3_l2_vocab_001",
+          "word_en": "bed",
+          "meaning_ar": "سرير",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l2_vocab_002",
+          "word_en": "sofa",
+          "meaning_ar": "أريكة",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l2_vocab_003",
+          "word_en": "fridge",
+          "meaning_ar": "ثلاجة",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l2_vocab_004",
+          "word_en": "bookcase",
+          "meaning_ar": "خزانة كتب",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l2_vocab_005",
+          "word_en": "table",
+          "meaning_ar": "طاولة",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l2_vocab_006",
+          "word_en": "chair",
+          "meaning_ar": "كرسي",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        }
+      ],
+      "structures": [
+        {
+          "id": "u3_l2_str_001",
+          "sentence_en": "The bed is in the bedroom.",
+          "meaning_ar": "السرير في غرفة النوم.",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l2_str_002",
+          "sentence_en": "The sofa is in the living room.",
+          "meaning_ar": "الأريكة في غرفة الجلوس.",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        }
+      ],
+      "reading": {
+        "id": "u3_l2_reading_001",
+        "title_ar": "اقرأ النص",
+        "text_en": "The bed is in the bedroom. The sofa is in the living room. The fridge is in the kitchen. The bookcase is in the living room.",
+        "dir": "ltr"
+      },
+      "speaking": {
+        "id": "u3_l2_speaking_001",
+        "title_ar": "تدرب على الكلام",
+        "items": [
+          {
+            "id": "u3_l2_speak_001",
+            "instruction_ar": "قل أين يوجد السرير.",
+            "prompt_en": "The bed is in the bedroom.",
+            "dir_ar": "rtl",
+            "dir_en": "ltr"
+          },
+          {
+            "id": "u3_l2_speak_002",
+            "instruction_ar": "قل أين توجد الأريكة.",
+            "prompt_en": "The sofa is in the living room.",
+            "dir_ar": "rtl",
+            "dir_en": "ltr"
+          },
+          {
+            "id": "u3_l2_speak_003",
+            "instruction_ar": "قل أين توجد الثلاجة.",
+            "prompt_en": "The fridge is in the kitchen.",
+            "dir_ar": "rtl",
+            "dir_en": "ltr"
+          }
+        ]
+      },
+      "listening_prompts": [
+        {
+          "id": "u3_l2_listen_001",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "bed",
+          "dir": "ltr"
+        },
+        {
+          "id": "u3_l2_listen_002",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "sofa",
+          "dir": "ltr"
+        },
+        {
+          "id": "u3_l2_listen_003",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "fridge",
+          "dir": "ltr"
+        },
+        {
+          "id": "u3_l2_listen_004",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "bookcase",
+          "dir": "ltr"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "u3_l2_mcq_001",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى bed؟",
+            "question_dir": "rtl",
+            "options": [
+              "سرير",
+              "ثلاجة",
+              "أريكة"
+            ],
+            "answer": "سرير",
+            "points": 5
+          },
+          {
+            "id": "u3_l2_mcq_002",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أين يوجد sofa حسب الجملة؟",
+            "question_dir": "rtl",
+            "options": [
+              "in the living room",
+              "in the bathroom",
+              "in the garage"
+            ],
+            "answer": "in the living room",
+            "points": 5
+          }
+        ],
+        "matching": [
+          {
+            "id": "u3_l2_match_001",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "bed",
+            "right_ar": "سرير",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          },
+          {
+            "id": "u3_l2_match_002",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "sofa",
+            "right_ar": "أريكة",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          },
+          {
+            "id": "u3_l2_match_003",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "fridge",
+            "right_ar": "ثلاجة",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          },
+          {
+            "id": "u3_l2_match_004",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "chair",
+            "right_ar": "كرسي",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          }
+        ],
+        "true_false": [
+          {
+            "id": "u3_l2_tf_001",
+            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
+            "sentence_en": "The bed is in the bedroom.",
+            "dir": "ltr",
+            "answer": true,
+            "points": 5
+          },
+          {
+            "id": "u3_l2_tf_002",
+            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
+            "sentence_en": "The fridge is in the bathroom.",
+            "dir": "ltr",
+            "answer": false,
+            "points": 5
+          }
+        ],
+        "fill_blanks": [
+          {
+            "id": "u3_l2_fill_001",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "The bed is in the ____.",
+            "dir": "ltr",
+            "answer": "bedroom",
+            "points": 5
+          },
+          {
+            "id": "u3_l2_fill_002",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "The sofa is in the ____ room.",
+            "dir": "ltr",
+            "answer": "living",
+            "points": 5
+          }
+        ],
+        "writing": [
+          {
+            "id": "u3_l2_write_001",
+            "instruction_ar": "اكتب الجملة.",
+            "prompt_en": "The bed is in the bedroom.",
+            "dir_en": "ltr",
+            "points": 10
+          },
+          {
+            "id": "u3_l2_write_002",
+            "instruction_ar": "أكمل الجملة.",
+            "prompt_en": "The sofa is in the __________.",
+            "dir_en": "ltr",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u3_l2_quiz_001",
+        "title_ar": "اختبار قصير",
+        "total_points": 20,
+        "question_ids": [
+          "u3_l2_mcq_001",
+          "u3_l2_mcq_002",
+          "u3_l2_tf_001",
+          "u3_l2_fill_001"
+        ]
+      },
+      "answers": {
+        "auto_correct": true,
+        "notes_ar": "يمكن تصحيح الاختيار من متعدد، الصحيح والخطأ، المطابقة، وملء الفراغات آلياً. الكتابة والتحدث يحتاجان تصحيحاً مرناً."
+      },
+      "ai_support": {
+        "can_explain": true,
+        "can_generate_more_examples": true,
+        "can_correct_student_answer": true,
+        "can_simplify_in_arabic": true,
+        "allowed_languages": [
+          "ar",
+          "en"
+        ],
+        "teacher_prompt_ar": "اشرح للتلميذ بالعربية البسيطة، واستعمل الكلمات والجمل الإنجليزية كما هي."
+      },
+      "progress_tracking": {
+        "lesson_points": 100,
+        "passing_score": 60,
+        "skills": [
+          "vocabulary",
+          "speaking",
+          "reading",
+          "writing"
+        ],
+        "save_attempts": true,
+        "save_best_score": true
+      },
+      "achievements": [
+        {
+          "id": "u3_l2_badge_001",
+          "title_ar": "خبير الأثاث",
+          "condition": "score >= 80",
+          "reward_points": 10
+        }
+      ]
+    },
+    {
+      "lesson_id": "u3_l3",
+      "lesson_order": 3,
+      "lesson_title_en": "My House",
+      "lesson_title_ar": "بيتي",
+      "is_revision": false,
+      "language_directions": {
+        "title_ar": "rtl",
+        "title_en": "ltr",
+        "content_ar": "rtl",
+        "content_en": "ltr"
+      },
+      "objectives_ar": [
+        "يتعرف التلميذ على مفردات الدرس.",
+        "ينطق الكلمات والجمل الإنجليزية نطقاً صحيحاً.",
+        "يستعمل التراكيب البسيطة في وضعيات تواصلية قصيرة.",
+        "يجيب عن تمارين قصيرة باستعمال ما تعلمه."
+      ],
+      "vocabulary": [
+        {
+          "id": "u3_l3_vocab_001",
+          "word_en": "one",
+          "meaning_ar": "واحد",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l3_vocab_002",
+          "word_en": "two",
+          "meaning_ar": "اثنان",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l3_vocab_003",
+          "word_en": "kitchen",
+          "meaning_ar": "مطبخ",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l3_vocab_004",
+          "word_en": "bedroom",
+          "meaning_ar": "غرفة النوم",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l3_vocab_005",
+          "word_en": "bathroom",
+          "meaning_ar": "حمام",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l3_vocab_006",
+          "word_en": "living room",
+          "meaning_ar": "غرفة الجلوس",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        }
+      ],
+      "structures": [
+        {
+          "id": "u3_l3_str_001",
+          "sentence_en": "There is...",
+          "meaning_ar": "يوجد...",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l3_str_002",
+          "sentence_en": "There are...",
+          "meaning_ar": "توجد...",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l3_str_003",
+          "sentence_en": "There is one kitchen.",
+          "meaning_ar": "يوجد مطبخ واحد.",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l3_str_004",
+          "sentence_en": "There are two bedrooms.",
+          "meaning_ar": "توجد غرفتا نوم.",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l3_str_005",
+          "sentence_en": "There is one bathroom.",
+          "meaning_ar": "يوجد حمام واحد.",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        }
+      ],
+      "reading": {
+        "id": "u3_l3_reading_001",
+        "title_ar": "اقرأ النص",
+        "text_en": "This is my house. There is one kitchen. There is one bathroom. There are two bedrooms. There is one living room.",
+        "dir": "ltr"
+      },
+      "speaking": {
+        "id": "u3_l3_speaking_001",
+        "title_ar": "تدرب على الكلام",
+        "items": [
+          {
+            "id": "u3_l3_speak_001",
+            "instruction_ar": "قل: يوجد مطبخ واحد.",
+            "prompt_en": "There is one kitchen.",
+            "dir_ar": "rtl",
+            "dir_en": "ltr"
+          },
+          {
+            "id": "u3_l3_speak_002",
+            "instruction_ar": "قل: توجد غرفتا نوم.",
+            "prompt_en": "There are two bedrooms.",
+            "dir_ar": "rtl",
+            "dir_en": "ltr"
+          },
+          {
+            "id": "u3_l3_speak_003",
+            "instruction_ar": "صف بيتك بجملة قصيرة.",
+            "prompt_en": "There is one living room.",
+            "dir_ar": "rtl",
+            "dir_en": "ltr"
+          }
+        ]
+      },
+      "listening_prompts": [
+        {
+          "id": "u3_l3_listen_001",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "one",
+          "dir": "ltr"
+        },
+        {
+          "id": "u3_l3_listen_002",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "two",
+          "dir": "ltr"
+        },
+        {
+          "id": "u3_l3_listen_003",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "kitchen",
+          "dir": "ltr"
+        },
+        {
+          "id": "u3_l3_listen_004",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "bedroom",
+          "dir": "ltr"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "u3_l3_mcq_001",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "متى نستعمل There are؟",
+            "question_dir": "rtl",
+            "options": [
+              "مع الجمع",
+              "مع المفرد",
+              "للتحية"
+            ],
+            "answer": "مع الجمع",
+            "points": 5
+          },
+          {
+            "id": "u3_l3_mcq_002",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "كيف نقول: يوجد مطبخ واحد؟",
+            "question_dir": "rtl",
+            "options": [
+              "There is one kitchen.",
+              "There are two bedrooms.",
+              "This is my father."
+            ],
+            "answer": "There is one kitchen.",
+            "points": 5
+          }
+        ],
+        "matching": [
+          {
+            "id": "u3_l3_match_001",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "There is",
+            "right_ar": "يوجد",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          },
+          {
+            "id": "u3_l3_match_002",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "There are",
+            "right_ar": "توجد",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          },
+          {
+            "id": "u3_l3_match_003",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "one",
+            "right_ar": "واحد",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          },
+          {
+            "id": "u3_l3_match_004",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "two",
+            "right_ar": "اثنان",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          }
+        ],
+        "true_false": [
+          {
+            "id": "u3_l3_tf_001",
+            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
+            "sentence_en": "There is one kitchen.",
+            "dir": "ltr",
+            "answer": true,
+            "points": 5
+          },
+          {
+            "id": "u3_l3_tf_002",
+            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
+            "sentence_en": "There are two bathroom.",
+            "dir": "ltr",
+            "answer": false,
+            "points": 5
+          }
+        ],
+        "fill_blanks": [
+          {
+            "id": "u3_l3_fill_001",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "There is one ____.",
+            "dir": "ltr",
+            "answer": "kitchen",
+            "points": 5
+          },
+          {
+            "id": "u3_l3_fill_002",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "There are two ____.",
+            "dir": "ltr",
+            "answer": "bedrooms",
+            "points": 5
+          }
+        ],
+        "writing": [
+          {
+            "id": "u3_l3_write_001",
+            "instruction_ar": "اكتب الجملة.",
+            "prompt_en": "There is one kitchen.",
+            "dir_en": "ltr",
+            "points": 10
+          },
+          {
+            "id": "u3_l3_write_002",
+            "instruction_ar": "أكمل الجملة.",
+            "prompt_en": "There are two __________.",
+            "dir_en": "ltr",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u3_l3_quiz_001",
+        "title_ar": "اختبار قصير",
+        "total_points": 20,
+        "question_ids": [
+          "u3_l3_mcq_001",
+          "u3_l3_mcq_002",
+          "u3_l3_tf_001",
+          "u3_l3_fill_001"
+        ]
+      },
+      "answers": {
+        "auto_correct": true,
+        "notes_ar": "يمكن تصحيح الاختيار من متعدد، الصحيح والخطأ، المطابقة، وملء الفراغات آلياً. الكتابة والتحدث يحتاجان تصحيحاً مرناً."
+      },
+      "ai_support": {
+        "can_explain": true,
+        "can_generate_more_examples": true,
+        "can_correct_student_answer": true,
+        "can_simplify_in_arabic": true,
+        "allowed_languages": [
+          "ar",
+          "en"
+        ],
+        "teacher_prompt_ar": "اشرح للتلميذ بالعربية البسيطة، واستعمل الكلمات والجمل الإنجليزية كما هي."
+      },
+      "progress_tracking": {
+        "lesson_points": 100,
+        "passing_score": 60,
+        "skills": [
+          "vocabulary",
+          "speaking",
+          "reading",
+          "writing"
+        ],
+        "save_attempts": true,
+        "save_best_score": true
+      },
+      "achievements": [
+        {
+          "id": "u3_l3_badge_001",
+          "title_ar": "بطل الوصف",
+          "condition": "score >= 80",
+          "reward_points": 10
+        }
+      ]
+    },
+    {
+      "lesson_id": "u3_l4",
+      "lesson_order": 4,
+      "lesson_title_en": "Where Is It?",
+      "lesson_title_ar": "أين هو؟",
+      "is_revision": false,
+      "language_directions": {
+        "title_ar": "rtl",
+        "title_en": "ltr",
+        "content_ar": "rtl",
+        "content_en": "ltr"
+      },
+      "objectives_ar": [
+        "يتعرف التلميذ على مفردات الدرس.",
+        "ينطق الكلمات والجمل الإنجليزية نطقاً صحيحاً.",
+        "يستعمل التراكيب البسيطة في وضعيات تواصلية قصيرة.",
+        "يجيب عن تمارين قصيرة باستعمال ما تعلمه."
+      ],
+      "vocabulary": [
+        {
+          "id": "u3_l4_vocab_001",
+          "word_en": "next to",
+          "meaning_ar": "بجانب",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l4_vocab_002",
+          "word_en": "opposite",
+          "meaning_ar": "مقابل",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l4_vocab_003",
+          "word_en": "kitchen",
+          "meaning_ar": "مطبخ",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l4_vocab_004",
+          "word_en": "dining room",
+          "meaning_ar": "غرفة الطعام",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l4_vocab_005",
+          "word_en": "bedroom",
+          "meaning_ar": "غرفة النوم",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l4_vocab_006",
+          "word_en": "living room",
+          "meaning_ar": "غرفة الجلوس",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        }
+      ],
+      "structures": [
+        {
+          "id": "u3_l4_str_001",
+          "sentence_en": "The kitchen is next to the dining room.",
+          "meaning_ar": "المطبخ بجانب غرفة الطعام.",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        },
+        {
+          "id": "u3_l4_str_002",
+          "sentence_en": "The bedroom is opposite the living room.",
+          "meaning_ar": "غرفة النوم مقابل غرفة الجلوس.",
+          "dir_en": "ltr",
+          "dir_ar": "rtl"
+        }
+      ],
+      "reading": {
+        "id": "u3_l4_reading_001",
+        "title_ar": "اقرأ النص",
+        "text_en": "The kitchen is next to the dining room. The bedroom is opposite the living room. The bathroom is next to the bedroom.",
+        "dir": "ltr"
+      },
+      "speaking": {
+        "id": "u3_l4_speaking_001",
+        "title_ar": "تدرب على الكلام",
+        "items": [
+          {
+            "id": "u3_l4_speak_001",
+            "instruction_ar": "أين يوجد المطبخ؟",
+            "prompt_en": "The kitchen is next to the dining room.",
+            "dir_ar": "rtl",
+            "dir_en": "ltr"
+          },
+          {
+            "id": "u3_l4_speak_002",
+            "instruction_ar": "أين توجد غرفة النوم؟",
+            "prompt_en": "The bedroom is opposite the living room.",
+            "dir_ar": "rtl",
+            "dir_en": "ltr"
+          },
+          {
+            "id": "u3_l4_speak_003",
+            "instruction_ar": "استعمل next to في جملة.",
+            "prompt_en": "The bathroom is next to the bedroom.",
+            "dir_ar": "rtl",
+            "dir_en": "ltr"
+          }
+        ]
+      },
+      "listening_prompts": [
+        {
+          "id": "u3_l4_listen_001",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "next to",
+          "dir": "ltr"
+        },
+        {
+          "id": "u3_l4_listen_002",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "opposite",
+          "dir": "ltr"
+        },
+        {
+          "id": "u3_l4_listen_003",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "kitchen",
+          "dir": "ltr"
+        },
+        {
+          "id": "u3_l4_listen_004",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "dining room",
+          "dir": "ltr"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "u3_l4_mcq_001",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى next to؟",
+            "question_dir": "rtl",
+            "options": [
+              "بجانب",
+              "مقابل",
+              "داخل"
+            ],
+            "answer": "بجانب",
+            "points": 5
+          },
+          {
+            "id": "u3_l4_mcq_002",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى opposite؟",
+            "question_dir": "rtl",
+            "options": [
+              "مقابل",
+              "كرسي",
+              "بيت"
+            ],
+            "answer": "مقابل",
+            "points": 5
+          }
+        ],
+        "matching": [
+          {
+            "id": "u3_l4_match_001",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "next to",
+            "right_ar": "بجانب",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          },
+          {
+            "id": "u3_l4_match_002",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "opposite",
+            "right_ar": "مقابل",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          },
+          {
+            "id": "u3_l4_match_003",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "kitchen",
+            "right_ar": "مطبخ",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          },
+          {
+            "id": "u3_l4_match_004",
+            "instruction_ar": "صل الكلمة بمعناها.",
+            "left_en": "bedroom",
+            "right_ar": "غرفة النوم",
+            "dir_en": "ltr",
+            "dir_ar": "rtl",
+            "points": 5
+          }
+        ],
+        "true_false": [
+          {
+            "id": "u3_l4_tf_001",
+            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
+            "sentence_en": "The kitchen is next to the dining room.",
+            "dir": "ltr",
+            "answer": true,
+            "points": 5
+          },
+          {
+            "id": "u3_l4_tf_002",
+            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
+            "sentence_en": "Opposite means بجانب.",
+            "dir": "ltr",
+            "answer": false,
+            "points": 5
+          }
+        ],
+        "fill_blanks": [
+          {
+            "id": "u3_l4_fill_001",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "The kitchen is ____ the dining room.",
+            "dir": "ltr",
+            "answer": "next to",
+            "points": 5
+          },
+          {
+            "id": "u3_l4_fill_002",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "The bedroom is ____ the living room.",
+            "dir": "ltr",
+            "answer": "opposite",
+            "points": 5
+          }
+        ],
+        "writing": [
+          {
+            "id": "u3_l4_write_001",
+            "instruction_ar": "اكتب الجملة.",
+            "prompt_en": "The kitchen is next to the dining room.",
+            "dir_en": "ltr",
+            "points": 10
+          },
+          {
+            "id": "u3_l4_write_002",
+            "instruction_ar": "أكمل الجملة.",
+            "prompt_en": "The bedroom is __________ the living room.",
+            "dir_en": "ltr",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u3_l4_quiz_001",
+        "title_ar": "اختبار قصير",
+        "total_points": 20,
+        "question_ids": [
+          "u3_l4_mcq_001",
+          "u3_l4_mcq_002",
+          "u3_l4_tf_001",
+          "u3_l4_fill_001"
+        ]
+      },
+      "answers": {
+        "auto_correct": true,
+        "notes_ar": "يمكن تصحيح الاختيار من متعدد، الصحيح والخطأ، المطابقة، وملء الفراغات آلياً. الكتابة والتحدث يحتاجان تصحيحاً مرناً."
+      },
+      "ai_support": {
+        "can_explain": true,
+        "can_generate_more_examples": true,
+        "can_correct_student_answer": true,
+        "can_simplify_in_arabic": true,
+        "allowed_languages": [
+          "ar",
+          "en"
+        ],
+        "teacher_prompt_ar": "اشرح للتلميذ بالعربية البسيطة، واستعمل الكلمات والجمل الإنجليزية كما هي."
+      },
+      "progress_tracking": {
+        "lesson_points": 100,
+        "passing_score": 60,
+        "skills": [
+          "vocabulary",
+          "speaking",
+          "reading",
+          "writing"
+        ],
+        "save_attempts": true,
+        "save_best_score": true
+      },
+      "achievements": [
+        {
+          "id": "u3_l4_badge_001",
+          "title_ar": "خبير الأماكن",
+          "condition": "score >= 80",
+          "reward_points": 10
+        }
+      ]
+    }
+  ],
+  "unit_test": {
+    "id": "u3_test_001",
+    "title_ar": "اختبار الوحدة الثالثة",
+    "included_lessons": [
+      "u3_l1",
+      "u3_l2",
+      "u3_l3",
+      "u3_l4"
+    ],
+    "total_points": 100,
+    "passing_score": 60,
+    "sections": [
+      {
+        "type": "multiple_choice",
+        "count": 8,
+        "points": 40
+      },
+      {
+        "type": "matching",
+        "count": 5,
+        "points": 20
+      },
+      {
+        "type": "fill_blanks",
+        "count": 4,
+        "points": 20
+      },
+      {
+        "type": "writing",
+        "count": 2,
+        "points": 20
+      }
+    ]
+  },
+  "schema_version": "teacherat_unit_v2",
+  "unit_order": 3
+}

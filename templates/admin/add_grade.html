@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% set title = "إضافة سنة" %}
+
+{% block content %}
+
+<section class="page-hero">
+    <div>
+        <h1>إضافة سنة دراسية</h1>
+        <p>أضف سنة جديدة إلى المنصة.</p>
+    </div>
+</section>
+
+<section class="section">
+
+<div class="panel" style="max-width:800px;margin:auto;">
+
+<form method="POST">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+    <label>معرّف السنة</label>
+    <input type="text" name="grade_id" class="text-answer" placeholder="مثال: grade4" required>
+
+    <br><br>
+
+    <label>اسم السنة بالعربية</label>
+    <input type="text" name="name_ar" class="text-answer" placeholder="مثال: السنة الرابعة ابتدائي" required>
+
+    <br><br>
+
+    <label>اسم السنة بالإنجليزية</label>
+    <input type="text" name="name_en" class="text-answer" placeholder="مثال: Grade 4 Primary">
+
+    <br><br>
+
+    <button type="submit" class="btn primary">
+        حفظ السنة
+    </button>
+
+    <a class="btn ghost" href="{{ url_for('admin_grades') }}">
+        العودة إلى السنوات
+    </a>
+
+</form>
+
+</div>
+
+</section>
+
+{% endblock %}

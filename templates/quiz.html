@@ -1,0 +1,117 @@
+{% extends "base.html" %}
+{% set title = "التمارين" %}
+{% block content %}
+
+<section class="page-hero">
+  <div>
+    <h1>التمارين</h1>
+    <p dir="ltr">{{ lesson.lesson_title_en }}</p>
+  </div>
+
+  <div class="alpha-guide alpha-{{ alpha_state or 'welcome' }}">
+    <div class="alpha-bubble">
+      {{ alpha_states.get(alpha_state or 'welcome', alpha_states.welcome) }}
+    </div>
+    <img src="{{ url_for('static', filename=alpha_image_for_state(alpha_state or 'welcome')) }}" alt="Alpha AT">
+  </div>
+</section>
+
+<section class="section">
+
+  {% if lesson.listening_prompts %}
+  <div class="panel">
+    <h2>تدريب الاستماع</h2>
+    {% for item in lesson.listening_prompts %}
+    <div class="question-card">
+      <h3>{{ item.instruction_ar }}</h3>
+      <p class="foreign" dir="ltr">{{ item.text_en }}</p>
+      <button type="button" class="btn ghost" onclick="speakText('{{ item.text_en }}')">
+        استمع
+      </button>
+    </div>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  {% if questions %}
+  <form method="post" class="quiz-form">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <h2>تمارين التصحيح الآلي</h2>
+
+    {% for question in questions %}
+    <div class="question-card">
+      <h3>{{ question.instruction_ar }}</h3>
+
+      {% if question.question_ar %}
+      <p>{{ question.question_ar }}</p>
+      {% endif %}
+
+      {% if question.sentence_en %}
+      <p class="foreign" dir="ltr">{{ question.sentence_en }}</p>
+      {% endif %}
+
+      {% if question.type in ["multiple_choice", "true_false", "matching"] %}
+      <div class="options">
+        {% for option in question.options %}
+        <label>
+          <input type="radio" name="{{ question.id }}" value="{{ option }}" required>
+          <span dir="auto">{{ option }}</span>
+        </label>
+        {% endfor %}
+      </div>
+      {% elif question.type == "fill_blanks" %}
+      <input class="text-answer" name="{{ question.id }}" placeholder="اكتب الإجابة هنا" required>
+      {% endif %}
+    </div>
+    {% endfor %}
+
+    <button class="btn primary" type="submit">تصحيح الإجابات</button>
+  </form>
+  {% endif %}
+
+  {% if lesson.exercises and lesson.exercises.writing %}
+  <div class="panel">
+    <h2>تدريب الكتابة</h2>
+    {% for item in lesson.exercises.writing %}
+    <div class="question-card">
+      <h3>{{ item.instruction_ar }}</h3>
+      <p dir="ltr" class="foreign">{{ item.prompt_en }}</p>
+      <input class="text-answer" placeholder="اكتب هنا للتدريب فقط">
+    </div>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  {% if lesson.achievements %}
+  <div class="panel">
+    <h2>الإنجازات</h2>
+    {% for item in lesson.achievements %}
+    <div class="question-card">
+      <h3>{{ item.title_ar }}</h3>
+      <p>الشرط: {{ item.condition }}</p>
+      <p>النقاط الإضافية: {{ item.reward_points }}</p>
+    </div>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+</section>
+
+<script>
+function speakText(text) {
+  if (!("speechSynthesis" in window)) {
+    alert("المتصفح لا يدعم النطق الصوتي.");
+    return;
+  }
+
+  const utterance = new SpeechSynthesisUtterance(text);
+  utterance.lang = "en-US";
+  utterance.rate = 0.8;
+  utterance.pitch = 1;
+
+  window.speechSynthesis.cancel();
+  window.speechSynthesis.speak(utterance);
+}
+</script>
+
+{% endblock %}

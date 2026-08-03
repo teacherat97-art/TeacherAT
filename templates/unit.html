@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% set title = unit.unit_title_ar %}
+{% block content %}
+<section class="page-hero">
+  <div>
+    <h1>{{ unit.unit_title_ar }}</h1>
+    <p dir="ltr">{{ unit.unit_title_en }}</p>
+  </div>
+  
+<div class="alpha-guide alpha-{{ alpha_state or 'welcome' }}">
+  <div class="alpha-bubble">
+    {{ alpha_states.get(alpha_state or 'welcome', alpha_states.welcome) }}
+  </div>
+  <img src="{{ url_for('static', filename=alpha_image_for_state(alpha_state or 'welcome')) }}" alt="Alpha AT">
+</div>
+
+</section>
+
+<section class="section">
+  <h2>الدروس</h2>
+  <div class="cards">
+   <div class="cards">
+
+  {% for lesson in unit.lessons %}
+
+    {% set is_free = lesson.access == "free" or lesson.is_free == true %}
+
+    <a class="card magnetic"
+       href="{{ url_for('lesson_page',
+       grade_id=grade.grade_id,
+       subject_id=subject.subject_id,
+       term_id=term.term_id,
+       unit_id=unit.unit_id,
+       lesson_id=lesson.lesson_id) }}">
+
+      {% if is_free %}
+        <span class="lesson-label">
+          📖 Lesson {{ lesson.lesson_order }}
+        </span>
+      {% else %}
+        <span class="lesson-label">
+          🔒 Lesson {{ lesson.lesson_order }}
+        </span>
+      {% endif %}
+
+      <h3>{{ lesson.lesson_title_ar }}</h3>
+
+      <p dir="ltr">
+        {{ lesson.lesson_title_en }}
+      </p>
+
+      {% if not is_free %}
+      <small>
+        محتوى خاص بالمشتركين
+      </small>
+      {% endif %}
+
+    </a>
+
+  {% endfor %}
+
+</div>
+  </div>
+</section>
+{% endblock %}

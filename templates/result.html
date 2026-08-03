@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% set title = "النتيجة" %}
+{% block content %}
+<section class="page-hero result-hero">
+  <div>
+    <h1>نتيجتك</h1>
+    <p class="score">{{ percentage }}%</p>
+    <p>{{ score }} / {{ total }}</p>
+  </div>
+  
+<div class="alpha-guide alpha-{{ alpha_state or 'welcome' }}">
+  <div class="alpha-bubble">
+    {{ alpha_states.get(alpha_state or 'welcome', alpha_states.welcome) }}
+  </div>
+  <img src="{{ url_for('static', filename=alpha_image_for_state(alpha_state or 'welcome')) }}" alt="Alpha AT">
+</div>
+
+</section>
+
+<section class="section">
+  {% for item in results %}
+  <div class="result-card {{ 'correct' if item.is_correct else 'wrong' }}">
+    <strong>{{ 'إجابة صحيحة' if item.is_correct else 'إجابة تحتاج مراجعة' }}</strong>
+    {% if item.question.question_ar %}<p>{{ item.question.question_ar }}</p>{% endif %}
+    {% if item.question.sentence_en %}<p dir="ltr">{{ item.question.sentence_en }}</p>{% endif %}
+    <p>إجابتك: <span dir="auto">{{ item.user_answer }}</span></p>
+    <p>الإجابة الصحيحة: <span dir="auto">{{ item.correct_answer }}</span></p>
+  </div>
+  {% endfor %}
+</section>
+{% endblock %}

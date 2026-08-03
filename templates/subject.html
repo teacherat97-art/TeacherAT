@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% set title = subject.name_ar %}
+{% block content %}
+<section class="page-hero">
+  <div>
+    <h1>{{ subject.name_ar }}</h1>
+    <p>{{ grade.name_ar }} — اختر الفصل الدراسي.</p>
+  </div>
+  
+<div class="alpha-guide alpha-{{ alpha_state or 'welcome' }}">
+  <div class="alpha-bubble">
+    {{ alpha_states.get(alpha_state or 'welcome', alpha_states.welcome) }}
+  </div>
+  <img src="{{ url_for('static', filename=alpha_image_for_state(alpha_state or 'welcome')) }}" alt="Alpha AT">
+</div>
+
+</section>
+
+<section class="section">
+  <div class="cards">
+    {% for term in terms %}
+    <a class="card magnetic" href="{{ url_for('term_page', grade_id=grade.grade_id, subject_id=subject.subject_id, term_id=term.term_id) }}">
+      <span class="card-number">{{ term.term_number }}</span>
+      <h3>{{ term.name_ar }}</h3>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

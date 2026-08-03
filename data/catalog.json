@@ -1,0 +1,390 @@
+{
+  "schema_version": "teacherat_catalog_v2",
+  "architecture": "subject_term_unit_lesson",
+  "grades": [
+    {
+      "grade_id": "grade3",
+      "grade_number": 3,
+      "name_ar": "السنة الثالثة ابتدائي",
+      "name_en": "3rd Primary",
+      "aliases": [
+        "السنة الثالثة ابتدائي",
+        "سنة 3",
+        "السنة 3",
+        "3",
+        "3AP",
+        "3ap"
+      ],
+      "subjects": [
+        {
+          "subject_id": "arabic",
+          "name_ar": "اللغة العربية",
+          "name_en": "Arabic",
+          "aliases": [
+            "اللغة العربية",
+            "العربية",
+            "عربي",
+            "arabic",
+            "arabe"
+          ],
+          "path": "data/grade3/arabic/subject.json"
+        },
+        {
+          "subject_id": "math",
+          "name_ar": "الرياضيات",
+          "name_en": "Mathematics",
+          "aliases": [
+            "الرياضيات",
+            "رياضيات",
+            "الرياضات",
+            "رياضات",
+            "math",
+            "maths",
+            "mathematics"
+          ],
+          "path": "data/grade3/math/subject.json"
+        },
+        {
+          "subject_id": "french",
+          "name_ar": "اللغة الفرنسية",
+          "name_en": "French",
+          "aliases": [
+            "اللغة الفرنسية",
+            "الفرنسية",
+            "فرنسية",
+            "فرنسي",
+            "french",
+            "français",
+            "francais"
+          ],
+          "path": "data/grade3/french/subject.json"
+        },
+        {
+          "subject_id": "english",
+          "name_ar": "اللغة الإنجليزية",
+          "name_en": "English",
+          "aliases": [
+            "اللغة الإنجليزية",
+            "الانجليزية",
+            "الإنجليزية",
+            "انجليزي",
+            "english",
+            "anglais"
+          ],
+          "path": "data/grade3/english/subject.json"
+        },
+        {
+          "subject_id": "islamic",
+          "name_ar": "التربية الإسلامية",
+          "name_en": "Islamic Education",
+          "aliases": [
+            "التربية الإسلامية",
+            "تربية إسلامية",
+            "اسلامية",
+            "إسلامية",
+            "islamic"
+          ],
+          "path": "data/grade3/islamic/subject.json"
+        },
+        {
+          "subject_id": "science_technology",
+          "name_ar": "التربية العلمية والتكنولوجية",
+          "name_en": "Science and Technology",
+          "aliases": [
+            "التربية العلمية والتكنولوجية",
+            "التربية العلمية",
+            "علوم",
+            "science",
+            "technology"
+          ],
+          "path": "data/grade3/science_technology/subject.json"
+        },
+        {
+          "subject_id": "history_geography",
+          "name_ar": "التاريخ والجغرافيا",
+          "name_en": "History and Geography",
+          "aliases": [
+            "التاريخ والجغرافيا",
+            "تاريخ وجغرافيا",
+            "التاريخ",
+            "الجغرافيا",
+            "تاريخ",
+            "جغرافيا",
+            "history",
+            "geography"
+          ],
+          "path": "data/grade3/history_geography/subject.json"
+        },
+        {
+          "subject_id": "civics",
+          "name_ar": "التربية المدنية",
+          "name_en": "Civics",
+          "aliases": [
+            "التربية المدنية",
+            "مدنية",
+            "تربية مدنية",
+            "civics",
+            "civil education"
+          ],
+          "path": "data/grade3/civics/subject.json"
+        }
+      ]
+    },
+    {
+      "grade_id": "grade4",
+      "grade_number": 4,
+      "name_ar": "السنة الرابعة ابتدائي",
+      "name_en": "4th Primary",
+      "aliases": [
+        "السنة الرابعة ابتدائي",
+        "سنة 4",
+        "السنة 4",
+        "4",
+        "4AP",
+        "4ap"
+      ],
+      "subjects": [
+        {
+          "subject_id": "arabic",
+          "name_ar": "اللغة العربية",
+          "name_en": "Arabic",
+          "aliases": [
+            "اللغة العربية",
+            "العربية",
+            "عربي",
+            "arabic",
+            "arabe"
+          ],
+          "path": "data/grade4/arabic/subject.json"
+        },
+        {
+          "subject_id": "math",
+          "name_ar": "الرياضيات",
+          "name_en": "Mathematics",
+          "aliases": [
+            "الرياضيات",
+            "رياضيات",
+            "الرياضات",
+            "رياضات",
+            "math",
+            "maths",
+            "mathematics"
+          ],
+          "path": "data/grade4/math/subject.json"
+        },
+        {
+          "subject_id": "french",
+          "name_ar": "اللغة الفرنسية",
+          "name_en": "French",
+          "aliases": [
+            "اللغة الفرنسية",
+            "الفرنسية",
+            "فرنسية",
+            "فرنسي",
+            "french",
+            "français",
+            "francais"
+          ],
+          "path": "data/grade4/french/subject.json"
+        },
+        {
+          "subject_id": "english",
+          "name_ar": "اللغة الإنجليزية",
+          "name_en": "English",
+          "aliases": [
+            "اللغة الإنجليزية",
+            "الانجليزية",
+            "الإنجليزية",
+            "انجليزي",
+            "english",
+            "anglais"
+          ],
+          "path": "data/grade4/english/subject.json"
+        },
+        {
+          "subject_id": "islamic",
+          "name_ar": "التربية الإسلامية",
+          "name_en": "Islamic Education",
+          "aliases": [
+            "التربية الإسلامية",
+            "تربية إسلامية",
+            "اسلامية",
+            "إسلامية",
+            "islamic"
+          ],
+          "path": "data/grade4/islamic/subject.json"
+        },
+        {
+          "subject_id": "science_technology",
+          "name_ar": "التربية العلمية والتكنولوجية",
+          "name_en": "Science and Technology",
+          "aliases": [
+            "التربية العلمية والتكنولوجية",
+            "التربية العلمية",
+            "علوم",
+            "science",
+            "technology"
+          ],
+          "path": "data/grade4/science_technology/subject.json"
+        },
+        {
+          "subject_id": "history_geography",
+          "name_ar": "التاريخ والجغرافيا",
+          "name_en": "History and Geography",
+          "aliases": [
+            "التاريخ والجغرافيا",
+            "تاريخ وجغرافيا",
+            "التاريخ",
+            "الجغرافيا",
+            "تاريخ",
+            "جغرافيا",
+            "history",
+            "geography"
+          ],
+          "path": "data/grade4/history_geography/subject.json"
+        },
+        {
+          "subject_id": "civics",
+          "name_ar": "التربية المدنية",
+          "name_en": "Civics",
+          "aliases": [
+            "التربية المدنية",
+            "مدنية",
+            "تربية مدنية",
+            "civics",
+            "civil education"
+          ],
+          "path": "data/grade4/civics/subject.json"
+        }
+      ]
+    },
+    {
+      "grade_id": "grade5",
+      "grade_number": 5,
+      "name_ar": "السنة الخامسة ابتدائي",
+      "name_en": "5th Primary",
+      "aliases": [
+        "السنة الخامسة ابتدائي",
+        "سنة 5",
+        "السنة 5",
+        "5",
+        "5AP",
+        "5ap"
+      ],
+      "subjects": [
+        {
+          "subject_id": "arabic",
+          "name_ar": "اللغة العربية",
+          "name_en": "Arabic",
+          "aliases": [
+            "اللغة العربية",
+            "العربية",
+            "عربي",
+            "arabic",
+            "arabe"
+          ],
+          "path": "data/grade5/arabic/subject.json"
+        },
+        {
+          "subject_id": "math",
+          "name_ar": "الرياضيات",
+          "name_en": "Mathematics",
+          "aliases": [
+            "الرياضيات",
+            "رياضيات",
+            "الرياضات",
+            "رياضات",
+            "math",
+            "maths",
+            "mathematics"
+          ],
+          "path": "data/grade5/math/subject.json"
+        },
+        {
+          "subject_id": "french",
+          "name_ar": "اللغة الفرنسية",
+          "name_en": "French",
+          "aliases": [
+            "اللغة الفرنسية",
+            "الفرنسية",
+            "فرنسية",
+            "فرنسي",
+            "french",
+            "français",
+            "francais"
+          ],
+          "path": "data/grade5/french/subject.json"
+        },
+        {
+          "subject_id": "english",
+          "name_ar": "اللغة الإنجليزية",
+          "name_en": "English",
+          "aliases": [
+            "اللغة الإنجليزية",
+            "الانجليزية",
+            "الإنجليزية",
+            "انجليزي",
+            "english",
+            "anglais"
+          ],
+          "path": "data/grade5/english/subject.json"
+        },
+        {
+          "subject_id": "islamic",
+          "name_ar": "التربية الإسلامية",
+          "name_en": "Islamic Education",
+          "aliases": [
+            "التربية الإسلامية",
+            "تربية إسلامية",
+            "اسلامية",
+            "إسلامية",
+            "islamic"
+          ],
+          "path": "data/grade5/islamic/subject.json"
+        },
+        {
+          "subject_id": "science_technology",
+          "name_ar": "التربية العلمية والتكنولوجية",
+          "name_en": "Science and Technology",
+          "aliases": [
+            "التربية العلمية والتكنولوجية",
+            "التربية العلمية",
+            "علوم",
+            "science",
+            "technology"
+          ],
+          "path": "data/grade5/science_technology/subject.json"
+        },
+        {
+          "subject_id": "history_geography",
+          "name_ar": "التاريخ والجغرافيا",
+          "name_en": "History and Geography",
+          "aliases": [
+            "التاريخ والجغرافيا",
+            "تاريخ وجغرافيا",
+            "التاريخ",
+            "الجغرافيا",
+            "تاريخ",
+            "جغرافيا",
+            "history",
+            "geography"
+          ],
+          "path": "data/grade5/history_geography/subject.json"
+        },
+        {
+          "subject_id": "civics",
+          "name_ar": "التربية المدنية",
+          "name_en": "Civics",
+          "aliases": [
+            "التربية المدنية",
+            "مدنية",
+            "تربية مدنية",
+            "civics",
+            "civil education"
+          ],
+          "path": "data/grade5/civics/subject.json"
+        }
+      ]
+    }
+  ]
+}
