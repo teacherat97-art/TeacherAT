@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% set title = grade.name_ar %}
+{% block content %}
+<section class="page-hero"><div><h1>{{ grade.name_ar }}</h1><p>اختر الشعبة أو الجذع المشترك.</p></div></section>
+<section class="section">
+{% if is_admin %}<div class="hero-actions"><a class="btn primary" href="{{ url_for('admin_add_stream', grade_id=grade.id) }}">+ إضافة شعبة</a></div>{% endif %}
+{% if streams %}<div class="cards">
+{% for stream in streams %}<a class="card magnetic" href="{{ url_for('content_stream_terms', stream_id=stream.id) }}"><span class="lesson-label">🎓 شعبة / جذع</span><h3>{{ stream.name_ar }}</h3>{% if stream.name_en %}<p dir="ltr">{{ stream.name_en }}</p>{% endif %}</a>{% endfor %}
+</div>{% else %}<div class="empty-state"><h3>لا توجد شعب مضافة لهذه السنة.</h3></div>{% endif %}
+</section>{% endblock %}

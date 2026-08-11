@@ -1,44 +1,5 @@
-{% extends "base.html" %}
-{% set title = "إدارة الفصول" %}
-
-{% block content %}
-
-<section class="page-hero">
-    <div>
-        <h1>إدارة الفصول الدراسية</h1>
-        <p>عرض الفصول وربطها بالمواد الدراسية.</p>
-    </div>
-</section>
-
-<section class="section">
-
-    <div class="hero-actions">
-        <a class="btn primary" href="{{ url_for('admin_add_term') }}">
-            إضافة فصل جديد
-        </a>
-    </div>
-
-    {% if terms %}
-
-        {% for term in terms %}
-        <div class="panel">
-            <h2>{{ term.name_ar }}</h2>
-            <p dir="ltr">{{ term.name_en }}</p>
-            <p><strong>المعرّف:</strong> {{ term.term_id }}</p>
-            <p><strong>المادة:</strong> {{ term.subject.name_ar }}</p>
-            <p><strong>السنة:</strong> {{ term.subject.grade.name_ar }}</p>
-            <p><strong>عدد الوحدات:</strong> {{ term.units|length }}</p>
-        </div>
-        {% endfor %}
-
-    {% else %}
-
-        <div class="empty-state">
-            <h3>لا توجد فصول مضافة حالياً.</h3>
-        </div>
-
-    {% endif %}
-
-</section>
-
-{% endblock %}
+{% extends "base.html" %}{% set title = "إدارة الفصول" %}{% block content %}
+<section class="page-hero"><div><h1>إدارة الفصول الدراسية</h1><p>الفصل يأتي قبل المادة في البنية الجديدة.</p></div></section>
+<section class="section"><div class="hero-actions"><a class="btn primary" href="{{ url_for('admin_add_term') }}">إضافة فصل جديد</a></div>
+{% for term in terms %}<div class="panel"><h2>{{ term.name_ar }}</h2><p><strong>السنة:</strong> {{ term.grade_obj.name_ar if term.grade_obj else '-' }}</p>{% if term.stream %}<p><strong>الشعبة:</strong> {{ term.stream.name_ar }}</p>{% endif %}<p><strong>عدد المواد:</strong> {{ term.subjects|length }}</p></div>{% else %}<div class="empty-state"><h3>لا توجد فصول.</h3></div>{% endfor %}
+</section>{% endblock %}

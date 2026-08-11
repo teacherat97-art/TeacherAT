@@ -1,33 +1,8 @@
 {% extends "base.html" %}
 {% set title = subject.name_ar %}
 {% block content %}
-<section class="page-hero">
-  <div>
-    <h1>{{ subject.name_ar }}</h1>
-    <p>{{ grade.name_ar }} — {{ term.name_ar }} — اختر الوحدة.</p>
-  </div>
-</section>
-
+<section class="page-hero"><div><h1>{{ subject.name_ar }}</h1><p>{{ grade.name_ar }}{% if stream %} — {{ stream.name_ar }}{% endif %} — {{ term.name_ar }} — اختر الوحدة.</p></div></section>
 <section class="section">
-  {% if can_add_unit_or_lesson %}
-  <div class="hero-actions">
-    <a class="btn primary" href="{{ url_for('admin_add_unit', term_id=term.id) }}">+ إضافة وحدة داخل هذا الفصل</a>
-  </div>
-  {% endif %}
-
-  {% if units %}
-  <div class="cards">
-    {% for unit in units %}
-    <a class="card magnetic" href="{{ url_for('content_unit_lessons', unit_id=unit.id) }}">
-      <span class="lesson-label">📘 Unit {{ unit.unit_order }}</span>
-      <h3>{{ unit.title_ar }}</h3>
-      {% if unit.title_en %}<p dir="ltr">{{ unit.title_en }}</p>{% endif %}
-      {% if unit.description_ar %}<small>{{ unit.description_ar }}</small>{% endif %}
-    </a>
-    {% endfor %}
-  </div>
-  {% else %}
-  <div class="empty-state"><h3>لم تتم إضافة وحدات لهذه المادة بعد.</h3></div>
-  {% endif %}
-</section>
-{% endblock %}
+{% if can_add_unit_or_lesson %}<div class="hero-actions"><a class="btn primary" href="{{ url_for('admin_add_unit', subject_id=subject.id) }}">+ إضافة وحدة داخل هذه المادة</a></div>{% endif %}
+{% if units %}<div class="cards">{% for unit in units %}<div class="card magnetic"><span class="lesson-label">📘 Unit {{ unit.unit_order }}</span><h3>{{ unit.title_ar }}</h3>{% if unit.title_en %}<p dir="ltr">{{ unit.title_en }}</p>{% endif %}{% if unit.description_ar %}<small>{{ unit.description_ar }}</small>{% endif %}<div class="hero-actions"><a class="btn ghost" href="{{ url_for('content_unit_lessons', unit_id=unit.id) }}">فتح الوحدة</a>{% if is_admin %}<form method="POST" action="{{ url_for('delete_unit', unit_id=unit.id) }}" style="display:inline" onsubmit="return confirm('هل أنت متأكد من حذف الوحدة وكل دروسها؟')"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn danger" type="submit">حذف الوحدة</button></form>{% endif %}</div></div>{% endfor %}</div>{% else %}<div class="empty-state"><h3>لم تتم إضافة وحدات لهذه المادة بعد.</h3></div>{% endif %}
+</section>{% endblock %}

@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% set title = "إضافة شعبة" %}{% block content %}
+<section class="page-hero"><div><h1>إضافة شعبة / جذع مشترك</h1><p>يستخدم للمرحلة الثانوية.</p></div></section>
+<section class="section"><div class="panel" style="max-width:800px;margin:auto"><form method="POST"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+<label>السنة</label><select name="grade_id" class="text-answer" required>{% for grade in grades %}<option value="{{ grade.id }}" {% if selected_grade_id == grade.id %}selected{% endif %}>{{ grade.name_ar }}</option>{% endfor %}</select><br><br>
+<label>معرّف الشعبة</label><input name="stream_id" class="text-answer" required><br><br><label>الاسم بالعربية</label><input name="name_ar" class="text-answer" required><br><br><label>الاسم بالإنجليزية</label><input name="name_en" class="text-answer"><br><br><label>الترتيب</label><input type="number" name="stream_order" value="1" class="text-answer"><br><br><button class="btn primary">حفظ</button></form></div></section>{% endblock %}

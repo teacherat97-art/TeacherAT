@@ -1,32 +1,8 @@
 {% extends "base.html" %}
 {% set title = term.name_ar %}
 {% block content %}
-<section class="page-hero">
-  <div>
-    <h1>{{ grade.name_ar }} — {{ term.name_ar }}</h1>
-    <p>اختر المادة.</p>
-  </div>
-</section>
-
+<section class="page-hero"><div><h1>{{ grade.name_ar }}{% if stream %} — {{ stream.name_ar }}{% endif %} — {{ term.name_ar }}</h1><p>اختر المادة.</p></div></section>
 <section class="section">
-  {% if is_admin %}
-  <div class="hero-actions">
-    <a class="btn primary" href="{{ url_for('admin_add_subject', grade_id=grade.id) }}">+ إضافة مادة</a>
-  </div>
-  {% endif %}
-
-  {% if subjects %}
-  <div class="cards">
-    {% for subject in subjects %}
-    <a class="card magnetic" href="{{ url_for('content_subject_units', subject_id=subject.id, term_id=term.term_id) }}">
-      <span class="lesson-label">📖 مادة دراسية</span>
-      <h3>{{ subject.name_ar }}</h3>
-      {% if subject.name_en %}<p dir="ltr">{{ subject.name_en }}</p>{% endif %}
-    </a>
-    {% endfor %}
-  </div>
-  {% else %}
-  <div class="empty-state"><h3>لا توجد مواد مضافة في هذا الفصل حالياً.</h3></div>
-  {% endif %}
-</section>
-{% endblock %}
+{% if is_admin %}<div class="hero-actions"><a class="btn primary" href="{{ url_for('admin_add_subject', term_id=term.id) }}">+ إضافة مادة داخل هذا الفصل</a></div>{% endif %}
+{% if subjects %}<div class="cards">{% for subject in subjects %}<a class="card magnetic" href="{{ url_for('content_subject_units', subject_id=subject.id) }}"><span class="lesson-label">📖 مادة دراسية</span><h3>{{ subject.name_ar }}</h3>{% if subject.name_en %}<p dir="ltr">{{ subject.name_en }}</p>{% endif %}</a>{% endfor %}</div>{% else %}<div class="empty-state"><h3>لا توجد مواد في هذا الفصل.</h3></div>{% endif %}
+</section>{% endblock %}

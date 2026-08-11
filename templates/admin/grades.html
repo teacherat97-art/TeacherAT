@@ -1,42 +1,5 @@
-{% extends "base.html" %}
-{% set title = "إدارة السنوات" %}
-
-{% block content %}
-
-<section class="page-hero">
-    <div>
-        <h1>إدارة السنوات الدراسية</h1>
-        <p>إضافة وتنظيم السنوات داخل منصة TeacherAT.</p>
-    </div>
-</section>
-
-<section class="section">
-
-    <div class="hero-actions">
-        <a class="btn primary" href="{{ url_for('admin_add_grade') }}">
-            إضافة سنة جديدة
-        </a>
-    </div>
-
-    {% if grades %}
-
-        {% for grade in grades %}
-        <div class="panel">
-            <h2>{{ grade.name_ar }}</h2>
-            <p dir="ltr">{{ grade.name_en }}</p>
-            <p><strong>المعرّف:</strong> {{ grade.grade_id }}</p>
-            <p><strong>عدد المواد:</strong> {{ grade.subjects|length }}</p>
-        </div>
-        {% endfor %}
-
-    {% else %}
-
-        <div class="empty-state">
-            <h3>لا توجد سنوات مضافة حالياً.</h3>
-        </div>
-
-    {% endif %}
-
-</section>
-
-{% endblock %}
+{% extends "base.html" %}{% set title = "إدارة السنوات" %}{% block content %}
+<section class="page-hero"><div><h1>إدارة السنوات الدراسية</h1><p>تنظيم سنوات TeacherAT حسب المرحلة.</p></div></section>
+<section class="section"><div class="hero-actions"><a class="btn primary" href="{{ url_for('admin_add_grade') }}">إضافة سنة جديدة</a></div>
+{% for grade in grades %}<div class="panel"><h2>{{ grade.name_ar }}</h2><p dir="ltr">{{ grade.name_en }}</p><p><strong>المعرّف:</strong> {{ grade.grade_id }}</p><p><strong>المرحلة:</strong> {{ grade.stage_key or '-' }}</p><p><strong>عدد الشعب:</strong> {{ grade.streams|length }}</p><p><strong>عدد الفصول المباشرة:</strong> {{ grade.terms|length }}</p></div>{% else %}<div class="empty-state"><h3>لا توجد سنوات.</h3></div>{% endfor %}
+</section>{% endblock %}

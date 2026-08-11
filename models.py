@@ -78,6 +78,8 @@ class StudentProfile(db.Model):
 
     # Example: primary_1 / primary_2 / middle_1 / secondary_3 / bem / bac
     grade = db.Column(db.String(50), nullable=False)
+    # Secondary stream id (nullable for primary/middle).
+    stream_id = db.Column(db.String(100), nullable=True)
 
     parent_name = db.Column(db.String(120), nullable=False)
     parent_phone = db.Column(db.String(30), nullable=False)
@@ -370,190 +372,130 @@ class SubscriptionRequest(db.Model):
 
 
 # ============================================================
-# Educational content tree
-#
-# Important:
-# To keep your existing SQLite database safe before launch,
-# we do NOT add a new required column to ContentGrade.
-# The educational stage is represented safely by grade_id prefixes:
-#
-# primary_1 ... primary_5
-# middle_1 ... middle_4
-# bem
-# secondary_1 ... secondary_3
-# bac
-#
-# This allows:
-# الابتدائي، المتوسط، شهادة التعليم المتوسط، الثانوي، شهادة البكالوريا
-# without breaking your existing database.
+# Educational content tree (TeacherAT v2)
+# المرحلة -> السنة -> الشعبة (اختيارية) -> الفصل -> المادة -> الوحدة -> الدرس
 # ============================================================
 
 class ContentGrade(db.Model):
     __tablename__ = "content_grade"
 
     id = db.Column(db.Integer, primary_key=True)
-
-    # Examples:
-    # primary_1, primary_2, primary_3, primary_4, primary_5
-    # middle_1, middle_2, middle_3, middle_4
-    # bem
-    # secondary_1, secondary_2, secondary_3
-    # bac
     grade_id = db.Column(db.String(50), unique=True, nullable=False)
-
     name_ar = db.Column(db.String(120), nullable=False)
     name_en = db.Column(db.String(120), nullable=True)
-
+    stage_key = db.Column(db.String(30), nullable=True, index=True)  # primary / middle / secondary / foundation
+    grade_order = db.Column(db.Integer, default=1, nullable=False)
+    bem_preparation = db.Column(db.Boolean, default=False, nullable=False)
+    bac_preparation = db.Column(db.Boolean, default=False, nullable=False)
     created_at = db.Column(db.DateTime, default=datetime.utcnow)
 
-    subjects = db.relationship(
-        "ContentSubject",
-        back_populates="grade",
-        cascade="all, delete-orphan"
-    )
+    streams = db.relationship("ContentStream", back_populates="grade", cascade="all, delete-orphan", order_by="ContentStream.stream_order")
+    terms = db.relationship("ContentTerm", back_populates="grade", cascade="all, delete-orphan", foreign_keys="ContentTerm.grade_id", order_by="ContentTerm.term_order")
 
 
-class ContentSubject(db.Model):
-    __tablename__ = "content_subject"
+class ContentStream(db.Model):
+    __tablename__ = "content_stream"
+    __table_args__ = (db.UniqueConstraint("grade_id", "stream_id", name="uq_content_stream_grade_stream"),)
 
     id = db.Column(db.Integer, primary_key=True)
-
-    grade_id = db.Column(
-        db.Integer,
-        db.ForeignKey("content_grade.id"),
-        nullable=False
-    )
-
-    # Examples: arabic / math / english / french / physics / history_geography
-    subject_id = db.Column(db.String(80), nullable=False)
-
-    name_ar = db.Column(db.String(120), nullable=False)
-    name_en = db.Column(db.String(120), nullable=True)
-
+    grade_id = db.Column(db.Integer, db.ForeignKey("content_grade.id"), nullable=False, index=True)
+    stream_id = db.Column(db.String(100), nullable=False)
+    name_ar = db.Column(db.String(180), nullable=False)
+    name_en = db.Column(db.String(180), nullable=True)
+    stream_order = db.Column(db.Integer, default=1, nullable=False)
     created_at = db.Column(db.DateTime, default=datetime.utcnow)
 
-    grade = db.relationship(
-        "ContentGrade",
-        back_populates="subjects"
-    )
-
-    terms = db.relationship(
-        "ContentTerm",
-        back_populates="subject",
-        cascade="all, delete-orphan"
-    )
+    grade = db.relationship("ContentGrade", back_populates="streams")
+    terms = db.relationship("ContentTerm", back_populates="stream", cascade="all, delete-orphan", foreign_keys="ContentTerm.stream_id", order_by="ContentTerm.term_order")
 
 
 class ContentTerm(db.Model):
     __tablename__ = "content_term"
+    __table_args__ = (
+        db.CheckConstraint("(grade_id IS NOT NULL) <> (stream_id IS NOT NULL)", name="ck_content_term_one_parent"),
+        db.UniqueConstraint("grade_id", "term_id", name="uq_content_term_grade_term"),
+        db.UniqueConstraint("stream_id", "term_id", name="uq_content_term_stream_term"),
+    )
 
     id = db.Column(db.Integer, primary_key=True)
-
-    subject_id = db.Column(
-        db.Integer,
-        db.ForeignKey("content_subject.id"),
-        nullable=False
-    )
-
-    # term1 / term2 / term3
+    grade_id = db.Column(db.Integer, db.ForeignKey("content_grade.id"), nullable=True, index=True)
+    stream_id = db.Column(db.Integer, db.ForeignKey("content_stream.id"), nullable=True, index=True)
     term_id = db.Column(db.String(50), nullable=False)
-
     name_ar = db.Column(db.String(120), nullable=False)
     name_en = db.Column(db.String(120), nullable=True)
-
+    term_order = db.Column(db.Integer, default=1, nullable=False)
     created_at = db.Column(db.DateTime, default=datetime.utcnow)
 
-    subject = db.relationship(
-        "ContentSubject",
-        back_populates="terms"
-    )
+    grade = db.relationship("ContentGrade", back_populates="terms", foreign_keys=[grade_id])
+    stream = db.relationship("ContentStream", back_populates="terms", foreign_keys=[stream_id])
+    subjects = db.relationship("ContentSubject", back_populates="term", cascade="all, delete-orphan", order_by="ContentSubject.subject_order")
 
-    units = db.relationship(
-        "ContentUnit",
-        back_populates="term",
-        cascade="all, delete-orphan"
-    )
+    @property
+    def grade_obj(self):
+        return self.grade or (self.stream.grade if self.stream else None)
+
+    @property
+    def context_name_ar(self):
+        return self.stream.name_ar if self.stream else (self.grade.name_ar if self.grade else "")
+
+
+class ContentSubject(db.Model):
+    __tablename__ = "content_subject"
+    __table_args__ = (db.UniqueConstraint("term_id", "subject_id", name="uq_content_subject_term_subject"),)
+
+    id = db.Column(db.Integer, primary_key=True)
+    term_id = db.Column(db.Integer, db.ForeignKey("content_term.id"), nullable=False, index=True)
+    subject_id = db.Column(db.String(100), nullable=False)
+    name_ar = db.Column(db.String(160), nullable=False)
+    name_en = db.Column(db.String(160), nullable=True)
+    subject_order = db.Column(db.Integer, default=1, nullable=False)
+    created_at = db.Column(db.DateTime, default=datetime.utcnow)
+
+    term = db.relationship("ContentTerm", back_populates="subjects")
+    units = db.relationship("ContentUnit", back_populates="subject", cascade="all, delete-orphan", order_by="ContentUnit.unit_order")
+
+    @property
+    def grade(self):
+        return self.term.grade_obj if self.term else None
 
 
 class ContentUnit(db.Model):
     __tablename__ = "content_unit"
 
     id = db.Column(db.Integer, primary_key=True)
-
-    term_id = db.Column(
-        db.Integer,
-        db.ForeignKey("content_term.id"),
-        nullable=False
-    )
-
-    unit_order = db.Column(db.Integer, default=1)
-
+    subject_id = db.Column(db.Integer, db.ForeignKey("content_subject.id"), nullable=False, index=True)
+    unit_order = db.Column(db.Integer, default=1, nullable=False)
     title_ar = db.Column(db.String(200), nullable=False)
     title_en = db.Column(db.String(200), nullable=True)
     description_ar = db.Column(db.Text, nullable=True)
-
     created_at = db.Column(db.DateTime, default=datetime.utcnow)
 
-    term = db.relationship(
-        "ContentTerm",
-        back_populates="units"
-    )
+    subject = db.relationship("ContentSubject", back_populates="units")
+    lessons = db.relationship("ContentLesson", back_populates="unit", cascade="all, delete-orphan", order_by="ContentLesson.lesson_order")
 
-    lessons = db.relationship(
-        "ContentLesson",
-        back_populates="unit",
-        cascade="all, delete-orphan"
-    )
+    @property
+    def term(self):
+        return self.subject.term if self.subject else None
 
 
 class ContentLesson(db.Model):
     __tablename__ = "content_lesson"
 
     id = db.Column(db.Integer, primary_key=True)
-
-    unit_id = db.Column(
-        db.Integer,
-        db.ForeignKey("content_unit.id"),
-        nullable=False
-    )
-
-    teacher_id = db.Column(
-        db.Integer,
-        db.ForeignKey("teacher_profile.id"),
-        nullable=True
-    )
-
-    lesson_order = db.Column(db.Integer, default=1)
-
+    unit_id = db.Column(db.Integer, db.ForeignKey("content_unit.id"), nullable=False, index=True)
+    teacher_id = db.Column(db.Integer, db.ForeignKey("teacher_profile.id"), nullable=True)
+    lesson_order = db.Column(db.Integer, default=1, nullable=False)
     title_ar = db.Column(db.String(200), nullable=False)
     title_en = db.Column(db.String(200), nullable=True)
-
     short_description = db.Column(db.Text, nullable=True)
     lesson_text = db.Column(db.Text, nullable=True)
-
-    # free / premium
     access_type = db.Column(db.String(20), default="premium", nullable=False)
-
-    # draft / published
     publish_status = db.Column(db.String(20), default="published", nullable=False)
-
     created_at = db.Column(db.DateTime, default=datetime.utcnow)
 
-    unit = db.relationship(
-        "ContentUnit",
-        back_populates="lessons"
-    )
-
-    teacher = db.relationship(
-        "TeacherProfile",
-        backref="content_lessons"
-    )
-
-    files = db.relationship(
-        "LessonFile",
-        back_populates="lesson",
-        cascade="all, delete-orphan"
-    )
+    unit = db.relationship("ContentUnit", back_populates="lessons")
+    teacher = db.relationship("TeacherProfile", backref="content_lessons")
+    files = db.relationship("LessonFile", back_populates="lesson", cascade="all, delete-orphan")
 
     def is_free(self):
         return self.access_type == "free"
@@ -563,28 +505,14 @@ class LessonFile(db.Model):
     __tablename__ = "lesson_file"
 
     id = db.Column(db.Integer, primary_key=True)
-
-    lesson_id = db.Column(
-        db.Integer,
-        db.ForeignKey("content_lesson.id"),
-        nullable=False
-    )
-
-    # video / pdf / image / audio
-    file_type = db.Column(db.String(30), nullable=False)
-
+    lesson_id = db.Column(db.Integer, db.ForeignKey("content_lesson.id"), nullable=False, index=True)
+    file_type = db.Column(db.String(30), nullable=False)  # video / pdf / image / audio
     title = db.Column(db.String(200), nullable=False)
     file_path = db.Column(db.String(500), nullable=False)
-
-    # free / premium
     access_type = db.Column(db.String(20), default="premium", nullable=False)
-
     created_at = db.Column(db.DateTime, default=datetime.utcnow)
 
-    lesson = db.relationship(
-        "ContentLesson",
-        back_populates="files"
-    )
+    lesson = db.relationship("ContentLesson", back_populates="files")
 
 
 # ============================================================
@@ -595,24 +523,10 @@ class ContentDeletionRequest(db.Model):
     __tablename__ = "content_deletion_request"
 
     id = db.Column(db.Integer, primary_key=True)
-
-    requester_id = db.Column(
-        db.Integer,
-        db.ForeignKey("user.id"),
-        nullable=False
-    )
-
-    lesson_id = db.Column(
-        db.Integer,
-        db.ForeignKey("content_lesson.id"),
-        nullable=True
-    )
-
+    requester_id = db.Column(db.Integer, db.ForeignKey("user.id"), nullable=False)
+    lesson_id = db.Column(db.Integer, db.ForeignKey("content_lesson.id"), nullable=True)
     reason = db.Column(db.Text, nullable=True)
-
-    # pending / approved / rejected
     status = db.Column(db.String(20), default="pending", nullable=False)
-
     admin_note = db.Column(db.Text, nullable=True)
     created_at = db.Column(db.DateTime, default=datetime.utcnow)
 

@@ -9,7 +9,7 @@
 <select name="unit_id" class="text-answer" required>
 {% for unit in units %}
 <option value="{{ unit.id }}" {% if selected_unit_id == unit.id %}selected{% endif %}>
-{{ unit.term.subject.grade.name_ar }} - {{ unit.term.name_ar }} - {{ unit.term.subject.name_ar }} - {{ unit.title_ar }}
+{{ unit.subject.grade.name_ar }}{% if unit.subject.term.stream %} - {{ unit.subject.term.stream.name_ar }}{% endif %} - {{ unit.subject.term.name_ar }} - {{ unit.subject.name_ar }} - {{ unit.title_ar }}
 </option>
 {% endfor %}
 </select><br><br>

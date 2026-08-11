@@ -1,43 +1,5 @@
-{% extends "base.html" %}
-{% set title = "إدارة المواد" %}
-
-{% block content %}
-
-<section class="page-hero">
-    <div>
-        <h1>إدارة المواد الدراسية</h1>
-        <p>عرض المواد وربطها بالسنوات الدراسية.</p>
-    </div>
-</section>
-
-<section class="section">
-
-    <div class="hero-actions">
-        <a class="btn primary" href="{{ url_for('admin_add_subject') }}">
-            إضافة مادة جديدة
-        </a>
-    </div>
-
-    {% if subjects %}
-
-        {% for subject in subjects %}
-        <div class="panel">
-            <h2>{{ subject.name_ar }}</h2>
-            <p dir="ltr">{{ subject.name_en }}</p>
-            <p><strong>المعرّف:</strong> {{ subject.subject_id }}</p>
-            <p><strong>السنة:</strong> {{ subject.grade.name_ar }}</p>
-            <p><strong>عدد الفصول:</strong> {{ subject.terms|length }}</p>
-        </div>
-        {% endfor %}
-
-    {% else %}
-
-        <div class="empty-state">
-            <h3>لا توجد مواد مضافة حالياً.</h3>
-        </div>
-
-    {% endif %}
-
-</section>
-
-{% endblock %}
+{% extends "base.html" %}{% set title = "إدارة المواد" %}{% block content %}
+<section class="page-hero"><div><h1>إدارة المواد الدراسية</h1><p>كل مادة مرتبطة بفصل دراسي محدد.</p></div></section>
+<section class="section"><div class="hero-actions"><a class="btn primary" href="{{ url_for('admin_add_subject') }}">إضافة مادة جديدة</a></div>
+{% for subject in subjects %}<div class="panel"><h2>{{ subject.name_ar }}</h2><p><strong>المعرّف:</strong> {{ subject.subject_id }}</p><p><strong>السنة:</strong> {{ subject.grade.name_ar if subject.grade else '-' }}</p>{% if subject.term.stream %}<p><strong>الشعبة:</strong> {{ subject.term.stream.name_ar }}</p>{% endif %}<p><strong>الفصل:</strong> {{ subject.term.name_ar }}</p><p><strong>عدد الوحدات:</strong> {{ subject.units|length }}</p></div>{% else %}<div class="empty-state"><h3>لا توجد مواد.</h3></div>{% endfor %}
+</section>{% endblock %}

@@ -15,7 +15,7 @@ from werkzeug.utils import secure_filename
 from flask import Flask, render_template, request, redirect, url_for, send_file, abort
 from flask_login import LoginManager, current_user, login_required, login_user, logout_user
 
-from models import db, User, StudentProfile, TeacherProfile, Course, Enrollment, ZoomMeeting, SubscriptionRequest, ContentGrade, ContentSubject, ContentTerm, ContentUnit, ContentLesson, LessonFile, ContentDeletionRequest, PasswordResetRequest
+from models import db, User, StudentProfile, TeacherProfile, Course, Enrollment, ZoomMeeting, SubscriptionRequest, ContentGrade, ContentStream, ContentSubject, ContentTerm, ContentUnit, ContentLesson, LessonFile, ContentDeletionRequest, PasswordResetRequest
 from zoom_service import create_zoom_meeting, zoom_config_status
 from db_config import database_uri
 from security_utils import configure_security
@@ -149,30 +149,55 @@ def normalize_text(text: str) -> str:
 # ============================================================
 
 def normalize_student_grade(raw_grade):
-    """Normalize registration choices.
-
-    Important: BEM and BAC are exam tracks inside 4AM and 3AS, not separate
-    registration levels. This prevents students from registering twice for the
-    same real school year.
-    """
+    """Normalize legacy registration values to the canonical TeacherAT grade ids."""
     value = str(raw_grade or "").strip()
-    legacy_map = {
-        "1": "primary_1", "2": "primary_2", "3": "primary_3", "4": "primary_4", "5": "primary_5",
-        "bem": "middle_4",
-        "bac": "secondary_3_experimental_science",
-        "bac_experimental_science": "secondary_3_experimental_science",
-        "bac_mathematics": "secondary_3_mathematics",
-        "bac_technical_math": "secondary_3_technical_math",
-        "bac_management_economy": "secondary_3_management_economy",
-        "bac_letters_philosophy": "secondary_3_letters_philosophy",
-        "bac_foreign_languages": "secondary_3_foreign_languages",
+    direct = {
+        "1": "1AP", "2": "2AP", "3": "3AP", "4": "4AP", "5": "5AP",
+        "primary_1": "1AP", "primary_2": "2AP", "primary_3": "3AP", "primary_4": "4AP", "primary_5": "5AP",
+        "middle_1": "1MS", "middle_2": "2MS", "middle_3": "3MS", "middle_4": "4MS", "bem": "4MS",
+        "1Sec": "1AS", "2Sec": "2AS", "3Sec": "3AS", "bac": "3AS",
     }
-    return legacy_map.get(value, value)
+    if value in direct:
+        return direct[value]
+    if value.startswith("secondary_1"):
+        return "1AS"
+    if value.startswith("secondary_2"):
+        return "2AS"
+    if value.startswith("secondary_3") or value.startswith("bac_"):
+        return "3AS"
+    return value
+
+
+def normalize_student_stream(raw_grade):
+    value = str(raw_grade or "").strip()
+    mapping = {
+        "secondary_1_science_tech": "common_science_technology",
+        "secondary_1_letters": "common_literature",
+        "secondary_2_experimental_science": "experimental_sciences",
+        "secondary_2_mathematics": "mathematics",
+        "secondary_2_technical_math": "technical_math_civil",
+        "secondary_2_management_economy": "management_economics",
+        "secondary_2_letters_philosophy": "literature_philosophy",
+        "secondary_2_foreign_languages": "foreign_languages",
+        "secondary_3_experimental_science": "experimental_sciences",
+        "secondary_3_mathematics": "mathematics",
+        "secondary_3_technical_math": "technical_math_civil",
+        "secondary_3_management_economy": "management_economics",
+        "secondary_3_letters_philosophy": "literature_philosophy",
+        "secondary_3_foreign_languages": "foreign_languages",
+        "bac_experimental_science": "experimental_sciences",
+        "bac_mathematics": "mathematics",
+        "bac_technical_math": "technical_math_civil",
+        "bac_management_economy": "management_economics",
+        "bac_letters_philosophy": "literature_philosophy",
+        "bac_foreign_languages": "foreign_languages",
+    }
+    return mapping.get(value)
 
 
 def get_lesson_grade_id(lesson):
     try:
-        return lesson.unit.term.subject.grade.grade_id
+        return lesson.unit.subject.grade.grade_id
     except Exception:
         return None
 
@@ -180,35 +205,15 @@ def get_lesson_grade_id(lesson):
 def student_can_access_grade(grade_id):
     if not current_user.is_authenticated:
         return False
-
     if getattr(current_user, "role", None) in ["admin", "teacher"]:
         return True
-
     if getattr(current_user, "role", None) != "student" or not current_user.student_profile:
         return False
-
     student_grade = normalize_student_grade(current_user.student_profile.grade)
-    target_grade = str(grade_id or "")
-
-    if is_foundation_grade(target_grade):
+    target_grade = normalize_student_grade(grade_id)
+    if is_foundation_grade(str(grade_id or "")):
         return True
-
-    if target_grade == "bem" and student_grade == "middle_4":
-        return True
-
-    if target_grade == "bac" and student_grade.startswith("secondary_3"):
-        return True
-
-    if target_grade.startswith("bac_") and student_grade.startswith("secondary_3"):
-        return True
-
-    if student_grade == target_grade:
-        return True
-
-    if target_grade.startswith(student_grade + "_"):
-        return True
-
-    return False
+    return student_grade == target_grade
 
 
 def require_grade_access(grade):
@@ -235,7 +240,10 @@ def teacher_subject_list(teacher):
 def teacher_grade_list(teacher):
     if not teacher or not getattr(teacher, "teaching_grades", None):
         return []
-    return [item.strip() for item in teacher.teaching_grades.split(",") if item.strip()]
+    result = []
+    for item in [item.strip() for item in teacher.teaching_grades.split(",") if item.strip()]:
+        result.append(item if is_foundation_grade(item) else normalize_student_grade(item))
+    return list(dict.fromkeys(result))
 
 
 def grade_display_name(grade_id):
@@ -249,27 +257,21 @@ def subject_display_name(subject_id):
 
 
 def unique_subjects_for_dropdown(grade_id=None):
-    """Return subjects without repeated names/ids.
-
-    ContentSubject is stored per grade, so selecting all subjects directly shows
-    Mathematics, Geography, etc. many times. This helper keeps one clean option
-    per subject_id/name for teacher course creation.
-    """
-    query = ContentSubject.query
-    if grade_id:
-        grade = ContentGrade.query.filter_by(grade_id=grade_id).first()
-        if grade:
-            query = query.filter_by(grade_id=grade.id)
-
+    """Return one clean option per subject id/name from the v2 content tree."""
+    subjects = ContentSubject.query.order_by(ContentSubject.name_ar.asc(), ContentSubject.subject_id.asc()).all()
     seen = set()
-    subjects = []
-    for subject in query.order_by(ContentSubject.name_ar.asc(), ContentSubject.subject_id.asc()).all():
+    result = []
+    for subject in subjects:
+        if grade_id:
+            grade = subject.grade
+            if not grade or grade.grade_id != grade_id:
+                continue
         key = subject.subject_id or subject.name_ar
         if key in seen:
             continue
         seen.add(key)
-        subjects.append(subject)
-    return subjects
+        result.append(subject)
+    return result
 
 
 
@@ -417,46 +419,93 @@ def get_grades() -> List[Dict[str, Any]]:
 
 
 def get_grade(grade_id: str) -> Optional[Dict[str, Any]]:
-    return next((grade for grade in get_grades() if grade.get("grade_id") == grade_id), None)
+    return next(
+        (
+            grade
+            for grade in get_grades()
+            if grade.get("grade_id") == grade_id
+        ),
+        None,
+    )
 
 
 def get_subject(grade_id: str, subject_id: str) -> Optional[Dict[str, Any]]:
     grade = get_grade(grade_id)
+
     if not grade:
         return None
-    return next((subject for subject in grade.get("subjects", []) if subject.get("subject_id") == subject_id), None)
+
+    return next(
+        (
+            subject
+            for subject in grade.get("subjects", [])
+            if subject.get("subject_id") == subject_id
+        ),
+        None,
+    )
 
 
-def load_subject_index(grade_id: str, subject_id: str) -> Optional[Dict[str, Any]]:
+def load_subject_index(
+    grade_id: str,
+    subject_id: str,
+) -> Optional[Dict[str, Any]]:
     subject = get_subject(grade_id, subject_id)
+
     if not subject:
         return None
+
     path = BASE_DIR / subject.get("path", "")
+
     if not path.exists():
         return None
+
     return read_json(path)
 
 
-def get_terms(grade_id: str, subject_id: str) -> List[Dict[str, Any]]:
+def get_terms(
+    grade_id: str,
+    subject_id: str,
+) -> List[Dict[str, Any]]:
     subject_index = load_subject_index(grade_id, subject_id)
+
     if not subject_index:
         return []
+
     return subject_index.get("terms", [])
 
 
-def get_term(grade_id: str, subject_id: str, term_id: str) -> Optional[Dict[str, Any]]:
-    return next((term for term in get_terms(grade_id, subject_id) if term.get("term_id") == term_id), None)
+def get_term(
+    grade_id: str,
+    subject_id: str,
+    term_id: str,
+) -> Optional[Dict[str, Any]]:
+    return next(
+        (
+            term
+            for term in get_terms(grade_id, subject_id)
+            if term.get("term_id") == term_id
+        ),
+        None,
+    )
 
 
-def load_units_from_term(grade_id: str, subject_id: str, term_id: str) -> List[Dict[str, Any]]:
+def load_units_from_term(
+    grade_id: str,
+    subject_id: str,
+    term_id: str,
+) -> List[Dict[str, Any]]:
     term = get_term(grade_id, subject_id, term_id)
+
     if not term:
         return []
+
     term_path = BASE_DIR / term.get("path", "")
+
     if not term_path.exists():
         return []
 
     units: List[Dict[str, Any]] = []
+
     for unit_file in sorted(term_path.glob("*.json")):
         try:
             unit_data = read_json(unit_file)
@@ -464,22 +513,52 @@ def load_units_from_term(grade_id: str, subject_id: str, term_id: str) -> List[D
             units.append(unit_data)
         except json.JSONDecodeError:
             continue
-    return sorted(units, key=lambda unit: unit.get("unit_order", 999))
+
+    return sorted(
+        units,
+        key=lambda unit: unit.get("unit_order", 999),
+    )
 
 
-def find_unit(grade_id: str, subject_id: str, term_id: str, unit_id: str) -> Optional[Dict[str, Any]]:
+def find_unit(
+    grade_id: str,
+    subject_id: str,
+    term_id: str,
+    unit_id: str,
+) -> Optional[Dict[str, Any]]:
     return next(
-        (unit for unit in load_units_from_term(grade_id, subject_id, term_id) if unit.get("unit_id") == unit_id),
+        (
+            unit
+            for unit in load_units_from_term(
+                grade_id,
+                subject_id,
+                term_id,
+            )
+            if unit.get("unit_id") == unit_id
+        ),
         None,
     )
 
 
-def find_lesson(unit: Dict[str, Any], lesson_id: str) -> Optional[Dict[str, Any]]:
-    return next((lesson for lesson in unit.get("lessons", []) if lesson.get("lesson_id") == lesson_id), None)
+def find_lesson(
+    unit: Dict[str, Any],
+    lesson_id: str,
+) -> Optional[Dict[str, Any]]:
+    return next(
+        (
+            lesson
+            for lesson in unit.get("lessons", [])
+            if lesson.get("lesson_id") == lesson_id
+        ),
+        None,
+    )
 
 
 def is_free_lesson(lesson: Dict[str, Any]) -> bool:
-    return lesson.get("access") == "free" or lesson.get("is_free") is True
+    return (
+        lesson.get("access") == "free"
+        or lesson.get("is_free") is True
+    )
 
 
 def can_view_lesson(lesson: Dict[str, Any]) -> bool:
@@ -492,7 +571,10 @@ def can_view_lesson(lesson: Dict[str, Any]) -> bool:
     if getattr(current_user, "role", None) == "admin":
         return True
 
-    if getattr(current_user, "role", None) == "student" and current_user.student_profile:
+    if (
+        getattr(current_user, "role", None) == "student"
+        and current_user.student_profile
+    ):
         return current_user.student_profile.has_active_subscription()
 
     return False
@@ -893,14 +975,16 @@ def register_student():
 
     if request.method == "POST":
         full_name = request.form.get("full_name", "").strip()
-        grade = normalize_student_grade(request.form.get("grade", "").strip())
+        raw_grade = request.form.get("grade", "").strip()
+        grade = normalize_student_grade(raw_grade)
+        stream_id = normalize_student_stream(raw_grade)
         parent_name = request.form.get("parent_name", "").strip()
         parent_phone = request.form.get("parent_phone", "").strip()
         password = request.form.get("password", "")
 
         if not all([full_name, grade, parent_name, parent_phone, password]):
             return render_template("auth/register_student.html", alpha_state="try_again")
-        if grade not in STUDENT_REGISTRATION_GRADES:
+        if raw_grade not in STUDENT_REGISTRATION_GRADES:
             return render_template("auth/register_student.html", alpha_state="try_again")
         if len(password) < 8:
             return render_template("auth/register_student.html", alpha_state="try_again")
@@ -916,6 +1000,7 @@ def register_student():
             user=user,
             full_name=full_name,
             grade=grade,
+            stream_id=stream_id,
             parent_name=parent_name,
             parent_phone=parent_phone,
             subscription_status="free",
@@ -1099,14 +1184,9 @@ def admin_add_lesson():
     if selected_unit_id:
         units = ContentUnit.query.filter_by(id=selected_unit_id).all()
     else:
-        units = (
-            ContentUnit.query
-            .join(ContentTerm)
-            .join(ContentSubject)
-            .join(ContentGrade)
-            .order_by(ContentGrade.grade_id.asc(), ContentSubject.name_ar.asc(), ContentTerm.term_id.asc(), ContentUnit.unit_order.asc())
-            .all()
-        )
+        units = ContentUnit.query.join(ContentSubject).join(ContentTerm).order_by(
+            ContentTerm.term_order.asc(), ContentSubject.subject_order.asc(), ContentUnit.unit_order.asc()
+        ).all()
     if active_teacher and not can_manage_structure():
         units = [unit for unit in units if teacher_can_manage_unit(active_teacher, unit)]
     teachers = TeacherProfile.query.filter_by(
@@ -1190,163 +1270,128 @@ def admin_content():
 @login_required
 def admin_grades():
     if not admin_required():
-        return render_template(
-            "404.html",
-            message="ليست لديك صلاحية لفتح هذه الصفحة.",
-            alpha_state="try_again"
-        ), 403
-
-    grades = ContentGrade.query.order_by(ContentGrade.id.asc()).all()
-
-    return render_template(
-        "admin/grades.html",
-        grades=grades,
-        alpha_state="guide"
-    )
+        return render_template("404.html", message="ليست لديك صلاحية لفتح هذه الصفحة.", alpha_state="try_again"), 403
+    grades = ContentGrade.query.order_by(ContentGrade.stage_key.asc(), ContentGrade.grade_order.asc(), ContentGrade.id.asc()).all()
+    return render_template("admin/grades.html", grades=grades, alpha_state="guide")
 
 
 @app.route("/admin/add-grade", methods=["GET", "POST"])
 @login_required
 def admin_add_grade():
     if not admin_required():
-        return render_template(
-            "404.html",
-            message="ليست لديك صلاحية لفتح هذه الصفحة.",
-            alpha_state="try_again"
-        ), 403
-
+        return render_template("404.html", message="ليست لديك صلاحية لفتح هذه الصفحة.", alpha_state="try_again"), 403
     if request.method == "POST":
+        grade_id = request.form.get("grade_id", "").strip()
+        if not grade_id or ContentGrade.query.filter_by(grade_id=grade_id).first():
+            return render_template("admin/add_grade.html", alpha_state="try_again"), 400
         grade = ContentGrade(
-            grade_id=request.form.get("grade_id", "").strip(),
+            grade_id=grade_id,
             name_ar=request.form.get("name_ar", "").strip(),
-            name_en=request.form.get("name_en", "").strip()
+            name_en=request.form.get("name_en", "").strip(),
+            stage_key=request.form.get("stage_key", "").strip() or None,
+            grade_order=request.form.get("grade_order", type=int) or 1,
         )
-
         db.session.add(grade)
         db.session.commit()
-
         return redirect(url_for("content_library"))
+    return render_template("admin/add_grade.html", alpha_state="guide")
 
-    return render_template(
-        "admin/add_grade.html",
-        alpha_state="guide"
-    )
+
+@app.route("/admin/add-stream", methods=["GET", "POST"])
+@login_required
+def admin_add_stream():
+    if not admin_required():
+        return render_template("404.html", message="ليست لديك صلاحية لفتح هذه الصفحة.", alpha_state="try_again"), 403
+    grades = ContentGrade.query.filter_by(stage_key="secondary").order_by(ContentGrade.grade_order.asc()).all()
+    selected_grade_id = request.args.get("grade_id", type=int)
+    if request.method == "POST":
+        grade_id = request.form.get("grade_id", type=int)
+        stream_id = request.form.get("stream_id", "").strip()
+        if not grade_id or not stream_id or ContentStream.query.filter_by(grade_id=grade_id, stream_id=stream_id).first():
+            return render_template("admin/add_stream.html", grades=grades, selected_grade_id=selected_grade_id, alpha_state="try_again"), 400
+        stream = ContentStream(
+            grade_id=grade_id,
+            stream_id=stream_id,
+            name_ar=request.form.get("name_ar", "").strip(),
+            name_en=request.form.get("name_en", "").strip(),
+            stream_order=request.form.get("stream_order", type=int) or 1,
+        )
+        db.session.add(stream)
+        db.session.commit()
+        return redirect(url_for("content_grade_terms", grade_db_id=grade_id))
+    return render_template("admin/add_stream.html", grades=grades, selected_grade_id=selected_grade_id, alpha_state="guide")
+
 
 @app.route("/admin/subjects")
 @login_required
 def admin_subjects():
     if not admin_required():
-        return render_template(
-            "404.html",
-            message="ليست لديك صلاحية لفتح هذه الصفحة.",
-            alpha_state="try_again"
-        ), 403
-
+        return render_template("404.html", message="ليست لديك صلاحية لفتح هذه الصفحة.", alpha_state="try_again"), 403
     subjects = ContentSubject.query.order_by(ContentSubject.id.asc()).all()
-
-    return render_template(
-        "admin/subjects.html",
-        subjects=subjects,
-        alpha_state="guide"
-    )
+    return render_template("admin/subjects.html", subjects=subjects, alpha_state="guide")
 
 
 @app.route("/admin/add-subject", methods=["GET", "POST"])
 @login_required
 def admin_add_subject():
     if not admin_required():
-        return render_template(
-            "404.html",
-            message="ليست لديك صلاحية لفتح هذه الصفحة.",
-            alpha_state="try_again"
-        ), 403
-
-    grades = ContentGrade.query.order_by(ContentGrade.id.asc()).all()
-    selected_grade_id = request.args.get("grade_id", type=int)
-
+        return render_template("404.html", message="ليست لديك صلاحية لفتح هذه الصفحة.", alpha_state="try_again"), 403
+    terms = ContentTerm.query.order_by(ContentTerm.term_order.asc(), ContentTerm.id.asc()).all()
+    selected_term_id = request.args.get("term_id", type=int)
     if request.method == "POST":
+        term_id = request.form.get("term_id", type=int)
+        subject_id = request.form.get("subject_id", "").strip()
+        if not term_id or not subject_id or ContentSubject.query.filter_by(term_id=term_id, subject_id=subject_id).first():
+            return render_template("admin/add_subject.html", terms=terms, selected_term_id=selected_term_id, alpha_state="try_again"), 400
         subject = ContentSubject(
-            grade_id=int(request.form.get("grade_id")),
-            subject_id=request.form.get("subject_id", "").strip(),
+            term_id=term_id,
+            subject_id=subject_id,
             name_ar=request.form.get("name_ar", "").strip(),
-            name_en=request.form.get("name_en", "").strip()
+            name_en=request.form.get("name_en", "").strip(),
+            subject_order=request.form.get("subject_order", type=int) or 1,
         )
-
         db.session.add(subject)
         db.session.commit()
+        return redirect(url_for("content_term_subjects_by_id", term_db_id=term_id))
+    return render_template("admin/add_subject.html", terms=terms, selected_term_id=selected_term_id, alpha_state="guide")
 
-        return redirect(url_for("content_grade_terms", grade_db_id=subject.grade_id))
-
-    return render_template(
-        "admin/add_subject.html",
-        grades=grades,
-        selected_grade_id=selected_grade_id,
-        alpha_state="guide"
-    )
 
 @app.route("/admin/terms")
 @login_required
 def admin_terms():
-
     if not admin_required():
-        return render_template(
-            "404.html",
-            message="ليست لديك صلاحية لفتح هذه الصفحة.",
-            alpha_state="try_again"
-        ), 403
-
-    terms = ContentTerm.query.order_by(
-        ContentTerm.id.asc()
-    ).all()
-
-    return render_template(
-        "admin/terms.html",
-        terms=terms,
-        alpha_state="guide"
-    )
+        return render_template("404.html", message="ليست لديك صلاحية لفتح هذه الصفحة.", alpha_state="try_again"), 403
+    terms = ContentTerm.query.order_by(ContentTerm.id.asc()).all()
+    return render_template("admin/terms.html", terms=terms, alpha_state="guide")
 
 
 @app.route("/admin/add-term", methods=["GET", "POST"])
 @login_required
 def admin_add_term():
-
     if not admin_required():
-        return render_template(
-            "404.html",
-            message="ليست لديك صلاحية لفتح هذه الصفحة.",
-            alpha_state="try_again"
-        ), 403
-
-    subjects = ContentSubject.query.order_by(
-        ContentSubject.name_ar.asc(),
-        ContentSubject.id.asc()
-    ).all()
-
-    selected_subject_id = request.args.get("subject_id", type=int)
-
+        return render_template("404.html", message="ليست لديك صلاحية لفتح هذه الصفحة.", alpha_state="try_again"), 403
+    grades = ContentGrade.query.order_by(ContentGrade.stage_key.asc(), ContentGrade.grade_order.asc()).all()
+    streams = ContentStream.query.order_by(ContentStream.grade_id.asc(), ContentStream.stream_order.asc()).all()
+    selected_grade_id = request.args.get("grade_id", type=int)
+    selected_stream_id = request.args.get("stream_id", type=int)
     if request.method == "POST":
-
+        grade_id = request.form.get("grade_id", type=int)
+        stream_id = request.form.get("stream_id", type=int)
+        # Exactly one parent: direct grade or secondary stream.
+        if bool(grade_id) == bool(stream_id):
+            return render_template("admin/add_term.html", grades=grades, streams=streams, selected_grade_id=selected_grade_id, selected_stream_id=selected_stream_id, alpha_state="try_again"), 400
         term = ContentTerm(
-            subject_id=int(request.form.get("subject_id")),
+            grade_id=grade_id,
+            stream_id=stream_id,
             term_id=request.form.get("term_id", "").strip(),
             name_ar=request.form.get("name_ar", "").strip(),
-            name_en=request.form.get("name_en", "").strip()
+            name_en=request.form.get("name_en", "").strip(),
+            term_order=request.form.get("term_order", type=int) or 1,
         )
-
         db.session.add(term)
         db.session.commit()
-
-        subject = db.session.get(ContentSubject, term.subject_id)
-        if subject:
-            return redirect(url_for("content_grade_terms", grade_db_id=subject.grade_id))
-        return redirect(url_for("content_library"))
-
-    return render_template(
-        "admin/add_term.html",
-        subjects=subjects,
-        selected_subject_id=selected_subject_id,
-        alpha_state="guide"
-    )
+        return redirect(url_for("content_stream_terms", stream_id=stream_id)) if stream_id else redirect(url_for("content_grade_terms", grade_db_id=grade_id))
+    return render_template("admin/add_term.html", grades=grades, streams=streams, selected_grade_id=selected_grade_id, selected_stream_id=selected_stream_id, alpha_state="guide")
 
 
 @app.route("/admin/units")
@@ -1354,66 +1399,49 @@ def admin_add_term():
 def admin_units():
     return redirect(url_for("content_library"))
 
+
 @app.route("/admin/add-unit", methods=["GET", "POST"])
 @login_required
 def admin_add_unit():
-
     if not can_add_unit_or_lesson():
-        return render_template(
-            "404.html",
-            message="ليست لديك صلاحية لإضافة وحدة.",
-            alpha_state="try_again"
-        ), 403
-
-    selected_term_id = request.args.get("term_id", type=int)
+        return render_template("404.html", message="ليست لديك صلاحية لإضافة وحدة.", alpha_state="try_again"), 403
+    selected_subject_id = request.args.get("subject_id", type=int)
     active_teacher = current_teacher_profile()
-    if selected_term_id:
-        terms = ContentTerm.query.filter_by(id=selected_term_id).all()
-    else:
-        terms = (
-            ContentTerm.query
-            .join(ContentSubject)
-            .join(ContentGrade)
-            .order_by(ContentGrade.grade_id.asc(), ContentSubject.name_ar.asc(), ContentTerm.term_id.asc())
-            .all()
-        )
+    subjects = ContentSubject.query.filter_by(id=selected_subject_id).all() if selected_subject_id else ContentSubject.query.order_by(ContentSubject.id.asc()).all()
     if active_teacher and not can_manage_structure():
-        terms = [term for term in terms if teacher_can_manage_term(active_teacher, term)]
-
+        subjects = [subject for subject in subjects if teacher_can_manage_subject_grade(active_teacher, subject.grade.grade_id if subject.grade else "", subject.subject_id)]
     if request.method == "POST":
-        try:
-            term_id = int(request.form.get("term_id"))
-            unit_order = int(request.form.get("unit_order", 1))
-        except (TypeError, ValueError):
-            return render_template("admin/add_unit.html", terms=terms, selected_term_id=selected_term_id, alpha_state="try_again"), 400
-        target_term = db.session.get(ContentTerm, term_id)
-        if not target_term:
-            return render_template("404.html", message="الفصل غير موجود.", alpha_state="try_again"), 404
-        if active_teacher and not can_manage_structure() and not teacher_can_manage_term(active_teacher, target_term):
+        subject_id = request.form.get("subject_id", type=int)
+        unit_order = request.form.get("unit_order", type=int) or 1
+        target_subject = db.session.get(ContentSubject, subject_id) if subject_id else None
+        if not target_subject or not request.form.get("title_ar", "").strip():
+            return render_template("admin/add_unit.html", subjects=subjects, selected_subject_id=selected_subject_id, alpha_state="try_again"), 400
+        if active_teacher and not can_manage_structure() and not teacher_can_manage_subject_grade(active_teacher, target_subject.grade.grade_id if target_subject.grade else "", target_subject.subject_id):
             return render_template("404.html", message="لا يمكنك إضافة وحدة خارج موادك ومستوياتك المعتمدة.", alpha_state="try_again"), 403
-        title_ar = request.form.get("title_ar", "").strip()
-        if not title_ar:
-            return render_template("admin/add_unit.html", terms=terms, selected_term_id=selected_term_id, alpha_state="try_again"), 400
-
         unit = ContentUnit(
-            term_id=term_id,
+            subject_id=subject_id,
             unit_order=unit_order,
-            title_ar=title_ar,
+            title_ar=request.form.get("title_ar", "").strip(),
             title_en=request.form.get("title_en", "").strip(),
-            description_ar=request.form.get("description_ar", "").strip()
+            description_ar=request.form.get("description_ar", "").strip(),
         )
-
         db.session.add(unit)
         db.session.commit()
+        return redirect(url_for("content_subject_units", subject_id=subject_id))
+    return render_template("admin/add_unit.html", subjects=subjects, selected_subject_id=selected_subject_id, alpha_state="guide")
 
-        return redirect(url_for("content_subject_units", subject_id=unit.term.subject_id, term_id=unit.term.term_id))
 
-    return render_template(
-        "admin/add_unit.html",
-        terms=terms,
-        selected_term_id=selected_term_id,
-        alpha_state="guide"
-    )
+@app.route("/admin/delete-unit/<int:unit_id>", methods=["POST"])
+@login_required
+def delete_unit(unit_id):
+    if not admin_required():
+        return render_template("404.html", message="حذف الوحدات متاح للمدير فقط.", alpha_state="try_again"), 403
+    unit = ContentUnit.query.get_or_404(unit_id)
+    subject_id = unit.subject_id
+    db.session.delete(unit)
+    db.session.commit()
+    return redirect(url_for("content_subject_units", subject_id=subject_id))
+
 
 @app.route("/admin/upload-file/<int:lesson_id>", methods=["POST"])
 @login_required
@@ -1664,30 +1692,13 @@ def admin_teacher_cv(teacher_id):
 @app.route("/content")
 @login_required
 def content_library():
-    """Unified lessons and courses page.
-
-    This is the single place for browsing and managing educational content.
-    Admins see structure actions. Active teachers can add units/lessons only.
-    Students are sent directly to their own level.
-    """
     if current_user.role == "student" and current_user.student_profile:
         student_grade_id = normalize_student_grade(current_user.student_profile.grade)
         grade = ContentGrade.query.filter_by(grade_id=student_grade_id).first()
-
         if grade:
             return redirect(url_for("content_grade_terms", grade_db_id=grade.id))
-
-        return render_template(
-            "404.html",
-            message="لم يتم العثور على المستوى الدراسي المرتبط بحسابك.",
-            alpha_state="try_again"
-        ), 404
-
-    return render_template(
-        "content.html",
-        **content_admin_context(),
-        alpha_state="guide"
-    )
+        return render_template("404.html", message="لم يتم العثور على المستوى الدراسي المرتبط بحسابك.", alpha_state="try_again"), 404
+    return render_template("content.html", **content_admin_context(), alpha_state="guide")
 
 
 @app.route("/content/stage/<stage_key>")
@@ -1695,37 +1706,23 @@ def content_library():
 def content_stage(stage_key):
     if current_user.role == "student":
         return redirect(url_for("content_library"))
-
     stage = stage_info(stage_key)
     if not stage:
         return render_template("404.html", message="لم يتم العثور على المرحلة.", alpha_state="try_again"), 404
-
-    grades = clean_stage_grades(stage["prefix"])
-
-    return render_template(
-        "content_stage.html",
-        stage=stage,
-        stage_key=stage_key,
-        grades=grades,
-        **content_admin_context(),
-        alpha_state="guide"
-    )
+    grades = ContentGrade.query.filter_by(stage_key=stage_key).order_by(ContentGrade.grade_order.asc(), ContentGrade.id.asc()).all()
+    return render_template("content_stage.html", stage=stage, stage_key=stage_key, grades=grades, **content_admin_context(), alpha_state="guide")
 
 
 @app.route("/content/foundation")
 @login_required
 def content_foundation_levels():
-    levels = ContentGrade.query.filter(
-        ContentGrade.grade_id.startswith("english_foundation_")
-    ).all()
+    levels = ContentGrade.query.filter(ContentGrade.grade_id.startswith("english_foundation_")).all()
     levels = sorted(levels, key=foundation_level_sort_key)
+    return render_template("foundation/index.html", levels=levels, **content_admin_context(), alpha_state="guide")
 
-    return render_template(
-        "foundation/index.html",
-        levels=levels,
-        **content_admin_context(),
-        alpha_state="guide"
-    )
+
+def _grade_direct_terms(grade):
+    return ContentTerm.query.filter_by(grade_id=grade.id, stream_id=None).order_by(ContentTerm.term_order.asc()).all()
 
 
 @app.route("/content/grade/<int:grade_db_id>")
@@ -1736,143 +1733,99 @@ def content_grade_terms(grade_db_id):
     if access_error:
         return access_error
 
-    # Foundation levels do not use the normal school year/term/unit hierarchy.
-    # They behave as CEFR levels with lessons directly inside the level.
     if is_foundation_grade(grade.grade_id):
         lessons = []
-        for subject in grade.subjects:
-            for term in subject.terms:
-                for unit in term.units:
+        for term in _grade_direct_terms(grade):
+            for subject in term.subjects:
+                for unit in subject.units:
                     lessons.extend(unit.lessons)
         lessons = sorted(lessons, key=lambda lesson: lesson.lesson_order or 1)
-        return render_template(
-            "foundation/level_lessons.html",
-            level=grade,
-            lessons=lessons,
-            **content_admin_context(),
-            alpha_state="guide"
-        )
+        return render_template("foundation/level_lessons.html", level=grade, lessons=lessons, **content_admin_context(), alpha_state="guide")
 
-    terms_by_id = {}
+    streams = ContentStream.query.filter_by(grade_id=grade.id).order_by(ContentStream.stream_order.asc()).all()
+    if streams:
+        if current_user.role == "student" and current_user.student_profile and current_user.student_profile.stream_id:
+            streams = [stream for stream in streams if stream.stream_id == current_user.student_profile.stream_id]
+        return render_template("content_grade_streams.html", grade=grade, streams=streams, **content_admin_context(), alpha_state="guide")
 
-    for subject in grade.subjects:
-        for term in subject.terms:
-            if term.term_id != "exam" and term.term_id not in terms_by_id:
-                terms_by_id[term.term_id] = {"term_id": term.term_id, "name_ar": term.name_ar, "name_en": term.name_en}
-
-    order = {"term1": 1, "term2": 2, "term3": 3}
-    terms = sorted(terms_by_id.values(), key=lambda item: order.get(item["term_id"], 99))
-
-    return render_template(
-        "content_grade_terms.html",
-        grade=grade,
-        terms=terms,
-        **content_admin_context(),
-        alpha_state="guide"
-    )
+    terms = _grade_direct_terms(grade)
+    return render_template("content_grade_terms.html", grade=grade, terms=terms, **content_admin_context(), alpha_state="guide")
 
 
+@app.route("/content/stream/<int:stream_id>")
+@login_required
+def content_stream_terms(stream_id):
+    stream = ContentStream.query.get_or_404(stream_id)
+    access_error = require_grade_access(stream.grade)
+    if access_error:
+        return access_error
+    terms = ContentTerm.query.filter_by(stream_id=stream.id, grade_id=None).order_by(ContentTerm.term_order.asc()).all()
+    return render_template("content_stream_terms.html", grade=stream.grade, stream=stream, terms=terms, **content_admin_context(), alpha_state="guide")
+
+
+@app.route("/content/term/<int:term_db_id>")
+@login_required
+def content_term_subjects_by_id(term_db_id):
+    term = ContentTerm.query.get_or_404(term_db_id)
+    grade = term.grade_obj
+    access_error = require_grade_access(grade)
+    if access_error:
+        return access_error
+    subjects = ContentSubject.query.filter_by(term_id=term.id).order_by(ContentSubject.subject_order.asc()).all()
+    return render_template("content_term_subjects.html", grade=grade, stream=term.stream, term=term, subjects=subjects, **content_admin_context(), alpha_state="guide")
+
+
+# Compatibility with old term URL shape.
 @app.route("/content/grade/<int:grade_db_id>/term/<term_id>")
 @login_required
 def content_grade_term_subjects(grade_db_id, term_id):
     grade = ContentGrade.query.get_or_404(grade_db_id)
+    term = ContentTerm.query.filter_by(grade_id=grade.id, term_id=term_id, stream_id=None).first()
+    if not term:
+        return render_template("404.html", message="لم يتم العثور على الفصل.", alpha_state="try_again"), 404
+    return redirect(url_for("content_term_subjects_by_id", term_db_id=term.id))
+
+
+@app.route("/content/subject/<int:subject_id>")
+@app.route("/content/subject/<int:subject_id>/term/<term_id>")
+@login_required
+def content_subject_units(subject_id, term_id=None):
+    subject = ContentSubject.query.get_or_404(subject_id)
+    grade = subject.grade
     access_error = require_grade_access(grade)
     if access_error:
         return access_error
-
-    subjects = []
-    term_info = None
-
-    for subject in grade.subjects:
-        term = ContentTerm.query.filter_by(subject_id=subject.id, term_id=term_id).first()
-        if term:
-            subjects.append(subject)
-            if not term_info:
-                term_info = term
-
-    if not term_info:
-        return render_template("404.html", message="لم يتم العثور على الفصل.", alpha_state="try_again"), 404
-
-    return render_template(
-        "content_term_subjects.html",
-        grade=grade,
-        term=term_info,
-        subjects=subjects,
-        **content_admin_context(),
-        alpha_state="guide"
-    )
-
-
-@app.route("/content/subject/<int:subject_id>/term/<term_id>")
-@login_required
-def content_subject_units(subject_id, term_id):
-    subject = ContentSubject.query.get_or_404(subject_id)
-    access_error = require_grade_access(subject.grade)
-    if access_error:
-        return access_error
-
-    term = ContentTerm.query.filter_by(subject_id=subject.id, term_id=term_id).first()
-
-    if not term:
-        return render_template("404.html", message="لم يتم العثور على الفصل.", alpha_state="try_again"), 404
-
-    units = ContentUnit.query.filter_by(term_id=term.id).order_by(ContentUnit.unit_order.asc()).all()
-    return render_template(
-        "content_subject_units.html",
-        grade=subject.grade,
-        subject=subject,
-        term=term,
-        units=units,
-        **content_admin_context(),
-        alpha_state="guide"
-    )
+    units = ContentUnit.query.filter_by(subject_id=subject.id).order_by(ContentUnit.unit_order.asc()).all()
+    return render_template("content_subject_units.html", grade=grade, stream=subject.term.stream, subject=subject, term=subject.term, units=units, **content_admin_context(), alpha_state="guide")
 
 
 @app.route("/content/unit/<int:unit_id>")
 @login_required
 def content_unit_lessons(unit_id):
     unit = ContentUnit.query.get_or_404(unit_id)
-    access_error = require_grade_access(unit.term.subject.grade)
+    grade = unit.subject.grade
+    access_error = require_grade_access(grade)
     if access_error:
         return access_error
-
     lessons = ContentLesson.query.filter_by(unit_id=unit.id).order_by(ContentLesson.lesson_order.asc()).all()
-
-    return render_template(
-        "content_unit_lessons.html",
-        grade=unit.term.subject.grade,
-        subject=unit.term.subject,
-        term=unit.term,
-        unit=unit,
-        lessons=lessons,
-        **content_admin_context(),
-        alpha_state="guide"
-    )
+    return render_template("content_unit_lessons.html", grade=grade, stream=unit.subject.term.stream, subject=unit.subject, term=unit.subject.term, unit=unit, lessons=lessons, **content_admin_context(), alpha_state="guide")
 
 
-# Backward-compatible exam links. BEM/BAC are not separate registration levels,
-# but old URLs may still exist in the project or database.
 @app.route("/content/exam-grade/<int:grade_db_id>")
 @login_required
 def content_exam_grade_subjects(grade_db_id):
-    grade = ContentGrade.query.get_or_404(grade_db_id)
-    return redirect(url_for("content_grade_terms", grade_db_id=grade.id))
+    return redirect(url_for("content_grade_terms", grade_db_id=grade_db_id))
 
 
 @app.route("/content/exam-subject/<int:subject_id>")
 @login_required
 def content_exam_subject_units(subject_id):
-    subject = ContentSubject.query.get_or_404(subject_id)
-    term = ContentTerm.query.filter_by(subject_id=subject.id).order_by(ContentTerm.id.asc()).first()
-    if not term:
-        return render_template("404.html", message="لا توجد فصول لهذه المادة.", alpha_state="try_again"), 404
-    return redirect(url_for("content_subject_units", subject_id=subject.id, term_id=term.term_id))
+    return redirect(url_for("content_subject_units", subject_id=subject_id))
 
 
 @app.route("/content/secondary/<year_key>")
 @login_required
 def content_secondary_tracks(year_key):
-    # The final design keeps secondary as normal years. This route remains only for old links.
     grade = ContentGrade.query.filter_by(grade_id=year_key).first()
     if grade:
         return redirect(url_for("content_grade_terms", grade_db_id=grade.id))
@@ -2154,8 +2107,8 @@ def teacher_can_manage_unit(teacher, unit):
     try:
         return teacher_can_manage_subject_grade(
             teacher,
-            unit.term.subject.grade.grade_id,
-            unit.term.subject.subject_id,
+            unit.subject.grade.grade_id,
+            unit.subject.subject_id,
         )
     except Exception:
         return False
@@ -2165,8 +2118,8 @@ def teacher_can_manage_term(teacher, term):
     try:
         return teacher_can_manage_subject_grade(
             teacher,
-            term.subject.grade.grade_id,
-            term.subject.subject_id,
+            term.grade_obj.grade_id,
+            next((subject.subject_id for subject in term.subjects), ""),
         )
     except Exception:
         return False
@@ -2179,17 +2132,15 @@ def can_edit_content_lesson(lesson):
     return bool(teacher and lesson.teacher_id == teacher.id and teacher_can_manage_unit(teacher, lesson.unit))
 
 def school_grade_order_key(grade):
-    grade_id = grade.grade_id or ""
-    prefixes = {
-        "primary_": 10,
-        "middle_": 20,
-        "secondary_": 30,
-    }
-    for prefix, weight in prefixes.items():
-        if grade_id.startswith(prefix):
-            numbers = [int(n) for n in re.findall(r"\d+", grade_id)]
-            return (weight, numbers[0] if numbers else 99, grade.name_ar)
-    return (99, 99, grade.name_ar)
+    grade_id = str(grade.grade_id or "")
+    if grade_id.endswith("AP"):
+        return (10, int(re.findall(r"\d+", grade_id)[0]), grade.name_ar)
+    if grade_id.endswith("MS"):
+        return (20, int(re.findall(r"\d+", grade_id)[0]), grade.name_ar)
+    if grade_id.endswith("AS") or grade_id.endswith("Sec"):
+        return (30, int(re.findall(r"\d+", grade_id)[0]), grade.name_ar)
+    return (90, getattr(grade, "grade_order", 99) or 99, grade.name_ar)
+
 
 def foundation_level_sort_key(grade):
     return FOUNDATION_LEVEL_ORDER.get(grade.grade_id, 99)
@@ -2239,54 +2190,22 @@ def content_admin_context():
 
 
 def ensure_foundation_default_unit(level):
-    """Create a hidden subject/term/unit for direct CEFR-level lessons."""
-    subject = ContentSubject.query.filter_by(
-        grade_id=level.id,
-        subject_id="english_foundation"
-    ).first()
-
-    if not subject:
-        subject = ContentSubject(
-            grade_id=level.id,
-            subject_id="english_foundation",
-            name_ar="الدورة التأسيسية",
-            name_en="English Foundation"
-        )
-        db.session.add(subject)
-        db.session.flush()
-
-    term = ContentTerm.query.filter_by(
-        subject_id=subject.id,
-        term_id="foundation"
-    ).first()
-
+    """Create a hidden term/subject/unit for direct CEFR-level lessons."""
+    term = ContentTerm.query.filter_by(grade_id=level.id, stream_id=None, term_id="foundation").first()
     if not term:
-        term = ContentTerm(
-            subject_id=subject.id,
-            term_id="foundation",
-            name_ar="دروس المستوى",
-            name_en="Level Lessons"
-        )
+        term = ContentTerm(grade_id=level.id, term_id="foundation", name_ar="دروس المستوى", name_en="Level Lessons", term_order=1)
         db.session.add(term)
         db.session.flush()
-
-    unit = ContentUnit.query.filter_by(
-        term_id=term.id,
-        unit_order=1,
-        title_ar="دروس المستوى"
-    ).first()
-
+    subject = ContentSubject.query.filter_by(term_id=term.id, subject_id="english_foundation").first()
+    if not subject:
+        subject = ContentSubject(term_id=term.id, subject_id="english_foundation", name_ar="الدورة التأسيسية", name_en="English Foundation", subject_order=1)
+        db.session.add(subject)
+        db.session.flush()
+    unit = ContentUnit.query.filter_by(subject_id=subject.id, unit_order=1, title_ar="دروس المستوى").first()
     if not unit:
-        unit = ContentUnit(
-            term_id=term.id,
-            unit_order=1,
-            title_ar="دروس المستوى",
-            title_en="Level Lessons",
-            description_ar="وحدة تلقائية لتنظيم دروس مستوى CEFR."
-        )
+        unit = ContentUnit(subject_id=subject.id, unit_order=1, title_ar="دروس المستوى", title_en="Level Lessons", description_ar="وحدة تلقائية لتنظيم دروس مستوى CEFR.")
         db.session.add(unit)
         db.session.flush()
-
     db.session.commit()
     return unit
 
@@ -2424,10 +2343,10 @@ def teacher_create_course():
         subject = request.form.get("subject", "").strip()
         access_type = request.form.get("access_type", "paid").strip()
 
-        valid_subject_for_grade = ContentSubject.query.join(ContentGrade).filter(
-            ContentGrade.grade_id == grade,
-            ContentSubject.subject_id == subject,
-        ).first()
+        valid_subject_for_grade = next((
+            item for item in ContentSubject.query.filter_by(subject_id=subject).all()
+            if item.grade and item.grade.grade_id == grade
+        ), None)
         if (
             not all([title, grade, subject])
             or grade not in allowed_grade_ids

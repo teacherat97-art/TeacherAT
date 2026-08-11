@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% set title = stream.name_ar %}
+{% block content %}
+<section class="page-hero"><div><h1>{{ grade.name_ar }} — {{ stream.name_ar }}</h1><p>اختر الفصل الدراسي.</p></div></section>
+<section class="section">
+{% if is_admin %}<div class="hero-actions"><a class="btn primary" href="{{ url_for('admin_add_term', stream_id=stream.id) }}">+ إضافة فصل</a></div>{% endif %}
+{% if terms %}<div class="cards">{% for term in terms %}<a class="card magnetic" href="{{ url_for('content_term_subjects_by_id', term_db_id=term.id) }}"><span class="lesson-label">📂 فصل دراسي</span><h3>{{ term.name_ar }}</h3></a>{% endfor %}</div>{% else %}<div class="empty-state"><h3>لا توجد فصول مضافة لهذه الشعبة.</h3></div>{% endif %}
+</section>{% endblock %}
