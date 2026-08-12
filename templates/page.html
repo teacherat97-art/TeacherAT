@@ -17,6 +17,11 @@
 <section class="section">
   <div class="panel">
     <p>{{ content }}</p>
+    {% if action_url and action_label %}
+    <div class="hero-actions">
+      <a class="btn primary" href="{{ action_url }}">{{ action_label }}</a>
+    </div>
+    {% endif %}
   </div>
 </section>
 {% endblock %}

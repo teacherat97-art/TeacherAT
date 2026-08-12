@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% set title = "اشتراك الأداة التعليمية" %}
+{% block content %}
+<section class="page-hero">
+  <div>
+    <h1>اشتراك الأداة التعليمية TeacherAT</h1>
+    <p>يفتح الاشتراك الدروس والتمارين المقفلة داخل الأداة التعليمية.</p>
+  </div>
+</section>
+<section class="section">
+  {% if student.subscription_status == "active" %}
+  <div class="panel">
+    <h2>اشتراكك مفعل ✅</h2>
+    <p>يمكنك الآن الرجوع إلى الأداة التعليمية وفتح المحتوى المخصص للمشتركين.</p>
+    <a class="btn primary" href="{{ url_for('tool') }}">العودة إلى الأداة التعليمية</a>
+  </div>
+  {% else %}
+  <div class="panel">
+    <h2>معلومات الاشتراك</h2>
+    <p><strong>السعر:</strong> {{ CONTENT_PRICE_LABEL }}</p>
+    <p><strong>اسم المستفيد:</strong> {{ TEACHERAT_BENEFICIARY }}</p>
+    <p><strong>RIP:</strong> {{ TEACHERAT_RIP }}</p>
+    <p>بعد الدفع، أرسل وصل الدفع إلى إدارة TeacherAT عبر واتساب مع اسم التلميذ ورقم الهاتف المسجل في الحساب، ثم تقوم الإدارة بتفعيل الاشتراك من لوحة المدير.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="https://wa.me/{{ TEACHERAT_WHATSAPP|replace('+','') }}" target="_blank">إرسال وصل الدفع عبر واتساب</a>
+      <a class="btn ghost" href="{{ url_for('tool') }}">العودة إلى الأداة التعليمية</a>
+    </div>
+  </div>
+  {% endif %}
+</section>
+{% endblock %}

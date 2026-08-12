@@ -1935,10 +1935,18 @@ def lesson_page(grade_id: str, subject_id: str, term_id: str, unit_id: str, less
         ), 404
 
     if not can_view_lesson(lesson):
+        if current_user.is_authenticated and getattr(current_user, "role", None) == "student":
+            action_url = url_for("student_tool_subscription")
+            action_label = "اشترك لفتح دروس الأداة التعليمية"
+        else:
+            action_url = url_for("login")
+            action_label = "سجّل الدخول للاشتراك"
         return render_template(
             "page.html",
             title="محتوى خاص بالمشتركين",
-            content="هذا الدرس متاح للمشتركين فقط. يرجى الاشتراك لمتابعة المحتوى الكامل داخل المنصة.",
+            content="هذا الدرس متاح للمشتركين فقط. اشترك لفتح المحتوى الكامل داخل الأداة التعليمية.",
+            action_url=action_url,
+            action_label=action_label,
             alpha_state="locked",
         ), 403
 
@@ -1963,10 +1971,18 @@ def quiz_page(grade_id: str, subject_id: str, term_id: str, unit_id: str, lesson
         return render_template("404.html", message="لم يتم العثور على التمارين.", alpha_state="try_again"), 404
 
     if not can_view_lesson(lesson):
+        if current_user.is_authenticated and getattr(current_user, "role", None) == "student":
+            action_url = url_for("student_tool_subscription")
+            action_label = "اشترك لفتح تمارين الأداة التعليمية"
+        else:
+            action_url = url_for("login")
+            action_label = "سجّل الدخول للاشتراك"
         return render_template(
             "page.html",
             title="تمارين خاصة بالمشتركين",
-            content="هذه التمارين متاحة للمشتركين فقط. يرجى الاشتراك للوصول إلى التمارين والتصحيح.",
+            content="هذه التمارين متاحة للمشتركين فقط. اشترك للوصول إلى التمارين والتصحيح.",
+            action_url=action_url,
+            action_label=action_label,
             alpha_state="locked",
         ), 403
 
@@ -2455,6 +2471,20 @@ def teacher_create_zoom_meeting(course_id):
         "teacher/create_zoom_meeting.html",
         course=course,
         alpha_state="guide"
+    )
+
+
+@app.route("/student/tool-subscription")
+@login_required
+def student_tool_subscription():
+    if current_user.role != "student" or not current_user.student_profile:
+        return render_template("404.html", message="هذه الصفحة خاصة بالتلاميذ.", alpha_state="try_again"), 403
+
+    student = current_user.student_profile
+    return render_template(
+        "payments/tool_subscription.html",
+        student=student,
+        alpha_state="guide" if student.subscription_status != "active" else "success",
     )
 
 
