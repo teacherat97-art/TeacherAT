@@ -11,6 +11,9 @@ from urllib.parse import urlencode
 
 import requests
 from cryptography.fernet import Fernet, InvalidToken
+import logging
+
+logger = logging.getLogger("teacherat.google_meet")
 
 
 GOOGLE_AUTH_URL = "https://accounts.google.com/o/oauth2/v2/auth"
@@ -72,7 +75,14 @@ def exchange_code_for_refresh_token(code: str) -> str:
         timeout=20,
     )
     if not response.ok:
-        raise GoogleMeetError("رفض Google إكمال عملية الربط. أعد المحاولة من لوحة الأستاذ.")
+        logger.error(
+            "Google OAuth code exchange failed: status=%s body=%s",
+            response.status_code,
+            response.text[:2000],
+        )
+        raise GoogleMeetError(
+            f"رفض Google إكمال عملية الربط (HTTP {response.status_code}). أعد المحاولة من لوحة الأستاذ."
+        )
     data = response.json()
     refresh_token = data.get("refresh_token")
     if not refresh_token:
@@ -109,7 +119,14 @@ def _access_token(refresh_token: str) -> str:
         timeout=20,
     )
     if not response.ok:
-        raise GoogleMeetError("انتهت أو أُلغيت صلاحية Google. أعد ربط حساب Google.")
+        logger.error(
+            "Google access-token refresh failed: status=%s body=%s",
+            response.status_code,
+            response.text[:2000],
+        )
+        raise GoogleMeetError(
+            f"تعذر تحديث صلاحية Google (HTTP {response.status_code}). أعد ربط حساب Google."
+        )
     token = response.json().get("access_token")
     if not token:
         raise GoogleMeetError("لم يتمكن Google من إصدار رمز وصول جديد.")
@@ -149,7 +166,30 @@ def create_google_meet_event(*, refresh_token: str, topic: str, start_time: str,
         timeout=25,
     )
     if not response.ok:
-        raise GoogleMeetError("تعذر إنشاء الحدث في Google Calendar. تحقق من صلاحية الحساب والتقويم.")
+        logger.error(
+            "Google Calendar event creation failed: status=%s body=%s",
+            response.status_code,
+            response.text[:4000],
+        )
+        details = ""
+        try:
+            payload = response.json()
+            err = payload.get("error") or {}
+            message = err.get("message") or ""
+            status = err.get("status") or ""
+            reason = ""
+            errors = err.get("errors") or []
+            if errors and isinstance(errors, list):
+                reason = errors[0].get("reason") or ""
+            parts = [p for p in [status, reason, message] if p]
+            details = " | ".join(parts)
+        except Exception:
+            details = response.text[:500]
+
+        suffix = f" — {details}" if details else ""
+        raise GoogleMeetError(
+            f"تعذر إنشاء الحدث في Google Calendar (HTTP {response.status_code}){suffix}"
+        )
 
     event = response.json()
     event_id = event.get("id")
