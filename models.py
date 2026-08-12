@@ -84,6 +84,8 @@ class StudentProfile(db.Model):
     parent_name = db.Column(db.String(120), nullable=False)
     parent_phone = db.Column(db.String(30), nullable=False)
 
+    # Legacy general status kept only for backward compatibility.
+    # Paid access is governed by SubscriptionRequest records per teacher.
     # free / active / expired
     subscription_status = db.Column(
         db.String(20),

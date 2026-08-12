@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% set title = "الاشتراك في محتوى الأستاذ" %}
+{% block content %}
+<section class="page-hero">
+  <div>
+    <h1>الاشتراك في محتوى الأستاذ</h1>
+    <p>الأستاذ: {{ teacher.full_name }}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="panel">
+    <h2>معلومات الدفع الرسمية</h2>
+    <p><strong>الأستاذ:</strong> {{ teacher.full_name }}</p>
+    <p><strong>اسم المستفيد:</strong> {{ TEACHERAT_BENEFICIARY }}</p>
+    <p><strong>RIP:</strong> {{ TEACHERAT_RIP }}</p>
+    <p><strong>المبلغ:</strong> {{ price_label }}</p>
+    <p>هذا الاشتراك يفتح محتوى هذا الأستاذ فقط، ويمنحك أيضاً الأداة التعليمية TeacherAT المشتركة.</p>
+  </div>
+
+  <div class="panel">
+    <h2>رفع وصل الدفع</h2>
+    {% if error %}<div class="question-card"><p>{{ error }}</p></div>{% endif %}
+    <form method="POST" enctype="multipart/form-data">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <label>رقم العملية أو ملاحظة الدفع (اختياري)</label>
+      <input class="text-answer" type="text" name="payment_reference">
+      <br><br>
+      <label>ملاحظة إضافية (اختياري)</label>
+      <textarea class="text-answer" name="payment_note" rows="4"></textarea>
+      <br><br>
+      <label>وصل الدفع JPG / PNG / PDF</label>
+      <input class="text-answer" type="file" name="payment_proof" accept=".jpg,.jpeg,.png,.pdf" required>
+      <br><br>
+      <button class="btn primary" type="submit">إرسال طلب الاشتراك</button>
+      <a class="btn ghost" href="{{ url_for('content_library') }}">العودة إلى الدروس</a>
+    </form>
+  </div>
+</section>
+{% endblock %}

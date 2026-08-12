@@ -303,6 +303,7 @@ def active_subscription(student_id, subscription_type, teacher_id=None, course_i
 
 
 def has_active_content_subscription(student, teacher_id):
+    """True only for an active content subscription with this exact teacher."""
     if not student or not teacher_id:
         return False
 
@@ -310,6 +311,21 @@ def has_active_content_subscription(student, teacher_id):
         student_id=student.id,
         subscription_type="content",
         teacher_id=teacher_id
+    ) is not None
+
+
+def has_any_active_content_subscription(student):
+    """Shared TeacherAT-tool entitlement.
+
+    One active CONTENT subscription with any teacher unlocks the single shared
+    JSON educational tool. It does NOT unlock another teacher's premium lessons.
+    """
+    if not student:
+        return False
+
+    return active_subscription(
+        student_id=student.id,
+        subscription_type="content"
     ) is not None
 
 
@@ -575,7 +591,7 @@ def can_view_lesson(lesson: Dict[str, Any]) -> bool:
         getattr(current_user, "role", None) == "student"
         and current_user.student_profile
     ):
-        return current_user.student_profile.has_active_subscription()
+        return has_any_active_content_subscription(current_user.student_profile)
 
     return False
 
@@ -1591,9 +1607,21 @@ def learn_lesson(lesson_id):
                 if lesson.teacher_id:
                     can_access_premium = has_active_content_subscription(profile, lesson.teacher_id)
                 else:
-                    can_access_premium = profile.subscription_status == "active"
+                    # Premium content owned by TeacherAT itself (no teacher_id)
+                    # is available once the student has any active teacher
+                    # content subscription.
+                    can_access_premium = has_any_active_content_subscription(profile)
 
     if lesson.access_type == "premium" and not can_access_premium:
+        if current_user.role == "student" and lesson.teacher_id:
+            return render_template(
+                "page.html",
+                title="هذا الدرس خاص بالمشتركين",
+                content="للوصول إلى هذا الدرس، اشترك في محتوى الأستاذ صاحب الدرس. الاشتراك عند هذا الأستاذ يفتح محتواه فقط، كما يمنحك الأداة التعليمية TeacherAT المشتركة.",
+                action_url=url_for("student_teacher_content_payment", teacher_id=lesson.teacher_id),
+                action_label="الاشتراك في محتوى هذا الأستاذ",
+                alpha_state="locked",
+            ), 403
 
         return render_template(
             "404.html",
@@ -1628,7 +1656,7 @@ def protected_lesson_file(file_id):
             elif lesson.teacher_id:
                 allowed = has_active_content_subscription(current_user.student_profile, lesson.teacher_id)
             else:
-                allowed = current_user.student_profile.subscription_status == "active"
+                allowed = has_any_active_content_subscription(current_user.student_profile)
 
     if not allowed:
         return render_template(
@@ -2481,10 +2509,24 @@ def student_tool_subscription():
         return render_template("404.html", message="هذه الصفحة خاصة بالتلاميذ.", alpha_state="try_again"), 403
 
     student = current_user.student_profile
+
+    if has_any_active_content_subscription(student):
+        return render_template(
+            "page.html",
+            title="اشتراكك مفعل",
+            content="لديك اشتراك محتوى نشط مع أحد أساتذة TeacherAT، ولذلك الأداة التعليمية المشتركة مفتوحة لك.",
+            action_url=url_for("tool"),
+            action_label="فتح الأداة التعليمية",
+            alpha_state="success",
+        )
+
     return render_template(
-        "payments/tool_subscription.html",
-        student=student,
-        alpha_state="guide" if student.subscription_status != "active" else "success",
+        "page.html",
+        title="اشترك عند أحد الأساتذة",
+        content="الأداة التعليمية TeacherAT واحدة ومشتركة. اشترك في محتوى أحد الأساتذة المناسبين لمستواك؛ اشتراكك يفتح محتوى ذلك الأستاذ فقط ويمنحك أيضاً الأداة التعليمية المشتركة.",
+        action_url=url_for("student_dashboard"),
+        action_label="اختيار أستاذ",
+        alpha_state="guide",
     )
 
 
@@ -2533,6 +2575,114 @@ def student_dashboard():
     )
 
 
+
+
+@app.route("/student/teacher/<int:teacher_id>/content-subscription", methods=["GET", "POST"])
+@login_required
+def student_teacher_content_payment(teacher_id):
+    """Direct content subscription flow from a locked teacher-owned lesson."""
+    if current_user.role != "student" or not current_user.student_profile:
+        return render_template("404.html", message="هذه الصفحة خاصة بالتلاميذ.", alpha_state="try_again"), 403
+
+    student = current_user.student_profile
+    teacher = TeacherProfile.query.get_or_404(teacher_id)
+
+    if teacher.approval_status != "active" or not teacher.is_approved:
+        return render_template("404.html", message="هذا الأستاذ غير متاح للاشتراك حالياً.", alpha_state="locked"), 403
+
+    existing_active = active_subscription(student.id, "content", teacher_id=teacher.id)
+    existing_pending = pending_subscription(student.id, "content", teacher_id=teacher.id)
+
+    if existing_active:
+        return render_template(
+            "page.html",
+            title="اشتراكك مفعل",
+            content=f"اشتراكك في محتوى الأستاذ {teacher.full_name} مفعل بالفعل.",
+            action_url=url_for("content_library"),
+            action_label="العودة إلى الدروس",
+            alpha_state="success",
+        )
+
+    if existing_pending and request.method == "GET":
+        return render_template("payments/already_pending.html", request_item=existing_pending, alpha_state="guide")
+
+    price = CONTENT_SUBSCRIPTION_PRICE_DZD
+    price_label = CONTENT_PRICE_LABEL
+
+    if request.method == "POST":
+        payment_note = request.form.get("payment_note", "").strip()
+        payment_reference = request.form.get("payment_reference", "").strip()
+        proof_file = request.files.get("payment_proof")
+
+        if not validate_payment_upload(proof_file):
+            return render_template(
+                "payments/teacher_content_payment.html",
+                teacher=teacher,
+                price=price,
+                price_label=price_label,
+                error="يرجى رفع وصل دفع حقيقي بصيغة JPG أو PNG أو PDF فقط.",
+                alpha_state="try_again",
+            )
+
+        original_name = secure_filename(proof_file.filename) or "payment-proof"
+        try:
+            proof_reference = save_private_upload(
+                proof_file,
+                "payment_proofs",
+                content_type=proof_file.mimetype or "application/octet-stream",
+            )
+        except StorageError:
+            logger.exception("Teacher content payment proof upload failed")
+            return render_template(
+                "payments/teacher_content_payment.html",
+                teacher=teacher,
+                price=price,
+                price_label=price_label,
+                error="تعذر حفظ وصل الدفع. تحقق من إعداد التخزين ثم أعد المحاولة.",
+                alpha_state="try_again",
+            ), 503
+
+        if existing_pending:
+            request_item = existing_pending
+            request_item.payment_note = payment_note
+            request_item.payment_reference = payment_reference
+            request_item.payment_proof_path = proof_reference
+            request_item.payment_proof_original_name = original_name
+            request_item.price_dzd = price
+            request_item.status = "pending"
+        else:
+            request_item = SubscriptionRequest(
+                student_id=student.id,
+                teacher_id=teacher.id,
+                course_id=None,
+                subscription_type="content",
+                status="pending",
+                price_dzd=price,
+                payment_note=payment_note,
+                payment_reference=payment_reference,
+                payment_proof_path=proof_reference,
+                payment_proof_original_name=original_name,
+                payment_method="rip",
+            )
+            db.session.add(request_item)
+
+        db.session.commit()
+        return render_template(
+            "page.html",
+            title="تم إرسال طلب الاشتراك",
+            content=f"تم إرسال طلب الاشتراك في محتوى الأستاذ {teacher.full_name}. ستراجع الإدارة وصل الدفع، وبعد الموافقة سيفتح محتوى هذا الأستاذ والأداة التعليمية المشتركة.",
+            action_url=url_for("student_dashboard"),
+            action_label="العودة إلى لوحة التلميذ",
+            alpha_state="success",
+        )
+
+    return render_template(
+        "payments/teacher_content_payment.html",
+        teacher=teacher,
+        price=price,
+        price_label=price_label,
+        alpha_state="guide",
+    )
 
 
 @app.route("/student/course/<int:course_id>/payment/<subscription_type>", methods=["GET", "POST"])
