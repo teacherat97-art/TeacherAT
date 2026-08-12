@@ -155,7 +155,12 @@ def create_google_meet_event(*, refresh_token: str, topic: str, start_time: str,
         "description": description,
         "start": {"dateTime": start_dt.isoformat(timespec="minutes"), "timeZone": GOOGLE_TIMEZONE},
         "end": {"dateTime": end_dt.isoformat(timespec="minutes"), "timeZone": GOOGLE_TIMEZONE},
-        "conferenceData": {"createRequest": {"requestId": uuid.uuid4().hex}},
+        "conferenceData": {
+            "createRequest": {
+                "requestId": uuid.uuid4().hex,
+                "conferenceSolutionKey": {"type": "hangoutsMeet"},
+            }
+        },
     }
     headers = {"Authorization": f"Bearer {access_token}", "Content-Type": "application/json"}
     response = requests.post(
