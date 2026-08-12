@@ -136,6 +136,11 @@ class TeacherProfile(db.Model):
 
     cv_pdf_path = db.Column(db.String(255), nullable=True)
 
+    # Google Calendar / Meet OAuth. The refresh token is encrypted by the app
+    # before it is stored in the database.
+    google_refresh_token = db.Column(db.Text, nullable=True)
+    google_connected_at = db.Column(db.DateTime, nullable=True)
+
     # pending / active / rejected
     approval_status = db.Column(
         db.String(20),
@@ -281,6 +286,10 @@ class ZoomMeeting(db.Model):
     zoom_join_url = db.Column(db.String(500), nullable=True)
     zoom_start_url = db.Column(db.String(1000), nullable=True)
     zoom_meeting_id = db.Column(db.String(100), nullable=True)
+
+    # Provider-neutral additions. Existing Zoom rows remain valid.
+    provider = db.Column(db.String(30), default="zoom", nullable=False)
+    google_event_id = db.Column(db.String(255), nullable=True)
 
     created_at = db.Column(db.DateTime, default=datetime.utcnow)
 

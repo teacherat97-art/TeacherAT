@@ -9,6 +9,11 @@
         <div class="hero-actions">
             <a class="btn primary" href="{{ url_for('teacher_create_course') }}">إنشاء دورة جديدة</a>
             <a class="btn ghost" href="{{ url_for('english_foundation') }}">الدورة التأسيسية الإنجليزية</a>
+            {% if teacher.google_refresh_token %}
+            <a class="btn ghost" href="{{ url_for('teacher_google_connect') }}">إعادة ربط Google</a>
+            {% else %}
+            <a class="btn primary" href="{{ url_for('teacher_google_connect') }}">ربط حساب Google</a>
+            {% endif %}
         </div>
     </div>
 </section>
@@ -18,7 +23,7 @@
     <div class="panel">
         <h2>نظام الاشتراك</h2>
         <p><strong>محتوى الأستاذ:</strong> 3000 دينار شهرياً (300 ألف).</p>
-        <p><strong>الحصص المباشرة Zoom:</strong> 2000 دينار شهرياً لكل مادة (200 ألف).</p>
+        <p><strong>الحصص المباشرة Google Meet:</strong> 2000 دينار شهرياً لكل مادة (200 ألف).</p>
         <p>كل المدفوعات تتم في حساب TeacherAT، والإدارة تتولى قبول الاشتراكات ودفع مستحقات الأساتذة لاحقاً.</p>
     </div>
 
@@ -32,30 +37,30 @@
                 <p><strong>المادة:</strong> {{ subject_display_name(course.subject) }}</p>
                 <p><strong>النوع:</strong> {{ course.access_type }}</p>
                 <div class="hero-actions">
-                    <a class="btn primary" href="{{ url_for('teacher_create_zoom_meeting', course_id=course.id) }}">إنشاء حصة Zoom</a>
+                    <a class="btn primary" href="{{ url_for('teacher_create_google_meet', course_id=course.id) }}">إنشاء حصة Google Meet</a>
                 </div>
             </div>
             {% endfor %}
         {% else %}
-            <p>لا توجد دورات بعد. أنشئ دورة أولاً ثم أضف إليها حصص Zoom.</p>
+            <p>لا توجد دورات بعد. أنشئ دورة أولاً ثم أضف إليها حصص Google Meet.</p>
         {% endif %}
     </div>
 
     <div class="panel">
-        <h2>حصص Zoom</h2>
+        <h2>الحصص المباشرة</h2>
         {% if meetings %}
             {% for meeting in meetings %}
             <div class="question-card">
                 <h3>{{ meeting.topic }}</h3>
                 <p><strong>الوقت:</strong> {{ meeting.start_time }}</p>
                 <p><strong>الدورة:</strong> {{ meeting.course.title }}</p>
-                <p><strong>Meeting ID:</strong> {{ meeting.zoom_meeting_id }}</p>
-                {% if meeting.zoom_start_url %}<a class="btn primary" href="{{ meeting.zoom_start_url }}" target="_blank">ابدأ الحصة كأستاذ</a>{% endif %}
-                {% if meeting.zoom_join_url %}<a class="btn ghost" href="{{ meeting.zoom_join_url }}" target="_blank">رابط دخول التلاميذ</a>{% endif %}
+                <p><strong>المنصة:</strong> {{ "Google Meet" if meeting.provider == "google_meet" else "Zoom" }}</p>
+                {% if meeting.zoom_start_url %}<a class="btn primary" href="{{ meeting.zoom_start_url }}" target="_blank">فتح الحصة</a>{% endif %}
+                {% if meeting.zoom_join_url %}<a class="btn ghost" href="{{ meeting.zoom_join_url }}" target="_blank">رابط الحصة</a>{% endif %}
             </div>
             {% endfor %}
         {% else %}
-            <p>لا توجد حصص Zoom بعد.</p>
+            <p>لا توجد حصص مباشرة بعد.</p>
         {% endif %}
     </div>
 

@@ -12,7 +12,7 @@ from io import BytesIO
 import logging
 from werkzeug.utils import secure_filename
 
-from flask import Flask, render_template, request, redirect, url_for, send_file, abort
+from flask import Flask, render_template, request, redirect, url_for, send_file, abort, session
 from flask_login import LoginManager, current_user, login_required, login_user, logout_user
 
 from models import db, User, StudentProfile, TeacherProfile, Course, Enrollment, ZoomMeeting, SubscriptionRequest, ContentGrade, ContentStream, ContentSubject, ContentTerm, ContentUnit, ContentLesson, LessonFile, ContentDeletionRequest, PasswordResetRequest
@@ -20,6 +20,15 @@ from zoom_service import create_zoom_meeting, zoom_config_status
 from db_config import database_uri
 from security_utils import configure_security
 from storage_service import save_private_upload, read_private_reference, StorageError, storage_status
+from google_meet_service import (
+    GoogleMeetError,
+    google_configured,
+    build_google_authorization_url,
+    exchange_code_for_refresh_token,
+    encrypt_refresh_token,
+    decrypt_refresh_token,
+    create_google_meet_event,
+)
 
 app = Flask(__name__)
 
@@ -2428,6 +2437,153 @@ def teacher_create_course():
     )
 
 
+@app.route("/teacher/google/connect")
+@login_required
+def teacher_google_connect():
+    teacher = teacher_required()
+    if not teacher:
+        return render_template("404.html", message="هذه الصفحة خاصة بالأساتذة المقبولين.", alpha_state="try_again"), 403
+
+    if not google_configured():
+        return render_template(
+            "page.html",
+            title="إعداد Google غير مكتمل",
+            content="تحقق الإدارة من GOOGLE_CLIENT_ID و GOOGLE_CLIENT_SECRET و GOOGLE_REDIRECT_URI في Vercel.",
+            alpha_state="try_again",
+        ), 503
+
+    authorization_url, state = build_google_authorization_url()
+    session["google_oauth_state"] = state
+    session["google_oauth_teacher_id"] = teacher.id
+    return redirect(authorization_url)
+
+
+@app.route("/auth/google/callback")
+@login_required
+def google_oauth_callback():
+    teacher = teacher_required()
+    if not teacher:
+        return render_template("404.html", message="هذه الصفحة خاصة بالأساتذة المقبولين.", alpha_state="try_again"), 403
+
+    expected_state = session.pop("google_oauth_state", None)
+    expected_teacher_id = session.pop("google_oauth_teacher_id", None)
+    received_state = request.args.get("state")
+
+    if not expected_state or received_state != expected_state or expected_teacher_id != teacher.id:
+        return render_template(
+            "page.html",
+            title="تعذر ربط Google",
+            content="تعذر التحقق من جلسة الربط. أعد المحاولة من لوحة الأستاذ.",
+            alpha_state="try_again",
+        ), 400
+
+    if request.args.get("error"):
+        return render_template(
+            "page.html",
+            title="لم يتم ربط Google",
+            content="لم يتم منح TeacherAT الصلاحية المطلوبة. يمكنك إعادة المحاولة من لوحة الأستاذ.",
+            alpha_state="try_again",
+        ), 400
+
+    code = request.args.get("code", "").strip()
+    if not code:
+        return render_template("page.html", title="تعذر ربط Google", content="لم يصل رمز التفويض من Google.", alpha_state="try_again"), 400
+
+    try:
+        refresh_token = exchange_code_for_refresh_token(code)
+        teacher.google_refresh_token = encrypt_refresh_token(refresh_token, app.config["SECRET_KEY"])
+        teacher.google_connected_at = datetime.utcnow()
+        db.session.commit()
+    except GoogleMeetError as exc:
+        logger.exception("Google OAuth callback failed")
+        return render_template(
+            "page.html",
+            title="تعذر ربط Google",
+            content=str(exc),
+            alpha_state="try_again",
+        ), 503
+
+    return render_template(
+        "page.html",
+        title="تم ربط Google بنجاح",
+        content="أصبح بإمكانك الآن إنشاء حصص Google Meet من TeacherAT.",
+        action_url=url_for("teacher_dashboard"),
+        action_label="العودة إلى لوحة الأستاذ",
+        alpha_state="success",
+    )
+
+
+@app.route("/teacher/course/<int:course_id>/google-meet/create", methods=["GET", "POST"])
+@login_required
+def teacher_create_google_meet(course_id):
+    teacher = teacher_required()
+    if not teacher:
+        return render_template("404.html", message="ليست لديك صلاحية لإنشاء حصة Google Meet.", alpha_state="try_again"), 403
+
+    course = Course.query.get_or_404(course_id)
+    if course.teacher_id != teacher.id:
+        return render_template("404.html", message="هذه الدورة لا تخص حسابك.", alpha_state="try_again"), 403
+
+    if not teacher.google_refresh_token:
+        return render_template(
+            "page.html",
+            title="اربط حساب Google أولاً",
+            content="قبل إنشاء حصة Google Meet، اربط حساب Google الخاص بك مرة واحدة.",
+            action_url=url_for("teacher_google_connect"),
+            action_label="ربط حساب Google",
+            alpha_state="guide",
+        )
+
+    if request.method == "POST":
+        topic = request.form.get("topic", "").strip()
+        start_time = request.form.get("start_time", "").strip()
+        try:
+            duration = int(request.form.get("duration", 60) or 60)
+        except (TypeError, ValueError):
+            duration = 60
+        duration = max(15, min(duration, 240))
+
+        if not topic or not start_time:
+            return render_template("teacher/create_google_meet.html", course=course, error="يرجى إدخال عنوان الحصة ووقت البداية.", alpha_state="try_again")
+
+        try:
+            refresh_token = decrypt_refresh_token(teacher.google_refresh_token, app.config["SECRET_KEY"])
+            meet_data = create_google_meet_event(
+                refresh_token=refresh_token,
+                topic=topic,
+                start_time=start_time,
+                duration=duration,
+                description=f"TeacherAT - {course.title}",
+            )
+        except GoogleMeetError as exc:
+            logger.exception("Google Meet creation failed")
+            return render_template(
+                "page.html",
+                title="تعذر إنشاء Google Meet",
+                content=f"{exc} إذا انتهت صلاحية الربط، أعد ربط حساب Google من لوحة الأستاذ.",
+                action_url=url_for("teacher_google_connect"),
+                action_label="إعادة ربط Google",
+                alpha_state="try_again",
+            ), 503
+
+        meeting = ZoomMeeting(
+            course_id=course.id,
+            teacher_id=teacher.id,
+            topic=topic,
+            start_time=start_time,
+            zoom_join_url=meet_data.get("meet_url"),
+            zoom_start_url=meet_data.get("meet_url"),
+            zoom_meeting_id=str(meet_data.get("event_id", "")),
+            provider="google_meet",
+            google_event_id=str(meet_data.get("event_id", "")),
+        )
+        db.session.add(meeting)
+        db.session.commit()
+        return redirect(url_for("teacher_dashboard"))
+
+    return render_template("teacher/create_google_meet.html", course=course, alpha_state="guide")
+
+
 @app.route("/teacher/course/<int:course_id>/zoom/create", methods=["GET", "POST"])
 @login_required
 def teacher_create_zoom_meeting(course_id):
@@ -2711,7 +2867,7 @@ def student_course_payment(course_id, subscription_type):
         price_label = LIVE_PRICE_LABEL
         existing_active = active_subscription(student.id, "live", course_id=course.id)
         existing_pending = pending_subscription(student.id, "live", course_id=course.id)
-        title = "اشتراك الحصص المباشرة Zoom"
+        title = "اشتراك الحصص المباشرة Google Meet"
 
     if existing_active:
         return redirect(url_for("student_dashboard"))
