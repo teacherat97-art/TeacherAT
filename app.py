@@ -52,6 +52,7 @@ ADMIN_EMAIL_INTERNAL = os.getenv("ADMIN_EMAIL", "teacherat97@gmail.com").strip()
 
 CONTENT_SUBSCRIPTION_PRICE_DZD = 1000
 LIVE_SUBSCRIPTION_PRICE_DZD = 2000
+SUBSCRIPTION_DURATION_DAYS = 31
 
 CONTENT_PRICE_LABEL = f"{CONTENT_SUBSCRIPTION_PRICE_DZD} دينار شهرياً"
 LIVE_PRICE_LABEL = f"{LIVE_SUBSCRIPTION_PRICE_DZD} دينار شهرياً لكل مادة"
@@ -288,7 +289,20 @@ def unique_subjects_for_dropdown(grade_id=None):
 # Subscription helpers
 # ============================================================
 
+def expire_due_subscriptions():
+    """Mark elapsed subscriptions as expired without disabling the student account."""
+    now = datetime.utcnow()
+    changed = SubscriptionRequest.query.filter(
+        SubscriptionRequest.status == "active",
+        SubscriptionRequest.expires_at.isnot(None),
+        SubscriptionRequest.expires_at < now,
+    ).update({SubscriptionRequest.status: "expired"}, synchronize_session=False)
+    if changed:
+        db.session.commit()
+
+
 def active_subscription(student_id, subscription_type, teacher_id=None, course_id=None):
+    expire_due_subscriptions()
     query = SubscriptionRequest.query.filter_by(
         student_id=student_id,
         subscription_type=subscription_type,
@@ -1764,7 +1778,7 @@ def protected_lesson_file(file_id):
     lesson_file = LessonFile.query.get_or_404(file_id)
     lesson = lesson_file.lesson
     allowed = False
-    premium_required = lesson.access_type == "premium" or lesson_file.access_type == "premium"
+    premium_required = lesson.access_type == "premium" and lesson_file.access_type == "premium"
 
     if not premium_required:
         allowed = True
@@ -3048,6 +3062,7 @@ def admin_subscriptions():
     if not admin_required():
         return render_template("404.html", message="ليست لديك صلاحية لفتح هذه الصفحة.", alpha_state="try_again"), 403
 
+    expire_due_subscriptions()
     requests = SubscriptionRequest.query.order_by(SubscriptionRequest.created_at.desc()).all()
 
     return render_template(
@@ -3068,7 +3083,7 @@ def approve_subscription_request(request_id):
         return redirect(url_for("admin_subscriptions"))
     request_item.status = "active"
     request_item.starts_at = datetime.utcnow()
-    request_item.expires_at = datetime.utcnow() + timedelta(days=30)
+    request_item.expires_at = request_item.starts_at + timedelta(days=SUBSCRIPTION_DURATION_DAYS)
 
     if request_item.subscription_type == "live" and request_item.course_id:
         existing = Enrollment.query.filter_by(
@@ -3103,6 +3118,21 @@ def reject_subscription_request(request_id):
     return redirect(url_for("admin_subscriptions"))
 
 
+@app.route("/admin/subscription/<int:request_id>/cancel", methods=["POST"])
+@login_required
+def cancel_subscription_request(request_id):
+    if not admin_required():
+        return render_template("404.html", message="ليست لديك صلاحية لفتح هذه الصفحة.", alpha_state="try_again"), 403
+
+    request_item = SubscriptionRequest.query.get_or_404(request_id)
+    if request_item.status == "active":
+        request_item.status = "cancelled"
+        request_item.expires_at = datetime.utcnow()
+        db.session.commit()
+
+    return redirect(url_for("admin_subscriptions"))
+
+
 @app.route("/english-foundation")
 @login_required
 def english_foundation():
@@ -3125,11 +3155,16 @@ def admin_payments():
     if not admin_required():
         return render_template("404.html", message="ليست لديك صلاحية لفتح هذه الصفحة.", alpha_state="try_again"), 403
 
+    expire_due_subscriptions()
     requests = SubscriptionRequest.query.order_by(SubscriptionRequest.created_at.desc()).all()
     active_requests = [req for req in requests if req.status == "active"]
     pending_requests = [req for req in requests if req.status == "pending"]
     rejected_requests = [req for req in requests if req.status == "rejected"]
-    total_revenue = sum(req.price_dzd or 0 for req in active_requests)
+    expired_requests = [req for req in requests if req.status == "expired"]
+    cancelled_requests = [req for req in requests if req.status == "cancelled"]
+    # Revenue is based on approved payments, including subscriptions that later expire or are cancelled.
+    paid_requests = [req for req in requests if req.status in {"active", "expired", "cancelled"}]
+    total_revenue = sum(req.price_dzd or 0 for req in paid_requests)
 
     return render_template(
         "admin/payments.html",
@@ -3137,6 +3172,8 @@ def admin_payments():
         active_count=len(active_requests),
         pending_count=len(pending_requests),
         rejected_count=len(rejected_requests),
+        expired_count=len(expired_requests),
+        cancelled_count=len(cancelled_requests),
         total_revenue=total_revenue,
         alpha_state="guide"
     )
