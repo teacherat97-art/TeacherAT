@@ -2,25 +2,21 @@ from __future__ import annotations
 
 import base64
 import hashlib
+import logging
 import os
 import secrets
-import time
-import uuid
-from datetime import datetime, timedelta
 from urllib.parse import urlencode
 
 import requests
 from cryptography.fernet import Fernet, InvalidToken
-import logging
-
-logger = logging.getLogger("teacherat.google_meet")
 
 
 GOOGLE_AUTH_URL = "https://accounts.google.com/o/oauth2/v2/auth"
 GOOGLE_TOKEN_URL = "https://oauth2.googleapis.com/token"
-GOOGLE_CALENDAR_EVENTS_URL = "https://www.googleapis.com/calendar/v3/calendars/primary/events"
-GOOGLE_SCOPE = "https://www.googleapis.com/auth/calendar.events.owned"
-GOOGLE_TIMEZONE = os.getenv("GOOGLE_CALENDAR_TIMEZONE", "Africa/Algiers")
+GOOGLE_MEET_SPACES_URL = "https://meet.googleapis.com/v2/spaces"
+GOOGLE_SCOPE = "https://www.googleapis.com/auth/meetings.space.created"
+
+logger = logging.getLogger("teacherat.google_meet")
 
 
 class GoogleMeetError(RuntimeError):
@@ -54,7 +50,6 @@ def build_google_authorization_url() -> tuple[str, str]:
         "scope": GOOGLE_SCOPE,
         "access_type": "offline",
         "include_granted_scopes": "true",
-        # Ensures a refresh token is issued when the teacher explicitly reconnects.
         "prompt": "consent",
         "state": state,
     }
@@ -83,10 +78,13 @@ def exchange_code_for_refresh_token(code: str) -> str:
         raise GoogleMeetError(
             f"رفض Google إكمال عملية الربط (HTTP {response.status_code}). أعد المحاولة من لوحة الأستاذ."
         )
+
     data = response.json()
     refresh_token = data.get("refresh_token")
     if not refresh_token:
-        raise GoogleMeetError("لم يرسل Google رمز التحديث. أعد ربط الحساب ووافق على الصلاحيات المطلوبة.")
+        raise GoogleMeetError(
+            "لم يرسل Google رمز التحديث. أعد ربط الحساب ووافق على صلاحية Google Meet المطلوبة."
+        )
     return refresh_token
 
 
@@ -127,52 +125,31 @@ def _access_token(refresh_token: str) -> str:
         raise GoogleMeetError(
             f"تعذر تحديث صلاحية Google (HTTP {response.status_code}). أعد ربط حساب Google."
         )
+
     token = response.json().get("access_token")
     if not token:
         raise GoogleMeetError("لم يتمكن Google من إصدار رمز وصول جديد.")
     return token
 
 
-def _meeting_url(event: dict) -> str | None:
-    if event.get("hangoutLink"):
-        return event["hangoutLink"]
-    for entry in (event.get("conferenceData") or {}).get("entryPoints") or []:
-        if entry.get("entryPointType") == "video" and entry.get("uri"):
-            return entry["uri"]
-    return None
-
-
-def create_google_meet_event(*, refresh_token: str, topic: str, start_time: str, duration: int, description: str = "") -> dict:
+def create_google_meet_space(*, refresh_token: str) -> dict:
+    """Create a Google Meet meeting space immediately using Meet REST API."""
     access_token = _access_token(refresh_token)
-    try:
-        start_dt = datetime.fromisoformat(start_time)
-    except ValueError as exc:
-        raise GoogleMeetError("وقت بداية الحصة غير صحيح.") from exc
-    end_dt = start_dt + timedelta(minutes=duration)
-
-    body = {
-        "summary": topic,
-        "description": description,
-        "start": {"dateTime": start_dt.isoformat(timespec="minutes"), "timeZone": GOOGLE_TIMEZONE},
-        "end": {"dateTime": end_dt.isoformat(timespec="minutes"), "timeZone": GOOGLE_TIMEZONE},
-        "conferenceData": {
-            "createRequest": {
-                "requestId": uuid.uuid4().hex,
-                "conferenceSolutionKey": {"type": "hangoutsMeet"},
-            }
-        },
+    headers = {
+        "Authorization": f"Bearer {access_token}",
+        "Content-Type": "application/json",
     }
-    headers = {"Authorization": f"Bearer {access_token}", "Content-Type": "application/json"}
+
     response = requests.post(
-        GOOGLE_CALENDAR_EVENTS_URL,
-        params={"conferenceDataVersion": 1},
+        GOOGLE_MEET_SPACES_URL,
         headers=headers,
-        json=body,
+        json={},
         timeout=25,
     )
+
     if not response.ok:
         logger.error(
-            "Google Calendar event creation failed: status=%s body=%s",
+            "Google Meet space creation failed: status=%s body=%s",
             response.status_code,
             response.text[:4000],
         )
@@ -182,40 +159,26 @@ def create_google_meet_event(*, refresh_token: str, topic: str, start_time: str,
             err = payload.get("error") or {}
             message = err.get("message") or ""
             status = err.get("status") or ""
-            reason = ""
-            errors = err.get("errors") or []
-            if errors and isinstance(errors, list):
-                reason = errors[0].get("reason") or ""
-            parts = [p for p in [status, reason, message] if p]
+            parts = [p for p in [status, message] if p]
             details = " | ".join(parts)
         except Exception:
             details = response.text[:500]
 
         suffix = f" — {details}" if details else ""
         raise GoogleMeetError(
-            f"تعذر إنشاء الحدث في Google Calendar (HTTP {response.status_code}){suffix}"
+            f"تعذر إنشاء مساحة Google Meet (HTTP {response.status_code}){suffix}"
         )
 
-    event = response.json()
-    event_id = event.get("id")
-    meet_url = _meeting_url(event)
+    space = response.json()
+    meet_url = space.get("meetingUri")
+    space_name = space.get("name")
+    meeting_code = space.get("meetingCode")
 
-    # Conference generation can be asynchronous. Briefly poll the event if needed.
-    if event_id and not meet_url:
-        event_url = f"{GOOGLE_CALENDAR_EVENTS_URL}/{event_id}"
-        for _ in range(4):
-            time.sleep(0.5)
-            check = requests.get(event_url, headers={"Authorization": f"Bearer {access_token}"}, timeout=15)
-            if not check.ok:
-                break
-            event = check.json()
-            meet_url = _meeting_url(event)
-            if meet_url:
-                break
+    if not meet_url or not space_name:
+        raise GoogleMeetError("أعاد Google استجابة غير مكتملة ولم يتم إنشاء رابط Meet.")
 
-    if not event_id:
-        raise GoogleMeetError("أنشأ Google استجابة غير مكتملة للحصة.")
-    if not meet_url:
-        raise GoogleMeetError("تم إنشاء الحدث، لكن رابط Google Meet لم يجهز بعد. افتح Google Calendar وتحقق من الحدث.")
-
-    return {"event_id": event_id, "meet_url": meet_url, "calendar_url": event.get("htmlLink")}
+    return {
+        "space_name": space_name,
+        "meeting_code": meeting_code or "",
+        "meet_url": meet_url,
+    }

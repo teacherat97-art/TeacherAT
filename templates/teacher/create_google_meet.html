@@ -1,14 +1,23 @@
 {% extends "base.html" %}
 {% block content %}
-<section class="page-hero"><div><h1>إنشاء حصة Google Meet</h1><p>{{ course.title }}</p></div></section>
-<section class="section"><div class="panel">
-{% if error %}<div class="question-card"><p>{{ error }}</p></div>{% endif %}
-<form method="POST">
-<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
-<label>عنوان الحصة</label><input class="text-answer" type="text" name="topic" required>
-<br><br><label>وقت البداية</label><input class="text-answer" type="datetime-local" name="start_time" required>
-<br><br><label>المدة بالدقائق</label><input class="text-answer" type="number" name="duration" value="60" min="15" max="240" required>
-<br><br><button class="btn primary" type="submit">إنشاء رابط Google Meet</button>
-<a class="btn ghost" href="{{ url_for('teacher_dashboard') }}">العودة</a>
-</form></div></section>
+<section class="page-hero">
+  <div>
+    <h1>بدء حصة Google Meet الآن</h1>
+    <p>{{ course.title }}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="panel">
+    <p>لا تحتاج إلى تحديد تاريخ أو ساعة. عند الضغط على الزر سيُنشئ TeacherAT رابط Google Meet فوراً.</p>
+    <form method="POST">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <label>عنوان الحصة</label>
+      <input class="text-answer" type="text" name="topic" value="{{ course.title }}" required>
+      <br><br>
+      <button class="btn primary" type="submit">بدء حصة Google Meet الآن</button>
+      <a class="btn ghost" href="{{ url_for('teacher_dashboard') }}">العودة</a>
+    </form>
+  </div>
+</section>
 {% endblock %}

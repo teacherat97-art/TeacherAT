@@ -27,7 +27,7 @@ from google_meet_service import (
     exchange_code_for_refresh_token,
     encrypt_refresh_token,
     decrypt_refresh_token,
-    create_google_meet_event,
+    create_google_meet_space,
 )
 
 app = Flask(__name__)
@@ -2528,60 +2528,61 @@ def teacher_create_google_meet(course_id):
         return render_template(
             "page.html",
             title="اربط حساب Google أولاً",
-            content="قبل إنشاء حصة Google Meet، اربط حساب Google الخاص بك مرة واحدة.",
+            content="قبل بدء حصة Google Meet، اربط حساب Google الخاص بك مرة واحدة.",
             action_url=url_for("teacher_google_connect"),
             action_label="ربط حساب Google",
             alpha_state="guide",
         )
 
     if request.method == "POST":
-        topic = request.form.get("topic", "").strip()
-        start_time = request.form.get("start_time", "").strip()
-        try:
-            duration = int(request.form.get("duration", 60) or 60)
-        except (TypeError, ValueError):
-            duration = 60
-        duration = max(15, min(duration, 240))
-
-        if not topic or not start_time:
-            return render_template("teacher/create_google_meet.html", course=course, error="يرجى إدخال عنوان الحصة ووقت البداية.", alpha_state="try_again")
+        topic = request.form.get("topic", "").strip() or course.title
 
         try:
-            refresh_token = decrypt_refresh_token(teacher.google_refresh_token, app.config["SECRET_KEY"])
-            meet_data = create_google_meet_event(
-                refresh_token=refresh_token,
-                topic=topic,
-                start_time=start_time,
-                duration=duration,
-                description=f"TeacherAT - {course.title}",
+            refresh_token = decrypt_refresh_token(
+                teacher.google_refresh_token,
+                app.config["SECRET_KEY"],
             )
+            meet_data = create_google_meet_space(refresh_token=refresh_token)
         except GoogleMeetError as exc:
-            logger.exception("Google Meet creation failed")
+            logger.exception("Google Meet instant creation failed")
             return render_template(
                 "page.html",
-                title="تعذر إنشاء Google Meet",
-                content=f"{exc} إذا انتهت صلاحية الربط، أعد ربط حساب Google من لوحة الأستاذ.",
+                title="تعذر بدء Google Meet",
+                content=f"{exc} أعد ربط حساب Google إذا كانت الصلاحية قديمة.",
                 action_url=url_for("teacher_google_connect"),
                 action_label="إعادة ربط Google",
                 alpha_state="try_again",
             ), 503
 
+        started_at = datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")
         meeting = ZoomMeeting(
             course_id=course.id,
             teacher_id=teacher.id,
             topic=topic,
-            start_time=start_time,
+            start_time=started_at,
             zoom_join_url=meet_data.get("meet_url"),
             zoom_start_url=meet_data.get("meet_url"),
-            zoom_meeting_id=str(meet_data.get("event_id", "")),
+            zoom_meeting_id=str(meet_data.get("meeting_code", "")),
             provider="google_meet",
-            google_event_id=str(meet_data.get("event_id", "")),
+            google_event_id=str(meet_data.get("space_name", "")),
         )
         db.session.add(meeting)
         db.session.commit()
-        return redirect(url_for("teacher_dashboard"))
 
-    return render_template("teacher/create_google_meet.html", course=course, alpha_state="guide")
+        return render_template(
+            "page.html",
+            title="تم إنشاء الحصة",
+            content="تم إنشاء Google Meet بنجاح. يمكنك دخول الحصة الآن، وسيظهر الرابط للتلاميذ المسموح لهم بحضور الحصص المباشرة.",
+            action_url=meet_data.get("meet_url"),
+            action_label="بدء الحصة الآن",
+            alpha_state="success",
+        )
+
+    return render_template(
+        "teacher/create_google_meet.html",
+        course=course,
+        alpha_state="guide",
+    )
 
 
 @app.route("/teacher/course/<int:course_id>/zoom/create", methods=["GET", "POST"])

@@ -37,7 +37,7 @@
                 <p><strong>المادة:</strong> {{ subject_display_name(course.subject) }}</p>
                 <p><strong>النوع:</strong> {{ course.access_type }}</p>
                 <div class="hero-actions">
-                    <a class="btn primary" href="{{ url_for('teacher_create_google_meet', course_id=course.id) }}">إنشاء حصة Google Meet</a>
+                    <a class="btn primary" href="{{ url_for('teacher_create_google_meet', course_id=course.id) }}">بدء حصة Google Meet الآن</a>
                 </div>
             </div>
             {% endfor %}
@@ -52,7 +52,7 @@
             {% for meeting in meetings %}
             <div class="question-card">
                 <h3>{{ meeting.topic }}</h3>
-                <p><strong>الوقت:</strong> {{ meeting.start_time }}</p>
+                <p><strong>بدأت/أُنشئت:</strong> {{ meeting.start_time }}</p>
                 <p><strong>الدورة:</strong> {{ meeting.course.title }}</p>
                 <p><strong>المنصة:</strong> {{ "Google Meet" if meeting.provider == "google_meet" else "Zoom" }}</p>
                 {% if meeting.zoom_start_url %}<a class="btn primary" href="{{ meeting.zoom_start_url }}" target="_blank">فتح الحصة</a>{% endif %}
