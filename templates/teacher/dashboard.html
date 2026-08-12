@@ -22,8 +22,8 @@
 
     <div class="panel">
         <h2>نظام الاشتراك</h2>
-        <p><strong>محتوى الأستاذ:</strong> 3000 دينار شهرياً (300 ألف).</p>
-        <p><strong>الحصص المباشرة Google Meet:</strong> 2000 دينار شهرياً لكل مادة (200 ألف).</p>
+        <p><strong>محتوى الأستاذ:</strong> {{ CONTENT_PRICE_LABEL }} (100 ألف).</p>
+        <p><strong>الحصص المباشرة:</strong> {{ LIVE_PRICE_LABEL }} (200 ألف) — حصتان أسبوعياً.</p>
         <p>كل المدفوعات تتم في حساب TeacherAT، والإدارة تتولى قبول الاشتراكات ودفع مستحقات الأساتذة لاحقاً.</p>
     </div>
 
@@ -54,7 +54,7 @@
                 <h3>{{ meeting.topic }}</h3>
                 <p><strong>بدأت/أُنشئت:</strong> {{ meeting.start_time }}</p>
                 <p><strong>الدورة:</strong> {{ meeting.course.title }}</p>
-                <p><strong>المنصة:</strong> {{ "Google Meet" if meeting.provider == "google_meet" else "Zoom" }}</p>
+                <p><strong>المنصة:</strong> {{ "Google Meet" if meeting.provider == "google_meet" else "حصة مباشرة قديمة" }}</p>
                 {% if meeting.zoom_start_url %}<a class="btn primary" href="{{ meeting.zoom_start_url }}" target="_blank">فتح الحصة</a>{% endif %}
                 {% if meeting.zoom_join_url %}<a class="btn ghost" href="{{ meeting.zoom_join_url }}" target="_blank">رابط الحصة</a>{% endif %}
             </div>

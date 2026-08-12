@@ -1,17 +1,1 @@
-{% extends "base.html" %}
-{% set title = "إنشاء حصة Zoom" %}
-{% block content %}
-<section class="page-hero"><div><h1>إنشاء حصة Zoom</h1><p>الدورة: {{ course.title }}</p></div></section>
-<section class="section"><div class="panel" style="max-width:850px;margin:auto;">
-<form method="POST">
-<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
-<label>عنوان الحصة</label>
-<input type="text" name="topic" class="text-answer" placeholder="مثال: Lesson 1 - My Family" required><br><br>
-<label>وقت البداية</label>
-<input type="datetime-local" name="start_time" class="text-answer" required><br><br>
-<label>المدة بالدقائق</label>
-<input type="number" name="duration" class="text-answer" value="60" min="15" max="240" required><br><br>
-<button class="btn primary" type="submit">إنشاء الاجتماع في Zoom</button>
-<a class="btn ghost" href="{{ url_for('teacher_dashboard') }}">رجوع</a>
-</form></div></section>
-{% endblock %}
+{% extends 'base.html' %}{% block content %}<section class='section'><div class='panel'><h2>الحصص المباشرة</h2><p>انتقل إلى لوحة الأستاذ لبدء حصة مباشرة عبر Google Meet.</p><a class='btn primary' href="{{ url_for('teacher_dashboard') }}">لوحة الأستاذ</a></div></section>{% endblock %}

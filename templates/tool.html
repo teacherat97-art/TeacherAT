@@ -1,31 +1,4 @@
-{% extends "base.html" %}
-{% set title = "الأداة التعليمية TeacherAT" %}
-{% block content %}
-<section class="page-hero">
-  <div>
-    <h1>الأداة التعليمية TeacherAT</h1>
-    <p>اختر السنة الدراسية للوصول إلى المحتوى التفاعلي المنظم في ملفات الأداة التعليمية.</p>
-    <form class="search-box" action="{{ url_for('search') }}" method="get">
-      <input name="q" placeholder="ابحث عن مادة أو درس..." required>
-      <button>بحث ذكي</button>
-    </form>
-  </div>
-  <div class="alpha-guide alpha-{{ alpha_state or 'welcome' }}">
-    <div class="alpha-bubble">{{ alpha_states.get(alpha_state or 'welcome', alpha_states.welcome) }}</div>
-    <img src="{{ url_for('static', filename=alpha_image_for_state(alpha_state or 'welcome')) }}" alt="Alpha AT">
-  </div>
-</section>
-
-<section class="section">
-  <h2>اختر السنة الدراسية</h2>
-  <div class="cards">
-    {% for grade in grades %}
-    <a class="card magnetic" href="{{ url_for('grade_page', grade_id=grade.grade_id) }}">
-      <span class="card-number">{{ grade.grade_number }}</span>
-      <h3>{{ grade.name_ar }}</h3>
-      <p dir="ltr">{{ grade.name_en }}</p>
-    </a>
-    {% endfor %}
-  </div>
-</section>
-{% endblock %}
+{% extends "base.html" %}{% set title = "الأداة التعليمية TeacherAT" %}{% block content %}
+<section class="page-hero"><div><span class="lesson-label">اختبر نفسك</span><h1>الأداة التعليمية TeacherAT</h1><p>الأداة منفصلة عن دروس الأساتذة. اختر مستواك لتحل تمارين واختبارات تفاعلية وتحصل على النقاط والتصحيح الفوري.</p>{% if current_user.is_authenticated and current_user.role == "student" %}<p><strong>ملاحظة:</strong> يعرض لك TeacherAT أداة مستواك الدراسي المسجل فقط.</p>{% endif %}</div><div class="alpha-guide alpha-{{ alpha_state or 'guide' }}"><div class="alpha-bubble">حلّ، صحّح، واعرف أين تحتاج إلى مراجعة.</div><img src="{{ url_for('static', filename=alpha_image_for_state('quiz')) }}" alt="Alpha AT"></div></section>
+<section class="section"><h2>المستويات الدراسية</h2><div class="cards">{% for level in tool_levels %}{% if level.available %}<a class="card magnetic" href="{{ url_for('grade_page', grade_id=level.route_grade_id) }}"><span class="lesson-label">متاح الآن</span><h3>{{ level.name_ar }}</h3><p dir="ltr">{{ level.name_en }}</p><p>تمارين، اختبارات، نقاط وتصحيح.</p></a>{% else %}<div class="card" style="opacity:.62"><span class="lesson-label">قريباً</span><h3>{{ level.name_ar }}</h3><p dir="ltr">{{ level.name_en }}</p><p>سيُضاف محتوى الاختبارات لهذا المستوى تدريجياً.</p></div>{% endif %}{% endfor %}</div></section>
+<section class="section"><div class="panel"><h2>كيف تعمل الأداة؟</h2><p>اختر الدرس، ادخل إلى الاختبار، أجب عن الأسئلة، ثم تحصل مباشرة على نتيجتك وتصحيح إجاباتك. ويمكن لاحقاً إضافة تحليل ذكي لنقاط القوة والضعف.</p></div></section>{% endblock %}

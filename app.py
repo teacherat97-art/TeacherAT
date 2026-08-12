@@ -16,7 +16,6 @@ from flask import Flask, render_template, request, redirect, url_for, send_file,
 from flask_login import LoginManager, current_user, login_required, login_user, logout_user
 
 from models import db, User, StudentProfile, TeacherProfile, Course, Enrollment, ZoomMeeting, SubscriptionRequest, ContentGrade, ContentStream, ContentSubject, ContentTerm, ContentUnit, ContentLesson, LessonFile, ContentDeletionRequest, PasswordResetRequest
-from zoom_service import create_zoom_meeting, zoom_config_status
 from db_config import database_uri
 from security_utils import configure_security
 from storage_service import save_private_upload, read_private_reference, StorageError, storage_status
@@ -51,8 +50,8 @@ CATALOG_FILE = DATA_DIR / "catalog.json"
 SETTINGS_FILE = CONFIG_DIR / "settings.json"
 ADMIN_EMAIL_INTERNAL = os.getenv("ADMIN_EMAIL", "teacherat97@gmail.com").strip().lower()
 
-CONTENT_SUBSCRIPTION_PRICE_DZD = int(os.getenv("CONTENT_SUBSCRIPTION_PRICE_DZD", "3000"))
-LIVE_SUBSCRIPTION_PRICE_DZD = int(os.getenv("LIVE_SUBSCRIPTION_PRICE_DZD", "2000"))
+CONTENT_SUBSCRIPTION_PRICE_DZD = 1000
+LIVE_SUBSCRIPTION_PRICE_DZD = 2000
 
 CONTENT_PRICE_LABEL = f"{CONTENT_SUBSCRIPTION_PRICE_DZD} دينار شهرياً"
 LIVE_PRICE_LABEL = f"{LIVE_SUBSCRIPTION_PRICE_DZD} دينار شهرياً لكل مادة"
@@ -379,6 +378,51 @@ def foundation_grade_ids():
 
 def is_foundation_grade(grade_id):
     return str(grade_id or "").startswith("english_foundation_")
+
+
+TOOL_LEVEL_DEFINITIONS = [
+    {"grade_id": "1AP", "stage": "primary", "name_ar": "السنة الأولى ابتدائي", "name_en": "1st Primary"},
+    {"grade_id": "2AP", "stage": "primary", "name_ar": "السنة الثانية ابتدائي", "name_en": "2nd Primary"},
+    {"grade_id": "3AP", "stage": "primary", "name_ar": "السنة الثالثة ابتدائي", "name_en": "3rd Primary"},
+    {"grade_id": "4AP", "stage": "primary", "name_ar": "السنة الرابعة ابتدائي", "name_en": "4th Primary"},
+    {"grade_id": "5AP", "stage": "primary", "name_ar": "السنة الخامسة ابتدائي", "name_en": "5th Primary"},
+    {"grade_id": "1MS", "stage": "middle", "name_ar": "السنة الأولى متوسط", "name_en": "1st Middle"},
+    {"grade_id": "2MS", "stage": "middle", "name_ar": "السنة الثانية متوسط", "name_en": "2nd Middle"},
+    {"grade_id": "3MS", "stage": "middle", "name_ar": "السنة الثالثة متوسط", "name_en": "3rd Middle"},
+    {"grade_id": "4MS", "stage": "middle", "name_ar": "السنة الرابعة متوسط", "name_en": "4th Middle"},
+    {"grade_id": "1AS", "stage": "secondary", "name_ar": "السنة الأولى ثانوي", "name_en": "1st Secondary"},
+    {"grade_id": "2AS", "stage": "secondary", "name_ar": "السنة الثانية ثانوي", "name_en": "2nd Secondary"},
+    {"grade_id": "3AS", "stage": "secondary", "name_ar": "السنة الثالثة ثانوي", "name_en": "3rd Secondary"},
+]
+
+
+def tool_levels_for_view():
+    available = {}
+    for grade in get_grades():
+        available[normalize_student_grade(grade.get("grade_id"))] = grade
+
+    student_grade = None
+    if current_user.is_authenticated and getattr(current_user, "role", None) == "student" and current_user.student_profile:
+        student_grade = normalize_student_grade(current_user.student_profile.grade)
+
+    result = []
+    for definition in TOOL_LEVEL_DEFINITIONS:
+        if student_grade and definition["grade_id"] != student_grade:
+            continue
+        row = dict(definition)
+        catalog_grade = available.get(definition["grade_id"])
+        row["available"] = bool(catalog_grade)
+        row["route_grade_id"] = catalog_grade.get("grade_id") if catalog_grade else None
+        result.append(row)
+    return result
+
+
+def tool_grade_access_denied(grade_id):
+    if not current_user.is_authenticated or getattr(current_user, "role", None) != "student":
+        return False
+    if not current_user.student_profile:
+        return True
+    return normalize_student_grade(current_user.student_profile.grade) != normalize_student_grade(grade_id)
 
 
 
@@ -737,12 +781,30 @@ def inject_global_context():
 
 @app.route("/")
 def home():
-    return render_template("home.html", grades=get_grades(), alpha_state="welcome")
+    free_lessons = (
+        ContentLesson.query
+        .filter_by(access_type="free", publish_status="published")
+        .order_by(ContentLesson.created_at.desc())
+        .limit(6)
+        .all()
+    )
+    return render_template("home.html", free_lessons=free_lessons, alpha_state="welcome")
+
+
+@app.route("/free-lessons")
+def free_lessons():
+    lessons = (
+        ContentLesson.query
+        .filter_by(access_type="free", publish_status="published")
+        .order_by(ContentLesson.created_at.desc())
+        .all()
+    )
+    return render_template("free_lessons.html", lessons=lessons, alpha_state="lesson")
 
 
 @app.route("/tool")
 def tool():
-    return render_template("tool.html", grades=get_grades(), alpha_state="guide")
+    return render_template("tool.html", tool_levels=tool_levels_for_view(), alpha_state="guide")
 
 
 @app.route("/search")
@@ -896,7 +958,7 @@ def admin_system_status():
         database_ok=database_ok,
         database_kind=database_kind,
         storage=storage_status(),
-        zoom=zoom_config_status(),
+        google_meet_configured=google_configured(),
         on_vercel=bool(os.getenv("VERCEL")),
         alpha_state="guide",
     )
@@ -929,7 +991,13 @@ def admin_users():
     if not admin_required():
         return render_template("404.html", message="ليست لديك صلاحية لفتح هذه الصفحة.", alpha_state="try_again"), 403
     users = User.query.order_by(User.created_at.desc()).all()
-    return render_template("admin/users.html", users=users, alpha_state="guide")
+    return render_template(
+        "admin/users.html",
+        users=users,
+        primary_admin_id=primary_admin_user_id(),
+        can_manage_admin_roles=current_user_is_primary_admin(),
+        alpha_state="guide",
+    )
 
 
 @app.route("/admin/user/<int:user_id>/toggle", methods=["POST"])
@@ -942,6 +1010,43 @@ def admin_toggle_user(user_id):
         return redirect(url_for("admin_users"))
     user.is_active_account = not user.is_active_account
     db.session.commit()
+    return redirect(url_for("admin_users"))
+
+
+def primary_admin_user_id():
+    row = User.query.filter_by(role="admin").order_by(User.id.asc()).first()
+    return row.id if row else None
+
+
+def current_user_is_primary_admin():
+    return bool(current_user.is_authenticated and current_user.role == "admin" and current_user.id == primary_admin_user_id())
+
+
+@app.route("/admin/user/<int:user_id>/promote-admin", methods=["POST"])
+@login_required
+def admin_promote_teacher_to_admin(user_id):
+    if not current_user_is_primary_admin():
+        return render_template("404.html", message="ترقية المديرين متاحة للمدير الرئيسي فقط.", alpha_state="try_again"), 403
+    user = User.query.get_or_404(user_id)
+    teacher = user.teacher_profile
+    if user.role != "teacher" or not teacher or teacher.approval_status != "active" or not teacher.is_approved:
+        return redirect(url_for("admin_users"))
+    user.role = "admin"
+    db.session.commit()
+    return redirect(url_for("admin_users"))
+
+
+@app.route("/admin/user/<int:user_id>/demote-admin", methods=["POST"])
+@login_required
+def admin_demote_admin_to_teacher(user_id):
+    if not current_user_is_primary_admin():
+        return render_template("404.html", message="تغيير صلاحيات المديرين متاح للمدير الرئيسي فقط.", alpha_state="try_again"), 403
+    if user_id == current_user.id:
+        return redirect(url_for("admin_users"))
+    user = User.query.get_or_404(user_id)
+    if user.role == "admin" and user.teacher_profile:
+        user.role = "teacher"
+        db.session.commit()
     return redirect(url_for("admin_users"))
 
 
@@ -1581,14 +1686,13 @@ def admin_view_lesson(lesson_id):
 
 
 @app.route("/learn/lesson/<int:lesson_id>")
-@login_required
 def learn_lesson(lesson_id):
 
     lesson = ContentLesson.query.get_or_404(lesson_id)
 
     lesson_grade_id = get_lesson_grade_id(lesson)
 
-    if current_user.role == "student" and not student_can_access_grade(lesson_grade_id):
+    if current_user.is_authenticated and current_user.role == "student" and not student_can_access_grade(lesson_grade_id):
         return render_template(
             "404.html",
             message="هذا الدرس لا ينتمي إلى مستواك الدراسي.",
@@ -1622,6 +1726,16 @@ def learn_lesson(lesson_id):
                     can_access_premium = has_any_active_content_subscription(profile)
 
     if lesson.access_type == "premium" and not can_access_premium:
+        if not current_user.is_authenticated:
+            return render_template(
+                "page.html",
+                title="هذا الدرس خاص بالمشتركين",
+                content="سجّل الدخول أو أنشئ حساب تلميذ للاشتراك وفتح المحتوى الكامل.",
+                action_url=url_for("login"),
+                action_label="تسجيل الدخول",
+                alpha_state="locked",
+            ), 403
+
         if current_user.role == "student" and lesson.teacher_id:
             return render_template(
                 "page.html",
@@ -1646,23 +1760,22 @@ def learn_lesson(lesson_id):
     )
 
 @app.route("/lesson-file/<int:file_id>")
-@login_required
 def protected_lesson_file(file_id):
     lesson_file = LessonFile.query.get_or_404(file_id)
     lesson = lesson_file.lesson
     allowed = False
+    premium_required = lesson.access_type == "premium" or lesson_file.access_type == "premium"
 
-    if current_user.role == "admin":
+    if not premium_required:
         allowed = True
-    elif current_user.role == "teacher":
+    elif current_user.is_authenticated and current_user.role == "admin":
+        allowed = True
+    elif current_user.is_authenticated and current_user.role == "teacher":
         allowed = teacher_required() is not None
-    elif current_user.role == "student" and current_user.student_profile:
+    elif current_user.is_authenticated and current_user.role == "student" and current_user.student_profile:
         grade_id = get_lesson_grade_id(lesson)
         if student_can_access_grade(grade_id):
-            premium_required = lesson.access_type == "premium" or lesson_file.access_type == "premium"
-            if not premium_required:
-                allowed = True
-            elif lesson.teacher_id:
+            if lesson.teacher_id:
                 allowed = has_active_content_subscription(current_user.student_profile, lesson.teacher_id)
             else:
                 allowed = has_any_active_content_subscription(current_user.student_profile)
@@ -1871,6 +1984,9 @@ def content_secondary_tracks(year_key):
 
 @app.route("/<grade_id>")
 def grade_page(grade_id: str):
+    if tool_grade_access_denied(grade_id):
+        return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
+
     grade = get_grade(grade_id)
 
     if not grade:
@@ -1889,6 +2005,9 @@ def grade_page(grade_id: str):
 
 @app.route("/<grade_id>/<subject_id>")
 def subject_page(grade_id: str, subject_id: str):
+    if tool_grade_access_denied(grade_id):
+        return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
+
     grade = get_grade(grade_id)
     subject = get_subject(grade_id, subject_id)
     terms = get_terms(grade_id, subject_id)
@@ -1910,6 +2029,9 @@ def subject_page(grade_id: str, subject_id: str):
 
 @app.route("/<grade_id>/<subject_id>/<term_id>")
 def term_page(grade_id: str, subject_id: str, term_id: str):
+    if tool_grade_access_denied(grade_id):
+        return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
+
     grade = get_grade(grade_id)
     subject = get_subject(grade_id, subject_id)
     term = get_term(grade_id, subject_id, term_id)
@@ -1934,6 +2056,9 @@ def term_page(grade_id: str, subject_id: str, term_id: str):
 
 @app.route("/<grade_id>/<subject_id>/<term_id>/<unit_id>")
 def unit_page(grade_id: str, subject_id: str, term_id: str, unit_id: str):
+    if tool_grade_access_denied(grade_id):
+        return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
+
     grade = get_grade(grade_id)
     subject = get_subject(grade_id, subject_id)
     term = get_term(grade_id, subject_id, term_id)
@@ -1958,6 +2083,9 @@ def unit_page(grade_id: str, subject_id: str, term_id: str, unit_id: str):
 
 @app.route("/<grade_id>/<subject_id>/<term_id>/<unit_id>/<lesson_id>")
 def lesson_page(grade_id: str, subject_id: str, term_id: str, unit_id: str, lesson_id: str):
+    if tool_grade_access_denied(grade_id):
+        return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
+
     grade = get_grade(grade_id)
     subject = get_subject(grade_id, subject_id)
     term = get_term(grade_id, subject_id, term_id)
@@ -1998,6 +2126,9 @@ def lesson_page(grade_id: str, subject_id: str, term_id: str, unit_id: str, less
     )
 @app.route("/quiz/<grade_id>/<subject_id>/<term_id>/<unit_id>/<lesson_id>", methods=["GET", "POST"])
 def quiz_page(grade_id: str, subject_id: str, term_id: str, unit_id: str, lesson_id: str):
+    if tool_grade_access_denied(grade_id):
+        return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
+
     grade = get_grade(grade_id)
     subject = get_subject(grade_id, subject_id)
     term = get_term(grade_id, subject_id, term_id)
@@ -2588,75 +2719,8 @@ def teacher_create_google_meet(course_id):
 @app.route("/teacher/course/<int:course_id>/zoom/create", methods=["GET", "POST"])
 @login_required
 def teacher_create_zoom_meeting(course_id):
-    teacher = teacher_required()
-
-    if not teacher:
-        return render_template(
-            "404.html",
-            message="ليست لديك صلاحية لإنشاء حصة Zoom.",
-            alpha_state="try_again"
-        ), 403
-
-    course = Course.query.get_or_404(course_id)
-
-    if course.teacher_id != teacher.id:
-        return render_template(
-            "404.html",
-            message="هذه الدورة لا تخص حسابك.",
-            alpha_state="try_again"
-        ), 403
-
-    if request.method == "POST":
-        topic = request.form.get("topic", "").strip()
-        start_time = request.form.get("start_time", "").strip()
-        try:
-            duration = int(request.form.get("duration", 60) or 60)
-        except (TypeError, ValueError):
-            duration = 60
-        duration = max(15, min(duration, 240))
-
-        if not topic or not start_time:
-            return render_template(
-                "teacher/create_zoom_meeting.html",
-                course=course,
-                alpha_state="try_again"
-            )
-
-        try:
-            zoom_data = create_zoom_meeting(
-                topic=topic,
-                start_time=start_time,
-                duration=duration
-            )
-        except Exception:
-            logger.exception("Zoom meeting creation failed")
-            return render_template(
-                "page.html",
-                title="تعذر إنشاء اجتماع Zoom",
-                content="تعذر الاتصال بخدمة Zoom حالياً. تحقق الإدارة من إعداد مفاتيح Zoom ثم أعد المحاولة.",
-                alpha_state="try_again"
-            ), 503
-
-        meeting = ZoomMeeting(
-            course_id=course.id,
-            teacher_id=teacher.id,
-            topic=topic,
-            start_time=start_time,
-            zoom_join_url=zoom_data.get("join_url"),
-            zoom_start_url=zoom_data.get("start_url"),
-            zoom_meeting_id=str(zoom_data.get("id", ""))
-        )
-
-        db.session.add(meeting)
-        db.session.commit()
-
-        return redirect(url_for("teacher_dashboard"))
-
-    return render_template(
-        "teacher/create_zoom_meeting.html",
-        course=course,
-        alpha_state="guide"
-    )
+    # Legacy URL retained so old bookmarks continue to work.
+    return redirect(url_for("teacher_create_google_meet", course_id=course_id))
 
 
 @app.route("/student/tool-subscription")
