@@ -1377,6 +1377,7 @@ def delete_student_account_data(user):
         for sub in list(SubscriptionRequest.query.filter_by(student_id=student.id).all()):
             delete_subscription_record(sub)
         Enrollment.query.filter_by(student_id=student.id).delete(synchronize_session=False)
+    AccessUsage.query.filter_by(user_id=user.id).delete(synchronize_session=False)
     PasswordResetRequest.query.filter_by(user_id=user.id).delete(synchronize_session=False)
     ContentDeletionRequest.query.filter_by(requester_id=user.id).delete(synchronize_session=False)
     db.session.delete(user)
@@ -1428,6 +1429,7 @@ def delete_teacher_account_data(user):
     if teacher.cv_pdf_path:
         safe_delete_storage_reference(teacher.cv_pdf_path)
 
+    AccessUsage.query.filter_by(user_id=user.id).delete(synchronize_session=False)
     PasswordResetRequest.query.filter_by(user_id=user.id).delete(synchronize_session=False)
     ContentDeletionRequest.query.filter_by(requester_id=user.id).delete(synchronize_session=False)
     db.session.delete(user)
@@ -1462,6 +1464,7 @@ def admin_delete_user_permanently(user_id):
         elif user.role == "student" or user.student_profile:
             delete_student_account_data(user)
         else:
+            AccessUsage.query.filter_by(user_id=user.id).delete(synchronize_session=False)
             PasswordResetRequest.query.filter_by(user_id=user.id).delete(synchronize_session=False)
             ContentDeletionRequest.query.filter_by(requester_id=user.id).delete(synchronize_session=False)
             db.session.delete(user)
