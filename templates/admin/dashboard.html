@@ -12,6 +12,7 @@
   <a class="card magnetic" href="{{ url_for('admin_payments') }}"><span class="card-number">{{ stats.active_subscriptions }}</span><h3>المالية</h3><p>متابعة المدفوعات والاشتراكات النشطة.</p></a>
   <a class="card magnetic" href="{{ url_for('admin_interactive_board') }}"><span class="card-number">📌</span><h3>اللوحة التفاعلية</h3><p>الجداول والتنبيهات والتحديات والإعلانات.</p></a>
   <a class="card magnetic" href="{{ url_for('admin_access_offers') }}"><span class="card-number">🎯</span><h3>إدارة الوصول والعروض</h3><p>حدّد المجاني والتجارب المؤقتة للألعاب والأداة التعليمية.</p></a>
+  <a class="card magnetic" href="{{ url_for('admin_content_deletion_requests') }}"><span class="card-number">{{ stats.pending_deletion_requests }}</span><h3>طلبات حذف الدروس</h3><p>مراجعة طلبات الأساتذة والموافقة عليها أو رفضها.</p></a>
 </div>
 </section>
 {% endblock %}

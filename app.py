@@ -1209,6 +1209,7 @@ def admin_dashboard():
         "pending_subscriptions": SubscriptionRequest.query.filter_by(status="pending").count(),
         "active_subscriptions": SubscriptionRequest.query.filter_by(status="active").count(),
         "pending_password_resets": PasswordResetRequest.query.filter_by(status="pending").count(),
+        "pending_deletion_requests": ContentDeletionRequest.query.filter_by(status="pending").count(),
     }
     return render_template("admin/dashboard.html", stats=stats, alpha_state="guide")
 
@@ -2736,6 +2737,92 @@ def request_delete_lesson(lesson_id):
         db.session.commit()
 
     return redirect(url_for("content_unit_lessons", unit_id=lesson.unit_id))
+
+
+@app.route("/admin/content-deletion-requests")
+@login_required
+def admin_content_deletion_requests():
+    if not admin_required():
+        return render_template(
+            "404.html",
+            message="هذه الصفحة خاصة بالإدارة.",
+            alpha_state="try_again"
+        ), 403
+
+    requests = ContentDeletionRequest.query.order_by(
+        ContentDeletionRequest.created_at.desc()
+    ).all()
+
+    return render_template(
+        "admin/content_deletion_requests.html",
+        requests=requests,
+        alpha_state="guide"
+    )
+
+
+@app.route("/admin/content-deletion-request/<int:request_id>/approve", methods=["POST"])
+@login_required
+def admin_approve_content_deletion_request(request_id):
+    if not admin_required():
+        return render_template(
+            "404.html",
+            message="هذه العملية خاصة بالإدارة.",
+            alpha_state="try_again"
+        ), 403
+
+    item = ContentDeletionRequest.query.get_or_404(request_id)
+    if item.status != "pending":
+        return redirect(url_for("admin_content_deletion_requests"))
+
+    lesson = item.lesson
+    if not lesson:
+        item.status = "approved"
+        item.admin_note = "تم اعتماد الطلب، لكن الدرس لم يعد موجوداً."
+        db.session.commit()
+        return redirect(url_for("admin_content_deletion_requests"))
+
+    lesson_title = lesson.title_ar or lesson.title_en or f"درس رقم {lesson.id}"
+
+    try:
+        delete_lesson_assets(lesson)
+        # Detach the request before deleting the lesson so the audit row can remain.
+        item.lesson_id = None
+        item.status = "approved"
+        item.admin_note = f"تمت الموافقة وحذف الدرس: {lesson_title}"
+        db.session.delete(lesson)
+        db.session.commit()
+    except Exception:
+        db.session.rollback()
+        logger.exception("Admin approval of lesson deletion failed")
+        return render_template(
+            "page.html",
+            title="تعذر حذف الدرس",
+            content="لم يكتمل حذف الدرس أو ملفاته من التخزين. لم يتم اعتماد حذف جزئي.",
+            alpha_state="try_again"
+        ), 500
+
+    return redirect(url_for("admin_content_deletion_requests"))
+
+
+@app.route("/admin/content-deletion-request/<int:request_id>/reject", methods=["POST"])
+@login_required
+def admin_reject_content_deletion_request(request_id):
+    if not admin_required():
+        return render_template(
+            "404.html",
+            message="هذه العملية خاصة بالإدارة.",
+            alpha_state="try_again"
+        ), 403
+
+    item = ContentDeletionRequest.query.get_or_404(request_id)
+    if item.status == "pending":
+        item.status = "rejected"
+        note = request.form.get("admin_note", "").strip()
+        item.admin_note = note or "تم رفض طلب حذف الدرس من طرف الإدارة."
+        db.session.commit()
+
+    return redirect(url_for("admin_content_deletion_requests"))
+
 
 def admin_required():
     if not current_user.is_authenticated:

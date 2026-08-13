@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+{% set title = "طلبات حذف الدروس" %}
+{% block content %}
+<section class="page-hero">
+  <div>
+    <h1>طلبات حذف الدروس</h1>
+    <p>راجع طلبات الأساتذة قبل حذف أي درس من المنصة والتخزين.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="panel">
+    {% if requests %}
+      {% for item in requests %}
+        <div class="question-card">
+          <h3>
+            {% if item.lesson %}
+              {{ item.lesson.title_ar }}
+            {% else %}
+              درس محذوف أو غير متاح
+            {% endif %}
+          </h3>
+
+          <p><strong>مقدم الطلب:</strong>
+            {% if item.requester and item.requester.teacher_profile %}
+              {{ item.requester.teacher_profile.full_name }}
+            {% elif item.requester %}
+              {{ item.requester.email or item.requester.phone or ("مستخدم رقم " ~ item.requester.id) }}
+            {% else %}
+              حساب غير متاح
+            {% endif %}
+          </p>
+
+          <p><strong>سبب الطلب:</strong> {{ item.reason or "لم يذكر سبباً." }}</p>
+          <p><strong>تاريخ الطلب:</strong> {{ item.created_at }}</p>
+          <p><strong>الحالة:</strong>
+            {% if item.status == "pending" %}قيد المراجعة
+            {% elif item.status == "approved" %}تمت الموافقة
+            {% elif item.status == "rejected" %}مرفوض
+            {% else %}{{ item.status }}
+            {% endif %}
+          </p>
+
+          {% if item.admin_note %}
+            <p><strong>ملاحظة الإدارة:</strong> {{ item.admin_note }}</p>
+          {% endif %}
+
+          {% if item.status == "pending" %}
+            <div class="hero-actions">
+              <form method="POST" action="{{ url_for('admin_approve_content_deletion_request', request_id=item.id) }}" onsubmit="return confirm('الموافقة ستحذف الدرس وملفاته نهائياً من التخزين. هل تريد المتابعة؟');">
+                <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                <button class="btn primary" type="submit">الموافقة وحذف الدرس</button>
+              </form>
+
+              <form method="POST" action="{{ url_for('admin_reject_content_deletion_request', request_id=item.id) }}">
+                <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                <input class="text-answer" type="text" name="admin_note" maxlength="300" placeholder="ملاحظة اختيارية عند الرفض">
+                <button class="btn ghost" type="submit">رفض الطلب</button>
+              </form>
+            </div>
+          {% endif %}
+        </div>
+      {% endfor %}
+    {% else %}
+      <div class="empty-state">
+        <h3>لا توجد طلبات حذف دروس حالياً.</h3>
+      </div>
+    {% endif %}
+  </div>
+</section>
+{% endblock %}
