@@ -18,6 +18,8 @@
       <a href="{{ url_for('tool') }}">الأداة التعليمية</a>
       <a href="{{ url_for('courses') }}">الدروس والدورات</a>
       <a href="{{ url_for('free_lessons') }}">دروس مجانية</a>
+      <a href="{{ url_for('educational_games') }}">الألعاب التعليمية</a>
+      <a href="{{ url_for('interactive_board') }}">اللوحة التفاعلية</a>
       <a href="{{ url_for('about') }}">من نحن</a>
       <a href="{{ url_for('contact') }}">اتصل بنا</a>
       <a href="{{ url_for('payment_terms') }}">شروط الدفع</a>
@@ -30,6 +32,7 @@
           <a href="{{ url_for('admin_subscriptions') }}">طلبات الدفع</a>
           <a href="{{ url_for('admin_payments') }}">المالية</a>
           <a href="{{ url_for('admin_teachers') }}">طلبات الأساتذة</a>
+          <a href="{{ url_for('admin_interactive_board') }}">إدارة اللوحة التفاعلية</a>
           <a href="{{ url_for('admin_system_status') }}">حالة النظام</a>
         {% elif current_user.role == "teacher" %}
           <a href="{{ url_for('teacher_dashboard') }}">لوحة الأستاذ</a>

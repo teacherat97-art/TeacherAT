@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% set title = "ألعاب الإنجليزية " ~ grade_id %}
+{% block content %}
+<style>
+.g-shell{max-width:880px;margin:auto}.g-score{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.g-card{margin-top:18px;padding:28px;border-radius:28px;border:1px solid rgba(214,173,96,.35);background:rgba(255,255,255,.8)}.g-options{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:20px}.g-options button{padding:16px;border-radius:18px;border:1px solid rgba(214,173,96,.4);background:#fff;cursor:pointer;font-size:1rem}.g-options button:hover{transform:translateY(-2px)}.g-feedback{min-height:32px;font-weight:800;margin-top:14px}@media(max-width:650px){.g-options{grid-template-columns:1fr}}
+</style>
+<section class="page-hero"><div><span class="lesson-label">{{ grade_id }}</span><h1>تحدي الإنجليزية</h1><p>اختر الإجابة الصحيحة واجمع أكبر عدد من النقاط.</p></div></section>
+<section class="section"><div class="g-shell">
+<div class="g-score"><span class="lesson-label">النقاط: <b id="score">0</b></span><span class="lesson-label">السؤال: <b id="counter">1</b>/<b id="total">0</b></span></div>
+<div class="g-card"><h2 id="question">...</h2><div class="g-options" id="options"></div><div class="g-feedback" id="feedback"></div><button class="btn primary" id="next" style="display:none">السؤال التالي</button></div>
+<div class="g-card" id="finish" style="display:none"><h2>انتهى التحدي 🎉</h2><p id="finalText"></p><button class="btn primary" onclick="location.reload()">العب من جديد</button></div>
+</div></section>
+<script>
+const banks={
+"3AP":[
+["Choose the greeting used in the morning.",["Good morning","Good night","Goodbye","Thank you"],"Good morning"],
+["Which word is a family member?",["Mother","Window","Book","School"],"Mother"],
+["Choose the number after five.",["Four","Six","Eight","Ten"],"Six"],
+["Which one is a school place?",["Classroom","Banana","Brother","Sunday"],"Classroom"],
+["Choose the correct vowel.",["A","B","T","K"],"A"],
+["What do you say when you meet someone?",["Hello","Goodbye","Sleep","Stop"],"Hello"]
+],
+"4AP":[
+["Choose the correct sentence.",["She is my friend.","She are my friend.","Her is friend.","She am my friend."],"She is my friend."],
+["A doctor works in a ...",["hospital","farm","classroom desk","car"],"hospital"],
+["Choose the nationality: Algeria →",["Algerian","Algeria","English","French"],"Algerian"],
+["Complete: This is Sara. ___ book is new.",["Her","His","He","She"],"Her"],
+["Which is a classroom object?",["Board","Chef","Country","Nurse"],"Board"],
+["Complete: I am from Algeria. I speak ...",["Arabic","Algerian","Algeria","country"],"Arabic"]
+],
+"5AP":[
+["Choose the word with the /dʒ/ sound.",["job","go","game","good"],"job"],
+["Choose the best question for a job.",["What does he do?","Where old are you?","Who colour?","How country?"],"What does he do?"],
+["Choose the correct sentence.",["He works at a school.","He work at school yesterday every.","He working school.","He is work."],"He works at a school."],
+["Which word names a profession?",["Teacher","Window","Morning","Country"],"Teacher"],
+["Choose the correct possessive form.",["His name is Ali.","He name Ali.","Him name is Ali.","His is name Ali."],"His name is Ali."],
+["Which sentence gives personal information?",["I live in Algeria.","Open the door.","Good night!","Stand up."],"I live in Algeria."]
+]};
+let q=[...(banks["{{ grade_id }}"]||[])].sort(()=>Math.random()-.5),i=0,score=0,locked=false;
+const question=document.getElementById("question"),opts=document.getElementById("options"),feedback=document.getElementById("feedback"),next=document.getElementById("next");
+document.getElementById("total").textContent=q.length;
+function draw(){locked=false;feedback.textContent="";next.style.display="none";opts.innerHTML="";let x=q[i];question.textContent=x[0];document.getElementById("counter").textContent=i+1;x[1].forEach(v=>{let b=document.createElement("button");b.textContent=v;b.onclick=()=>answer(v,x[2],b);opts.appendChild(b)})}
+function answer(v,a,b){if(locked)return;locked=true;if(v===a){score+=10;feedback.textContent="✅ أحسنت! +10";document.getElementById("score").textContent=score}else{feedback.textContent="❌ الإجابة الصحيحة: "+a}next.style.display="inline-flex"}
+next.onclick=()=>{i++;if(i<q.length)draw();else{document.querySelector(".g-card").style.display="none";document.getElementById("finish").style.display="block";document.getElementById("finalText").textContent="نتيجتك: "+score+" من "+(q.length*10)}};
+draw();
+</script>
+{% endblock %}

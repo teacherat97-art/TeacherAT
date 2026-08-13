@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% set title = "اللوحة التفاعلية | TeacherAT" %}
+{% block content %}
+<style>.board-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.board-card{padding:24px;border-radius:24px;border:1px solid rgba(214,173,96,.28);background:rgba(255,255,255,.75)}.board-card small{opacity:.7}.board-card p{line-height:1.9}@media(max-width:800px){.board-grid{grid-template-columns:1fr}}</style>
+<section class="page-hero"><div><span class="lesson-label">كل جديد في مكان واحد</span><h1>اللوحة التفاعلية</h1><p>جدولك، ملاحظات الأساتذة، التنبيهات والتحديات المناسبة لمستواك.</p><div class="hero-actions"><a class="btn primary" href="{{ url_for('educational_games') }}">الألعاب التعليمية</a><a class="btn ghost" href="{{ url_for('tool') }}">اختبر نفسك</a></div></div></section>
+<section class="section"><div class="board-grid">
+{% set sections=[('schedule','🗓️ جدول وتغييرات التوقيت'),('announcement','📢 الإعلانات'),('teacher_note','✏️ ملاحظات الأساتذة'),('highlight','⭐ أبرز هذا الأسبوع'),('challenge','🏆 التحديات والمسابقات')] %}
+{% for key,label in sections %}
+<div class="board-card"><h2>{{ label }}</h2>
+{% if grouped[key] %}{% for item in grouped[key] %}<article><h3>{{ item.title }}</h3>{% if item.body %}<p>{{ item.body }}</p>{% endif %}<small>{% if item.author_name %}{{ item.author_name }} · {% endif %}{{ item.created_at.strftime('%Y-%m-%d') }}</small>{% if item.link_url %}<p><a class="btn ghost" href="{{ item.link_url }}">فتح الرابط</a></p>{% endif %}</article>{% if not loop.last %}<hr>{% endif %}{% endfor %}{% else %}<p>لا يوجد جديد في هذا القسم حالياً.</p>{% endif %}
+</div>{% endfor %}
+</div></section>
+{% endblock %}

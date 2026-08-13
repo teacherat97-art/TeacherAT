@@ -10,7 +10,7 @@
             <a class="btn primary" href="{{ url_for('teacher_create_course') }}">إنشاء دورة جديدة</a>
             <a class="btn ghost" href="{{ url_for('english_foundation') }}">الدورة التأسيسية الإنجليزية</a>
             {% if teacher.google_refresh_token %}
-            <a class="btn ghost" href="{{ url_for('teacher_google_connect') }}">إعادة ربط Google</a>
+            <a class="btn ghost" href="{{ url_for('teacher_google_connect') }}">إعادة ربط Google</a><form method="POST" action="{{ url_for('teacher_google_disconnect') }}" style="display:inline" onsubmit="return confirm('فصل حساب Google عن TeacherAT؟');"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn ghost" type="submit">فصل Google</button></form>
             {% else %}
             <a class="btn primary" href="{{ url_for('teacher_google_connect') }}">ربط حساب Google</a>
             {% endif %}
@@ -19,6 +19,19 @@
 </section>
 
 <section class="section">
+    <div class="panel">
+        <h2>إضافة ملاحظة للتلاميذ</h2>
+        <p>تظهر الملاحظة في اللوحة التفاعلية لتلاميذ المستوى الذي تختاره.</p>
+        <form method="POST" action="{{ url_for('teacher_board_note') }}">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+            <label>المستوى</label>
+            <select name="grade_id" required>{% for grade_id in teacher_grade_ids %}<option value="{{ grade_id }}">{{ grade_display_name(grade_id) }}</option>{% endfor %}</select>
+            <label>العنوان</label><input class="text-answer" name="title" required maxlength="180">
+            <label>الملاحظة</label><textarea class="text-answer" name="body" rows="4"></textarea>
+            <button class="btn primary" type="submit">نشر الملاحظة</button>
+        </form>
+    </div>
+
 
     <div class="panel">
         <h2>نظام الاشتراك</h2>
@@ -37,7 +50,7 @@
                 <p><strong>المادة:</strong> {{ subject_display_name(course.subject) }}</p>
                 <p><strong>النوع:</strong> {{ course.access_type }}</p>
                 <div class="hero-actions">
-                    <a class="btn primary" href="{{ url_for('teacher_create_google_meet', course_id=course.id) }}">بدء حصة Google Meet الآن</a>
+                    <a class="btn primary" href="{{ url_for('teacher_create_google_meet', course_id=course.id) }}">بدء حصة Google Meet الآن</a><form method="POST" action="{{ url_for('teacher_delete_course', course_id=course.id) }}" style="display:inline" onsubmit="return confirm('حذف هذه الدورة وحصصها واشتراكاتها المرتبطة؟');"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn ghost" type="submit">حذف الدورة</button></form>
                 </div>
             </div>
             {% endfor %}
@@ -56,7 +69,7 @@
                 <p><strong>الدورة:</strong> {{ meeting.course.title }}</p>
                 <p><strong>المنصة:</strong> {{ "Google Meet" if meeting.provider == "google_meet" else "حصة مباشرة قديمة" }}</p>
                 {% if meeting.zoom_start_url %}<a class="btn primary" href="{{ meeting.zoom_start_url }}" target="_blank">فتح الحصة</a>{% endif %}
-                {% if meeting.zoom_join_url %}<a class="btn ghost" href="{{ meeting.zoom_join_url }}" target="_blank">رابط الحصة</a>{% endif %}
+                {% if meeting.zoom_join_url %}<a class="btn ghost" href="{{ meeting.zoom_join_url }}" target="_blank">رابط الحصة</a>{% endif %}<form method="POST" action="{{ url_for('teacher_delete_meeting', meeting_id=meeting.id) }}" style="display:inline" onsubmit="return confirm('حذف سجل هذه الحصة من TeacherAT؟');"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn ghost" type="submit">حذف الحصة</button></form>
             </div>
             {% endfor %}
         {% else %}

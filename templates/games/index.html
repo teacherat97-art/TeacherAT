@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% set title = "الألعاب التعليمية | TeacherAT" %}
+{% block content %}
+<style>
+.game-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.game-subject{padding:28px;border-radius:26px;border:1px solid rgba(214,173,96,.3);background:rgba(255,255,255,.72)}.game-levels{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}@media(max-width:900px){.game-grid{grid-template-columns:1fr}}
+</style>
+<section class="page-hero"><div><span class="lesson-label">تعلم باللعب</span><h1>الألعاب التعليمية</h1><p>مساحة مستقلة للتدريب الخفيف والتحديات التعليمية.</p></div></section>
+<section class="section"><div class="game-grid">
+<div class="game-subject"><h2>🇬🇧 الإنجليزية</h2><p>ألعاب خاصة بالمستوى الدراسي.</p><div class="game-levels"><a class="btn primary" href="{{ url_for('english_games', grade_id='3AP') }}">3AP</a><a class="btn primary" href="{{ url_for('english_games', grade_id='4AP') }}">4AP</a><a class="btn primary" href="{{ url_for('english_games', grade_id='5AP') }}">5AP</a></div></div>
+<div class="game-subject"><h2>🇫🇷 الفرنسية</h2><p>قسم الألعاب الفرنسية قيد الإعداد.</p><span class="lesson-label">قريباً</span></div>
+<div class="game-subject"><h2>📖 العربية</h2><p>قسم الألعاب العربية قيد الإعداد.</p><span class="lesson-label">قريباً</span></div>
+<div class="game-subject"><h2>➗ الرياضيات</h2><p>قسم ألعاب الحساب والمنطق قيد الإعداد.</p><span class="lesson-label">قريباً</span></div>
+</div></section>
+{% endblock %}

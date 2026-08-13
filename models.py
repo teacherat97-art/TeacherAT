@@ -382,6 +382,28 @@ class SubscriptionRequest(db.Model):
         return self.status == "active"
 
 
+
+
+# ============================================================
+# Interactive board
+# ============================================================
+
+class BoardItem(db.Model):
+    __tablename__ = "board_item"
+
+    id = db.Column(db.Integer, primary_key=True)
+    # announcement / teacher_note / schedule / highlight / challenge
+    item_type = db.Column(db.String(40), nullable=False, index=True)
+    title = db.Column(db.String(180), nullable=False)
+    body = db.Column(db.Text, nullable=True)
+    # null = visible to everyone, otherwise canonical grade id (3AP, 1MS...)
+    grade_id = db.Column(db.String(50), nullable=True, index=True)
+    link_url = db.Column(db.String(500), nullable=True)
+    author_name = db.Column(db.String(160), nullable=True)
+    is_active = db.Column(db.Boolean, default=True, nullable=False)
+    expires_at = db.Column(db.DateTime, nullable=True)
+    created_at = db.Column(db.DateTime, default=datetime.utcnow, nullable=False)
+
 # ============================================================
 # Educational content tree (TeacherAT v2)
 # المرحلة -> السنة -> الشعبة (اختيارية) -> الفصل -> المادة -> الوحدة -> الدرس

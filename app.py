@@ -15,10 +15,10 @@ from werkzeug.utils import secure_filename
 from flask import Flask, render_template, request, redirect, url_for, send_file, abort, session
 from flask_login import LoginManager, current_user, login_required, login_user, logout_user
 
-from models import db, User, StudentProfile, TeacherProfile, Course, Enrollment, ZoomMeeting, SubscriptionRequest, ContentGrade, ContentStream, ContentSubject, ContentTerm, ContentUnit, ContentLesson, LessonFile, ContentDeletionRequest, PasswordResetRequest
+from models import db, User, StudentProfile, TeacherProfile, Course, Enrollment, ZoomMeeting, SubscriptionRequest, ContentGrade, ContentStream, ContentSubject, ContentTerm, ContentUnit, ContentLesson, LessonFile, ContentDeletionRequest, PasswordResetRequest, BoardItem
 from db_config import database_uri
 from security_utils import configure_security
-from storage_service import save_private_upload, read_private_reference, StorageError, storage_status
+from storage_service import save_private_upload, read_private_reference, delete_private_reference, StorageError, storage_status
 from google_meet_service import (
     GoogleMeetError,
     google_configured,
@@ -27,6 +27,7 @@ from google_meet_service import (
     encrypt_refresh_token,
     decrypt_refresh_token,
     create_google_meet_space,
+    revoke_google_token,
 )
 
 app = Flask(__name__)
@@ -821,6 +822,116 @@ def tool():
     return render_template("tool.html", tool_levels=tool_levels_for_view(), alpha_state="guide")
 
 
+@app.route("/games")
+def educational_games():
+    return render_template("games/index.html", alpha_state="quiz")
+
+
+@app.route("/games/english/<grade_id>")
+def english_games(grade_id):
+    if grade_id not in {"3AP", "4AP", "5AP"}:
+        return render_template("404.html", message="هذا المستوى غير متاح في ألعاب الإنجليزية حالياً.", alpha_state="try_again"), 404
+    return render_template("games/english.html", grade_id=grade_id, alpha_state="quiz")
+
+
+def board_items_for_current_viewer():
+    now = datetime.utcnow()
+    query = BoardItem.query.filter(
+        BoardItem.is_active.is_(True),
+        (BoardItem.expires_at == None) | (BoardItem.expires_at >= now),
+    )
+    if current_user.is_authenticated and current_user.role == "student" and current_user.student_profile:
+        grade = normalize_student_grade(current_user.student_profile.grade)
+        query = query.filter((BoardItem.grade_id == None) | (BoardItem.grade_id == grade))
+    return query.order_by(BoardItem.created_at.desc()).all()
+
+
+@app.route("/interactive-board")
+def interactive_board():
+    items = board_items_for_current_viewer()
+    grouped = {
+        "announcement": [i for i in items if i.item_type == "announcement"],
+        "teacher_note": [i for i in items if i.item_type == "teacher_note"],
+        "schedule": [i for i in items if i.item_type == "schedule"],
+        "highlight": [i for i in items if i.item_type == "highlight"],
+        "challenge": [i for i in items if i.item_type == "challenge"],
+    }
+    return render_template("interactive_board.html", grouped=grouped, alpha_state="guide")
+
+
+@app.route("/admin/interactive-board", methods=["GET", "POST"])
+@login_required
+def admin_interactive_board():
+    if not admin_required():
+        return render_template("404.html", message="هذه الصفحة للمدير فقط.", alpha_state="try_again"), 403
+
+    if request.method == "POST":
+        item_type = request.form.get("item_type", "").strip()
+        title = request.form.get("title", "").strip()
+        body = request.form.get("body", "").strip()
+        grade_id = request.form.get("grade_id", "").strip() or None
+        link_url = request.form.get("link_url", "").strip() or None
+        expires_raw = request.form.get("expires_at", "").strip()
+        expires_at = None
+        if expires_raw:
+            try:
+                expires_at = datetime.strptime(expires_raw, "%Y-%m-%dT%H:%M")
+            except ValueError:
+                expires_at = None
+
+        if item_type in {"announcement", "schedule", "highlight", "challenge"} and title:
+            db.session.add(BoardItem(
+                item_type=item_type,
+                title=title,
+                body=body,
+                grade_id=grade_id,
+                link_url=link_url,
+                author_name="إدارة TeacherAT",
+                is_active=True,
+                expires_at=expires_at,
+            ))
+            db.session.commit()
+        return redirect(url_for("admin_interactive_board"))
+
+    items = BoardItem.query.order_by(BoardItem.created_at.desc()).all()
+    return render_template("admin/interactive_board.html", items=items, alpha_state="guide")
+
+
+@app.route("/admin/interactive-board/<int:item_id>/delete", methods=["POST"])
+@login_required
+def admin_delete_board_item(item_id):
+    if not admin_required():
+        return render_template("404.html", message="هذه العملية للمدير فقط.", alpha_state="try_again"), 403
+    item = BoardItem.query.get_or_404(item_id)
+    db.session.delete(item)
+    db.session.commit()
+    return redirect(url_for("admin_interactive_board"))
+
+
+@app.route("/teacher/interactive-board/note", methods=["POST"])
+@login_required
+def teacher_board_note():
+    teacher = teacher_required()
+    if not teacher:
+        return render_template("404.html", message="هذه العملية للأساتذة المقبولين فقط.", alpha_state="try_again"), 403
+    title = request.form.get("title", "").strip()
+    body = request.form.get("body", "").strip()
+    grade_id = request.form.get("grade_id", "").strip()
+    allowed = set(teacher_grade_list(teacher))
+    if not title or grade_id not in allowed:
+        return redirect(url_for("teacher_dashboard"))
+    db.session.add(BoardItem(
+        item_type="teacher_note",
+        title=title,
+        body=body,
+        grade_id=grade_id,
+        author_name=teacher.full_name,
+        is_active=True,
+    ))
+    db.session.commit()
+    return redirect(url_for("teacher_dashboard"))
+
+
 @app.route("/search")
 def search():
     query = request.args.get("q", "")
@@ -1032,8 +1143,163 @@ def primary_admin_user_id():
     return row.id if row else None
 
 
+def primary_admin_teacher_profile():
+    """Return a TeacherProfile owned by the primary admin.
+
+    It is created lazily so preserved teacher lessons can always be reassigned
+    to the platform owner before an instructor account is deleted.
+    """
+    admin_id = primary_admin_user_id()
+    if not admin_id:
+        return None
+    admin_user = db.session.get(User, admin_id)
+    if not admin_user:
+        return None
+    if admin_user.teacher_profile:
+        return admin_user.teacher_profile
+
+    profile = TeacherProfile(
+        user=admin_user,
+        full_name="TeacherAT",
+        phone=admin_user.phone or "TeacherAT",
+        bio="المحتوى المحفوظ والتابع لإدارة TeacherAT.",
+        teaching_stage="primary",
+        teaching_subjects="english",
+        teaching_grades="primary_3,primary_4,primary_5",
+        specialization="TeacherAT Administration",
+        approval_status="active",
+        is_approved=True,
+    )
+    db.session.add(profile)
+    db.session.flush()
+    return profile
+
+
+def safe_delete_storage_reference(reference):
+    if not reference:
+        return
+    try:
+        delete_private_reference(reference)
+    except StorageError:
+        logger.exception("Storage cleanup failed for %s", reference)
+        raise
+
+
+def delete_subscription_record(item):
+    if item and item.payment_proof_path:
+        safe_delete_storage_reference(item.payment_proof_path)
+    if item:
+        db.session.delete(item)
+
+
+def delete_lesson_assets(lesson):
+    if not lesson:
+        return
+    for lesson_file in list(lesson.files or []):
+        if lesson_file.file_path:
+            safe_delete_storage_reference(lesson_file.file_path)
+
+
+def delete_course_completely(course):
+    """Delete a course and its enrolments/live sessions/subscription proofs."""
+    if not course:
+        return
+    for sub in list(SubscriptionRequest.query.filter_by(course_id=course.id).all()):
+        delete_subscription_record(sub)
+    ZoomMeeting.query.filter_by(course_id=course.id).delete(synchronize_session=False)
+    Enrollment.query.filter_by(course_id=course.id).delete(synchronize_session=False)
+    db.session.delete(course)
+
+
+def delete_student_account_data(user):
+    student = user.student_profile
+    if student:
+        for sub in list(SubscriptionRequest.query.filter_by(student_id=student.id).all()):
+            delete_subscription_record(sub)
+        Enrollment.query.filter_by(student_id=student.id).delete(synchronize_session=False)
+    PasswordResetRequest.query.filter_by(user_id=user.id).delete(synchronize_session=False)
+    ContentDeletionRequest.query.filter_by(requester_id=user.id).delete(synchronize_session=False)
+    db.session.delete(user)
+
+
+def delete_teacher_account_data(user):
+    """Delete teacher account while preserving lesson content under primary admin."""
+    teacher = user.teacher_profile
+    if not teacher:
+        PasswordResetRequest.query.filter_by(user_id=user.id).delete(synchronize_session=False)
+        ContentDeletionRequest.query.filter_by(requester_id=user.id).delete(synchronize_session=False)
+        db.session.delete(user)
+        return
+
+    owner_profile = primary_admin_teacher_profile()
+    if not owner_profile:
+        raise RuntimeError("Primary admin profile is unavailable.")
+
+    # Preserve ONLY educational lessons and their files, as requested.
+    ContentLesson.query.filter_by(teacher_id=teacher.id).update(
+        {ContentLesson.teacher_id: owner_profile.id},
+        synchronize_session=False,
+    )
+
+    # Everything else that belongs to the deleted teacher is cleaned.
+    for sub in list(SubscriptionRequest.query.filter_by(teacher_id=teacher.id).all()):
+        delete_subscription_record(sub)
+    for course in list(Course.query.filter_by(teacher_id=teacher.id).all()):
+        delete_course_completely(course)
+    ZoomMeeting.query.filter_by(teacher_id=teacher.id).delete(synchronize_session=False)
+
+    if teacher.cv_pdf_path:
+        safe_delete_storage_reference(teacher.cv_pdf_path)
+
+    PasswordResetRequest.query.filter_by(user_id=user.id).delete(synchronize_session=False)
+    ContentDeletionRequest.query.filter_by(requester_id=user.id).delete(synchronize_session=False)
+    db.session.delete(user)
+
+
+
 def current_user_is_primary_admin():
     return bool(current_user.is_authenticated and current_user.role == "admin" and current_user.id == primary_admin_user_id())
+
+
+@app.route("/admin/user/<int:user_id>/delete-permanently", methods=["POST"])
+@login_required
+def admin_delete_user_permanently(user_id):
+    if not current_user_is_primary_admin():
+        return render_template(
+            "404.html",
+            message="الحذف النهائي للحسابات متاح للمدير الرئيسي فقط.",
+            alpha_state="try_again",
+        ), 403
+
+    if user_id == primary_admin_user_id():
+        return render_template(
+            "404.html",
+            message="لا يمكن حذف حساب المدير الرئيسي.",
+            alpha_state="try_again",
+        ), 400
+
+    user = User.query.get_or_404(user_id)
+    try:
+        if user.role == "teacher" or user.teacher_profile:
+            delete_teacher_account_data(user)
+        elif user.role == "student" or user.student_profile:
+            delete_student_account_data(user)
+        else:
+            PasswordResetRequest.query.filter_by(user_id=user.id).delete(synchronize_session=False)
+            ContentDeletionRequest.query.filter_by(requester_id=user.id).delete(synchronize_session=False)
+            db.session.delete(user)
+        db.session.commit()
+    except Exception:
+        db.session.rollback()
+        logger.exception("Permanent user deletion failed")
+        return render_template(
+            "page.html",
+            title="تعذر حذف الحساب",
+            content="لم يكتمل الحذف. لم يتم اعتماد حذف جزئي في قاعدة البيانات. تحقق من التخزين ثم أعد المحاولة.",
+            alpha_state="try_again",
+        ), 500
+
+    return redirect(url_for("admin_users"))
 
 
 @app.route("/admin/user/<int:user_id>/promote-admin", methods=["POST"])
@@ -1582,8 +1848,15 @@ def delete_unit(unit_id):
         return render_template("404.html", message="حذف الوحدات متاح للمدير فقط.", alpha_state="try_again"), 403
     unit = ContentUnit.query.get_or_404(unit_id)
     subject_id = unit.subject_id
-    db.session.delete(unit)
-    db.session.commit()
+    try:
+        for lesson in list(unit.lessons or []):
+            delete_lesson_assets(lesson)
+        db.session.delete(unit)
+        db.session.commit()
+    except Exception:
+        db.session.rollback()
+        logger.exception("Unit deletion/storage cleanup failed")
+        return render_template("page.html", title="تعذر حذف الوحدة", content="تعذر تنظيف ملفات الوحدة من التخزين. لم يتم اعتماد حذف جزئي.", alpha_state="try_again"), 500
     return redirect(url_for("content_subject_units", subject_id=subject_id))
 
 
@@ -2208,8 +2481,14 @@ def delete_lesson(lesson_id):
     lesson = ContentLesson.query.get_or_404(lesson_id)
     unit_id = lesson.unit_id
 
-    db.session.delete(lesson)
-    db.session.commit()
+    try:
+        delete_lesson_assets(lesson)
+        db.session.delete(lesson)
+        db.session.commit()
+    except Exception:
+        db.session.rollback()
+        logger.exception("Lesson deletion/storage cleanup failed")
+        return render_template("page.html", title="تعذر حذف الدرس", content="تعذر تنظيف ملفات الدرس من التخزين. لم يتم اعتماد حذف جزئي.", alpha_state="try_again"), 500
 
     return redirect(url_for("content_unit_lessons", unit_id=unit_id))
 
@@ -2506,6 +2785,7 @@ def teacher_dashboard():
         meetings=meetings,
         teacher_subjects=teacher_subjects,
         teacher_grades=teacher_grades,
+        teacher_grade_ids=teacher_grade_list(teacher),
         grade_display_name=grade_display_name,
         subject_display_name=subject_display_name,
         alpha_state="guide"
@@ -2582,6 +2862,62 @@ def teacher_create_course():
     )
 
 
+@app.route("/teacher/course/<int:course_id>/delete", methods=["POST"])
+@login_required
+def teacher_delete_course(course_id):
+    teacher = teacher_required()
+    course = Course.query.get_or_404(course_id)
+    if not teacher or course.teacher_id != teacher.id:
+        return render_template("404.html", message="لا يمكنك حذف دورة لا تخصك.", alpha_state="try_again"), 403
+    try:
+        delete_course_completely(course)
+        db.session.commit()
+    except Exception:
+        db.session.rollback()
+        logger.exception("Teacher course deletion failed")
+        return render_template("page.html", title="تعذر حذف الدورة", content="لم يكتمل حذف الدورة.", alpha_state="try_again"), 500
+    return redirect(url_for("teacher_dashboard"))
+
+
+@app.route("/teacher/meeting/<int:meeting_id>/delete", methods=["POST"])
+@login_required
+def teacher_delete_meeting(meeting_id):
+    teacher = teacher_required()
+    meeting = ZoomMeeting.query.get_or_404(meeting_id)
+    if not teacher or meeting.teacher_id != teacher.id:
+        return render_template("404.html", message="لا يمكنك حذف حصة لا تخصك.", alpha_state="try_again"), 403
+    db.session.delete(meeting)
+    db.session.commit()
+    return redirect(url_for("teacher_dashboard"))
+
+
+@app.route("/admin/course/<int:course_id>/delete", methods=["POST"])
+@login_required
+def admin_delete_course(course_id):
+    if not admin_required():
+        return render_template("404.html", message="هذه العملية للمدير فقط.", alpha_state="try_again"), 403
+    course = Course.query.get_or_404(course_id)
+    try:
+        delete_course_completely(course)
+        db.session.commit()
+    except Exception:
+        db.session.rollback()
+        logger.exception("Admin course deletion failed")
+        return render_template("page.html", title="تعذر حذف الدورة", content="لم يكتمل حذف الدورة.", alpha_state="try_again"), 500
+    return redirect(url_for("admin_dashboard"))
+
+
+@app.route("/admin/meeting/<int:meeting_id>/delete", methods=["POST"])
+@login_required
+def admin_delete_meeting(meeting_id):
+    if not admin_required():
+        return render_template("404.html", message="هذه العملية للمدير فقط.", alpha_state="try_again"), 403
+    meeting = ZoomMeeting.query.get_or_404(meeting_id)
+    db.session.delete(meeting)
+    db.session.commit()
+    return redirect(request.referrer or url_for("admin_dashboard"))
+
+
 @app.route("/teacher/google/connect")
 @login_required
 def teacher_google_connect():
@@ -2601,6 +2937,28 @@ def teacher_google_connect():
     session["google_oauth_state"] = state
     session["google_oauth_teacher_id"] = teacher.id
     return redirect(authorization_url)
+
+
+@app.route("/teacher/google/disconnect", methods=["POST"])
+@login_required
+def teacher_google_disconnect():
+    teacher = teacher_required()
+    if not teacher:
+        return render_template("404.html", message="هذه الصفحة خاصة بالأساتذة المقبولين.", alpha_state="try_again"), 403
+
+    if teacher.google_refresh_token:
+        try:
+            raw_token = decrypt_refresh_token(teacher.google_refresh_token, app.config["SECRET_KEY"])
+            revoke_google_token(raw_token)
+        except GoogleMeetError:
+            # Local unlink still proceeds even if Google says the token is
+            # already invalid. The teacher can reconnect at any time.
+            logger.exception("Google token revocation failed; clearing local link")
+
+    teacher.google_refresh_token = None
+    teacher.google_connected_at = None
+    db.session.commit()
+    return redirect(url_for("teacher_dashboard"))
 
 
 @app.route("/auth/google/callback")

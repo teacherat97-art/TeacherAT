@@ -130,6 +130,48 @@ def read_private_reference(reference: str) -> Tuple[bytes, str, str]:
     return path.read_bytes(), content_type, path.name
 
 
+
+def delete_private_reference(reference: str) -> bool:
+    """Delete a stored private file and return True when deletion succeeds.
+
+    Missing files are treated as already deleted. This keeps account/content
+    cleanup idempotent and prevents abandoned uploads from consuming storage.
+    """
+    if not reference:
+        return True
+
+    if reference.startswith("blob:"):
+        url = reference[5:]
+        if not os.getenv("BLOB_READ_WRITE_TOKEN"):
+            raise StorageError("Vercel Blob is not connected. Missing BLOB_READ_WRITE_TOKEN.")
+        try:
+            from vercel.blob import BlobClient  # type: ignore
+        except Exception as exc:
+            raise StorageError("The Vercel Blob Python SDK is not installed.") from exc
+
+        try:
+            with BlobClient() as client:
+                client.delete([url])
+            return True
+        except Exception as exc:
+            # A second cleanup attempt should not break database cleanup solely
+            # because an object is already absent.
+            message = str(exc).lower()
+            if "404" in message or "not found" in message:
+                return True
+            raise StorageError(f"Vercel Blob delete failed: {exc}") from exc
+
+    path = _local_path_from_reference(reference)
+    if path is None:
+        return True
+    try:
+        if path.exists() and path.is_file():
+            path.unlink()
+        return True
+    except OSError as exc:
+        raise StorageError(f"Local file delete failed: {exc}") from exc
+
+
 def storage_status() -> dict:
     backend = storage_backend()
     return {

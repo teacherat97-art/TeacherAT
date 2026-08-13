@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% set title = "إدارة اللوحة التفاعلية" %}
+{% block content %}
+<section class="page-hero"><div><h1>إدارة اللوحة التفاعلية</h1><p>انشر جدولاً أو إعلاناً أو تحدياً أو أبرز إنجازاً، مع إمكانية تخصيصه لمستوى معين.</p></div></section>
+<section class="section"><div class="panel">
+<form method="POST"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+<label>النوع</label><select name="item_type" required><option value="announcement">إعلان</option><option value="schedule">جدول / تغيير توقيت</option><option value="highlight">أبرز هذا الأسبوع</option><option value="challenge">تحدٍ أو مسابقة</option></select>
+<label>المستوى</label><select name="grade_id"><option value="">عام للجميع</option>{% for g in ['1AP','2AP','3AP','4AP','5AP','1MS','2MS','3MS','4MS','1AS','2AS','3AS'] %}<option value="{{ g }}">{{ g }}</option>{% endfor %}</select>
+<label>العنوان</label><input class="text-answer" name="title" required maxlength="180">
+<label>التفاصيل</label><textarea class="text-answer" name="body" rows="5"></textarea>
+<label>رابط اختياري</label><input class="text-answer" name="link_url" placeholder="/games أو رابط آخر">
+<label>ينتهي في (اختياري)</label><input class="text-answer" type="datetime-local" name="expires_at">
+<button class="btn primary" type="submit">نشر في اللوحة</button>
+</form></div>
+{% for item in items %}<div class="panel"><h3>{{ item.title }}</h3><p>{{ item.item_type }} · {{ item.grade_id or 'عام' }}</p><p>{{ item.body or '' }}</p><form method="POST" action="{{ url_for('admin_delete_board_item', item_id=item.id) }}" onsubmit="return confirm('حذف هذا العنصر؟')"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn ghost" type="submit">حذف</button></form></div>{% endfor %}
+</section>{% endblock %}

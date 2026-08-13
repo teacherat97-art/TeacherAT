@@ -14,6 +14,7 @@ from cryptography.fernet import Fernet, InvalidToken
 GOOGLE_AUTH_URL = "https://accounts.google.com/o/oauth2/v2/auth"
 GOOGLE_TOKEN_URL = "https://oauth2.googleapis.com/token"
 GOOGLE_MEET_SPACES_URL = "https://meet.googleapis.com/v2/spaces"
+GOOGLE_REVOKE_URL = "https://oauth2.googleapis.com/revoke"
 GOOGLE_SCOPE = "https://www.googleapis.com/auth/meetings.space.created"
 
 logger = logging.getLogger("teacherat.google_meet")
@@ -182,3 +183,22 @@ def create_google_meet_space(*, refresh_token: str) -> dict:
         "meeting_code": meeting_code or "",
         "meet_url": meet_url,
     }
+
+
+def revoke_google_token(refresh_token: str) -> bool:
+    """Revoke the stored OAuth grant. Google returns HTTP 200 on success."""
+    if not refresh_token:
+        return True
+    response = requests.post(
+        GOOGLE_REVOKE_URL,
+        params={"token": refresh_token},
+        headers={"Content-Type": "application/x-www-form-urlencoded"},
+        timeout=20,
+    )
+    if response.status_code in (200, 400):
+        # 400 commonly means the token was already invalid/revoked; clearing
+        # the local encrypted copy is still the correct unlink behaviour.
+        return True
+    raise GoogleMeetError(
+        f"تعذر إلغاء ربط Google حالياً (HTTP {response.status_code})."
+    )
