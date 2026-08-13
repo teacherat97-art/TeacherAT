@@ -582,3 +582,54 @@ class PasswordResetRequest(db.Model):
     resolved_at = db.Column(db.DateTime, nullable=True)
 
     user = db.relationship("User", backref="password_reset_requests")
+
+# ============================================================
+# Access offers and preserved lesson entitlements
+# ============================================================
+
+class AccessRule(db.Model):
+    __tablename__ = "access_rule"
+    id = db.Column(db.Integer, primary_key=True)
+    resource_type = db.Column(db.String(30), nullable=False, index=True)  # game / tool
+    resource_key = db.Column(db.String(120), nullable=False, index=True)  # english:3AP / 3AP
+    grade_id = db.Column(db.String(50), nullable=True, index=True)
+    access_mode = db.Column(db.String(30), default="subscription", nullable=False)  # subscription / free
+    starts_at = db.Column(db.DateTime, nullable=True)
+    ends_at = db.Column(db.DateTime, nullable=True)
+    guest_plays = db.Column(db.Integer, default=0, nullable=False)
+    student_plays = db.Column(db.Integer, default=0, nullable=False)
+    session_minutes = db.Column(db.Integer, nullable=True)
+    is_active = db.Column(db.Boolean, default=True, nullable=False)
+    created_at = db.Column(db.DateTime, default=datetime.utcnow, nullable=False)
+
+    __table_args__ = (
+        db.UniqueConstraint("resource_type", "resource_key", name="uq_access_rule_resource"),
+    )
+
+
+class AccessUsage(db.Model):
+    __tablename__ = "access_usage"
+    id = db.Column(db.Integer, primary_key=True)
+    user_id = db.Column(db.Integer, db.ForeignKey("user.id"), nullable=False, index=True)
+    resource_type = db.Column(db.String(30), nullable=False, index=True)
+    resource_key = db.Column(db.String(120), nullable=False, index=True)
+    play_count = db.Column(db.Integer, default=0, nullable=False)
+    first_used_at = db.Column(db.DateTime, default=datetime.utcnow, nullable=False)
+    last_used_at = db.Column(db.DateTime, default=datetime.utcnow, nullable=False)
+
+    __table_args__ = (
+        db.UniqueConstraint("user_id", "resource_type", "resource_key", name="uq_access_usage_user_resource"),
+    )
+
+
+class PreservedLessonEntitlement(db.Model):
+    __tablename__ = "preserved_lesson_entitlement"
+    id = db.Column(db.Integer, primary_key=True)
+    student_id = db.Column(db.Integer, db.ForeignKey("student_profile.id"), nullable=False, index=True)
+    lesson_id = db.Column(db.Integer, db.ForeignKey("content_lesson.id"), nullable=False, index=True)
+    expires_at = db.Column(db.DateTime, nullable=False, index=True)
+    created_at = db.Column(db.DateTime, default=datetime.utcnow, nullable=False)
+
+    __table_args__ = (
+        db.UniqueConstraint("student_id", "lesson_id", name="uq_preserved_entitlement_student_lesson"),
+    )

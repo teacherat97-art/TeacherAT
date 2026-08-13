@@ -15,7 +15,7 @@ from werkzeug.utils import secure_filename
 from flask import Flask, render_template, request, redirect, url_for, send_file, abort, session
 from flask_login import LoginManager, current_user, login_required, login_user, logout_user
 
-from models import db, User, StudentProfile, TeacherProfile, Course, Enrollment, ZoomMeeting, SubscriptionRequest, ContentGrade, ContentStream, ContentSubject, ContentTerm, ContentUnit, ContentLesson, LessonFile, ContentDeletionRequest, PasswordResetRequest, BoardItem
+from models import db, User, StudentProfile, TeacherProfile, Course, Enrollment, ZoomMeeting, SubscriptionRequest, ContentGrade, ContentStream, ContentSubject, ContentTerm, ContentUnit, ContentLesson, LessonFile, ContentDeletionRequest, PasswordResetRequest, BoardItem, AccessRule, AccessUsage, PreservedLessonEntitlement
 from db_config import database_uri
 from security_utils import configure_security
 from storage_service import save_private_upload, read_private_reference, delete_private_reference, StorageError, storage_status
@@ -441,6 +441,97 @@ def tool_grade_access_denied(grade_id):
 
 
 
+def _resource_rule(resource_type, resource_key):
+    return AccessRule.query.filter_by(resource_type=resource_type, resource_key=resource_key, is_active=True).first()
+
+
+def _rule_is_free_now(rule):
+    if not rule or rule.access_mode != "free":
+        return False
+    now = datetime.utcnow()
+    if rule.starts_at and rule.starts_at > now:
+        return False
+    if rule.ends_at and rule.ends_at < now:
+        return False
+    return True
+
+
+def student_has_level_bundle(student, grade_id):
+    """A 1000 DZD content subscription unlocks the tool and games for the student's own grade."""
+    if not student or normalize_student_grade(student.grade) != normalize_student_grade(grade_id):
+        return False
+    return has_any_active_content_subscription(student)
+
+
+def resource_access(resource_type, resource_key, grade_id, *, consume_trial=False):
+    """Return (allowed, reason). Paid access is account-backed; guest trials are browser-session based."""
+    if current_user.is_authenticated and current_user.role in {"admin", "teacher"}:
+        return True, "staff"
+
+    rule = _resource_rule(resource_type, resource_key)
+    if _rule_is_free_now(rule):
+        return True, "free"
+
+    now = datetime.utcnow()
+    if current_user.is_authenticated and current_user.role == "student" and current_user.student_profile:
+        student = current_user.student_profile
+        if student_has_level_bundle(student, grade_id):
+            return True, "subscription"
+        limit = max(0, int(rule.student_plays or 0)) if rule else 0
+        minutes = max(0, int(rule.session_minutes or 0)) if rule else 0
+        usage = AccessUsage.query.filter_by(user_id=current_user.id, resource_type=resource_type, resource_key=resource_key).first()
+        if usage and minutes and now <= usage.first_used_at + timedelta(minutes=minutes):
+            return True, "trial"
+        count = usage.play_count if usage else 0
+        if limit and count < limit:
+            if consume_trial:
+                if not usage:
+                    usage = AccessUsage(user_id=current_user.id, resource_type=resource_type, resource_key=resource_key, play_count=0, first_used_at=now)
+                    db.session.add(usage)
+                usage.play_count += 1
+                usage.last_used_at = now
+                db.session.commit()
+            return True, "trial"
+        return False, "subscribe"
+
+    limit = max(0, int(rule.guest_plays or 0)) if rule else 0
+    minutes = max(0, int(rule.session_minutes or 0)) if rule else 0
+    key = f"trial:{resource_type}:{resource_key}"
+    time_key = f"trial-start:{resource_type}:{resource_key}"
+    started_raw = session.get(time_key)
+    if started_raw and minutes:
+        try:
+            started = datetime.fromisoformat(started_raw)
+            if now <= started + timedelta(minutes=minutes):
+                return True, "trial"
+        except (TypeError, ValueError):
+            pass
+    count = int(session.get(key, 0) or 0)
+    if limit and count < limit:
+        if consume_trial:
+            session[key] = count + 1
+            session.setdefault(time_key, now.isoformat())
+        return True, "trial"
+    return False, "register"
+
+
+def resource_locked_page(reason, grade_id):
+    if reason == "register":
+        return render_template("page.html", title="أنشئ حساب تلميذ للمتابعة", content="سجّل كتلميذ للوصول إلى التجارب المتاحة، ثم اشترك لفتح الأداة التعليمية والألعاب ودروس الأستاذ المختار طوال مدة الاشتراك.", action_url=url_for("register_student"), action_label="إنشاء حساب تلميذ", alpha_state="locked"), 403
+    return render_template("page.html", title="أكمل التعلّم باشتراكك", content="اشتراك المحتوى بقيمة 1000 دج لمدة 31 يوماً يفتح دروس الأستاذ الذي تختاره، والأداة التعليمية، والألعاب الخاصة بمستواك الدراسي.", action_url=url_for("student_dashboard"), action_label="عرض الأساتذة والاشتراك", alpha_state="locked"), 403
+
+
+def preserved_lesson_access(student, lesson):
+    if not student or not lesson:
+        return False
+    now = datetime.utcnow()
+    return PreservedLessonEntitlement.query.filter(
+        PreservedLessonEntitlement.student_id == student.id,
+        PreservedLessonEntitlement.lesson_id == lesson.id,
+        PreservedLessonEntitlement.expires_at >= now,
+    ).first() is not None
+
+
 def allowed_payment_file(filename):
     if not filename or "." not in filename:
         return False
@@ -831,7 +922,10 @@ def educational_games():
 def english_games(grade_id):
     if grade_id not in {"3AP", "4AP", "5AP"}:
         return render_template("404.html", message="هذا المستوى غير متاح في ألعاب الإنجليزية حالياً.", alpha_state="try_again"), 404
-    return render_template("games/english.html", grade_id=grade_id, alpha_state="quiz")
+    allowed, reason = resource_access("game", f"english:{grade_id}", grade_id, consume_trial=True)
+    if not allowed:
+        return resource_locked_page(reason, grade_id)
+    return render_template("games/english.html", grade_id=grade_id, access_reason=reason, alpha_state="quiz")
 
 
 def board_items_for_current_viewer():
@@ -857,6 +951,49 @@ def interactive_board():
         "challenge": [i for i in items if i.item_type == "challenge"],
     }
     return render_template("interactive_board.html", grouped=grouped, alpha_state="guide")
+
+
+@app.route("/admin/access-offers", methods=["GET", "POST"])
+@login_required
+def admin_access_offers():
+    if not current_user_is_primary_admin():
+        return render_template("404.html", message="إدارة الوصول والعروض متاحة للمدير الرئيسي فقط.", alpha_state="try_again"), 403
+    resources = [
+        ("game", "english:3AP", "3AP", "ألعاب الإنجليزية — السنة الثالثة ابتدائي"),
+        ("game", "english:4AP", "4AP", "ألعاب الإنجليزية — السنة الرابعة ابتدائي"),
+        ("game", "english:5AP", "5AP", "ألعاب الإنجليزية — السنة الخامسة ابتدائي"),
+        ("tool", "3AP", "3AP", "الأداة التعليمية — السنة الثالثة ابتدائي"),
+        ("tool", "4AP", "4AP", "الأداة التعليمية — السنة الرابعة ابتدائي"),
+        ("tool", "5AP", "5AP", "الأداة التعليمية — السنة الخامسة ابتدائي"),
+    ]
+    if request.method == "POST":
+        resource_type = request.form.get("resource_type", "").strip()
+        resource_key = request.form.get("resource_key", "").strip()
+        selected = next((r for r in resources if r[0] == resource_type and r[1] == resource_key), None)
+        if not selected:
+            return render_template("404.html", message="المورد المحدد غير معروف.", alpha_state="try_again"), 400
+        rule = AccessRule.query.filter_by(resource_type=resource_type, resource_key=resource_key).first()
+        if not rule:
+            rule = AccessRule(resource_type=resource_type, resource_key=resource_key, grade_id=selected[2])
+            db.session.add(rule)
+        rule.access_mode = request.form.get("access_mode", "subscription") if request.form.get("access_mode") in {"subscription", "free"} else "subscription"
+        rule.guest_plays = max(0, int(request.form.get("guest_plays", 0) or 0))
+        rule.student_plays = max(0, int(request.form.get("student_plays", 0) or 0))
+        rule.session_minutes = max(0, int(request.form.get("session_minutes", 0) or 0)) or None
+        rule.is_active = True
+        for field, attr in [("starts_at", "starts_at"), ("ends_at", "ends_at")]:
+            raw = request.form.get(field, "").strip()
+            value = None
+            if raw:
+                try:
+                    value = datetime.strptime(raw, "%Y-%m-%dT%H:%M")
+                except ValueError:
+                    pass
+            setattr(rule, attr, value)
+        db.session.commit()
+        return redirect(url_for("admin_access_offers"))
+    rules = {(r.resource_type, r.resource_key): r for r in AccessRule.query.all()}
+    return render_template("admin/access_offers.html", resources=resources, rules=rules, alpha_state="guide")
 
 
 @app.route("/admin/interactive-board", methods=["GET", "POST"])
@@ -1195,6 +1332,7 @@ def delete_subscription_record(item):
 def delete_lesson_assets(lesson):
     if not lesson:
         return
+    PreservedLessonEntitlement.query.filter_by(lesson_id=lesson.id).delete(synchronize_session=False)
     for lesson_file in list(lesson.files or []):
         if lesson_file.file_path:
             safe_delete_storage_reference(lesson_file.file_path)
@@ -1214,6 +1352,7 @@ def delete_course_completely(course):
 def delete_student_account_data(user):
     student = user.student_profile
     if student:
+        PreservedLessonEntitlement.query.filter_by(student_id=student.id).delete(synchronize_session=False)
         for sub in list(SubscriptionRequest.query.filter_by(student_id=student.id).all()):
             delete_subscription_record(sub)
         Enrollment.query.filter_by(student_id=student.id).delete(synchronize_session=False)
@@ -1235,7 +1374,24 @@ def delete_teacher_account_data(user):
     if not owner_profile:
         raise RuntimeError("Primary admin profile is unavailable.")
 
-    # Preserve ONLY educational lessons and their files, as requested.
+    # Preserve paid access already purchased: each active content subscriber keeps
+    # access to this teacher's existing lessons until the original expiry date.
+    teacher_lessons = ContentLesson.query.filter_by(teacher_id=teacher.id).all()
+    active_content_subs = SubscriptionRequest.query.filter_by(teacher_id=teacher.id, subscription_type="content", status="active").all()
+    now = datetime.utcnow()
+    for sub in active_content_subs:
+        expiry = sub.expires_at or (sub.starts_at or sub.created_at or now) + timedelta(days=SUBSCRIPTION_DURATION_DAYS)
+        if expiry < now:
+            continue
+        for lesson in teacher_lessons:
+            existing = PreservedLessonEntitlement.query.filter_by(student_id=sub.student_id, lesson_id=lesson.id).first()
+            if existing:
+                if existing.expires_at < expiry:
+                    existing.expires_at = expiry
+            else:
+                db.session.add(PreservedLessonEntitlement(student_id=sub.student_id, lesson_id=lesson.id, expires_at=expiry))
+
+    # Preserve educational lessons and their files under TeacherAT.
     ContentLesson.query.filter_by(teacher_id=teacher.id).update(
         {ContentLesson.teacher_id: owner_profile.id},
         synchronize_session=False,
@@ -1590,6 +1746,9 @@ def admin_add_lesson():
         ), 403
 
     selected_unit_id = request.args.get("unit_id", type=int)
+    if can_manage_structure():
+        primary_admin_teacher_profile()
+        db.session.commit()
     active_teacher = current_teacher_profile()
     if selected_unit_id:
         units = ContentUnit.query.filter_by(id=selected_unit_id).all()
@@ -1638,6 +1797,9 @@ def admin_add_lesson():
             teacher_id = int(teacher_id) if teacher_id else None
             if teacher_id and not db.session.get(TeacherProfile, teacher_id):
                 teacher_id = None
+            if teacher_id is None:
+                owner = primary_admin_teacher_profile()
+                teacher_id = owner.id if owner else None
         else:
             teacher_id = active_teacher.id if active_teacher else None
 
@@ -2005,7 +2167,7 @@ def learn_lesson(lesson_id):
 
             if profile and student_can_access_grade(lesson_grade_id):
                 if lesson.teacher_id:
-                    can_access_premium = has_active_content_subscription(profile, lesson.teacher_id)
+                    can_access_premium = has_active_content_subscription(profile, lesson.teacher_id) or preserved_lesson_access(profile, lesson)
                 else:
                     # Premium content owned by TeacherAT itself (no teacher_id)
                     # is available once the student has any active teacher
@@ -2027,7 +2189,7 @@ def learn_lesson(lesson_id):
             return render_template(
                 "page.html",
                 title="هذا الدرس خاص بالمشتركين",
-                content="للوصول إلى هذا الدرس، اشترك في محتوى الأستاذ صاحب الدرس. الاشتراك عند هذا الأستاذ يفتح محتواه فقط، كما يمنحك الأداة التعليمية TeacherAT المشتركة.",
+                content="للوصول إلى هذا الدرس، اشترك في محتوى الأستاذ صاحب الدرس. الاشتراك عند هذا الأستاذ يفتح محتواه، كما يمنحك الأداة التعليمية والألعاب الخاصة بمستواك الدراسي طوال مدة الاشتراك.",
                 action_url=url_for("student_teacher_content_payment", teacher_id=lesson.teacher_id),
                 action_label="الاشتراك في محتوى هذا الأستاذ",
                 alpha_state="locked",
@@ -2063,7 +2225,7 @@ def protected_lesson_file(file_id):
         grade_id = get_lesson_grade_id(lesson)
         if student_can_access_grade(grade_id):
             if lesson.teacher_id:
-                allowed = has_active_content_subscription(current_user.student_profile, lesson.teacher_id)
+                allowed = has_active_content_subscription(current_user.student_profile, lesson.teacher_id) or preserved_lesson_access(current_user.student_profile, lesson)
             else:
                 allowed = has_any_active_content_subscription(current_user.student_profile)
 
@@ -2245,7 +2407,16 @@ def content_unit_lessons(unit_id):
     if access_error:
         return access_error
     lessons = ContentLesson.query.filter_by(unit_id=unit.id).order_by(ContentLesson.lesson_order.asc()).all()
-    return render_template("content_unit_lessons.html", grade=grade, stream=unit.subject.term.stream, subject=unit.subject, term=unit.subject.term, unit=unit, lessons=lessons, **content_admin_context(), alpha_state="guide")
+    lesson_groups = []
+    by_teacher = {}
+    for lesson in lessons:
+        teacher_name = lesson.teacher.full_name if lesson.teacher else "TeacherAT"
+        teacher_key = lesson.teacher_id or 0
+        if teacher_key not in by_teacher:
+            by_teacher[teacher_key] = {"teacher_id": lesson.teacher_id, "teacher_name": teacher_name, "lessons": []}
+            lesson_groups.append(by_teacher[teacher_key])
+        by_teacher[teacher_key]["lessons"].append(lesson)
+    return render_template("content_unit_lessons.html", grade=grade, stream=unit.subject.term.stream, subject=unit.subject, term=unit.subject.term, unit=unit, lessons=lessons, lesson_groups=lesson_groups, **content_admin_context(), alpha_state="guide")
 
 
 @app.route("/content/exam-grade/<int:grade_db_id>")
@@ -2271,6 +2442,9 @@ def content_secondary_tracks(year_key):
 
 @app.route("/<grade_id>")
 def grade_page(grade_id: str):
+    allowed, reason = resource_access("tool", normalize_student_grade(grade_id), normalize_student_grade(grade_id), consume_trial=True)
+    if not allowed:
+        return resource_locked_page(reason, normalize_student_grade(grade_id))
     if tool_grade_access_denied(grade_id):
         return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
 
@@ -2292,6 +2466,9 @@ def grade_page(grade_id: str):
 
 @app.route("/<grade_id>/<subject_id>")
 def subject_page(grade_id: str, subject_id: str):
+    allowed, reason = resource_access("tool", normalize_student_grade(grade_id), normalize_student_grade(grade_id), consume_trial=False)
+    if not allowed:
+        return resource_locked_page(reason, normalize_student_grade(grade_id))
     if tool_grade_access_denied(grade_id):
         return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
 
@@ -2316,6 +2493,9 @@ def subject_page(grade_id: str, subject_id: str):
 
 @app.route("/<grade_id>/<subject_id>/<term_id>")
 def term_page(grade_id: str, subject_id: str, term_id: str):
+    allowed, reason = resource_access("tool", normalize_student_grade(grade_id), normalize_student_grade(grade_id), consume_trial=False)
+    if not allowed:
+        return resource_locked_page(reason, normalize_student_grade(grade_id))
     if tool_grade_access_denied(grade_id):
         return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
 
@@ -2343,6 +2523,9 @@ def term_page(grade_id: str, subject_id: str, term_id: str):
 
 @app.route("/<grade_id>/<subject_id>/<term_id>/<unit_id>")
 def unit_page(grade_id: str, subject_id: str, term_id: str, unit_id: str):
+    allowed, reason = resource_access("tool", normalize_student_grade(grade_id), normalize_student_grade(grade_id), consume_trial=False)
+    if not allowed:
+        return resource_locked_page(reason, normalize_student_grade(grade_id))
     if tool_grade_access_denied(grade_id):
         return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
 
@@ -2370,6 +2553,9 @@ def unit_page(grade_id: str, subject_id: str, term_id: str, unit_id: str):
 
 @app.route("/<grade_id>/<subject_id>/<term_id>/<unit_id>/<lesson_id>")
 def lesson_page(grade_id: str, subject_id: str, term_id: str, unit_id: str, lesson_id: str):
+    allowed, reason = resource_access("tool", normalize_student_grade(grade_id), normalize_student_grade(grade_id), consume_trial=False)
+    if not allowed:
+        return resource_locked_page(reason, normalize_student_grade(grade_id))
     if tool_grade_access_denied(grade_id):
         return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
 
@@ -2413,6 +2599,9 @@ def lesson_page(grade_id: str, subject_id: str, term_id: str, unit_id: str, less
     )
 @app.route("/quiz/<grade_id>/<subject_id>/<term_id>/<unit_id>/<lesson_id>", methods=["GET", "POST"])
 def quiz_page(grade_id: str, subject_id: str, term_id: str, unit_id: str, lesson_id: str):
+    allowed, reason = resource_access("tool", normalize_student_grade(grade_id), normalize_student_grade(grade_id), consume_trial=False)
+    if not allowed:
+        return resource_locked_page(reason, normalize_student_grade(grade_id))
     if tool_grade_access_denied(grade_id):
         return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
 

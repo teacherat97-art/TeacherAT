@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% set title = "إدارة الوصول والعروض" %}
+{% block content %}
+<section class="page-hero"><div><span class="lesson-label">للمدير الرئيسي</span><h1>إدارة الوصول والعروض</h1><p>تحكّم في المحتوى المجاني والتجارب المؤقتة دون تغيير نظام الاشتراكات الأساسي.</p></div></section>
+<section class="section"><div class="cards">
+{% for resource_type,resource_key,grade_id,label in resources %}
+{% set rule = rules.get((resource_type,resource_key)) %}
+<div class="panel"><h2>{{ label }}</h2><form method="POST"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="resource_type" value="{{ resource_type }}"><input type="hidden" name="resource_key" value="{{ resource_key }}">
+<label>الوصول الأساسي</label><select name="access_mode"><option value="subscription" {% if not rule or rule.access_mode=='subscription' %}selected{% endif %}>للمشتركين، مع التجارب التي أحددها</option><option value="free" {% if rule and rule.access_mode=='free' %}selected{% endif %}>مجاني خلال المدة المحددة</option></select>
+<label>بداية الإتاحة المجانية (اختياري)</label><input class="text-answer" type="datetime-local" name="starts_at" value="{{ rule.starts_at.strftime('%Y-%m-%dT%H:%M') if rule and rule.starts_at else '' }}">
+<label>نهاية الإتاحة المجانية (اختياري)</label><input class="text-answer" type="datetime-local" name="ends_at" value="{{ rule.ends_at.strftime('%Y-%m-%dT%H:%M') if rule and rule.ends_at else '' }}">
+<label>محاولات الزائر المجانية</label><input class="text-answer" type="number" min="0" max="20" name="guest_plays" value="{{ rule.guest_plays if rule else 0 }}">
+<label>محاولات التلميذ غير المشترك</label><input class="text-answer" type="number" min="0" max="20" name="student_plays" value="{{ rule.student_plays if rule else 0 }}">
+<label>مدة التجربة بالدقائق (اختياري)</label><input class="text-answer" type="number" min="0" max="1440" name="session_minutes" value="{{ rule.session_minutes if rule and rule.session_minutes else '' }}">
+<button class="btn primary" type="submit">حفظ إعدادات الوصول</button></form></div>
+{% endfor %}
+</div></section>
+{% endblock %}

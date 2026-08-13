@@ -17,7 +17,7 @@
 {% if is_admin %}
 <label>اختر الأستاذ المسؤول عن الدرس</label>
 <select name="teacher_id" class="text-answer">
-<option value="">بدون أستاذ / إدارة المنصة</option>
+<option value="">TeacherAT — المحتوى الرسمي للمنصة</option>
 {% for teacher in teachers %}
 <option value="{{ teacher.id }}">{{ teacher.full_name }}{% if teacher.specialization %} - {{ teacher.specialization }}{% endif %}</option>
 {% endfor %}
