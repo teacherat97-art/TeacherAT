@@ -6,7 +6,19 @@
 </style>
 <section class="page-hero"><div><span class="lesson-label">تعلم باللعب</span><h1>الألعاب التعليمية</h1><p>مساحة مستقلة للتدريب الخفيف والتحديات التعليمية.</p></div></section>
 <section class="section"><div class="game-grid">
-<div class="game-subject"><h2>🇬🇧 الإنجليزية</h2><p>ألعاب خاصة بالمستوى الدراسي.</p><div class="game-levels"><a class="btn primary" href="{{ url_for('english_games', grade_id='3AP') }}">3AP</a><a class="btn primary" href="{{ url_for('english_games', grade_id='4AP') }}">4AP</a><a class="btn primary" href="{{ url_for('english_games', grade_id='5AP') }}">5AP</a></div></div>
+<div class="game-subject"><h2>🇬🇧 الإنجليزية</h2><p>ألعاب خاصة بالمستوى الدراسي.</p><div class="game-levels">
+{% if student_game_grade %}
+  {% if student_game_grade in ['3AP','4AP','5AP'] %}
+    <a class="btn primary" href="{{ url_for('english_games', grade_id=student_game_grade) }}">{{ student_game_grade }}</a>
+  {% else %}
+    <span class="lesson-label">قريباً لمستواك</span>
+  {% endif %}
+{% else %}
+  <a class="btn primary" href="{{ url_for('english_games', grade_id='3AP') }}">3AP</a>
+  <a class="btn primary" href="{{ url_for('english_games', grade_id='4AP') }}">4AP</a>
+  <a class="btn primary" href="{{ url_for('english_games', grade_id='5AP') }}">5AP</a>
+{% endif %}
+</div></div>
 <div class="game-subject"><h2>🇫🇷 الفرنسية</h2><p>قسم الألعاب الفرنسية قيد الإعداد.</p><span class="lesson-label">قريباً</span></div>
 <div class="game-subject"><h2>📖 العربية</h2><p>قسم الألعاب العربية قيد الإعداد.</p><span class="lesson-label">قريباً</span></div>
 <div class="game-subject"><h2>➗ الرياضيات</h2><p>قسم ألعاب الحساب والمنطق قيد الإعداد.</p><span class="lesson-label">قريباً</span></div>

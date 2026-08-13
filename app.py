@@ -163,6 +163,7 @@ def normalize_student_grade(raw_grade):
     value = str(raw_grade or "").strip()
     direct = {
         "1": "1AP", "2": "2AP", "3": "3AP", "4": "4AP", "5": "5AP",
+        "grade1": "1AP", "grade2": "2AP", "grade3": "3AP", "grade4": "4AP", "grade5": "5AP",
         "primary_1": "1AP", "primary_2": "2AP", "primary_3": "3AP", "primary_4": "4AP", "primary_5": "5AP",
         "middle_1": "1MS", "middle_2": "2MS", "middle_3": "3MS", "middle_4": "4MS", "bem": "4MS",
         "1Sec": "1AS", "2Sec": "2AS", "3Sec": "3AS", "bac": "3AS",
@@ -915,13 +916,33 @@ def tool():
 
 @app.route("/games")
 def educational_games():
-    return render_template("games/index.html", alpha_state="quiz")
+    student_game_grade = None
+    if current_user.is_authenticated and current_user.role == "student" and current_user.student_profile:
+        student_game_grade = normalize_student_grade(current_user.student_profile.grade)
+    return render_template(
+        "games/index.html",
+        student_game_grade=student_game_grade,
+        alpha_state="quiz",
+    )
 
 
 @app.route("/games/english/<grade_id>")
 def english_games(grade_id):
     if grade_id not in {"3AP", "4AP", "5AP"}:
         return render_template("404.html", message="هذا المستوى غير متاح في ألعاب الإنجليزية حالياً.", alpha_state="try_again"), 404
+
+    if (
+        current_user.is_authenticated
+        and current_user.role == "student"
+        and current_user.student_profile
+        and normalize_student_grade(current_user.student_profile.grade) != normalize_student_grade(grade_id)
+    ):
+        return render_template(
+            "404.html",
+            message="الألعاب المتاحة لحسابك هي ألعاب مستواك الدراسي فقط.",
+            alpha_state="locked",
+        ), 403
+
     allowed, reason = resource_access("game", f"english:{grade_id}", grade_id, consume_trial=True)
     if not allowed:
         return resource_locked_page(reason, grade_id)
@@ -2442,11 +2463,11 @@ def content_secondary_tracks(year_key):
 
 @app.route("/<grade_id>")
 def grade_page(grade_id: str):
+    if tool_grade_access_denied(grade_id):
+        return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
     allowed, reason = resource_access("tool", normalize_student_grade(grade_id), normalize_student_grade(grade_id), consume_trial=True)
     if not allowed:
         return resource_locked_page(reason, normalize_student_grade(grade_id))
-    if tool_grade_access_denied(grade_id):
-        return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
 
     grade = get_grade(grade_id)
 
@@ -2466,11 +2487,11 @@ def grade_page(grade_id: str):
 
 @app.route("/<grade_id>/<subject_id>")
 def subject_page(grade_id: str, subject_id: str):
+    if tool_grade_access_denied(grade_id):
+        return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
     allowed, reason = resource_access("tool", normalize_student_grade(grade_id), normalize_student_grade(grade_id), consume_trial=False)
     if not allowed:
         return resource_locked_page(reason, normalize_student_grade(grade_id))
-    if tool_grade_access_denied(grade_id):
-        return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
 
     grade = get_grade(grade_id)
     subject = get_subject(grade_id, subject_id)
@@ -2493,11 +2514,11 @@ def subject_page(grade_id: str, subject_id: str):
 
 @app.route("/<grade_id>/<subject_id>/<term_id>")
 def term_page(grade_id: str, subject_id: str, term_id: str):
+    if tool_grade_access_denied(grade_id):
+        return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
     allowed, reason = resource_access("tool", normalize_student_grade(grade_id), normalize_student_grade(grade_id), consume_trial=False)
     if not allowed:
         return resource_locked_page(reason, normalize_student_grade(grade_id))
-    if tool_grade_access_denied(grade_id):
-        return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
 
     grade = get_grade(grade_id)
     subject = get_subject(grade_id, subject_id)
@@ -2523,11 +2544,11 @@ def term_page(grade_id: str, subject_id: str, term_id: str):
 
 @app.route("/<grade_id>/<subject_id>/<term_id>/<unit_id>")
 def unit_page(grade_id: str, subject_id: str, term_id: str, unit_id: str):
+    if tool_grade_access_denied(grade_id):
+        return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
     allowed, reason = resource_access("tool", normalize_student_grade(grade_id), normalize_student_grade(grade_id), consume_trial=False)
     if not allowed:
         return resource_locked_page(reason, normalize_student_grade(grade_id))
-    if tool_grade_access_denied(grade_id):
-        return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
 
     grade = get_grade(grade_id)
     subject = get_subject(grade_id, subject_id)
@@ -2553,11 +2574,11 @@ def unit_page(grade_id: str, subject_id: str, term_id: str, unit_id: str):
 
 @app.route("/<grade_id>/<subject_id>/<term_id>/<unit_id>/<lesson_id>")
 def lesson_page(grade_id: str, subject_id: str, term_id: str, unit_id: str, lesson_id: str):
+    if tool_grade_access_denied(grade_id):
+        return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
     allowed, reason = resource_access("tool", normalize_student_grade(grade_id), normalize_student_grade(grade_id), consume_trial=False)
     if not allowed:
         return resource_locked_page(reason, normalize_student_grade(grade_id))
-    if tool_grade_access_denied(grade_id):
-        return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
 
     grade = get_grade(grade_id)
     subject = get_subject(grade_id, subject_id)
@@ -2599,11 +2620,11 @@ def lesson_page(grade_id: str, subject_id: str, term_id: str, unit_id: str, less
     )
 @app.route("/quiz/<grade_id>/<subject_id>/<term_id>/<unit_id>/<lesson_id>", methods=["GET", "POST"])
 def quiz_page(grade_id: str, subject_id: str, term_id: str, unit_id: str, lesson_id: str):
+    if tool_grade_access_denied(grade_id):
+        return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
     allowed, reason = resource_access("tool", normalize_student_grade(grade_id), normalize_student_grade(grade_id), consume_trial=False)
     if not allowed:
         return resource_locked_page(reason, normalize_student_grade(grade_id))
-    if tool_grade_access_denied(grade_id):
-        return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
 
     grade = get_grade(grade_id)
     subject = get_subject(grade_id, subject_id)
