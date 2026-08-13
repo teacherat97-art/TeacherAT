@@ -71,7 +71,7 @@
                 {% if meeting.id in current_meeting_ids %}
                 <p><span class="lesson-label">الحصة الحالية</span></p>
                 {% if meeting.zoom_start_url %}<a class="btn primary" href="{{ meeting.zoom_start_url }}" target="_blank">فتح الحصة</a>{% endif %}
-                {% if meeting.zoom_join_url %}<a class="btn ghost" href="{{ meeting.zoom_join_url }}" target="_blank">رابط الحصة</a>{% endif %}
+                {% if meeting.zoom_join_url %}<a class="btn ghost" href="{{ meeting.zoom_join_url }}" target="_blank">رابط الحصة</a>{% endif %}<form method="POST" action="{{ url_for('teacher_end_meeting', meeting_id=meeting.id) }}" style="display:inline" onsubmit="return confirm('إنهاء هذه الحصة وإخفاؤها عن التلاميذ؟');"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn ghost" type="submit">إنهاء الحصة</button></form>
                 {% else %}
                 <p><span class="lesson-label">سجل حصة سابقة</span></p>
                 {% endif %}

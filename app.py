@@ -2984,15 +2984,9 @@ def teacher_dashboard():
         teacher_id=teacher.id
     ).order_by(ZoomMeeting.created_at.desc()).all()
 
-    # Only the newest meeting for each course is considered the current live session.
-    # Older rows remain in the database as history, but their links are not presented
-    # as active session links in the teacher/student interfaces.
-    current_meeting_ids = set()
-    seen_course_ids = set()
-    for item in meetings:
-        if item.course_id not in seen_course_ids:
-            current_meeting_ids.add(item.id)
-            seen_course_ids.add(item.course_id)
+    # A session is current only while its explicit status is active.
+    # Ended sessions remain visible to the teacher as history without active links.
+    current_meeting_ids = {item.id for item in meetings if item.status == "active"}
 
     teacher_subjects = [subject_display_name(subject_id) for subject_id in teacher_subject_list(teacher)]
     teacher_grades = [grade_display_name(grade_id) for grade_id in teacher_grade_list(teacher)]
@@ -3109,6 +3103,22 @@ def teacher_delete_meeting(meeting_id):
         return render_template("404.html", message="لا يمكنك حذف حصة لا تخصك.", alpha_state="try_again"), 403
     db.session.delete(meeting)
     db.session.commit()
+    return redirect(url_for("teacher_dashboard"))
+
+
+@app.route("/teacher/meeting/<int:meeting_id>/end", methods=["POST"])
+@login_required
+def teacher_end_meeting(meeting_id):
+    teacher = teacher_required()
+    meeting = ZoomMeeting.query.get_or_404(meeting_id)
+    if not teacher or meeting.teacher_id != teacher.id:
+        return render_template("404.html", message="لا يمكنك إنهاء حصة لا تخصك.", alpha_state="try_again"), 403
+
+    if meeting.status != "ended":
+        meeting.status = "ended"
+        meeting.ended_at = datetime.utcnow()
+        db.session.commit()
+
     return redirect(url_for("teacher_dashboard"))
 
 
@@ -3278,7 +3288,17 @@ def teacher_create_google_meet(course_id):
                 alpha_state="try_again",
             ), 503
 
-        started_at = datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")
+        now = datetime.utcnow()
+        ZoomMeeting.query.filter_by(
+            course_id=course.id,
+            teacher_id=teacher.id,
+            status="active",
+        ).update(
+            {ZoomMeeting.status: "ended", ZoomMeeting.ended_at: now},
+            synchronize_session=False,
+        )
+
+        started_at = now.strftime("%Y-%m-%d %H:%M UTC")
         meeting = ZoomMeeting(
             course_id=course.id,
             teacher_id=teacher.id,
@@ -3289,6 +3309,8 @@ def teacher_create_google_meet(course_id):
             zoom_meeting_id=str(meet_data.get("meeting_code", "")),
             provider="google_meet",
             google_event_id=str(meet_data.get("space_name", "")),
+            status="active",
+            ended_at=None,
         )
         db.session.add(meeting)
         db.session.commit()
@@ -3362,15 +3384,15 @@ def student_dashboard():
     course_ids = [course.id for course in visible_courses]
 
     if course_ids:
-        meeting_history = ZoomMeeting.query.filter(
-            ZoomMeeting.course_id.in_(course_ids)
+        active_meetings = ZoomMeeting.query.filter(
+            ZoomMeeting.course_id.in_(course_ids),
+            ZoomMeeting.status == "active",
         ).order_by(ZoomMeeting.created_at.desc()).all()
 
-        # Show students only the newest session for each course. Older Meet URLs are
-        # intentionally kept out of the student dashboard to prevent joining an old room.
+        # Keep at most one active session per course in the student dashboard.
         meetings = []
         seen_course_ids = set()
-        for item in meeting_history:
+        for item in active_meetings:
             if item.course_id in seen_course_ids:
                 continue
             meetings.append(item)

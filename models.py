@@ -291,6 +291,10 @@ class ZoomMeeting(db.Model):
     provider = db.Column(db.String(30), default="zoom", nullable=False)
     google_event_id = db.Column(db.String(255), nullable=True)
 
+    # active / ended. Historical rows stay stored, but only active meetings are shown to students.
+    status = db.Column(db.String(20), default="active", nullable=False, index=True)
+    ended_at = db.Column(db.DateTime, nullable=True)
+
     created_at = db.Column(db.DateTime, default=datetime.utcnow)
 
     course = db.relationship(
