@@ -68,8 +68,14 @@
                 <p><strong>بدأت/أُنشئت:</strong> {{ meeting.start_time }}</p>
                 <p><strong>الدورة:</strong> {{ meeting.course.title }}</p>
                 <p><strong>المنصة:</strong> {{ "Google Meet" if meeting.provider == "google_meet" else "حصة مباشرة قديمة" }}</p>
+                {% if meeting.id in current_meeting_ids %}
+                <p><span class="lesson-label">الحصة الحالية</span></p>
                 {% if meeting.zoom_start_url %}<a class="btn primary" href="{{ meeting.zoom_start_url }}" target="_blank">فتح الحصة</a>{% endif %}
-                {% if meeting.zoom_join_url %}<a class="btn ghost" href="{{ meeting.zoom_join_url }}" target="_blank">رابط الحصة</a>{% endif %}<form method="POST" action="{{ url_for('teacher_delete_meeting', meeting_id=meeting.id) }}" style="display:inline" onsubmit="return confirm('حذف سجل هذه الحصة من TeacherAT؟');"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn ghost" type="submit">حذف الحصة</button></form>
+                {% if meeting.zoom_join_url %}<a class="btn ghost" href="{{ meeting.zoom_join_url }}" target="_blank">رابط الحصة</a>{% endif %}
+                {% else %}
+                <p><span class="lesson-label">سجل حصة سابقة</span></p>
+                {% endif %}
+                <form method="POST" action="{{ url_for('teacher_delete_meeting', meeting_id=meeting.id) }}" style="display:inline" onsubmit="return confirm('حذف سجل هذه الحصة من TeacherAT؟');"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn ghost" type="submit">حذف الحصة</button></form>
             </div>
             {% endfor %}
         {% else %}

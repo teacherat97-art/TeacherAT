@@ -2984,6 +2984,16 @@ def teacher_dashboard():
         teacher_id=teacher.id
     ).order_by(ZoomMeeting.created_at.desc()).all()
 
+    # Only the newest meeting for each course is considered the current live session.
+    # Older rows remain in the database as history, but their links are not presented
+    # as active session links in the teacher/student interfaces.
+    current_meeting_ids = set()
+    seen_course_ids = set()
+    for item in meetings:
+        if item.course_id not in seen_course_ids:
+            current_meeting_ids.add(item.id)
+            seen_course_ids.add(item.course_id)
+
     teacher_subjects = [subject_display_name(subject_id) for subject_id in teacher_subject_list(teacher)]
     teacher_grades = [grade_display_name(grade_id) for grade_id in teacher_grade_list(teacher)]
 
@@ -2993,6 +3003,7 @@ def teacher_dashboard():
         lessons=lessons,
         courses=courses,
         meetings=meetings,
+        current_meeting_ids=current_meeting_ids,
         teacher_subjects=teacher_subjects,
         teacher_grades=teacher_grades,
         teacher_grade_ids=teacher_grade_list(teacher),
@@ -3351,7 +3362,19 @@ def student_dashboard():
     course_ids = [course.id for course in visible_courses]
 
     if course_ids:
-        meetings = ZoomMeeting.query.filter(ZoomMeeting.course_id.in_(course_ids)).order_by(ZoomMeeting.created_at.desc()).all()
+        meeting_history = ZoomMeeting.query.filter(
+            ZoomMeeting.course_id.in_(course_ids)
+        ).order_by(ZoomMeeting.created_at.desc()).all()
+
+        # Show students only the newest session for each course. Older Meet URLs are
+        # intentionally kept out of the student dashboard to prevent joining an old room.
+        meetings = []
+        seen_course_ids = set()
+        for item in meeting_history:
+            if item.course_id in seen_course_ids:
+                continue
+            meetings.append(item)
+            seen_course_ids.add(item.course_id)
     else:
         meetings = []
 
