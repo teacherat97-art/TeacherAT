@@ -380,6 +380,16 @@ def pending_subscription(student_id, subscription_type, teacher_id=None, course_
     return query.first()
 
 
+def subscription_days_remaining(subscription):
+    """Return the number of calendar days remaining for an active subscription."""
+    if not subscription or not subscription.expires_at:
+        return None
+    remaining = subscription.expires_at - datetime.utcnow()
+    if remaining.total_seconds() <= 0:
+        return 0
+    return max(1, remaining.days + (1 if remaining.seconds else 0))
+
+
 def foundation_grade_ids():
     return [
         "english_foundation_a0",
@@ -3491,11 +3501,17 @@ def student_dashboard():
         meetings = []
 
     pending_requests = []
+    active_requests = []
     if student:
+        expire_due_subscriptions()
         pending_requests = SubscriptionRequest.query.filter_by(
             student_id=student.id,
             status="pending"
         ).order_by(SubscriptionRequest.created_at.desc()).all()
+        active_requests = SubscriptionRequest.query.filter_by(
+            student_id=student.id,
+            status="active"
+        ).order_by(SubscriptionRequest.expires_at.asc()).all()
 
     return render_template(
         "student/dashboard.html",
@@ -3504,6 +3520,8 @@ def student_dashboard():
         foundation_courses=foundation_courses,
         meetings=meetings,
         pending_requests=pending_requests,
+        active_requests=active_requests,
+        subscription_days_remaining=subscription_days_remaining,
         has_active_content_subscription=has_active_content_subscription,
         has_active_live_subscription=has_active_live_subscription,
         pending_subscription=pending_subscription,
@@ -3771,6 +3789,7 @@ def admin_subscriptions():
     return render_template(
         "admin/subscriptions.html",
         requests=requests,
+        subscription_days_remaining=subscription_days_remaining,
         alpha_state="guide"
     )
 
