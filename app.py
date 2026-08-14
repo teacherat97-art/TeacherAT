@@ -896,6 +896,15 @@ def inject_global_context():
     }
 
 
+@app.route("/googlec8208efc17b795fe.html")
+def google_site_verification():
+    """Serve the Google Search Console ownership-verification file."""
+    verification_file = BASE_DIR / "googlec8208efc17b795fe.html"
+    if not verification_file.is_file():
+        abort(404)
+    return send_file(verification_file, mimetype="text/html")
+
+
 @app.route("/")
 def home():
     free_lessons = (
