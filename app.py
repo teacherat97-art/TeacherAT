@@ -3912,6 +3912,16 @@ def admin_payments():
     )
 
 
+@app.route("/privacy-policy")
+def privacy_policy():
+    return render_template("legal/privacy_policy.html", alpha_state="guide")
+
+
+@app.route("/terms-of-service")
+def terms_of_service():
+    return render_template("legal/terms_of_service.html", alpha_state="guide")
+
+
 @app.route("/payment-terms")
 def payment_terms():
     return render_template("legal/payment_terms.html", alpha_state="guide")
