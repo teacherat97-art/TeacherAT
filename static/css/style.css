@@ -144,3 +144,165 @@ a{text-decoration:none;color:inherit}
 .nav-inline-form{display:inline;margin:0;padding:0}
 .nav-link-button{appearance:none;background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:0}
 .nav-link-button:hover{text-decoration:underline}
+
+
+/* ============================================================
+   TeacherAT UI/UX Polish — lightweight, CSS-first
+   ============================================================ */
+:root{
+  --radius-sm:14px;
+  --radius-md:18px;
+  --radius-lg:26px;
+  --radius-xl:32px;
+  --space-1:8px;
+  --space-2:12px;
+  --space-3:16px;
+  --space-4:24px;
+  --space-5:32px;
+  --space-6:48px;
+  --ease:cubic-bezier(.2,.75,.2,1);
+  --shadow-soft:0 12px 34px rgba(0,0,0,.22);
+  --shadow-lift:0 24px 64px rgba(0,0,0,.34);
+}
+
+::selection{background:rgba(242,207,106,.28);color:var(--silver2)}
+body{line-height:1.75;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+main{min-height:60vh}
+button,input,select,textarea{font:inherit}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+  outline:3px solid rgba(242,207,106,.42);
+  outline-offset:3px;
+}
+.topbar{
+  padding:12px clamp(16px,3vw,28px);
+  transition:background .25s var(--ease),box-shadow .25s var(--ease),border-color .25s var(--ease);
+}
+.topbar.is-scrolled{
+  background:linear-gradient(135deg,rgba(8,7,5,.97),rgba(37,24,14,.94));
+  box-shadow:0 12px 38px rgba(0,0,0,.42);
+  border-bottom-color:rgba(242,207,106,.40);
+}
+.brand{min-width:max-content}
+.brand img{transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.brand:hover img{transform:translateY(-2px) rotate(-1deg);box-shadow:0 16px 42px rgba(215,165,45,.30)}
+.nav{align-items:center}
+.nav a,.nav-link-button{
+  position:relative;
+  border-radius:999px;
+  transition:transform .2s var(--ease),background .2s var(--ease),color .2s var(--ease),border-color .2s var(--ease);
+}
+.nav a.active{
+  background:linear-gradient(135deg,rgba(242,207,106,.22),rgba(255,255,255,.07));
+  color:var(--gold2);
+  border-color:rgba(242,207,106,.38);
+}
+.nav-toggle{
+  display:none;
+  width:44px;height:44px;border-radius:14px;
+  border:1px solid var(--border);
+  background:rgba(255,255,255,.07);
+  color:var(--silver2);
+  align-items:center;justify-content:center;
+  cursor:pointer;
+}
+.nav-toggle span,.nav-toggle:before,.nav-toggle:after{
+  content:"";display:block;width:20px;height:2px;background:currentColor;border-radius:999px;
+  transition:transform .2s var(--ease),opacity .2s var(--ease);
+}
+.nav-toggle span{margin:5px 0}
+.nav-toggle[aria-expanded="true"]:before{transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span{opacity:0}
+.nav-toggle[aria-expanded="true"]:after{transform:translateY(-7px) rotate(-45deg)}
+
+.section,.lesson-layout{max-width:1500px;margin-inline:auto;width:100%}
+.page-hero{overflow:hidden;position:relative}
+.page-hero:after{
+  content:"";position:absolute;width:330px;height:330px;border-radius:50%;
+  left:-130px;bottom:-180px;
+  background:radial-gradient(circle,rgba(242,207,106,.13),transparent 68%);
+  pointer-events:none;
+}
+
+.card,.panel,.question-card,.result-card,.empty-state{
+  border-radius:var(--radius-lg);
+  box-shadow:var(--shadow-soft);
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+}
+.panel,.question-card,.result-card{margin-bottom:18px}
+.panel{padding:clamp(20px,3vw,28px)}
+.card{transition:transform .24s var(--ease),border-color .24s var(--ease),box-shadow .24s var(--ease)}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lift)}
+.btn{
+  min-height:48px;
+  border-radius:var(--radius-md);
+  transition:transform .2s var(--ease),box-shadow .2s var(--ease),filter .2s var(--ease),border-color .2s var(--ease);
+}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.985)}
+.btn.primary:hover{box-shadow:0 20px 50px rgba(215,165,45,.30)}
+.btn.ghost:hover{border-color:rgba(242,207,106,.38);background:linear-gradient(135deg,rgba(242,207,106,.12),rgba(255,255,255,.06))}
+
+input[type="text"],input[type="email"],input[type="password"],input[type="tel"],input[type="date"],
+input[type="datetime-local"],input[type="number"],select,textarea,.text-answer{
+  width:100%;min-height:48px;padding:12px 15px;border-radius:var(--radius-sm);
+  border:1px solid rgba(242,207,106,.26);
+  background:rgba(10,9,7,.66);color:var(--silver2);
+  transition:border-color .2s var(--ease),box-shadow .2s var(--ease),background .2s var(--ease);
+}
+textarea{min-height:110px;resize:vertical}
+select{cursor:pointer}
+input:focus,select:focus,textarea:focus,.text-answer:focus{
+  border-color:rgba(242,207,106,.60);
+  box-shadow:0 0 0 4px rgba(242,207,106,.08);
+  background:rgba(14,11,8,.82);
+}
+label{display:block;margin:12px 0 7px;color:#ede6db;font-weight:800}
+
+.whatsapp-float{
+  min-width:58px;text-align:center;
+  transition:transform .2s var(--ease),box-shadow .2s var(--ease);
+}
+.whatsapp-float:hover{transform:translateY(-3px);box-shadow:0 22px 48px rgba(0,0,0,.42)}
+.footer{margin-top:28px}
+.footer p{margin:.35rem 0 0}
+
+.scroll-reveal{
+  opacity:0;
+  transform:translateY(16px);
+  transition:opacity .52s var(--ease),transform .52s var(--ease);
+}
+.scroll-reveal.is-visible{opacity:1;transform:none}
+
+@media(max-width:1100px){
+  .topbar{flex-wrap:wrap}
+  .nav{width:100%}
+}
+@media(max-width:900px){
+  .topbar{align-items:center;flex-direction:row;flex-wrap:wrap}
+  .nav-toggle{display:inline-flex;flex-direction:column}
+  .nav{
+    display:none;width:100%;align-items:stretch;justify-content:flex-start;
+    padding:10px;border:1px solid var(--border2);border-radius:20px;
+    background:rgba(8,7,5,.94);box-shadow:0 18px 45px rgba(0,0,0,.34);
+    max-height:68vh;overflow-y:auto;
+  }
+  .nav.is-open{display:flex}
+  .nav a,.nav-link-button{width:100%;text-align:right;padding:11px 13px}
+  .nav-inline-form{display:block;width:100%}
+  .hero-section,.page-hero{padding-top:44px;padding-bottom:44px}
+}
+@media(max-width:540px){
+  .brand img{width:48px;height:48px;border-radius:15px}
+  .brand strong{font-size:20px}
+  .brand span{font-size:10px}
+  .section{padding-top:34px;padding-bottom:34px}
+  .card,.panel,.question-card,.result-card,.empty-state{border-radius:20px}
+  .btn{width:100%;padding-inline:18px}
+  .hero-actions{width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .scroll-reveal{opacity:1;transform:none}
+}
