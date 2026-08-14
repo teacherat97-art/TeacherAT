@@ -2194,7 +2194,12 @@ def learn_lesson(lesson_id):
             can_access_premium = True
 
         elif current_user.role == "teacher":
-            can_access_premium = teacher_required() is not None
+            teacher = teacher_required()
+            can_access_premium = bool(
+                teacher
+                and lesson.teacher_id is not None
+                and lesson.teacher_id == teacher.id
+            )
 
         elif current_user.role == "student":
 
@@ -2255,7 +2260,12 @@ def protected_lesson_file(file_id):
     elif current_user.is_authenticated and current_user.role == "admin":
         allowed = True
     elif current_user.is_authenticated and current_user.role == "teacher":
-        allowed = teacher_required() is not None
+        teacher = teacher_required()
+        allowed = bool(
+            teacher
+            and lesson.teacher_id is not None
+            and lesson.teacher_id == teacher.id
+        )
     elif current_user.is_authenticated and current_user.role == "student" and current_user.student_profile:
         grade_id = get_lesson_grade_id(lesson)
         if student_can_access_grade(grade_id):
@@ -3521,6 +3531,7 @@ def student_dashboard():
         meetings=meetings,
         pending_requests=pending_requests,
         active_requests=active_requests,
+        active_subscription=active_subscription,
         subscription_days_remaining=subscription_days_remaining,
         has_active_content_subscription=has_active_content_subscription,
         has_active_live_subscription=has_active_live_subscription,
