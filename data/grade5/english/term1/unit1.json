@@ -1,0 +1,2677 @@
+{
+  "schema_version": "teacherat_unit_v3",
+  "unit_id": "u1",
+  "unit_order": 1,
+  "unit_title_en": "Jobs, Occupations and Hobbies",
+  "unit_title_ar": "المهن والوظائف والهوايات",
+  "term": 1,
+  "estimated_lessons_count": 15,
+  "skills": [
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing"
+  ],
+  "lessons": [
+    {
+      "lesson_id": "u1_l1",
+      "lesson_order": 1,
+      "lesson_order_in_section": 1,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "I Get Ready",
+      "lesson_title_ar": "أستعد",
+      "objectives_ar": [
+        "يفهم التلميذ نصًا قصيرًا يعرّف بأب دجاميلة ومهنته ومكان عمله وهواياته.",
+        "يستخرج معلومات شخصية ومهنية بسيطة من نص قصير: الاسم، المهنة، مكان العمل، الهوايات.",
+        "يميّز بين job و hobbies داخل السياق.",
+        "يستعمل تراكيب بسيطة للتعريف بشخص ومهنته ومكان عمله وهواياته."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "father",
+          "meaning_ar": "أب"
+        },
+        {
+          "word_en": "surgeon",
+          "meaning_ar": "جرّاح"
+        },
+        {
+          "word_en": "hospital",
+          "meaning_ar": "مستشفى"
+        },
+        {
+          "word_en": "hobby",
+          "meaning_ar": "هواية"
+        },
+        {
+          "word_en": "hobbies",
+          "meaning_ar": "هوايات"
+        },
+        {
+          "word_en": "sport",
+          "meaning_ar": "رياضة"
+        },
+        {
+          "word_en": "pottery",
+          "meaning_ar": "صناعة الفخار"
+        },
+        {
+          "word_en": "manager",
+          "meaning_ar": "مسير / مدير"
+        },
+        {
+          "word_en": "sports club",
+          "meaning_ar": "نادٍ رياضي"
+        },
+        {
+          "word_en": "swimming",
+          "meaning_ar": "السباحة"
+        },
+        {
+          "word_en": "reading stories",
+          "meaning_ar": "قراءة القصص"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "This is my father, Djaouad.",
+          "meaning_ar": "هذا أبي، دجاواد."
+        },
+        {
+          "sentence_en": "He is a surgeon at the hospital.",
+          "meaning_ar": "هو جرّاح في المستشفى."
+        },
+        {
+          "sentence_en": "His favourite hobbies are doing sport and making pottery.",
+          "meaning_ar": "هواياته المفضلة ممارسة الرياضة وصناعة الفخار."
+        },
+        {
+          "sentence_en": "He is a manager at a sports club.",
+          "meaning_ar": "هو مدير في نادٍ رياضي."
+        },
+        {
+          "sentence_en": "He likes swimming and reading stories.",
+          "meaning_ar": "يحب السباحة وقراءة القصص."
+        },
+        {
+          "sentence_en": "He loves his job so much.",
+          "meaning_ar": "هو يحب عمله كثيرًا."
+        }
+      ],
+      "reading": {
+        "title_ar": "القراءة والفهم",
+        "text_en": "This is my father, Djaouad. He is a surgeon at the hospital. His favourite hobbies are doing sport and making pottery."
+      },
+      "listening_prompts": [
+        {
+          "id": "u1_l1_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "father"
+        },
+        {
+          "id": "u1_l1_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "surgeon"
+        },
+        {
+          "id": "u1_l1_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "hospital"
+        },
+        {
+          "id": "u1_l1_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "hobby"
+        },
+        {
+          "id": "u1_l1_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "hobbies"
+        },
+        {
+          "id": "u1_l1_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "sport"
+        },
+        {
+          "id": "u1_l1_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "pottery"
+        },
+        {
+          "id": "u1_l1_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "manager"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "father",
+            "right_ar": "أب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "surgeon",
+            "right_ar": "جرّاح",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "hospital",
+            "right_ar": "مستشفى",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "hobby",
+            "right_ar": "هواية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "hobbies",
+            "right_ar": "هوايات",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "sport",
+            "right_ar": "رياضة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "pottery",
+            "right_ar": "صناعة الفخار",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "manager",
+            "right_ar": "مسير / مدير",
+            "points": 5
+          }
+        ],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "This is my father, Djaouad.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "He is a surgeon at the hospital.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "His favourite hobbies are doing sport and making pottery.",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u1_l1_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 40
+      },
+      "source_tool_file": "01_Unit1_Section1_Lessons_01_04/TeacherAT_5AP_U1_L01_I_Get_Ready_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    },
+    {
+      "lesson_id": "u1_l2",
+      "lesson_order": 2,
+      "lesson_order_in_section": 2,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "I Interact",
+      "lesson_title_ar": "أتفاعل",
+      "objectives_ar": [
+        "يتعرف التلميذ على مجموعة من المهن والوظائف المرتبطة بصور الكتاب.",
+        "يربط كل مهنة بمكان العمل المناسب.",
+        "يسأل عن مهنة شخص ومكان عمله ويجيب باستعمال تراكيب صحيحة.",
+        "يستعمل What للسؤال عن المهنة وWhere للسؤال عن مكان العمل.",
+        "يفهم محادثات قصيرة عن الوظائف وأماكن العمل."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "surgeon",
+          "meaning_ar": "جرّاح"
+        },
+        {
+          "word_en": "barber",
+          "meaning_ar": "حلاق"
+        },
+        {
+          "word_en": "builder",
+          "meaning_ar": "بنّاء"
+        },
+        {
+          "word_en": "teacher",
+          "meaning_ar": "معلم"
+        },
+        {
+          "word_en": "gardener",
+          "meaning_ar": "بستاني"
+        },
+        {
+          "word_en": "doctor",
+          "meaning_ar": "طبيب"
+        },
+        {
+          "word_en": "mechanic",
+          "meaning_ar": "ميكانيكي"
+        },
+        {
+          "word_en": "engineer",
+          "meaning_ar": "مهندس"
+        },
+        {
+          "word_en": "baker",
+          "meaning_ar": "خباز"
+        },
+        {
+          "word_en": "painter",
+          "meaning_ar": "دهّان / رسام"
+        },
+        {
+          "word_en": "potter",
+          "meaning_ar": "خزّاف"
+        },
+        {
+          "word_en": "dentist",
+          "meaning_ar": "طبيب أسنان"
+        },
+        {
+          "word_en": "journalist",
+          "meaning_ar": "صحفي"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "What's your father's job?",
+          "meaning_ar": "ما مهنة والدك؟"
+        },
+        {
+          "sentence_en": "He is a doctor.",
+          "meaning_ar": "هو طبيب."
+        },
+        {
+          "sentence_en": "Where does he work?",
+          "meaning_ar": "أين يعمل؟"
+        },
+        {
+          "sentence_en": "He works at the hospital.",
+          "meaning_ar": "هو يعمل في المستشفى."
+        },
+        {
+          "sentence_en": "What's your uncle's job?",
+          "meaning_ar": "ما مهنة عمك / خالك؟"
+        },
+        {
+          "sentence_en": "He / She is a ...",
+          "meaning_ar": "هو / هي ..."
+        },
+        {
+          "sentence_en": "He / She works at / in ...",
+          "meaning_ar": "هو / هي يعمل / تعمل في ..."
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "u1_l2_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "surgeon"
+        },
+        {
+          "id": "u1_l2_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "barber"
+        },
+        {
+          "id": "u1_l2_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "builder"
+        },
+        {
+          "id": "u1_l2_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "teacher"
+        },
+        {
+          "id": "u1_l2_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "gardener"
+        },
+        {
+          "id": "u1_l2_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "doctor"
+        },
+        {
+          "id": "u1_l2_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "mechanic"
+        },
+        {
+          "id": "u1_l2_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "engineer"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "surgeon",
+            "right_ar": "جرّاح",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "barber",
+            "right_ar": "حلاق",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "builder",
+            "right_ar": "بنّاء",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "teacher",
+            "right_ar": "معلم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "gardener",
+            "right_ar": "بستاني",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "doctor",
+            "right_ar": "طبيب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "mechanic",
+            "right_ar": "ميكانيكي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "engineer",
+            "right_ar": "مهندس",
+            "points": 5
+          }
+        ],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "What's your father's job?",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "He is a doctor.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "Where does he work?",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u1_l2_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 40
+      },
+      "source_tool_file": "01_Unit1_Section1_Lessons_01_04/TeacherAT_5AP_U1_L02_I_Interact_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    },
+    {
+      "lesson_id": "u1_l3",
+      "lesson_order": 3,
+      "lesson_order_in_section": 3,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "I Read and Discover",
+      "lesson_title_ar": "أقرأ وأكتشف",
+      "objectives_ar": [
+        "يقرأ التلميذ نصًا قصيرًا عن مهنة Djawad ومكان عمله.",
+        "يستخرج من النص صلة القرابة والمهنة ومكان العمل.",
+        "يقرأ كلمات من الدرس ويلاحظ الكلمات التي لها الصوت نفسه الموجود في كلمة job.",
+        "يميز بين كلمات متقاربة شكلاً وصوتًا داخل نشاط الاكتشاف."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "uncle",
+          "meaning_ar": "عم / خال"
+        },
+        {
+          "word_en": "journalist",
+          "meaning_ar": "صحفي"
+        },
+        {
+          "word_en": "TV station",
+          "meaning_ar": "محطة تلفزيونية"
+        },
+        {
+          "word_en": "job",
+          "meaning_ar": "عمل / وظيفة"
+        },
+        {
+          "word_en": "gift",
+          "meaning_ar": "هدية"
+        },
+        {
+          "word_en": "girl",
+          "meaning_ar": "فتاة"
+        },
+        {
+          "word_en": "fridge",
+          "meaning_ar": "ثلاجة"
+        },
+        {
+          "word_en": "surgeon",
+          "meaning_ar": "جرّاح"
+        },
+        {
+          "word_en": "orange",
+          "meaning_ar": "برتقالة / برتقالي"
+        },
+        {
+          "word_en": "green",
+          "meaning_ar": "أخضر"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "He is a journalist.",
+          "meaning_ar": "هو صحفي."
+        },
+        {
+          "sentence_en": "He works at a TV station.",
+          "meaning_ar": "هو يعمل في محطة تلفزيونية."
+        },
+        {
+          "sentence_en": "He loves his job.",
+          "meaning_ar": "هو يحب عمله."
+        }
+      ],
+      "reading": {
+        "title_ar": "القراءة والفهم",
+        "text_en": "Djawad is Djamila's uncle. He is a journalist. He works at a TV station. He loves his job."
+      },
+      "listening_prompts": [
+        {
+          "id": "u1_l3_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "uncle"
+        },
+        {
+          "id": "u1_l3_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "journalist"
+        },
+        {
+          "id": "u1_l3_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "TV station"
+        },
+        {
+          "id": "u1_l3_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "job"
+        },
+        {
+          "id": "u1_l3_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "gift"
+        },
+        {
+          "id": "u1_l3_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "girl"
+        },
+        {
+          "id": "u1_l3_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "fridge"
+        },
+        {
+          "id": "u1_l3_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "surgeon"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "uncle",
+            "right_ar": "عم / خال",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "journalist",
+            "right_ar": "صحفي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "TV station",
+            "right_ar": "محطة تلفزيونية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "job",
+            "right_ar": "عمل / وظيفة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "gift",
+            "right_ar": "هدية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "girl",
+            "right_ar": "فتاة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "fridge",
+            "right_ar": "ثلاجة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "surgeon",
+            "right_ar": "جرّاح",
+            "points": 5
+          }
+        ],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "He is a journalist.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "He works at a TV station.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "He loves his job.",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u1_l3_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 40
+      },
+      "source_tool_file": "01_Unit1_Section1_Lessons_01_04/TeacherAT_5AP_U1_L03_I_Read_and_Discover_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    },
+    {
+      "lesson_id": "u1_l4",
+      "lesson_order": 4,
+      "lesson_order_in_section": 4,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "I Read and Understand",
+      "lesson_title_ar": "أقرأ وأفهم",
+      "objectives_ar": [
+        "يقرأ التلميذ نصًا قصيرًا عن Karim the Carpenter ويفهم معلوماته الأساسية.",
+        "يستخرج من النص صلة القرابة والعمر والمهنة ومكان العمل وما يصنعه الشخص.",
+        "يميز بين what و where في الأسئلة.",
+        "يجيب عن أسئلة حول المهنة ومكان العمل.",
+        "يرتب كلمات مبعثرة لتكوين جملة صحيحة عن المهنة ومكان العمل.",
+        "يكشف الأخطاء في نص قصير بالرجوع إلى معلومات النص الأصلي."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "carpenter",
+          "meaning_ar": "نجّار"
+        },
+        {
+          "word_en": "workshop",
+          "meaning_ar": "ورشة"
+        },
+        {
+          "word_en": "table",
+          "meaning_ar": "طاولة"
+        },
+        {
+          "word_en": "chair",
+          "meaning_ar": "كرسي"
+        },
+        {
+          "word_en": "make",
+          "meaning_ar": "يصنع"
+        },
+        {
+          "word_en": "works",
+          "meaning_ar": "يعمل"
+        },
+        {
+          "word_en": "job",
+          "meaning_ar": "عمل / وظيفة"
+        },
+        {
+          "word_en": "age",
+          "meaning_ar": "العمر"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "What's your job?",
+          "meaning_ar": "ما مهنتك؟"
+        },
+        {
+          "sentence_en": "I am a carpenter.",
+          "meaning_ar": "أنا نجار."
+        },
+        {
+          "sentence_en": "What do you make?",
+          "meaning_ar": "ماذا تصنع؟"
+        },
+        {
+          "sentence_en": "I make tables and chairs.",
+          "meaning_ar": "أصنع طاولات وكراسي."
+        },
+        {
+          "sentence_en": "Where do you work?",
+          "meaning_ar": "أين تعمل؟"
+        },
+        {
+          "sentence_en": "I work in a workshop.",
+          "meaning_ar": "أعمل في ورشة."
+        },
+        {
+          "sentence_en": "What is your father's job?",
+          "meaning_ar": "ما مهنة والدك؟"
+        },
+        {
+          "sentence_en": "Where does he work?",
+          "meaning_ar": "أين يعمل؟"
+        }
+      ],
+      "reading": {
+        "title_ar": "القراءة والفهم",
+        "text_en": "Karim is my uncle. He is 37 years old. He is a carpenter. He makes beautiful tables and chairs. He works in a workshop. He loves his job."
+      },
+      "listening_prompts": [
+        {
+          "id": "u1_l4_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "carpenter"
+        },
+        {
+          "id": "u1_l4_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "workshop"
+        },
+        {
+          "id": "u1_l4_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "table"
+        },
+        {
+          "id": "u1_l4_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "chair"
+        },
+        {
+          "id": "u1_l4_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "make"
+        },
+        {
+          "id": "u1_l4_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "works"
+        },
+        {
+          "id": "u1_l4_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "job"
+        },
+        {
+          "id": "u1_l4_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "age"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "carpenter",
+            "right_ar": "نجّار",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "workshop",
+            "right_ar": "ورشة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "table",
+            "right_ar": "طاولة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "chair",
+            "right_ar": "كرسي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "make",
+            "right_ar": "يصنع",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "works",
+            "right_ar": "يعمل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "job",
+            "right_ar": "عمل / وظيفة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "age",
+            "right_ar": "العمر",
+            "points": 5
+          }
+        ],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "What's your job?",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "I am a carpenter.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "What do you make?",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u1_l4_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 40
+      },
+      "source_tool_file": "01_Unit1_Section1_Lessons_01_04/TeacherAT_5AP_U1_L04_I_Read_and_Understand_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    },
+    {
+      "lesson_id": "u1_l5",
+      "lesson_order": 5,
+      "lesson_order_in_section": 5,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "I Read and Discover",
+      "lesson_title_ar": "أقرأ وأكتشف",
+      "objectives_ar": [
+        "يقرأ التلميذ نصًا قصيرًا عن العالم الجزائري بلقاسم حبة ويفهم معلوماته الأساسية.",
+        "يختار الصيغة الصحيحة للفعل مع الغائب المفرد: is و makes.",
+        "يميز بين in و on و at في تراكيب مرتبطة بأماكن العمل.",
+        "يربط المهنة بمكان العمل المناسب ضمن أمثلة الدرس."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "scientist",
+          "meaning_ar": "عالِم"
+        },
+        {
+          "word_en": "invention",
+          "meaning_ar": "اختراع"
+        },
+        {
+          "word_en": "inventions",
+          "meaning_ar": "اختراعات"
+        },
+        {
+          "word_en": "lab",
+          "meaning_ar": "مخبر / مختبر"
+        },
+        {
+          "word_en": "clever",
+          "meaning_ar": "ذكي"
+        },
+        {
+          "word_en": "kind",
+          "meaning_ar": "طيب / لطيف"
+        },
+        {
+          "word_en": "firefighter",
+          "meaning_ar": "رجل إطفاء"
+        },
+        {
+          "word_en": "fire station",
+          "meaning_ar": "محطة الإطفاء"
+        },
+        {
+          "word_en": "carpenter",
+          "meaning_ar": "نجار"
+        },
+        {
+          "word_en": "workshop",
+          "meaning_ar": "ورشة"
+        },
+        {
+          "word_en": "teacher",
+          "meaning_ar": "معلم"
+        },
+        {
+          "word_en": "school",
+          "meaning_ar": "مدرسة"
+        },
+        {
+          "word_en": "pilot",
+          "meaning_ar": "طيار"
+        },
+        {
+          "word_en": "plane",
+          "meaning_ar": "طائرة"
+        },
+        {
+          "word_en": "farmer",
+          "meaning_ar": "فلاح"
+        },
+        {
+          "word_en": "farm",
+          "meaning_ar": "مزرعة"
+        }
+      ],
+      "structures": [],
+      "reading": {
+        "title_ar": "القراءة والفهم",
+        "text_en": "Belgacem Haba is a scientist. He makes inventions in his lab. He is clever and kind. He loves his job."
+      },
+      "listening_prompts": [
+        {
+          "id": "u1_l5_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "scientist"
+        },
+        {
+          "id": "u1_l5_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "invention"
+        },
+        {
+          "id": "u1_l5_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "inventions"
+        },
+        {
+          "id": "u1_l5_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "lab"
+        },
+        {
+          "id": "u1_l5_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "clever"
+        },
+        {
+          "id": "u1_l5_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "kind"
+        },
+        {
+          "id": "u1_l5_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "firefighter"
+        },
+        {
+          "id": "u1_l5_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "fire station"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "scientist",
+            "right_ar": "عالِم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "invention",
+            "right_ar": "اختراع",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "inventions",
+            "right_ar": "اختراعات",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "lab",
+            "right_ar": "مخبر / مختبر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "clever",
+            "right_ar": "ذكي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "kind",
+            "right_ar": "طيب / لطيف",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "firefighter",
+            "right_ar": "رجل إطفاء",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "fire station",
+            "right_ar": "محطة الإطفاء",
+            "points": 5
+          }
+        ],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": []
+      },
+      "mini_quiz": {
+        "id": "u1_l5_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 40
+      },
+      "source_tool_file": "01_Unit1_Section1_Lessons_05_08/TeacherAT_5AP_U1_L05_I_Read_and_Discover_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    },
+    {
+      "lesson_id": "u1_l6",
+      "lesson_order": 6,
+      "lesson_order_in_section": 6,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "I Learn and Enjoy",
+      "lesson_title_ar": "أتعلم وأستمتع",
+      "objectives_ar": [
+        "يثبت التلميذ مفردات المهن وأماكن العمل بطريقة ألعاب تعليمية.",
+        "يرتب الحروف المبعثرة لاستخراج أسماء مهن.",
+        "يربط العامل بمكان العمل الصحيح.",
+        "يختار am / are / is لإكمال أسماء أو عبارات مرتبطة بالمهن.",
+        "يتعرف على علامات الترقيم الأساسية ويستعملها في جمل قصيرة."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "doctor",
+          "meaning_ar": "طبيب"
+        },
+        {
+          "word_en": "teacher",
+          "meaning_ar": "معلم"
+        },
+        {
+          "word_en": "electrician",
+          "meaning_ar": "كهربائي"
+        },
+        {
+          "word_en": "painter",
+          "meaning_ar": "دهان / رسام"
+        },
+        {
+          "word_en": "dentist",
+          "meaning_ar": "طبيب أسنان"
+        },
+        {
+          "word_en": "musician",
+          "meaning_ar": "موسيقي"
+        },
+        {
+          "word_en": "journalist",
+          "meaning_ar": "صحفي"
+        },
+        {
+          "word_en": "engineer",
+          "meaning_ar": "مهندس"
+        },
+        {
+          "word_en": "hospital",
+          "meaning_ar": "مستشفى"
+        },
+        {
+          "word_en": "garage",
+          "meaning_ar": "مرأب / ورشة سيارات"
+        },
+        {
+          "word_en": "office",
+          "meaning_ar": "مكتب"
+        },
+        {
+          "word_en": "barber's shop",
+          "meaning_ar": "محل الحلاق"
+        }
+      ],
+      "structures": [],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "u1_l6_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "doctor"
+        },
+        {
+          "id": "u1_l6_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "teacher"
+        },
+        {
+          "id": "u1_l6_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "electrician"
+        },
+        {
+          "id": "u1_l6_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "painter"
+        },
+        {
+          "id": "u1_l6_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "dentist"
+        },
+        {
+          "id": "u1_l6_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "musician"
+        },
+        {
+          "id": "u1_l6_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "journalist"
+        },
+        {
+          "id": "u1_l6_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "engineer"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "doctor",
+            "right_ar": "طبيب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "teacher",
+            "right_ar": "معلم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "electrician",
+            "right_ar": "كهربائي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "painter",
+            "right_ar": "دهان / رسام",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "dentist",
+            "right_ar": "طبيب أسنان",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "musician",
+            "right_ar": "موسيقي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "journalist",
+            "right_ar": "صحفي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "engineer",
+            "right_ar": "مهندس",
+            "points": 5
+          }
+        ],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": []
+      },
+      "mini_quiz": {
+        "id": "u1_l6_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 40
+      },
+      "source_tool_file": "01_Unit1_Section1_Lessons_05_08/TeacherAT_5AP_U1_L06_I_Learn_and_Enjoy_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    },
+    {
+      "lesson_id": "u1_l7",
+      "lesson_order": 7,
+      "lesson_order_in_section": 7,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "I Learn to Write",
+      "lesson_title_ar": "أتعلم الكتابة",
+      "objectives_ar": [
+        "ينظم التلميذ معلومات شخص في جدول: صلة القرابة، العمر، المهنة، مكان العمل.",
+        "يحوّل المعلومات الموجودة في جدول إلى جمل صحيحة.",
+        "يرتب كلمات مبعثرة لتكوين جمل عن المهنة والعمر ومكان العمل.",
+        "يكتب فقرة قصيرة اعتمادًا على جدول معلومات."
+      ],
+      "vocabulary": [],
+      "structures": [
+        {
+          "sentence_en": "She is a journalist.",
+          "meaning_ar": "هي صحفية."
+        },
+        {
+          "sentence_en": "She is 43.",
+          "meaning_ar": "عمرها 43 سنة."
+        },
+        {
+          "sentence_en": "She works for a TV channel.",
+          "meaning_ar": "تعمل لصالح قناة تلفزيونية."
+        },
+        {
+          "sentence_en": "My father is 47.",
+          "meaning_ar": "عمر والدي 47 سنة."
+        },
+        {
+          "sentence_en": "He is an engineer.",
+          "meaning_ar": "هو مهندس."
+        },
+        {
+          "sentence_en": "He works in an office.",
+          "meaning_ar": "يعمل في مكتب."
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [],
+      "exercises": {
+        "multiple_choice": [],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "She is a journalist.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "She is 43.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "She works for a TV channel.",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u1_l7_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 0
+      },
+      "source_tool_file": "01_Unit1_Section1_Lessons_05_08/TeacherAT_5AP_U1_L07_I_Learn_to_Write_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "lesson_extension": {
+        "title_ar": "تثبيت الدرس",
+        "note_ar": "تدريب إضافي قصير من نفس كلمات ونماذج الدرس فقط، دون إدخال مفردات أو قواعد جديدة.",
+        "model_examples": [
+          {
+            "text_en": "I Learn to Write",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "She is a journalist.",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "She is 43.",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "She works for a TV channel.",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          }
+        ],
+        "quick_practice": [
+          {
+            "instruction_ar": "استمع إلى النماذج السابقة مرة أخرى، ثم حاول قول أحدها دون مساعدة."
+          },
+          {
+            "instruction_ar": "اختر كلمة أو جملة من الدرس واقرأها بصوت واضح."
+          }
+        ]
+      }
+    },
+    {
+      "lesson_id": "u1_l8",
+      "lesson_order": 8,
+      "lesson_order_in_section": 8,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "I Write",
+      "lesson_title_ar": "أكتب",
+      "objectives_ar": [
+        "يكتب التلميذ جملًا مترابطة انطلاقًا من جدول معلومات.",
+        "يصف شخصًا من العائلة بذكر صلة القرابة والعمر والمهنة ومكان العمل.",
+        "يوظف He is و He works في إنتاج كتابي قصير صحيح."
+      ],
+      "vocabulary": [],
+      "structures": [],
+      "reading": null,
+      "listening_prompts": [],
+      "exercises": {
+        "multiple_choice": [],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": []
+      },
+      "mini_quiz": {
+        "id": "u1_l8_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 0
+      },
+      "source_tool_file": "01_Unit1_Section1_Lessons_05_08/TeacherAT_5AP_U1_L08_I_Write_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "guided_writing": {
+        "instruction_en": "Use the information in the table and write sentences.",
+        "table": {
+          "Family Relation": "my grandfather",
+          "Age": "74",
+          "Job": "a farmer",
+          "Workplace": "farm"
+        },
+        "expected_points": [
+          "My grandfather is 74.",
+          "He is a farmer.",
+          "He works on a farm."
+        ],
+        "model_en": "My grandfather is 74. He is a farmer. He works on a farm."
+      },
+      "writing_support": {
+        "sentence_starters": [
+          "My grandfather is ...",
+          "He is a ...",
+          "He works on a ..."
+        ],
+        "checklist_ar": [
+          "أبدأ الجملة بحرف كبير.",
+          "أضع نقطة في نهاية الجملة.",
+          "أكتب العمر والمهنة ومكان العمل كما في الجدول."
+        ]
+      },
+      "lesson_extension": {
+        "title_ar": "تثبيت الدرس",
+        "note_ar": "تدريب إضافي قصير من نفس كلمات ونماذج الدرس فقط، دون إدخال مفردات أو قواعد جديدة.",
+        "model_examples": [
+          {
+            "text_en": "I Write",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          }
+        ],
+        "quick_practice": [
+          {
+            "instruction_ar": "استمع إلى النماذج السابقة مرة أخرى، ثم حاول قول أحدها دون مساعدة."
+          },
+          {
+            "instruction_ar": "اختر كلمة أو جملة من الدرس واقرأها بصوت واضح."
+          }
+        ]
+      }
+    },
+    {
+      "lesson_id": "u1_s2_l1",
+      "lesson_order": 9,
+      "lesson_order_in_section": 1,
+      "section_id": "u1_s2",
+      "section_order": 2,
+      "section_title_en": "Hobbies",
+      "section_title_ar": "الهوايات",
+      "lesson_title_en": "I Read and Interact",
+      "lesson_title_ar": "أقرأ وأتفاعل",
+      "objectives_ar": [
+        "يتعرف التلميذ على مفردات الهوايات الأساسية الواردة في الدرس.",
+        "يسأل عن الهواية المفضلة باستعمال: What's your favourite hobby?",
+        "يجيب عن الهوايات باستعمال love / like / enjoy / prefer.",
+        "يميز بين هوايات الأشخاص من خلال القراءة والمطابقة.",
+        "يرتب كلمات مبعثرة لتكوين سؤال صحيح عن الهواية."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "colouring",
+          "meaning_ar": "التلوين"
+        },
+        {
+          "word_en": "playing the violin",
+          "meaning_ar": "العزف على الكمان"
+        },
+        {
+          "word_en": "watching cartoons",
+          "meaning_ar": "مشاهدة الرسوم المتحركة"
+        },
+        {
+          "word_en": "fishing",
+          "meaning_ar": "الصيد"
+        },
+        {
+          "word_en": "painting",
+          "meaning_ar": "الرسم بالألوان"
+        },
+        {
+          "word_en": "jogging",
+          "meaning_ar": "الركض الخفيف"
+        },
+        {
+          "word_en": "playing with dolls",
+          "meaning_ar": "اللعب بالدمى"
+        },
+        {
+          "word_en": "drawing",
+          "meaning_ar": "الرسم"
+        },
+        {
+          "word_en": "horse-riding",
+          "meaning_ar": "ركوب الخيل"
+        },
+        {
+          "word_en": "playing chess",
+          "meaning_ar": "لعب الشطرنج"
+        },
+        {
+          "word_en": "reading books",
+          "meaning_ar": "قراءة الكتب"
+        },
+        {
+          "word_en": "camping",
+          "meaning_ar": "التخييم"
+        },
+        {
+          "word_en": "making puppets",
+          "meaning_ar": "صنع الدمى المتحركة"
+        },
+        {
+          "word_en": "playing football",
+          "meaning_ar": "لعب كرة القدم"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "like / love / enjoy / prefer + hobby",
+          "meaning_ar": "نستعمل like / love / enjoy / prefer للتعبير عن الهوايات والتفضيلات."
+        },
+        {
+          "sentence_en": "I love reading books.",
+          "meaning_ar": "أحب قراءة الكتب."
+        },
+        {
+          "sentence_en": "I enjoy making puppets.",
+          "meaning_ar": "أستمتع بصنع الدمى."
+        },
+        {
+          "sentence_en": "I prefer horse-riding.",
+          "meaning_ar": "أفضل ركوب الخيل."
+        },
+        {
+          "sentence_en": "What's your favourite hobby?",
+          "meaning_ar": "ما هوايتك المفضلة؟"
+        },
+        {
+          "sentence_en": "I enjoy horse-riding.",
+          "meaning_ar": "أستمتع بركوب الخيل."
+        },
+        {
+          "sentence_en": "I love playing football.",
+          "meaning_ar": "أحب لعب كرة القدم."
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "u1_s2_l1_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "colouring"
+        },
+        {
+          "id": "u1_s2_l1_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "playing the violin"
+        },
+        {
+          "id": "u1_s2_l1_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "watching cartoons"
+        },
+        {
+          "id": "u1_s2_l1_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "fishing"
+        },
+        {
+          "id": "u1_s2_l1_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "painting"
+        },
+        {
+          "id": "u1_s2_l1_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "jogging"
+        },
+        {
+          "id": "u1_s2_l1_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "playing with dolls"
+        },
+        {
+          "id": "u1_s2_l1_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "drawing"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "colouring",
+            "right_ar": "التلوين",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "playing the violin",
+            "right_ar": "العزف على الكمان",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "watching cartoons",
+            "right_ar": "مشاهدة الرسوم المتحركة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "fishing",
+            "right_ar": "الصيد",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "painting",
+            "right_ar": "الرسم بالألوان",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "jogging",
+            "right_ar": "الركض الخفيف",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "playing with dolls",
+            "right_ar": "اللعب بالدمى",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "drawing",
+            "right_ar": "الرسم",
+            "points": 5
+          }
+        ],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "like / love / enjoy / prefer + hobby",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "I love reading books.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "I enjoy making puppets.",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u1_s2_l1_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 40
+      },
+      "source_tool_file": "01_Unit1_Section2_Lessons_01_04/TeacherAT_5AP_U1_S2_L01_I_Read_and_Interact_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    },
+    {
+      "lesson_id": "u1_s2_l2",
+      "lesson_order": 10,
+      "lesson_order_in_section": 2,
+      "section_id": "u1_s2",
+      "section_order": 2,
+      "section_title_en": "Hobbies",
+      "section_title_ar": "الهوايات",
+      "lesson_title_en": "I Read and Discover",
+      "lesson_title_ar": "أقرأ وأكتشف",
+      "objectives_ar": [
+        "يفهم التلميذ حوارًا قصيرًا حول الهوايات.",
+        "يعبّر عن الهوايات باستعمال love و prefer.",
+        "يتعرف على كلمات الهوايات: painting, playing, biking.",
+        "يميز بصريًا وسمعيًا كلمات تنتهي أو ترتبط بصيغة -ing في سياق الهوايات.",
+        "ينسخ ويصنف مفردات الهوايات وفق النمط الصوتي/الكتابي المعروض في الدرس."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "painting",
+          "meaning_ar": "الرسم"
+        },
+        {
+          "word_en": "playing",
+          "meaning_ar": "اللعب"
+        },
+        {
+          "word_en": "biking",
+          "meaning_ar": "ركوب الدراجة"
+        },
+        {
+          "word_en": "football",
+          "meaning_ar": "كرة القدم"
+        },
+        {
+          "word_en": "jogging",
+          "meaning_ar": "الركض الخفيف"
+        },
+        {
+          "word_en": "drawing",
+          "meaning_ar": "الرسم"
+        },
+        {
+          "word_en": "karate",
+          "meaning_ar": "الكاراتيه"
+        },
+        {
+          "word_en": "fishing",
+          "meaning_ar": "الصيد"
+        },
+        {
+          "word_en": "swimming",
+          "meaning_ar": "السباحة"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "What's your hobby?",
+          "meaning_ar": "ما هوايتك؟"
+        },
+        {
+          "sentence_en": "I love painting.",
+          "meaning_ar": "أحب الرسم."
+        },
+        {
+          "sentence_en": "Do you like playing video games on weekends?",
+          "meaning_ar": "هل تحب لعب ألعاب الفيديو في عطلة نهاية الأسبوع؟"
+        },
+        {
+          "sentence_en": "No, I don't. I prefer riding my bike.",
+          "meaning_ar": "لا. أفضل ركوب دراجتي."
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "u1_s2_l2_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "painting"
+        },
+        {
+          "id": "u1_s2_l2_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "playing"
+        },
+        {
+          "id": "u1_s2_l2_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "biking"
+        },
+        {
+          "id": "u1_s2_l2_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "football"
+        },
+        {
+          "id": "u1_s2_l2_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "jogging"
+        },
+        {
+          "id": "u1_s2_l2_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "drawing"
+        },
+        {
+          "id": "u1_s2_l2_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "karate"
+        },
+        {
+          "id": "u1_s2_l2_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "fishing"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "painting",
+            "right_ar": "الرسم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "playing",
+            "right_ar": "اللعب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "biking",
+            "right_ar": "ركوب الدراجة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "football",
+            "right_ar": "كرة القدم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "jogging",
+            "right_ar": "الركض الخفيف",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "drawing",
+            "right_ar": "الرسم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "karate",
+            "right_ar": "الكاراتيه",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "fishing",
+            "right_ar": "الصيد",
+            "points": 5
+          }
+        ],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": []
+      },
+      "mini_quiz": {
+        "id": "u1_s2_l2_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 40
+      },
+      "source_tool_file": "01_Unit1_Section2_Lessons_01_04/TeacherAT_5AP_U1_S2_L02_I_Read_and_Discover_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    },
+    {
+      "lesson_id": "u1_s2_l3",
+      "lesson_order": 11,
+      "lesson_order_in_section": 3,
+      "section_id": "u1_s2",
+      "section_order": 2,
+      "section_title_en": "Hobbies",
+      "section_title_ar": "الهوايات",
+      "lesson_title_en": "I Read and Understand",
+      "lesson_title_ar": "أقرأ وأفهم",
+      "objectives_ar": [
+        "يقرأ التلميذ نصًا قصيرًا عن هوايات أفراد الأسرة ويفهمه.",
+        "يستخرج هواية كل فرد من أفراد الأسرة.",
+        "يربط الفعل أو النشاط بالمكمل المناسب مثل watching TV و reading books.",
+        "يربط like / love / enjoy / prefer بهوايات وردت في النص."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "making cakes",
+          "meaning_ar": "صنع الكعك"
+        },
+        {
+          "word_en": "watching TV",
+          "meaning_ar": "مشاهدة التلفاز"
+        },
+        {
+          "word_en": "listening to the radio",
+          "meaning_ar": "الاستماع إلى المذياع"
+        },
+        {
+          "word_en": "reading books",
+          "meaning_ar": "قراءة الكتب"
+        },
+        {
+          "word_en": "riding his bike",
+          "meaning_ar": "ركوب دراجته"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "My mother likes making cakes.",
+          "meaning_ar": "أمي تحب صنع الكعك."
+        },
+        {
+          "sentence_en": "My father loves listening to the radio.",
+          "meaning_ar": "أبي يحب الاستماع إلى المذياع."
+        },
+        {
+          "sentence_en": "My sister enjoys reading books.",
+          "meaning_ar": "أختي تستمتع بقراءة الكتب."
+        },
+        {
+          "sentence_en": "My brother prefers riding his bike.",
+          "meaning_ar": "أخي يفضل ركوب دراجته."
+        }
+      ],
+      "reading": {
+        "title_ar": "القراءة والفهم",
+        "text_en": "On weekends, my mother likes making cakes and watching TV. My father loves listening to the radio. My sister enjoys reading books, and my brother prefers riding his bike."
+      },
+      "listening_prompts": [
+        {
+          "id": "u1_s2_l3_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "making cakes"
+        },
+        {
+          "id": "u1_s2_l3_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "watching TV"
+        },
+        {
+          "id": "u1_s2_l3_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "listening to the radio"
+        },
+        {
+          "id": "u1_s2_l3_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "reading books"
+        },
+        {
+          "id": "u1_s2_l3_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "riding his bike"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "auto_spell_01",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "making cakes",
+              "makingcakes",
+              "making  cakes"
+            ],
+            "answer": "making cakes",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_02",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "watching TV",
+              "watchng TV",
+              "watchiing TV"
+            ],
+            "answer": "watching TV",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_03",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "listening to the radio",
+              "listening t the radio",
+              "listening too the radio"
+            ],
+            "answer": "listening to the radio",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_04",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "reading books",
+              "readin books",
+              "readingg books"
+            ],
+            "answer": "reading books",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_05",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "riding his bike",
+              "riding is bike",
+              "riding hhis bike"
+            ],
+            "answer": "riding his bike",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "My mother likes making cakes.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "My father loves listening to the radio.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "My sister enjoys reading books.",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u1_s2_l3_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 25
+      },
+      "source_tool_file": "01_Unit1_Section2_Lessons_01_04/TeacherAT_5AP_U1_S2_L03_I_Read_and_Understand_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    },
+    {
+      "lesson_id": "u1_s2_l4",
+      "lesson_order": 12,
+      "lesson_order_in_section": 4,
+      "section_id": "u1_s2",
+      "section_order": 2,
+      "section_title_en": "Hobbies",
+      "section_title_ar": "الهوايات",
+      "lesson_title_en": "I Read and Discover",
+      "lesson_title_ar": "أقرأ وأكتشف",
+      "objectives_ar": [
+        "يقرأ التلميذ نصًا قصيرًا عن الهوايات المفضلة ويفهمه.",
+        "يستعمل love و enjoy للتعبير عن الهوايات.",
+        "يستعمل حروف الجر الزمنية الأساسية كما وردت في الدرس: on و at.",
+        "يميز صيغة الفعل الصحيحة مع الغائب المفرد: likes / enjoys / prefers.",
+        "يكمل جملًا مرتبطة بالهوايات والأيام وعطلة نهاية الأسبوع والليل."
+      ],
+      "vocabulary": [],
+      "structures": [
+        {
+          "sentence_en": "I love watching cartoons on weekends.",
+          "meaning_ar": "أحب مشاهدة الرسوم المتحركة في عطلة نهاية الأسبوع."
+        },
+        {
+          "sentence_en": "I love reading stories at night.",
+          "meaning_ar": "أحب قراءة القصص ليلًا."
+        },
+        {
+          "sentence_en": "I enjoy playing games on Tuesdays.",
+          "meaning_ar": "أستمتع بلعب الألعاب أيام الثلاثاء."
+        }
+      ],
+      "reading": {
+        "title_ar": "القراءة والفهم",
+        "text_en": "Hello, my name is Mustapha. On weekends, I love watching cartoons and reading stories at night. I also enjoy playing games with my friends in the park on Tuesdays."
+      },
+      "listening_prompts": [],
+      "exercises": {
+        "multiple_choice": [],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "I love watching cartoons on weekends.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "I love reading stories at night.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "I enjoy playing games on Tuesdays.",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u1_s2_l4_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 0
+      },
+      "source_tool_file": "01_Unit1_Section2_Lessons_01_04/TeacherAT_5AP_U1_S2_L04_I_Read_and_Discover_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "lesson_extension": {
+        "title_ar": "تثبيت الدرس",
+        "note_ar": "تدريب إضافي قصير من نفس كلمات ونماذج الدرس فقط، دون إدخال مفردات أو قواعد جديدة.",
+        "model_examples": [
+          {
+            "text_en": "I Read and Discover",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "I love watching cartoons on weekends.",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "I love reading stories at night.",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "I enjoy playing games on Tuesdays.",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          }
+        ],
+        "quick_practice": [
+          {
+            "instruction_ar": "استمع إلى النماذج السابقة مرة أخرى، ثم حاول قول أحدها دون مساعدة."
+          },
+          {
+            "instruction_ar": "اختر كلمة أو جملة من الدرس واقرأها بصوت واضح."
+          }
+        ]
+      }
+    },
+    {
+      "lesson_id": "u1_s2_l5",
+      "lesson_order": 13,
+      "lesson_order_in_section": 5,
+      "section_id": "u1_s2",
+      "section_order": 2,
+      "section_title_en": "Hobbies",
+      "section_title_ar": "الهوايات",
+      "lesson_title_en": "I Learn and Enjoy",
+      "lesson_title_ar": "أتعلم وأستمتع",
+      "objectives_ar": [
+        "يراجع التلميذ مفردات الهوايات والأفعال المرتبطة بها.",
+        "يتعرف على الهواية من صورة أو وصف قصير.",
+        "يعيد ترتيب حروف كلمات الهوايات لتكوين الكلمة الصحيحة.",
+        "يرتب أيام الأسبوع ترتيبًا صحيحًا.",
+        "يربط بين اليوم والهواية ويكوّن جملة صحيحة باستعمال on مع أيام الأسبوع.",
+        "يثبت استعمال تراكيب مثل: I love / I enjoy / I like / I prefer + hobby."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "watching TV",
+          "meaning_ar": "مشاهدة التلفاز"
+        },
+        {
+          "word_en": "cooking",
+          "meaning_ar": "الطبخ"
+        },
+        {
+          "word_en": "fishing",
+          "meaning_ar": "صيد السمك"
+        },
+        {
+          "word_en": "running",
+          "meaning_ar": "الجري"
+        },
+        {
+          "word_en": "biking",
+          "meaning_ar": "ركوب الدراجة"
+        },
+        {
+          "word_en": "reading",
+          "meaning_ar": "القراءة"
+        },
+        {
+          "word_en": "painting",
+          "meaning_ar": "الرسم"
+        },
+        {
+          "word_en": "swimming",
+          "meaning_ar": "السباحة"
+        },
+        {
+          "word_en": "playing video games",
+          "meaning_ar": "لعب ألعاب الفيديو"
+        },
+        {
+          "word_en": "drawing",
+          "meaning_ar": "الرسم"
+        },
+        {
+          "word_en": "playing football",
+          "meaning_ar": "لعب كرة القدم"
+        },
+        {
+          "word_en": "jogging",
+          "meaning_ar": "الهرولة"
+        },
+        {
+          "word_en": "reading stories",
+          "meaning_ar": "قراءة القصص"
+        },
+        {
+          "word_en": "Sunday",
+          "meaning_ar": "الأحد"
+        },
+        {
+          "word_en": "Monday",
+          "meaning_ar": "الاثنين"
+        },
+        {
+          "word_en": "Tuesday",
+          "meaning_ar": "الثلاثاء"
+        },
+        {
+          "word_en": "Wednesday",
+          "meaning_ar": "الأربعاء"
+        },
+        {
+          "word_en": "Thursday",
+          "meaning_ar": "الخميس"
+        },
+        {
+          "word_en": "Friday",
+          "meaning_ar": "الجمعة"
+        },
+        {
+          "word_en": "Saturday",
+          "meaning_ar": "السبت"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "I love painting on Sundays.",
+          "meaning_ar": "أحب الرسم أيام الأحد."
+        },
+        {
+          "sentence_en": "I enjoy jogging on Fridays.",
+          "meaning_ar": "أستمتع بالهرولة أيام الجمعة."
+        },
+        {
+          "sentence_en": "I like reading stories on Saturdays.",
+          "meaning_ar": "أحب قراءة القصص أيام السبت."
+        },
+        {
+          "sentence_en": "I prefer biking on Tuesdays.",
+          "meaning_ar": "أفضل ركوب الدراجة أيام الثلاثاء."
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "u1_s2_l5_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "watching TV"
+        },
+        {
+          "id": "u1_s2_l5_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "cooking"
+        },
+        {
+          "id": "u1_s2_l5_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "fishing"
+        },
+        {
+          "id": "u1_s2_l5_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "running"
+        },
+        {
+          "id": "u1_s2_l5_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "biking"
+        },
+        {
+          "id": "u1_s2_l5_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "reading"
+        },
+        {
+          "id": "u1_s2_l5_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "painting"
+        },
+        {
+          "id": "u1_s2_l5_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "swimming"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "auto_spell_01",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "watching TV",
+              "watchng TV",
+              "watchiing TV"
+            ],
+            "answer": "watching TV",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_02",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "cooking",
+              "cooing",
+              "cookking"
+            ],
+            "answer": "cooking",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_03",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "fishing",
+              "fising",
+              "fishhing"
+            ],
+            "answer": "fishing",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_04",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "running",
+              "runing",
+              "runnning"
+            ],
+            "answer": "running",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_05",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "biking",
+              "bikng",
+              "bikiing"
+            ],
+            "answer": "biking",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "I love painting on Sundays.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "I enjoy jogging on Fridays.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "I like reading stories on Saturdays.",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u1_s2_l5_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 25
+      },
+      "source_tool_file": "01_Unit1_Section2_Lessons_05_07/5AP_Unit1_Section2_Lesson05_I_Learn_and_Enjoy_TOOL.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    },
+    {
+      "lesson_id": "u1_s2_l6",
+      "lesson_order": 14,
+      "lesson_order_in_section": 6,
+      "section_id": "u1_s2",
+      "section_order": 2,
+      "section_title_en": "Hobbies",
+      "section_title_ar": "الهوايات",
+      "lesson_title_en": "I Learn to Write",
+      "lesson_title_ar": "أتعلم الكتابة",
+      "objectives_ar": [
+        "يكوّن التلميذ جملاً صحيحة عن الهوايات باستعمال عناصر معطاة.",
+        "يختار الفعل المناسب مع الفاعل: love/loves, like/likes, enjoy/enjoys, prefer/prefers.",
+        "يستعمل in و at و on في السياقات المحددة في الدرس.",
+        "يربط الهواية باليوم أو الوقت المناسب.",
+        "يراعي المطابقة بين الفاعل والفعل في المضارع البسيط."
+      ],
+      "vocabulary": [],
+      "structures": [
+        {
+          "sentence_en": "on + day(s)",
+          "meaning_ar": "نستعمل on مع أيام الأسبوع."
+        },
+        {
+          "sentence_en": "at + night",
+          "meaning_ar": "نستعمل at مع night."
+        },
+        {
+          "sentence_en": "in + my free time",
+          "meaning_ar": "نستعمل in مع my free time."
+        },
+        {
+          "sentence_en": "subjects",
+          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس."
+        },
+        {
+          "sentence_en": "verbs",
+          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس."
+        },
+        {
+          "sentence_en": "hobbies",
+          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس."
+        },
+        {
+          "sentence_en": "prepositions",
+          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس."
+        },
+        {
+          "sentence_en": "time_expressions",
+          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس."
+        },
+        {
+          "sentence_en": "book_example",
+          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس."
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [],
+      "exercises": {
+        "multiple_choice": [],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "on + day(s)",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "at + night",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "in + my free time",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u1_s2_l6_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 0
+      },
+      "source_tool_file": "01_Unit1_Section2_Lessons_05_07/5AP_Unit1_Section2_Lesson06_I_Learn_to_Write_TOOL.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "lesson_extension": {
+        "title_ar": "تثبيت الدرس",
+        "note_ar": "تدريب إضافي قصير من نفس كلمات ونماذج الدرس فقط، دون إدخال مفردات أو قواعد جديدة.",
+        "model_examples": [
+          {
+            "text_en": "I Learn to Write",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "on + day(s)",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "at + night",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "in + my free time",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          }
+        ],
+        "quick_practice": [
+          {
+            "instruction_ar": "استمع إلى النماذج السابقة مرة أخرى، ثم حاول قول أحدها دون مساعدة."
+          },
+          {
+            "instruction_ar": "اختر كلمة أو جملة من الدرس واقرأها بصوت واضح."
+          }
+        ]
+      }
+    },
+    {
+      "lesson_id": "u1_s2_l7",
+      "lesson_order": 15,
+      "lesson_order_in_section": 7,
+      "section_id": "u1_s2",
+      "section_order": 2,
+      "section_title_en": "Hobbies",
+      "section_title_ar": "الهوايات",
+      "lesson_title_en": "I Write",
+      "lesson_title_ar": "أكتب",
+      "objectives_ar": [
+        "يوظف التلميذ معلومات جدول لكتابة جمل مترابطة.",
+        "يجمع في الجملة بين صلة القرابة والمهنة والهواية واليوم.",
+        "يطبق قاعدة الفعل مع المفرد الغائب مثل: works / enjoys / likes.",
+        "يستعمل on مع أيام الأسبوع.",
+        "ينتج كتابة قصيرة صحيحة اعتمادًا على معطيات محددة."
+      ],
+      "vocabulary": [],
+      "structures": [
+        {
+          "sentence_en": "My cousin is an electrician.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أكتب»."
+        },
+        {
+          "sentence_en": "He does sport on Sundays.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أكتب»."
+        },
+        {
+          "sentence_en": "He enjoys doing sport on Sundays.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أكتب»."
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [],
+      "exercises": {
+        "multiple_choice": [],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "My cousin is an electrician.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "He does sport on Sundays.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "He enjoys doing sport on Sundays.",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u1_s2_l7_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 0
+      },
+      "source_tool_file": "01_Unit1_Section2_Lessons_05_07/5AP_Unit1_Section2_Lesson07_I_Write_TOOL.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "lesson_extension": {
+        "title_ar": "تثبيت الدرس",
+        "note_ar": "تدريب إضافي قصير من نفس كلمات ونماذج الدرس فقط، دون إدخال مفردات أو قواعد جديدة.",
+        "model_examples": [
+          {
+            "text_en": "I Write",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "My cousin is an electrician.",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "He does sport on Sundays.",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "He enjoys doing sport on Sundays.",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          }
+        ],
+        "quick_practice": [
+          {
+            "instruction_ar": "استمع إلى النماذج السابقة مرة أخرى، ثم حاول قول أحدها دون مساعدة."
+          },
+          {
+            "instruction_ar": "اختر كلمة أو جملة من الدرس واقرأها بصوت واضح."
+          }
+        ]
+      },
+      "guided_writing": {
+        "instruction_en": "Use the information and write the sentences.",
+        "table": {
+          "family_relation": "cousin",
+          "job": "an electrician",
+          "hobbies": "doing sport",
+          "day": "Sundays"
+        }
+      }
+    }
+  ]
+}

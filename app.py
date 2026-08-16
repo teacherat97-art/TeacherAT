@@ -11,6 +11,7 @@ from datetime import datetime, timedelta
 from io import BytesIO
 import logging
 from werkzeug.utils import secure_filename
+from sqlalchemy import text
 
 from flask import Flask, render_template, request, redirect, url_for, send_file, abort, session
 from flask_login import LoginManager, current_user, login_required, login_user, logout_user
@@ -35,9 +36,15 @@ app = Flask(__name__)
 app.config["SQLALCHEMY_DATABASE_URI"] = database_uri()
 app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
 _secret_key = os.getenv("SECRET_KEY")
+_is_production = bool(
+    os.getenv("VERCEL")
+    or os.getenv("PRODUCTION")
+    or (os.getenv("FLASK_ENV") or "").strip().lower() == "production"
+    or (os.getenv("APP_ENV") or "").strip().lower() == "production"
+)
 if not _secret_key:
-    if os.getenv("VERCEL"):
-        raise RuntimeError("SECRET_KEY is required on Vercel.")
+    if _is_production:
+        raise RuntimeError("SECRET_KEY is required in production.")
     _secret_key = "local-development-only-change-me"
 app.config["SECRET_KEY"] = _secret_key
 # Vercel Functions have a request body limit. Keep server uploads below it.
@@ -577,6 +584,141 @@ def validate_payment_upload(file_storage):
     return upload_signature_is_valid(file_storage, extension)
 
 
+def trusted_payment_content_type(filename: str) -> str:
+    """Return a server-controlled MIME type after payment-file validation."""
+    extension = str(filename or "").rsplit(".", 1)[-1].lower() if "." in str(filename or "") else ""
+    return {
+        "jpg": "image/jpeg",
+        "jpeg": "image/jpeg",
+        "png": "image/png",
+        "pdf": "application/pdf",
+    }.get(extension, "application/octet-stream")
+
+
+_rate_limit_table_ready = False
+
+def _trusted_client_ip() -> str:
+    """Return a client IP without trusting a user-supplied X-Forwarded-For header.
+
+    On Vercel we use the platform-generated X-Vercel-Forwarded-For value.
+    Outside Vercel we use the WSGI peer address directly.
+    """
+    if os.getenv("VERCEL"):
+        forwarded = (request.headers.get("X-Vercel-Forwarded-For") or "").split(",", 1)[0].strip()
+        if forwarded:
+            return forwarded[:100]
+    return (request.remote_addr or "unknown")[:100]
+
+def _rate_identity(key: str) -> str:
+    return f"{str(key)[:100]}:{_trusted_client_ip()}"[:255]
+
+def _ensure_rate_limit_table() -> None:
+    """Create the small shared throttle table when first needed.
+
+    The table lives in the same persistent database as the rest of TeacherAT,
+    so counters are shared across Vercel Function instances and survive cold
+    starts. CREATE TABLE IF NOT EXISTS keeps deployment backward-compatible and
+    avoids requiring a separate manual migration before the first request.
+    """
+    global _rate_limit_table_ready
+    if _rate_limit_table_ready:
+        return
+    db.session.execute(text(
+        """
+        CREATE TABLE IF NOT EXISTS teacherat_rate_limit (
+            identity VARCHAR(255) PRIMARY KEY,
+            window_started_epoch DOUBLE PRECISION NOT NULL,
+            event_count INTEGER NOT NULL DEFAULT 0,
+            updated_at_epoch DOUBLE PRECISION NOT NULL
+        )
+        """
+    ))
+    db.session.commit()
+    _rate_limit_table_ready = True
+
+def _session_rate_state(key: str, window_seconds: int, now: float):
+    store = dict(session.get("_teacherat_rate_limits", {}) or {})
+    events = [float(v) for v in store.get(key, []) if now - float(v) < window_seconds]
+    store[key] = events
+    session["_teacherat_rate_limits"] = store
+    return store, events
+
+def session_rate_limited(key: str, limit: int, window_seconds: int) -> bool:
+    now = datetime.utcnow().timestamp()
+    identity = _rate_identity(key)
+    _, session_events = _session_rate_state(key, window_seconds, now)
+
+    try:
+        _ensure_rate_limit_table()
+        row = db.session.execute(
+            text(
+                "SELECT window_started_epoch, event_count "
+                "FROM teacherat_rate_limit WHERE identity = :identity"
+            ),
+            {"identity": identity},
+        ).mappings().first()
+        if not row or now - float(row["window_started_epoch"]) >= window_seconds:
+            db_limited = False
+        else:
+            db_limited = int(row["event_count"]) >= int(limit)
+    except Exception:
+        db.session.rollback()
+        logger.exception("Shared rate-limit lookup failed; using session fallback")
+        db_limited = False
+
+    return db_limited or len(session_events) >= limit
+
+def record_rate_event(key: str, window_seconds: int) -> None:
+    now = datetime.utcnow().timestamp()
+    identity = _rate_identity(key)
+
+    try:
+        _ensure_rate_limit_table()
+        # Atomic UPSERT: every Vercel instance increments the same database row.
+        db.session.execute(
+            text(
+                """
+                INSERT INTO teacherat_rate_limit
+                    (identity, window_started_epoch, event_count, updated_at_epoch)
+                VALUES (:identity, :now, 1, :now)
+                ON CONFLICT (identity) DO UPDATE SET
+                    event_count = CASE
+                        WHEN (:now - teacherat_rate_limit.window_started_epoch) >= :window_seconds THEN 1
+                        ELSE teacherat_rate_limit.event_count + 1
+                    END,
+                    window_started_epoch = CASE
+                        WHEN (:now - teacherat_rate_limit.window_started_epoch) >= :window_seconds THEN :now
+                        ELSE teacherat_rate_limit.window_started_epoch
+                    END,
+                    updated_at_epoch = :now
+                """
+            ),
+            {"identity": identity, "now": now, "window_seconds": int(window_seconds)},
+        )
+        # Opportunistic cleanup keeps the shared table small without a cron job.
+        db.session.execute(
+            text("DELETE FROM teacherat_rate_limit WHERE updated_at_epoch < :cutoff"),
+            {"cutoff": now - (7 * 24 * 60 * 60)},
+        )
+        db.session.commit()
+    except Exception:
+        db.session.rollback()
+        logger.exception("Shared rate-limit update failed; retaining session fallback")
+
+    store, events = _session_rate_state(key, window_seconds, now)
+    events.append(now)
+    store[key] = events[-20:]
+    session["_teacherat_rate_limits"] = store
+
+def clear_rate_events(key: str) -> None:
+    # Clear only the successful browser session. The shared IP counter remains
+    # until its short window expires, which resists rapid credential stuffing.
+    store = dict(session.get("_teacherat_rate_limits", {}) or {})
+    if key in store:
+        store.pop(key, None)
+        session["_teacherat_rate_limits"] = store
+
+
 def validate_cv_upload(file_storage):
     return bool(
         file_storage
@@ -965,7 +1107,81 @@ def english_games(grade_id):
     allowed, reason = resource_access("game", f"english:{grade_id}", grade_id, consume_trial=True)
     if not allowed:
         return resource_locked_page(reason, grade_id)
-    return render_template("games/english.html", grade_id=grade_id, access_reason=reason, alpha_state="quiz")
+    return render_template("games/english.html", grade_id=grade_id, access_reason=reason, game_catalog=build_english_game_catalog(grade_id), alpha_state="quiz")
+
+
+def build_english_game_catalog(game_grade_id: str) -> Dict[str, Any]:
+    """Build reusable English games directly from lesson JSON.
+
+    Adding or replacing lesson JSON automatically feeds the same game engines;
+    no per-lesson game code is required.
+    """
+    grade_map = {"3AP": "grade3", "4AP": "grade4", "5AP": "grade5"}
+    catalog_grade_id = grade_map.get(normalize_student_grade(game_grade_id), game_grade_id)
+
+    # Final TeacherAT game content is stored separately from the educational-tool lessons.
+    # Prefer the finalized per-grade game catalog when present; keep the legacy
+    # lesson-derived builder below as a compatibility fallback for other grades.
+    final_game_catalog = DATA_DIR / "games" / "english" / catalog_grade_id / "catalog.json"
+    if final_game_catalog.exists():
+        try:
+            payload = read_json(final_game_catalog)
+            if isinstance(payload, dict) and isinstance(payload.get("lessons"), list):
+                payload["grade_id"] = game_grade_id
+                return payload
+        except (json.JSONDecodeError, OSError):
+            pass
+
+    grade = get_grade(catalog_grade_id)
+    if not grade:
+        return {"grade_id": game_grade_id, "lessons": []}
+
+    subject = get_subject(catalog_grade_id, "english")
+    if not subject:
+        return {"grade_id": game_grade_id, "lessons": []}
+
+    lesson_rows = []
+    for term in get_terms(catalog_grade_id, "english"):
+        term_id = term.get("term_id")
+        for unit in load_units_from_term(catalog_grade_id, "english", term_id):
+            for lesson in unit.get("lessons", []):
+                vocab = [
+                    {"en": item.get("word_en", item.get("en", "")), "ar": item.get("meaning_ar", item.get("ar", ""))}
+                    for item in lesson.get("vocabulary", [])
+                    if item.get("word_en", item.get("en")) and item.get("meaning_ar", item.get("ar"))
+                ]
+                exercises = lesson.get("exercises", {})
+                mcq = []
+                for q in exercises.get("multiple_choice", []):
+                    if q.get("options") and q.get("answer"):
+                        mcq.append({
+                            "question": q.get("question_ar") or q.get("sentence_en") or q.get("instruction_ar") or "اختر الإجابة الصحيحة.",
+                            "options": q.get("options", []),
+                            "answer": q.get("answer"),
+                        })
+                matching = [
+                    {"en": q.get("left_en"), "ar": q.get("right_ar")}
+                    for q in exercises.get("matching", [])
+                    if q.get("left_en") and q.get("right_ar")
+                ]
+                listening = [
+                    item.get("text_en") for item in lesson.get("listening_prompts", []) if item.get("text_en")
+                ]
+                lesson_rows.append({
+                    "term_id": term_id,
+                    "unit_id": unit.get("unit_id"),
+                    "unit_title_ar": unit.get("unit_title_ar", ""),
+                    "unit_title_en": unit.get("unit_title_en", ""),
+                    "lesson_id": lesson.get("lesson_id"),
+                    "lesson_order": lesson.get("lesson_order", 999),
+                    "title_ar": lesson.get("lesson_title_ar", ""),
+                    "title_en": lesson.get("lesson_title_en", ""),
+                    "vocabulary": vocab,
+                    "matching": matching,
+                    "multiple_choice": mcq,
+                    "listening": listening,
+                })
+    return {"grade_id": game_grade_id, "lessons": lesson_rows}
 
 
 def board_items_for_current_viewer():
@@ -1136,17 +1352,27 @@ def login():
         return redirect(url_for("home"))
 
     if request.method == "POST":
+        if session_rate_limited("login_failed", 5, 15 * 60):
+            return render_template(
+                "auth/login.html",
+                error="تم تسجيل عدة محاولات غير ناجحة. انتظر 15 دقيقة ثم حاول مرة أخرى.",
+                alpha_state="try_again",
+            ), 429
+
         email_or_phone = request.form.get("email_or_phone", "").strip()
         password = request.form.get("password", "")
 
         user = User.query.filter((User.email == email_or_phone) | (User.phone == email_or_phone)).first()
 
         if not user or not user.check_password(password):
-            return render_template("auth/login.html", alpha_state="try_again")
+            record_rate_event("login_failed", 15 * 60)
+            return render_template("auth/login.html", error="بيانات الدخول غير صحيحة.", alpha_state="try_again")
 
         if not user.is_active_account:
-            return render_template("auth/login.html", alpha_state="try_again")
+            record_rate_event("login_failed", 15 * 60)
+            return render_template("auth/login.html", error="تعذر تسجيل الدخول إلى هذا الحساب.", alpha_state="try_again")
 
+        clear_rate_events("login_failed")
         login_user(user)
         return redirect(url_for("home"))
 
@@ -1192,24 +1418,34 @@ def change_password():
 def forgot_password():
     message = None
     if request.method == "POST":
+        generic_message = "إذا كانت البيانات مرتبطة بحساب، فقد تم إرسال الطلب للإدارة. تواصل عبر واتساب للتحقق من الهوية قبل تعيين كلمة مرور جديدة."
+        if session_rate_limited("forgot_password", 5, 15 * 60):
+            message = generic_message
+            return render_template("auth/forgot_password.html", message=message, alpha_state="guide"), 429
+        record_rate_event("forgot_password", 15 * 60)
         identifier = request.form.get("identifier", "").strip()
         if identifier:
             lookup = identifier.lower() if "@" in identifier else identifier
             user = User.query.filter((User.email == lookup) | (User.phone == lookup)).first()
+            cutoff = datetime.utcnow() - timedelta(minutes=15)
+            recent_count = PasswordResetRequest.query.filter(
+                PasswordResetRequest.identifier == lookup,
+                PasswordResetRequest.created_at >= cutoff,
+            ).count()
             existing = PasswordResetRequest.query.filter_by(
                 user_id=user.id if user else None,
                 identifier=lookup,
                 status="pending",
             ).first()
-            if not existing:
+            if recent_count < 3 and not existing:
                 db.session.add(PasswordResetRequest(
                     user_id=user.id if user else None,
                     identifier=lookup,
                     status="pending",
                 ))
                 db.session.commit()
-        # Deliberately identical response whether an account exists or not.
-        message = "إذا كانت البيانات مرتبطة بحساب، فقد تم إرسال الطلب للإدارة. تواصل عبر واتساب للتحقق من الهوية قبل تعيين كلمة مرور جديدة."
+        # Deliberately identical response whether an account exists or is throttled.
+        message = generic_message
     return render_template("auth/forgot_password.html", message=message, alpha_state="guide")
 
 
@@ -1536,6 +1772,12 @@ def admin_reset_user_password(user_id):
     if not admin_required():
         return render_template("404.html", message="ليست لديك صلاحية لفتح هذه الصفحة.", alpha_state="try_again"), 403
     user = User.query.get_or_404(user_id)
+    if user.role == "admin" and not current_user_is_primary_admin():
+        return render_template(
+            "404.html",
+            message="تعيين كلمة مرور لحساب مدير متاح للمدير الرئيسي فقط.",
+            alpha_state="try_again",
+        ), 403
     new_password = request.form.get("new_password", "").strip()
     if len(new_password) >= 8:
         user.set_password(new_password)
@@ -1584,6 +1826,9 @@ def register_student():
         return redirect(url_for("home"))
 
     if request.method == "POST":
+        if session_rate_limited("register_student", 5, 30 * 60):
+            return render_template("auth/register_student.html", error="تمت محاولات تسجيل كثيرة. انتظر قليلًا ثم أعد المحاولة.", alpha_state="try_again"), 429
+        record_rate_event("register_student", 30 * 60)
         full_name = request.form.get("full_name", "").strip()
         raw_grade = request.form.get("grade", "").strip()
         grade = normalize_student_grade(raw_grade)
@@ -1620,6 +1865,7 @@ def register_student():
         db.session.add(student)
         db.session.commit()
 
+        clear_rate_events("register_student")
         login_user(user)
         return redirect(url_for("home"))
 
@@ -1632,6 +1878,9 @@ def register_teacher():
         return redirect(url_for("home"))
 
     if request.method == "POST":
+        if session_rate_limited("register_teacher", 5, 30 * 60):
+            return render_template("auth/register_teacher.html", error="تمت محاولات تسجيل كثيرة. انتظر قليلًا ثم أعد المحاولة.", alpha_state="try_again"), 429
+        record_rate_event("register_teacher", 30 * 60)
         full_name = request.form.get("full_name", "").strip()
         email = request.form.get("email", "").strip().lower()
         phone = request.form.get("phone", "").strip()
@@ -1698,6 +1947,7 @@ def register_teacher():
         db.session.add(teacher)
         db.session.commit()
 
+        clear_rate_events("register_teacher")
         login_user(user)
         return redirect(url_for("home"))
 
@@ -2094,9 +2344,13 @@ def upload_lesson_file(lesson_id):
             alpha_state="try_again"
         ), 400
 
+    # Never trust a browser-supplied MIME type for files served later.
+    # validate_lesson_upload() has already verified extension + magic bytes.
+    image_ext = uploaded_file.filename.rsplit(".", 1)[-1].lower() if "." in uploaded_file.filename else ""
+    trusted_image_type = {"jpg": "image/jpeg", "jpeg": "image/jpeg", "png": "image/png"}.get(image_ext, "application/octet-stream")
     content_types = {
         "pdf": "application/pdf",
-        "image": uploaded_file.mimetype or "image/jpeg",
+        "image": trusted_image_type,
         "video": "video/mp4",
         "audio": "audio/mpeg",
     }
@@ -2626,21 +2880,8 @@ def lesson_page(grade_id: str, subject_id: str, term_id: str, unit_id: str, less
             alpha_state="try_again"
         ), 404
 
-    if not can_view_lesson(lesson):
-        if current_user.is_authenticated and getattr(current_user, "role", None) == "student":
-            action_url = url_for("student_tool_subscription")
-            action_label = "اشترك لفتح دروس الأداة التعليمية"
-        else:
-            action_url = url_for("login")
-            action_label = "سجّل الدخول للاشتراك"
-        return render_template(
-            "page.html",
-            title="محتوى خاص بالمشتركين",
-            content="هذا الدرس متاح للمشتركين فقط. اشترك لفتح المحتوى الكامل داخل الأداة التعليمية.",
-            action_url=action_url,
-            action_label=action_label,
-            alpha_state="locked",
-        ), 403
+    # Access has already been authorized by resource_access() above.
+    # Do not re-apply the legacy subscription-only gate, which would cancel valid free/trial access.
 
     return render_template(
         "lesson.html",
@@ -2668,21 +2909,8 @@ def quiz_page(grade_id: str, subject_id: str, term_id: str, unit_id: str, lesson
     if not grade or not subject or not term or not unit or not lesson:
         return render_template("404.html", message="لم يتم العثور على التمارين.", alpha_state="try_again"), 404
 
-    if not can_view_lesson(lesson):
-        if current_user.is_authenticated and getattr(current_user, "role", None) == "student":
-            action_url = url_for("student_tool_subscription")
-            action_label = "اشترك لفتح تمارين الأداة التعليمية"
-        else:
-            action_url = url_for("login")
-            action_label = "سجّل الدخول للاشتراك"
-        return render_template(
-            "page.html",
-            title="تمارين خاصة بالمشتركين",
-            content="هذه التمارين متاحة للمشتركين فقط. اشترك للوصول إلى التمارين والتصحيح.",
-            action_url=action_url,
-            action_label=action_label,
-            alpha_state="locked",
-        ), 403
+    # Access has already been authorized by resource_access() above.
+    # The same authorization must apply to the lesson exercises.
 
     questions = collect_questions(lesson)
 
@@ -3605,7 +3833,7 @@ def student_teacher_content_payment(teacher_id):
             proof_reference = save_private_upload(
                 proof_file,
                 "payment_proofs",
-                content_type=proof_file.mimetype or "application/octet-stream",
+                content_type=trusted_payment_content_type(original_name),
             )
         except StorageError:
             logger.exception("Teacher content payment proof upload failed")
@@ -3717,7 +3945,7 @@ def student_course_payment(course_id, subscription_type):
             proof_reference = save_private_upload(
                 proof_file,
                 "payment_proofs",
-                content_type=proof_file.mimetype or "application/octet-stream",
+                content_type=trusted_payment_content_type(original_name),
             )
         except StorageError:
             logger.exception("Payment proof upload failed")
@@ -3788,13 +4016,18 @@ def admin_payment_proof(request_id):
         logger.exception("Payment proof read failed")
         return render_template("404.html", message="تعذر قراءة ملف الوصل من التخزين.", alpha_state="try_again"), 503
 
-    return send_file(
+    safe_name = request_item.payment_proof_original_name or filename
+    safe_mime = trusted_payment_content_type(safe_name)
+    response = send_file(
         BytesIO(body),
-        mimetype=content_type,
-        download_name=request_item.payment_proof_original_name or filename,
-        as_attachment=False,
+        mimetype=safe_mime,
+        download_name=safe_name,
+        as_attachment=True,
         max_age=0,
     )
+    response.headers["Cache-Control"] = "private, no-store, max-age=0"
+    response.headers["Pragma"] = "no-cache"
+    return response
 
 
 @app.route("/admin/subscriptions")

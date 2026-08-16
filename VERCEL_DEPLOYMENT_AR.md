@@ -1,75 +1,42 @@
-# TeacherAT — نسخة Vercel Production
+# TeacherAT — نشر نسخة الإنتاج على Vercel
 
-هذه النسخة أعيد تجهيزها للعمل على Vercel بدون Render.
+هذه النسخة تستخدم Flask / Python مع PostgreSQL وVercel Blob الخاص، والحصص المباشرة عبر Google Meet.
 
-## ما يعتمد عليه الإنتاج
+## متطلبات الإنتاج
+- Python 3.12 وFlask.
+- PostgreSQL عبر `DATABASE_URL`.
+- Vercel Blob خاص عبر `BLOB_READ_WRITE_TOKEN`.
+- Google OAuth + Google Meet API للحصص المباشرة.
+- الدفع الحالي: تحويل RIP + رفع الوصل + مراجعة الإدارة.
 
-- Flask 3 / Python 3.12
-- PostgreSQL عبر `DATABASE_URL` (إجباري داخل Vercel)
-- Vercel Blob **Private** للملفات الجديدة (CV، وصولات الدفع، ملفات الدروس)
-- Zoom Server-to-Server OAuth للحصص المباشرة
-- الدفع الحالي: تحويل RIP + رفع الوصل + قبول/رفض يدوي من المدير
+## متغيرات البيئة الأساسية
+انسخ أسماء المتغيرات من `.env.example` إلى Vercel Environment Variables. لا ترفع ملف `.env` الحقيقي إلى Git أو ZIP عام.
 
-## قبل أول نشر
+الأهم: `SECRET_KEY`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `DATABASE_URL`, `STORAGE_BACKEND=vercel_blob`, `BLOB_READ_WRITE_TOKEN`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GOOGLE_REDIRECT_URI`.
 
-1. أنشئ PostgreSQL واربطه بالمشروع.
-2. أنشئ Vercel Blob Store واجعله **Private** واربطه بالمشروع.
-3. اضبط جميع متغيرات `.env.example` في Vercel Environment Variables.
-4. اجعل `SECRET_KEY` عشوائياً وطويلاً، و`ADMIN_PASSWORD` 12 حرفاً على الأقل.
-5. في Zoom أنشئ Server-to-Server OAuth App وأدخل:
-   - `ZOOM_ACCOUNT_ID`
-   - `ZOOM_CLIENT_ID`
-   - `ZOOM_CLIENT_SECRET`
-   - `ZOOM_HOST_USER_ID` (بريد المضيف أو User ID الفعلي)
+السعر المعتمد للمحتوى هو 1000 دج/شهر، وللحصة المباشرة 2000 دج/شهر. الجمع بينهما = 3000 دج/شهر.
 
-## نقل البيانات الحالية من SQLite إلى PostgreSQL
+## Google Meet
+في Google Cloud:
+1. فعّل Google Meet REST API.
+2. أنشئ OAuth Client مناسبًا لتطبيق الويب.
+3. أضف Redirect URI المطابق تمامًا لقيمة `GOOGLE_REDIRECT_URI`.
+4. ضع Client ID وClient Secret في Vercel فقط.
+5. كل أستاذ يربط حساب Google الخاص به من لوحة الأستاذ قبل إنشاء أول حصة.
 
-نفّذ محلياً بعد وضع `DATABASE_URL`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`:
+## قاعدة البيانات
+لا تعِد تهيئة قاعدة الإنتاج عند كل نشر. إذا كانت قاعدة PostgreSQL الحالية تعمل وتحتوي المستخدمين والاشتراكات، اترك `DATABASE_URL` كما هو وانشر الكود فقط.
 
-```bash
-python migrate_sqlite_to_postgres.py
-```
+لإنشاء قاعدة جديدة فقط استخدم أدوات التهيئة الموجودة بالمشروع. نقل SQLite إلى PostgreSQL مطلوب فقط عند الانتقال لأول مرة من قاعدة محلية قديمة.
 
-الأداة تنشئ الجداول، تنقل البيانات الحالية، تضبط sequences، ثم تستبدل كلمة مرور المدير القديمة بكلمة `ADMIN_PASSWORD` الإنتاجية.
+## بعد النشر
+افتح `/admin/system-status` وتأكد من:
+- PostgreSQL يعمل.
+- Private Blob جاهز.
+- إعدادات Google Meet مكتملة.
+- التطبيق يعمل داخل Vercel.
 
-إذا أردت قاعدة جديدة فارغة بدلاً من نقل البيانات:
+ثم اختبر: تسجيل الدخول، طالب وأستاذ، رفع CV، رفع وصل دفع، درس مجاني وPremium، الأداة التعليمية، الألعاب التعليمية، وربط Google وإنشاء Meet تجريبي.
 
-```bash
-python init_db.py
-python create_admin.py
-```
-
-## فحص ما بعد النشر
-
-بعد تسجيل الدخول كمدير افتح:
-
-```text
-/admin/system-status
-```
-
-يجب أن ترى:
-
-- PostgreSQL: يعمل
-- Private Blob: جاهز
-- Zoom: جميع المتغيرات موجودة
-- Vercel runtime: يعمل داخل Vercel
-
-واختبر كذلك:
-
-1. تسجيل تلميذ جديد وتسجيل الدخول/الخروج.
-2. تسجيل أستاذ ورفع CV ثم قبول الأستاذ من المدير.
-3. إنشاء دورة للأستاذ ضمن مستوياته ومواده الموافق عليها فقط.
-4. إنشاء اجتماع Zoom تجريبي.
-5. إرسال طلب اشتراك من طالب ورفع وصل دفع ثم قبوله من المدير.
-6. فتح درس مجاني، ثم درس Premium بحساب غير مشترك ومشترك للتأكد من الصلاحيات.
-
-## ملاحظة مهمة حول رفع الملفات
-
-طلبات Vercel Functions لها حد لحجم body. لذلك ضبطت الرفع عبر Flask عند حوالي 4MB لتفادي 413. هذا مناسب لوصولات الدفع وCV والصور/PDF الصغيرة. الفيديوهات الكبيرة يجب رفعها مباشرة إلى مخزن وسائط/Blob بطريقة client upload قبل اعتمادها في الإنتاج بدلاً من تمريرها عبر Flask Function.
-
-## ما ليس موجوداً عمداً
-
-- لا يوجد Render ولا إعدادات أو روابط تخص Render.
-- `render_template()` داخل Flask لا علاقة له بخدمة Render.com ولا يجب حذفه.
-- لا يوجد Google Meet؛ نظام الحصص المباشرة في هذه النسخة هو Zoom.
-- لا توجد بوابة دفع بطاقات آلية؛ الدفع هو RIP مع مراجعة الوصل من المدير.
+## الملفات المستثناة من ZIP
+المجلدات/الملفات التي استُبعدت عمدًا من النسخة المرسلة للمراجعة مثل `.git`, `__pycache__`, البيئات الافتراضية، caches، `private_uploads` المحلية، `.env` الحقيقي، وأي ZIP قديم ليست مطلوبة لاستبدال كود الإنتاج. لا تحذف بيانات Vercel/PostgreSQL/Blob الموجودة على الإنترنت عند نشر هذه النسخة.

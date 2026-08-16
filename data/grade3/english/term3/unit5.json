@@ -1,5 +1,7 @@
 {
+  "schema_version": "teacherat_unit_v3",
   "unit_id": "u5",
+  "unit_order": 5,
   "unit_title_en": "My Pets",
   "unit_title_ar": "حيواناتي الأليفة",
   "term": 3,
@@ -15,1279 +17,963 @@
     {
       "lesson_id": "u5_l1",
       "lesson_order": 1,
-      "lesson_title_en": "Pets",
-      "lesson_title_ar": "الحيوانات الأليفة",
-      "is_revision": false,
-      "language_directions": {
-        "title_ar": "rtl",
-        "title_en": "ltr",
-        "content_ar": "rtl",
-        "content_en": "ltr"
-      },
+      "lesson_order_in_section": 1,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "Pets – Describing Pets",
+      "lesson_title_ar": "الحيوانات الأليفة ووصفها",
       "objectives_ar": [
-        "يتعرف التلميذ على مفردات الدرس.",
-        "يفهم معاني الكلمات الجديدة بالعربية.",
-        "ينطق الكلمات والجمل الإنجليزية نطقاً صحيحاً.",
-        "يستعمل التراكيب في جمل قصيرة وبسيطة.",
-        "يجيب عن تمارين تفاعلية قابلة للتصحيح."
+        "يتعرف التلميذ على أسماء الحيوانات الأليفة الواردة في الدرس.",
+        "يميز بين: big / small و long / short.",
+        "يصف الحيوان وصفاً بسيطاً باستعمال الحجم أو طول الذيل.",
+        "يربط الكلمة بالصورة المناسبة.",
+        "يفهم تراكيب بسيطة مثل: big cat, small cat, long tail, short tail."
       ],
       "vocabulary": [
         {
-          "id": "u5_l1_vocab_001",
-          "word_en": "cat",
-          "meaning_ar": "قط",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u5_l1_vocab_002",
-          "word_en": "dog",
-          "meaning_ar": "كلب",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u5_l1_vocab_003",
-          "word_en": "rabbit",
-          "meaning_ar": "أرنب",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u5_l1_vocab_004",
-          "word_en": "hamster",
-          "meaning_ar": "هامستر",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u5_l1_vocab_005",
-          "word_en": "goldfish",
-          "meaning_ar": "سمكة ذهبية",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u5_l1_vocab_006",
-          "word_en": "chick",
-          "meaning_ar": "كتكوت",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u5_l1_vocab_007",
-          "word_en": "canary",
-          "meaning_ar": "كناري",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        }
-      ],
-      "structures": [
-        {
-          "id": "u5_l1_str_001",
-          "sentence_en": "It is a cat.",
-          "meaning_ar": "إنه قط.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u5_l1_str_002",
-          "sentence_en": "It is a dog.",
-          "meaning_ar": "إنه كلب.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u5_l1_str_003",
-          "sentence_en": "I have a pet.",
-          "meaning_ar": "لدي حيوان أليف.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        }
-      ],
-      "reading": {
-        "id": "u5_l1_reading_001",
-        "title_ar": "اقرأ النص",
-        "text_en": "I have a pet. It is a cat. My cat is small. I like my pet.",
-        "dir": "ltr"
-      },
-      "speaking": {
-        "id": "u5_l1_speaking_001",
-        "title_ar": "تدرب على الكلام",
-        "items": [
-          {
-            "id": "u5_l1_speak_001",
-            "instruction_ar": "ما حيوانك الأليف؟",
-            "prompt_en": "I have a pet.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u5_l1_speak_002",
-            "instruction_ar": "قل: إنه قط.",
-            "prompt_en": "It is a cat.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u5_l1_speak_003",
-            "instruction_ar": "قل: لدي حيوان أليف.",
-            "prompt_en": "I have a pet.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          }
-        ]
-      },
-      "listening_prompts": [
-        {
-          "id": "u5_l1_listen_001",
-          "instruction_ar": "استمع ثم أعد.",
-          "text_en": "cat",
-          "dir": "ltr"
-        },
-        {
-          "id": "u5_l1_listen_002",
-          "instruction_ar": "استمع ثم أعد.",
-          "text_en": "dog",
-          "dir": "ltr"
-        },
-        {
-          "id": "u5_l1_listen_003",
-          "instruction_ar": "استمع ثم أعد.",
-          "text_en": "rabbit",
-          "dir": "ltr"
-        },
-        {
-          "id": "u5_l1_listen_004",
-          "instruction_ar": "استمع ثم أعد.",
-          "text_en": "hamster",
-          "dir": "ltr"
-        }
-      ],
-      "exercises": {
-        "multiple_choice": [
-          {
-            "id": "u5_l1_mcq_001",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "ما معنى cat؟",
-            "question_dir": "rtl",
-            "options": [
-              "قط",
-              "كلب",
-              "أرنب"
-            ],
-            "answer": "قط",
-            "points": 5
-          },
-          {
-            "id": "u5_l1_mcq_002",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "كيف نقول: لدي حيوان أليف؟",
-            "question_dir": "rtl",
-            "options": [
-              "I have a pet.",
-              "It is a dog.",
-              "It is small."
-            ],
-            "answer": "I have a pet.",
-            "points": 5
-          }
-        ],
-        "matching": [
-          {
-            "id": "u5_l1_match_001",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "cat",
-            "right_ar": "قط",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u5_l1_match_002",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "dog",
-            "right_ar": "كلب",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u5_l1_match_003",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "rabbit",
-            "right_ar": "أرنب",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u5_l1_match_004",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "canary",
-            "right_ar": "كناري",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          }
-        ],
-        "true_false": [
-          {
-            "id": "u5_l1_tf_001",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "It is a cat.",
-            "dir": "ltr",
-            "answer": true,
-            "points": 5
-          },
-          {
-            "id": "u5_l1_tf_002",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "Goldfish means أرنب.",
-            "dir": "ltr",
-            "answer": false,
-            "points": 5
-          }
-        ],
-        "fill_blanks": [
-          {
-            "id": "u5_l1_fill_001",
-            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "It is a ____.",
-            "dir": "ltr",
-            "answer": "cat",
-            "points": 5
-          },
-          {
-            "id": "u5_l1_fill_002",
-            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "I have a ____.",
-            "dir": "ltr",
-            "answer": "pet",
-            "points": 5
-          }
-        ],
-        "writing": [
-          {
-            "id": "u5_l1_write_001",
-            "instruction_ar": "اكتب الجملة.",
-            "prompt_en": "I have a pet.",
-            "dir_en": "ltr",
-            "points": 10
-          },
-          {
-            "id": "u5_l1_write_002",
-            "instruction_ar": "أكمل الجملة.",
-            "prompt_en": "It is a __________.",
-            "dir_en": "ltr",
-            "points": 10
-          }
-        ]
-      },
-      "mini_quiz": {
-        "id": "u5_l1_quiz_001",
-        "title_ar": "اختبار قصير",
-        "total_points": 20,
-        "question_ids": [
-          "u5_l1_mcq_001",
-          "u5_l1_mcq_002",
-          "u5_l1_tf_001",
-          "u5_l1_fill_001"
-        ]
-      },
-      "answers": {
-        "auto_correct": true,
-        "notes_ar": "يمكن تصحيح الاختيار من متعدد، الصحيح والخطأ، المطابقة، وملء الفراغات آلياً. الكتابة والتحدث يحتاجان تصحيحاً مرناً."
-      },
-      "ai_support": {
-        "can_explain": true,
-        "can_generate_more_examples": true,
-        "can_correct_student_answer": true,
-        "can_simplify_in_arabic": true,
-        "allowed_languages": [
-          "ar",
-          "en"
-        ],
-        "teacher_prompt_ar": "اشرح للتلميذ بالعربية البسيطة، واستعمل الكلمات والجمل الإنجليزية كما هي."
-      },
-      "progress_tracking": {
-        "lesson_points": 100,
-        "passing_score": 60,
-        "skills": [
-          "vocabulary",
-          "speaking",
-          "reading",
-          "writing"
-        ],
-        "save_attempts": true,
-        "save_best_score": true
-      },
-      "achievements": [
-        {
-          "id": "u5_l1_badge_001",
-          "title_ar": "بطل الحيوانات الأليفة",
-          "condition": "score >= 80",
-          "reward_points": 10
-        }
-      ]
-    },
-    {
-      "lesson_id": "u5_l2",
-      "lesson_order": 2,
-      "lesson_title_en": "Big and Small",
-      "lesson_title_ar": "كبير وصغير",
-      "is_revision": false,
-      "language_directions": {
-        "title_ar": "rtl",
-        "title_en": "ltr",
-        "content_ar": "rtl",
-        "content_en": "ltr"
-      },
-      "objectives_ar": [
-        "يتعرف التلميذ على مفردات الدرس.",
-        "يفهم معاني الكلمات الجديدة بالعربية.",
-        "ينطق الكلمات والجمل الإنجليزية نطقاً صحيحاً.",
-        "يستعمل التراكيب في جمل قصيرة وبسيطة.",
-        "يجيب عن تمارين تفاعلية قابلة للتصحيح."
-      ],
-      "vocabulary": [
-        {
-          "id": "u5_l2_vocab_001",
           "word_en": "big",
-          "meaning_ar": "كبير",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "meaning_ar": "كبير"
         },
         {
-          "id": "u5_l2_vocab_002",
           "word_en": "small",
-          "meaning_ar": "صغير",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "meaning_ar": "صغير"
         },
         {
-          "id": "u5_l2_vocab_003",
           "word_en": "long",
-          "meaning_ar": "طويل",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "meaning_ar": "طويل"
         },
         {
-          "id": "u5_l2_vocab_004",
           "word_en": "short",
-          "meaning_ar": "قصير",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        }
-      ],
-      "structures": [
-        {
-          "id": "u5_l2_str_001",
-          "sentence_en": "It is big.",
-          "meaning_ar": "إنه كبير.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "meaning_ar": "قصير"
         },
         {
-          "id": "u5_l2_str_002",
-          "sentence_en": "It is small.",
-          "meaning_ar": "إنه صغير.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "tail",
+          "meaning_ar": "ذيل"
         },
         {
-          "id": "u5_l2_str_003",
-          "sentence_en": "It has a long tail.",
-          "meaning_ar": "له ذيل طويل.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "pets",
+          "meaning_ar": "مفردة مستهدفة في الدرس"
+        },
+        {
+          "word_en": "describing_words",
+          "meaning_ar": "مفردة مستهدفة في الدرس"
         }
       ],
-      "reading": {
-        "id": "u5_l2_reading_001",
-        "title_ar": "اقرأ النص",
-        "text_en": "This is my cat. It is small. It has a long tail. This is my rabbit. It has a short tail.",
-        "dir": "ltr"
-      },
-      "speaking": {
-        "id": "u5_l2_speaking_001",
-        "title_ar": "تدرب على الكلام",
-        "items": [
-          {
-            "id": "u5_l2_speak_001",
-            "instruction_ar": "صف حيواناً كبيراً.",
-            "prompt_en": "It is big.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u5_l2_speak_002",
-            "instruction_ar": "صف حيواناً صغيراً.",
-            "prompt_en": "It is small.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u5_l2_speak_003",
-            "instruction_ar": "قل: له ذيل طويل.",
-            "prompt_en": "It has a long tail.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          }
-        ]
-      },
+      "structures": [],
+      "reading": null,
       "listening_prompts": [
         {
-          "id": "u5_l2_listen_001",
+          "id": "u5_l1_listen_01",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "big",
-          "dir": "ltr"
+          "text_en": "big"
         },
         {
-          "id": "u5_l2_listen_002",
+          "id": "u5_l1_listen_02",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "small",
-          "dir": "ltr"
+          "text_en": "small"
         },
         {
-          "id": "u5_l2_listen_003",
+          "id": "u5_l1_listen_03",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "long",
-          "dir": "ltr"
+          "text_en": "long"
         },
         {
-          "id": "u5_l2_listen_004",
+          "id": "u5_l1_listen_04",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "short",
-          "dir": "ltr"
+          "text_en": "short"
+        },
+        {
+          "id": "u5_l1_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "tail"
         }
       ],
       "exercises": {
         "multiple_choice": [
           {
-            "id": "u5_l2_mcq_001",
+            "id": "gen_mcq001",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "ما معنى small؟",
-            "question_dir": "rtl",
+            "question_ar": "اختر صورة الكلب.",
             "options": [
-              "صغير",
-              "كبير",
-              "طويل"
+              "cat",
+              "dog",
+              "rabbit"
             ],
-            "answer": "صغير",
+            "answer": "dog",
             "points": 5
           },
           {
-            "id": "u5_l2_mcq_002",
+            "id": "gen_mcq002",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "كيف نقول: له ذيل طويل؟",
-            "question_dir": "rtl",
+            "question_ar": "اختر صورة الأرنب.",
             "options": [
-              "It has a long tail.",
-              "It is small.",
-              "It is a cat."
+              "rabbit",
+              "hamster",
+              "chick"
             ],
-            "answer": "It has a long tail.",
-            "points": 5
-          }
-        ],
-        "matching": [
-          {
-            "id": "u5_l2_match_001",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "big",
-            "right_ar": "كبير",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
+            "answer": "rabbit",
             "points": 5
           },
           {
-            "id": "u5_l2_match_002",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "small",
-            "right_ar": "صغير",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
+            "id": "gen_mcq003",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر صورة الكناري.",
+            "options": [
+              "goldfish",
+              "canary",
+              "cat"
+            ],
+            "answer": "canary",
             "points": 5
           },
           {
-            "id": "u5_l2_match_003",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "long",
-            "right_ar": "طويل",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
+            "id": "gen_mcq004",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر صورة الهامستر.",
+            "options": [
+              "dog",
+              "hamster",
+              "rabbit"
+            ],
+            "answer": "hamster",
             "points": 5
           },
           {
-            "id": "u5_l2_match_004",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "short",
-            "right_ar": "قصير",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          }
-        ],
-        "true_false": [
-          {
-            "id": "u5_l2_tf_001",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "Small means صغير.",
-            "dir": "ltr",
-            "answer": true,
+            "id": "gen_mcq005",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر صورة السمكة الذهبية.",
+            "options": [
+              "goldfish",
+              "chick",
+              "canary"
+            ],
+            "answer": "goldfish",
             "points": 5
           },
           {
-            "id": "u5_l2_tf_002",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "Long means قصير.",
-            "dir": "ltr",
-            "answer": false,
-            "points": 5
-          }
-        ],
-        "fill_blanks": [
-          {
-            "id": "u5_l2_fill_001",
-            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "It is ____.",
-            "dir": "ltr",
+            "id": "gen_mcq006",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "big",
+              "small"
+            ],
             "answer": "big",
             "points": 5
           },
           {
-            "id": "u5_l2_fill_002",
-            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "It has a ____ tail.",
-            "dir": "ltr",
+            "id": "gen_mcq007",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "big",
+              "small"
+            ],
+            "answer": "small",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq008",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "long",
+              "short"
+            ],
             "answer": "long",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq009",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "long",
+              "short"
+            ],
+            "answer": "short",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq010",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "goldfish",
+              "chick",
+              "dog",
+              "cat",
+              "hamster",
+              "rabbit",
+              "canary"
+            ],
+            "answer": "goldfish",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq011",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "goldfish",
+              "chick",
+              "dog",
+              "cat",
+              "hamster",
+              "rabbit",
+              "canary"
+            ],
+            "answer": "chick",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq012",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "goldfish",
+              "chick",
+              "dog",
+              "cat",
+              "hamster",
+              "rabbit",
+              "canary"
+            ],
+            "answer": "dog",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq013",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "goldfish",
+              "chick",
+              "dog",
+              "cat",
+              "hamster",
+              "rabbit",
+              "canary"
+            ],
+            "answer": "cat",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq014",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "goldfish",
+              "chick",
+              "dog",
+              "cat",
+              "hamster",
+              "rabbit",
+              "canary"
+            ],
+            "answer": "hamster",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq015",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "goldfish",
+              "chick",
+              "dog",
+              "cat",
+              "hamster",
+              "rabbit",
+              "canary"
+            ],
+            "answer": "rabbit",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq016",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "goldfish",
+              "chick",
+              "dog",
+              "cat",
+              "hamster",
+              "rabbit",
+              "canary"
+            ],
+            "answer": "canary",
             "points": 5
           }
         ],
-        "writing": [
-          {
-            "id": "u5_l2_write_001",
-            "instruction_ar": "اكتب الجملة.",
-            "prompt_en": "It is small.",
-            "dir_en": "ltr",
-            "points": 10
-          },
-          {
-            "id": "u5_l2_write_002",
-            "instruction_ar": "أكمل الجملة.",
-            "prompt_en": "It has a __________ tail.",
-            "dir_en": "ltr",
-            "points": 10
-          }
-        ]
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": []
       },
       "mini_quiz": {
-        "id": "u5_l2_quiz_001",
+        "id": "u5_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 20,
-        "question_ids": [
-          "u5_l2_mcq_001",
-          "u5_l2_mcq_002",
-          "u5_l2_tf_001",
-          "u5_l2_fill_001"
+        "total_points": 80
+      },
+      "source_tool_file": "educational_tool/Unit_05/3AP_Unit5_Lesson01_Pets_TOOL.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "lesson_extension": {
+        "title_ar": "تثبيت الدرس",
+        "note_ar": "تدريب إضافي قصير من نفس كلمات ونماذج الدرس فقط، دون إدخال مفردات أو قواعد جديدة.",
+        "model_examples": [
+          {
+            "text_en": "Pets – Describing Pets",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "big",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "small",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "long",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "short",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          }
+        ],
+        "quick_practice": [
+          {
+            "instruction_ar": "استمع إلى النماذج السابقة مرة أخرى، ثم حاول قول أحدها دون مساعدة."
+          },
+          {
+            "instruction_ar": "اختر كلمة أو جملة من الدرس واقرأها بصوت واضح."
+          }
         ]
-      },
-      "answers": {
-        "auto_correct": true,
-        "notes_ar": "يمكن تصحيح الاختيار من متعدد، الصحيح والخطأ، المطابقة، وملء الفراغات آلياً. الكتابة والتحدث يحتاجان تصحيحاً مرناً."
-      },
-      "ai_support": {
-        "can_explain": true,
-        "can_generate_more_examples": true,
-        "can_correct_student_answer": true,
-        "can_simplify_in_arabic": true,
-        "allowed_languages": [
-          "ar",
-          "en"
-        ],
-        "teacher_prompt_ar": "اشرح للتلميذ بالعربية البسيطة، واستعمل الكلمات والجمل الإنجليزية كما هي."
-      },
-      "progress_tracking": {
-        "lesson_points": 100,
-        "passing_score": 60,
-        "skills": [
-          "vocabulary",
-          "speaking",
-          "reading",
-          "writing"
-        ],
-        "save_attempts": true,
-        "save_best_score": true
-      },
-      "achievements": [
-        {
-          "id": "u5_l2_badge_001",
-          "title_ar": "خبير الأوصاف",
-          "condition": "score >= 80",
-          "reward_points": 10
-        }
-      ]
+      }
     },
     {
-      "lesson_id": "u5_l3",
-      "lesson_order": 3,
-      "lesson_title_en": "My Pet",
-      "lesson_title_ar": "حيواني الأليف",
-      "is_revision": false,
-      "language_directions": {
-        "title_ar": "rtl",
-        "title_en": "ltr",
-        "content_ar": "rtl",
-        "content_en": "ltr"
-      },
+      "lesson_id": "u5_l2",
+      "lesson_order": 2,
+      "lesson_order_in_section": 2,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "I Have Got a Pet",
+      "lesson_title_ar": "لدي حيوان أليف",
       "objectives_ar": [
-        "يتعرف التلميذ على مفردات الدرس.",
-        "يفهم معاني الكلمات الجديدة بالعربية.",
-        "ينطق الكلمات والجمل الإنجليزية نطقاً صحيحاً.",
-        "يستعمل التراكيب في جمل قصيرة وبسيطة.",
-        "يجيب عن تمارين تفاعلية قابلة للتصحيح."
+        "يسأل التلميذ: Have you got a pet?",
+        "يجيب: Yes, I have. / No, I have not.",
+        "يستعمل have got مع I / you / we / they.",
+        "يستعمل has got مع he / she / it والأسماء المفردة.",
+        "يسأل عن الحيوان وصفاته: What is it? / What colour is it?",
+        "يستعمل مفردات أجزاء الحيوان: fin, tail, bill.",
+        "يصف الحيوان باستعمال: big, small, long, short والألوان.",
+        "يميز بين have got / has got و am / is في الجمل البسيطة."
       ],
       "vocabulary": [
         {
-          "id": "u5_l3_vocab_001",
-          "word_en": "pet",
-          "meaning_ar": "حيوان أليف",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "fin",
+          "meaning_ar": "زعنفة"
         },
         {
-          "id": "u5_l3_vocab_002",
-          "word_en": "have got",
-          "meaning_ar": "لدي",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "tail",
+          "meaning_ar": "ذيل"
         },
         {
-          "id": "u5_l3_vocab_003",
-          "word_en": "yes",
-          "meaning_ar": "نعم",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "bill",
+          "meaning_ar": "منقار"
         },
         {
-          "id": "u5_l3_vocab_004",
-          "word_en": "no",
-          "meaning_ar": "لا",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "small",
+          "meaning_ar": "صغير"
+        },
+        {
+          "word_en": "big",
+          "meaning_ar": "كبير"
+        },
+        {
+          "word_en": "long",
+          "meaning_ar": "طويل"
+        },
+        {
+          "word_en": "short",
+          "meaning_ar": "قصير"
+        },
+        {
+          "word_en": "brown",
+          "meaning_ar": "بني"
+        },
+        {
+          "word_en": "white",
+          "meaning_ar": "أبيض"
+        },
+        {
+          "word_en": "animal_parts",
+          "meaning_ar": "مفردة مستهدفة في الدرس"
+        },
+        {
+          "word_en": "describing_words",
+          "meaning_ar": "مفردة مستهدفة في الدرس"
         }
       ],
-      "structures": [
-        {
-          "id": "u5_l3_str_001",
-          "sentence_en": "Have you got a pet?",
-          "meaning_ar": "هل لديك حيوان أليف؟",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u5_l3_str_002",
-          "sentence_en": "Yes, I have.",
-          "meaning_ar": "نعم، لدي.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u5_l3_str_003",
-          "sentence_en": "No, I haven't.",
-          "meaning_ar": "لا، ليس لدي.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        }
-      ],
-      "reading": {
-        "id": "u5_l3_reading_001",
-        "title_ar": "اقرأ النص",
-        "text_en": "Have you got a pet? Yes, I have. It is a rabbit. It is small. I like my pet.",
-        "dir": "ltr"
-      },
-      "speaking": {
-        "id": "u5_l3_speaking_001",
-        "title_ar": "تدرب على الكلام",
-        "items": [
-          {
-            "id": "u5_l3_speak_001",
-            "instruction_ar": "اسأل زميلك عن حيوانه الأليف.",
-            "prompt_en": "Have you got a pet?",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u5_l3_speak_002",
-            "instruction_ar": "أجب بنعم.",
-            "prompt_en": "Yes, I have.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u5_l3_speak_003",
-            "instruction_ar": "أجب بلا.",
-            "prompt_en": "No, I haven't.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          }
-        ]
-      },
+      "structures": [],
+      "reading": null,
       "listening_prompts": [
         {
-          "id": "u5_l3_listen_001",
+          "id": "u5_l2_listen_01",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "pet",
-          "dir": "ltr"
+          "text_en": "fin"
         },
         {
-          "id": "u5_l3_listen_002",
+          "id": "u5_l2_listen_02",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "have got",
-          "dir": "ltr"
+          "text_en": "tail"
         },
         {
-          "id": "u5_l3_listen_003",
+          "id": "u5_l2_listen_03",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "yes",
-          "dir": "ltr"
+          "text_en": "bill"
         },
         {
-          "id": "u5_l3_listen_004",
+          "id": "u5_l2_listen_04",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "no",
-          "dir": "ltr"
+          "text_en": "small"
+        },
+        {
+          "id": "u5_l2_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "big"
+        },
+        {
+          "id": "u5_l2_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "long"
+        },
+        {
+          "id": "u5_l2_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "short"
+        },
+        {
+          "id": "u5_l2_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "brown"
         }
       ],
       "exercises": {
         "multiple_choice": [
           {
-            "id": "u5_l3_mcq_001",
+            "id": "gen_mcq001",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "كيف نسأل: هل لديك حيوان أليف؟",
-            "question_dir": "rtl",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "tail",
+              "bill",
+              "small",
+              "long"
+            ],
+            "answer": "bill",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq002",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "tail",
+              "bill",
+              "small",
+              "long"
+            ],
+            "answer": "tail",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq003",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "tail",
+              "small",
+              "long",
+              "bill"
+            ],
+            "answer": "long",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq004",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "tail",
+              "small",
+              "long",
+              "bill"
+            ],
+            "answer": "small",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq005",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
             "options": [
               "Have you got a pet?",
-              "It is a cat.",
-              "I have a book."
+              "What colour is it?",
+              "What is it?"
             ],
             "answer": "Have you got a pet?",
             "points": 5
           },
           {
-            "id": "u5_l3_mcq_002",
+            "id": "gen_mcq006",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "ما معنى Yes, I have؟",
-            "question_dir": "rtl",
+            "question_ar": "اختر الإجابة الصحيحة.",
             "options": [
-              "نعم، لدي",
-              "لا، ليس لدي",
-              "شكراً"
+              "What is it?",
+              "Has it got a tail?",
+              "What colour is it?"
             ],
-            "answer": "نعم، لدي",
+            "answer": "What is it?",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq007",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "What colour is it?",
+              "Have you got a pet?",
+              "What is it?"
+            ],
+            "answer": "What colour is it?",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq008",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Yes, I have.",
+              "No, I have not.",
+              "Yes, it has."
+            ],
+            "answer": "Yes, I have.",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq009",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "No, it has not.",
+              "No, I have not.",
+              "Yes, I have."
+            ],
+            "answer": "No, I have not.",
             "points": 5
           }
         ],
-        "matching": [
-          {
-            "id": "u5_l3_match_001",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "pet",
-            "right_ar": "حيوان أليف",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u5_l3_match_002",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "yes",
-            "right_ar": "نعم",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u5_l3_match_003",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "no",
-            "right_ar": "لا",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u5_l3_match_004",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "have got",
-            "right_ar": "لدي",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          }
-        ],
-        "true_false": [
-          {
-            "id": "u5_l3_tf_001",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "Have you got a pet? is a question.",
-            "dir": "ltr",
-            "answer": true,
-            "points": 5
-          },
-          {
-            "id": "u5_l3_tf_002",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "No, I haven't means نعم، لدي.",
-            "dir": "ltr",
-            "answer": false,
-            "points": 5
-          }
-        ],
-        "fill_blanks": [
-          {
-            "id": "u5_l3_fill_001",
-            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "Have you got a ____?",
-            "dir": "ltr",
-            "answer": "pet",
-            "points": 5
-          },
-          {
-            "id": "u5_l3_fill_002",
-            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "Yes, I ____.",
-            "dir": "ltr",
-            "answer": "have",
-            "points": 5
-          }
-        ],
-        "writing": [
-          {
-            "id": "u5_l3_write_001",
-            "instruction_ar": "اكتب السؤال.",
-            "prompt_en": "Have you got a pet?",
-            "dir_en": "ltr",
-            "points": 10
-          },
-          {
-            "id": "u5_l3_write_002",
-            "instruction_ar": "أكمل الجملة.",
-            "prompt_en": "No, I __________.",
-            "dir_en": "ltr",
-            "points": 10
-          }
-        ]
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": []
       },
       "mini_quiz": {
-        "id": "u5_l3_quiz_001",
+        "id": "u5_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 20,
-        "question_ids": [
-          "u5_l3_mcq_001",
-          "u5_l3_mcq_002",
-          "u5_l3_tf_001",
-          "u5_l3_fill_001"
-        ]
+        "total_points": 45
       },
-      "answers": {
-        "auto_correct": true,
-        "notes_ar": "يمكن تصحيح الاختيار من متعدد، الصحيح والخطأ، المطابقة، وملء الفراغات آلياً. الكتابة والتحدث يحتاجان تصحيحاً مرناً."
-      },
-      "ai_support": {
-        "can_explain": true,
-        "can_generate_more_examples": true,
-        "can_correct_student_answer": true,
-        "can_simplify_in_arabic": true,
-        "allowed_languages": [
-          "ar",
-          "en"
-        ],
-        "teacher_prompt_ar": "اشرح للتلميذ بالعربية البسيطة، واستعمل الكلمات والجمل الإنجليزية كما هي."
-      },
-      "progress_tracking": {
-        "lesson_points": 100,
-        "passing_score": 60,
-        "skills": [
-          "vocabulary",
-          "speaking",
-          "reading",
-          "writing"
-        ],
-        "save_attempts": true,
-        "save_best_score": true
-      },
-      "achievements": [
-        {
-          "id": "u5_l3_badge_001",
-          "title_ar": "بطل الحوار",
-          "condition": "score >= 80",
-          "reward_points": 10
-        }
-      ]
+      "source_tool_file": "educational_tool/Unit_05/3AP_Unit5_Lesson02_I_Have_Got_a_Pet_TOOL.json",
+      "schema_version": "teacherat_platform_lesson_v3"
     },
     {
-      "lesson_id": "u5_l4",
-      "lesson_order": 4,
-      "lesson_title_en": "Pet Features",
-      "lesson_title_ar": "صفات الحيوانات الأليفة",
-      "is_revision": false,
-      "language_directions": {
-        "title_ar": "rtl",
-        "title_en": "ltr",
-        "content_ar": "rtl",
-        "content_en": "ltr"
-      },
+      "lesson_id": "u5_l3",
+      "lesson_order": 3,
+      "lesson_order_in_section": 3,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "My Phonics",
+      "lesson_title_ar": "الصوتيات",
       "objectives_ar": [
-        "يتعرف التلميذ على مفردات الدرس.",
-        "يفهم معاني الكلمات الجديدة بالعربية.",
-        "ينطق الكلمات والجمل الإنجليزية نطقاً صحيحاً.",
-        "يستعمل التراكيب في جمل قصيرة وبسيطة.",
-        "يجيب عن تمارين تفاعلية قابلة للتصحيح."
+        "يستمع التلميذ إلى الكلمات وينطقها نطقًا صحيحًا.",
+        "يتعرف بصريًا وسمعيًا على الكلمات: long hair, doll, box, fox, frog.",
+        "يربط الكلمة بالصورة المناسبة.",
+        "يميّز الحروف والأصوات داخل الكلمات المستهدفة.",
+        "يهجئ الكلمات البسيطة الواردة في الدرس."
       ],
       "vocabulary": [
         {
-          "id": "u5_l4_vocab_001",
-          "word_en": "tail",
-          "meaning_ar": "ذيل",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "long hair",
+          "meaning_ar": "شعر طويل"
         },
         {
-          "id": "u5_l4_vocab_002",
-          "word_en": "bill",
-          "meaning_ar": "منقار",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "doll",
+          "meaning_ar": "دمية"
         },
         {
-          "id": "u5_l4_vocab_003",
-          "word_en": "fin",
-          "meaning_ar": "زعنفة",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "box",
+          "meaning_ar": "صندوق"
         },
         {
-          "id": "u5_l4_vocab_004",
-          "word_en": "rabbit",
-          "meaning_ar": "أرنب",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "fox",
+          "meaning_ar": "ثعلب"
         },
         {
-          "id": "u5_l4_vocab_005",
-          "word_en": "cat",
-          "meaning_ar": "قط",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u5_l4_vocab_006",
-          "word_en": "goldfish",
-          "meaning_ar": "سمكة ذهبية",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u5_l4_vocab_007",
-          "word_en": "canary",
-          "meaning_ar": "كناري",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "frog",
+          "meaning_ar": "ضفدع"
         }
       ],
-      "structures": [
-        {
-          "id": "u5_l4_str_001",
-          "sentence_en": "A rabbit has a short tail.",
-          "meaning_ar": "للأرنب ذيل قصير.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u5_l4_str_002",
-          "sentence_en": "A cat has a long tail.",
-          "meaning_ar": "للقط ذيل طويل.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u5_l4_str_003",
-          "sentence_en": "A goldfish has a fin.",
-          "meaning_ar": "للسمكة الذهبية زعنفة.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u5_l4_str_004",
-          "sentence_en": "A canary has a bill.",
-          "meaning_ar": "للكناري منقار.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        }
-      ],
-      "reading": {
-        "id": "u5_l4_reading_001",
-        "title_ar": "اقرأ النص",
-        "text_en": "A cat has a long tail. A rabbit has a short tail. A goldfish has a fin. A canary has a bill.",
-        "dir": "ltr"
-      },
-      "speaking": {
-        "id": "u5_l4_speaking_001",
-        "title_ar": "تدرب على الكلام",
-        "items": [
-          {
-            "id": "u5_l4_speak_001",
-            "instruction_ar": "صف ذيل القط.",
-            "prompt_en": "A cat has a long tail.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u5_l4_speak_002",
-            "instruction_ar": "صف ذيل الأرنب.",
-            "prompt_en": "A rabbit has a short tail.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u5_l4_speak_003",
-            "instruction_ar": "قل: للكناري منقار.",
-            "prompt_en": "A canary has a bill.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          }
-        ]
-      },
+      "structures": [],
+      "reading": null,
       "listening_prompts": [
         {
-          "id": "u5_l4_listen_001",
+          "id": "u5_l3_listen_01",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "tail",
-          "dir": "ltr"
+          "text_en": "long hair"
         },
         {
-          "id": "u5_l4_listen_002",
+          "id": "u5_l3_listen_02",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "bill",
-          "dir": "ltr"
+          "text_en": "doll"
         },
         {
-          "id": "u5_l4_listen_003",
+          "id": "u5_l3_listen_03",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "fin",
-          "dir": "ltr"
+          "text_en": "box"
         },
         {
-          "id": "u5_l4_listen_004",
+          "id": "u5_l3_listen_04",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "rabbit",
-          "dir": "ltr"
+          "text_en": "fox"
+        },
+        {
+          "id": "u5_l3_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "frog"
         }
       ],
       "exercises": {
         "multiple_choice": [
           {
-            "id": "u5_l4_mcq_001",
+            "id": "gen_mcq001",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "ما معنى tail؟",
-            "question_dir": "rtl",
+            "question_ar": "اختر الإجابة الصحيحة.",
             "options": [
-              "ذيل",
-              "منقار",
-              "زعنفة"
+              "doll",
+              "fox",
+              "box"
             ],
-            "answer": "ذيل",
+            "answer": "doll",
             "points": 5
           },
           {
-            "id": "u5_l4_mcq_002",
+            "id": "gen_mcq002",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "أي حيوان له fin؟",
-            "question_dir": "rtl",
+            "question_ar": "اختر الإجابة الصحيحة.",
             "options": [
-              "goldfish",
-              "rabbit",
-              "cat"
+              "frog",
+              "box",
+              "doll"
             ],
-            "answer": "goldfish",
+            "answer": "box",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq003",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "fox",
+              "box",
+              "frog"
+            ],
+            "answer": "fox",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq004",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "doll",
+              "frog",
+              "fox"
+            ],
+            "answer": "frog",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq005",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "long hair",
+              "frog",
+              "box"
+            ],
+            "answer": "long hair",
             "points": 5
           }
         ],
-        "matching": [
-          {
-            "id": "u5_l4_match_001",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "tail",
-            "right_ar": "ذيل",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u5_l4_match_002",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "bill",
-            "right_ar": "منقار",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u5_l4_match_003",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "fin",
-            "right_ar": "زعنفة",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u5_l4_match_004",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "goldfish",
-            "right_ar": "سمكة ذهبية",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          }
-        ],
-        "true_false": [
-          {
-            "id": "u5_l4_tf_001",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "A goldfish has a fin.",
-            "dir": "ltr",
-            "answer": true,
-            "points": 5
-          },
-          {
-            "id": "u5_l4_tf_002",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "A canary has a long tail.",
-            "dir": "ltr",
-            "answer": false,
-            "points": 5
-          }
-        ],
+        "matching": [],
+        "true_false": [],
         "fill_blanks": [
           {
-            "id": "u5_l4_fill_001",
+            "id": "gen_fill006",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "A rabbit has a short ____.",
-            "dir": "ltr",
-            "answer": "tail",
+            "sentence_en": "d _ l l",
+            "answer": "o",
             "points": 5
           },
           {
-            "id": "u5_l4_fill_002",
+            "id": "gen_fill007",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "A canary has a ____.",
-            "dir": "ltr",
-            "answer": "bill",
+            "sentence_en": "b _ x",
+            "answer": "o",
+            "points": 5
+          },
+          {
+            "id": "gen_fill008",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "f _ x",
+            "answer": "o",
+            "points": 5
+          },
+          {
+            "id": "gen_fill009",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "fr _ g",
+            "answer": "o",
+            "points": 5
+          },
+          {
+            "id": "gen_fill010",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "l _ ng hair",
+            "answer": "o",
             "points": 5
           }
         ],
-        "writing": [
-          {
-            "id": "u5_l4_write_001",
-            "instruction_ar": "اكتب الجملة.",
-            "prompt_en": "A cat has a long tail.",
-            "dir_en": "ltr",
-            "points": 10
-          },
-          {
-            "id": "u5_l4_write_002",
-            "instruction_ar": "أكمل الجملة.",
-            "prompt_en": "A goldfish has a __________.",
-            "dir_en": "ltr",
-            "points": 10
-          }
-        ]
+        "writing": []
       },
       "mini_quiz": {
-        "id": "u5_l4_quiz_001",
+        "id": "u5_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 20,
-        "question_ids": [
-          "u5_l4_mcq_001",
-          "u5_l4_mcq_002",
-          "u5_l4_tf_001",
-          "u5_l4_fill_001"
+        "total_points": 50
+      },
+      "source_tool_file": "educational_tool/Unit_05/3AP_Unit5_Lesson03_My_Phonics_TOOL.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "lesson_extension": {
+        "title_ar": "تثبيت الدرس",
+        "note_ar": "تدريب إضافي قصير من نفس كلمات ونماذج الدرس فقط، دون إدخال مفردات أو قواعد جديدة.",
+        "model_examples": [
+          {
+            "text_en": "My Phonics",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "long hair",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "d _ l l",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "b _ x",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "doll",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          }
+        ],
+        "quick_practice": [
+          {
+            "instruction_ar": "استمع إلى النماذج السابقة مرة أخرى، ثم حاول قول أحدها دون مساعدة."
+          },
+          {
+            "instruction_ar": "اختر كلمة أو جملة من الدرس واقرأها بصوت واضح."
+          }
         ]
-      },
-      "answers": {
-        "auto_correct": true,
-        "notes_ar": "يمكن تصحيح الاختيار من متعدد، الصحيح والخطأ، المطابقة، وملء الفراغات آلياً. الكتابة والتحدث يحتاجان تصحيحاً مرناً."
-      },
-      "ai_support": {
-        "can_explain": true,
-        "can_generate_more_examples": true,
-        "can_correct_student_answer": true,
-        "can_simplify_in_arabic": true,
-        "allowed_languages": [
-          "ar",
-          "en"
-        ],
-        "teacher_prompt_ar": "اشرح للتلميذ بالعربية البسيطة، واستعمل الكلمات والجمل الإنجليزية كما هي."
-      },
-      "progress_tracking": {
-        "lesson_points": 100,
-        "passing_score": 60,
-        "skills": [
-          "vocabulary",
-          "speaking",
-          "reading",
-          "writing"
-        ],
-        "save_attempts": true,
-        "save_best_score": true
-      },
-      "achievements": [
-        {
-          "id": "u5_l4_badge_001",
-          "title_ar": "خبير صفات الحيوانات",
-          "condition": "score >= 80",
-          "reward_points": 10
-        }
-      ]
-    }
-  ],
-  "unit_test": {
-    "id": "u5_test_001",
-    "title_ar": "اختبار الوحدة الخامسة",
-    "included_lessons": [
-      "u5_l1",
-      "u5_l2",
-      "u5_l3",
-      "u5_l4"
-    ],
-    "total_points": 100,
-    "passing_score": 60,
-    "sections": [
-      {
-        "type": "multiple_choice",
-        "count": 8,
-        "points": 40
-      },
-      {
-        "type": "matching",
-        "count": 5,
-        "points": 20
-      },
-      {
-        "type": "fill_blanks",
-        "count": 4,
-        "points": 20
-      },
-      {
-        "type": "writing",
-        "count": 2,
-        "points": 20
       }
-    ]
-  },
-  "schema_version": "teacherat_unit_v2",
-  "unit_order": 5
+    },
+    {
+      "lesson_id": "u5_l4",
+      "lesson_order": 4,
+      "lesson_order_in_section": 4,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "My Handwriting",
+      "lesson_title_ar": "الخط",
+      "objectives_ar": [
+        "يتعرف التلميذ على الحروف o, q, f, s.",
+        "ينطق أسماء الحروف نطقًا صحيحًا.",
+        "يميز بين الحروف الصغيرة والكبيرة.",
+        "يتتبع شكل الحروف ثم يكتبها بطريقة صحيحة.",
+        "يربط كل حرف صغير بنظيره الكبير."
+      ],
+      "vocabulary": [],
+      "structures": [],
+      "reading": null,
+      "listening_prompts": [],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "gen_mcq001",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "Choose the big letter for o.",
+            "options": [
+              "O",
+              "Q",
+              "F"
+            ],
+            "answer": "O",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq002",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "Choose the big letter for q.",
+            "options": [
+              "S",
+              "Q",
+              "O"
+            ],
+            "answer": "Q",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq003",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "Choose the small letter for F.",
+            "options": [
+              "f",
+              "s",
+              "q"
+            ],
+            "answer": "f",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq004",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "Choose the small letter for S.",
+            "options": [
+              "o",
+              "f",
+              "s"
+            ],
+            "answer": "s",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq005",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "o",
+              "q",
+              "s"
+            ],
+            "answer": "o",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq006",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "f",
+              "q",
+              "o"
+            ],
+            "answer": "q",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq007",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "s",
+              "f",
+              "q"
+            ],
+            "answer": "f",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq008",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "s",
+              "o",
+              "f"
+            ],
+            "answer": "s",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": []
+      },
+      "mini_quiz": {
+        "id": "u5_l4_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 40
+      },
+      "source_tool_file": "educational_tool/Unit_05/3AP_Unit5_Lesson04_My_Handwriting_TOOL.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "lesson_extension": {
+        "title_ar": "تثبيت الدرس",
+        "note_ar": "تدريب إضافي قصير من نفس كلمات ونماذج الدرس فقط، دون إدخال مفردات أو قواعد جديدة.",
+        "model_examples": [
+          {
+            "text_en": "My Handwriting",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "O",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "Q",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "F",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "S",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          }
+        ],
+        "quick_practice": [
+          {
+            "instruction_ar": "استمع إلى النماذج السابقة مرة أخرى، ثم حاول قول أحدها دون مساعدة."
+          },
+          {
+            "instruction_ar": "اختر كلمة أو جملة من الدرس واقرأها بصوت واضح."
+          }
+        ]
+      }
+    }
+  ]
 }

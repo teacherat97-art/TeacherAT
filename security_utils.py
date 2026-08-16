@@ -24,7 +24,12 @@ def validate_csrf() -> None:
 
 
 def configure_security(app) -> None:
-    is_prod = bool(os.getenv("VERCEL") or os.getenv("PRODUCTION"))
+    is_prod = bool(
+        os.getenv("VERCEL")
+        or os.getenv("PRODUCTION")
+        or (os.getenv("FLASK_ENV") or "").strip().lower() == "production"
+        or (os.getenv("APP_ENV") or "").strip().lower() == "production"
+    )
     app.config.update(
         SESSION_COOKIE_HTTPONLY=True,
         SESSION_COOKIE_SAMESITE="Lax",
@@ -47,6 +52,21 @@ def configure_security(app) -> None:
         response.headers.setdefault("X-Frame-Options", "SAMEORIGIN")
         response.headers.setdefault("Referrer-Policy", "strict-origin-when-cross-origin")
         response.headers.setdefault("Permissions-Policy", "camera=(), microphone=(), geolocation=()")
+        # Baseline CSP compatible with the project's current inline styles/scripts.
+        # A nonce-based CSP can be introduced later without coupling it to this repair.
+        response.headers.setdefault(
+            "Content-Security-Policy",
+            "default-src 'self'; "
+            "img-src 'self' data: https:; "
+            "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
+            "script-src 'self' 'unsafe-inline'; "
+            "connect-src 'self' https:; "
+            "font-src 'self' data: https://fonts.gstatic.com; "
+            "object-src 'none'; "
+            "base-uri 'self'; "
+            "form-action 'self'; "
+            "frame-ancestors 'self'",
+        )
         if is_prod:
             response.headers.setdefault("Strict-Transport-Security", "max-age=31536000; includeSubDomains")
         return response

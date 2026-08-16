@@ -337,3 +337,6 @@ label{display:block;margin:12px 0 7px;color:#ede6db;font-weight:800}
   .whatsapp-float{left:12px;bottom:12px;min-width:0;padding:11px 14px;font-size:14px;box-shadow:0 12px 30px rgba(0,0,0,.32)}
   .footer{padding:22px 18px;margin-top:20px}
 }
+
+/* TeacherAT learning-audio affordances */
+.speakable-en{cursor:pointer;transition:opacity .15s ease,transform .15s ease}.speakable-en:hover{opacity:.78}.speakable-en:focus{outline:2px solid currentColor;outline-offset:3px}.speakable-en::after{content:" 🔊";font-size:.78em;opacity:.55}.speak-btn{padding:.35rem .65rem!important}.lesson-audio-hint{opacity:.78;font-size:.92rem}.dialogue-box p{display:flex;gap:.6rem;align-items:flex-start}.guided-table{display:grid;gap:.55rem}.quiz-option-text[data-speak-en]{cursor:pointer}

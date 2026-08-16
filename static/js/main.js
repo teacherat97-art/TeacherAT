@@ -71,3 +71,26 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 });
+/* Global English TTS for educational content. Uses DOM data attributes instead
+   of interpolated inline JavaScript, so apostrophes such as What's / I'm are safe. */
+window.teacherATSpeak = function teacherATSpeak(text, options = {}) {
+  const value = String(text || "").trim();
+  if (!value || !/[A-Za-z]/.test(value)) return false;
+  if (!("speechSynthesis" in window)) return false;
+  const utterance = new SpeechSynthesisUtterance(value);
+  utterance.lang = options.lang || "en-US";
+  utterance.rate = Number(options.rate || 0.82);
+  utterance.pitch = Number(options.pitch || 1);
+  window.speechSynthesis.cancel();
+  window.speechSynthesis.speak(utterance);
+  return true;
+};
+
+document.addEventListener("click", (event) => {
+  const target = event.target.closest("[data-speak-en]");
+  if (!target) return;
+  const text = target.dataset.speakEn || target.textContent || "";
+  if (!/[A-Za-z]/.test(text)) return;
+  // Radio labels remain selectable while their text can also be pronounced.
+  window.teacherATSpeak(text);
+});

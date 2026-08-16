@@ -1,5 +1,7 @@
 {
+  "schema_version": "teacherat_unit_v3",
   "unit_id": "u6",
+  "unit_order": 6,
   "unit_title_en": "My Fancy Birthday",
   "unit_title_ar": "عيد ميلادي المميز",
   "term": 3,
@@ -15,1293 +17,1059 @@
     {
       "lesson_id": "u6_l1",
       "lesson_order": 1,
+      "lesson_order_in_section": 1,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
       "lesson_title_en": "Birthday Vocabulary",
       "lesson_title_ar": "مفردات عيد الميلاد",
-      "is_revision": false,
-      "language_directions": {
-        "title_ar": "rtl",
-        "title_en": "ltr",
-        "content_ar": "rtl",
-        "content_en": "ltr"
-      },
       "objectives_ar": [
-        "يتعرف التلميذ على مفردات الدرس.",
-        "يفهم معاني الكلمات الجديدة بالعربية.",
-        "ينطق الكلمات والجمل الإنجليزية نطقاً صحيحاً.",
-        "يستعمل التراكيب في جمل قصيرة وبسيطة.",
-        "يجيب عن تمارين تفاعلية قابلة للتصحيح."
+        "يتعرف التلميذ على المفردات الأساسية المرتبطة بعيد الميلاد.",
+        "يربط الكلمة بالصورة المناسبة.",
+        "ينطق الكلمات الجديدة نطقًا صحيحًا.",
+        "يميز بين أدوات المائدة وأشياء عيد الميلاد.",
+        "يستعمل الكلمات المستهدفة في أنشطة اختيار ومطابقة واستماع بسيطة."
       ],
       "vocabulary": [
         {
-          "id": "u6_l1_vocab_001",
-          "word_en": "cake",
-          "meaning_ar": "كعكة",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u6_l1_vocab_002",
-          "word_en": "candles",
-          "meaning_ar": "شموع",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u6_l1_vocab_003",
           "word_en": "plate",
-          "meaning_ar": "صحن",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "meaning_ar": "صحن"
         },
         {
-          "id": "u6_l1_vocab_004",
           "word_en": "spoon",
-          "meaning_ar": "ملعقة",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "meaning_ar": "ملعقة"
         },
         {
-          "id": "u6_l1_vocab_005",
           "word_en": "fork",
-          "meaning_ar": "شوكة",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "meaning_ar": "شوكة"
         },
         {
-          "id": "u6_l1_vocab_006",
-          "word_en": "knife",
-          "meaning_ar": "سكين",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "cake",
+          "meaning_ar": "كعكة"
         },
         {
-          "id": "u6_l1_vocab_007",
-          "word_en": "glass",
-          "meaning_ar": "كأس",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u6_l1_vocab_008",
           "word_en": "sweet",
-          "meaning_ar": "حلوى",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        }
-      ],
-      "structures": [
-        {
-          "id": "u6_l1_str_001",
-          "sentence_en": "This is a cake.",
-          "meaning_ar": "هذه كعكة.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "meaning_ar": "حلوى"
         },
         {
-          "id": "u6_l1_str_002",
-          "sentence_en": "These are candles.",
-          "meaning_ar": "هذه شموع.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "candles",
+          "meaning_ar": "شموع"
+        },
+        {
+          "word_en": "knife",
+          "meaning_ar": "سكين"
+        },
+        {
+          "word_en": "glass",
+          "meaning_ar": "كأس"
         }
       ],
-      "reading": {
-        "id": "u6_l1_reading_001",
-        "title_ar": "اقرأ النص",
-        "text_en": "This is a cake. These are candles. This is a plate. I like my birthday.",
-        "dir": "ltr"
-      },
-      "speaking": {
-        "id": "u6_l1_speaking_001",
-        "title_ar": "تدرب على الكلام",
-        "items": [
-          {
-            "id": "u6_l1_speak_001",
-            "instruction_ar": "عرّف بالكعكة.",
-            "prompt_en": "This is a cake.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u6_l1_speak_002",
-            "instruction_ar": "عرّف بالشموع.",
-            "prompt_en": "These are candles.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u6_l1_speak_003",
-            "instruction_ar": "قل: هذه حلوى.",
-            "prompt_en": "This is a sweet.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          }
-        ]
-      },
+      "structures": [],
+      "reading": null,
       "listening_prompts": [
         {
-          "id": "u6_l1_listen_001",
+          "id": "u6_l1_listen_01",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "cake",
-          "dir": "ltr"
+          "text_en": "plate"
         },
         {
-          "id": "u6_l1_listen_002",
+          "id": "u6_l1_listen_02",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "candles",
-          "dir": "ltr"
+          "text_en": "spoon"
         },
         {
-          "id": "u6_l1_listen_003",
+          "id": "u6_l1_listen_03",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "plate",
-          "dir": "ltr"
+          "text_en": "fork"
         },
         {
-          "id": "u6_l1_listen_004",
+          "id": "u6_l1_listen_04",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "spoon",
-          "dir": "ltr"
+          "text_en": "cake"
+        },
+        {
+          "id": "u6_l1_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "sweet"
+        },
+        {
+          "id": "u6_l1_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "candles"
+        },
+        {
+          "id": "u6_l1_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "knife"
+        },
+        {
+          "id": "u6_l1_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "glass"
         }
       ],
       "exercises": {
         "multiple_choice": [
           {
-            "id": "u6_l1_mcq_001",
+            "id": "gen_mcq001",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "ما معنى cake؟",
-            "question_dir": "rtl",
+            "question_ar": "اختر الإجابة الصحيحة.",
             "options": [
-              "كعكة",
-              "ملعقة",
-              "كأس"
+              "plate",
+              "cake",
+              "fork"
             ],
-            "answer": "كعكة",
+            "answer": "plate",
             "points": 5
           },
           {
-            "id": "u6_l1_mcq_002",
+            "id": "gen_mcq002",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "كيف نقول: هذه شموع؟",
-            "question_dir": "rtl",
+            "question_ar": "اختر الإجابة الصحيحة.",
             "options": [
-              "These are candles.",
-              "This is a cake.",
-              "Have a sweet."
+              "spoon",
+              "knife",
+              "glass"
             ],
-            "answer": "These are candles.",
-            "points": 5
-          }
-        ],
-        "matching": [
-          {
-            "id": "u6_l1_match_001",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "cake",
-            "right_ar": "كعكة",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
+            "answer": "spoon",
             "points": 5
           },
           {
-            "id": "u6_l1_match_002",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "candles",
-            "right_ar": "شموع",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
+            "id": "gen_mcq003",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "fork",
+              "spoon",
+              "sweet"
+            ],
+            "answer": "fork",
             "points": 5
           },
           {
-            "id": "u6_l1_match_003",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "spoon",
-            "right_ar": "ملعقة",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u6_l1_match_004",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "glass",
-            "right_ar": "كأس",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          }
-        ],
-        "true_false": [
-          {
-            "id": "u6_l1_tf_001",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "This is a cake.",
-            "dir": "ltr",
-            "answer": true,
-            "points": 5
-          },
-          {
-            "id": "u6_l1_tf_002",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "Fork means ملعقة.",
-            "dir": "ltr",
-            "answer": false,
-            "points": 5
-          }
-        ],
-        "fill_blanks": [
-          {
-            "id": "u6_l1_fill_001",
-            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "This is a ____.",
-            "dir": "ltr",
+            "id": "gen_mcq004",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "cake",
+              "candles",
+              "plate"
+            ],
             "answer": "cake",
             "points": 5
           },
           {
-            "id": "u6_l1_fill_002",
-            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "These are ____.",
-            "dir": "ltr",
+            "id": "gen_mcq005",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "sweet",
+              "glass",
+              "cake"
+            ],
+            "answer": "sweet",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq006",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "candles",
+              "fork",
+              "knife"
+            ],
             "answer": "candles",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq007",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "knife",
+              "spoon",
+              "plate"
+            ],
+            "answer": "knife",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq008",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "glass",
+              "cake",
+              "fork"
+            ],
+            "answer": "glass",
             "points": 5
           }
         ],
-        "writing": [
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [
           {
-            "id": "u6_l1_write_001",
-            "instruction_ar": "اكتب الجملة.",
-            "prompt_en": "This is a cake.",
-            "dir_en": "ltr",
-            "points": 10
+            "id": "gen_fill009",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "pl_te",
+            "answer": "a",
+            "points": 5
           },
           {
-            "id": "u6_l1_write_002",
-            "instruction_ar": "أكمل الجملة.",
-            "prompt_en": "These are __________.",
-            "dir_en": "ltr",
-            "points": 10
+            "id": "gen_fill010",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "sp_on",
+            "answer": "o",
+            "points": 5
+          },
+          {
+            "id": "gen_fill011",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "f_rk",
+            "answer": "o",
+            "points": 5
+          },
+          {
+            "id": "gen_fill012",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "c_ke",
+            "answer": "a",
+            "points": 5
+          },
+          {
+            "id": "gen_fill013",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "sw_et",
+            "answer": "e",
+            "points": 5
+          },
+          {
+            "id": "gen_fill014",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "cand_es",
+            "answer": "l",
+            "points": 5
+          },
+          {
+            "id": "gen_fill015",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "kn_fe",
+            "answer": "i",
+            "points": 5
+          },
+          {
+            "id": "gen_fill016",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "gl_ss",
+            "answer": "a",
+            "points": 5
           }
-        ]
+        ],
+        "writing": []
       },
       "mini_quiz": {
-        "id": "u6_l1_quiz_001",
+        "id": "u6_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 20,
-        "question_ids": [
-          "u6_l1_mcq_001",
-          "u6_l1_mcq_002",
-          "u6_l1_tf_001",
-          "u6_l1_fill_001"
-        ]
+        "total_points": 80
       },
-      "answers": {
-        "auto_correct": true,
-        "notes_ar": "يمكن تصحيح الاختيار من متعدد، الصحيح والخطأ، المطابقة، وملء الفراغات آلياً. الكتابة والتحدث يحتاجان تصحيحاً مرناً."
-      },
-      "ai_support": {
-        "can_explain": true,
-        "can_generate_more_examples": true,
-        "can_correct_student_answer": true,
-        "can_simplify_in_arabic": true,
-        "allowed_languages": [
-          "ar",
-          "en"
-        ],
-        "teacher_prompt_ar": "اشرح للتلميذ بالعربية البسيطة، واستعمل الكلمات والجمل الإنجليزية كما هي."
-      },
-      "progress_tracking": {
-        "lesson_points": 100,
-        "passing_score": 60,
-        "skills": [
-          "vocabulary",
-          "speaking",
-          "reading",
-          "writing"
-        ],
-        "save_attempts": true,
-        "save_best_score": true
-      },
-      "achievements": [
-        {
-          "id": "u6_l1_badge_001",
-          "title_ar": "بطل عيد الميلاد",
-          "condition": "score >= 80",
-          "reward_points": 10
-        }
-      ]
+      "source_tool_file": "educational_tool/Unit_06/3AP_Unit6_Lesson01_Birthday_Vocabulary_TOOL.json",
+      "schema_version": "teacherat_platform_lesson_v3"
     },
     {
       "lesson_id": "u6_l2",
       "lesson_order": 2,
+      "lesson_order_in_section": 2,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
       "lesson_title_en": "My Birthday Party",
       "lesson_title_ar": "حفلة عيد ميلادي",
-      "is_revision": false,
-      "language_directions": {
-        "title_ar": "rtl",
-        "title_en": "ltr",
-        "content_ar": "rtl",
-        "content_en": "ltr"
-      },
       "objectives_ar": [
-        "يتعرف التلميذ على مفردات الدرس.",
-        "يفهم معاني الكلمات الجديدة بالعربية.",
-        "ينطق الكلمات والجمل الإنجليزية نطقاً صحيحاً.",
-        "يستعمل التراكيب في جمل قصيرة وبسيطة.",
-        "يجيب عن تمارين تفاعلية قابلة للتصحيح."
+        "يفهم حوارًا بسيطًا حول حفلة عيد الميلاد.",
+        "يسأل ويجيب عن يوم ووقت حفلة عيد الميلاد.",
+        "يستعمل on مع اليوم وat مع الوقت.",
+        "يميز استعمال a وan قبل الكلمات.",
+        "يتعرف على مفردات أجزاء الوجه الظاهرة في الدرس.",
+        "يستعمل عبارات بسيطة لتقديم الطعام أو الشراب والشكر."
       ],
       "vocabulary": [
         {
-          "id": "u6_l2_vocab_001",
-          "word_en": "birthday",
-          "meaning_ar": "عيد ميلاد",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "mouth",
+          "meaning_ar": "فم"
         },
         {
-          "id": "u6_l2_vocab_002",
-          "word_en": "party",
-          "meaning_ar": "حفلة",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "eye",
+          "meaning_ar": "عين"
         },
         {
-          "id": "u6_l2_vocab_003",
-          "word_en": "sweet",
-          "meaning_ar": "حلوى",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "nose",
+          "meaning_ar": "أنف"
         },
         {
-          "id": "u6_l2_vocab_004",
-          "word_en": "thanks",
-          "meaning_ar": "شكراً",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "ear",
+          "meaning_ar": "أذن"
         },
         {
-          "id": "u6_l2_vocab_005",
+          "word_en": "cheek",
+          "meaning_ar": "خد"
+        },
+        {
+          "word_en": "lip",
+          "meaning_ar": "شفة"
+        },
+        {
+          "word_en": "soda",
+          "meaning_ar": "مشروب غازي"
+        },
+        {
+          "word_en": "apple",
+          "meaning_ar": "تفاحة"
+        },
+        {
+          "word_en": "biscuit",
+          "meaning_ar": "بسكويت"
+        },
+        {
+          "word_en": "ice cream",
+          "meaning_ar": "مثلجات"
+        },
+        {
           "word_en": "happy",
-          "meaning_ar": "سعيد",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        }
-      ],
-      "structures": [
-        {
-          "id": "u6_l2_str_001",
-          "sentence_en": "Happy Birthday!",
-          "meaning_ar": "عيد ميلاد سعيد!",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "meaning_ar": "سعيد"
         },
         {
-          "id": "u6_l2_str_002",
-          "sentence_en": "Thank you.",
-          "meaning_ar": "شكراً.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "birthday",
+          "meaning_ar": "عيد ميلاد"
         },
         {
-          "id": "u6_l2_str_003",
-          "sentence_en": "Have a sweet.",
-          "meaning_ar": "خذ حلوى.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "party",
+          "meaning_ar": "حفلة"
         },
         {
-          "id": "u6_l2_str_004",
-          "sentence_en": "Thanks.",
-          "meaning_ar": "شكراً.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        }
-      ],
-      "reading": {
-        "id": "u6_l2_reading_001",
-        "title_ar": "اقرأ النص",
-        "text_en": "Happy Birthday! Thank you. Have a sweet. Thanks. We are happy at the birthday party.",
-        "dir": "ltr"
-      },
-      "speaking": {
-        "id": "u6_l2_speaking_001",
-        "title_ar": "تدرب على الكلام",
-        "items": [
-          {
-            "id": "u6_l2_speak_001",
-            "instruction_ar": "هنئ زميلك بعيد ميلاده.",
-            "prompt_en": "Happy Birthday!",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u6_l2_speak_002",
-            "instruction_ar": "اشكر زميلك.",
-            "prompt_en": "Thank you.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u6_l2_speak_003",
-            "instruction_ar": "اعرض عليه حلوى.",
-            "prompt_en": "Have a sweet.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          }
-        ]
-      },
-      "listening_prompts": [
-        {
-          "id": "u6_l2_listen_001",
-          "instruction_ar": "استمع ثم أعد.",
-          "text_en": "birthday",
-          "dir": "ltr"
-        },
-        {
-          "id": "u6_l2_listen_002",
-          "instruction_ar": "استمع ثم أعد.",
-          "text_en": "party",
-          "dir": "ltr"
-        },
-        {
-          "id": "u6_l2_listen_003",
-          "instruction_ar": "استمع ثم أعد.",
-          "text_en": "sweet",
-          "dir": "ltr"
-        },
-        {
-          "id": "u6_l2_listen_004",
-          "instruction_ar": "استمع ثم أعد.",
-          "text_en": "thanks",
-          "dir": "ltr"
-        }
-      ],
-      "exercises": {
-        "multiple_choice": [
-          {
-            "id": "u6_l2_mcq_001",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "ما معنى Happy Birthday؟",
-            "question_dir": "rtl",
-            "options": [
-              "عيد ميلاد سعيد",
-              "خذ حلوى",
-              "شكراً"
-            ],
-            "answer": "عيد ميلاد سعيد",
-            "points": 5
-          },
-          {
-            "id": "u6_l2_mcq_002",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "كيف نقول: خذ حلوى؟",
-            "question_dir": "rtl",
-            "options": [
-              "Have a sweet.",
-              "Thank you.",
-              "This is a cake."
-            ],
-            "answer": "Have a sweet.",
-            "points": 5
-          }
-        ],
-        "matching": [
-          {
-            "id": "u6_l2_match_001",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "birthday",
-            "right_ar": "عيد ميلاد",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u6_l2_match_002",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "party",
-            "right_ar": "حفلة",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u6_l2_match_003",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "sweet",
-            "right_ar": "حلوى",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u6_l2_match_004",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "thanks",
-            "right_ar": "شكراً",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          }
-        ],
-        "true_false": [
-          {
-            "id": "u6_l2_tf_001",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "Have a sweet is an offer.",
-            "dir": "ltr",
-            "answer": true,
-            "points": 5
-          },
-          {
-            "id": "u6_l2_tf_002",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "Thanks means كعكة.",
-            "dir": "ltr",
-            "answer": false,
-            "points": 5
-          }
-        ],
-        "fill_blanks": [
-          {
-            "id": "u6_l2_fill_001",
-            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "Happy ____!",
-            "dir": "ltr",
-            "answer": "Birthday",
-            "points": 5
-          },
-          {
-            "id": "u6_l2_fill_002",
-            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "Have a ____.",
-            "dir": "ltr",
-            "answer": "sweet",
-            "points": 5
-          }
-        ],
-        "writing": [
-          {
-            "id": "u6_l2_write_001",
-            "instruction_ar": "اكتب الجملة.",
-            "prompt_en": "Happy Birthday!",
-            "dir_en": "ltr",
-            "points": 10
-          },
-          {
-            "id": "u6_l2_write_002",
-            "instruction_ar": "أكمل الجملة.",
-            "prompt_en": "Have a __________.",
-            "dir_en": "ltr",
-            "points": 10
-          }
-        ]
-      },
-      "mini_quiz": {
-        "id": "u6_l2_quiz_001",
-        "title_ar": "اختبار قصير",
-        "total_points": 20,
-        "question_ids": [
-          "u6_l2_mcq_001",
-          "u6_l2_mcq_002",
-          "u6_l2_tf_001",
-          "u6_l2_fill_001"
-        ]
-      },
-      "answers": {
-        "auto_correct": true,
-        "notes_ar": "يمكن تصحيح الاختيار من متعدد، الصحيح والخطأ، المطابقة، وملء الفراغات آلياً. الكتابة والتحدث يحتاجان تصحيحاً مرناً."
-      },
-      "ai_support": {
-        "can_explain": true,
-        "can_generate_more_examples": true,
-        "can_correct_student_answer": true,
-        "can_simplify_in_arabic": true,
-        "allowed_languages": [
-          "ar",
-          "en"
-        ],
-        "teacher_prompt_ar": "اشرح للتلميذ بالعربية البسيطة، واستعمل الكلمات والجمل الإنجليزية كما هي."
-      },
-      "progress_tracking": {
-        "lesson_points": 100,
-        "passing_score": 60,
-        "skills": [
-          "vocabulary",
-          "speaking",
-          "reading",
-          "writing"
-        ],
-        "save_attempts": true,
-        "save_best_score": true
-      },
-      "achievements": [
-        {
-          "id": "u6_l2_badge_001",
-          "title_ar": "بطل الحفلة",
-          "condition": "score >= 80",
-          "reward_points": 10
-        }
-      ]
-    },
-    {
-      "lesson_id": "u6_l3",
-      "lesson_order": 3,
-      "lesson_title_en": "Days and Time",
-      "lesson_title_ar": "الأيام والوقت",
-      "is_revision": false,
-      "language_directions": {
-        "title_ar": "rtl",
-        "title_en": "ltr",
-        "content_ar": "rtl",
-        "content_en": "ltr"
-      },
-      "objectives_ar": [
-        "يتعرف التلميذ على مفردات الدرس.",
-        "يفهم معاني الكلمات الجديدة بالعربية.",
-        "ينطق الكلمات والجمل الإنجليزية نطقاً صحيحاً.",
-        "يستعمل التراكيب في جمل قصيرة وبسيطة.",
-        "يجيب عن تمارين تفاعلية قابلة للتصحيح."
-      ],
-      "vocabulary": [
-        {
-          "id": "u6_l3_vocab_001",
-          "word_en": "Monday",
-          "meaning_ar": "الاثنين",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u6_l3_vocab_002",
-          "word_en": "Tuesday",
-          "meaning_ar": "الثلاثاء",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u6_l3_vocab_003",
-          "word_en": "Wednesday",
-          "meaning_ar": "الأربعاء",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u6_l3_vocab_004",
-          "word_en": "Thursday",
-          "meaning_ar": "الخميس",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u6_l3_vocab_005",
-          "word_en": "Friday",
-          "meaning_ar": "الجمعة",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u6_l3_vocab_006",
           "word_en": "Saturday",
-          "meaning_ar": "السبت",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u6_l3_vocab_007",
-          "word_en": "Sunday",
-          "meaning_ar": "الأحد",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u6_l3_vocab_008",
-          "word_en": "three",
-          "meaning_ar": "ثلاثة",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "meaning_ar": "السبت"
         }
       ],
       "structures": [
         {
-          "id": "u6_l3_str_001",
-          "sentence_en": "My birthday is on Saturday.",
-          "meaning_ar": "عيد ميلادي يوم السبت.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "sentence_en": "I'm happy. My birthday party is on Saturday.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «حفلة عيد ميلادي»."
         },
         {
-          "id": "u6_l3_str_002",
-          "sentence_en": "It is at three.",
-          "meaning_ar": "إنه على الساعة الثالثة.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "sentence_en": "Happy birthday, Rassim!",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «حفلة عيد ميلادي»."
+        },
+        {
+          "sentence_en": "Thanks, Aissem.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «حفلة عيد ميلادي»."
+        },
+        {
+          "sentence_en": "What time is the party?",
+          "meaning_ar": "سؤال نموذجي مستهدف في درس «حفلة عيد ميلادي»."
+        },
+        {
+          "sentence_en": "It's at three.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «حفلة عيد ميلادي»."
+        },
+        {
+          "sentence_en": "Have a sweet, please!",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «حفلة عيد ميلادي»."
+        },
+        {
+          "sentence_en": "Thanks.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «حفلة عيد ميلادي»."
         }
       ],
-      "reading": {
-        "id": "u6_l3_reading_001",
-        "title_ar": "اقرأ النص",
-        "text_en": "My birthday is on Saturday. The party is at three. I invite my friends.",
-        "dir": "ltr"
-      },
-      "speaking": {
-        "id": "u6_l3_speaking_001",
-        "title_ar": "تدرب على الكلام",
-        "items": [
-          {
-            "id": "u6_l3_speak_001",
-            "instruction_ar": "متى عيد ميلادك؟",
-            "prompt_en": "My birthday is on Saturday.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u6_l3_speak_002",
-            "instruction_ar": "في أي وقت الحفلة؟",
-            "prompt_en": "It is at three.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u6_l3_speak_003",
-            "instruction_ar": "اقرأ أيام الأسبوع.",
-            "prompt_en": "Monday, Tuesday, Wednesday.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          }
-        ]
-      },
+      "reading": null,
       "listening_prompts": [
         {
-          "id": "u6_l3_listen_001",
+          "id": "u6_l2_listen_01",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "Monday",
-          "dir": "ltr"
+          "text_en": "mouth"
         },
         {
-          "id": "u6_l3_listen_002",
+          "id": "u6_l2_listen_02",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "Tuesday",
-          "dir": "ltr"
+          "text_en": "eye"
         },
         {
-          "id": "u6_l3_listen_003",
+          "id": "u6_l2_listen_03",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "Wednesday",
-          "dir": "ltr"
+          "text_en": "nose"
         },
         {
-          "id": "u6_l3_listen_004",
+          "id": "u6_l2_listen_04",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "Thursday",
-          "dir": "ltr"
+          "text_en": "ear"
+        },
+        {
+          "id": "u6_l2_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "cheek"
+        },
+        {
+          "id": "u6_l2_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "lip"
+        },
+        {
+          "id": "u6_l2_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "soda"
+        },
+        {
+          "id": "u6_l2_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "apple"
         }
       ],
       "exercises": {
         "multiple_choice": [
           {
-            "id": "u6_l3_mcq_001",
+            "id": "gen_mcq001",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "ما معنى Saturday؟",
-            "question_dir": "rtl",
+            "question_ar": "Rassim's birthday is on ...",
             "options": [
-              "السبت",
-              "الأحد",
-              "الجمعة"
+              "Monday",
+              "Saturday"
             ],
-            "answer": "السبت",
-            "points": 5
-          },
-          {
-            "id": "u6_l3_mcq_002",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "كيف نقول: إنه على الساعة الثالثة؟",
-            "question_dir": "rtl",
-            "options": [
-              "It is at three.",
-              "My birthday is on Saturday.",
-              "Have a sweet."
-            ],
-            "answer": "It is at three.",
-            "points": 5
-          }
-        ],
-        "matching": [
-          {
-            "id": "u6_l3_match_001",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "Monday",
-            "right_ar": "الاثنين",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u6_l3_match_002",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "Friday",
-            "right_ar": "الجمعة",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u6_l3_match_003",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "Saturday",
-            "right_ar": "السبت",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u6_l3_match_004",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "Sunday",
-            "right_ar": "الأحد",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          }
-        ],
-        "true_false": [
-          {
-            "id": "u6_l3_tf_001",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "Saturday means السبت.",
-            "dir": "ltr",
-            "answer": true,
-            "points": 5
-          },
-          {
-            "id": "u6_l3_tf_002",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "Monday means الأحد.",
-            "dir": "ltr",
-            "answer": false,
-            "points": 5
-          }
-        ],
-        "fill_blanks": [
-          {
-            "id": "u6_l3_fill_001",
-            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "My birthday is on ____.",
-            "dir": "ltr",
             "answer": "Saturday",
             "points": 5
           },
           {
-            "id": "u6_l3_fill_002",
-            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "It is at ____.",
-            "dir": "ltr",
+            "id": "gen_mcq002",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "Rassim is ...",
+            "options": [
+              "happy",
+              "sad"
+            ],
+            "answer": "happy",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq003",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "Rassim's birthday party is at ...",
+            "options": [
+              "three",
+              "five"
+            ],
             "answer": "three",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq004",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "on",
+              "at"
+            ],
+            "answer": "on",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq005",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "on",
+              "at"
+            ],
+            "answer": "at",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq006",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "a",
+              "an"
+            ],
+            "answer": "a",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq007",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "a",
+              "an"
+            ],
+            "answer": "an",
             "points": 5
           }
         ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
         "writing": [
           {
-            "id": "u6_l3_write_001",
-            "instruction_ar": "اكتب الجملة.",
-            "prompt_en": "My birthday is on Saturday.",
-            "dir_en": "ltr",
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "I'm happy. My birthday party is on Saturday.",
             "points": 10
           },
           {
-            "id": "u6_l3_write_002",
-            "instruction_ar": "أكمل الجملة.",
-            "prompt_en": "It is at __________.",
-            "dir_en": "ltr",
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "Happy birthday, Rassim!",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "Thanks, Aissem.",
             "points": 10
           }
         ]
       },
       "mini_quiz": {
-        "id": "u6_l3_quiz_001",
+        "id": "u6_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 20,
-        "question_ids": [
-          "u6_l3_mcq_001",
-          "u6_l3_mcq_002",
-          "u6_l3_tf_001",
-          "u6_l3_fill_001"
-        ]
+        "total_points": 35
       },
-      "answers": {
-        "auto_correct": true,
-        "notes_ar": "يمكن تصحيح الاختيار من متعدد، الصحيح والخطأ، المطابقة، وملء الفراغات آلياً. الكتابة والتحدث يحتاجان تصحيحاً مرناً."
-      },
-      "ai_support": {
-        "can_explain": true,
-        "can_generate_more_examples": true,
-        "can_correct_student_answer": true,
-        "can_simplify_in_arabic": true,
-        "allowed_languages": [
-          "ar",
-          "en"
-        ],
-        "teacher_prompt_ar": "اشرح للتلميذ بالعربية البسيطة، واستعمل الكلمات والجمل الإنجليزية كما هي."
-      },
-      "progress_tracking": {
-        "lesson_points": 100,
-        "passing_score": 60,
-        "skills": [
-          "vocabulary",
-          "speaking",
-          "reading",
-          "writing"
-        ],
-        "save_attempts": true,
-        "save_best_score": true
-      },
-      "achievements": [
-        {
-          "id": "u6_l3_badge_001",
-          "title_ar": "خبير الأيام",
-          "condition": "score >= 80",
-          "reward_points": 10
-        }
-      ]
+      "source_tool_file": "educational_tool/Unit_06/3AP_Unit6_Lesson02_My_Birthday_Party_TOOL.json",
+      "schema_version": "teacherat_platform_lesson_v3"
     },
     {
-      "lesson_id": "u6_l4",
-      "lesson_order": 4,
-      "lesson_title_en": "Face Parts",
-      "lesson_title_ar": "أجزاء الوجه",
-      "is_revision": false,
-      "language_directions": {
-        "title_ar": "rtl",
-        "title_en": "ltr",
-        "content_ar": "rtl",
-        "content_en": "ltr"
-      },
+      "lesson_id": "u6_l3",
+      "lesson_order": 3,
+      "lesson_order_in_section": 3,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "My Phonics",
+      "lesson_title_ar": "الصوتيات",
       "objectives_ar": [
-        "يتعرف التلميذ على مفردات الدرس.",
-        "يفهم معاني الكلمات الجديدة بالعربية.",
-        "ينطق الكلمات والجمل الإنجليزية نطقاً صحيحاً.",
-        "يستعمل التراكيب في جمل قصيرة وبسيطة.",
-        "يجيب عن تمارين تفاعلية قابلة للتصحيح."
+        "يقرأ وينطق كلمات الدرس نطقًا صحيحًا.",
+        "يميز صوت حرف a القصير /æ/ وصوت حرف e القصير /e/ داخل الكلمات.",
+        "يربط الكلمة المكتوبة بالصورة المناسبة.",
+        "يصنف كلمات الدرس حسب الصوت.",
+        "يتدرّب على تهجئة الكلمات القصيرة."
       ],
       "vocabulary": [
         {
-          "id": "u6_l4_vocab_001",
-          "word_en": "eye",
-          "meaning_ar": "عين",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "red",
+          "meaning_ar": "أحمر"
         },
         {
-          "id": "u6_l4_vocab_002",
-          "word_en": "ear",
-          "meaning_ar": "أذن",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "pen",
+          "meaning_ar": "قلم"
         },
         {
-          "id": "u6_l4_vocab_003",
-          "word_en": "nose",
-          "meaning_ar": "أنف",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "bag",
+          "meaning_ar": "حقيبة"
         },
         {
-          "id": "u6_l4_vocab_004",
-          "word_en": "mouth",
-          "meaning_ar": "فم",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "ten",
+          "meaning_ar": "عشرة"
         },
         {
-          "id": "u6_l4_vocab_005",
-          "word_en": "cheek",
-          "meaning_ar": "خد",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "hat",
+          "meaning_ar": "قبعة"
         },
         {
-          "id": "u6_l4_vocab_006",
-          "word_en": "lip",
-          "meaning_ar": "شفة",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "cat",
+          "meaning_ar": "قطة"
+        },
+        {
+          "word_en": "bed",
+          "meaning_ar": "سرير"
+        },
+        {
+          "word_en": "pan",
+          "meaning_ar": "مقلاة"
+        },
+        {
+          "word_en": "fat",
+          "meaning_ar": "سمين"
+        },
+        {
+          "word_en": "yet",
+          "meaning_ar": "بعد / حتى الآن"
+        },
+        {
+          "word_en": "ant",
+          "meaning_ar": "نملة"
         }
       ],
-      "structures": [
-        {
-          "id": "u6_l4_str_001",
-          "sentence_en": "This is my eye.",
-          "meaning_ar": "هذه عيني.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u6_l4_str_002",
-          "sentence_en": "This is my nose.",
-          "meaning_ar": "هذا أنفي.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        }
-      ],
-      "reading": {
-        "id": "u6_l4_reading_001",
-        "title_ar": "اقرأ النص",
-        "text_en": "This is my face. This is my eye. This is my nose. This is my mouth.",
-        "dir": "ltr"
-      },
-      "speaking": {
-        "id": "u6_l4_speaking_001",
-        "title_ar": "تدرب على الكلام",
-        "items": [
-          {
-            "id": "u6_l4_speak_001",
-            "instruction_ar": "عرّف بعينك.",
-            "prompt_en": "This is my eye.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u6_l4_speak_002",
-            "instruction_ar": "عرّف بأنفك.",
-            "prompt_en": "This is my nose.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u6_l4_speak_003",
-            "instruction_ar": "عرّف بفمك.",
-            "prompt_en": "This is my mouth.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          }
-        ]
-      },
+      "structures": [],
+      "reading": null,
       "listening_prompts": [
         {
-          "id": "u6_l4_listen_001",
+          "id": "u6_l3_listen_01",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "eye",
-          "dir": "ltr"
+          "text_en": "red"
         },
         {
-          "id": "u6_l4_listen_002",
+          "id": "u6_l3_listen_02",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "ear",
-          "dir": "ltr"
+          "text_en": "pen"
         },
         {
-          "id": "u6_l4_listen_003",
+          "id": "u6_l3_listen_03",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "nose",
-          "dir": "ltr"
+          "text_en": "bag"
         },
         {
-          "id": "u6_l4_listen_004",
+          "id": "u6_l3_listen_04",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "mouth",
-          "dir": "ltr"
+          "text_en": "ten"
+        },
+        {
+          "id": "u6_l3_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "hat"
+        },
+        {
+          "id": "u6_l3_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "cat"
+        },
+        {
+          "id": "u6_l3_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "bed"
+        },
+        {
+          "id": "u6_l3_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "pan"
         }
       ],
       "exercises": {
         "multiple_choice": [
           {
-            "id": "u6_l4_mcq_001",
+            "id": "gen_mcq012",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "ما معنى eye؟",
-            "question_dir": "rtl",
+            "question_ar": "اختر الإجابة الصحيحة.",
             "options": [
-              "عين",
-              "أذن",
-              "فم"
+              "pen",
+              "pan"
             ],
-            "answer": "عين",
+            "answer": "pen",
             "points": 5
           },
           {
-            "id": "u6_l4_mcq_002",
+            "id": "gen_mcq013",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "كيف نقول: هذا أنفي؟",
-            "question_dir": "rtl",
+            "question_ar": "اختر الإجابة الصحيحة.",
             "options": [
-              "This is my nose.",
-              "This is my eye.",
-              "This is my cake."
+              "bed",
+              "bad"
             ],
-            "answer": "This is my nose.",
+            "answer": "bed",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq014",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "ten",
+              "tan"
+            ],
+            "answer": "ten",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq015",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "hat",
+              "het"
+            ],
+            "answer": "hat",
             "points": 5
           }
         ],
-        "matching": [
-          {
-            "id": "u6_l4_match_001",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "eye",
-            "right_ar": "عين",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u6_l4_match_002",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "ear",
-            "right_ar": "أذن",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u6_l4_match_003",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "nose",
-            "right_ar": "أنف",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u6_l4_match_004",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "mouth",
-            "right_ar": "فم",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          }
-        ],
-        "true_false": [
-          {
-            "id": "u6_l4_tf_001",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "Nose means أنف.",
-            "dir": "ltr",
-            "answer": true,
-            "points": 5
-          },
-          {
-            "id": "u6_l4_tf_002",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "Mouth means عين.",
-            "dir": "ltr",
-            "answer": false,
-            "points": 5
-          }
-        ],
+        "matching": [],
+        "true_false": [],
         "fill_blanks": [
           {
-            "id": "u6_l4_fill_001",
+            "id": "gen_fill001",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "This is my ____.",
-            "dir": "ltr",
-            "answer": "eye",
+            "sentence_en": "r_d",
+            "answer": "e",
             "points": 5
           },
           {
-            "id": "u6_l4_fill_002",
+            "id": "gen_fill002",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "This is my ____.",
-            "dir": "ltr",
-            "answer": "nose",
+            "sentence_en": "p_n",
+            "answer": "e",
+            "points": 5
+          },
+          {
+            "id": "gen_fill003",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "b_g",
+            "answer": "a",
+            "points": 5
+          },
+          {
+            "id": "gen_fill004",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "t_n",
+            "answer": "e",
+            "points": 5
+          },
+          {
+            "id": "gen_fill005",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "h_t",
+            "answer": "a",
+            "points": 5
+          },
+          {
+            "id": "gen_fill006",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "c_t",
+            "answer": "a",
+            "points": 5
+          },
+          {
+            "id": "gen_fill007",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "b_d",
+            "answer": "e",
+            "points": 5
+          },
+          {
+            "id": "gen_fill008",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "p_n",
+            "answer": "a",
+            "points": 5
+          },
+          {
+            "id": "gen_fill009",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "f_t",
+            "answer": "a",
+            "points": 5
+          },
+          {
+            "id": "gen_fill010",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "y_t",
+            "answer": "e",
+            "points": 5
+          },
+          {
+            "id": "gen_fill011",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "_nt",
+            "answer": "a",
             "points": 5
           }
         ],
-        "writing": [
-          {
-            "id": "u6_l4_write_001",
-            "instruction_ar": "اكتب الجملة.",
-            "prompt_en": "This is my eye.",
-            "dir_en": "ltr",
-            "points": 10
-          },
-          {
-            "id": "u6_l4_write_002",
-            "instruction_ar": "أكمل الجملة.",
-            "prompt_en": "This is my __________.",
-            "dir_en": "ltr",
-            "points": 10
-          }
-        ]
+        "writing": []
       },
       "mini_quiz": {
-        "id": "u6_l4_quiz_001",
+        "id": "u6_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 20,
-        "question_ids": [
-          "u6_l4_mcq_001",
-          "u6_l4_mcq_002",
-          "u6_l4_tf_001",
-          "u6_l4_fill_001"
+        "total_points": 75
+      },
+      "source_tool_file": "educational_tool/Unit_06/3AP_Unit6_Lesson03_My_Phonics_TOOL.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    },
+    {
+      "lesson_id": "u6_l4",
+      "lesson_order": 4,
+      "lesson_order_in_section": 4,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "My Handwriting",
+      "lesson_title_ar": "خطّي",
+      "objectives_ar": [
+        "يتعرف على الحروف v و w و x و y و z بصيغتيها الصغيرة والكبيرة.",
+        "يميز بين الحرف الصغير والحرف الكبير لكل حرف.",
+        "يتعرف على اسم كل حرف ونطقه.",
+        "يتدرب على ترتيب الحروف من v إلى z.",
+        "يتدرب رقميًا على التتبع البصري والاختيار والتمييز، مع إبقاء الكتابة اليدوية الفعلية للنشاط الورقي."
+      ],
+      "vocabulary": [],
+      "structures": [],
+      "reading": null,
+      "listening_prompts": [],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "gen_mcq001",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "V",
+              "W",
+              "Y"
+            ],
+            "answer": "V",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq002",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "W",
+              "X",
+              "V"
+            ],
+            "answer": "W",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq003",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "X",
+              "Y",
+              "Z"
+            ],
+            "answer": "X",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq004",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Y",
+              "V",
+              "X"
+            ],
+            "answer": "Y",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq005",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Z",
+              "W",
+              "Y"
+            ],
+            "answer": "Z",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq011",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "Choose the big letter for v.",
+            "options": [
+              "V",
+              "v",
+              "W"
+            ],
+            "answer": "V",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq012",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "Choose the small letter for W.",
+            "options": [
+              "w",
+              "W",
+              "x"
+            ],
+            "answer": "w",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq013",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "Choose the big letter for x.",
+            "options": [
+              "X",
+              "x",
+              "Y"
+            ],
+            "answer": "X",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq014",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "Choose the small letter for Y.",
+            "options": [
+              "y",
+              "Y",
+              "v"
+            ],
+            "answer": "y",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq015",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "Choose the big letter for z.",
+            "options": [
+              "Z",
+              "z",
+              "X"
+            ],
+            "answer": "Z",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq016",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "v",
+              "w",
+              "z"
+            ],
+            "answer": "v",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq017",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "w",
+              "x",
+              "v"
+            ],
+            "answer": "w",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq018",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "x",
+              "y",
+              "z"
+            ],
+            "answer": "x",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq019",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "y",
+              "v",
+              "w"
+            ],
+            "answer": "y",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq020",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "z",
+              "x",
+              "y"
+            ],
+            "answer": "z",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [
+          {
+            "id": "gen_fill006",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "v, w, __, y, z",
+            "answer": "x",
+            "points": 5
+          },
+          {
+            "id": "gen_fill007",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "V, __, X, Y, Z",
+            "answer": "W",
+            "points": 5
+          },
+          {
+            "id": "gen_fill008",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "v, w, x, __, z",
+            "answer": "y",
+            "points": 5
+          },
+          {
+            "id": "gen_fill009",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "__, W, X, Y, Z",
+            "answer": "V",
+            "points": 5
+          },
+          {
+            "id": "gen_fill010",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "v, w, x, y, __",
+            "answer": "z",
+            "points": 5
+          }
+        ],
+        "writing": []
+      },
+      "mini_quiz": {
+        "id": "u6_l4_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 100
+      },
+      "source_tool_file": "educational_tool/Unit_06/3AP_Unit6_Lesson04_My_Handwriting_TOOL.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "lesson_extension": {
+        "title_ar": "تثبيت الدرس",
+        "note_ar": "تدريب إضافي قصير من نفس كلمات ونماذج الدرس فقط، دون إدخال مفردات أو قواعد جديدة.",
+        "model_examples": [
+          {
+            "text_en": "My Handwriting",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "v, w, __, y, z",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "V, __, X, Y, Z",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "v, w, x, __, z",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "V",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          }
+        ],
+        "quick_practice": [
+          {
+            "instruction_ar": "استمع إلى النماذج السابقة مرة أخرى، ثم حاول قول أحدها دون مساعدة."
+          },
+          {
+            "instruction_ar": "اختر كلمة أو جملة من الدرس واقرأها بصوت واضح."
+          }
         ]
-      },
-      "answers": {
-        "auto_correct": true,
-        "notes_ar": "يمكن تصحيح الاختيار من متعدد، الصحيح والخطأ، المطابقة، وملء الفراغات آلياً. الكتابة والتحدث يحتاجان تصحيحاً مرناً."
-      },
-      "ai_support": {
-        "can_explain": true,
-        "can_generate_more_examples": true,
-        "can_correct_student_answer": true,
-        "can_simplify_in_arabic": true,
-        "allowed_languages": [
-          "ar",
-          "en"
-        ],
-        "teacher_prompt_ar": "اشرح للتلميذ بالعربية البسيطة، واستعمل الكلمات والجمل الإنجليزية كما هي."
-      },
-      "progress_tracking": {
-        "lesson_points": 100,
-        "passing_score": 60,
-        "skills": [
-          "vocabulary",
-          "speaking",
-          "reading",
-          "writing"
-        ],
-        "save_attempts": true,
-        "save_best_score": true
-      },
-      "achievements": [
-        {
-          "id": "u6_l4_badge_001",
-          "title_ar": "خبير الوجه",
-          "condition": "score >= 80",
-          "reward_points": 10
-        }
-      ]
-    }
-  ],
-  "unit_test": {
-    "id": "u6_test_001",
-    "title_ar": "اختبار الوحدة السادسة",
-    "included_lessons": [
-      "u6_l1",
-      "u6_l2",
-      "u6_l3",
-      "u6_l4"
-    ],
-    "total_points": 100,
-    "passing_score": 60,
-    "sections": [
-      {
-        "type": "multiple_choice",
-        "count": 8,
-        "points": 40
-      },
-      {
-        "type": "matching",
-        "count": 5,
-        "points": 20
-      },
-      {
-        "type": "fill_blanks",
-        "count": 4,
-        "points": 20
-      },
-      {
-        "type": "writing",
-        "count": 2,
-        "points": 20
       }
-    ]
-  },
-  "schema_version": "teacherat_unit_v2",
-  "unit_order": 6
+    }
+  ]
 }

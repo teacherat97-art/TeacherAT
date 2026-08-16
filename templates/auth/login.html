@@ -13,6 +13,8 @@
 
     <div class="panel" style="max-width:600px;margin:auto;">
 
+        {% if error %}<p class="error-message">{{ error }}</p>{% endif %}
+
         <form method="POST">
 <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
 

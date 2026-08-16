@@ -1,0 +1,674 @@
+{
+  "schema_version": "teacherat_unit_v3",
+  "unit_id": "preliminary",
+  "unit_order": 0,
+  "unit_title_en": "Preliminary Lessons",
+  "unit_title_ar": "دروس تمهيدية",
+  "term": 1,
+  "estimated_lessons_count": 2,
+  "skills": [
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing"
+  ],
+  "lessons": [
+    {
+      "lesson_id": "pre_l1",
+      "lesson_order": 1,
+      "lesson_order_in_section": 1,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "Book Instructions",
+      "lesson_title_ar": "تعليمات الكتاب",
+      "objectives_ar": [
+        "يفهم التلميذ تعليمات الكتاب الأساسية.",
+        "يربط التعليمة الإنجليزية بالفعل المناسب.",
+        "يميّز التعليمات عند سماعها.",
+        "ينفذ تعليمات بسيطة أثناء استعمال الكتاب."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "Look",
+          "meaning_ar": "انظر"
+        },
+        {
+          "word_en": "Read",
+          "meaning_ar": "اقرأ"
+        },
+        {
+          "word_en": "Find",
+          "meaning_ar": "ابحث / أوجد"
+        },
+        {
+          "word_en": "Write",
+          "meaning_ar": "اكتب"
+        },
+        {
+          "word_en": "Circle",
+          "meaning_ar": "ضع دائرة حول"
+        },
+        {
+          "word_en": "Underline",
+          "meaning_ar": "ضع خطًا تحت"
+        },
+        {
+          "word_en": "Match",
+          "meaning_ar": "طابق / صِل"
+        },
+        {
+          "word_en": "Ask",
+          "meaning_ar": "اسأل"
+        },
+        {
+          "word_en": "Answer",
+          "meaning_ar": "أجب"
+        },
+        {
+          "word_en": "Listen",
+          "meaning_ar": "استمع"
+        },
+        {
+          "word_en": "Point",
+          "meaning_ar": "أشر"
+        },
+        {
+          "word_en": "Say",
+          "meaning_ar": "قل"
+        },
+        {
+          "word_en": "Repeat",
+          "meaning_ar": "كرّر"
+        },
+        {
+          "word_en": "Sing",
+          "meaning_ar": "غنِّ / أنشد"
+        }
+      ],
+      "structures": [],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "pre_l1_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Look"
+        },
+        {
+          "id": "pre_l1_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Read"
+        },
+        {
+          "id": "pre_l1_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Find"
+        },
+        {
+          "id": "pre_l1_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Write"
+        },
+        {
+          "id": "pre_l1_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Circle"
+        },
+        {
+          "id": "pre_l1_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Underline"
+        },
+        {
+          "id": "pre_l1_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Match"
+        },
+        {
+          "id": "pre_l1_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Ask"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "mcq01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Look؟",
+            "options": [
+              "انظر",
+              "اكتب",
+              "استمع"
+            ],
+            "answer": "انظر",
+            "points": 5
+          },
+          {
+            "id": "mcq02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "كيف نقول «اقرأ»؟",
+            "options": [
+              "Read",
+              "Find",
+              "Write"
+            ],
+            "answer": "Read",
+            "points": 5
+          },
+          {
+            "id": "mcq03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي تعليمة تعني «ضع دائرة حول»؟",
+            "options": [
+              "Circle",
+              "Underline",
+              "Match"
+            ],
+            "answer": "Circle",
+            "points": 5
+          },
+          {
+            "id": "mcq04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي تعليمة تعني «أجب»؟",
+            "options": [
+              "Ask",
+              "Answer",
+              "Say"
+            ],
+            "answer": "Answer",
+            "points": 5
+          },
+          {
+            "id": "mcq05",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي تعليمة تعني «أشر»؟",
+            "options": [
+              "Point",
+              "Listen",
+              "Find"
+            ],
+            "answer": "Point",
+            "points": 5
+          },
+          {
+            "id": "mcq06",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Repeat؟",
+            "options": [
+              "كرّر",
+              "اسأل",
+              "اكتب"
+            ],
+            "answer": "كرّر",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq007",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "انظر",
+              "اكتب",
+              "استمع"
+            ],
+            "answer": "انظر",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq008",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Read",
+              "Find",
+              "Write"
+            ],
+            "answer": "Read",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq009",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Circle",
+              "Underline",
+              "Match"
+            ],
+            "answer": "Circle",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq010",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Ask",
+              "Answer",
+              "Say"
+            ],
+            "answer": "Answer",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq011",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Point",
+              "Listen",
+              "Find"
+            ],
+            "answer": "Point",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq012",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "كرّر",
+              "اسأل",
+              "اكتب"
+            ],
+            "answer": "كرّر",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq013",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Listen",
+              "Read",
+              "Write"
+            ],
+            "answer": "Listen",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq014",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Say",
+              "Repeat",
+              "Ask"
+            ],
+            "answer": "Repeat",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq015",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Circle",
+              "Underline",
+              "Match"
+            ],
+            "answer": "Underline",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq016",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Ask",
+              "Answer",
+              "Find"
+            ],
+            "answer": "Answer",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq017",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Point",
+              "Look",
+              "Say"
+            ],
+            "answer": "Point",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [
+          {
+            "id": "tf01",
+            "instruction_ar": "اختر صحيح أو خطأ.",
+            "sentence_en": "Look means “انظر”.",
+            "answer": true,
+            "points": 5,
+            "question_ar": "كلمة Look تعني «انظر»."
+          },
+          {
+            "id": "tf02",
+            "instruction_ar": "اختر صحيح أو خطأ.",
+            "sentence_en": "Read means “اكتب”.",
+            "answer": false,
+            "points": 5,
+            "question_ar": "كلمة Read تعني «اكتب»."
+          },
+          {
+            "id": "tf03",
+            "instruction_ar": "اختر صحيح أو خطأ.",
+            "sentence_en": "Listen means “استمع”.",
+            "answer": true,
+            "points": 5,
+            "question_ar": "كلمة Listen تعني «استمع»."
+          },
+          {
+            "id": "tf04",
+            "instruction_ar": "اختر صحيح أو خطأ.",
+            "sentence_en": "Underline means “ضع دائرة حول”.",
+            "answer": false,
+            "points": 5,
+            "question_ar": "كلمة Underline تعني «ضع دائرة حول»."
+          }
+        ],
+        "fill_blanks": [
+          {
+            "id": "gen_fill018",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "_____ the picture.",
+            "answer": "Look",
+            "points": 5
+          },
+          {
+            "id": "gen_fill019",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "_____ the word.",
+            "answer": "Read",
+            "points": 5
+          },
+          {
+            "id": "gen_fill020",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "_____ carefully.",
+            "answer": "Listen",
+            "points": 5
+          },
+          {
+            "id": "gen_fill021",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "_____ the question.",
+            "answer": "Answer",
+            "points": 5
+          },
+          {
+            "id": "fill01",
+            "instruction_ar": "أكمل الفراغ.",
+            "sentence_en": "_____ the picture.",
+            "answer": "Look",
+            "points": 5
+          },
+          {
+            "id": "fill02",
+            "instruction_ar": "أكمل الفراغ.",
+            "sentence_en": "_____ the word.",
+            "answer": "Read",
+            "points": 5
+          },
+          {
+            "id": "fill03",
+            "instruction_ar": "أكمل الفراغ.",
+            "sentence_en": "_____ carefully.",
+            "answer": "Listen",
+            "points": 5
+          },
+          {
+            "id": "fill04",
+            "instruction_ar": "أكمل الفراغ.",
+            "sentence_en": "_____ the question.",
+            "answer": "Answer",
+            "points": 5
+          }
+        ],
+        "writing": []
+      },
+      "mini_quiz": {
+        "id": "pre_l1_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 145
+      },
+      "source_tool_file": "educational_tool/Preliminary/3AP_Preliminary_Lesson01_Book_Instructions_TOOL.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    },
+    {
+      "lesson_id": "pre_l2",
+      "lesson_order": 2,
+      "lesson_order_in_section": 2,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "The English Alphabet",
+      "lesson_title_ar": "الحروف الإنجليزية",
+      "objectives_ar": [
+        "يتعرف التلميذ على الحروف الإنجليزية الستة والعشرين بالترتيب.",
+        "يميّز بين الحرف الكبير Big letter والحرف الصغير Small letter.",
+        "يربط الحرف الكبير بنظيره الصغير.",
+        "يتعرف على الكلمات المصورة الواردة في صفحات الكتاب.",
+        "يميّز بين Vowels وConsonants وفق التصنيف المعروض في الكتاب.",
+        "يكمل الحروف الناقصة ويصنف الحروف تصنيفًا تفاعليًا."
+      ],
+      "vocabulary": [],
+      "structures": [],
+      "reading": null,
+      "listening_prompts": [],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "gen_mcq001",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "A",
+              "E",
+              "H"
+            ],
+            "answer": "A",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq002",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "D",
+              "B",
+              "P"
+            ],
+            "answer": "B",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq003",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "J",
+              "G",
+              "K"
+            ],
+            "answer": "G",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq004",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "N",
+              "M",
+              "W"
+            ],
+            "answer": "M",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq005",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "O",
+              "Q",
+              "U"
+            ],
+            "answer": "Q",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq006",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "R",
+              "A",
+              "I"
+            ],
+            "answer": "R",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq007",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "B",
+              "V",
+              "W"
+            ],
+            "answer": "V",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq008",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "I",
+              "Y",
+              "U"
+            ],
+            "answer": "Y",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq009",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Apple",
+              "Ball",
+              "Cat"
+            ],
+            "answer": "Apple",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq010",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Bus",
+              "Cow",
+              "Dog"
+            ],
+            "answer": "Bus",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq011",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Jam",
+              "Kiwi",
+              "Lamp"
+            ],
+            "answer": "Jam",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq012",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Queen",
+              "Rabbit",
+              "Sun"
+            ],
+            "answer": "Queen",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq013",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Zebra",
+              "Toy",
+              "Watch"
+            ],
+            "answer": "Zebra",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": []
+      },
+      "mini_quiz": {
+        "id": "pre_l2_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 65
+      },
+      "source_tool_file": "educational_tool/Preliminary/3AP_Preliminary_Lesson02_English_Alphabet_TOOL.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "lesson_extension": {
+        "title_ar": "تثبيت الدرس",
+        "note_ar": "تدريب إضافي قصير من نفس كلمات ونماذج الدرس فقط، دون إدخال مفردات أو قواعد جديدة.",
+        "model_examples": [
+          {
+            "text_en": "The English Alphabet",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "A",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "E",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "H",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "D",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          }
+        ],
+        "quick_practice": [
+          {
+            "instruction_ar": "استمع إلى النماذج السابقة مرة أخرى، ثم حاول قول أحدها دون مساعدة."
+          },
+          {
+            "instruction_ar": "اختر كلمة أو جملة من الدرس واقرأها بصوت واضح."
+          }
+        ]
+      }
+    }
+  ]
+}

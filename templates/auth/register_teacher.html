@@ -3,6 +3,7 @@
 {% block content %}
 <section class="page-hero"><div><h1>تسجيل أستاذ جديد</h1><p>انضم إلى TeacherAT كأستاذ، وحدد المرحلة والمادة.</p></div></section>
 <section class="section"><div class="panel" style="max-width:750px;margin:auto;">
+{% if error %}<p class="error-message">{{ error }}</p>{% endif %}
 <form method="POST" enctype="multipart/form-data">
 <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
 <label>الاسم الكامل</label><input type="text" name="full_name" class="text-answer" required><br><br>

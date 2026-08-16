@@ -1,0 +1,1160 @@
+{
+  "schema_version": "teacherat_unit_v3",
+  "unit_id": "preliminary",
+  "unit_order": 0,
+  "unit_title_en": "Preliminary Lessons",
+  "unit_title_ar": "دروس تمهيدية",
+  "term": 1,
+  "estimated_lessons_count": 4,
+  "skills": [
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing"
+  ],
+  "lessons": [
+    {
+      "lesson_id": "pre_l1",
+      "lesson_order": 1,
+      "lesson_order_in_section": 1,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "Greetings and Farewells",
+      "lesson_title_ar": "التحيات والوداع",
+      "objectives_ar": [
+        "يستعمل التلميذ التحيات الأساسية عند اللقاء.",
+        "يميّز بين Good morning وGood afternoon وGood evening وGood night حسب السياق.",
+        "يسأل عن الحال ويجيب: How are you? / I am fine, thanks.",
+        "يسأل عن الاسم ويجيب: What is your name? / I am ...",
+        "يستعمل عبارات التعارف: Nice/Glad/Happy to meet you.",
+        "يستعمل عبارات الوداع: Goodbye وBye."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "Hi!",
+          "meaning_ar": "مرحبًا!"
+        },
+        {
+          "word_en": "Hello!",
+          "meaning_ar": "مرحبًا!"
+        },
+        {
+          "word_en": "Good morning",
+          "meaning_ar": "صباح الخير"
+        },
+        {
+          "word_en": "Good afternoon",
+          "meaning_ar": "مساء الخير / تحية بعد الظهر"
+        },
+        {
+          "word_en": "Good evening",
+          "meaning_ar": "مساء الخير"
+        },
+        {
+          "word_en": "Good night",
+          "meaning_ar": "تصبح على خير"
+        },
+        {
+          "word_en": "Goodbye",
+          "meaning_ar": "إلى اللقاء"
+        },
+        {
+          "word_en": "Bye",
+          "meaning_ar": "إلى اللقاء"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "Hi! How are you?",
+          "meaning_ar": "مرحبًا! كيف حالك؟"
+        },
+        {
+          "sentence_en": "Hello! I am fine, thanks.",
+          "meaning_ar": "مرحبًا! أنا بخير، شكرًا."
+        },
+        {
+          "sentence_en": "What is your name?",
+          "meaning_ar": "ما اسمك؟"
+        },
+        {
+          "sentence_en": "I am Fadi.",
+          "meaning_ar": "أنا فادي."
+        },
+        {
+          "sentence_en": "Nice to meet you!",
+          "meaning_ar": "سعيد بلقائك!"
+        },
+        {
+          "sentence_en": "Happy to meet you!",
+          "meaning_ar": "سعيد بلقائك!"
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "pre_l1_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Hi!"
+        },
+        {
+          "id": "pre_l1_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Hello!"
+        },
+        {
+          "id": "pre_l1_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Good morning"
+        },
+        {
+          "id": "pre_l1_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Good afternoon"
+        },
+        {
+          "id": "pre_l1_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Good evening"
+        },
+        {
+          "id": "pre_l1_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Good night"
+        },
+        {
+          "id": "pre_l1_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Goodbye"
+        },
+        {
+          "id": "pre_l1_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Bye"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "mcq01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Good morning",
+              "Good night",
+              "Goodbye"
+            ],
+            "answer": "Good morning",
+            "points": 5
+          },
+          {
+            "id": "mcq02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "I am fine, thanks.",
+              "Goodbye.",
+              "What is your name?"
+            ],
+            "answer": "I am fine, thanks.",
+            "points": 5
+          },
+          {
+            "id": "mcq03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Bye",
+              "Hello",
+              "Good morning"
+            ],
+            "answer": "Bye",
+            "points": 5
+          },
+          {
+            "id": "mcq04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Good night",
+              "Good afternoon",
+              "Hi"
+            ],
+            "answer": "Good night",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq005",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Good morning",
+              "Good night",
+              "Goodbye"
+            ],
+            "answer": "Good morning",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq006",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "I am fine, thanks.",
+              "Goodbye.",
+              "What is your name?"
+            ],
+            "answer": "I am fine, thanks.",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq007",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Bye",
+              "Hello",
+              "Good morning"
+            ],
+            "answer": "Bye",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq008",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Good night",
+              "Good afternoon",
+              "Hi"
+            ],
+            "answer": "Good night",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq013",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Nice to meet you",
+              "How are you",
+              "Bye"
+            ],
+            "answer": "Nice to meet you",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [
+          {
+            "id": "gen_fill009",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "How are you? — I am _____, thanks.",
+            "answer": "fine",
+            "points": 5
+          },
+          {
+            "id": "gen_fill010",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "What is your _____?",
+            "answer": "name",
+            "points": 5
+          },
+          {
+            "id": "gen_fill011",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "Good _____.",
+            "answer": "night",
+            "points": 5
+          },
+          {
+            "id": "gen_fill012",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "Nice to _____ you!",
+            "answer": "meet",
+            "points": 5
+          },
+          {
+            "id": "fill01",
+            "instruction_ar": "أكمل الفراغ.",
+            "sentence_en": "How are you? — I am _____, thanks.",
+            "answer": "fine",
+            "points": 5
+          },
+          {
+            "id": "fill02",
+            "instruction_ar": "أكمل الفراغ.",
+            "sentence_en": "What is your _____?",
+            "answer": "name",
+            "points": 5
+          },
+          {
+            "id": "fill03",
+            "instruction_ar": "أكمل الفراغ.",
+            "sentence_en": "Good _____.",
+            "answer": "night",
+            "points": 5
+          },
+          {
+            "id": "fill04",
+            "instruction_ar": "أكمل الفراغ.",
+            "sentence_en": "Nice to _____ you!",
+            "answer": "meet",
+            "points": 5
+          }
+        ],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "Hi! How are you?",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "Hello! I am fine, thanks.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "What is your name?",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "pre_l1_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 85
+      },
+      "source_tool_file": "00_Preliminary/TeacherAT_5AP_Preliminary_Lesson01_Greetings_and_Farewells_v3.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    },
+    {
+      "lesson_id": "pre_l2",
+      "lesson_order": 2,
+      "lesson_order_in_section": 2,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "Ordinal Numbers",
+      "lesson_title_ar": "الأعداد الترتيبية",
+      "objectives_ar": [
+        "يتعرف التلميذ على الأعداد الترتيبية من الأول إلى العاشر.",
+        "يربط First–Tenth بالرموز 1st–10th.",
+        "يرتب الأشخاص أو الأشياء باستعمال الأعداد الترتيبية.",
+        "يكمل الكلمات الناقصة في أسماء الأعداد الترتيبية."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "first",
+          "meaning_ar": "الأول"
+        },
+        {
+          "word_en": "second",
+          "meaning_ar": "الثاني"
+        },
+        {
+          "word_en": "third",
+          "meaning_ar": "الثالث"
+        },
+        {
+          "word_en": "fourth",
+          "meaning_ar": "الرابع"
+        },
+        {
+          "word_en": "fifth",
+          "meaning_ar": "الخامس"
+        },
+        {
+          "word_en": "sixth",
+          "meaning_ar": "السادس"
+        },
+        {
+          "word_en": "seventh",
+          "meaning_ar": "السابع"
+        },
+        {
+          "word_en": "eighth",
+          "meaning_ar": "الثامن"
+        },
+        {
+          "word_en": "ninth",
+          "meaning_ar": "التاسع"
+        },
+        {
+          "word_en": "tenth",
+          "meaning_ar": "العاشر"
+        }
+      ],
+      "structures": [],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "pre_l2_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "first"
+        },
+        {
+          "id": "pre_l2_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "second"
+        },
+        {
+          "id": "pre_l2_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "third"
+        },
+        {
+          "id": "pre_l2_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "fourth"
+        },
+        {
+          "id": "pre_l2_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "fifth"
+        },
+        {
+          "id": "pre_l2_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "sixth"
+        },
+        {
+          "id": "pre_l2_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "seventh"
+        },
+        {
+          "id": "pre_l2_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "eighth"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "mcq01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "first",
+              "second",
+              "third"
+            ],
+            "answer": "first",
+            "points": 5
+          },
+          {
+            "id": "mcq02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "fifth",
+              "fourth",
+              "sixth"
+            ],
+            "answer": "fifth",
+            "points": 5
+          },
+          {
+            "id": "mcq03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "8th",
+              "7th",
+              "9th"
+            ],
+            "answer": "8th",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq004",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "first",
+              "second",
+              "third"
+            ],
+            "answer": "first",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq005",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "fifth",
+              "fourth",
+              "sixth"
+            ],
+            "answer": "fifth",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq006",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "8th",
+              "7th",
+              "9th"
+            ],
+            "answer": "8th",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq012",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "sixth",
+              "seventh",
+              "eighth"
+            ],
+            "answer": "seventh",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [
+          {
+            "id": "gen_fill007",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "Fir___",
+            "answer": "st",
+            "points": 5
+          },
+          {
+            "id": "gen_fill008",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "Seco___",
+            "answer": "nd",
+            "points": 5
+          },
+          {
+            "id": "gen_fill009",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "Thi___",
+            "answer": "rd",
+            "points": 5
+          },
+          {
+            "id": "gen_fill010",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "Fif___",
+            "answer": "th",
+            "points": 5
+          },
+          {
+            "id": "gen_fill011",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "Nin___",
+            "answer": "th",
+            "points": 5
+          },
+          {
+            "id": "fill01",
+            "instruction_ar": "أكمل الفراغ.",
+            "sentence_en": "Fir___",
+            "answer": "st",
+            "points": 5
+          },
+          {
+            "id": "fill02",
+            "instruction_ar": "أكمل الفراغ.",
+            "sentence_en": "Seco___",
+            "answer": "nd",
+            "points": 5
+          },
+          {
+            "id": "fill03",
+            "instruction_ar": "أكمل الفراغ.",
+            "sentence_en": "Thi___",
+            "answer": "rd",
+            "points": 5
+          },
+          {
+            "id": "fill04",
+            "instruction_ar": "أكمل الفراغ.",
+            "sentence_en": "Fif___",
+            "answer": "th",
+            "points": 5
+          },
+          {
+            "id": "fill05",
+            "instruction_ar": "أكمل الفراغ.",
+            "sentence_en": "Nin___",
+            "answer": "th",
+            "points": 5
+          }
+        ],
+        "writing": []
+      },
+      "mini_quiz": {
+        "id": "pre_l2_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 85
+      },
+      "source_tool_file": "00_Preliminary/TeacherAT_5AP_Preliminary_Lesson02_Ordinal_Numbers_v3.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    },
+    {
+      "lesson_id": "pre_l3",
+      "lesson_order": 3,
+      "lesson_order_in_section": 3,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "Cardinal Numbers",
+      "lesson_title_ar": "الأعداد الأصلية",
+      "objectives_ar": [
+        "يقرأ التلميذ الأعداد المعروضة من 30 إلى 40.",
+        "يتعرف على العشرات 50 و60 و70 و80 و90 وعلى 100.",
+        "يربط الرقم بكتابته الإنجليزية الصحيحة.",
+        "يستعمل الأعداد للتعبير عن العمر في أنشطة بسيطة."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "thirty",
+          "meaning_ar": "ثلاثون"
+        },
+        {
+          "word_en": "thirty-one",
+          "meaning_ar": "واحد وثلاثون"
+        },
+        {
+          "word_en": "thirty-two",
+          "meaning_ar": "اثنان وثلاثون"
+        },
+        {
+          "word_en": "thirty-three",
+          "meaning_ar": "ثلاثة وثلاثون"
+        },
+        {
+          "word_en": "thirty-four",
+          "meaning_ar": "أربعة وثلاثون"
+        },
+        {
+          "word_en": "thirty-five",
+          "meaning_ar": "خمسة وثلاثون"
+        },
+        {
+          "word_en": "thirty-six",
+          "meaning_ar": "ستة وثلاثون"
+        },
+        {
+          "word_en": "thirty-seven",
+          "meaning_ar": "سبعة وثلاثون"
+        },
+        {
+          "word_en": "thirty-eight",
+          "meaning_ar": "ثمانية وثلاثون"
+        },
+        {
+          "word_en": "thirty-nine",
+          "meaning_ar": "تسعة وثلاثون"
+        },
+        {
+          "word_en": "forty",
+          "meaning_ar": "أربعون"
+        },
+        {
+          "word_en": "fifty",
+          "meaning_ar": "خمسون"
+        },
+        {
+          "word_en": "sixty",
+          "meaning_ar": "ستون"
+        },
+        {
+          "word_en": "seventy",
+          "meaning_ar": "سبعون"
+        },
+        {
+          "word_en": "eighty",
+          "meaning_ar": "ثمانون"
+        },
+        {
+          "word_en": "ninety",
+          "meaning_ar": "تسعون"
+        },
+        {
+          "word_en": "one hundred",
+          "meaning_ar": "مئة"
+        }
+      ],
+      "structures": [],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "pre_l3_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "thirty"
+        },
+        {
+          "id": "pre_l3_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "thirty-one"
+        },
+        {
+          "id": "pre_l3_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "thirty-two"
+        },
+        {
+          "id": "pre_l3_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "thirty-three"
+        },
+        {
+          "id": "pre_l3_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "thirty-four"
+        },
+        {
+          "id": "pre_l3_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "thirty-five"
+        },
+        {
+          "id": "pre_l3_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "thirty-six"
+        },
+        {
+          "id": "pre_l3_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "thirty-seven"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "mcq01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "thirty-five",
+              "fifty-three",
+              "thirty-four"
+            ],
+            "answer": "thirty-five",
+            "points": 5
+          },
+          {
+            "id": "mcq02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "eighty",
+              "eighteen",
+              "eight"
+            ],
+            "answer": "eighty",
+            "points": 5
+          },
+          {
+            "id": "mcq03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "one hundred",
+              "one thousand",
+              "ten"
+            ],
+            "answer": "one hundred",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq004",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "thirty-five",
+              "fifty-three",
+              "thirty-four"
+            ],
+            "answer": "thirty-five",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq005",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "eighty",
+              "eighteen",
+              "eight"
+            ],
+            "answer": "eighty",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq006",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "one hundred",
+              "one thousand",
+              "ten"
+            ],
+            "answer": "one hundred",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq011",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "37",
+              "73",
+              "35"
+            ],
+            "answer": "37",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq012",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "19",
+              "90",
+              "80"
+            ],
+            "answer": "90",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [
+          {
+            "id": "gen_fill007",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "31 = thirty-_____",
+            "answer": "one",
+            "points": 5
+          },
+          {
+            "id": "gen_fill008",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "38 = thirty-_____",
+            "answer": "eight",
+            "points": 5
+          },
+          {
+            "id": "gen_fill009",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "50 = _____",
+            "answer": "fifty",
+            "points": 5
+          },
+          {
+            "id": "gen_fill010",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "70 = _____",
+            "answer": "seventy",
+            "points": 5
+          },
+          {
+            "id": "fill01",
+            "instruction_ar": "أكمل الفراغ.",
+            "sentence_en": "31 = thirty-_____",
+            "answer": "one",
+            "points": 5
+          },
+          {
+            "id": "fill02",
+            "instruction_ar": "أكمل الفراغ.",
+            "sentence_en": "38 = thirty-_____",
+            "answer": "eight",
+            "points": 5
+          },
+          {
+            "id": "fill03",
+            "instruction_ar": "أكمل الفراغ.",
+            "sentence_en": "50 = _____",
+            "answer": "fifty",
+            "points": 5
+          },
+          {
+            "id": "fill04",
+            "instruction_ar": "أكمل الفراغ.",
+            "sentence_en": "70 = _____",
+            "answer": "seventy",
+            "points": 5
+          }
+        ],
+        "writing": []
+      },
+      "mini_quiz": {
+        "id": "pre_l3_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 80
+      },
+      "source_tool_file": "00_Preliminary/TeacherAT_5AP_Preliminary_Lesson03_Cardinal_Numbers_v3.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    },
+    {
+      "lesson_id": "pre_l4",
+      "lesson_order": 4,
+      "lesson_order_in_section": 4,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "Shapes",
+      "lesson_title_ar": "الأشكال",
+      "objectives_ar": [
+        "يتعرف التلميذ على أسماء الأشكال الأساسية بالإنجليزية.",
+        "يربط اسم الشكل بصورته.",
+        "يميّز الأشكال داخل رسوم وصور بسيطة.",
+        "يتعرف على الأشكال الموجودة في العلم الجزائري مثل rectangle وcrescent وstar."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "Square",
+          "meaning_ar": "مربع"
+        },
+        {
+          "word_en": "Oval",
+          "meaning_ar": "بيضاوي"
+        },
+        {
+          "word_en": "Crescent",
+          "meaning_ar": "هلال"
+        },
+        {
+          "word_en": "Heart",
+          "meaning_ar": "قلب"
+        },
+        {
+          "word_en": "Triangle",
+          "meaning_ar": "مثلث"
+        },
+        {
+          "word_en": "Circle",
+          "meaning_ar": "دائرة"
+        },
+        {
+          "word_en": "Rectangle",
+          "meaning_ar": "مستطيل"
+        },
+        {
+          "word_en": "Star",
+          "meaning_ar": "نجمة"
+        }
+      ],
+      "structures": [],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "pre_l4_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Square"
+        },
+        {
+          "id": "pre_l4_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Oval"
+        },
+        {
+          "id": "pre_l4_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Crescent"
+        },
+        {
+          "id": "pre_l4_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Heart"
+        },
+        {
+          "id": "pre_l4_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Triangle"
+        },
+        {
+          "id": "pre_l4_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Circle"
+        },
+        {
+          "id": "pre_l4_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Rectangle"
+        },
+        {
+          "id": "pre_l4_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Star"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "mcq01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "circle",
+              "square",
+              "triangle"
+            ],
+            "answer": "circle",
+            "points": 5
+          },
+          {
+            "id": "mcq02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "triangle",
+              "rectangle",
+              "oval"
+            ],
+            "answer": "triangle",
+            "points": 5
+          },
+          {
+            "id": "mcq03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "crescent",
+              "heart",
+              "oval"
+            ],
+            "answer": "crescent",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq004",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "circle",
+              "square",
+              "triangle"
+            ],
+            "answer": "circle",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq005",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "triangle",
+              "rectangle",
+              "oval"
+            ],
+            "answer": "triangle",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq006",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "crescent",
+              "heart",
+              "oval"
+            ],
+            "answer": "crescent",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq010",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "rectangle",
+              "circle",
+              "heart"
+            ],
+            "answer": "rectangle",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq011",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "oval",
+              "star",
+              "square"
+            ],
+            "answer": "star",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [
+          {
+            "id": "gen_fill007",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "A _____ has three sides.",
+            "answer": "triangle",
+            "points": 5
+          },
+          {
+            "id": "gen_fill008",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "The moon shape is a _____.",
+            "answer": "crescent",
+            "points": 5
+          },
+          {
+            "id": "gen_fill009",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "A door can look like a _____.",
+            "answer": "rectangle",
+            "points": 5
+          },
+          {
+            "id": "fill01",
+            "instruction_ar": "أكمل الفراغ.",
+            "sentence_en": "A _____ has three sides.",
+            "answer": "triangle",
+            "points": 5
+          },
+          {
+            "id": "fill02",
+            "instruction_ar": "أكمل الفراغ.",
+            "sentence_en": "The moon shape is a _____.",
+            "answer": "crescent",
+            "points": 5
+          },
+          {
+            "id": "fill03",
+            "instruction_ar": "أكمل الفراغ.",
+            "sentence_en": "A door can look like a _____.",
+            "answer": "rectangle",
+            "points": 5
+          }
+        ],
+        "writing": []
+      },
+      "mini_quiz": {
+        "id": "pre_l4_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 70
+      },
+      "source_tool_file": "00_Preliminary/TeacherAT_5AP_Preliminary_Lesson04_Shapes_v3.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    }
+  ]
+}

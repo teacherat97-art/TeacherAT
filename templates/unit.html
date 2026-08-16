@@ -33,13 +33,14 @@
        unit_id=unit.unit_id,
        lesson_id=lesson.lesson_id) }}">
 
+      {% set section_name = lesson.section_title_ar or lesson.section_title_en %}
       {% if is_free %}
         <span class="lesson-label">
-          📖 Lesson {{ lesson.lesson_order }}
+          📖 {% if section_name %}{{ section_name }} · {% endif %}Lesson {{ lesson.lesson_order }}
         </span>
       {% else %}
         <span class="lesson-label">
-          🔒 Lesson {{ lesson.lesson_order }}
+          🔒 {% if section_name %}{{ section_name }} · {% endif %}Lesson {{ lesson.lesson_order }}
         </span>
       {% endif %}
 

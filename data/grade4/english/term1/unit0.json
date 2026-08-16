@@ -1,0 +1,945 @@
+{
+  "schema_version": "teacherat_unit_v3",
+  "unit_id": "preliminary",
+  "unit_order": 0,
+  "unit_title_en": "Preliminary Lessons",
+  "unit_title_ar": "دروس تمهيدية",
+  "term": 1,
+  "estimated_lessons_count": 4,
+  "skills": [
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing"
+  ],
+  "lessons": [
+    {
+      "lesson_id": "pre_l1",
+      "lesson_order": 1,
+      "lesson_order_in_section": 1,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "Class Instructions",
+      "lesson_title_ar": "تعليمات القسم",
+      "objectives_ar": [
+        "يفهم التلميذ أشهر التعليمات المستعملة في القسم والكتاب.",
+        "يربط الأمر الإنجليزي بالفعل المطلوب تنفيذه.",
+        "يميّز بين تعليمات القراءة والكتابة والاستماع والمطابقة والترتيب.",
+        "يستجيب لتعليمات بسيطة مثل Look, Read, Write, Listen, Match, Circle وRepeat.",
+        "يستعمل Ask وAnswer في مواقف صفية بسيطة."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "Look",
+          "meaning_ar": "انظر"
+        },
+        {
+          "word_en": "Read",
+          "meaning_ar": "اقرأ"
+        },
+        {
+          "word_en": "Find",
+          "meaning_ar": "جد / ابحث"
+        },
+        {
+          "word_en": "Write",
+          "meaning_ar": "اكتب"
+        },
+        {
+          "word_en": "Circle",
+          "meaning_ar": "ضع دائرة حول"
+        },
+        {
+          "word_en": "Underline",
+          "meaning_ar": "ضع خطًا تحت"
+        },
+        {
+          "word_en": "Match",
+          "meaning_ar": "طابق"
+        },
+        {
+          "word_en": "Ask",
+          "meaning_ar": "اسأل"
+        },
+        {
+          "word_en": "Answer",
+          "meaning_ar": "أجب"
+        },
+        {
+          "word_en": "Listen",
+          "meaning_ar": "استمع"
+        },
+        {
+          "word_en": "Unscramble",
+          "meaning_ar": "رتب الحروف"
+        },
+        {
+          "word_en": "Say",
+          "meaning_ar": "قل"
+        },
+        {
+          "word_en": "Repeat",
+          "meaning_ar": "أعد / كرر"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "Look at the picture.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «تعليمات القسم»."
+        },
+        {
+          "sentence_en": "Okay.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «تعليمات القسم»."
+        },
+        {
+          "sentence_en": "Read and circle the correct answer.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «تعليمات القسم»."
+        },
+        {
+          "sentence_en": "What’s your name?",
+          "meaning_ar": "ما اسمك؟"
+        },
+        {
+          "sentence_en": "My name is Sami.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «تعليمات القسم»."
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "pre_l1_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Look"
+        },
+        {
+          "id": "pre_l1_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Read"
+        },
+        {
+          "id": "pre_l1_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Find"
+        },
+        {
+          "id": "pre_l1_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Write"
+        },
+        {
+          "id": "pre_l1_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Circle"
+        },
+        {
+          "id": "pre_l1_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Underline"
+        },
+        {
+          "id": "pre_l1_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Match"
+        },
+        {
+          "id": "pre_l1_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Ask"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Look",
+            "right_ar": "انظر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Read",
+            "right_ar": "اقرأ",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Find",
+            "right_ar": "جد / ابحث",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Write",
+            "right_ar": "اكتب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Circle",
+            "right_ar": "ضع دائرة حول",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Underline",
+            "right_ar": "ضع خطًا تحت",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Match",
+            "right_ar": "طابق",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Ask",
+            "right_ar": "اسأل",
+            "points": 5
+          }
+        ],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "Look at the picture.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "Okay.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "Read and circle the correct answer.",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "pre_l1_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 40
+      },
+      "source_tool_file": "preliminary/tool/4AP_PRE_L01_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    },
+    {
+      "lesson_id": "pre_l2",
+      "lesson_order": 2,
+      "lesson_order_in_section": 2,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "Greetings and Introductions",
+      "lesson_title_ar": "التحيات والتعارف",
+      "objectives_ar": [
+        "يحيّي التلميذ الآخرين باستعمال Hello وHi.",
+        "يختار التحية المناسبة حسب وقت اليوم: Good morning, Good afternoon, Good evening.",
+        "يستعمل Good night وGoodbye وBye عند الوداع حسب السياق.",
+        "يسأل عن الاسم باستعمال What’s your name? ويجيب My name is …",
+        "يستعمل Nice to meet you / Nice to meet you, too في التعارف."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "Hello!",
+          "meaning_ar": "مرحبًا!"
+        },
+        {
+          "word_en": "Hi!",
+          "meaning_ar": "مرحبًا!"
+        },
+        {
+          "word_en": "Good morning",
+          "meaning_ar": "صباح الخير"
+        },
+        {
+          "word_en": "Good afternoon",
+          "meaning_ar": "تحية بعد الظهر"
+        },
+        {
+          "word_en": "Good evening",
+          "meaning_ar": "مساء الخير"
+        },
+        {
+          "word_en": "Good night",
+          "meaning_ar": "تصبح على خير"
+        },
+        {
+          "word_en": "Goodbye",
+          "meaning_ar": "إلى اللقاء"
+        },
+        {
+          "word_en": "Bye",
+          "meaning_ar": "إلى اللقاء"
+        },
+        {
+          "word_en": "Nice to meet you",
+          "meaning_ar": "سعيد بلقائك"
+        },
+        {
+          "word_en": "Nice to meet you, too",
+          "meaning_ar": "وأنا سعيد بلقائك أيضًا"
+        },
+        {
+          "word_en": "My name is …",
+          "meaning_ar": "اسمي هو..."
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "Hi! What’s your name?",
+          "meaning_ar": "سؤال نموذجي مستهدف في درس «التحيات والتعارف»."
+        },
+        {
+          "sentence_en": "My name is Amir.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «التحيات والتعارف»."
+        },
+        {
+          "sentence_en": "Nice to meet you.",
+          "meaning_ar": "سعيد بلقائك."
+        },
+        {
+          "sentence_en": "Nice to meet you, too.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «التحيات والتعارف»."
+        },
+        {
+          "sentence_en": "Good morning!",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «التحيات والتعارف»."
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "pre_l2_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Hello!"
+        },
+        {
+          "id": "pre_l2_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Hi!"
+        },
+        {
+          "id": "pre_l2_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Good morning"
+        },
+        {
+          "id": "pre_l2_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Good afternoon"
+        },
+        {
+          "id": "pre_l2_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Good evening"
+        },
+        {
+          "id": "pre_l2_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Good night"
+        },
+        {
+          "id": "pre_l2_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Goodbye"
+        },
+        {
+          "id": "pre_l2_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Bye"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Hello!",
+            "right_ar": "مرحبًا!",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Hi!",
+            "right_ar": "مرحبًا!",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Good morning",
+            "right_ar": "صباح الخير",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Good afternoon",
+            "right_ar": "تحية بعد الظهر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Good evening",
+            "right_ar": "مساء الخير",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Good night",
+            "right_ar": "تصبح على خير",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Goodbye",
+            "right_ar": "إلى اللقاء",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Bye",
+            "right_ar": "إلى اللقاء",
+            "points": 5
+          }
+        ],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "Hi! What’s your name?",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "My name is Amir.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "Nice to meet you.",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "pre_l2_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 40
+      },
+      "source_tool_file": "preliminary/tool/4AP_PRE_L02_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    },
+    {
+      "lesson_id": "pre_l3",
+      "lesson_order": 3,
+      "lesson_order_in_section": 3,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "Family Members and Colours",
+      "lesson_title_ar": "أفراد الأسرة والألوان",
+      "objectives_ar": [
+        "يراجع التلميذ أسماء أفراد الأسرة الأساسية: father, mother, brother, sister.",
+        "يميز بين أفراد الأسرة من خلال الصور والكلمات.",
+        "يراجع الألوان الأساسية: red, blue, green, yellow.",
+        "يربط اللون باسمه ويستعمله في وصف بسيط.",
+        "يستعمل This is my … للتعريف بفرد من الأسرة في أمثلة تعليمية بسيطة."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "father",
+          "meaning_ar": "أب"
+        },
+        {
+          "word_en": "mother",
+          "meaning_ar": "أم"
+        },
+        {
+          "word_en": "brother",
+          "meaning_ar": "أخ"
+        },
+        {
+          "word_en": "sister",
+          "meaning_ar": "أخت"
+        },
+        {
+          "word_en": "red",
+          "meaning_ar": "أحمر"
+        },
+        {
+          "word_en": "blue",
+          "meaning_ar": "أزرق"
+        },
+        {
+          "word_en": "green",
+          "meaning_ar": "أخضر"
+        },
+        {
+          "word_en": "yellow",
+          "meaning_ar": "أصفر"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "Who is this?",
+          "meaning_ar": "سؤال نموذجي مستهدف في درس «أفراد الأسرة والألوان»."
+        },
+        {
+          "sentence_en": "This is my brother.",
+          "meaning_ar": "جملة للتعريف بشيء في درس «أفراد الأسرة والألوان»."
+        },
+        {
+          "sentence_en": "What colour is it?",
+          "meaning_ar": "سؤال نموذجي مستهدف في درس «أفراد الأسرة والألوان»."
+        },
+        {
+          "sentence_en": "It is green.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أفراد الأسرة والألوان»."
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "pre_l3_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "father"
+        },
+        {
+          "id": "pre_l3_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "mother"
+        },
+        {
+          "id": "pre_l3_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "brother"
+        },
+        {
+          "id": "pre_l3_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "sister"
+        },
+        {
+          "id": "pre_l3_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "red"
+        },
+        {
+          "id": "pre_l3_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "blue"
+        },
+        {
+          "id": "pre_l3_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "green"
+        },
+        {
+          "id": "pre_l3_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "yellow"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "father",
+            "right_ar": "أب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "mother",
+            "right_ar": "أم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "brother",
+            "right_ar": "أخ",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "sister",
+            "right_ar": "أخت",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "red",
+            "right_ar": "أحمر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "blue",
+            "right_ar": "أزرق",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "green",
+            "right_ar": "أخضر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "yellow",
+            "right_ar": "أصفر",
+            "points": 5
+          }
+        ],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "Who is this?",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "This is my brother.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "What colour is it?",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "pre_l3_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 40
+      },
+      "source_tool_file": "preliminary/tool/4AP_PRE_L03_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    },
+    {
+      "lesson_id": "pre_l4",
+      "lesson_order": 4,
+      "lesson_order_in_section": 4,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "Numbers 1–30",
+      "lesson_title_ar": "الأعداد من 1 إلى 30",
+      "objectives_ar": [
+        "يقرأ التلميذ الأعداد من 1 إلى 30 بالإنجليزية.",
+        "يربط الشكل الرقمي للاسم بصيغته المكتوبة.",
+        "يكتب أسماء الأعداد الأساسية من one إلى thirty.",
+        "يميّز بناء الأعداد من 21 إلى 29 باستعمال twenty- + الرقم.",
+        "يعيد ترتيب حروف أسماء بعض الأعداد لتكوين الكلمة الصحيحة.",
+        "يستعمل الأعداد في عمليات جمع بسيطة للمراجعة."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "one",
+          "meaning_ar": "1"
+        },
+        {
+          "word_en": "two",
+          "meaning_ar": "2"
+        },
+        {
+          "word_en": "three",
+          "meaning_ar": "3"
+        },
+        {
+          "word_en": "four",
+          "meaning_ar": "4"
+        },
+        {
+          "word_en": "five",
+          "meaning_ar": "5"
+        },
+        {
+          "word_en": "six",
+          "meaning_ar": "6"
+        },
+        {
+          "word_en": "seven",
+          "meaning_ar": "7"
+        },
+        {
+          "word_en": "eight",
+          "meaning_ar": "8"
+        },
+        {
+          "word_en": "nine",
+          "meaning_ar": "9"
+        },
+        {
+          "word_en": "ten",
+          "meaning_ar": "10"
+        },
+        {
+          "word_en": "eleven",
+          "meaning_ar": "11"
+        },
+        {
+          "word_en": "twelve",
+          "meaning_ar": "12"
+        },
+        {
+          "word_en": "thirteen",
+          "meaning_ar": "13"
+        },
+        {
+          "word_en": "fourteen",
+          "meaning_ar": "14"
+        },
+        {
+          "word_en": "fifteen",
+          "meaning_ar": "15"
+        },
+        {
+          "word_en": "sixteen",
+          "meaning_ar": "16"
+        },
+        {
+          "word_en": "seventeen",
+          "meaning_ar": "17"
+        },
+        {
+          "word_en": "eighteen",
+          "meaning_ar": "18"
+        },
+        {
+          "word_en": "nineteen",
+          "meaning_ar": "19"
+        },
+        {
+          "word_en": "twenty",
+          "meaning_ar": "20"
+        },
+        {
+          "word_en": "twenty-one",
+          "meaning_ar": "21"
+        },
+        {
+          "word_en": "twenty-two",
+          "meaning_ar": "22"
+        },
+        {
+          "word_en": "twenty-three",
+          "meaning_ar": "23"
+        },
+        {
+          "word_en": "twenty-four",
+          "meaning_ar": "24"
+        },
+        {
+          "word_en": "twenty-five",
+          "meaning_ar": "25"
+        },
+        {
+          "word_en": "twenty-six",
+          "meaning_ar": "26"
+        },
+        {
+          "word_en": "twenty-seven",
+          "meaning_ar": "27"
+        },
+        {
+          "word_en": "twenty-eight",
+          "meaning_ar": "28"
+        },
+        {
+          "word_en": "twenty-nine",
+          "meaning_ar": "29"
+        },
+        {
+          "word_en": "thirty",
+          "meaning_ar": "30"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "What number is this?",
+          "meaning_ar": "سؤال نموذجي مستهدف في درس «الأعداد من 1 إلى 30»."
+        },
+        {
+          "sentence_en": "It is twenty-six.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «الأعداد من 1 إلى 30»."
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "pre_l4_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "one"
+        },
+        {
+          "id": "pre_l4_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "two"
+        },
+        {
+          "id": "pre_l4_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "three"
+        },
+        {
+          "id": "pre_l4_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "four"
+        },
+        {
+          "id": "pre_l4_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "five"
+        },
+        {
+          "id": "pre_l4_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "six"
+        },
+        {
+          "id": "pre_l4_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "seven"
+        },
+        {
+          "id": "pre_l4_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "eight"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "one",
+            "right_ar": "1",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "two",
+            "right_ar": "2",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "three",
+            "right_ar": "3",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "four",
+            "right_ar": "4",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "five",
+            "right_ar": "5",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "six",
+            "right_ar": "6",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "seven",
+            "right_ar": "7",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "eight",
+            "right_ar": "8",
+            "points": 5
+          }
+        ],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "What number is this?",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "It is twenty-six.",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "pre_l4_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 40
+      },
+      "source_tool_file": "preliminary/tool/4AP_PRE_L04_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    }
+  ]
+}

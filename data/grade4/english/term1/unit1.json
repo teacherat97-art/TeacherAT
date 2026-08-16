@@ -1,0 +1,4382 @@
+{
+  "schema_version": "teacherat_unit_v3",
+  "unit_id": "u1",
+  "unit_order": 1,
+  "unit_title_en": "Family and Friends",
+  "unit_title_ar": "العائلة والأصدقاء",
+  "term": 1,
+  "estimated_lessons_count": 19,
+  "skills": [
+    "vocabulary",
+    "listening",
+    "speaking",
+    "reading",
+    "writing"
+  ],
+  "lessons": [
+    {
+      "lesson_id": "u1_s1_l1",
+      "lesson_order": 1,
+      "lesson_order_in_section": 1,
+      "section_id": "u1_s1",
+      "section_order": 1,
+      "section_title_en": "Family",
+      "section_title_ar": "العائلة",
+      "lesson_title_en": "My Family",
+      "lesson_title_ar": "عائلتي",
+      "objectives_ar": [
+        "يفهم التلميذ نصًا قصيرًا يعرّف بعائلة بسيطة.",
+        "يتعرف على أفراد الأسرة الأساسيين: father, mother, sister, brother.",
+        "يربط أسماء الأشخاص بعلاقتهم العائلية.",
+        "يستخرج العمر وعدد أفراد الأسرة من نص قصير.",
+        "يكمل مخطط عائلة اعتمادًا على نص."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "family",
+          "meaning_ar": "عائلة"
+        },
+        {
+          "word_en": "father / dad",
+          "meaning_ar": "أب"
+        },
+        {
+          "word_en": "mother / mum",
+          "meaning_ar": "أم"
+        },
+        {
+          "word_en": "sister",
+          "meaning_ar": "أخت"
+        },
+        {
+          "word_en": "brother",
+          "meaning_ar": "أخ"
+        },
+        {
+          "word_en": "member",
+          "meaning_ar": "فرد"
+        },
+        {
+          "word_en": "home",
+          "meaning_ar": "منزل"
+        },
+        {
+          "word_en": "years old",
+          "meaning_ar": "سنة من العمر"
+        }
+      ],
+      "structures": [],
+      "reading": {
+        "title_ar": "القراءة والفهم",
+        "text_en": "Hello, welcome to my home! My name is Lina. I am 9 years old, and this is my lovely family. There are five members in my family: my dad Mohamed, my mum Amina, my sister Maria, my little brother Ali, and me."
+      },
+      "listening_prompts": [
+        {
+          "id": "u1_s1_l1_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "family"
+        },
+        {
+          "id": "u1_s1_l1_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "father / dad"
+        },
+        {
+          "id": "u1_s1_l1_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "mother / mum"
+        },
+        {
+          "id": "u1_s1_l1_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "sister"
+        },
+        {
+          "id": "u1_s1_l1_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "brother"
+        },
+        {
+          "id": "u1_s1_l1_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "member"
+        },
+        {
+          "id": "u1_s1_l1_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "home"
+        },
+        {
+          "id": "u1_s1_l1_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "years old"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "family",
+            "right_ar": "عائلة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "father / dad",
+            "right_ar": "أب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "mother / mum",
+            "right_ar": "أم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "sister",
+            "right_ar": "أخت",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "brother",
+            "right_ar": "أخ",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "member",
+            "right_ar": "فرد",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "home",
+            "right_ar": "منزل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "years old",
+            "right_ar": "سنة من العمر",
+            "points": 5
+          }
+        ],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": []
+      },
+      "mini_quiz": {
+        "id": "u1_s1_l1_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 40
+      },
+      "source_tool_file": "unit1/section1/tool/4AP_U1_S1_L01_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    },
+    {
+      "lesson_id": "u1_s1_l2",
+      "lesson_order": 2,
+      "lesson_order_in_section": 2,
+      "section_id": "u1_s1",
+      "section_order": 1,
+      "section_title_en": "Family",
+      "section_title_ar": "العائلة",
+      "lesson_title_en": "My Family Tree",
+      "lesson_title_ar": "شجرة عائلتي",
+      "objectives_ar": [
+        "يوسع التلميذ مفردات القرابة لتشمل أفراد العائلة الممتدة.",
+        "يفهم العلاقات بين uncle, aunt, cousin, nephew, niece, grandfather, grandmother.",
+        "يقرأ فقرة قصيرة ويستخرج أعمار بعض أفراد العائلة.",
+        "يميز بين cousin وnephew وniece حسب العلاقة العائلية.",
+        "يكمل شجرة عائلة ويطابق الأشخاص بعلاقاتهم."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "uncle",
+          "meaning_ar": "عم / خال"
+        },
+        {
+          "word_en": "aunt",
+          "meaning_ar": "عمة / خالة"
+        },
+        {
+          "word_en": "cousin",
+          "meaning_ar": "ابن/بنت العم أو الخال"
+        },
+        {
+          "word_en": "nephew",
+          "meaning_ar": "ابن الأخ أو الأخت"
+        },
+        {
+          "word_en": "niece",
+          "meaning_ar": "بنت الأخ أو الأخت"
+        },
+        {
+          "word_en": "grandfather",
+          "meaning_ar": "جد"
+        },
+        {
+          "word_en": "grandmother",
+          "meaning_ar": "جدة"
+        },
+        {
+          "word_en": "wife",
+          "meaning_ar": "زوجة"
+        },
+        {
+          "word_en": "son",
+          "meaning_ar": "ابن"
+        },
+        {
+          "word_en": "daughter",
+          "meaning_ar": "ابنة"
+        }
+      ],
+      "structures": [],
+      "reading": {
+        "title_ar": "القراءة والفهم",
+        "text_en": "Hi, this is my uncle. My twin brother is Ahmed and this is his wife, Lina. His son, Ryadh, is 15, and his daughter, Marwa, is 12. They are my cousins. This is my aunt, Khadidja, my mum's sister. This is my father's brother, uncle Kamel. Nadhir is his son. He is 19, and Selma is his daughter. She is 14. Lina is my father's nephew's wife. Marwa and Selma are his nieces."
+      },
+      "listening_prompts": [
+        {
+          "id": "u1_s1_l2_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "uncle"
+        },
+        {
+          "id": "u1_s1_l2_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "aunt"
+        },
+        {
+          "id": "u1_s1_l2_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "cousin"
+        },
+        {
+          "id": "u1_s1_l2_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "nephew"
+        },
+        {
+          "id": "u1_s1_l2_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "niece"
+        },
+        {
+          "id": "u1_s1_l2_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "grandfather"
+        },
+        {
+          "id": "u1_s1_l2_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "grandmother"
+        },
+        {
+          "id": "u1_s1_l2_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "wife"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "uncle",
+            "right_ar": "عم / خال",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "aunt",
+            "right_ar": "عمة / خالة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "cousin",
+            "right_ar": "ابن/بنت العم أو الخال",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "nephew",
+            "right_ar": "ابن الأخ أو الأخت",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "niece",
+            "right_ar": "بنت الأخ أو الأخت",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "grandfather",
+            "right_ar": "جد",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "grandmother",
+            "right_ar": "جدة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "wife",
+            "right_ar": "زوجة",
+            "points": 5
+          }
+        ],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": []
+      },
+      "mini_quiz": {
+        "id": "u1_s1_l2_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 40
+      },
+      "source_tool_file": "unit1/section1/tool/4AP_U1_S1_L02_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    },
+    {
+      "lesson_id": "u1_s1_l3",
+      "lesson_order": 3,
+      "lesson_order_in_section": 3,
+      "section_id": "u1_s1",
+      "section_order": 1,
+      "section_title_en": "Family",
+      "section_title_ar": "العائلة",
+      "lesson_title_en": "My Family Tree – Reading and Relations",
+      "lesson_title_ar": "شجرة عائلتي: القراءة وصلة القرابة",
+      "objectives_ar": [
+        "يقرأ التلميذ نصًا قصيرًا عن أفراد عائلة وأعمارهم.",
+        "يستخرج عدد أفراد الأسرة والأعمار من النص.",
+        "يكمل معلومات ناقصة باستعمال كلمات أو أعداد من النص.",
+        "يربط grandfather, grandmother, mother, father بألفاظ Dad, Mum, Grandpa, Grandma.",
+        "ينظم أفراد العائلة في شجرة عائلة."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "family tree",
+          "meaning_ar": "شجرة العائلة"
+        },
+        {
+          "word_en": "member",
+          "meaning_ar": "فرد"
+        },
+        {
+          "word_en": "grandfather / grandpa",
+          "meaning_ar": "الجد"
+        },
+        {
+          "word_en": "grandmother / grandma",
+          "meaning_ar": "الجدة"
+        },
+        {
+          "word_en": "father / dad",
+          "meaning_ar": "الأب"
+        },
+        {
+          "word_en": "mother / mum",
+          "meaning_ar": "الأم"
+        },
+        {
+          "word_en": "brother",
+          "meaning_ar": "أخ"
+        },
+        {
+          "word_en": "sister",
+          "meaning_ar": "أخت"
+        },
+        {
+          "word_en": "age",
+          "meaning_ar": "العمر"
+        }
+      ],
+      "structures": [],
+      "reading": {
+        "title_ar": "القراءة والفهم",
+        "text_en": "Hi, I am Fatima. I am 9 years old. There are six members in my family. I have one brother and two sisters. My brother is 24. My sister is 15, and Selma is three."
+      },
+      "listening_prompts": [
+        {
+          "id": "u1_s1_l3_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "family tree"
+        },
+        {
+          "id": "u1_s1_l3_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "member"
+        },
+        {
+          "id": "u1_s1_l3_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "grandfather / grandpa"
+        },
+        {
+          "id": "u1_s1_l3_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "grandmother / grandma"
+        },
+        {
+          "id": "u1_s1_l3_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "father / dad"
+        },
+        {
+          "id": "u1_s1_l3_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "mother / mum"
+        },
+        {
+          "id": "u1_s1_l3_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "brother"
+        },
+        {
+          "id": "u1_s1_l3_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "sister"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "family tree",
+            "right_ar": "شجرة العائلة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "member",
+            "right_ar": "فرد",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "grandfather / grandpa",
+            "right_ar": "الجد",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "grandmother / grandma",
+            "right_ar": "الجدة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "father / dad",
+            "right_ar": "الأب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "mother / mum",
+            "right_ar": "الأم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "brother",
+            "right_ar": "أخ",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "sister",
+            "right_ar": "أخت",
+            "points": 5
+          }
+        ],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": []
+      },
+      "mini_quiz": {
+        "id": "u1_s1_l3_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 40
+      },
+      "source_tool_file": "unit1/section1/tool/4AP_U1_S1_L03_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    },
+    {
+      "lesson_id": "u1_s1_l4",
+      "lesson_order": 4,
+      "lesson_order_in_section": 4,
+      "section_id": "u1_s1",
+      "section_order": 1,
+      "section_title_en": "Family",
+      "section_title_ar": "العائلة",
+      "lesson_title_en": "Phonics: Short /ɪ/ and Long /iː/",
+      "lesson_title_ar": "الصوتيات: الصوت القصير /ɪ/ والصوت الطويل /iː/",
+      "objectives_ar": [
+        "يميز التلميذ سمعيًا بين الصوت القصير /ɪ/ كما في sister والصوت الطويل /iː/ كما في niece.",
+        "يصنف كلمات حسب الصوت المستهدف.",
+        "يتعرف على كلمات تشترك في الصوت الطويل مع niece مثل see, meet, feet.",
+        "يتعرف على كلمات تشترك في الصوت القصير مع sister مثل six, big, kid, hill.",
+        "يطور الانتباه إلى النطق دون تحويل الدرس إلى قاعدة إملائية عامة."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "sister",
+          "meaning_ar": "أخت"
+        },
+        {
+          "word_en": "niece",
+          "meaning_ar": "بنت الأخ أو الأخت"
+        },
+        {
+          "word_en": "see",
+          "meaning_ar": "يرى"
+        },
+        {
+          "word_en": "meet",
+          "meaning_ar": "يلتقي"
+        },
+        {
+          "word_en": "feet",
+          "meaning_ar": "أقدام"
+        },
+        {
+          "word_en": "six",
+          "meaning_ar": "ستة"
+        },
+        {
+          "word_en": "big",
+          "meaning_ar": "كبير"
+        },
+        {
+          "word_en": "kid",
+          "meaning_ar": "طفل"
+        },
+        {
+          "word_en": "hill",
+          "meaning_ar": "تل"
+        }
+      ],
+      "structures": [],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "u1_s1_l4_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "sister"
+        },
+        {
+          "id": "u1_s1_l4_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "niece"
+        },
+        {
+          "id": "u1_s1_l4_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "see"
+        },
+        {
+          "id": "u1_s1_l4_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "meet"
+        },
+        {
+          "id": "u1_s1_l4_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "feet"
+        },
+        {
+          "id": "u1_s1_l4_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "six"
+        },
+        {
+          "id": "u1_s1_l4_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "big"
+        },
+        {
+          "id": "u1_s1_l4_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "kid"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "sister",
+            "right_ar": "أخت",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "niece",
+            "right_ar": "بنت الأخ أو الأخت",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "see",
+            "right_ar": "يرى",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "meet",
+            "right_ar": "يلتقي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "feet",
+            "right_ar": "أقدام",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "six",
+            "right_ar": "ستة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "big",
+            "right_ar": "كبير",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "kid",
+            "right_ar": "طفل",
+            "points": 5
+          }
+        ],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": []
+      },
+      "mini_quiz": {
+        "id": "u1_s1_l4_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 40
+      },
+      "source_tool_file": "unit1/section1/tool/4AP_U1_S1_L04_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    },
+    {
+      "lesson_id": "u1_s1_l5",
+      "lesson_order": 5,
+      "lesson_order_in_section": 5,
+      "section_id": "u1_s1",
+      "section_order": 1,
+      "section_title_en": "Family",
+      "section_title_ar": "العائلة",
+      "lesson_title_en": "He and She",
+      "lesson_title_ar": "الضميران He و She",
+      "objectives_ar": [
+        "يميز التلميذ بين He وShe حسب الشخص المقصود.",
+        "يستعمل She للإشارة إلى امرأة أو فتاة، وHe للإشارة إلى رجل أو ولد.",
+        "يربط أفراد العائلة بالضمير الصحيح.",
+        "يستعمل He/She في جمل بسيطة عن المهن.",
+        "يكتب جملًا قصيرة مثل He is a cook. She is a nurse."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "He",
+          "meaning_ar": "هو"
+        },
+        {
+          "word_en": "She",
+          "meaning_ar": "هي"
+        },
+        {
+          "word_en": "mother",
+          "meaning_ar": "أم"
+        },
+        {
+          "word_en": "father",
+          "meaning_ar": "أب"
+        },
+        {
+          "word_en": "niece",
+          "meaning_ar": "بنت الأخ أو الأخت"
+        },
+        {
+          "word_en": "nephew",
+          "meaning_ar": "ابن الأخ أو الأخت"
+        },
+        {
+          "word_en": "aunt",
+          "meaning_ar": "عمة / خالة"
+        },
+        {
+          "word_en": "uncle",
+          "meaning_ar": "عم / خال"
+        },
+        {
+          "word_en": "sister",
+          "meaning_ar": "أخت"
+        },
+        {
+          "word_en": "brother",
+          "meaning_ar": "أخ"
+        },
+        {
+          "word_en": "cook",
+          "meaning_ar": "طباخ"
+        },
+        {
+          "word_en": "nurse",
+          "meaning_ar": "ممرض/ممرضة"
+        },
+        {
+          "word_en": "doctor",
+          "meaning_ar": "طبيب"
+        },
+        {
+          "word_en": "dentist",
+          "meaning_ar": "طبيب أسنان"
+        }
+      ],
+      "structures": [],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "u1_s1_l5_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "He"
+        },
+        {
+          "id": "u1_s1_l5_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "She"
+        },
+        {
+          "id": "u1_s1_l5_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "mother"
+        },
+        {
+          "id": "u1_s1_l5_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "father"
+        },
+        {
+          "id": "u1_s1_l5_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "niece"
+        },
+        {
+          "id": "u1_s1_l5_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "nephew"
+        },
+        {
+          "id": "u1_s1_l5_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "aunt"
+        },
+        {
+          "id": "u1_s1_l5_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "uncle"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "He",
+            "right_ar": "هو",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "She",
+            "right_ar": "هي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "mother",
+            "right_ar": "أم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "father",
+            "right_ar": "أب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "niece",
+            "right_ar": "بنت الأخ أو الأخت",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "nephew",
+            "right_ar": "ابن الأخ أو الأخت",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "aunt",
+            "right_ar": "عمة / خالة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "uncle",
+            "right_ar": "عم / خال",
+            "points": 5
+          }
+        ],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": []
+      },
+      "mini_quiz": {
+        "id": "u1_s1_l5_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 40
+      },
+      "source_tool_file": "unit1/section1/tool/4AP_U1_S1_L05_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    },
+    {
+      "lesson_id": "u1_s1_l6",
+      "lesson_order": 6,
+      "lesson_order_in_section": 6,
+      "section_id": "u1_s1",
+      "section_order": 1,
+      "section_title_en": "Section One: Family",
+      "section_title_ar": null,
+      "lesson_title_en": "Occupations and Jobs",
+      "lesson_title_ar": "المهن والوظائف",
+      "objectives_ar": [
+        "يتعرف التلميذ على مفردات درس «المهن والوظائف» ويفهم معانيها في سياق بسيط.",
+        "يقرأ ويردد الكلمات والجمل النموذجية المستهدفة في الدرس.",
+        "يستعمل مفردات الدرس في جمل قصيرة مناسبة للسنة الرابعة ابتدائي.",
+        "يميز بين his وher ويستعملهما للتعبير عن الملكية للمذكر والمؤنث."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "teacher",
+          "meaning_ar": "معلّم"
+        },
+        {
+          "word_en": "dentist",
+          "meaning_ar": "طبيب أسنان"
+        },
+        {
+          "word_en": "fireman",
+          "meaning_ar": "رجل إطفاء"
+        },
+        {
+          "word_en": "policeman",
+          "meaning_ar": "شرطي"
+        },
+        {
+          "word_en": "pilot",
+          "meaning_ar": "طيار"
+        },
+        {
+          "word_en": "doctor",
+          "meaning_ar": "طبيب"
+        },
+        {
+          "word_en": "painter",
+          "meaning_ar": "دهّان / رسّام"
+        },
+        {
+          "word_en": "farmer",
+          "meaning_ar": "فلاح"
+        },
+        {
+          "word_en": "taxi driver",
+          "meaning_ar": "سائق سيارة أجرة"
+        },
+        {
+          "word_en": "bus driver",
+          "meaning_ar": "سائق حافلة"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "He is a doctor.",
+          "meaning_ar": "هو طبيب."
+        },
+        {
+          "sentence_en": "She is a teacher.",
+          "meaning_ar": "هي معلّمة."
+        },
+        {
+          "sentence_en": "He is a farmer.",
+          "meaning_ar": "هو فلاح."
+        },
+        {
+          "sentence_en": "She is a painter.",
+          "meaning_ar": "هي دهّانة / رسامة."
+        },
+        {
+          "sentence_en": "a teacher",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «المهن والوظائف»."
+        },
+        {
+          "sentence_en": "a dentist",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «المهن والوظائف»."
+        },
+        {
+          "sentence_en": "a fireman",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «المهن والوظائف»."
+        },
+        {
+          "sentence_en": "a policeman",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «المهن والوظائف»."
+        },
+        {
+          "sentence_en": "a pilot",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «المهن والوظائف»."
+        },
+        {
+          "sentence_en": "a doctor",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «المهن والوظائف»."
+        },
+        {
+          "sentence_en": "a painter",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «المهن والوظائف»."
+        },
+        {
+          "sentence_en": "a farmer",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «المهن والوظائف»."
+        },
+        {
+          "sentence_en": "a taxi driver",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «المهن والوظائف»."
+        },
+        {
+          "sentence_en": "a bus driver",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «المهن والوظائف»."
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "u1_s1_l6_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "teacher"
+        },
+        {
+          "id": "u1_s1_l6_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "dentist"
+        },
+        {
+          "id": "u1_s1_l6_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "fireman"
+        },
+        {
+          "id": "u1_s1_l6_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "policeman"
+        },
+        {
+          "id": "u1_s1_l6_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "pilot"
+        },
+        {
+          "id": "u1_s1_l6_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "doctor"
+        },
+        {
+          "id": "u1_s1_l6_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "painter"
+        },
+        {
+          "id": "u1_s1_l6_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "farmer"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "auto_spell_01",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "teacher",
+              "teaher",
+              "teaccher"
+            ],
+            "answer": "teacher",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_02",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "dentist",
+              "denist",
+              "denttist"
+            ],
+            "answer": "dentist",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_03",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "fireman",
+              "firman",
+              "fireeman"
+            ],
+            "answer": "fireman",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_04",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "policeman",
+              "polieman",
+              "policceman"
+            ],
+            "answer": "policeman",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_05",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "pilot",
+              "piot",
+              "pillot"
+            ],
+            "answer": "pilot",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "He is a doctor.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "She is a teacher.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "He is a farmer.",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u1_s1_l6_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 25
+      },
+      "source_tool_file": "unit1/section1/tool/4AP_U1_S1_L06_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "objectives_en": [
+        "Identify and name common occupations shown in the lesson.",
+        "Distinguish between different job words through pictures and spelling.",
+        "Use the article a before job nouns in simple naming sentences.",
+        "Build correct job words from letter groups."
+      ]
+    },
+    {
+      "lesson_id": "u1_s1_l7",
+      "lesson_order": 7,
+      "lesson_order_in_section": 7,
+      "section_id": "u1_s1",
+      "section_order": 1,
+      "section_title_en": "Section One: Family",
+      "section_title_ar": null,
+      "lesson_title_en": "A / An with Occupations",
+      "lesson_title_ar": "أداتا التنكير A / An مع المهن",
+      "objectives_ar": [
+        "يتعرف التلميذ على مفردات درس «أداتا التنكير A / An مع المهن» ويفهم معانيها في سياق بسيط.",
+        "يقرأ ويردد الكلمات والجمل النموذجية المستهدفة في الدرس.",
+        "يستعمل مفردات الدرس في جمل قصيرة مناسبة للسنة الرابعة ابتدائي.",
+        "يميز بين his وher ويستعملهما للتعبير عن الملكية للمذكر والمؤنث."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "miner",
+          "meaning_ar": "عامل منجم"
+        },
+        {
+          "word_en": "teacher",
+          "meaning_ar": "معلّم"
+        },
+        {
+          "word_en": "astronaut",
+          "meaning_ar": "رائد فضاء"
+        },
+        {
+          "word_en": "athlete",
+          "meaning_ar": "رياضي"
+        },
+        {
+          "word_en": "dentist",
+          "meaning_ar": "طبيب أسنان"
+        },
+        {
+          "word_en": "cook",
+          "meaning_ar": "طباخ"
+        },
+        {
+          "word_en": "architect",
+          "meaning_ar": "مهندس معماري"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "He is a teacher.",
+          "meaning_ar": "هو معلّم."
+        },
+        {
+          "sentence_en": "She is an architect.",
+          "meaning_ar": "هي مهندسة معمارية."
+        },
+        {
+          "sentence_en": "He is an astronaut.",
+          "meaning_ar": "هو رائد فضاء."
+        },
+        {
+          "sentence_en": "She is a dentist.",
+          "meaning_ar": "هي طبيبة أسنان."
+        },
+        {
+          "sentence_en": "a + consonant sound",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أداتا التنكير A / An مع المهن»."
+        },
+        {
+          "sentence_en": "an + vowel sound",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أداتا التنكير A / An مع المهن»."
+        },
+        {
+          "sentence_en": "a miner",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أداتا التنكير A / An مع المهن»."
+        },
+        {
+          "sentence_en": "a teacher",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أداتا التنكير A / An مع المهن»."
+        },
+        {
+          "sentence_en": "a dentist",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أداتا التنكير A / An مع المهن»."
+        },
+        {
+          "sentence_en": "a cook",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أداتا التنكير A / An مع المهن»."
+        },
+        {
+          "sentence_en": "an astronaut",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أداتا التنكير A / An مع المهن»."
+        },
+        {
+          "sentence_en": "an athlete",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أداتا التنكير A / An مع المهن»."
+        },
+        {
+          "sentence_en": "an architect",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أداتا التنكير A / An مع المهن»."
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "u1_s1_l7_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "miner"
+        },
+        {
+          "id": "u1_s1_l7_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "teacher"
+        },
+        {
+          "id": "u1_s1_l7_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "astronaut"
+        },
+        {
+          "id": "u1_s1_l7_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "athlete"
+        },
+        {
+          "id": "u1_s1_l7_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "dentist"
+        },
+        {
+          "id": "u1_s1_l7_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "cook"
+        },
+        {
+          "id": "u1_s1_l7_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "architect"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "auto_spell_01",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "miner",
+              "mier",
+              "minner"
+            ],
+            "answer": "miner",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_02",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "teacher",
+              "teaher",
+              "teaccher"
+            ],
+            "answer": "teacher",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_03",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "astronaut",
+              "astrnaut",
+              "astroonaut"
+            ],
+            "answer": "astronaut",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_04",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "athlete",
+              "athete",
+              "athllete"
+            ],
+            "answer": "athlete",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_05",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "dentist",
+              "denist",
+              "denttist"
+            ],
+            "answer": "dentist",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "He is a teacher.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "She is an architect.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "He is an astronaut.",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u1_s1_l7_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 25
+      },
+      "source_tool_file": "unit1/section1/tool/4AP_U1_S1_L07_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "objectives_en": [
+        "Use a before a singular job noun beginning with a consonant sound.",
+        "Use an before a singular job noun beginning with a vowel sound.",
+        "Classify occupation nouns according to a/an.",
+        "Read and produce short nominal sentences about jobs."
+      ]
+    },
+    {
+      "lesson_id": "u1_s1_l8",
+      "lesson_order": 8,
+      "lesson_order_in_section": 8,
+      "section_id": "u1_s1",
+      "section_order": 1,
+      "section_title_en": "Section One: Family",
+      "section_title_ar": null,
+      "lesson_title_en": "Workplace",
+      "lesson_title_ar": "مكان العمل",
+      "objectives_ar": [
+        "يتعرف التلميذ على مفردات درس «مكان العمل» ويفهم معانيها في سياق بسيط.",
+        "يقرأ ويردد الكلمات والجمل النموذجية المستهدفة في الدرس.",
+        "يستعمل مفردات الدرس في جمل قصيرة مناسبة للسنة الرابعة ابتدائي.",
+        "يميز بين his وher ويستعملهما للتعبير عن الملكية للمذكر والمؤنث."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "restaurant",
+          "meaning_ar": "مطعم"
+        },
+        {
+          "word_en": "farm",
+          "meaning_ar": "مزرعة"
+        },
+        {
+          "word_en": "hospital",
+          "meaning_ar": "مستشفى"
+        },
+        {
+          "word_en": "school",
+          "meaning_ar": "مدرسة"
+        },
+        {
+          "word_en": "workshop",
+          "meaning_ar": "ورشة"
+        },
+        {
+          "word_en": "police station",
+          "meaning_ar": "مركز الشرطة"
+        },
+        {
+          "word_en": "cook",
+          "meaning_ar": "طباخ"
+        },
+        {
+          "word_en": "farmer",
+          "meaning_ar": "فلاح"
+        },
+        {
+          "word_en": "doctor",
+          "meaning_ar": "طبيب"
+        },
+        {
+          "word_en": "teacher",
+          "meaning_ar": "معلّم"
+        },
+        {
+          "word_en": "carpenter",
+          "meaning_ar": "نجّار"
+        },
+        {
+          "word_en": "policeman",
+          "meaning_ar": "شرطي"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "The doctor works in a hospital.",
+          "meaning_ar": "الطبيب يعمل في مستشفى."
+        },
+        {
+          "sentence_en": "The teacher works in a school.",
+          "meaning_ar": "المعلّم يعمل في مدرسة."
+        },
+        {
+          "sentence_en": "The farmer works on a farm.",
+          "meaning_ar": "الفلاح يعمل في مزرعة."
+        },
+        {
+          "sentence_en": "A cook works in a restaurant.",
+          "meaning_ar": "الطباخ يعمل في مطعم."
+        },
+        {
+          "sentence_en": "A farmer works on a farm.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «مكان العمل»."
+        },
+        {
+          "sentence_en": "A doctor works in a hospital.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «مكان العمل»."
+        },
+        {
+          "sentence_en": "A teacher works in a school.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «مكان العمل»."
+        },
+        {
+          "sentence_en": "A carpenter works in a workshop.",
+          "meaning_ar": "النجّار يعمل في ورشة."
+        },
+        {
+          "sentence_en": "A policeman works in a police station.",
+          "meaning_ar": "الشرطي يعمل في مركز الشرطة."
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "u1_s1_l8_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "restaurant"
+        },
+        {
+          "id": "u1_s1_l8_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "farm"
+        },
+        {
+          "id": "u1_s1_l8_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "hospital"
+        },
+        {
+          "id": "u1_s1_l8_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "school"
+        },
+        {
+          "id": "u1_s1_l8_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "workshop"
+        },
+        {
+          "id": "u1_s1_l8_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "police station"
+        },
+        {
+          "id": "u1_s1_l8_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "cook"
+        },
+        {
+          "id": "u1_s1_l8_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "farmer"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "auto_spell_01",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "restaurant",
+              "restarant",
+              "restauurant"
+            ],
+            "answer": "restaurant",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_02",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "farm",
+              "fam",
+              "farrm"
+            ],
+            "answer": "farm",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_03",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "hospital",
+              "hosptal",
+              "hospiital"
+            ],
+            "answer": "hospital",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_04",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "school",
+              "schol",
+              "schoool"
+            ],
+            "answer": "school",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_05",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "workshop",
+              "workhop",
+              "worksshop"
+            ],
+            "answer": "workshop",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "The doctor works in a hospital.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "The teacher works in a school.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "The farmer works on a farm.",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u1_s1_l8_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 25
+      },
+      "source_tool_file": "unit1/section1/tool/4AP_U1_S1_L08_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "objectives_en": [
+        "Identify common workplaces.",
+        "Match occupations with their correct workplaces.",
+        "Understand the relationship between a job and where the person works.",
+        "Use simple job–workplace associations."
+      ]
+    },
+    {
+      "lesson_id": "u1_s1_l9",
+      "lesson_order": 9,
+      "lesson_order_in_section": 9,
+      "section_id": "u1_s1",
+      "section_order": 1,
+      "section_title_en": "Section One: Family",
+      "section_title_ar": null,
+      "lesson_title_en": "His / Her",
+      "lesson_title_ar": "الملكية – His / Her",
+      "objectives_ar": [
+        "يتعرف التلميذ على مفردات درس «الملكية – His / Her» ويفهم معانيها في سياق بسيط.",
+        "يقرأ ويردد الكلمات والجمل النموذجية المستهدفة في الدرس.",
+        "يستعمل مفردات الدرس في جمل قصيرة مناسبة للسنة الرابعة ابتدائي.",
+        "يميز بين his وher ويستعملهما للتعبير عن الملكية للمذكر والمؤنث."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "father",
+          "meaning_ar": "أب"
+        },
+        {
+          "word_en": "mother",
+          "meaning_ar": "أم"
+        },
+        {
+          "word_en": "brother",
+          "meaning_ar": "أخ"
+        },
+        {
+          "word_en": "sister",
+          "meaning_ar": "أخت"
+        },
+        {
+          "word_en": "uncle",
+          "meaning_ar": "عم / خال"
+        },
+        {
+          "word_en": "aunt",
+          "meaning_ar": "عمة / خالة"
+        },
+        {
+          "word_en": "architect",
+          "meaning_ar": "مهندس معماري"
+        },
+        {
+          "word_en": "farmer",
+          "meaning_ar": "فلاح"
+        },
+        {
+          "word_en": "doctor",
+          "meaning_ar": "طبيب"
+        },
+        {
+          "word_en": "dentist",
+          "meaning_ar": "طبيب أسنان"
+        },
+        {
+          "word_en": "stethoscope",
+          "meaning_ar": "سماعة الطبيب"
+        },
+        {
+          "word_en": "saw",
+          "meaning_ar": "منشار"
+        },
+        {
+          "word_en": "hairdryer",
+          "meaning_ar": "مجفف شعر"
+        },
+        {
+          "word_en": "watering can",
+          "meaning_ar": "مرشّ ماء"
+        },
+        {
+          "word_en": "teacher's bag",
+          "meaning_ar": "حقيبة المعلّم"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "This is my father. He is a farmer. This is his fork.",
+          "meaning_ar": "جملة للتعريف بشيء في درس «الملكية – His / Her»."
+        },
+        {
+          "sentence_en": "This is my aunt. She is a hairdresser. This is her hairdryer.",
+          "meaning_ar": "جملة للتعريف بشيء في درس «الملكية – His / Her»."
+        },
+        {
+          "sentence_en": "This is my cousin. She is a doctor. This is her stethoscope.",
+          "meaning_ar": "جملة للتعريف بشيء في درس «الملكية – His / Her»."
+        },
+        {
+          "sentence_en": "He → his",
+          "meaning_ar": "He تتحول إلى his للتعبير عن الملكية للمذكر."
+        },
+        {
+          "sentence_en": "She → her",
+          "meaning_ar": "She تتحول إلى her للتعبير عن الملكية للمؤنث."
+        },
+        {
+          "sentence_en": "This is my father. His job is ...",
+          "meaning_ar": "جملة للتعريف بشيء في درس «الملكية – His / Her»."
+        },
+        {
+          "sentence_en": "This is my mother. Her job is ...",
+          "meaning_ar": "جملة للتعريف بشيء في درس «الملكية – His / Her»."
+        },
+        {
+          "sentence_en": "His name is ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «الملكية – His / Her»."
+        },
+        {
+          "sentence_en": "Her name is ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «الملكية – His / Her»."
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "u1_s1_l9_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "father"
+        },
+        {
+          "id": "u1_s1_l9_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "mother"
+        },
+        {
+          "id": "u1_s1_l9_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "brother"
+        },
+        {
+          "id": "u1_s1_l9_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "sister"
+        },
+        {
+          "id": "u1_s1_l9_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "uncle"
+        },
+        {
+          "id": "u1_s1_l9_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "aunt"
+        },
+        {
+          "id": "u1_s1_l9_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "architect"
+        },
+        {
+          "id": "u1_s1_l9_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "farmer"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "auto_spell_01",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "father",
+              "fater",
+              "fathher"
+            ],
+            "answer": "father",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_02",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "mother",
+              "moter",
+              "mothher"
+            ],
+            "answer": "mother",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_03",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "brother",
+              "broher",
+              "brotther"
+            ],
+            "answer": "brother",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_04",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "sister",
+              "siser",
+              "sistter"
+            ],
+            "answer": "sister",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_05",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "uncle",
+              "unle",
+              "unccle"
+            ],
+            "answer": "uncle",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "This is my father. He is a farmer. This is his fork.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "This is my aunt. She is a hairdresser. This is her hairdryer.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "This is my cousin. She is a doctor. This is her stethoscope.",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u1_s1_l9_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 25
+      },
+      "source_tool_file": "unit1/section1/tool/4AP_U1_S1_L09_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "objectives_en": [
+        "Distinguish between he and she.",
+        "Use his for something belonging to a male person.",
+        "Use her for something belonging to a female person.",
+        "Connect a family member, occupation and job-related object in short sentences."
+      ]
+    },
+    {
+      "lesson_id": "u1_s1_l10",
+      "lesson_order": 10,
+      "lesson_order_in_section": 10,
+      "section_id": "u1_s1",
+      "section_order": 1,
+      "section_title_en": "Section One: Family",
+      "section_title_ar": null,
+      "lesson_title_en": "Who – What – Where – How Old",
+      "lesson_title_ar": "أدوات السؤال: Who / What / Where / How old",
+      "objectives_ar": [
+        "يتعرف التلميذ على مفردات درس «أدوات السؤال: Who / What / Where / How old» ويفهم معانيها في سياق بسيط.",
+        "يقرأ ويردد الكلمات والجمل النموذجية المستهدفة في الدرس.",
+        "يستعمل مفردات الدرس في جمل قصيرة مناسبة للسنة الرابعة ابتدائي.",
+        "يميز بين his وher ويستعملهما للتعبير عن الملكية للمذكر والمؤنث.",
+        "يستعمل أدوات السؤال المناسبة للسؤال عن الشخص والمعلومة والمكان والعمر."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "who",
+          "meaning_ar": "من"
+        },
+        {
+          "word_en": "what",
+          "meaning_ar": "ماذا / ما"
+        },
+        {
+          "word_en": "where",
+          "meaning_ar": "أين"
+        },
+        {
+          "word_en": "how old",
+          "meaning_ar": "كم العمر"
+        },
+        {
+          "word_en": "uncle",
+          "meaning_ar": "عم / خال"
+        },
+        {
+          "word_en": "teacher",
+          "meaning_ar": "معلّم"
+        },
+        {
+          "word_en": "city",
+          "meaning_ar": "مدينة"
+        },
+        {
+          "word_en": "Batna",
+          "meaning_ar": "باتنة"
+        },
+        {
+          "word_en": "age",
+          "meaning_ar": "العمر"
+        },
+        {
+          "word_en": "job",
+          "meaning_ar": "مهنة"
+        },
+        {
+          "word_en": "family relationship",
+          "meaning_ar": "صلة القرابة"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "Who is Mohamed? He is my uncle.",
+          "meaning_ar": "من هو محمد؟ إنه عمي / خالي."
+        },
+        {
+          "sentence_en": "What is his job? He is a teacher.",
+          "meaning_ar": "ما مهنته؟ إنه معلّم."
+        },
+        {
+          "sentence_en": "Where does he live? He lives in Batna.",
+          "meaning_ar": "أين يسكن؟ يسكن في باتنة."
+        },
+        {
+          "sentence_en": "How old is he? He is 30 years old.",
+          "meaning_ar": "كم عمره؟ عمره 30 سنة."
+        },
+        {
+          "sentence_en": "Who is ...?",
+          "meaning_ar": "من هو / هي ...؟"
+        },
+        {
+          "sentence_en": "What is ...?",
+          "meaning_ar": "ما ...؟"
+        },
+        {
+          "sentence_en": "Where does ... live?",
+          "meaning_ar": "أين يسكن / تسكن ...؟"
+        },
+        {
+          "sentence_en": "How old is ...?",
+          "meaning_ar": "كم عمر ...؟"
+        },
+        {
+          "sentence_en": "He is ...",
+          "meaning_ar": "هو ..."
+        },
+        {
+          "sentence_en": "He lives in ...",
+          "meaning_ar": "هو يسكن في ..."
+        },
+        {
+          "sentence_en": "He is ... years old.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أدوات السؤال: Who / What / Where / How old»."
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "u1_s1_l10_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "who"
+        },
+        {
+          "id": "u1_s1_l10_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "what"
+        },
+        {
+          "id": "u1_s1_l10_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "where"
+        },
+        {
+          "id": "u1_s1_l10_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "how old"
+        },
+        {
+          "id": "u1_s1_l10_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "uncle"
+        },
+        {
+          "id": "u1_s1_l10_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "teacher"
+        },
+        {
+          "id": "u1_s1_l10_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "city"
+        },
+        {
+          "id": "u1_s1_l10_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Batna"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "auto_spell_01",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "who",
+              "wo",
+              "whho"
+            ],
+            "answer": "who",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_02",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "what",
+              "wht",
+              "whaat"
+            ],
+            "answer": "what",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_03",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "where",
+              "whre",
+              "wheere"
+            ],
+            "answer": "where",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_04",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "how old",
+              "howold",
+              "how  old"
+            ],
+            "answer": "how old",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_05",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "uncle",
+              "unle",
+              "unccle"
+            ],
+            "answer": "uncle",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "Who is Mohamed? He is my uncle.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "What is his job? He is a teacher.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "Where does he live? He lives in Batna.",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u1_s1_l10_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 25
+      },
+      "source_tool_file": "unit1/section1/tool/4AP_U1_S1_L10_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "objectives_en": [
+        "Understand and distinguish the question words who, what, where and how old.",
+        "Ask about a person, a job/name, a place of residence and age.",
+        "Answer simple questions about family members using short correct sentences.",
+        "Extract personal information from a short family-related text and organize it in a table."
+      ]
+    },
+    {
+      "lesson_id": "u1_s1_l11",
+      "lesson_order": 11,
+      "lesson_order_in_section": 11,
+      "section_id": "u1_s1",
+      "section_order": 1,
+      "section_title_en": "Section One: Family",
+      "section_title_ar": null,
+      "lesson_title_en": "I Read and Do – Family Jobs",
+      "lesson_title_ar": "أقرأ وأنجز – مهن العائلة",
+      "objectives_ar": [
+        "يقرأ التلميذ نصًا أو حوارًا قصيرًا مرتبطًا بموضوع «أقرأ وأنجز – مهن العائلة» ويفهم فكرته الأساسية.",
+        "يستخرج معلومات مباشرة من النص ويجيب عن أسئلة فهم مناسبة لمستواه.",
+        "يوظف مفردات الدرس والتراكيب التي سبق تقديمها في إجابات قصيرة.",
+        "ينجز نشاطًا تطبيقيًا يثبت فهمه دون إدخال قواعد أو مفردات أساسية من درس لاحق."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "grandfather",
+          "meaning_ar": "جد"
+        },
+        {
+          "word_en": "farm",
+          "meaning_ar": "مزرعة"
+        },
+        {
+          "word_en": "farmer",
+          "meaning_ar": "فلاح"
+        },
+        {
+          "word_en": "raises animals",
+          "meaning_ar": "يربّي الحيوانات"
+        },
+        {
+          "word_en": "carpenter",
+          "meaning_ar": "نجّار"
+        },
+        {
+          "word_en": "workshop",
+          "meaning_ar": "ورشة"
+        },
+        {
+          "word_en": "tables",
+          "meaning_ar": "طاولات"
+        },
+        {
+          "word_en": "chairs",
+          "meaning_ar": "كراسٍ"
+        },
+        {
+          "word_en": "cook",
+          "meaning_ar": "طباخ"
+        },
+        {
+          "word_en": "nurse",
+          "meaning_ar": "ممرضة"
+        },
+        {
+          "word_en": "teacher",
+          "meaning_ar": "معلّم"
+        },
+        {
+          "word_en": "dentist",
+          "meaning_ar": "طبيب أسنان"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "My grandfather is a farmer. He works on a farm.",
+          "meaning_ar": "جدي فلاح. يعمل في مزرعة."
+        },
+        {
+          "sentence_en": "Mustapha's father is a carpenter. He works in his workshop.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – مهن العائلة»."
+        },
+        {
+          "sentence_en": "He makes tables and chairs.",
+          "meaning_ar": "هو يصنع الطاولات والكراسي."
+        },
+        {
+          "sentence_en": "My aunt is a nurse. She gives injections.",
+          "meaning_ar": "عمتي / خالتي ممرضة. تعطي الحقن."
+        },
+        {
+          "sentence_en": "This is the farm of my grandfather.",
+          "meaning_ar": "جملة للتعريف بشيء في درس «أقرأ وأنجز – مهن العائلة»."
+        },
+        {
+          "sentence_en": "He is a farmer.",
+          "meaning_ar": "هو فلاح."
+        },
+        {
+          "sentence_en": "He raises animals.",
+          "meaning_ar": "هو يربّي الحيوانات."
+        },
+        {
+          "sentence_en": "My ... is a ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – مهن العائلة»."
+        },
+        {
+          "sentence_en": "He/She works in ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – مهن العائلة»."
+        },
+        {
+          "sentence_en": "He/She makes ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – مهن العائلة»."
+        },
+        {
+          "sentence_en": "He/She gives ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – مهن العائلة»."
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "u1_s1_l11_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "grandfather"
+        },
+        {
+          "id": "u1_s1_l11_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "farm"
+        },
+        {
+          "id": "u1_s1_l11_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "farmer"
+        },
+        {
+          "id": "u1_s1_l11_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "raises animals"
+        },
+        {
+          "id": "u1_s1_l11_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "carpenter"
+        },
+        {
+          "id": "u1_s1_l11_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "workshop"
+        },
+        {
+          "id": "u1_s1_l11_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "tables"
+        },
+        {
+          "id": "u1_s1_l11_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "chairs"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "auto_spell_01",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "grandfather",
+              "grandather",
+              "grandffather"
+            ],
+            "answer": "grandfather",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_02",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "farm",
+              "fam",
+              "farrm"
+            ],
+            "answer": "farm",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_03",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "farmer",
+              "farer",
+              "farmmer"
+            ],
+            "answer": "farmer",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_04",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "raises animals",
+              "raises nimals",
+              "raises aanimals"
+            ],
+            "answer": "raises animals",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_05",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "carpenter",
+              "carpnter",
+              "carpeenter"
+            ],
+            "answer": "carpenter",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "My grandfather is a farmer. He works on a farm.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "Mustapha's father is a carpenter. He works in his workshop.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "He makes tables and chairs.",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u1_s1_l11_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 25
+      },
+      "source_tool_file": "unit1/section1/tool/4AP_U1_S1_L11_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "objectives_en": [
+        "Read a short text about a family member and identify relationship, job and workplace/context.",
+        "Distinguish correct from incorrect statements about a short text.",
+        "Complete a short paragraph about a family member using familiar occupation vocabulary.",
+        "Consolidate previously learned family and job vocabulary."
+      ]
+    },
+    {
+      "lesson_id": "u1_s1_l12",
+      "lesson_order": 12,
+      "lesson_order_in_section": 12,
+      "section_id": "u1_s1",
+      "section_order": 1,
+      "section_title_en": "Section One: Family",
+      "section_title_ar": null,
+      "lesson_title_en": "My Handwriting",
+      "lesson_title_ar": "خطّي",
+      "objectives_ar": [
+        "ينسخ التلميذ كلمات وجمل درس «خطّي» بخط واضح.",
+        "يحافظ على ترتيب الحروف والمسافات بين الكلمات.",
+        "يراعي الحرف الكبير وعلامة الترقيم عندما يتطلب النموذج ذلك.",
+        "يثبت تهجئة مفردات الدرس من خلال النسخ وإعادة البناء."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "mother",
+          "meaning_ar": "أم"
+        },
+        {
+          "word_en": "father",
+          "meaning_ar": "أب"
+        },
+        {
+          "word_en": "uncle",
+          "meaning_ar": "عم / خال"
+        },
+        {
+          "word_en": "aunt",
+          "meaning_ar": "عمة / خالة"
+        },
+        {
+          "word_en": "cousin",
+          "meaning_ar": "ابن / بنت العم أو الخال"
+        },
+        {
+          "word_en": "teacher",
+          "meaning_ar": "معلّم"
+        },
+        {
+          "word_en": "dentist",
+          "meaning_ar": "طبيب أسنان"
+        },
+        {
+          "word_en": "cook",
+          "meaning_ar": "طباخ"
+        },
+        {
+          "word_en": "nurse",
+          "meaning_ar": "ممرضة"
+        },
+        {
+          "word_en": "carpenter",
+          "meaning_ar": "نجّار"
+        },
+        {
+          "word_en": "name",
+          "meaning_ar": "الاسم"
+        },
+        {
+          "word_en": "food",
+          "meaning_ar": "طعام"
+        },
+        {
+          "word_en": "injections",
+          "meaning_ar": "حقن"
+        },
+        {
+          "word_en": "tables",
+          "meaning_ar": "طاولات"
+        },
+        {
+          "word_en": "chairs",
+          "meaning_ar": "كراسٍ"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "My mother is a teacher.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «خطّي»."
+        },
+        {
+          "sentence_en": "Her name is Amel.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «خطّي»."
+        },
+        {
+          "sentence_en": "My father is a dentist.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «خطّي»."
+        },
+        {
+          "sentence_en": "His name is Mohamed.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «خطّي»."
+        },
+        {
+          "sentence_en": "My uncle is a cook.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «خطّي»."
+        },
+        {
+          "sentence_en": "He cooks delicious food.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «خطّي»."
+        },
+        {
+          "sentence_en": "My aunt is a nurse.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «خطّي»."
+        },
+        {
+          "sentence_en": "She gives injections.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «خطّي»."
+        },
+        {
+          "sentence_en": "My cousin is a carpenter.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «خطّي»."
+        },
+        {
+          "sentence_en": "He makes tables and chairs.",
+          "meaning_ar": "هو يصنع الطاولات والكراسي."
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "u1_s1_l12_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "mother"
+        },
+        {
+          "id": "u1_s1_l12_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "father"
+        },
+        {
+          "id": "u1_s1_l12_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "uncle"
+        },
+        {
+          "id": "u1_s1_l12_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "aunt"
+        },
+        {
+          "id": "u1_s1_l12_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "cousin"
+        },
+        {
+          "id": "u1_s1_l12_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "teacher"
+        },
+        {
+          "id": "u1_s1_l12_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "dentist"
+        },
+        {
+          "id": "u1_s1_l12_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "cook"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "auto_spell_01",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "mother",
+              "moter",
+              "mothher"
+            ],
+            "answer": "mother",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_02",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "father",
+              "fater",
+              "fathher"
+            ],
+            "answer": "father",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_03",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "uncle",
+              "unle",
+              "unccle"
+            ],
+            "answer": "uncle",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_04",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "aunt",
+              "aut",
+              "aunnt"
+            ],
+            "answer": "aunt",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_05",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "cousin",
+              "couin",
+              "coussin"
+            ],
+            "answer": "cousin",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "My mother is a teacher.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "Her name is Amel.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "My father is a dentist.",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u1_s1_l12_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 25
+      },
+      "source_tool_file": "unit1/section1/tool/4AP_U1_S1_L12_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "objectives_en": [
+        "Copy complete sentences accurately using clear, legible handwriting.",
+        "Consolidate sentence patterns from Section One: family members, occupations, names and job actions.",
+        "Respect capitalization, spacing and full stops while copying.",
+        "Reinforce he/his and she/her through meaningful model sentences."
+      ]
+    },
+    {
+      "lesson_id": "u1_s2_l1",
+      "lesson_order": 13,
+      "lesson_order_in_section": 1,
+      "section_id": "u1_s2",
+      "section_order": 2,
+      "section_title_en": "Section Two: Friends",
+      "section_title_ar": null,
+      "lesson_title_en": "My Friends and I",
+      "lesson_title_ar": "أصدقائي وأنا",
+      "objectives_ar": [
+        "يتعرف التلميذ على مفردات درس «أصدقائي وأنا» ويفهم معانيها في سياق بسيط.",
+        "يقرأ ويردد الكلمات والجمل النموذجية المستهدفة في الدرس.",
+        "يستعمل مفردات الدرس في جمل قصيرة مناسبة للسنة الرابعة ابتدائي."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "friend",
+          "meaning_ar": "صديق"
+        },
+        {
+          "word_en": "Algeria",
+          "meaning_ar": "الجزائر"
+        },
+        {
+          "word_en": "Britain",
+          "meaning_ar": "بريطانيا"
+        },
+        {
+          "word_en": "Algerian",
+          "meaning_ar": "جزائري"
+        },
+        {
+          "word_en": "British",
+          "meaning_ar": "بريطاني"
+        },
+        {
+          "word_en": "Arabic",
+          "meaning_ar": "اللغة العربية"
+        },
+        {
+          "word_en": "Tamazight",
+          "meaning_ar": "الأمازيغية"
+        },
+        {
+          "word_en": "English",
+          "meaning_ar": "اللغة الإنجليزية"
+        },
+        {
+          "word_en": "country",
+          "meaning_ar": "البلد"
+        },
+        {
+          "word_en": "nationality",
+          "meaning_ar": "الجنسية"
+        },
+        {
+          "word_en": "language",
+          "meaning_ar": "اللغة"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "I am from Algeria.",
+          "meaning_ar": "أنا من الجزائر."
+        },
+        {
+          "sentence_en": "I am Algerian.",
+          "meaning_ar": "أنا جزائري."
+        },
+        {
+          "sentence_en": "I speak Arabic, Tamazight and English.",
+          "meaning_ar": "أتكلم العربية والأمازيغية والإنجليزية."
+        },
+        {
+          "sentence_en": "She is from Britain.",
+          "meaning_ar": "هي من بريطانيا."
+        },
+        {
+          "sentence_en": "She is British.",
+          "meaning_ar": "هي بريطانية."
+        },
+        {
+          "sentence_en": "She speaks English.",
+          "meaning_ar": "هي تتكلم الإنجليزية."
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "u1_s2_l1_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "friend"
+        },
+        {
+          "id": "u1_s2_l1_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Algeria"
+        },
+        {
+          "id": "u1_s2_l1_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Britain"
+        },
+        {
+          "id": "u1_s2_l1_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Algerian"
+        },
+        {
+          "id": "u1_s2_l1_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "British"
+        },
+        {
+          "id": "u1_s2_l1_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Arabic"
+        },
+        {
+          "id": "u1_s2_l1_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Tamazight"
+        },
+        {
+          "id": "u1_s2_l1_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "English"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "auto_spell_01",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "friend",
+              "frind",
+              "frieend"
+            ],
+            "answer": "friend",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_02",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "Algeria",
+              "Algria",
+              "Algeeria"
+            ],
+            "answer": "Algeria",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_03",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "Britain",
+              "Briain",
+              "Brittain"
+            ],
+            "answer": "Britain",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_04",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "Algerian",
+              "Algeian",
+              "Algerrian"
+            ],
+            "answer": "Algerian",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_05",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "British",
+              "Briish",
+              "Brittish"
+            ],
+            "answer": "British",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "I am from Algeria.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "I am Algerian.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "I speak Arabic, Tamazight and English.",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u1_s2_l1_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 25
+      },
+      "source_tool_file": "unit1/section2/tool/4AP_U1_S2_L01_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "objectives_en": [
+        "Introduce oneself and a friend using country, nationality and language.",
+        "Distinguish country, nationality and language.",
+        "Use I am from..., I am..., I speak... and corresponding he/she forms.",
+        "Extract information from a short dialogue into a table."
+      ]
+    },
+    {
+      "lesson_id": "u1_s2_l2",
+      "lesson_order": 14,
+      "lesson_order_in_section": 2,
+      "section_id": "u1_s2",
+      "section_order": 2,
+      "section_title_en": "Section Two: Friends",
+      "section_title_ar": null,
+      "lesson_title_en": "Countries and Nationalities",
+      "lesson_title_ar": "البلدان والجنسيات",
+      "objectives_ar": [
+        "يتعرف التلميذ على مفردات درس «البلدان والجنسيات» ويفهم معانيها في سياق بسيط.",
+        "يقرأ ويردد الكلمات والجمل النموذجية المستهدفة في الدرس.",
+        "يستعمل مفردات الدرس في جمل قصيرة مناسبة للسنة الرابعة ابتدائي.",
+        "يميز بين his وher ويستعملهما للتعبير عن الملكية للمذكر والمؤنث.",
+        "يستعمل أدوات السؤال المناسبة للسؤال عن الشخص والمعلومة والمكان والعمر."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "Algeria",
+          "meaning_ar": "الجزائر"
+        },
+        {
+          "word_en": "Britain",
+          "meaning_ar": "بريطانيا"
+        },
+        {
+          "word_en": "Egypt",
+          "meaning_ar": "مصر"
+        },
+        {
+          "word_en": "The U.S.A",
+          "meaning_ar": "الولايات المتحدة الأمريكية"
+        },
+        {
+          "word_en": "China",
+          "meaning_ar": "الصين"
+        },
+        {
+          "word_en": "France",
+          "meaning_ar": "فرنسا"
+        },
+        {
+          "word_en": "Algerian",
+          "meaning_ar": "جزائري"
+        },
+        {
+          "word_en": "British",
+          "meaning_ar": "بريطاني"
+        },
+        {
+          "word_en": "Egyptian",
+          "meaning_ar": "مصري"
+        },
+        {
+          "word_en": "American",
+          "meaning_ar": "أمريكي"
+        },
+        {
+          "word_en": "Chinese",
+          "meaning_ar": "صيني"
+        },
+        {
+          "word_en": "French",
+          "meaning_ar": "فرنسي"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "Where are you from?",
+          "meaning_ar": "من أين أنت؟"
+        },
+        {
+          "sentence_en": "I am from Algeria.",
+          "meaning_ar": "أنا من الجزائر."
+        },
+        {
+          "sentence_en": "I am Algerian.",
+          "meaning_ar": "أنا جزائري."
+        },
+        {
+          "sentence_en": "Algeria → Algerian",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «البلدان والجنسيات»."
+        },
+        {
+          "sentence_en": "Britain → British",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «البلدان والجنسيات»."
+        },
+        {
+          "sentence_en": "France → French",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «البلدان والجنسيات»."
+        },
+        {
+          "sentence_en": "China → Chinese",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «البلدان والجنسيات»."
+        },
+        {
+          "sentence_en": "Egypt → Egyptian",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «البلدان والجنسيات»."
+        },
+        {
+          "sentence_en": "The U.S.A → American",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «البلدان والجنسيات»."
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "u1_s2_l2_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Algeria"
+        },
+        {
+          "id": "u1_s2_l2_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Britain"
+        },
+        {
+          "id": "u1_s2_l2_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Egypt"
+        },
+        {
+          "id": "u1_s2_l2_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "The U.S.A"
+        },
+        {
+          "id": "u1_s2_l2_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "China"
+        },
+        {
+          "id": "u1_s2_l2_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "France"
+        },
+        {
+          "id": "u1_s2_l2_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Algerian"
+        },
+        {
+          "id": "u1_s2_l2_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "British"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "auto_spell_01",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "Algeria",
+              "Algria",
+              "Algeeria"
+            ],
+            "answer": "Algeria",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_02",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "Britain",
+              "Briain",
+              "Brittain"
+            ],
+            "answer": "Britain",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_03",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "Egypt",
+              "Egpt",
+              "Egyypt"
+            ],
+            "answer": "Egypt",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_04",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "The U.S.A",
+              "The .S.A",
+              "The UU.S.A"
+            ],
+            "answer": "The U.S.A",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_05",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "China",
+              "Chna",
+              "Chiina"
+            ],
+            "answer": "China",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "Where are you from?",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "I am from Algeria.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "I am Algerian.",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u1_s2_l2_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 25
+      },
+      "source_tool_file": "unit1/section2/tool/4AP_U1_S2_L02_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "objectives_en": [
+        "Recognize selected countries and flags.",
+        "Use the matching nationality adjectives.",
+        "Answer Where are you from?",
+        "Notice nationality forms such as -ian, -ese and -ish."
+      ]
+    },
+    {
+      "lesson_id": "u1_s2_l3",
+      "lesson_order": 15,
+      "lesson_order_in_section": 3,
+      "section_id": "u1_s2",
+      "section_order": 2,
+      "section_title_en": "Section Two: Friends",
+      "section_title_ar": null,
+      "lesson_title_en": "Languages",
+      "lesson_title_ar": "اللغات",
+      "objectives_ar": [
+        "يتعرف التلميذ على مفردات درس «اللغات» ويفهم معانيها في سياق بسيط.",
+        "يقرأ ويردد الكلمات والجمل النموذجية المستهدفة في الدرس.",
+        "يستعمل مفردات الدرس في جمل قصيرة مناسبة للسنة الرابعة ابتدائي.",
+        "يميز بين his وher ويستعملهما للتعبير عن الملكية للمذكر والمؤنث.",
+        "يستعمل أدوات السؤال المناسبة للسؤال عن الشخص والمعلومة والمكان والعمر."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "English",
+          "meaning_ar": "اللغة الإنجليزية"
+        },
+        {
+          "word_en": "Arabic",
+          "meaning_ar": "اللغة العربية"
+        },
+        {
+          "word_en": "French",
+          "meaning_ar": "فرنسي"
+        },
+        {
+          "word_en": "Chinese",
+          "meaning_ar": "صيني"
+        },
+        {
+          "word_en": "American",
+          "meaning_ar": "أمريكي"
+        },
+        {
+          "word_en": "British",
+          "meaning_ar": "بريطاني"
+        },
+        {
+          "word_en": "Algerian",
+          "meaning_ar": "جزائري"
+        },
+        {
+          "word_en": "speak",
+          "meaning_ar": "يتكلم"
+        },
+        {
+          "word_en": "speaks",
+          "meaning_ar": "يتكلم"
+        },
+        {
+          "word_en": "language",
+          "meaning_ar": "اللغة"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "Where are you from?",
+          "meaning_ar": "من أين أنت؟"
+        },
+        {
+          "sentence_en": "What nationality are you?",
+          "meaning_ar": "ما جنسيتك؟"
+        },
+        {
+          "sentence_en": "What language do you speak?",
+          "meaning_ar": "ما اللغة التي تتكلمها؟"
+        },
+        {
+          "sentence_en": "I speak Arabic.",
+          "meaning_ar": "أتكلم العربية."
+        },
+        {
+          "sentence_en": "He speaks English.",
+          "meaning_ar": "هو يتكلم الإنجليزية."
+        },
+        {
+          "sentence_en": "She speaks French.",
+          "meaning_ar": "هي تتكلم الفرنسية."
+        },
+        {
+          "sentence_en": "She speaks Chinese.",
+          "meaning_ar": "هي تتكلم الصينية."
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "u1_s2_l3_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "English"
+        },
+        {
+          "id": "u1_s2_l3_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Arabic"
+        },
+        {
+          "id": "u1_s2_l3_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "French"
+        },
+        {
+          "id": "u1_s2_l3_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Chinese"
+        },
+        {
+          "id": "u1_s2_l3_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "American"
+        },
+        {
+          "id": "u1_s2_l3_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "British"
+        },
+        {
+          "id": "u1_s2_l3_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Algerian"
+        },
+        {
+          "id": "u1_s2_l3_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "speak"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "auto_spell_01",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "English",
+              "Engish",
+              "Engllish"
+            ],
+            "answer": "English",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_02",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "Arabic",
+              "Araic",
+              "Arabbic"
+            ],
+            "answer": "Arabic",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_03",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "French",
+              "Frech",
+              "Frennch"
+            ],
+            "answer": "French",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_04",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "Chinese",
+              "Chiese",
+              "Chinnese"
+            ],
+            "answer": "Chinese",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_05",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "American",
+              "Amercan",
+              "Ameriican"
+            ],
+            "answer": "American",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "Where are you from?",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "What nationality are you?",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "What language do you speak?",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u1_s2_l3_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 25
+      },
+      "source_tool_file": "unit1/section2/tool/4AP_U1_S2_L03_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "objectives_en": [
+        "Ask and answer about country, nationality and language.",
+        "Use speak/speaks with languages.",
+        "Read short descriptions and judge information.",
+        "Match people with languages."
+      ]
+    },
+    {
+      "lesson_id": "u1_s2_l4",
+      "lesson_order": 16,
+      "lesson_order_in_section": 4,
+      "section_id": "u1_s2",
+      "section_order": 2,
+      "section_title_en": "Section Two: Friends",
+      "section_title_ar": null,
+      "lesson_title_en": "Phonics – /ʃ/ and /tʃ/",
+      "lesson_title_ar": "الصوتيات – /ʃ/ و/tʃ/",
+      "objectives_ar": [
+        "يتعرف التلميذ على الصوت المستهدف ويميزه بصريًا داخل الكلمات.",
+        "يربط الصوت بالتهجئة والحروف التي تمثله في كلمات الدرس.",
+        "يميز كلمات الصوت المستهدف من الكلمات المشتتة.",
+        "يقرأ كلمات الدرس الصوتية قراءة صحيحة ويطبقها في نشاط قصير."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "English",
+          "meaning_ar": "اللغة الإنجليزية"
+        },
+        {
+          "word_en": "she",
+          "meaning_ar": "هي"
+        },
+        {
+          "word_en": "British",
+          "meaning_ar": "بريطاني"
+        },
+        {
+          "word_en": "shape",
+          "meaning_ar": "شكل"
+        },
+        {
+          "word_en": "French",
+          "meaning_ar": "فرنسي"
+        },
+        {
+          "word_en": "chair",
+          "meaning_ar": "كرسي"
+        },
+        {
+          "word_en": "China",
+          "meaning_ar": "الصين"
+        },
+        {
+          "word_en": "change",
+          "meaning_ar": "يغيّر"
+        },
+        {
+          "word_en": "fish",
+          "meaning_ar": "سمك"
+        },
+        {
+          "word_en": "dish",
+          "meaning_ar": "طبق"
+        },
+        {
+          "word_en": "shark",
+          "meaning_ar": "قرش"
+        },
+        {
+          "word_en": "cheese",
+          "meaning_ar": "جبن"
+        },
+        {
+          "word_en": "chicken",
+          "meaning_ar": "دجاج"
+        },
+        {
+          "word_en": "child",
+          "meaning_ar": "طفل"
+        },
+        {
+          "word_en": "Chinese",
+          "meaning_ar": "صيني"
+        },
+        {
+          "word_en": "school",
+          "meaning_ar": "مدرسة"
+        },
+        {
+          "word_en": "brother",
+          "meaning_ar": "أخ"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "/ʃ/: English, she, British, shape, fish, dish, shark",
+          "meaning_ar": "كلمات تحتوي على الصوت /ʃ/."
+        },
+        {
+          "sentence_en": "/tʃ/: French, chair, China, change, cheese, chicken, child, Chinese",
+          "meaning_ar": "كلمات تحتوي على الصوت /tʃ/."
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "u1_s2_l4_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "English"
+        },
+        {
+          "id": "u1_s2_l4_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "she"
+        },
+        {
+          "id": "u1_s2_l4_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "British"
+        },
+        {
+          "id": "u1_s2_l4_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "shape"
+        },
+        {
+          "id": "u1_s2_l4_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "French"
+        },
+        {
+          "id": "u1_s2_l4_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "chair"
+        },
+        {
+          "id": "u1_s2_l4_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "China"
+        },
+        {
+          "id": "u1_s2_l4_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "change"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "auto_spell_01",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "English",
+              "Engish",
+              "Engllish"
+            ],
+            "answer": "English",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_02",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "she",
+              "se",
+              "shhe"
+            ],
+            "answer": "she",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_03",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "British",
+              "Briish",
+              "Brittish"
+            ],
+            "answer": "British",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_04",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "shape",
+              "shpe",
+              "shaape"
+            ],
+            "answer": "shape",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_05",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "French",
+              "Frech",
+              "Frennch"
+            ],
+            "answer": "French",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "/ʃ/: English, she, British, shape, fish, dish, shark",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "/tʃ/: French, chair, China, change, cheese, chicken, child, Chinese",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u1_s2_l4_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 25
+      },
+      "source_tool_file": "unit1/section2/tool/4AP_U1_S2_L04_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "objectives_en": [
+        "Recognize /ʃ/ commonly represented by sh.",
+        "Recognize /tʃ/ commonly represented by ch.",
+        "Distinguish words with /ʃ/ and /tʃ/.",
+        "Read familiar unit words containing the target sounds."
+      ]
+    },
+    {
+      "lesson_id": "u1_s2_l5",
+      "lesson_order": 17,
+      "lesson_order_in_section": 5,
+      "section_id": "u1_s2",
+      "section_order": 2,
+      "section_title_en": "Section Two: Friends",
+      "section_title_ar": null,
+      "lesson_title_en": "Yes / No Questions",
+      "lesson_title_ar": "أسئلة نعم / لا",
+      "objectives_ar": [
+        "يتعرف التلميذ على مفردات درس «أسئلة نعم / لا» ويفهم معانيها في سياق بسيط.",
+        "يقرأ ويردد الكلمات والجمل النموذجية المستهدفة في الدرس.",
+        "يستعمل مفردات الدرس في جمل قصيرة مناسبة للسنة الرابعة ابتدائي.",
+        "يميز بين his وher ويستعملهما للتعبير عن الملكية للمذكر والمؤنث.",
+        "يفهم أسئلة نعم/لا ويختار الجواب القصير المناسب لها."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "dentist",
+          "meaning_ar": "طبيب أسنان"
+        },
+        {
+          "word_en": "doctor",
+          "meaning_ar": "طبيب"
+        },
+        {
+          "word_en": "farmer",
+          "meaning_ar": "فلاح"
+        },
+        {
+          "word_en": "pupil",
+          "meaning_ar": "تلميذ"
+        },
+        {
+          "word_en": "nurse",
+          "meaning_ar": "ممرضة"
+        },
+        {
+          "word_en": "father",
+          "meaning_ar": "أب"
+        },
+        {
+          "word_en": "China",
+          "meaning_ar": "الصين"
+        },
+        {
+          "word_en": "Chinese",
+          "meaning_ar": "صيني"
+        },
+        {
+          "word_en": "Algeria",
+          "meaning_ar": "الجزائر"
+        },
+        {
+          "word_en": "Tunisian",
+          "meaning_ar": "تونسي"
+        },
+        {
+          "word_en": "Egyptian",
+          "meaning_ar": "مصري"
+        },
+        {
+          "word_en": "clinic",
+          "meaning_ar": "عيادة"
+        },
+        {
+          "word_en": "restaurant",
+          "meaning_ar": "مطعم"
+        },
+        {
+          "word_en": "English",
+          "meaning_ar": "اللغة الإنجليزية"
+        },
+        {
+          "word_en": "Arabic",
+          "meaning_ar": "اللغة العربية"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "Are you a dentist? — Yes, I am. / No, I am not.",
+          "meaning_ar": "هل أنت طبيب أسنان؟ نعم / لا."
+        },
+        {
+          "sentence_en": "Is he your father? — Yes, he is. / No, he is not.",
+          "meaning_ar": "هل هو أبوك؟ نعم / لا."
+        },
+        {
+          "sentence_en": "Is she from China? — Yes, she is.",
+          "meaning_ar": "هل هي من الصين؟ نعم."
+        },
+        {
+          "sentence_en": "Do you speak English? — Yes, I do. / No, I do not.",
+          "meaning_ar": "هل تتكلم الإنجليزية؟ نعم / لا."
+        },
+        {
+          "sentence_en": "Does he speak Arabic? — Yes, he does. / No, he does not.",
+          "meaning_ar": "هل يتكلم العربية؟ نعم / لا."
+        },
+        {
+          "sentence_en": "Does he work in a clinic? — No, he does not. He works in a restaurant.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أسئلة نعم / لا»."
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "u1_s2_l5_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "dentist"
+        },
+        {
+          "id": "u1_s2_l5_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "doctor"
+        },
+        {
+          "id": "u1_s2_l5_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "farmer"
+        },
+        {
+          "id": "u1_s2_l5_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "pupil"
+        },
+        {
+          "id": "u1_s2_l5_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "nurse"
+        },
+        {
+          "id": "u1_s2_l5_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "father"
+        },
+        {
+          "id": "u1_s2_l5_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "China"
+        },
+        {
+          "id": "u1_s2_l5_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Chinese"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "auto_spell_01",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "dentist",
+              "denist",
+              "denttist"
+            ],
+            "answer": "dentist",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_02",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "doctor",
+              "docor",
+              "docttor"
+            ],
+            "answer": "doctor",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_03",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "farmer",
+              "farer",
+              "farmmer"
+            ],
+            "answer": "farmer",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_04",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "pupil",
+              "puil",
+              "puppil"
+            ],
+            "answer": "pupil",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_05",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "nurse",
+              "nuse",
+              "nurrse"
+            ],
+            "answer": "nurse",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "Are you a dentist? — Yes, I am. / No, I am not.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "Is he your father? — Yes, he is. / No, he is not.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "Is she from China? — Yes, she is.",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u1_s2_l5_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 25
+      },
+      "source_tool_file": "unit1/section2/tool/4AP_U1_S2_L05_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "objectives_en": [
+        "Ask and answer simple Yes/No questions about identity, family, nationality, language and jobs.",
+        "Distinguish questions beginning with am/is/are from questions beginning with do/does.",
+        "Use short affirmative and negative answers accurately.",
+        "Match questions to logically correct answers and build complete responses."
+      ]
+    },
+    {
+      "lesson_id": "u1_s2_l6",
+      "lesson_order": 18,
+      "lesson_order_in_section": 6,
+      "section_id": "u1_s2",
+      "section_order": 2,
+      "section_title_en": "Section Two: Friends",
+      "section_title_ar": null,
+      "lesson_title_en": "I Read and Do – A Friend's Profile",
+      "lesson_title_ar": "أقرأ وأنجز – بطاقة صديق",
+      "objectives_ar": [
+        "يقرأ التلميذ نصًا أو حوارًا قصيرًا مرتبطًا بموضوع «أقرأ وأنجز – بطاقة صديق» ويفهم فكرته الأساسية.",
+        "يستخرج معلومات مباشرة من النص ويجيب عن أسئلة فهم مناسبة لمستواه.",
+        "يوظف مفردات الدرس والتراكيب التي سبق تقديمها في إجابات قصيرة.",
+        "ينجز نشاطًا تطبيقيًا يثبت فهمه دون إدخال قواعد أو مفردات أساسية من درس لاحق."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "friend",
+          "meaning_ar": "صديق"
+        },
+        {
+          "word_en": "Roberto",
+          "meaning_ar": "روبرتو"
+        },
+        {
+          "word_en": "Brazil",
+          "meaning_ar": "البرازيل"
+        },
+        {
+          "word_en": "Brazilian",
+          "meaning_ar": "برازيلي"
+        },
+        {
+          "word_en": "Portuguese",
+          "meaning_ar": "اللغة البرتغالية"
+        },
+        {
+          "word_en": "father",
+          "meaning_ar": "أب"
+        },
+        {
+          "word_en": "mother",
+          "meaning_ar": "أم"
+        },
+        {
+          "word_en": "painter",
+          "meaning_ar": "دهّان / رسّام"
+        },
+        {
+          "word_en": "housewife",
+          "meaning_ar": "ربة بيت"
+        },
+        {
+          "word_en": "cousin",
+          "meaning_ar": "ابن / بنت العم أو الخال"
+        },
+        {
+          "word_en": "country",
+          "meaning_ar": "البلد"
+        },
+        {
+          "word_en": "nationality",
+          "meaning_ar": "الجنسية"
+        },
+        {
+          "word_en": "language",
+          "meaning_ar": "اللغة"
+        },
+        {
+          "word_en": "age",
+          "meaning_ar": "العمر"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "This is my friend Roberto.",
+          "meaning_ar": "هذا صديقي روبرتو."
+        },
+        {
+          "sentence_en": "He is 11 years old.",
+          "meaning_ar": "عمره 11 سنة."
+        },
+        {
+          "sentence_en": "He is from Brazil.",
+          "meaning_ar": "هو من البرازيل."
+        },
+        {
+          "sentence_en": "He is Brazilian.",
+          "meaning_ar": "هو برازيلي."
+        },
+        {
+          "sentence_en": "He speaks Portuguese.",
+          "meaning_ar": "هو يتكلم البرتغالية."
+        },
+        {
+          "sentence_en": "His father is a painter.",
+          "meaning_ar": "أبوه دهّان / رسام."
+        },
+        {
+          "sentence_en": "His mother is a housewife.",
+          "meaning_ar": "أمه ربة بيت."
+        },
+        {
+          "sentence_en": "Where are you from?",
+          "meaning_ar": "من أين أنت؟"
+        },
+        {
+          "sentence_en": "How old are you?",
+          "meaning_ar": "كم عمرك؟"
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "u1_s2_l6_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "friend"
+        },
+        {
+          "id": "u1_s2_l6_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Roberto"
+        },
+        {
+          "id": "u1_s2_l6_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Brazil"
+        },
+        {
+          "id": "u1_s2_l6_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Brazilian"
+        },
+        {
+          "id": "u1_s2_l6_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Portuguese"
+        },
+        {
+          "id": "u1_s2_l6_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "father"
+        },
+        {
+          "id": "u1_s2_l6_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "mother"
+        },
+        {
+          "id": "u1_s2_l6_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "painter"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "auto_spell_01",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "friend",
+              "frind",
+              "frieend"
+            ],
+            "answer": "friend",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_02",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "Roberto",
+              "Robrto",
+              "Robeerto"
+            ],
+            "answer": "Roberto",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_03",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "Brazil",
+              "Brail",
+              "Brazzil"
+            ],
+            "answer": "Brazil",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_04",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "Brazilian",
+              "Brazlian",
+              "Braziilian"
+            ],
+            "answer": "Brazilian",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_05",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "Portuguese",
+              "Portuuese",
+              "Portugguese"
+            ],
+            "answer": "Portuguese",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "This is my friend Roberto.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "He is 11 years old.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "He is from Brazil.",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u1_s2_l6_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 25
+      },
+      "source_tool_file": "unit1/section2/tool/4AP_U1_S2_L06_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "objectives_en": [
+        "Read a short profile about a friend and extract personal information.",
+        "Identify country, nationality, language, age and family/job information.",
+        "Answer true/false and multiple-choice comprehension questions.",
+        "Complete an information table and form simple questions from prompts."
+      ]
+    },
+    {
+      "lesson_id": "u1_s2_l7",
+      "lesson_order": 19,
+      "lesson_order_in_section": 7,
+      "section_id": "u1_s2",
+      "section_order": 2,
+      "section_title_en": "Section Two: Friends",
+      "section_title_ar": null,
+      "lesson_title_en": "My Handwriting – Countries, Nationalities and Languages",
+      "lesson_title_ar": "خطي – البلدان والجنسيات واللغات",
+      "objectives_ar": [
+        "ينسخ التلميذ كلمات وجمل درس «خطي – البلدان والجنسيات واللغات» بخط واضح.",
+        "يحافظ على ترتيب الحروف والمسافات بين الكلمات.",
+        "يراعي الحرف الكبير وعلامة الترقيم عندما يتطلب النموذج ذلك.",
+        "يثبت تهجئة مفردات الدرس من خلال النسخ وإعادة البناء."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "Algeria",
+          "meaning_ar": "الجزائر"
+        },
+        {
+          "word_en": "Algerian",
+          "meaning_ar": "جزائري"
+        },
+        {
+          "word_en": "Britain",
+          "meaning_ar": "بريطانيا"
+        },
+        {
+          "word_en": "British",
+          "meaning_ar": "بريطاني"
+        },
+        {
+          "word_en": "France",
+          "meaning_ar": "فرنسا"
+        },
+        {
+          "word_en": "French",
+          "meaning_ar": "فرنسي"
+        },
+        {
+          "word_en": "China",
+          "meaning_ar": "الصين"
+        },
+        {
+          "word_en": "Chinese",
+          "meaning_ar": "صيني"
+        },
+        {
+          "word_en": "Arabic",
+          "meaning_ar": "اللغة العربية"
+        },
+        {
+          "word_en": "English",
+          "meaning_ar": "اللغة الإنجليزية"
+        },
+        {
+          "word_en": "German",
+          "meaning_ar": "اللغة الألمانية / ألماني"
+        },
+        {
+          "word_en": "Spanish",
+          "meaning_ar": "اللغة الإسبانية / إسباني"
+        },
+        {
+          "word_en": "Portuguese",
+          "meaning_ar": "اللغة البرتغالية"
+        },
+        {
+          "word_en": "languages",
+          "meaning_ar": "اللغات"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "I am from Algeria.",
+          "meaning_ar": "أنا من الجزائر."
+        },
+        {
+          "sentence_en": "I am Algerian.",
+          "meaning_ar": "أنا جزائري."
+        },
+        {
+          "sentence_en": "I love languages.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «خطي – البلدان والجنسيات واللغات»."
+        },
+        {
+          "sentence_en": "I speak Arabic.",
+          "meaning_ar": "أتكلم العربية."
+        },
+        {
+          "sentence_en": "Britain — British",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «خطي – البلدان والجنسيات واللغات»."
+        },
+        {
+          "sentence_en": "France — French",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «خطي – البلدان والجنسيات واللغات»."
+        },
+        {
+          "sentence_en": "China — Chinese",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «خطي – البلدان والجنسيات واللغات»."
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "u1_s2_l7_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Algeria"
+        },
+        {
+          "id": "u1_s2_l7_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Algerian"
+        },
+        {
+          "id": "u1_s2_l7_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Britain"
+        },
+        {
+          "id": "u1_s2_l7_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "British"
+        },
+        {
+          "id": "u1_s2_l7_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "France"
+        },
+        {
+          "id": "u1_s2_l7_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "French"
+        },
+        {
+          "id": "u1_s2_l7_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "China"
+        },
+        {
+          "id": "u1_s2_l7_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Chinese"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "auto_spell_01",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "Algeria",
+              "Algria",
+              "Algeeria"
+            ],
+            "answer": "Algeria",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_02",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "Algerian",
+              "Algeian",
+              "Algerrian"
+            ],
+            "answer": "Algerian",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_03",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "Britain",
+              "Briain",
+              "Brittain"
+            ],
+            "answer": "Britain",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_04",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "British",
+              "Briish",
+              "Brittish"
+            ],
+            "answer": "British",
+            "points": 5
+          },
+          {
+            "id": "auto_spell_05",
+            "instruction_ar": "اختر الكلمة المكتوبة كتابة صحيحة.",
+            "question_ar": "أي خيار مكتوب بشكل صحيح؟",
+            "options": [
+              "France",
+              "Frace",
+              "Frannce"
+            ],
+            "answer": "France",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "I am from Algeria.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "I am Algerian.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "I love languages.",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u1_s2_l7_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 25
+      },
+      "source_tool_file": "unit1/section2/tool/4AP_U1_S2_L07_tool.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "objectives_en": [
+        "Practise neat handwriting using familiar vocabulary from Section Two.",
+        "Copy short sentences with correct spacing, capitalization and punctuation.",
+        "Consolidate the spelling of countries, nationalities and languages already learned.",
+        "Maintain correct letter formation while copying words and sentences."
+      ]
+    }
+  ]
+}

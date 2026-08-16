@@ -1,9 +1,11 @@
 {
+  "schema_version": "teacherat_unit_v3",
   "unit_id": "u1",
+  "unit_order": 1,
   "unit_title_en": "Me, My Family and My Friends",
   "unit_title_ar": "أنا، عائلتي وأصدقائي",
   "term": 1,
-  "estimated_lessons_count": 4,
+  "estimated_lessons_count": 10,
   "skills": [
     "vocabulary",
     "listening",
@@ -15,468 +17,301 @@
     {
       "lesson_id": "u1_l1",
       "lesson_order": 1,
-      "lesson_title_en": "Hello! My Name Is...",
-      "lesson_title_ar": "مرحبا! اسمي...",
-      "is_revision": false,
-      "language_directions": {
-        "title_ar": "rtl",
-        "title_en": "ltr",
-        "content_ar": "rtl",
-        "content_en": "ltr"
-      },
+      "lesson_order_in_section": 1,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "Hello!",
+      "lesson_title_ar": "مرحبًا!",
       "objectives_ar": [
-        "يتعرف التلميذ على مفردات الدرس.",
-        "ينطق الكلمات والجمل الإنجليزية نطقاً صحيحاً.",
-        "يستعمل التراكيب البسيطة في وضعيات تواصلية قصيرة.",
-        "يجيب عن تمارين قصيرة باستعمال ما تعلمه."
+        "يفهم التلميذ استعمال Hello للتحية.",
+        "يستعمل Hello في بداية تواصل قصير.",
+        "يقدّم نفسه بالنمط: Hello, I'm ...",
+        "يفهم نموذج تقديم المعلمة لنفسها كما ورد في الكتاب."
       ],
       "vocabulary": [
         {
-          "id": "u1_l1_vocab_001",
-          "word_en": "hello",
-          "meaning_ar": "مرحبا",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u1_l1_vocab_002",
-          "word_en": "hi",
-          "meaning_ar": "أهلا",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u1_l1_vocab_003",
-          "word_en": "boy",
-          "meaning_ar": "ولد",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u1_l1_vocab_004",
-          "word_en": "girl",
-          "meaning_ar": "بنت",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u1_l1_vocab_005",
-          "word_en": "name",
-          "meaning_ar": "اسم",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u1_l1_vocab_006",
-          "word_en": "friend",
-          "meaning_ar": "صديق",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "Hello",
+          "meaning_ar": "مرحبًا"
         }
       ],
       "structures": [
         {
-          "id": "u1_l1_str_001",
-          "sentence_en": "Hello!",
-          "meaning_ar": "مرحبا!",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "sentence_en": "Hello, I'm Miss Sara.",
+          "meaning_ar": "مرحبًا، أنا الآنسة سارة."
         },
         {
-          "id": "u1_l1_str_002",
-          "sentence_en": "Hi!",
-          "meaning_ar": "أهلا!",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "sentence_en": "I'm your teacher of English.",
+          "meaning_ar": "أنا معلمتك للغة الإنجليزية."
         },
         {
-          "id": "u1_l1_str_003",
-          "sentence_en": "My name is...",
-          "meaning_ar": "اسمي...",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "sentence_en": "Hello, Miss Sara.",
+          "meaning_ar": "مرحبًا، آنسة سارة."
         },
         {
-          "id": "u1_l1_str_004",
-          "sentence_en": "I am...",
-          "meaning_ar": "أنا...",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "sentence_en": "Hello, I'm Lina.",
+          "meaning_ar": "مرحبًا، أنا لينا."
         },
         {
-          "id": "u1_l1_str_005",
-          "sentence_en": "Nice to meet you.",
-          "meaning_ar": "سعيد بلقائك.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "sentence_en": "Hello, I'm Maria.",
+          "meaning_ar": "مرحبًا، أنا ماريا."
         }
       ],
-      "reading": {
-        "id": "u1_l1_reading_001",
-        "title_ar": "اقرأ النص",
-        "text_en": "Hello! My name is Omar. I am a boy. This is my friend Ali. Nice to meet you.",
-        "dir": "ltr"
-      },
-      "speaking": {
-        "id": "u1_l1_speaking_001",
-        "title_ar": "تدرب على الكلام",
-        "items": [
-          {
-            "id": "u1_l1_speak_001",
-            "instruction_ar": "ما اسمك؟",
-            "prompt_en": "What is your name?",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u1_l1_speak_002",
-            "instruction_ar": "هل أنت ولد أم بنت؟",
-            "prompt_en": "Are you a boy or a girl?",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u1_l1_speak_003",
-            "instruction_ar": "قل الجملة بالإنجليزية.",
-            "prompt_en": "Nice to meet you.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          }
-        ]
-      },
+      "reading": null,
       "listening_prompts": [
         {
-          "id": "u1_l1_listen_001",
+          "id": "u1_l1_listen_01",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "hello",
-          "dir": "ltr"
-        },
-        {
-          "id": "u1_l1_listen_002",
-          "instruction_ar": "استمع ثم أعد.",
-          "text_en": "hi",
-          "dir": "ltr"
-        },
-        {
-          "id": "u1_l1_listen_003",
-          "instruction_ar": "استمع ثم أعد.",
-          "text_en": "boy",
-          "dir": "ltr"
-        },
-        {
-          "id": "u1_l1_listen_004",
-          "instruction_ar": "استمع ثم أعد.",
-          "text_en": "girl",
-          "dir": "ltr"
+          "text_en": "Hello"
         }
       ],
       "exercises": {
         "multiple_choice": [
           {
             "id": "u1_l1_mcq_001",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "ما معنى كلمة boy؟",
-            "question_dir": "rtl",
+            "instruction_ar": "اختر التحية الصحيحة.",
+            "question_ar": "كيف نقول «مرحبًا» بالإنجليزية؟",
             "options": [
-              "ولد",
-              "بنت",
-              "صديق"
+              "Hello",
+              "Goodbye",
+              "Thank you"
             ],
-            "answer": "ولد",
-            "points": 5
+            "answer": "Hello",
+            "points": 1
           },
           {
             "id": "u1_l1_mcq_002",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "كيف نقول: اسمي عمر؟",
-            "question_dir": "rtl",
+            "instruction_ar": "اختر الجملة الصحيحة.",
+            "question_ar": "كيف تقدم لينا نفسها؟",
             "options": [
-              "My name is Omar.",
-              "I am a friend.",
-              "Hello boy."
+              "Hello, I'm Lina.",
+              "Hello, I'm Maria.",
+              "Hello, Miss Sara."
             ],
-            "answer": "My name is Omar.",
-            "points": 5
-          }
-        ],
-        "matching": [
+            "answer": "Hello, I'm Lina.",
+            "points": 1
+          },
           {
-            "id": "u1_l1_match_001",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "hello",
-            "right_ar": "مرحبا",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
+            "id": "u1_l1_mcq_003",
+            "instruction_ar": "اختر الجملة الصحيحة.",
+            "question_ar": "أي جملة تقولها المعلمة في الكتاب؟",
+            "options": [
+              "I'm your teacher of English.",
+              "I'm your friend.",
+              "I'm eight."
+            ],
+            "answer": "I'm your teacher of English.",
+            "points": 1
+          },
+          {
+            "id": "gen_mcq004",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Hello",
+              "Goodbye",
+              "Thank you"
+            ],
+            "answer": "Hello",
             "points": 5
           },
           {
-            "id": "u1_l1_match_002",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "girl",
-            "right_ar": "بنت",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
+            "id": "gen_mcq005",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Hello, I'm Lina.",
+              "Hello, I'm Maria.",
+              "Hello, Miss Sara."
+            ],
+            "answer": "Hello, I'm Lina.",
             "points": 5
           },
           {
-            "id": "u1_l1_match_003",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "friend",
-            "right_ar": "صديق",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          }
-        ],
-        "true_false": [
-          {
-            "id": "u1_l1_tf_001",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "Omar is a boy.",
-            "dir": "ltr",
-            "answer": true,
+            "id": "gen_mcq006",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "I'm your teacher of English.",
+              "I'm your friend.",
+              "I'm eight."
+            ],
+            "answer": "I'm your teacher of English.",
             "points": 5
           },
           {
-            "id": "u1_l1_tf_002",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "Ali is a girl.",
-            "dir": "ltr",
-            "answer": false,
+            "id": "gen_mcq009",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Hello, I'm Maria.",
+              "Hello, I'm Lina.",
+              "Hello, Miss Sara."
+            ],
+            "answer": "Hello, I'm Maria.",
             "points": 5
           }
         ],
+        "matching": [],
+        "true_false": [],
         "fill_blanks": [
           {
-            "id": "u1_l1_fill_001",
+            "id": "gen_fill007",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "My name is ____.",
-            "dir": "ltr",
-            "answer": "Omar",
+            "sentence_en": "Hello, I'm ____.",
+            "answer": "Lina",
             "points": 5
+          },
+          {
+            "id": "gen_fill008",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "Hello, I'm ____.",
+            "answer": "Maria",
+            "points": 5
+          },
+          {
+            "id": "u1_l1_fill_001",
+            "instruction_ar": "أكمل الجملة.",
+            "sentence_en": "Hello, I'm ____.",
+            "answer": "Lina",
+            "points": 1
           },
           {
             "id": "u1_l1_fill_002",
-            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "I am a ____.",
-            "dir": "ltr",
-            "answer": "boy",
-            "points": 5
+            "instruction_ar": "أكمل الجملة.",
+            "sentence_en": "Hello, I'm ____.",
+            "answer": "Maria",
+            "points": 1
           }
         ],
-        "writing": [
-          {
-            "id": "u1_l1_write_001",
-            "instruction_ar": "اكتب اسمك بالإنجليزية.",
-            "prompt_en": "My name is __________.",
-            "dir_en": "ltr",
-            "points": 10
-          },
-          {
-            "id": "u1_l1_write_002",
-            "instruction_ar": "اكتب الجملة.",
-            "prompt_en": "Nice to meet you.",
-            "dir_en": "ltr",
-            "points": 10
-          }
-        ]
+        "writing": []
       },
       "mini_quiz": {
-        "id": "u1_l1_quiz_001",
+        "id": "u1_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 20,
-        "question_ids": [
-          "u1_l1_mcq_001",
-          "u1_l1_mcq_002",
-          "u1_l1_tf_001",
-          "u1_l1_fill_001"
+        "total_points": 35
+      },
+      "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson01_Hello_TOOL.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "lesson_extension": {
+        "title_ar": "تثبيت الدرس",
+        "note_ar": "تدريب إضافي قصير من نفس كلمات ونماذج الدرس فقط، دون إدخال مفردات أو قواعد جديدة.",
+        "model_examples": [
+          {
+            "text_en": "Hello!",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "Hello, I'm Miss Sara.",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "I'm your teacher of English.",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "Hello, Miss Sara.",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "Hello",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          }
+        ],
+        "quick_practice": [
+          {
+            "instruction_ar": "استمع إلى النماذج السابقة مرة أخرى، ثم حاول قول أحدها دون مساعدة."
+          },
+          {
+            "instruction_ar": "اختر كلمة أو جملة من الدرس واقرأها بصوت واضح."
+          }
         ]
-      },
-      "answers": {
-        "auto_correct": true,
-        "notes_ar": "يمكن تصحيح الاختيار من متعدد، الصحيح والخطأ، المطابقة، وملء الفراغات آلياً. الكتابة والتحدث يحتاجان تصحيحاً مرناً."
-      },
-      "ai_support": {
-        "can_explain": true,
-        "can_generate_more_examples": true,
-        "can_correct_student_answer": true,
-        "can_simplify_in_arabic": true,
-        "allowed_languages": [
-          "ar",
-          "en"
-        ],
-        "teacher_prompt_ar": "اشرح للتلميذ بالعربية البسيطة، واستعمل الكلمات والجمل الإنجليزية كما هي."
-      },
-      "progress_tracking": {
-        "lesson_points": 100,
-        "passing_score": 60,
-        "skills": [
-          "vocabulary",
-          "speaking",
-          "reading",
-          "writing"
-        ],
-        "save_attempts": true,
-        "save_best_score": true
-      },
-      "achievements": [
-        {
-          "id": "u1_l1_badge_001",
-          "title_ar": "بطل التحية",
-          "condition": "score >= 80",
-          "reward_points": 10
-        }
-      ]
+      }
     },
     {
       "lesson_id": "u1_l2",
       "lesson_order": 2,
-      "lesson_title_en": "My Friends",
-      "lesson_title_ar": "أصدقائي",
-      "is_revision": false,
-      "language_directions": {
-        "title_ar": "rtl",
-        "title_en": "ltr",
-        "content_ar": "rtl",
-        "content_en": "ltr"
-      },
+      "lesson_order_in_section": 2,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "Greetings and Farewells",
+      "lesson_title_ar": "التحيات والوداع",
       "objectives_ar": [
-        "يتعرف التلميذ على مفردات الدرس.",
-        "ينطق الكلمات والجمل الإنجليزية نطقاً صحيحاً.",
-        "يستعمل التراكيب البسيطة في وضعيات تواصلية قصيرة.",
-        "يجيب عن تمارين قصيرة باستعمال ما تعلمه."
+        "يتعرف التلميذ على التحيات الأساسية والعبارات المستعملة عند الوداع.",
+        "يميّز بين Good morning وGood afternoon وGood evening وGood night.",
+        "يستعمل Hello وHi للتحية.",
+        "يستعمل Goodbye وBye وSee you عند الوداع.",
+        "يفهم الفرق الوظيفي بين greetings وfarewells.",
+        "يختار العبارة المناسبة حسب الوقت أو الموقف."
       ],
       "vocabulary": [
         {
-          "id": "u1_l2_vocab_001",
-          "word_en": "friend",
-          "meaning_ar": "صديق",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "morning",
+          "meaning_ar": "الصباح"
         },
         {
-          "id": "u1_l2_vocab_002",
-          "word_en": "boy",
-          "meaning_ar": "ولد",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "afternoon",
+          "meaning_ar": "بعد الظهر"
         },
         {
-          "id": "u1_l2_vocab_003",
-          "word_en": "girl",
-          "meaning_ar": "بنت",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "evening",
+          "meaning_ar": "المساء"
         },
         {
-          "id": "u1_l2_vocab_004",
-          "word_en": "happy",
-          "meaning_ar": "سعيد",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u1_l2_vocab_005",
-          "word_en": "play",
-          "meaning_ar": "يلعب",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u1_l2_vocab_006",
-          "word_en": "together",
-          "meaning_ar": "معا",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "night",
+          "meaning_ar": "الليل"
         }
       ],
-      "structures": [
-        {
-          "id": "u1_l2_str_001",
-          "sentence_en": "He is my friend.",
-          "meaning_ar": "هو صديقي.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u1_l2_str_002",
-          "sentence_en": "She is my friend.",
-          "meaning_ar": "هي صديقتي.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u1_l2_str_003",
-          "sentence_en": "We are friends.",
-          "meaning_ar": "نحن أصدقاء.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u1_l2_str_004",
-          "sentence_en": "We play together.",
-          "meaning_ar": "نلعب معا.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        }
-      ],
-      "reading": {
-        "id": "u1_l2_reading_001",
-        "title_ar": "اقرأ النص",
-        "text_en": "This is Sami. He is my friend. This is Lina. She is my friend. We are happy. We play together.",
-        "dir": "ltr"
-      },
-      "speaking": {
-        "id": "u1_l2_speaking_001",
-        "title_ar": "تدرب على الكلام",
-        "items": [
-          {
-            "id": "u1_l2_speak_001",
-            "instruction_ar": "من صديقك؟",
-            "prompt_en": "Who is your friend?",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u1_l2_speak_002",
-            "instruction_ar": "قل: هو صديقي.",
-            "prompt_en": "He is my friend.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u1_l2_speak_003",
-            "instruction_ar": "قل: نحن أصدقاء.",
-            "prompt_en": "We are friends.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          }
-        ]
-      },
+      "structures": [],
+      "reading": null,
       "listening_prompts": [
         {
-          "id": "u1_l2_listen_001",
+          "id": "u1_l2_listen_01",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "friend",
-          "dir": "ltr"
+          "text_en": "Hello"
         },
         {
-          "id": "u1_l2_listen_002",
+          "id": "u1_l2_listen_02",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "boy",
-          "dir": "ltr"
+          "text_en": "Hi"
         },
         {
-          "id": "u1_l2_listen_003",
+          "id": "u1_l2_listen_03",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "girl",
-          "dir": "ltr"
+          "text_en": "Good morning"
         },
         {
-          "id": "u1_l2_listen_004",
+          "id": "u1_l2_listen_04",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "happy",
-          "dir": "ltr"
+          "text_en": "Good afternoon"
+        },
+        {
+          "id": "u1_l2_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Good evening"
+        },
+        {
+          "id": "u1_l2_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Goodbye"
+        },
+        {
+          "id": "u1_l2_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Bye"
+        },
+        {
+          "id": "u1_l2_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "See you"
+        },
+        {
+          "id": "u1_l2_listen_09",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Good night"
         }
       ],
       "exercises": {
@@ -484,301 +319,352 @@
           {
             "id": "u1_l2_mcq_001",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "ما معنى friend؟",
-            "question_dir": "rtl",
+            "question_ar": "ماذا نقول في الصباح؟",
             "options": [
-              "صديق",
-              "كرسي",
-              "كتاب"
+              "Good morning",
+              "Good evening",
+              "Good night"
             ],
-            "answer": "صديق",
-            "points": 5
+            "answer": "Good morning",
+            "points": 1
           },
           {
             "id": "u1_l2_mcq_002",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "كيف نقول: هي صديقتي؟",
-            "question_dir": "rtl",
+            "question_ar": "ماذا نقول بعد الظهر؟",
             "options": [
-              "She is my friend.",
-              "He is my friend.",
-              "We play together."
+              "Good afternoon",
+              "Good morning",
+              "Goodbye"
             ],
-            "answer": "She is my friend.",
-            "points": 5
-          }
-        ],
-        "matching": [
+            "answer": "Good afternoon",
+            "points": 1
+          },
           {
-            "id": "u1_l2_match_001",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "happy",
-            "right_ar": "سعيد",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
+            "id": "u1_l2_mcq_003",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ماذا نقول في المساء؟",
+            "options": [
+              "Good evening",
+              "Good morning",
+              "See you"
+            ],
+            "answer": "Good evening",
+            "points": 1
+          },
+          {
+            "id": "u1_l2_mcq_004",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي عبارة تستعمل عند الوداع؟",
+            "options": [
+              "Goodbye",
+              "Hello",
+              "Good morning"
+            ],
+            "answer": "Goodbye",
+            "points": 1
+          },
+          {
+            "id": "u1_l2_mcq_005",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي عبارة تعني «أراك لاحقًا»؟",
+            "options": [
+              "See you",
+              "Hi",
+              "Good afternoon"
+            ],
+            "answer": "See you",
+            "points": 1
+          },
+          {
+            "id": "u1_l2_mcq_006",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ماذا نقول عادة قبل النوم أو عند الوداع ليلًا؟",
+            "options": [
+              "Good night",
+              "Good evening",
+              "Hello"
+            ],
+            "answer": "Good night",
+            "points": 1
+          },
+          {
+            "id": "gen_mcq007",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Good morning",
+              "Good evening",
+              "Good night"
+            ],
+            "answer": "Good morning",
             "points": 5
           },
           {
-            "id": "u1_l2_match_002",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "play",
-            "right_ar": "يلعب",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
+            "id": "gen_mcq008",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Good afternoon",
+              "Good morning",
+              "Goodbye"
+            ],
+            "answer": "Good afternoon",
             "points": 5
           },
           {
-            "id": "u1_l2_match_003",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "together",
-            "right_ar": "معا",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          }
-        ],
-        "true_false": [
-          {
-            "id": "u1_l2_tf_001",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "Sami is my friend.",
-            "dir": "ltr",
-            "answer": true,
+            "id": "gen_mcq009",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Good evening",
+              "Good morning",
+              "See you"
+            ],
+            "answer": "Good evening",
             "points": 5
           },
           {
-            "id": "u1_l2_tf_002",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "We are sad.",
-            "dir": "ltr",
-            "answer": false,
+            "id": "gen_mcq010",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Goodbye",
+              "Hello",
+              "Good morning"
+            ],
+            "answer": "Goodbye",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq011",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "See you",
+              "Hi",
+              "Good afternoon"
+            ],
+            "answer": "See you",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq012",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Good night",
+              "Good evening",
+              "Hello"
+            ],
+            "answer": "Good night",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq017",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "See you",
+              "Hello",
+              "Good afternoon"
+            ],
+            "answer": "See you",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq018",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Good night",
+              "Good evening",
+              "Hi"
+            ],
+            "answer": "Good night",
             "points": 5
           }
         ],
+        "matching": [],
+        "true_false": [],
         "fill_blanks": [
           {
-            "id": "u1_l2_fill_001",
+            "id": "gen_fill013",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "He is my ____.",
-            "dir": "ltr",
-            "answer": "friend",
+            "sentence_en": "Good ________.",
+            "answer": "morning",
             "points": 5
+          },
+          {
+            "id": "gen_fill014",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "Good ________.",
+            "answer": "afternoon",
+            "points": 5
+          },
+          {
+            "id": "gen_fill015",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "Good ________.",
+            "answer": "evening",
+            "points": 5
+          },
+          {
+            "id": "gen_fill016",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "See ____.",
+            "answer": "you",
+            "points": 5
+          },
+          {
+            "id": "u1_l2_fill_001",
+            "instruction_ar": "أكمل العبارة.",
+            "sentence_en": "Good ________.",
+            "answer": "morning",
+            "points": 1
           },
           {
             "id": "u1_l2_fill_002",
-            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "We play ____.",
-            "dir": "ltr",
-            "answer": "together",
-            "points": 5
-          }
-        ],
-        "writing": [
-          {
-            "id": "u1_l2_write_001",
-            "instruction_ar": "اكتب الجملة.",
-            "prompt_en": "We are friends.",
-            "dir_en": "ltr",
-            "points": 10
+            "instruction_ar": "أكمل العبارة.",
+            "sentence_en": "Good ________.",
+            "answer": "afternoon",
+            "points": 1
           },
           {
-            "id": "u1_l2_write_002",
-            "instruction_ar": "اكتب اسم صديقك.",
-            "prompt_en": "My friend is __________.",
-            "dir_en": "ltr",
-            "points": 10
+            "id": "u1_l2_fill_003",
+            "instruction_ar": "أكمل العبارة.",
+            "sentence_en": "Good ________.",
+            "answer": "evening",
+            "points": 1
+          },
+          {
+            "id": "u1_l2_fill_004",
+            "instruction_ar": "أكمل العبارة.",
+            "sentence_en": "See ____.",
+            "answer": "you",
+            "points": 1
           }
-        ]
+        ],
+        "writing": []
       },
       "mini_quiz": {
-        "id": "u1_l2_quiz_001",
+        "id": "u1_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 20,
-        "question_ids": [
-          "u1_l2_mcq_001",
-          "u1_l2_mcq_002",
-          "u1_l2_tf_001",
-          "u1_l2_fill_001"
+        "total_points": 70
+      },
+      "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson02_Greetings_Farewells_TOOL.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "lesson_extension": {
+        "title_ar": "تثبيت الدرس",
+        "note_ar": "تدريب إضافي قصير من نفس كلمات ونماذج الدرس فقط، دون إدخال مفردات أو قواعد جديدة.",
+        "model_examples": [
+          {
+            "text_en": "Greetings and Farewells",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "Good morning",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "Good afternoon",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "Good evening",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "morning",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          }
+        ],
+        "quick_practice": [
+          {
+            "instruction_ar": "استمع إلى النماذج السابقة مرة أخرى، ثم حاول قول أحدها دون مساعدة."
+          },
+          {
+            "instruction_ar": "اختر كلمة أو جملة من الدرس واقرأها بصوت واضح."
+          }
         ]
-      },
-      "answers": {
-        "auto_correct": true,
-        "notes_ar": "يمكن تصحيح الاختيار من متعدد، الصحيح والخطأ، المطابقة، وملء الفراغات آلياً. الكتابة والتحدث يحتاجان تصحيحاً مرناً."
-      },
-      "ai_support": {
-        "can_explain": true,
-        "can_generate_more_examples": true,
-        "can_correct_student_answer": true,
-        "can_simplify_in_arabic": true,
-        "allowed_languages": [
-          "ar",
-          "en"
-        ],
-        "teacher_prompt_ar": "اشرح للتلميذ بالعربية البسيطة، واستعمل الكلمات والجمل الإنجليزية كما هي."
-      },
-      "progress_tracking": {
-        "lesson_points": 100,
-        "passing_score": 60,
-        "skills": [
-          "vocabulary",
-          "speaking",
-          "reading",
-          "writing"
-        ],
-        "save_attempts": true,
-        "save_best_score": true
-      },
-      "achievements": [
-        {
-          "id": "u1_l2_badge_001",
-          "title_ar": "صديق رائع",
-          "condition": "score >= 80",
-          "reward_points": 10
-        }
-      ]
+      }
     },
     {
       "lesson_id": "u1_l3",
       "lesson_order": 3,
-      "lesson_title_en": "My Family",
-      "lesson_title_ar": "عائلتي",
-      "is_revision": false,
-      "language_directions": {
-        "title_ar": "rtl",
-        "title_en": "ltr",
-        "content_ar": "rtl",
-        "content_en": "ltr"
-      },
+      "lesson_order_in_section": 3,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "What's Your Name?",
+      "lesson_title_ar": "ما اسمك؟",
       "objectives_ar": [
-        "يتعرف التلميذ على مفردات الدرس.",
-        "ينطق الكلمات والجمل الإنجليزية نطقاً صحيحاً.",
-        "يستعمل التراكيب البسيطة في وضعيات تواصلية قصيرة.",
-        "يجيب عن تمارين قصيرة باستعمال ما تعلمه."
+        "يسأل التلميذ عن الاسم باستعمال: What's your name? و What is your name?",
+        "يجيب عن السؤال باستعمال: I'm ... / I am ... / My name is ...",
+        "يفهم العلاقة بين الصيغة الكاملة والمختصرة: I am → I'm و What is → What's.",
+        "يستعمل Hello وHi في بداية حوار تعارف بسيط.",
+        "يفهم ويستعمل العبارة: Nice to meet you."
       ],
-      "vocabulary": [
-        {
-          "id": "u1_l3_vocab_001",
-          "word_en": "father",
-          "meaning_ar": "أب",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u1_l3_vocab_002",
-          "word_en": "mother",
-          "meaning_ar": "أم",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u1_l3_vocab_003",
-          "word_en": "brother",
-          "meaning_ar": "أخ",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u1_l3_vocab_004",
-          "word_en": "sister",
-          "meaning_ar": "أخت",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u1_l3_vocab_005",
-          "word_en": "baby",
-          "meaning_ar": "رضيع",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        }
-      ],
+      "vocabulary": [],
       "structures": [
         {
-          "id": "u1_l3_str_001",
-          "sentence_en": "This is my father.",
-          "meaning_ar": "هذا أبي.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "sentence_en": "Hello.",
+          "meaning_ar": "مرحبًا."
         },
         {
-          "id": "u1_l3_str_002",
-          "sentence_en": "This is my mother.",
-          "meaning_ar": "هذه أمي.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "sentence_en": "Hi.",
+          "meaning_ar": "مرحبًا."
         },
         {
-          "id": "u1_l3_str_003",
-          "sentence_en": "This is my brother.",
-          "meaning_ar": "هذا أخي.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "sentence_en": "What's your name?",
+          "meaning_ar": "ما اسمك؟"
         },
         {
-          "id": "u1_l3_str_004",
-          "sentence_en": "This is my sister.",
-          "meaning_ar": "هذه أختي.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "sentence_en": "I'm Lina.",
+          "meaning_ar": "أنا لينا."
+        },
+        {
+          "sentence_en": "Nice to meet you.",
+          "meaning_ar": "سعيد بلقائك."
         }
       ],
-      "reading": {
-        "id": "u1_l3_reading_001",
-        "title_ar": "اقرأ النص",
-        "text_en": "This is my family. This is my father. This is my mother. This is my brother. This is my sister.",
-        "dir": "ltr"
-      },
-      "speaking": {
-        "id": "u1_l3_speaking_001",
-        "title_ar": "تدرب على الكلام",
-        "items": [
-          {
-            "id": "u1_l3_speak_001",
-            "instruction_ar": "عرّف بأبيك.",
-            "prompt_en": "This is my father.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u1_l3_speak_002",
-            "instruction_ar": "عرّف بأمك.",
-            "prompt_en": "This is my mother.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u1_l3_speak_003",
-            "instruction_ar": "عرّف بأخيك أو أختك.",
-            "prompt_en": "This is my brother. / This is my sister.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          }
-        ]
-      },
+      "reading": null,
       "listening_prompts": [
         {
-          "id": "u1_l3_listen_001",
+          "id": "u1_l3_listen_01",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "father",
-          "dir": "ltr"
+          "text_en": "What's your name?"
         },
         {
-          "id": "u1_l3_listen_002",
+          "id": "u1_l3_listen_02",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "mother",
-          "dir": "ltr"
+          "text_en": "What is your name?"
         },
         {
-          "id": "u1_l3_listen_003",
+          "id": "u1_l3_listen_03",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "brother",
-          "dir": "ltr"
+          "text_en": "I'm Lina."
         },
         {
-          "id": "u1_l3_listen_004",
+          "id": "u1_l3_listen_04",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "sister",
-          "dir": "ltr"
+          "text_en": "My name is Lina."
+        },
+        {
+          "id": "u1_l3_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Hello."
+        },
+        {
+          "id": "u1_l3_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Hi."
+        },
+        {
+          "id": "u1_l3_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Nice to meet you."
         }
       ],
       "exercises": {
@@ -786,294 +672,318 @@
           {
             "id": "u1_l3_mcq_001",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "ما معنى mother؟",
-            "question_dir": "rtl",
+            "question_ar": "كيف نسأل شخصًا عن اسمه؟",
             "options": [
-              "أم",
-              "أب",
-              "أخ"
+              "What's your name?",
+              "How are you?",
+              "How old are you?"
             ],
-            "answer": "أم",
-            "points": 5
+            "answer": "What's your name?",
+            "points": 1
           },
           {
             "id": "u1_l3_mcq_002",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "كيف نقول: هذا أبي؟",
-            "question_dir": "rtl",
+            "question_ar": "اختر إجابة صحيحة عن السؤال: What's your name?",
             "options": [
-              "This is my father.",
-              "This is my mother.",
-              "This is my sister."
+              "I'm Lina.",
+              "I'm fine.",
+              "I'm eight."
             ],
-            "answer": "This is my father.",
-            "points": 5
-          }
-        ],
-        "matching": [
+            "answer": "I'm Lina.",
+            "points": 1
+          },
           {
-            "id": "u1_l3_match_001",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "father",
-            "right_ar": "أب",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
+            "id": "u1_l3_mcq_003",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما الصيغة المختصرة لـ I am؟",
+            "options": [
+              "I'm",
+              "What's",
+              "My"
+            ],
+            "answer": "I'm",
+            "points": 1
+          },
+          {
+            "id": "u1_l3_mcq_004",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما الصيغة المختصرة لـ What is؟",
+            "options": [
+              "What's",
+              "I'm",
+              "It's"
+            ],
+            "answer": "What's",
+            "points": 1
+          },
+          {
+            "id": "u1_l3_mcq_005",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي عبارة تناسب نهاية تعارف قصير؟",
+            "options": [
+              "Nice to meet you.",
+              "Good night.",
+              "I'm sick."
+            ],
+            "answer": "Nice to meet you.",
+            "points": 1
+          },
+          {
+            "id": "gen_mcq006",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "What's your name?",
+              "How are you?",
+              "How old are you?"
+            ],
+            "answer": "What's your name?",
             "points": 5
           },
           {
-            "id": "u1_l3_match_002",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "sister",
-            "right_ar": "أخت",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
+            "id": "gen_mcq007",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "I'm Lina.",
+              "I'm fine.",
+              "I'm eight."
+            ],
+            "answer": "I'm Lina.",
             "points": 5
           },
           {
-            "id": "u1_l3_match_003",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "brother",
-            "right_ar": "أخ",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          }
-        ],
-        "true_false": [
-          {
-            "id": "u1_l3_tf_001",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "This is my mother.",
-            "dir": "ltr",
-            "answer": true,
+            "id": "gen_mcq008",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "I'm",
+              "What's",
+              "My"
+            ],
+            "answer": "I'm",
             "points": 5
           },
           {
-            "id": "u1_l3_tf_002",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "Brother means أخت.",
-            "dir": "ltr",
-            "answer": false,
+            "id": "gen_mcq009",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "What's",
+              "I'm",
+              "It's"
+            ],
+            "answer": "What's",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq010",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Nice to meet you.",
+              "Good night.",
+              "I'm sick."
+            ],
+            "answer": "Nice to meet you.",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq015",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "My name is Lina.",
+              "I'm fine.",
+              "Hello, Maria."
+            ],
+            "answer": "My name is Lina.",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq016",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Nice to meet you.",
+              "See you.",
+              "Good morning."
+            ],
+            "answer": "Nice to meet you.",
             "points": 5
           }
         ],
+        "matching": [],
+        "true_false": [],
         "fill_blanks": [
           {
-            "id": "u1_l3_fill_001",
+            "id": "gen_fill011",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "This is my ____.",
-            "dir": "ltr",
-            "answer": "father",
+            "sentence_en": "What's ____ name?",
+            "answer": "your",
             "points": 5
+          },
+          {
+            "id": "gen_fill012",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "My name ____ Lina.",
+            "answer": "is",
+            "points": 5
+          },
+          {
+            "id": "gen_fill013",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "____ Lina.",
+            "answer": "I'm",
+            "points": 5
+          },
+          {
+            "id": "gen_fill014",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "Nice to meet ____.",
+            "answer": "you",
+            "points": 5
+          },
+          {
+            "id": "u1_l3_fill_001",
+            "instruction_ar": "أكمل بالكلمة المناسبة.",
+            "sentence_en": "What's ____ name?",
+            "answer": "your",
+            "points": 1
           },
           {
             "id": "u1_l3_fill_002",
-            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "This is my ____.",
-            "dir": "ltr",
-            "answer": "mother",
-            "points": 5
+            "instruction_ar": "أكمل بالكلمة المناسبة.",
+            "sentence_en": "My name ____ Lina.",
+            "answer": "is",
+            "points": 1
+          },
+          {
+            "id": "u1_l3_fill_003",
+            "instruction_ar": "أكمل بالكلمة المناسبة.",
+            "sentence_en": "____ Lina.",
+            "answer": "I'm",
+            "points": 1
+          },
+          {
+            "id": "u1_l3_fill_004",
+            "instruction_ar": "أكمل بالكلمة المناسبة.",
+            "sentence_en": "Nice to meet ____.",
+            "answer": "you",
+            "points": 1
           }
         ],
         "writing": [
           {
-            "id": "u1_l3_write_001",
-            "instruction_ar": "اكتب الجملة.",
-            "prompt_en": "This is my family.",
-            "dir_en": "ltr",
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "Hello.",
             "points": 10
           },
           {
-            "id": "u1_l3_write_002",
-            "instruction_ar": "أكمل الجملة.",
-            "prompt_en": "This is my __________.",
-            "dir_en": "ltr",
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "Hi.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "What's your name?",
             "points": 10
           }
         ]
       },
       "mini_quiz": {
-        "id": "u1_l3_quiz_001",
+        "id": "u1_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 20,
-        "question_ids": [
-          "u1_l3_mcq_001",
-          "u1_l3_mcq_002",
-          "u1_l3_tf_001",
-          "u1_l3_fill_001"
-        ]
+        "total_points": 64
       },
-      "answers": {
-        "auto_correct": true,
-        "notes_ar": "يمكن تصحيح الاختيار من متعدد، الصحيح والخطأ، المطابقة، وملء الفراغات آلياً. الكتابة والتحدث يحتاجان تصحيحاً مرناً."
-      },
-      "ai_support": {
-        "can_explain": true,
-        "can_generate_more_examples": true,
-        "can_correct_student_answer": true,
-        "can_simplify_in_arabic": true,
-        "allowed_languages": [
-          "ar",
-          "en"
-        ],
-        "teacher_prompt_ar": "اشرح للتلميذ بالعربية البسيطة، واستعمل الكلمات والجمل الإنجليزية كما هي."
-      },
-      "progress_tracking": {
-        "lesson_points": 100,
-        "passing_score": 60,
-        "skills": [
-          "vocabulary",
-          "speaking",
-          "reading",
-          "writing"
-        ],
-        "save_attempts": true,
-        "save_best_score": true
-      },
-      "achievements": [
-        {
-          "id": "u1_l3_badge_001",
-          "title_ar": "بطل العائلة",
-          "condition": "score >= 80",
-          "reward_points": 10
-        }
-      ]
+      "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson03_Whats_Your_Name_TOOL.json",
+      "schema_version": "teacherat_platform_lesson_v3"
     },
     {
       "lesson_id": "u1_l4",
       "lesson_order": 4,
-      "lesson_title_en": "My Big Family",
-      "lesson_title_ar": "عائلتي الكبيرة",
-      "is_revision": false,
-      "language_directions": {
-        "title_ar": "rtl",
-        "title_en": "ltr",
-        "content_ar": "rtl",
-        "content_en": "ltr"
-      },
+      "lesson_order_in_section": 4,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "How Are You?",
+      "lesson_title_ar": "كيف حالك؟",
       "objectives_ar": [
-        "يتعرف التلميذ على مفردات الدرس.",
-        "ينطق الكلمات والجمل الإنجليزية نطقاً صحيحاً.",
-        "يستعمل التراكيب البسيطة في وضعيات تواصلية قصيرة.",
-        "يجيب عن تمارين قصيرة باستعمال ما تعلمه."
+        "يسأل التلميذ عن الحال باستعمال: How are you?",
+        "يجيب باستعمال: I'm fine, thank you. و I'm + feeling.",
+        "يميّز بين الحالات: fine, good, okay, bad, sad, sick.",
+        "يختار الحالة المناسبة في سياقات وتمارين بسيطة.",
+        "يشارك في حوار قصير للسؤال عن الحال والإجابة."
       ],
-      "vocabulary": [
-        {
-          "id": "u1_l4_vocab_001",
-          "word_en": "grandfather",
-          "meaning_ar": "جد",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u1_l4_vocab_002",
-          "word_en": "grandmother",
-          "meaning_ar": "جدة",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u1_l4_vocab_003",
-          "word_en": "uncle",
-          "meaning_ar": "عم أو خال",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u1_l4_vocab_004",
-          "word_en": "aunt",
-          "meaning_ar": "عمة أو خالة",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u1_l4_vocab_005",
-          "word_en": "cousin",
-          "meaning_ar": "ابن العم أو ابن الخال",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        }
-      ],
+      "vocabulary": [],
       "structures": [
         {
-          "id": "u1_l4_str_001",
-          "sentence_en": "This is my grandfather.",
-          "meaning_ar": "هذا جدي.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "sentence_en": "I'm + feeling",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «كيف حالك؟»."
         },
         {
-          "id": "u1_l4_str_002",
-          "sentence_en": "This is my grandmother.",
-          "meaning_ar": "هذه جدتي.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "sentence_en": "How are you?",
+          "meaning_ar": "كيف حالك؟"
         },
         {
-          "id": "u1_l4_str_003",
-          "sentence_en": "I love my family.",
-          "meaning_ar": "أحب عائلتي.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "sentence_en": "I'm fine, thank you.",
+          "meaning_ar": "أنا بخير، شكرًا لك."
+        },
+        {
+          "sentence_en": "I'm fine. How are you?",
+          "meaning_ar": "أنا بخير. كيف حالك؟"
+        },
+        {
+          "sentence_en": "I'm good.",
+          "meaning_ar": "أنا بخير."
         }
       ],
-      "reading": {
-        "id": "u1_l4_reading_001",
-        "title_ar": "اقرأ النص",
-        "text_en": "This is my big family. This is my grandfather. This is my grandmother. This is my uncle. This is my aunt. This is my cousin. I love my family.",
-        "dir": "ltr"
-      },
-      "speaking": {
-        "id": "u1_l4_speaking_001",
-        "title_ar": "تدرب على الكلام",
-        "items": [
-          {
-            "id": "u1_l4_speak_001",
-            "instruction_ar": "عرّف بجدك.",
-            "prompt_en": "This is my grandfather.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u1_l4_speak_002",
-            "instruction_ar": "عرّف بجدتك.",
-            "prompt_en": "This is my grandmother.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u1_l4_speak_003",
-            "instruction_ar": "قل: أحب عائلتي.",
-            "prompt_en": "I love my family.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          }
-        ]
-      },
+      "reading": null,
       "listening_prompts": [
         {
-          "id": "u1_l4_listen_001",
+          "id": "u1_l4_listen_01",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "grandfather",
-          "dir": "ltr"
+          "text_en": "How are you?"
         },
         {
-          "id": "u1_l4_listen_002",
+          "id": "u1_l4_listen_02",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "grandmother",
-          "dir": "ltr"
+          "text_en": "I'm fine, thank you."
         },
         {
-          "id": "u1_l4_listen_003",
+          "id": "u1_l4_listen_03",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "uncle",
-          "dir": "ltr"
+          "text_en": "I'm fine."
         },
         {
-          "id": "u1_l4_listen_004",
+          "id": "u1_l4_listen_04",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "aunt",
-          "dir": "ltr"
+          "text_en": "I'm good."
+        },
+        {
+          "id": "u1_l4_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "I'm okay."
+        },
+        {
+          "id": "u1_l4_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "I'm bad."
+        },
+        {
+          "id": "u1_l4_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "I'm sad."
+        },
+        {
+          "id": "u1_l4_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "I'm sick."
         }
       ],
       "exercises": {
@@ -1081,194 +991,2244 @@
           {
             "id": "u1_l4_mcq_001",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "ما معنى grandfather؟",
-            "question_dir": "rtl",
+            "question_ar": "كيف نسأل شخصًا عن حاله؟",
             "options": [
-              "جد",
-              "جدة",
-              "عم"
+              "How are you?",
+              "What's your name?",
+              "How old are you?"
             ],
-            "answer": "جد",
-            "points": 5
+            "answer": "How are you?",
+            "points": 1
           },
           {
             "id": "u1_l4_mcq_002",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "ما معنى aunt؟",
-            "question_dir": "rtl",
+            "question_ar": "اختر إجابة صحيحة عن: How are you?",
             "options": [
-              "عمة أو خالة",
-              "أخ",
-              "أب"
+              "I'm fine.",
+              "I'm Lina.",
+              "I'm eight."
             ],
-            "answer": "عمة أو خالة",
-            "points": 5
-          }
-        ],
-        "matching": [
+            "answer": "I'm fine.",
+            "points": 1
+          },
           {
-            "id": "u1_l4_match_001",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "grandmother",
-            "right_ar": "جدة",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
+            "id": "u1_l4_mcq_003",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة تعني «حزين»؟",
+            "options": [
+              "sad",
+              "good",
+              "fine"
+            ],
+            "answer": "sad",
+            "points": 1
+          },
+          {
+            "id": "u1_l4_mcq_004",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة تعني «مريض»؟",
+            "options": [
+              "sick",
+              "okay",
+              "good"
+            ],
+            "answer": "sick",
+            "points": 1
+          },
+          {
+            "id": "gen_mcq005",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "How are you?",
+              "What's your name?",
+              "How old are you?"
+            ],
+            "answer": "How are you?",
             "points": 5
           },
           {
-            "id": "u1_l4_match_002",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "uncle",
-            "right_ar": "عم أو خال",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
+            "id": "gen_mcq006",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "I'm fine.",
+              "I'm Lina.",
+              "I'm eight."
+            ],
+            "answer": "I'm fine.",
             "points": 5
           },
           {
-            "id": "u1_l4_match_003",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "cousin",
-            "right_ar": "ابن العم أو ابن الخال",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          }
-        ],
-        "true_false": [
-          {
-            "id": "u1_l4_tf_001",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "This is my grandmother.",
-            "dir": "ltr",
-            "answer": true,
+            "id": "gen_mcq007",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "sad",
+              "good",
+              "fine"
+            ],
+            "answer": "sad",
             "points": 5
           },
           {
-            "id": "u1_l4_tf_002",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "Cousin means teacher.",
-            "dir": "ltr",
-            "answer": false,
+            "id": "gen_mcq008",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "sick",
+              "okay",
+              "good"
+            ],
+            "answer": "sick",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq013",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "sad",
+              "sick",
+              "good"
+            ],
+            "answer": "sad",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq014",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "fine",
+              "sick",
+              "okay"
+            ],
+            "answer": "sick",
             "points": 5
           }
         ],
+        "matching": [],
+        "true_false": [],
         "fill_blanks": [
           {
-            "id": "u1_l4_fill_001",
+            "id": "gen_fill009",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "This is my ____.",
-            "dir": "ltr",
-            "answer": "grandfather",
+            "sentence_en": "How ___ you?",
+            "answer": "are",
             "points": 5
+          },
+          {
+            "id": "gen_fill010",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "I'm ___, thank you.",
+            "answer": "fine",
+            "points": 5
+          },
+          {
+            "id": "gen_fill011",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "I'm ___.",
+            "answer": "sad",
+            "points": 5
+          },
+          {
+            "id": "gen_fill012",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "I'm ___.",
+            "answer": "sick",
+            "points": 5
+          },
+          {
+            "id": "u1_l4_fill_001",
+            "instruction_ar": "أكمل السؤال.",
+            "sentence_en": "How ___ you?",
+            "answer": "are",
+            "points": 1
           },
           {
             "id": "u1_l4_fill_002",
-            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "I love my ____.",
-            "dir": "ltr",
-            "answer": "family",
-            "points": 5
+            "instruction_ar": "أكمل الإجابة.",
+            "sentence_en": "I'm ___, thank you.",
+            "answer": "fine",
+            "points": 1
+          },
+          {
+            "id": "u1_l4_fill_003",
+            "instruction_ar": "أكمل الجملة.",
+            "sentence_en": "I'm ___.",
+            "answer": "sad",
+            "points": 1
+          },
+          {
+            "id": "u1_l4_fill_004",
+            "instruction_ar": "أكمل الجملة.",
+            "sentence_en": "I'm ___.",
+            "answer": "sick",
+            "points": 1
           }
         ],
         "writing": [
           {
-            "id": "u1_l4_write_001",
-            "instruction_ar": "اكتب الجملة.",
-            "prompt_en": "This is my big family.",
-            "dir_en": "ltr",
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "I'm + feeling",
             "points": 10
           },
           {
-            "id": "u1_l4_write_002",
-            "instruction_ar": "أكمل الجملة.",
-            "prompt_en": "I love my __________.",
-            "dir_en": "ltr",
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "How are you?",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "I'm fine, thank you.",
             "points": 10
           }
         ]
       },
       "mini_quiz": {
-        "id": "u1_l4_quiz_001",
+        "id": "u1_l4_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 20,
-        "question_ids": [
-          "u1_l4_mcq_001",
-          "u1_l4_mcq_002",
-          "u1_l4_tf_001",
-          "u1_l4_fill_001"
+        "total_points": 58
+      },
+      "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson04_How_Are_You_TOOL.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    },
+    {
+      "lesson_id": "u1_l5",
+      "lesson_order": 5,
+      "lesson_order_in_section": 5,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "How Old Are You?",
+      "lesson_title_ar": "كم عمرك؟",
+      "objectives_ar": [
+        "يسأل التلميذ عن العمر باستعمال: How old are you?",
+        "يجيب عن العمر باستعمال: I'm + number.",
+        "يفهم نموذجَي الكتاب: I'm 6. و I'm 8.",
+        "يرتب كلمات السؤال ترتيبًا صحيحًا ويختار جواب العمر المناسب."
+      ],
+      "vocabulary": [],
+      "structures": [
+        {
+          "sentence_en": "I'm 6.",
+          "meaning_ar": "عمري ست سنوات."
+        },
+        {
+          "sentence_en": "I'm 8.",
+          "meaning_ar": "عمري ثماني سنوات."
+        },
+        {
+          "sentence_en": "How old are you?",
+          "meaning_ar": "كم عمرك؟"
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "u1_l5_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "How old are you?"
+        },
+        {
+          "id": "u1_l5_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "I'm six."
+        },
+        {
+          "id": "u1_l5_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "I'm eight."
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "u1_l5_mcq_001",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "كيف نسأل عن العمر؟",
+            "options": [
+              "How old are you?",
+              "How are you?",
+              "What's your name?"
+            ],
+            "answer": "How old are you?",
+            "points": 1
+          },
+          {
+            "id": "u1_l5_mcq_002",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر جوابًا مناسبًا: How old are you?",
+            "options": [
+              "I'm 8.",
+              "I'm fine.",
+              "I'm Lina."
+            ],
+            "answer": "I'm 8.",
+            "points": 1
+          },
+          {
+            "id": "u1_l5_mcq_003",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي جملة تتحدث عن العمر؟",
+            "options": [
+              "I'm 6.",
+              "I'm sad.",
+              "My name is Lina."
+            ],
+            "answer": "I'm 6.",
+            "points": 1
+          },
+          {
+            "id": "gen_mcq004",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "How old are you?",
+              "How are you?",
+              "What's your name?"
+            ],
+            "answer": "How old are you?",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq005",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "I'm 8.",
+              "I'm fine.",
+              "I'm Lina."
+            ],
+            "answer": "I'm 8.",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq006",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "I'm 6.",
+              "I'm sad.",
+              "My name is Lina."
+            ],
+            "answer": "I'm 6.",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq010",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "6",
+              "8",
+              "9"
+            ],
+            "answer": "6",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq011",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "7",
+              "8",
+              "10"
+            ],
+            "answer": "8",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [
+          {
+            "id": "gen_fill007",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "How ___ are you?",
+            "answer": "old",
+            "points": 5
+          },
+          {
+            "id": "gen_fill008",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "I'm ___.",
+            "answer": "8",
+            "points": 5
+          },
+          {
+            "id": "gen_fill009",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "I'm ___.",
+            "answer": "6",
+            "points": 5
+          },
+          {
+            "id": "u1_l5_fill_001",
+            "instruction_ar": "أكمل السؤال.",
+            "sentence_en": "How ___ are you?",
+            "answer": "old",
+            "points": 1
+          },
+          {
+            "id": "u1_l5_fill_002",
+            "instruction_ar": "أكمل جواب الكتاب.",
+            "sentence_en": "I'm ___.",
+            "answer": "8",
+            "points": 1
+          },
+          {
+            "id": "u1_l5_fill_003",
+            "instruction_ar": "أكمل جواب الكتاب.",
+            "sentence_en": "I'm ___.",
+            "answer": "6",
+            "points": 1
+          }
+        ],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "I'm 6.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "I'm 8.",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "How old are you?",
+            "points": 10
+          }
         ]
       },
-      "answers": {
-        "auto_correct": true,
-        "notes_ar": "يمكن تصحيح الاختيار من متعدد، الصحيح والخطأ، المطابقة، وملء الفراغات آلياً. الكتابة والتحدث يحتاجان تصحيحاً مرناً."
+      "mini_quiz": {
+        "id": "u1_l5_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 46
       },
-      "ai_support": {
-        "can_explain": true,
-        "can_generate_more_examples": true,
-        "can_correct_student_answer": true,
-        "can_simplify_in_arabic": true,
-        "allowed_languages": [
-          "ar",
-          "en"
-        ],
-        "teacher_prompt_ar": "اشرح للتلميذ بالعربية البسيطة، واستعمل الكلمات والجمل الإنجليزية كما هي."
-      },
-      "progress_tracking": {
-        "lesson_points": 100,
-        "passing_score": 60,
-        "skills": [
-          "vocabulary",
-          "speaking",
-          "reading",
-          "writing"
-        ],
-        "save_attempts": true,
-        "save_best_score": true
-      },
-      "achievements": [
+      "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson05_How_Old_Are_You_TOOL.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "dialogues": [
         {
-          "id": "u1_l4_badge_001",
-          "title_ar": "خبير العائلة الكبيرة",
-          "condition": "score >= 80",
-          "reward_points": 10
+          "id": "u1_l5_dialogue_001",
+          "turns": [
+            {
+              "speaker": "A",
+              "text_en": "How old are you?"
+            },
+            {
+              "speaker": "B",
+              "text_en": "I'm 6."
+            }
+          ]
+        },
+        {
+          "id": "u1_l5_dialogue_002",
+          "turns": [
+            {
+              "speaker": "A",
+              "text_en": "How old are you?"
+            },
+            {
+              "speaker": "B",
+              "text_en": "I'm 8."
+            }
+          ]
         }
-      ]
-    }
-  ],
-  "unit_test": {
-    "id": "u1_test_001",
-    "title_ar": "اختبار الوحدة الأولى",
-    "included_lessons": [
-      "u1_l1",
-      "u1_l2",
-      "u1_l3",
-      "u1_l4"
-    ],
-    "total_points": 100,
-    "passing_score": 60,
-    "sections": [
-      {
-        "type": "multiple_choice",
-        "count": 8,
-        "points": 40
-      },
-      {
-        "type": "matching",
-        "count": 5,
-        "points": 20
-      },
-      {
-        "type": "fill_blanks",
-        "count": 4,
-        "points": 20
-      },
-      {
-        "type": "writing",
-        "count": 2,
-        "points": 20
+      ],
+      "lesson_extension": {
+        "title_ar": "تثبيت الدرس",
+        "note_ar": "تدريب إضافي قصير من نفس كلمات ونماذج الدرس فقط، دون إدخال مفردات أو قواعد جديدة.",
+        "model_examples": [
+          {
+            "text_en": "How Old Are You?",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "I'm 6.",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "I'm 8.",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "How old are you?",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          }
+        ],
+        "quick_practice": [
+          {
+            "instruction_ar": "استمع إلى النماذج السابقة مرة أخرى، ثم حاول قول أحدها دون مساعدة."
+          },
+          {
+            "instruction_ar": "اختر كلمة أو جملة من الدرس واقرأها بصوت واضح."
+          }
+        ]
       }
-    ]
-  },
-  "schema_version": "teacherat_unit_v2",
-  "unit_order": 1
+    },
+    {
+      "lesson_id": "u1_l6",
+      "lesson_order": 6,
+      "lesson_order_in_section": 6,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "Numbers 1–10",
+      "lesson_title_ar": "الأعداد من 1 إلى 10",
+      "objectives_ar": [
+        "يتعرف التلميذ على الأعداد من 1 إلى 10 رقمًا وكتابةً.",
+        "ينطق كلمات الأعداد من one إلى ten.",
+        "يربط الرقم بالكلمة الإنجليزية الصحيحة.",
+        "يعد عناصر بسيطة ويختار العدد المناسب.",
+        "يرتب الأعداد من 1 إلى 10 ويكمل العدد الناقص."
+      ],
+      "vocabulary": [],
+      "structures": [],
+      "reading": null,
+      "listening_prompts": [],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "u1_l6_mcq_001",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر كلمة العدد 3.",
+            "options": [
+              "three",
+              "five",
+              "eight"
+            ],
+            "answer": "three",
+            "points": 1
+          },
+          {
+            "id": "u1_l6_mcq_002",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر كلمة العدد 7.",
+            "options": [
+              "six",
+              "seven",
+              "ten"
+            ],
+            "answer": "seven",
+            "points": 1
+          },
+          {
+            "id": "u1_l6_mcq_003",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي رقم يعني nine؟",
+            "options": [
+              "6",
+              "9",
+              "10"
+            ],
+            "answer": "9",
+            "points": 1
+          },
+          {
+            "id": "u1_l6_mcq_004",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي رقم يعني four؟",
+            "options": [
+              "4",
+              "5",
+              "8"
+            ],
+            "answer": "4",
+            "points": 1
+          },
+          {
+            "id": "gen_mcq005",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "three",
+              "five",
+              "eight"
+            ],
+            "answer": "three",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq006",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "six",
+              "seven",
+              "ten"
+            ],
+            "answer": "seven",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq007",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "6",
+              "9",
+              "10"
+            ],
+            "answer": "9",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq008",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "4",
+              "5",
+              "8"
+            ],
+            "answer": "4",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq009",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "2",
+              "3",
+              "4"
+            ],
+            "answer": "3",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq010",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "4",
+              "5",
+              "6"
+            ],
+            "answer": "5",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq011",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "7",
+              "8",
+              "9"
+            ],
+            "answer": "8",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq012",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "8",
+              "9",
+              "10"
+            ],
+            "answer": "10",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq013",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "2",
+              "3",
+              "5"
+            ],
+            "answer": "2",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq014",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "1",
+              "4",
+              "7"
+            ],
+            "answer": "4",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq015",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "6",
+              "8",
+              "9"
+            ],
+            "answer": "6",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq016",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "5",
+              "8",
+              "10"
+            ],
+            "answer": "8",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq017",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "7",
+              "9",
+              "10"
+            ],
+            "answer": "10",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": []
+      },
+      "mini_quiz": {
+        "id": "u1_l6_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 69
+      },
+      "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson06_Numbers_1_10_TOOL.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "lesson_extension": {
+        "title_ar": "تثبيت الدرس",
+        "note_ar": "تدريب إضافي قصير من نفس كلمات ونماذج الدرس فقط، دون إدخال مفردات أو قواعد جديدة.",
+        "model_examples": [
+          {
+            "text_en": "Numbers 1–10",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "three",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "five",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "eight",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "six",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          }
+        ],
+        "quick_practice": [
+          {
+            "instruction_ar": "استمع إلى النماذج السابقة مرة أخرى، ثم حاول قول أحدها دون مساعدة."
+          },
+          {
+            "instruction_ar": "اختر كلمة أو جملة من الدرس واقرأها بصوت واضح."
+          }
+        ]
+      }
+    },
+    {
+      "lesson_id": "u1_l7",
+      "lesson_order": 7,
+      "lesson_order_in_section": 7,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "My Family",
+      "lesson_title_ar": "عائلتي",
+      "objectives_ar": [
+        "يتعرف التلميذ على أفراد العائلة الأساسيين.",
+        "يسأل عن الشخص باستعمال: Who is he? / Who is she? / Who's this man? / Who's this woman?",
+        "يجيب باستعمال: He's my ... / She's my ... / This is my ...",
+        "يميّز بين he و she ويربطهما بالشخص المناسب.",
+        "يتعرف على الكلمات: man, woman, boy, girl.",
+        "يراجع I و you مع he و she بوصفها personal pronouns كما يعرض الكتاب.",
+        "يرتب حروف كلمات أفراد العائلة ويكمل جملًا بسيطة."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "grandfather",
+          "meaning_ar": "الجد"
+        },
+        {
+          "word_en": "grandmother",
+          "meaning_ar": "الجدة"
+        },
+        {
+          "word_en": "father",
+          "meaning_ar": "الأب"
+        },
+        {
+          "word_en": "mother",
+          "meaning_ar": "الأم"
+        },
+        {
+          "word_en": "son",
+          "meaning_ar": "الابن"
+        },
+        {
+          "word_en": "daughter",
+          "meaning_ar": "الابنة"
+        },
+        {
+          "word_en": "brother",
+          "meaning_ar": "الأخ"
+        },
+        {
+          "word_en": "sister",
+          "meaning_ar": "الأخت"
+        },
+        {
+          "word_en": "man",
+          "meaning_ar": "رجل"
+        },
+        {
+          "word_en": "woman",
+          "meaning_ar": "امرأة"
+        },
+        {
+          "word_en": "boy",
+          "meaning_ar": "ولد"
+        },
+        {
+          "word_en": "girl",
+          "meaning_ar": "بنت"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "Who's this woman?",
+          "meaning_ar": "سؤال نموذجي مستهدف في درس «عائلتي»."
+        },
+        {
+          "sentence_en": "Who's this man?",
+          "meaning_ar": "سؤال نموذجي مستهدف في درس «عائلتي»."
+        },
+        {
+          "sentence_en": "Who's this girl?",
+          "meaning_ar": "سؤال نموذجي مستهدف في درس «عائلتي»."
+        },
+        {
+          "sentence_en": "Who is he?",
+          "meaning_ar": "من هو؟"
+        },
+        {
+          "sentence_en": "Who is she?",
+          "meaning_ar": "من هي؟"
+        },
+        {
+          "sentence_en": "This is my mother.",
+          "meaning_ar": "هذه أمي."
+        },
+        {
+          "sentence_en": "He's my father.",
+          "meaning_ar": "إنه أبي."
+        },
+        {
+          "sentence_en": "She's my sister.",
+          "meaning_ar": "إنها أختي."
+        },
+        {
+          "sentence_en": "He's my brother.",
+          "meaning_ar": "إنه أخي."
+        },
+        {
+          "sentence_en": "She's my mother.",
+          "meaning_ar": "إنها أمي."
+        },
+        {
+          "sentence_en": "She is my sister.",
+          "meaning_ar": "هي أختي."
+        },
+        {
+          "sentence_en": "This boy?",
+          "meaning_ar": "سؤال نموذجي مستهدف في درس «عائلتي»."
+        }
+      ],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "u1_l7_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "grandfather"
+        },
+        {
+          "id": "u1_l7_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "grandmother"
+        },
+        {
+          "id": "u1_l7_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "father"
+        },
+        {
+          "id": "u1_l7_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "mother"
+        },
+        {
+          "id": "u1_l7_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "son"
+        },
+        {
+          "id": "u1_l7_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "daughter"
+        },
+        {
+          "id": "u1_l7_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "brother"
+        },
+        {
+          "id": "u1_l7_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "sister"
+        },
+        {
+          "id": "u1_l7_listen_09",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "man"
+        },
+        {
+          "id": "u1_l7_listen_10",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "woman"
+        },
+        {
+          "id": "u1_l7_listen_11",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "boy"
+        },
+        {
+          "id": "u1_l7_listen_12",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "girl"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "u1_l7_mcq_001",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى father؟",
+            "options": [
+              "الأب",
+              "الأم",
+              "الأخ"
+            ],
+            "answer": "الأب",
+            "points": 1
+          },
+          {
+            "id": "u1_l7_mcq_002",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى sister؟",
+            "options": [
+              "الأخت",
+              "الجدة",
+              "الابنة"
+            ],
+            "answer": "الأخت",
+            "points": 1
+          },
+          {
+            "id": "u1_l7_mcq_003",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي ضمير نستعمل للرجل أو الولد؟",
+            "options": [
+              "he",
+              "she",
+              "I"
+            ],
+            "answer": "he",
+            "points": 1
+          },
+          {
+            "id": "u1_l7_mcq_004",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي ضمير نستعمل للمرأة أو البنت؟",
+            "options": [
+              "she",
+              "he",
+              "you"
+            ],
+            "answer": "she",
+            "points": 1
+          },
+          {
+            "id": "u1_l7_mcq_005",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة المناسبة: Who is he?",
+            "options": [
+              "He's my father.",
+              "She's my mother.",
+              "I'm 8."
+            ],
+            "answer": "He's my father.",
+            "points": 1
+          },
+          {
+            "id": "u1_l7_mcq_006",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة المناسبة: Who is she?",
+            "options": [
+              "She's my mother.",
+              "He's my brother.",
+              "I'm fine."
+            ],
+            "answer": "She's my mother.",
+            "points": 1
+          },
+          {
+            "id": "gen_mcq007",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "الأب",
+              "الأم",
+              "الأخ"
+            ],
+            "answer": "الأب",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq008",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "الأخت",
+              "الجدة",
+              "الابنة"
+            ],
+            "answer": "الأخت",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq009",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "he",
+              "she",
+              "I"
+            ],
+            "answer": "he",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq010",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "she",
+              "he",
+              "you"
+            ],
+            "answer": "she",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq011",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "He's my father.",
+              "She's my mother.",
+              "I'm 8."
+            ],
+            "answer": "He's my father.",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq012",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "She's my mother.",
+              "He's my brother.",
+              "I'm fine."
+            ],
+            "answer": "She's my mother.",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq019",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "father",
+              "mother",
+              "brother"
+            ],
+            "answer": "father",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq020",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "grandfather",
+              "grandmother",
+              "sister"
+            ],
+            "answer": "grandmother",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq021",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Who is she?",
+              "Who is he?",
+              "How old are you?"
+            ],
+            "answer": "Who is she?",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq022",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "He's my brother.",
+              "She's my sister.",
+              "He's my father."
+            ],
+            "answer": "He's my brother.",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [
+          {
+            "id": "gen_fill013",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "Who is he? ___'s my grandpa.",
+            "answer": "He",
+            "points": 5
+          },
+          {
+            "id": "gen_fill014",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "How old are you? ___'m 10.",
+            "answer": "I",
+            "points": 5
+          },
+          {
+            "id": "gen_fill015",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "How old is she? ___'s 5.",
+            "answer": "She",
+            "points": 5
+          },
+          {
+            "id": "gen_fill016",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "Who is he? ___'s my dad.",
+            "answer": "He",
+            "points": 5
+          },
+          {
+            "id": "gen_fill017",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "Who is she? ___'s my mum.",
+            "answer": "She",
+            "points": 5
+          },
+          {
+            "id": "gen_fill018",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "How old are ___? I'm 5.",
+            "answer": "you",
+            "points": 5
+          },
+          {
+            "id": "u1_l7_fill_001",
+            "instruction_ar": "أكمل بالضمير المناسب.",
+            "sentence_en": "Who is he? ___'s my grandpa.",
+            "answer": "He",
+            "points": 1
+          },
+          {
+            "id": "u1_l7_fill_002",
+            "instruction_ar": "أكمل بالضمير المناسب.",
+            "sentence_en": "How old are you? ___'m 10.",
+            "answer": "I",
+            "points": 1
+          },
+          {
+            "id": "u1_l7_fill_003",
+            "instruction_ar": "أكمل بالضمير المناسب.",
+            "sentence_en": "How old is she? ___'s 5.",
+            "answer": "She",
+            "points": 1
+          },
+          {
+            "id": "u1_l7_fill_004",
+            "instruction_ar": "أكمل بالضمير المناسب.",
+            "sentence_en": "Who is he? ___'s my dad.",
+            "answer": "He",
+            "points": 1
+          },
+          {
+            "id": "u1_l7_fill_005",
+            "instruction_ar": "أكمل بالضمير المناسب.",
+            "sentence_en": "Who is she? ___'s my mum.",
+            "answer": "She",
+            "points": 1
+          },
+          {
+            "id": "u1_l7_fill_006",
+            "instruction_ar": "أكمل بالضمير المناسب.",
+            "sentence_en": "How old are ___? I'm 5.",
+            "answer": "you",
+            "points": 1
+          }
+        ],
+        "writing": [
+          {
+            "id": "auto_write_01",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "Who's this woman?",
+            "points": 10
+          },
+          {
+            "id": "auto_write_02",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "Who's this man?",
+            "points": 10
+          },
+          {
+            "id": "auto_write_03",
+            "instruction_ar": "اقرأ واكتب الجملة.",
+            "prompt_en": "Who's this girl?",
+            "points": 10
+          }
+        ]
+      },
+      "mini_quiz": {
+        "id": "u1_l7_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 92
+      },
+      "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson07_My_Family_TOOL.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    },
+    {
+      "lesson_id": "u1_l8",
+      "lesson_order": 8,
+      "lesson_order_in_section": 8,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "My Friend and I",
+      "lesson_title_ar": "صديقي وأنا",
+      "objectives_ar": [
+        "يقدّم التلميذ نفسه بمعلومات بسيطة: الاسم، العمر، مكان السكن واللغات التي يتحدثها.",
+        "يقدّم صديقًا باستعمال: This is my friend, ...",
+        "يستعمل I live / You live مع I و you.",
+        "يستعمل He lives / She lives مع he و she.",
+        "يستعمل I speak و He speaks في جمل بسيطة.",
+        "يميّز بين friend و friends.",
+        "يفهم نموذجي الكتاب الخاصين بـ Walid و Peter."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "friend",
+          "meaning_ar": "صديق"
+        },
+        {
+          "word_en": "friends",
+          "meaning_ar": "أصدقاء"
+        },
+        {
+          "word_en": "live",
+          "meaning_ar": "يعيش / أسكن"
+        },
+        {
+          "word_en": "lives",
+          "meaning_ar": "يعيش / يسكن"
+        },
+        {
+          "word_en": "speak",
+          "meaning_ar": "أتحدث / يتحدث بصيغة I"
+        },
+        {
+          "word_en": "speaks",
+          "meaning_ar": "يتحدث بصيغة he/she"
+        },
+        {
+          "word_en": "Algiers",
+          "meaning_ar": "الجزائر العاصمة"
+        },
+        {
+          "word_en": "London",
+          "meaning_ar": "لندن"
+        },
+        {
+          "word_en": "Arabic",
+          "meaning_ar": "العربية"
+        },
+        {
+          "word_en": "English",
+          "meaning_ar": "الإنجليزية"
+        },
+        {
+          "word_en": "French",
+          "meaning_ar": "الفرنسية"
+        }
+      ],
+      "structures": [],
+      "reading": {
+        "title_ar": "القراءة والفهم",
+        "text_en": "Hi, I'm Walid. I'm ten. I live in Algiers. I speak Arabic, English and French. This is my friend, Peter. He lives in London. He speaks English."
+      },
+      "listening_prompts": [
+        {
+          "id": "u1_l8_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "Hi, I'm Walid."
+        },
+        {
+          "id": "u1_l8_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "I'm ten."
+        },
+        {
+          "id": "u1_l8_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "I live in Algiers."
+        },
+        {
+          "id": "u1_l8_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "I speak Arabic, English and French."
+        },
+        {
+          "id": "u1_l8_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "This is my friend, Peter."
+        },
+        {
+          "id": "u1_l8_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "He lives in London."
+        },
+        {
+          "id": "u1_l8_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "He speaks English."
+        },
+        {
+          "id": "u1_l8_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "My friend"
+        },
+        {
+          "id": "u1_l8_listen_09",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "My friends"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "u1_l8_mcq_001",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما اسم الطفل في النص؟",
+            "options": [
+              "Walid",
+              "Amine",
+              "Peter"
+            ],
+            "answer": "Walid",
+            "points": 1
+          },
+          {
+            "id": "u1_l8_mcq_002",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الجملة الصحيحة.",
+            "options": [
+              "I live in Algiers.",
+              "I lives in Algiers.",
+              "I living in Algiers."
+            ],
+            "answer": "I live in Algiers.",
+            "points": 1
+          },
+          {
+            "id": "u1_l8_mcq_003",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الكلمة الصحيحة كما في الكتاب.",
+            "options": [
+              "Arabic",
+              "arabic",
+              "ArAbic"
+            ],
+            "answer": "Arabic",
+            "points": 1
+          },
+          {
+            "id": "u1_l8_mcq_004",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أين يعيش Peter؟",
+            "options": [
+              "London",
+              "Algiers",
+              "Paris"
+            ],
+            "answer": "London",
+            "points": 1
+          },
+          {
+            "id": "u1_l8_mcq_005",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ماذا يتحدث Peter؟",
+            "options": [
+              "English",
+              "French",
+              "Arabic"
+            ],
+            "answer": "English",
+            "points": 1
+          },
+          {
+            "id": "u1_l8_mcq_006",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي صيغة صحيحة مع he؟",
+            "options": [
+              "He lives",
+              "He live",
+              "He living"
+            ],
+            "answer": "He lives",
+            "points": 1
+          },
+          {
+            "id": "gen_mcq007",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Walid",
+              "Amine",
+              "Peter"
+            ],
+            "answer": "Walid",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq008",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "I live in Algiers.",
+              "I lives in Algiers.",
+              "I living in Algiers."
+            ],
+            "answer": "I live in Algiers.",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq009",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "Arabic",
+              "arabic",
+              "ArAbic"
+            ],
+            "answer": "Arabic",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq010",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "London",
+              "Algiers",
+              "Paris"
+            ],
+            "answer": "London",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq011",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "English",
+              "French",
+              "Arabic"
+            ],
+            "answer": "English",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq012",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "He lives",
+              "He live",
+              "He living"
+            ],
+            "answer": "He lives",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq018",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "I live in Algiers.",
+              "He lives in London.",
+              "I speak French."
+            ],
+            "answer": "I live in Algiers.",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq019",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "He lives in London.",
+              "I live in Algiers.",
+              "He speaks French."
+            ],
+            "answer": "He lives in London.",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq020",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "He speaks English.",
+              "I speak Arabic.",
+              "He lives in London."
+            ],
+            "answer": "He speaks English.",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [
+          {
+            "id": "u1_l8_tf_001",
+            "instruction_ar": "اختر صحيح أو خطأ.",
+            "sentence_en": "Walid lives in Algiers.",
+            "answer": true,
+            "points": 1
+          },
+          {
+            "id": "u1_l8_tf_002",
+            "instruction_ar": "اختر صحيح أو خطأ.",
+            "sentence_en": "Walid speaks only English.",
+            "answer": false,
+            "points": 1
+          },
+          {
+            "id": "u1_l8_tf_003",
+            "instruction_ar": "اختر صحيح أو خطأ.",
+            "sentence_en": "Peter lives in London.",
+            "answer": true,
+            "points": 1
+          },
+          {
+            "id": "u1_l8_tf_004",
+            "instruction_ar": "اختر صحيح أو خطأ.",
+            "sentence_en": "Peter speaks French.",
+            "answer": false,
+            "points": 1
+          }
+        ],
+        "fill_blanks": [
+          {
+            "id": "gen_fill013",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "I ___ in Algiers.",
+            "answer": "live",
+            "points": 5
+          },
+          {
+            "id": "gen_fill014",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "He ___ in London.",
+            "answer": "lives",
+            "points": 5
+          },
+          {
+            "id": "gen_fill015",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "I ___ English.",
+            "answer": "speak",
+            "points": 5
+          },
+          {
+            "id": "gen_fill016",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "He ___ English.",
+            "answer": "speaks",
+            "points": 5
+          },
+          {
+            "id": "gen_fill017",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "This is my ___.",
+            "answer": "friend",
+            "points": 5
+          },
+          {
+            "id": "u1_l8_fill_001",
+            "instruction_ar": "أكمل بالفعل الصحيح.",
+            "sentence_en": "I ___ in Algiers.",
+            "answer": "live",
+            "points": 1
+          },
+          {
+            "id": "u1_l8_fill_002",
+            "instruction_ar": "أكمل بالفعل الصحيح.",
+            "sentence_en": "He ___ in London.",
+            "answer": "lives",
+            "points": 1
+          },
+          {
+            "id": "u1_l8_fill_003",
+            "instruction_ar": "أكمل بالفعل الصحيح.",
+            "sentence_en": "I ___ English.",
+            "answer": "speak",
+            "points": 1
+          },
+          {
+            "id": "u1_l8_fill_004",
+            "instruction_ar": "أكمل بالفعل الصحيح.",
+            "sentence_en": "He ___ English.",
+            "answer": "speaks",
+            "points": 1
+          },
+          {
+            "id": "u1_l8_fill_005",
+            "instruction_ar": "أكمل الكلمة.",
+            "sentence_en": "This is my ___.",
+            "answer": "friend",
+            "points": 1
+          }
+        ],
+        "writing": []
+      },
+      "mini_quiz": {
+        "id": "u1_l8_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 85
+      },
+      "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson08_My_Friend_and_I_TOOL.json",
+      "schema_version": "teacherat_platform_lesson_v3"
+    },
+    {
+      "lesson_id": "u1_l9",
+      "lesson_order": 9,
+      "lesson_order_in_section": 9,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "My Phonics",
+      "lesson_title_ar": "الصوتيات – صوت i القصير",
+      "objectives_ar": [
+        "يتعرّف التلميذ على صوت i القصير /ɪ/.",
+        "يستمع إلى كلمات الدرس وينطقها نطقًا صحيحًا.",
+        "يميّز حرف i داخل الكلمات.",
+        "يتعرف على الكلمات الأساسية: six, listen, sister, English.",
+        "يميّز سمعيًا بين كلمات الدرس."
+      ],
+      "vocabulary": [
+        {
+          "word_en": "six",
+          "meaning_ar": "ستة"
+        },
+        {
+          "word_en": "listen",
+          "meaning_ar": "استمع"
+        },
+        {
+          "word_en": "sister",
+          "meaning_ar": "أخت"
+        },
+        {
+          "word_en": "English",
+          "meaning_ar": "اللغة الإنجليزية"
+        }
+      ],
+      "structures": [],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "u1_l9_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "six"
+        },
+        {
+          "id": "u1_l9_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "listen"
+        },
+        {
+          "id": "u1_l9_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "sister"
+        },
+        {
+          "id": "u1_l9_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "English"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "u1_l9_mcq_001",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما الحرف الذي نتدرّب على صوته في هذا الدرس؟",
+            "options": [
+              "i",
+              "e",
+              "a"
+            ],
+            "answer": "i",
+            "points": 1
+          },
+          {
+            "id": "u1_l9_mcq_002",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر كلمة من كلمات الدرس.",
+            "options": [
+              "six",
+              "sun",
+              "cat"
+            ],
+            "answer": "six",
+            "points": 1
+          },
+          {
+            "id": "u1_l9_mcq_003",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الكلمة الصحيحة.",
+            "options": [
+              "sister",
+              "sester",
+              "saster"
+            ],
+            "answer": "sister",
+            "points": 1
+          },
+          {
+            "id": "u1_l9_mcq_004",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة تبدأ بصوت /ɪ/ في هذا الدرس؟",
+            "options": [
+              "English",
+              "six",
+              "sister"
+            ],
+            "answer": "English",
+            "points": 1
+          },
+          {
+            "id": "gen_mcq005",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "i",
+              "e",
+              "a"
+            ],
+            "answer": "i",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq006",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "six",
+              "sun",
+              "cat"
+            ],
+            "answer": "six",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq007",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "sister",
+              "sester",
+              "saster"
+            ],
+            "answer": "sister",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq008",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "English",
+              "six",
+              "sister"
+            ],
+            "answer": "English",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq013",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "six",
+              "sister",
+              "listen"
+            ],
+            "answer": "six",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq014",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "listen",
+              "English",
+              "six"
+            ],
+            "answer": "listen",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq015",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "sister",
+              "six",
+              "English"
+            ],
+            "answer": "sister",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq016",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "English",
+              "listen",
+              "sister"
+            ],
+            "answer": "English",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [
+          {
+            "id": "u1_l9_tf_001",
+            "instruction_ar": "اختر صحيح أو خطأ.",
+            "sentence_en": "The word six has the short i sound.",
+            "answer": true,
+            "points": 1,
+            "question_ar": "هل تحتوي كلمة six على صوت i القصير؟"
+          },
+          {
+            "id": "u1_l9_tf_002",
+            "instruction_ar": "اختر صحيح أو خطأ.",
+            "sentence_en": "The word sister has the short i sound.",
+            "answer": true,
+            "points": 1,
+            "question_ar": "هل تحتوي كلمة sister على صوت i القصير؟"
+          },
+          {
+            "id": "u1_l9_tf_003",
+            "instruction_ar": "اختر صحيح أو خطأ.",
+            "sentence_en": "The word sun has the short i sound.",
+            "answer": false,
+            "points": 1,
+            "question_ar": "هل تحتوي كلمة sun على صوت i القصير؟"
+          },
+          {
+            "id": "u1_l9_tf_004",
+            "instruction_ar": "اختر صحيح أو خطأ.",
+            "sentence_en": "The word listen has the short i sound.",
+            "answer": true,
+            "points": 1,
+            "question_ar": "هل تحتوي كلمة listen على صوت i القصير؟"
+          }
+        ],
+        "fill_blanks": [
+          {
+            "id": "gen_fill009",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "s_x",
+            "answer": "six",
+            "points": 5
+          },
+          {
+            "id": "gen_fill010",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "l_sten",
+            "answer": "listen",
+            "points": 5
+          },
+          {
+            "id": "gen_fill011",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "s_ster",
+            "answer": "sister",
+            "points": 5
+          },
+          {
+            "id": "gen_fill012",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "Engl_sh",
+            "answer": "English",
+            "points": 5
+          }
+        ],
+        "writing": []
+      },
+      "mini_quiz": {
+        "id": "u1_l9_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 68
+      },
+      "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson09_My_Phonics_Short_I_TOOL.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "lesson_extension": {
+        "title_ar": "تثبيت الدرس",
+        "note_ar": "تدريب إضافي قصير من نفس كلمات ونماذج الدرس فقط، دون إدخال مفردات أو قواعد جديدة.",
+        "model_examples": [
+          {
+            "text_en": "My Phonics",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "The word six has the short i sound.",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "The word sister has the short i sound.",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "The word sun has the short i sound.",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "six",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          }
+        ],
+        "quick_practice": [
+          {
+            "instruction_ar": "استمع إلى النماذج السابقة مرة أخرى، ثم حاول قول أحدها دون مساعدة."
+          },
+          {
+            "instruction_ar": "اختر كلمة أو جملة من الدرس واقرأها بصوت واضح."
+          }
+        ]
+      }
+    },
+    {
+      "lesson_id": "u1_l10",
+      "lesson_order": 10,
+      "lesson_order_in_section": 10,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "My Handwriting",
+      "lesson_title_ar": "الكتابة بخط اليد",
+      "objectives_ar": [
+        "يتعرّف التلميذ على أشكال الحروف i, j, l, t, u الصغيرة.",
+        "يتعرّف على أشكال الحروف I, J, L, T, U الكبيرة.",
+        "يميّز بين الحرف الكبير والحرف الصغير.",
+        "يربط كل حرف كبير بنظيره الصغير.",
+        "يتدرّب بصريًا على اتجاه وشكل الحروف قبل كتابتها يدويًا خارج الشاشة.",
+        "يعيد ترتيب الحروف ويختار الشكل الصحيح للحرف."
+      ],
+      "vocabulary": [],
+      "structures": [],
+      "reading": null,
+      "listening_prompts": [
+        {
+          "id": "u1_l10_listen_01",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "I"
+        },
+        {
+          "id": "u1_l10_listen_02",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "J"
+        },
+        {
+          "id": "u1_l10_listen_03",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "L"
+        },
+        {
+          "id": "u1_l10_listen_04",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "T"
+        },
+        {
+          "id": "u1_l10_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "U"
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "u1_l10_mcq_001",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما الحرف الصغير المقابل لـ I؟",
+            "options": [
+              "i",
+              "j",
+              "l"
+            ],
+            "answer": "i",
+            "points": 1
+          },
+          {
+            "id": "u1_l10_mcq_002",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما الحرف الكبير المقابل لـ j؟",
+            "options": [
+              "J",
+              "L",
+              "T"
+            ],
+            "answer": "J",
+            "points": 1
+          },
+          {
+            "id": "u1_l10_mcq_003",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الحرف الصغير.",
+            "options": [
+              "t",
+              "T",
+              "U"
+            ],
+            "answer": "t",
+            "points": 1
+          },
+          {
+            "id": "u1_l10_mcq_004",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الحرف الكبير.",
+            "options": [
+              "u",
+              "l",
+              "U"
+            ],
+            "answer": "U",
+            "points": 1
+          },
+          {
+            "id": "gen_mcq005",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "i",
+              "j",
+              "l"
+            ],
+            "answer": "i",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq006",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "J",
+              "L",
+              "T"
+            ],
+            "answer": "J",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq007",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "t",
+              "T",
+              "U"
+            ],
+            "answer": "t",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq008",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "u",
+              "l",
+              "U"
+            ],
+            "answer": "U",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq009",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "I",
+              "J",
+              "L"
+            ],
+            "answer": "I",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq010",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "J",
+              "T",
+              "U"
+            ],
+            "answer": "J",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq011",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "I",
+              "L",
+              "T"
+            ],
+            "answer": "L",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq012",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "T",
+              "U",
+              "J"
+            ],
+            "answer": "T",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq013",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "L",
+              "U",
+              "I"
+            ],
+            "answer": "U",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": []
+      },
+      "mini_quiz": {
+        "id": "u1_l10_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 49
+      },
+      "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson10_My_Handwriting_TOOL.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "lesson_extension": {
+        "title_ar": "تثبيت الدرس",
+        "note_ar": "تدريب إضافي قصير من نفس كلمات ونماذج الدرس فقط، دون إدخال مفردات أو قواعد جديدة.",
+        "model_examples": [
+          {
+            "text_en": "My Handwriting",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "I",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "J",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "L",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "T",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          }
+        ],
+        "quick_practice": [
+          {
+            "instruction_ar": "استمع إلى النماذج السابقة مرة أخرى، ثم حاول قول أحدها دون مساعدة."
+          },
+          {
+            "instruction_ar": "اختر كلمة أو جملة من الدرس واقرأها بصوت واضح."
+          }
+        ]
+      }
+    }
+  ]
 }

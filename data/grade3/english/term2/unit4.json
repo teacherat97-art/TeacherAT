@@ -1,5 +1,7 @@
 {
+  "schema_version": "teacherat_unit_v3",
   "unit_id": "u4",
+  "unit_order": 4,
   "unit_title_en": "My Playtime",
   "unit_title_ar": "وقت اللعب",
   "term": 2,
@@ -15,1286 +17,1040 @@
     {
       "lesson_id": "u4_l1",
       "lesson_order": 1,
+      "lesson_order_in_section": 1,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
       "lesson_title_en": "My Favourite Toys",
       "lesson_title_ar": "ألعابي المفضلة",
-      "is_revision": false,
-      "language_directions": {
-        "title_ar": "rtl",
-        "title_en": "ltr",
-        "content_ar": "rtl",
-        "content_en": "ltr"
-      },
       "objectives_ar": [
-        "يتعرف التلميذ على مفردات الدرس.",
-        "يفهم معاني الكلمات الجديدة بالعربية.",
-        "ينطق الكلمات والجمل الإنجليزية نطقاً صحيحاً.",
-        "يستعمل التراكيب في جمل قصيرة وبسيطة.",
-        "يجيب عن تمارين تفاعلية قابلة للتصحيح."
+        "يتعرف التلميذ على مفردات الألعاب الظاهرة في الدرس.",
+        "يسأل عن اللعبة المفضلة باستعمال: What's your favourite toy?",
+        "يجيب بجملة بسيطة من النمط: It's a ...",
+        "يربط الكلمة بالصورة وبالنطق.",
+        "يميز بين car و doll و kite في أنشطة تفاعلية قصيرة."
       ],
       "vocabulary": [
         {
-          "id": "u4_l1_vocab_001",
-          "word_en": "ball",
-          "meaning_ar": "كرة",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u4_l1_vocab_002",
-          "word_en": "doll",
-          "meaning_ar": "دمية",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u4_l1_vocab_003",
-          "word_en": "bike",
-          "meaning_ar": "دراجة",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u4_l1_vocab_004",
-          "word_en": "train",
-          "meaning_ar": "قطار",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u4_l1_vocab_005",
-          "word_en": "robot",
-          "meaning_ar": "روبوت",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u4_l1_vocab_006",
-          "word_en": "kite",
-          "meaning_ar": "طائرة ورقية",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u4_l1_vocab_007",
           "word_en": "car",
-          "meaning_ar": "سيارة",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "meaning_ar": "سيارة لعبة"
         },
         {
-          "id": "u4_l1_vocab_008",
-          "word_en": "teddy bear",
-          "meaning_ar": "دب",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "doll",
+          "meaning_ar": "دمية"
+        },
+        {
+          "word_en": "kite",
+          "meaning_ar": "طائرة ورقية"
         }
       ],
-      "structures": [
-        {
-          "id": "u4_l1_str_001",
-          "sentence_en": "It is a ball.",
-          "meaning_ar": "إنها كرة.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u4_l1_str_002",
-          "sentence_en": "It is a doll.",
-          "meaning_ar": "إنها دمية.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u4_l1_str_003",
-          "sentence_en": "My favourite toy is a ball.",
-          "meaning_ar": "لعبتي المفضلة كرة.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        }
-      ],
-      "reading": {
-        "id": "u4_l1_reading_001",
-        "title_ar": "اقرأ النص",
-        "text_en": "My favourite toy is a ball. It is blue. I play with my ball every day. I like my toys.",
-        "dir": "ltr"
-      },
-      "speaking": {
-        "id": "u4_l1_speaking_001",
-        "title_ar": "تدرب على الكلام",
-        "items": [
-          {
-            "id": "u4_l1_speak_001",
-            "instruction_ar": "ما لعبتك المفضلة؟",
-            "prompt_en": "My favourite toy is a ball.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u4_l1_speak_002",
-            "instruction_ar": "عرّف بلعبة.",
-            "prompt_en": "It is a doll.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u4_l1_speak_003",
-            "instruction_ar": "قل: إنها كرة.",
-            "prompt_en": "It is a ball.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          }
-        ]
-      },
+      "structures": [],
+      "reading": null,
       "listening_prompts": [
         {
-          "id": "u4_l1_listen_001",
+          "id": "u4_l1_listen_01",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "ball",
-          "dir": "ltr"
+          "text_en": "car"
         },
         {
-          "id": "u4_l1_listen_002",
+          "id": "u4_l1_listen_02",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "doll",
-          "dir": "ltr"
+          "text_en": "doll"
         },
         {
-          "id": "u4_l1_listen_003",
+          "id": "u4_l1_listen_03",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "bike",
-          "dir": "ltr"
-        },
-        {
-          "id": "u4_l1_listen_004",
-          "instruction_ar": "استمع ثم أعد.",
-          "text_en": "train",
-          "dir": "ltr"
+          "text_en": "kite"
         }
       ],
       "exercises": {
         "multiple_choice": [
           {
-            "id": "u4_l1_mcq_001",
+            "id": "gen_mcq001",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "ما معنى ball؟",
-            "question_dir": "rtl",
+            "question_ar": "اختر الإجابة الصحيحة.",
             "options": [
-              "كرة",
-              "دمية",
-              "سيارة"
+              "car",
+              "doll",
+              "kite"
             ],
-            "answer": "كرة",
+            "answer": "car",
             "points": 5
           },
           {
-            "id": "u4_l1_mcq_002",
+            "id": "gen_mcq002",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "كيف نقول: لعبتي المفضلة كرة؟",
-            "question_dir": "rtl",
+            "question_ar": "اختر الإجابة الصحيحة.",
             "options": [
-              "My favourite toy is a ball.",
-              "It is a doll.",
-              "I run."
+              "kite",
+              "doll",
+              "car"
             ],
-            "answer": "My favourite toy is a ball.",
+            "answer": "doll",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq003",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "doll",
+              "car",
+              "kite"
+            ],
+            "answer": "kite",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq004",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "What's your favourite toy?",
+            "options": [
+              "It's a car.",
+              "It's a doll.",
+              "It's a kite."
+            ],
+            "answer": "It's a car.",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq005",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "What's your favourite toy?",
+            "options": [
+              "It's a kite.",
+              "It's a doll.",
+              "It's a car."
+            ],
+            "answer": "It's a doll.",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq006",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "What's your favourite toy?",
+            "options": [
+              "It's a car.",
+              "It's a kite.",
+              "It's a doll."
+            ],
+            "answer": "It's a kite.",
             "points": 5
           }
         ],
-        "matching": [
-          {
-            "id": "u4_l1_match_001",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "ball",
-            "right_ar": "كرة",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u4_l1_match_002",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "doll",
-            "right_ar": "دمية",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u4_l1_match_003",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "kite",
-            "right_ar": "طائرة ورقية",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u4_l1_match_004",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "car",
-            "right_ar": "سيارة",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          }
-        ],
-        "true_false": [
-          {
-            "id": "u4_l1_tf_001",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "My favourite toy is a ball.",
-            "dir": "ltr",
-            "answer": true,
-            "points": 5
-          },
-          {
-            "id": "u4_l1_tf_002",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "Train means دمية.",
-            "dir": "ltr",
-            "answer": false,
-            "points": 5
-          }
-        ],
-        "fill_blanks": [
-          {
-            "id": "u4_l1_fill_001",
-            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "It is a ____.",
-            "dir": "ltr",
-            "answer": "ball",
-            "points": 5
-          },
-          {
-            "id": "u4_l1_fill_002",
-            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "My favourite toy is a ____.",
-            "dir": "ltr",
-            "answer": "ball",
-            "points": 5
-          }
-        ],
-        "writing": [
-          {
-            "id": "u4_l1_write_001",
-            "instruction_ar": "اكتب الجملة.",
-            "prompt_en": "It is a ball.",
-            "dir_en": "ltr",
-            "points": 10
-          },
-          {
-            "id": "u4_l1_write_002",
-            "instruction_ar": "أكمل الجملة.",
-            "prompt_en": "My favourite toy is a __________.",
-            "dir_en": "ltr",
-            "points": 10
-          }
-        ]
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": []
       },
       "mini_quiz": {
-        "id": "u4_l1_quiz_001",
+        "id": "u4_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 20,
-        "question_ids": [
-          "u4_l1_mcq_001",
-          "u4_l1_mcq_002",
-          "u4_l1_tf_001",
-          "u4_l1_fill_001"
+        "total_points": 30
+      },
+      "source_tool_file": "educational_tool/Unit_04/3AP_Unit4_Lesson01_My_Favourite_Toys_TOOL.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "lesson_extension": {
+        "title_ar": "تثبيت الدرس",
+        "note_ar": "تدريب إضافي قصير من نفس كلمات ونماذج الدرس فقط، دون إدخال مفردات أو قواعد جديدة.",
+        "model_examples": [
+          {
+            "text_en": "My Favourite Toys",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "It's a car.",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "It's a doll.",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "It's a kite.",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "car",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          }
+        ],
+        "quick_practice": [
+          {
+            "instruction_ar": "استمع إلى النماذج السابقة مرة أخرى، ثم حاول قول أحدها دون مساعدة."
+          },
+          {
+            "instruction_ar": "اختر كلمة أو جملة من الدرس واقرأها بصوت واضح."
+          }
         ]
-      },
-      "answers": {
-        "auto_correct": true,
-        "notes_ar": "يمكن تصحيح الاختيار من متعدد، الصحيح والخطأ، المطابقة، وملء الفراغات آلياً. الكتابة والتحدث يحتاجان تصحيحاً مرناً."
-      },
-      "ai_support": {
-        "can_explain": true,
-        "can_generate_more_examples": true,
-        "can_correct_student_answer": true,
-        "can_simplify_in_arabic": true,
-        "allowed_languages": [
-          "ar",
-          "en"
-        ],
-        "teacher_prompt_ar": "اشرح للتلميذ بالعربية البسيطة، واستعمل الكلمات والجمل الإنجليزية كما هي."
-      },
-      "progress_tracking": {
-        "lesson_points": 100,
-        "passing_score": 60,
-        "skills": [
-          "vocabulary",
-          "speaking",
-          "reading",
-          "writing"
-        ],
-        "save_attempts": true,
-        "save_best_score": true
-      },
-      "achievements": [
-        {
-          "id": "u4_l1_badge_001",
-          "title_ar": "بطل الألعاب",
-          "condition": "score >= 80",
-          "reward_points": 10
-        }
-      ]
+      }
     },
     {
       "lesson_id": "u4_l2",
       "lesson_order": 2,
-      "lesson_title_en": "Toy Colours",
-      "lesson_title_ar": "ألوان الألعاب",
-      "is_revision": false,
-      "language_directions": {
-        "title_ar": "rtl",
-        "title_en": "ltr",
-        "content_ar": "rtl",
-        "content_en": "ltr"
-      },
+      "lesson_order_in_section": 2,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "Toys",
+      "lesson_title_ar": "الألعاب",
       "objectives_ar": [
-        "يتعرف التلميذ على مفردات الدرس.",
-        "يفهم معاني الكلمات الجديدة بالعربية.",
-        "ينطق الكلمات والجمل الإنجليزية نطقاً صحيحاً.",
-        "يستعمل التراكيب في جمل قصيرة وبسيطة.",
-        "يجيب عن تمارين تفاعلية قابلة للتصحيح."
+        "يتعرف التلميذ على أسماء الألعاب الواردة في الدرس.",
+        "يقرأ كلمات الألعاب ويربطها بالصور.",
+        "يرتب الحروف لتكوين كلمات صحيحة.",
+        "يسأل ويجيب عن اللعبة واللون المفضلين.",
+        "يصحح وصف لون اللعبة باستعمال: No, it's a ...",
+        "يراجع السؤال: Where is my ...? والجواب: Here I am."
       ],
       "vocabulary": [
         {
-          "id": "u4_l2_vocab_001",
-          "word_en": "red",
-          "meaning_ar": "أحمر",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "ball",
+          "meaning_ar": "كرة"
         },
         {
-          "id": "u4_l2_vocab_002",
-          "word_en": "blue",
-          "meaning_ar": "أزرق",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "teddy bear",
+          "meaning_ar": "دب دمية"
         },
         {
-          "id": "u4_l2_vocab_003",
-          "word_en": "green",
-          "meaning_ar": "أخضر",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "car",
+          "meaning_ar": "سيارة لعبة"
         },
         {
-          "id": "u4_l2_vocab_004",
-          "word_en": "yellow",
-          "meaning_ar": "أصفر",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "bike",
+          "meaning_ar": "دراجة"
         },
         {
-          "id": "u4_l2_vocab_005",
-          "word_en": "black",
-          "meaning_ar": "أسود",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "robot",
+          "meaning_ar": "روبوت"
         },
         {
-          "id": "u4_l2_vocab_006",
-          "word_en": "white",
-          "meaning_ar": "أبيض",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "word_en": "doll",
+          "meaning_ar": "دمية"
+        },
+        {
+          "word_en": "train",
+          "meaning_ar": "قطار لعبة"
+        },
+        {
+          "word_en": "kite",
+          "meaning_ar": "طائرة ورقية"
         }
       ],
-      "structures": [
-        {
-          "id": "u4_l2_str_001",
-          "sentence_en": "It is red.",
-          "meaning_ar": "إنه أحمر.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u4_l2_str_002",
-          "sentence_en": "The ball is blue.",
-          "meaning_ar": "الكرة زرقاء.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        }
-      ],
-      "reading": {
-        "id": "u4_l2_reading_001",
-        "title_ar": "اقرأ النص",
-        "text_en": "The ball is blue. The kite is red. The car is black. I like colourful toys.",
-        "dir": "ltr"
-      },
-      "speaking": {
-        "id": "u4_l2_speaking_001",
-        "title_ar": "تدرب على الكلام",
-        "items": [
-          {
-            "id": "u4_l2_speak_001",
-            "instruction_ar": "ما لون الكرة؟",
-            "prompt_en": "The ball is blue.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u4_l2_speak_002",
-            "instruction_ar": "ما لون اللعبة؟",
-            "prompt_en": "It is red.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u4_l2_speak_003",
-            "instruction_ar": "صف لعبة بلونها.",
-            "prompt_en": "The car is black.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          }
-        ]
-      },
+      "structures": [],
+      "reading": null,
       "listening_prompts": [
         {
-          "id": "u4_l2_listen_001",
+          "id": "u4_l2_listen_01",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "red",
-          "dir": "ltr"
+          "text_en": "ball"
         },
         {
-          "id": "u4_l2_listen_002",
+          "id": "u4_l2_listen_02",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "blue",
-          "dir": "ltr"
+          "text_en": "teddy bear"
         },
         {
-          "id": "u4_l2_listen_003",
+          "id": "u4_l2_listen_03",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "green",
-          "dir": "ltr"
+          "text_en": "car"
         },
         {
-          "id": "u4_l2_listen_004",
+          "id": "u4_l2_listen_04",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "yellow",
-          "dir": "ltr"
+          "text_en": "bike"
+        },
+        {
+          "id": "u4_l2_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "robot"
+        },
+        {
+          "id": "u4_l2_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "doll"
+        },
+        {
+          "id": "u4_l2_listen_07",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "train"
+        },
+        {
+          "id": "u4_l2_listen_08",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "kite"
         }
       ],
       "exercises": {
         "multiple_choice": [
           {
-            "id": "u4_l2_mcq_001",
+            "id": "gen_mcq001",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "ما معنى blue؟",
-            "question_dir": "rtl",
+            "question_ar": "اختر الإجابة الصحيحة.",
             "options": [
-              "أزرق",
-              "أحمر",
-              "أبيض"
+              "ball",
+              "teddy bear",
+              "car",
+              "bike",
+              "robot",
+              "doll",
+              "train",
+              "kite"
             ],
-            "answer": "أزرق",
-            "points": 5
-          },
-          {
-            "id": "u4_l2_mcq_002",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "كيف نقول: الكرة زرقاء؟",
-            "question_dir": "rtl",
-            "options": [
-              "The ball is blue.",
-              "It is red.",
-              "The car is black."
-            ],
-            "answer": "The ball is blue.",
-            "points": 5
-          }
-        ],
-        "matching": [
-          {
-            "id": "u4_l2_match_001",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "red",
-            "right_ar": "أحمر",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u4_l2_match_002",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "blue",
-            "right_ar": "أزرق",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u4_l2_match_003",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "yellow",
-            "right_ar": "أصفر",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u4_l2_match_004",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "white",
-            "right_ar": "أبيض",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          }
-        ],
-        "true_false": [
-          {
-            "id": "u4_l2_tf_001",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "The ball is blue.",
-            "dir": "ltr",
-            "answer": true,
-            "points": 5
-          },
-          {
-            "id": "u4_l2_tf_002",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "White means أسود.",
-            "dir": "ltr",
-            "answer": false,
-            "points": 5
-          }
-        ],
-        "fill_blanks": [
-          {
-            "id": "u4_l2_fill_001",
-            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "The ball is ____.",
-            "dir": "ltr",
-            "answer": "blue",
-            "points": 5
-          },
-          {
-            "id": "u4_l2_fill_002",
-            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "It is ____.",
-            "dir": "ltr",
-            "answer": "red",
-            "points": 5
-          }
-        ],
-        "writing": [
-          {
-            "id": "u4_l2_write_001",
-            "instruction_ar": "اكتب الجملة.",
-            "prompt_en": "The ball is blue.",
-            "dir_en": "ltr",
-            "points": 10
-          },
-          {
-            "id": "u4_l2_write_002",
-            "instruction_ar": "أكمل الجملة.",
-            "prompt_en": "It is __________.",
-            "dir_en": "ltr",
-            "points": 10
-          }
-        ]
-      },
-      "mini_quiz": {
-        "id": "u4_l2_quiz_001",
-        "title_ar": "اختبار قصير",
-        "total_points": 20,
-        "question_ids": [
-          "u4_l2_mcq_001",
-          "u4_l2_mcq_002",
-          "u4_l2_tf_001",
-          "u4_l2_fill_001"
-        ]
-      },
-      "answers": {
-        "auto_correct": true,
-        "notes_ar": "يمكن تصحيح الاختيار من متعدد، الصحيح والخطأ، المطابقة، وملء الفراغات آلياً. الكتابة والتحدث يحتاجان تصحيحاً مرناً."
-      },
-      "ai_support": {
-        "can_explain": true,
-        "can_generate_more_examples": true,
-        "can_correct_student_answer": true,
-        "can_simplify_in_arabic": true,
-        "allowed_languages": [
-          "ar",
-          "en"
-        ],
-        "teacher_prompt_ar": "اشرح للتلميذ بالعربية البسيطة، واستعمل الكلمات والجمل الإنجليزية كما هي."
-      },
-      "progress_tracking": {
-        "lesson_points": 100,
-        "passing_score": 60,
-        "skills": [
-          "vocabulary",
-          "speaking",
-          "reading",
-          "writing"
-        ],
-        "save_attempts": true,
-        "save_best_score": true
-      },
-      "achievements": [
-        {
-          "id": "u4_l2_badge_001",
-          "title_ar": "خبير الألوان",
-          "condition": "score >= 80",
-          "reward_points": 10
-        }
-      ]
-    },
-    {
-      "lesson_id": "u4_l3",
-      "lesson_order": 3,
-      "lesson_title_en": "Toy Games",
-      "lesson_title_ar": "ألعاب وأنشطة",
-      "is_revision": false,
-      "language_directions": {
-        "title_ar": "rtl",
-        "title_en": "ltr",
-        "content_ar": "rtl",
-        "content_en": "ltr"
-      },
-      "objectives_ar": [
-        "يتعرف التلميذ على مفردات الدرس.",
-        "يفهم معاني الكلمات الجديدة بالعربية.",
-        "ينطق الكلمات والجمل الإنجليزية نطقاً صحيحاً.",
-        "يستعمل التراكيب في جمل قصيرة وبسيطة.",
-        "يجيب عن تمارين تفاعلية قابلة للتصحيح."
-      ],
-      "vocabulary": [
-        {
-          "id": "u4_l3_vocab_001",
-          "word_en": "play",
-          "meaning_ar": "يلعب",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u4_l3_vocab_002",
-          "word_en": "jump",
-          "meaning_ar": "يقفز",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u4_l3_vocab_003",
-          "word_en": "run",
-          "meaning_ar": "يجري",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u4_l3_vocab_004",
-          "word_en": "throw",
-          "meaning_ar": "يرمي",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u4_l3_vocab_005",
-          "word_en": "catch",
-          "meaning_ar": "يلتقط",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        }
-      ],
-      "structures": [
-        {
-          "id": "u4_l3_str_001",
-          "sentence_en": "I play with my ball.",
-          "meaning_ar": "ألعب بكرتي.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u4_l3_str_002",
-          "sentence_en": "I run.",
-          "meaning_ar": "أنا أجري.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u4_l3_str_003",
-          "sentence_en": "I jump.",
-          "meaning_ar": "أنا أقفز.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        }
-      ],
-      "reading": {
-        "id": "u4_l3_reading_001",
-        "title_ar": "اقرأ النص",
-        "text_en": "I play with my ball. I run and jump. I throw the ball and catch it. Playtime is fun.",
-        "dir": "ltr"
-      },
-      "speaking": {
-        "id": "u4_l3_speaking_001",
-        "title_ar": "تدرب على الكلام",
-        "items": [
-          {
-            "id": "u4_l3_speak_001",
-            "instruction_ar": "ماذا تفعل؟",
-            "prompt_en": "I play.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u4_l3_speak_002",
-            "instruction_ar": "قل: أنا أجري.",
-            "prompt_en": "I run.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u4_l3_speak_003",
-            "instruction_ar": "قل: أنا أقفز.",
-            "prompt_en": "I jump.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          }
-        ]
-      },
-      "listening_prompts": [
-        {
-          "id": "u4_l3_listen_001",
-          "instruction_ar": "استمع ثم أعد.",
-          "text_en": "play",
-          "dir": "ltr"
-        },
-        {
-          "id": "u4_l3_listen_002",
-          "instruction_ar": "استمع ثم أعد.",
-          "text_en": "jump",
-          "dir": "ltr"
-        },
-        {
-          "id": "u4_l3_listen_003",
-          "instruction_ar": "استمع ثم أعد.",
-          "text_en": "run",
-          "dir": "ltr"
-        },
-        {
-          "id": "u4_l3_listen_004",
-          "instruction_ar": "استمع ثم أعد.",
-          "text_en": "throw",
-          "dir": "ltr"
-        }
-      ],
-      "exercises": {
-        "multiple_choice": [
-          {
-            "id": "u4_l3_mcq_001",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "ما معنى jump؟",
-            "question_dir": "rtl",
-            "options": [
-              "يقفز",
-              "يجري",
-              "يلتقط"
-            ],
-            "answer": "يقفز",
-            "points": 5
-          },
-          {
-            "id": "u4_l3_mcq_002",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "كيف نقول: ألعب بكرتي؟",
-            "question_dir": "rtl",
-            "options": [
-              "I play with my ball.",
-              "I jump.",
-              "I catch."
-            ],
-            "answer": "I play with my ball.",
-            "points": 5
-          }
-        ],
-        "matching": [
-          {
-            "id": "u4_l3_match_001",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "play",
-            "right_ar": "يلعب",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u4_l3_match_002",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "jump",
-            "right_ar": "يقفز",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u4_l3_match_003",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "run",
-            "right_ar": "يجري",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u4_l3_match_004",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "catch",
-            "right_ar": "يلتقط",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          }
-        ],
-        "true_false": [
-          {
-            "id": "u4_l3_tf_001",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "I jump means أنا أقفز.",
-            "dir": "ltr",
-            "answer": true,
-            "points": 5
-          },
-          {
-            "id": "u4_l3_tf_002",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "Throw means يلتقط.",
-            "dir": "ltr",
-            "answer": false,
-            "points": 5
-          }
-        ],
-        "fill_blanks": [
-          {
-            "id": "u4_l3_fill_001",
-            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "I play with my ____.",
-            "dir": "ltr",
             "answer": "ball",
             "points": 5
           },
           {
-            "id": "u4_l3_fill_002",
-            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "I ____.",
-            "dir": "ltr",
-            "answer": "run",
+            "id": "gen_mcq002",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "ball",
+              "teddy bear",
+              "car",
+              "bike",
+              "robot",
+              "doll",
+              "train",
+              "kite"
+            ],
+            "answer": "teddy bear",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq003",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "ball",
+              "teddy bear",
+              "car",
+              "bike",
+              "robot",
+              "doll",
+              "train",
+              "kite"
+            ],
+            "answer": "car",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq004",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "ball",
+              "teddy bear",
+              "car",
+              "bike",
+              "robot",
+              "doll",
+              "train",
+              "kite"
+            ],
+            "answer": "bike",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq005",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "ball",
+              "teddy bear",
+              "car",
+              "bike",
+              "robot",
+              "doll",
+              "train",
+              "kite"
+            ],
+            "answer": "robot",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq006",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "ball",
+              "teddy bear",
+              "car",
+              "bike",
+              "robot",
+              "doll",
+              "train",
+              "kite"
+            ],
+            "answer": "doll",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq007",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "ball",
+              "teddy bear",
+              "car",
+              "bike",
+              "robot",
+              "doll",
+              "train",
+              "kite"
+            ],
+            "answer": "train",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq008",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "ball",
+              "teddy bear",
+              "car",
+              "bike",
+              "robot",
+              "doll",
+              "train",
+              "kite"
+            ],
+            "answer": "kite",
             "points": 5
           }
         ],
-        "writing": [
-          {
-            "id": "u4_l3_write_001",
-            "instruction_ar": "اكتب الجملة.",
-            "prompt_en": "I play with my ball.",
-            "dir_en": "ltr",
-            "points": 10
-          },
-          {
-            "id": "u4_l3_write_002",
-            "instruction_ar": "أكمل الجملة.",
-            "prompt_en": "I __________.",
-            "dir_en": "ltr",
-            "points": 10
-          }
-        ]
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": []
       },
       "mini_quiz": {
-        "id": "u4_l3_quiz_001",
+        "id": "u4_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 20,
-        "question_ids": [
-          "u4_l3_mcq_001",
-          "u4_l3_mcq_002",
-          "u4_l3_tf_001",
-          "u4_l3_fill_001"
-        ]
+        "total_points": 40
       },
-      "answers": {
-        "auto_correct": true,
-        "notes_ar": "يمكن تصحيح الاختيار من متعدد، الصحيح والخطأ، المطابقة، وملء الفراغات آلياً. الكتابة والتحدث يحتاجان تصحيحاً مرناً."
-      },
-      "ai_support": {
-        "can_explain": true,
-        "can_generate_more_examples": true,
-        "can_correct_student_answer": true,
-        "can_simplify_in_arabic": true,
-        "allowed_languages": [
-          "ar",
-          "en"
-        ],
-        "teacher_prompt_ar": "اشرح للتلميذ بالعربية البسيطة، واستعمل الكلمات والجمل الإنجليزية كما هي."
-      },
-      "progress_tracking": {
-        "lesson_points": 100,
-        "passing_score": 60,
-        "skills": [
-          "vocabulary",
-          "speaking",
-          "reading",
-          "writing"
-        ],
-        "save_attempts": true,
-        "save_best_score": true
-      },
-      "achievements": [
-        {
-          "id": "u4_l3_badge_001",
-          "title_ar": "بطل النشاط",
-          "condition": "score >= 80",
-          "reward_points": 10
-        }
-      ]
+      "source_tool_file": "educational_tool/Unit_04/3AP_Unit4_Lesson02_Toys_TOOL.json",
+      "schema_version": "teacherat_platform_lesson_v3"
     },
     {
-      "lesson_id": "u4_l4",
-      "lesson_order": 4,
-      "lesson_title_en": "Phonics and Toys",
-      "lesson_title_ar": "الأصوات والحروف",
-      "is_revision": false,
-      "language_directions": {
-        "title_ar": "rtl",
-        "title_en": "ltr",
-        "content_ar": "rtl",
-        "content_en": "ltr"
-      },
-      "objectives_ar": [
-        "يتعرف التلميذ على مفردات الدرس.",
-        "يفهم معاني الكلمات الجديدة بالعربية.",
-        "ينطق الكلمات والجمل الإنجليزية نطقاً صحيحاً.",
-        "يستعمل التراكيب في جمل قصيرة وبسيطة.",
-        "يجيب عن تمارين تفاعلية قابلة للتصحيح."
-      ],
+      "lesson_id": "u4_l3",
+      "lesson_order": 3,
+      "lesson_order_in_section": 3,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "My Phonics",
+      "lesson_title_ar": "الصوتيات",
+      "objectives_ar": [],
       "vocabulary": [
         {
-          "id": "u4_l4_vocab_001",
           "word_en": "cat",
-          "meaning_ar": "قط",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "meaning_ar": "قطة"
         },
         {
-          "id": "u4_l4_vocab_002",
           "word_en": "bat",
-          "meaning_ar": "خفاش",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "meaning_ar": "خفاش"
         },
         {
-          "id": "u4_l4_vocab_003",
-          "word_en": "hat",
-          "meaning_ar": "قبعة",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u4_l4_vocab_004",
           "word_en": "flat",
-          "meaning_ar": "مسطح",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "meaning_ar": "شقة"
         },
         {
-          "id": "u4_l4_vocab_005",
+          "word_en": "man",
+          "meaning_ar": "رجل"
+        },
+        {
+          "word_en": "hat",
+          "meaning_ar": "قبعة"
+        },
+        {
           "word_en": "black",
-          "meaning_ar": "أسود",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
+          "meaning_ar": "أسود"
         }
       ],
-      "structures": [
-        {
-          "id": "u4_l4_str_001",
-          "sentence_en": "C says /k/.",
-          "meaning_ar": "الحرف C ينطق /k/.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u4_l4_str_002",
-          "sentence_en": "D says /d/.",
-          "meaning_ar": "الحرف D ينطق /d/.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u4_l4_str_003",
-          "sentence_en": "E says /e/.",
-          "meaning_ar": "الحرف E ينطق /e/.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        },
-        {
-          "id": "u4_l4_str_004",
-          "sentence_en": "G says /g/.",
-          "meaning_ar": "الحرف G ينطق /g/.",
-          "dir_en": "ltr",
-          "dir_ar": "rtl"
-        }
-      ],
-      "reading": {
-        "id": "u4_l4_reading_001",
-        "title_ar": "اقرأ النص",
-        "text_en": "Listen and repeat: cat, bat, hat, flat, black. These words help us practise sounds.",
-        "dir": "ltr"
-      },
-      "speaking": {
-        "id": "u4_l4_speaking_001",
-        "title_ar": "تدرب على الكلام",
-        "items": [
-          {
-            "id": "u4_l4_speak_001",
-            "instruction_ar": "اقرأ الكلمات.",
-            "prompt_en": "cat, bat, hat",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u4_l4_speak_002",
-            "instruction_ar": "ردد الصوت.",
-            "prompt_en": "C says /k/.",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          },
-          {
-            "id": "u4_l4_speak_003",
-            "instruction_ar": "اقرأ الكلمة.",
-            "prompt_en": "black",
-            "dir_ar": "rtl",
-            "dir_en": "ltr"
-          }
-        ]
-      },
+      "structures": [],
+      "reading": null,
       "listening_prompts": [
         {
-          "id": "u4_l4_listen_001",
+          "id": "u4_l3_listen_01",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "cat",
-          "dir": "ltr"
+          "text_en": "cat"
         },
         {
-          "id": "u4_l4_listen_002",
+          "id": "u4_l3_listen_02",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "bat",
-          "dir": "ltr"
+          "text_en": "bat"
         },
         {
-          "id": "u4_l4_listen_003",
+          "id": "u4_l3_listen_03",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "hat",
-          "dir": "ltr"
+          "text_en": "flat"
         },
         {
-          "id": "u4_l4_listen_004",
+          "id": "u4_l3_listen_04",
           "instruction_ar": "استمع ثم أعد.",
-          "text_en": "flat",
-          "dir": "ltr"
+          "text_en": "man"
+        },
+        {
+          "id": "u4_l3_listen_05",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "hat"
+        },
+        {
+          "id": "u4_l3_listen_06",
+          "instruction_ar": "استمع ثم أعد.",
+          "text_en": "black"
         }
       ],
       "exercises": {
         "multiple_choice": [
           {
-            "id": "u4_l4_mcq_001",
+            "id": "gen_mcq007",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "أي كلمة تبدأ بصوت /k/؟",
-            "question_dir": "rtl",
+            "question_ar": "اختر الإجابة الصحيحة.",
             "options": [
               "cat",
-              "hat",
-              "bat"
+              "bat",
+              "flat"
             ],
             "answer": "cat",
             "points": 5
           },
           {
-            "id": "u4_l4_mcq_002",
+            "id": "gen_mcq008",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "أي كلمة تعني قبعة؟",
-            "question_dir": "rtl",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "bat",
+              "cat",
+              "flat"
+            ],
+            "answer": "bat",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq009",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "flat",
+              "cat",
+              "bat"
+            ],
+            "answer": "flat",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq010",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "man",
+              "cat",
+              "bat"
+            ],
+            "answer": "man",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq011",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
             "options": [
               "hat",
               "cat",
-              "black"
+              "bat"
             ],
             "answer": "hat",
             "points": 5
-          }
-        ],
-        "matching": [
-          {
-            "id": "u4_l4_match_001",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "cat",
-            "right_ar": "قط",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
           },
           {
-            "id": "u4_l4_match_002",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "bat",
-            "right_ar": "خفاش",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u4_l4_match_003",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "hat",
-            "right_ar": "قبعة",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
-            "points": 5
-          },
-          {
-            "id": "u4_l4_match_004",
-            "instruction_ar": "صل الكلمة بمعناها.",
-            "left_en": "black",
-            "right_ar": "أسود",
-            "dir_en": "ltr",
-            "dir_ar": "rtl",
+            "id": "gen_mcq012",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "black",
+              "cat",
+              "bat"
+            ],
+            "answer": "black",
             "points": 5
           }
         ],
-        "true_false": [
-          {
-            "id": "u4_l4_tf_001",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "Cat starts with C.",
-            "dir": "ltr",
-            "answer": true,
-            "points": 5
-          },
-          {
-            "id": "u4_l4_tf_002",
-            "instruction_ar": "اقرأ الجملة واختر صحيح أو خطأ.",
-            "sentence_en": "Hat means قط.",
-            "dir": "ltr",
-            "answer": false,
-            "points": 5
-          }
-        ],
+        "matching": [],
+        "true_false": [],
         "fill_blanks": [
           {
-            "id": "u4_l4_fill_001",
+            "id": "gen_fill001",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "C says ____.",
-            "dir": "ltr",
-            "answer": "/k/",
+            "sentence_en": "c_t",
+            "answer": "a",
             "points": 5
           },
           {
-            "id": "u4_l4_fill_002",
+            "id": "gen_fill002",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "The word is ____.",
-            "dir": "ltr",
-            "answer": "cat",
+            "sentence_en": "b_t",
+            "answer": "a",
+            "points": 5
+          },
+          {
+            "id": "gen_fill003",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "fl_t",
+            "answer": "a",
+            "points": 5
+          },
+          {
+            "id": "gen_fill004",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "m_n",
+            "answer": "a",
+            "points": 5
+          },
+          {
+            "id": "gen_fill005",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "h_t",
+            "answer": "a",
+            "points": 5
+          },
+          {
+            "id": "gen_fill006",
+            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
+            "sentence_en": "bl_ck",
+            "answer": "a",
             "points": 5
           }
         ],
-        "writing": [
-          {
-            "id": "u4_l4_write_001",
-            "instruction_ar": "اكتب الكلمة.",
-            "prompt_en": "cat",
-            "dir_en": "ltr",
-            "points": 10
-          },
-          {
-            "id": "u4_l4_write_002",
-            "instruction_ar": "اكتب الكلمة.",
-            "prompt_en": "black",
-            "dir_en": "ltr",
-            "points": 10
-          }
-        ]
+        "writing": []
       },
       "mini_quiz": {
-        "id": "u4_l4_quiz_001",
+        "id": "u4_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 20,
-        "question_ids": [
-          "u4_l4_mcq_001",
-          "u4_l4_mcq_002",
-          "u4_l4_tf_001",
-          "u4_l4_fill_001"
+        "total_points": 60
+      },
+      "source_tool_file": "educational_tool/Unit_04/3AP_Unit4_Lesson03_My_Phonics_Short_A_TOOL.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "lesson_extension": {
+        "title_ar": "تثبيت الدرس",
+        "note_ar": "تدريب إضافي قصير من نفس كلمات ونماذج الدرس فقط، دون إدخال مفردات أو قواعد جديدة.",
+        "model_examples": [
+          {
+            "text_en": "My Phonics",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "cat",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "bat",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "flat",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "man",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          }
+        ],
+        "quick_practice": [
+          {
+            "instruction_ar": "استمع إلى النماذج السابقة مرة أخرى، ثم حاول قول أحدها دون مساعدة."
+          },
+          {
+            "instruction_ar": "اختر كلمة أو جملة من الدرس واقرأها بصوت واضح."
+          }
         ]
-      },
-      "answers": {
-        "auto_correct": true,
-        "notes_ar": "يمكن تصحيح الاختيار من متعدد، الصحيح والخطأ، المطابقة، وملء الفراغات آلياً. الكتابة والتحدث يحتاجان تصحيحاً مرناً."
-      },
-      "ai_support": {
-        "can_explain": true,
-        "can_generate_more_examples": true,
-        "can_correct_student_answer": true,
-        "can_simplify_in_arabic": true,
-        "allowed_languages": [
-          "ar",
-          "en"
-        ],
-        "teacher_prompt_ar": "اشرح للتلميذ بالعربية البسيطة، واستعمل الكلمات والجمل الإنجليزية كما هي."
-      },
-      "progress_tracking": {
-        "lesson_points": 100,
-        "passing_score": 60,
-        "skills": [
-          "vocabulary",
-          "speaking",
-          "reading",
-          "writing"
-        ],
-        "save_attempts": true,
-        "save_best_score": true
-      },
-      "achievements": [
-        {
-          "id": "u4_l4_badge_001",
-          "title_ar": "بطل الأصوات",
-          "condition": "score >= 80",
-          "reward_points": 10
-        }
-      ]
-    }
-  ],
-  "unit_test": {
-    "id": "u4_test_001",
-    "title_ar": "اختبار الوحدة الرابعة",
-    "included_lessons": [
-      "u4_l1",
-      "u4_l2",
-      "u4_l3",
-      "u4_l4"
-    ],
-    "total_points": 100,
-    "passing_score": 60,
-    "sections": [
-      {
-        "type": "multiple_choice",
-        "count": 8,
-        "points": 40
-      },
-      {
-        "type": "matching",
-        "count": 5,
-        "points": 20
-      },
-      {
-        "type": "fill_blanks",
-        "count": 4,
-        "points": 20
-      },
-      {
-        "type": "writing",
-        "count": 2,
-        "points": 20
       }
-    ]
-  },
-  "schema_version": "teacherat_unit_v2",
-  "unit_order": 4
+    },
+    {
+      "lesson_id": "u4_l4",
+      "lesson_order": 4,
+      "lesson_order_in_section": 4,
+      "section_id": null,
+      "section_order": null,
+      "section_title_en": null,
+      "section_title_ar": null,
+      "lesson_title_en": "My Handwriting – c, a, d, e, g",
+      "lesson_title_ar": "الكتابة – الحروف c, a, d, e, g",
+      "objectives_ar": [
+        "يتعرف التلميذ على أشكال الحروف c و a و d و e و g.",
+        "يميز بين الحروف الصغيرة c, a, d, e, g والحروف الكبيرة C, A, D, E, G.",
+        "يتدرب بصرياً على اتجاه وشكل كتابة الحروف.",
+        "يطابق الحرف الصغير مع نظيره الكبير.",
+        "يميز الحروف المتقاربة بصرياً.",
+        "يحاكي التدريب على الكتابة اليدوية رقمياً مع الحفاظ على هدف الدرس الأصلي."
+      ],
+      "vocabulary": [],
+      "structures": [],
+      "reading": null,
+      "listening_prompts": [],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "gen_mcq001",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "C",
+            "options": [
+              "c",
+              "e",
+              "g"
+            ],
+            "answer": "c",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq002",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "A",
+            "options": [
+              "a",
+              "d",
+              "c"
+            ],
+            "answer": "a",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq003",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "D",
+            "options": [
+              "d",
+              "a",
+              "g"
+            ],
+            "answer": "d",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq004",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "E",
+            "options": [
+              "e",
+              "c",
+              "a"
+            ],
+            "answer": "e",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq005",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "G",
+            "options": [
+              "g",
+              "e",
+              "d"
+            ],
+            "answer": "g",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq006",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "c",
+            "options": [
+              "C",
+              "G",
+              "E"
+            ],
+            "answer": "C",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq007",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "a",
+            "options": [
+              "A",
+              "D",
+              "C"
+            ],
+            "answer": "A",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq008",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "d",
+            "options": [
+              "D",
+              "A",
+              "G"
+            ],
+            "answer": "D",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq009",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "e",
+            "options": [
+              "E",
+              "C",
+              "A"
+            ],
+            "answer": "E",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq010",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "g",
+            "options": [
+              "G",
+              "E",
+              "D"
+            ],
+            "answer": "G",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq011",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "c",
+              "a",
+              "e"
+            ],
+            "answer": "c",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq012",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "d",
+              "a",
+              "g"
+            ],
+            "answer": "a",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq013",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "d",
+              "g",
+              "a"
+            ],
+            "answer": "d",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq014",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "c",
+              "e",
+              "g"
+            ],
+            "answer": "e",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq015",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "a",
+              "d",
+              "g"
+            ],
+            "answer": "g",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq016",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "C",
+              "A",
+              "G"
+            ],
+            "answer": "C",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq017",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "D",
+              "A",
+              "E"
+            ],
+            "answer": "A",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq018",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "G",
+              "D",
+              "C"
+            ],
+            "answer": "D",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq019",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "E",
+              "C",
+              "A"
+            ],
+            "answer": "E",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq020",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "D",
+              "A",
+              "G"
+            ],
+            "answer": "G",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq021",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "C",
+              "A",
+              "D",
+              "E",
+              "G"
+            ],
+            "answer": "C",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq022",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "C",
+              "A",
+              "D",
+              "E",
+              "G"
+            ],
+            "answer": "A",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq023",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "C",
+              "A",
+              "D",
+              "E",
+              "G"
+            ],
+            "answer": "D",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq024",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "C",
+              "A",
+              "D",
+              "E",
+              "G"
+            ],
+            "answer": "E",
+            "points": 5
+          },
+          {
+            "id": "gen_mcq025",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "اختر الإجابة الصحيحة.",
+            "options": [
+              "C",
+              "A",
+              "D",
+              "E",
+              "G"
+            ],
+            "answer": "G",
+            "points": 5
+          }
+        ],
+        "matching": [],
+        "true_false": [],
+        "fill_blanks": [],
+        "writing": []
+      },
+      "mini_quiz": {
+        "id": "u4_l4_quiz",
+        "title_ar": "اختبار قصير",
+        "total_points": 125
+      },
+      "source_tool_file": "educational_tool/Unit_04/3AP_Unit4_Lesson04_My_Handwriting_TOOL.json",
+      "schema_version": "teacherat_platform_lesson_v3",
+      "lesson_extension": {
+        "title_ar": "تثبيت الدرس",
+        "note_ar": "تدريب إضافي قصير من نفس كلمات ونماذج الدرس فقط، دون إدخال مفردات أو قواعد جديدة.",
+        "model_examples": [
+          {
+            "text_en": "My Handwriting – c, a, d, e, g",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "c",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "e",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "g",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          },
+          {
+            "text_en": "a",
+            "instruction_ar": "اضغط على النموذج لسماعه، ثم اقرأه وكرره."
+          }
+        ],
+        "quick_practice": [
+          {
+            "instruction_ar": "استمع إلى النماذج السابقة مرة أخرى، ثم حاول قول أحدها دون مساعدة."
+          },
+          {
+            "instruction_ar": "اختر كلمة أو جملة من الدرس واقرأها بصوت واضح."
+          }
+        ]
+      }
+    }
+  ]
 }
