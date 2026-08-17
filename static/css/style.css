@@ -36,16 +36,16 @@ body{
 .royal-bg{
   position:fixed; inset:0; z-index:-1;
   background:
-    radial-gradient(circle at 12% 8%, rgba(242,207,106,.20), transparent 27%),
-    radial-gradient(circle at 82% 12%, rgba(223,227,234,.13), transparent 25%),
-    radial-gradient(circle at 50% 100%, rgba(75,48,24,.55), transparent 42%),
-    linear-gradient(135deg,#070604 0%,#17110c 32%,#2b1a10 62%,#0b0907 100%);
+    radial-gradient(ellipse at 14% 5%, rgba(242,207,106,.22), transparent 30%),
+    radial-gradient(ellipse at 88% 14%, rgba(223,227,234,.12), transparent 28%),
+    radial-gradient(ellipse at 56% 92%, rgba(111,68,28,.42), transparent 44%),
+    linear-gradient(145deg,#050505 0%,#12100e 27%,#2a1a10 58%,#0a0908 82%,#050505 100%);
 }
 .royal-bg:after{
   content:""; position:absolute; inset:0;
-  background:linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(180deg,rgba(255,255,255,.025) 1px,transparent 1px);
-  background-size:54px 54px;
-  mask-image:linear-gradient(to bottom,rgba(0,0,0,.58),transparent 80%);
+  background:linear-gradient(90deg,rgba(242,207,106,.025) 1px,transparent 1px),linear-gradient(180deg,rgba(223,227,234,.018) 1px,transparent 1px);
+  background-size:64px 64px;
+  mask-image:linear-gradient(to bottom,rgba(0,0,0,.52),transparent 86%);
 }
 a{text-decoration:none;color:inherit}
 
@@ -84,12 +84,14 @@ a{text-decoration:none;color:inherit}
 .section{padding:44px 7%}
 .section h2{color:var(--silver2);font-size:34px;margin:0 0 24px;font-weight:900;text-shadow:0 14px 40px rgba(0,0,0,.28)}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:20px}
-.card,.panel,.question-card,.result-card,.empty-state{position:relative;padding:24px;border:1px solid var(--border);border-radius:28px;background:linear-gradient(180deg,rgba(255,255,255,.105),rgba(255,255,255,.045)),linear-gradient(135deg,rgba(75,48,24,.30),rgba(9,8,6,.36));box-shadow:var(--shadow);overflow:hidden;color:var(--text)}
+.card,.panel,.question-card,.result-card,.empty-state{position:relative;padding:24px;border:1px solid var(--border);border-radius:28px;background:linear-gradient(155deg,rgba(67,42,23,.93),rgba(17,14,11,.95));box-shadow:var(--shadow);overflow:hidden;color:var(--text);backdrop-filter:blur(12px)}
 .card:before,.panel:before,.question-card:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 18% 0%,rgba(242,207,106,.18),transparent 33%),linear-gradient(110deg,rgba(255,255,255,.08),transparent 38%);pointer-events:none}
 .card{min-height:165px;transition:.3s ease}
 .card:hover{transform:translateY(-8px);border-color:rgba(242,207,106,.70);box-shadow:0 30px 78px rgba(215,165,45,.16),0 26px 72px rgba(0,0,0,.38)}
+.exam-entry-card,.exam-section-card{border-color:rgba(242,207,106,.62);background:linear-gradient(145deg,rgba(111,72,29,.88),rgba(27,18,12,.96))}
+.exam-entry-card:after,.exam-section-card:after{content:"";position:absolute;width:130px;height:130px;left:-40px;bottom:-55px;border-radius:50%;background:radial-gradient(circle,rgba(242,207,106,.20),transparent 70%);pointer-events:none}
 .card h3{color:var(--silver2);font-size:26px;margin:14px 0 8px;font-weight:900}
-.card p,.card span{color:var(--muted);font-weight:600}
+.card p,.card span{color:#eadfce;font-weight:650}
 .card-number{display:inline-flex;min-width:44px;height:44px;align-items:center;justify-content:center;border-radius:15px;background:linear-gradient(135deg,#b97816,var(--gold2));color:#14100b!important;font-weight:900;font-size:20px;box-shadow:0 12px 30px rgba(215,165,45,.20)}
 .lesson-label{display:inline-flex;padding:7px 13px;border-radius:999px;background:linear-gradient(135deg,rgba(242,207,106,.18),rgba(255,255,255,.07));color:var(--gold2)!important;border:1px solid rgba(242,207,106,.32);font-weight:900}
 

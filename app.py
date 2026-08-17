@@ -2039,7 +2039,11 @@ def admin_add_lesson():
             alpha_state="try_again"
         ), 403
 
-    selected_unit_id = request.args.get("unit_id", type=int)
+    selected_unit_id = request.args.get("unit_id", type=int) or request.form.get("unit_id", type=int)
+    exam_mode = request.args.get("mode") == "exam"
+    if selected_unit_id:
+        selected_for_mode = db.session.get(ContentUnit, selected_unit_id)
+        exam_mode = exam_mode or is_exam_unit(selected_for_mode)
     if can_manage_structure():
         primary_admin_teacher_profile()
         db.session.commit()
@@ -2078,6 +2082,7 @@ def admin_add_lesson():
                 teachers=teachers,
                 selected_unit_id=selected_unit_id,
                 is_admin=can_manage_structure(),
+                exam_mode=exam_mode,
                 alpha_state="try_again",
             ), 400
         if active_teacher and not can_manage_structure() and not teacher_can_manage_unit(active_teacher, target_unit):
@@ -2120,6 +2125,7 @@ def admin_add_lesson():
         teachers=teachers,
         selected_unit_id=selected_unit_id,
         is_admin=can_manage_structure(),
+        exam_mode=exam_mode,
         alpha_state="guide"
     )
 @app.route("/admin/lessons")
@@ -2670,6 +2676,26 @@ def content_stream_terms(stream_id):
     return render_template("content_stream_terms.html", grade=stream.grade, stream=stream, terms=terms, **content_admin_context(), alpha_state="guide")
 
 
+EXAM_UNIT_MARKER = "[TEACHERAT_EXAMS]"
+
+def is_exam_unit(unit):
+    """Identify the hidden per-subject unit used by the term Exams section.
+
+    The feature reuses ContentUnit/ContentLesson, so no production DB migration is required.
+    """
+    if not unit:
+        return False
+    return (
+        str(unit.title_en or "").strip().lower() in {"exams", "exams & practice"}
+        or str(unit.description_ar or "").startswith(EXAM_UNIT_MARKER)
+    )
+
+def term_exam_unit(subject):
+    for unit in list(subject.units or []):
+        if is_exam_unit(unit):
+            return unit
+    return None
+
 @app.route("/content/term/<int:term_db_id>")
 @login_required
 def content_term_subjects_by_id(term_db_id):
@@ -2680,6 +2706,51 @@ def content_term_subjects_by_id(term_db_id):
         return access_error
     subjects = ContentSubject.query.filter_by(term_id=term.id).order_by(ContentSubject.subject_order.asc()).all()
     return render_template("content_term_subjects.html", grade=grade, stream=term.stream, term=term, subjects=subjects, **content_admin_context(), alpha_state="guide")
+
+
+@app.route("/content/term/<int:term_db_id>/exams")
+@login_required
+def content_term_exams(term_db_id):
+    term = ContentTerm.query.get_or_404(term_db_id)
+    grade = term.grade_obj
+    access_error = require_grade_access(grade)
+    if access_error:
+        return access_error
+    subjects = ContentSubject.query.filter_by(term_id=term.id).order_by(ContentSubject.subject_order.asc()).all()
+    teacher = current_teacher_profile()
+    exam_rows = []
+    for subject in subjects:
+        unit = term_exam_unit(subject)
+        can_manage = can_manage_structure() or bool(
+            teacher and teacher_can_manage_subject_grade(teacher, grade.grade_id if grade else "", subject.subject_id)
+        )
+        exam_rows.append({"subject": subject, "unit": unit, "exam_count": len(unit.lessons) if unit else 0, "can_manage": can_manage})
+    return render_template(
+        "content_term_exams.html", grade=grade, stream=term.stream, term=term, exam_rows=exam_rows,
+        **content_admin_context(), alpha_state="quiz"
+    )
+
+
+@app.route("/content/term/<int:term_db_id>/exams/subject/<int:subject_id>/add", methods=["POST"])
+@login_required
+def ensure_term_exam_unit(term_db_id, subject_id):
+    term = ContentTerm.query.get_or_404(term_db_id)
+    subject = ContentSubject.query.get_or_404(subject_id)
+    if subject.term_id != term.id:
+        return render_template("404.html", message="المادة لا تنتمي إلى هذا الفصل.", alpha_state="try_again"), 404
+    grade = term.grade_obj
+    access_error = require_grade_access(grade)
+    if access_error:
+        return access_error
+    teacher = current_teacher_profile()
+    if not can_manage_structure() and not (teacher and teacher_can_manage_subject_grade(teacher, grade.grade_id if grade else "", subject.subject_id)):
+        return render_template("404.html", message="ليست لديك صلاحية لإضافة امتحان لهذه المادة.", alpha_state="try_again"), 403
+    unit = term_exam_unit(subject)
+    if not unit:
+        unit = ContentUnit(subject_id=subject.id, unit_order=999, title_ar="الامتحانات والمقترحات", title_en="Exams & Practice", description_ar=f"{EXAM_UNIT_MARKER} قسم مخصص لامتحانات ومقترحات هذا الفصل.")
+        db.session.add(unit)
+        db.session.commit()
+    return redirect(url_for("admin_add_lesson", unit_id=unit.id, mode="exam"))
 
 
 # Compatibility with old term URL shape.
@@ -2703,6 +2774,7 @@ def content_subject_units(subject_id, term_id=None):
     if access_error:
         return access_error
     units = ContentUnit.query.filter_by(subject_id=subject.id).order_by(ContentUnit.unit_order.asc()).all()
+    units = [unit for unit in units if not is_exam_unit(unit)]
     return render_template("content_subject_units.html", grade=grade, stream=subject.term.stream, subject=subject, term=subject.term, units=units, **content_admin_context(), alpha_state="guide")
 
 
@@ -2724,7 +2796,7 @@ def content_unit_lessons(unit_id):
             by_teacher[teacher_key] = {"teacher_id": lesson.teacher_id, "teacher_name": teacher_name, "lessons": []}
             lesson_groups.append(by_teacher[teacher_key])
         by_teacher[teacher_key]["lessons"].append(lesson)
-    return render_template("content_unit_lessons.html", grade=grade, stream=unit.subject.term.stream, subject=unit.subject, term=unit.subject.term, unit=unit, lessons=lessons, lesson_groups=lesson_groups, **content_admin_context(), alpha_state="guide")
+    return render_template("content_unit_lessons.html", grade=grade, stream=unit.subject.term.stream, subject=unit.subject, term=unit.subject.term, unit=unit, lessons=lessons, lesson_groups=lesson_groups, is_exam_unit=is_exam_unit(unit), **content_admin_context(), alpha_state="guide")
 
 
 @app.route("/content/exam-grade/<int:grade_db_id>")

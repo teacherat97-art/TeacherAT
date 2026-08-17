@@ -1,201 +1,41 @@
 (() => {
-  "use strict";
-  const $ = (id) => document.getElementById(id);
-  const catalogNode = $("gameCatalog");
-  if (!catalogNode) return;
-  let catalog = { lessons: [] };
-  try { catalog = JSON.parse(catalogNode.textContent || "{}"); } catch (_) {}
-  const select = $("lessonSelect"), modes = $("gameModes"), info = $("lessonInfo"), title = $("gameTitle"), instruction = $("gameInstruction"), area = $("playArea"), feedback = $("feedback"), next = $("next");
-  let lesson = null, definition = null, score = 0, index = 0, rounds = [], locked = false;
-
-  const shuffle = (arr) => [...(arr || [])].sort(() => Math.random() - 0.5);
-  const latin = (s) => /[A-Za-z]/.test(String(s || ""));
-  const speak = (s) => window.teacherATSpeak && window.teacherATSpeak(String(s || ""));
-  const typeOf = (d) => String((d && (d.type || d.game_type || d.game)) || "activity").toLowerCase();
-  const gameName = (d) => d.title_ar || d.title || d.game_title || d.name || typeOf(d).replaceAll("_", " ").replace(/\b\w/g, c => c.toUpperCase());
-  const setScore = () => { $("score").textContent = String(score); };
-  const setProgress = (i, total) => { $("counter").textContent = String(total ? Math.min(i + 1, total) : 0); $("total").textContent = String(total || 0); };
-  const clear = () => { area.innerHTML = ""; feedback.textContent = ""; next.classList.add("hidden"); locked = false; };
-  const button = (text, cls = "g-option") => { const b = document.createElement("button"); b.type = "button"; b.className = cls; b.textContent = String(text); if (latin(text)) b.dataset.speakEn = String(text); return b; };
-  const correct = (message = "✅ أحسنت!") => { score += 10; setScore(); feedback.textContent = message; };
-  const wrong = (answer) => { feedback.textContent = answer !== undefined && answer !== "" ? `❌ الإجابة الصحيحة: ${Array.isArray(answer) ? answer.join(" ") : answer}` : "❌ حاول مرة أخرى."; };
-  const finish = () => { clear(); title.textContent = "أحسنت! انتهت اللعبة 🎉"; instruction.textContent = ""; area.innerHTML = `<p>نتيجتك: <b>${score}</b> نقطة.</p>`; setProgress(0, 0); };
-
-  function normalizedDefs(l) {
-    let defs = Array.isArray(l.game_definitions) ? l.game_definitions.filter(Boolean).map(x => typeof x === "string" ? {type:x} : x) : [];
-    if (!defs.length) defs = [
-      {type:"meaning_match", title_ar:"مطابقة الكلمات", data_source:"vocabulary"},
-      {type:"multiple_choice", title_ar:"اختيار سريع", data_source:"multiple_choice"},
-      {type:"listen_and_choose", title_ar:"استمع واختر", data_source:"vocabulary", audio_required:true},
-      {type:"word_scramble", title_ar:"رتب الكلمة", data_source:"vocabulary"}
-    ];
-    return defs;
-  }
-
-  (catalog.lessons || []).forEach((l, i) => { const o = document.createElement("option"); o.value = String(i); o.textContent = `${l.unit_title_en ? l.unit_title_en + " — " : ""}${l.title_en || l.title_ar || l.lesson_id}`; select.appendChild(o); });
-
-  function chooseLesson() {
-    lesson = (catalog.lessons || [])[Number(select.value) || 0] || null;
-    info.textContent = lesson ? (lesson.title_ar || lesson.title_en || "") : "لا يوجد محتوى";
-    modes.innerHTML = "";
-    if (!lesson) { title.textContent = "لا توجد دروس مبرمجة."; return; }
-    const defs = normalizedDefs(lesson);
-    defs.forEach((d, i) => { const b = button(`🎮 ${gameName(d)}`, "g-mode"); b.addEventListener("click", () => { modes.querySelectorAll(".g-mode").forEach(x => x.classList.remove("active")); b.classList.add("active"); startGame(d); }); modes.appendChild(b); if (i === 0) setTimeout(() => b.click(), 0); });
-  }
-
-  function sourceQuestions(d) {
-    let q = [];
-    if (Array.isArray(d.questions)) q.push(...d.questions);
-    if (Array.isArray(d.rounds)) q.push(...d.rounds);
-    if (Array.isArray(d.levels)) d.levels.forEach(level => { if (Array.isArray(level.questions)) q.push(...level.questions); if (Array.isArray(level.rounds)) q.push(...level.rounds); });
-    if (!q.length && String(d.data_source || "").includes("multiple_choice")) q = lesson.multiple_choice || [];
-    if (!q.length) q = lesson.multiple_choice || [];
-    return q;
-  }
-
-  function startGame(d) {
-    definition = d; score = 0; index = 0; rounds = []; setScore(); clear();
-    title.textContent = gameName(d); instruction.textContent = d.instruction_ar || d.instruction || d.rule || "";
-    const t = typeOf(d);
-    if (t.includes("alphabet_order")) return renderAlphabetOrder(d);
-    if (t.includes("capital_small")) return renderAlphabetCaseMemory(d);
-    if (t.includes("vowel_consonant")) return renderAlphabetSort(d);
-    if (t.includes("listen_and_catch_letter")) return renderAlphabetListen(d);
-    if (t.includes("missing_letter")) return renderMissingLetter(d);
-    if (t.includes("letter_word_match")) return renderLetterWord(d);
-    if (t.includes("alphabet_speed")) return renderAlphabetSpeed(d);
-    if (t.includes("memory")) return renderMemory(d);
-    if (t.includes("match") && !t.includes("picture") && !t.includes("choice")) return renderMatch(d);
-    if (t.includes("sort") || t.includes("classif") || t.includes("basket") || d.buckets || d.baskets || d.categories || d.groups) return renderSort(d);
-    if (t.includes("true_false") || t.includes("truefalse")) return renderTrueFalse(d);
-    if (t.includes("listen") || d.audio_required) return renderListen(d);
-    if (t.includes("order") || t.includes("builder") || t.includes("sequence") || (Array.isArray(d.rounds) && d.rounds.some(r => r.tokens))) return renderOrder(d);
-    if (t.includes("missing") || t.includes("unscram") || t.includes("spelling") || t.includes("word_builder") || t.includes("letter")) return renderSpelling(d);
-    if (t.includes("writing") || t.includes("trace") || t.includes("copy") || t.includes("checklist") || t.includes("table") || t === "activity") return renderPractice(d);
-    if (t.includes("choice") || t.includes("quiz") || t.includes("mcq") || t.includes("odd") || t.includes("guess") || t.includes("picture")) return renderChoice(d);
-    // Structural fallback: never leave a final definition unusable.
-    if (d.pairs) return renderMatch(d);
-    if (d.items && (d.categories || d.answers)) return renderSort(d);
-    if (d.rounds) return renderChoice(d);
-    return renderChoice(d);
-  }
-
-  const alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
-  function alphabetRange(d) {
-    const raw = Array.isArray(d.levels) && d.levels.length ? String(d.levels[0]) : "A-Z";
-    const m = raw.match(/^([A-Z])-([A-Z])$/i);
-    if (!m) return alphabet;
-    const a = alphabet.indexOf(m[1].toUpperCase()), b = alphabet.indexOf(m[2].toUpperCase());
-    return a >= 0 && b >= a ? alphabet.slice(a, b + 1) : alphabet;
-  }
-  function renderAlphabetOrder(d) {
-    const letters = alphabetRange(d); rounds=[{tokens:letters,answer:letters}]; index=0;
-    instruction.textContent = instruction.textContent || "رتّب الحروف بالترتيب الأبجدي الصحيح."; return drawOrder();
-  }
-  function renderAlphabetCaseMemory(d) {
-    const letters=shuffle(alphabet).slice(0,8); d={...d,pairs:letters.map(x=>[x,x.toLowerCase()])};
-    instruction.textContent=instruction.textContent||"طابق الحرف الكبير بالحرف الصغير."; return renderMemory(d);
-  }
-  function renderAlphabetSort(d) {
-    const vowels=new Set(["A","E","I","O","U"]), items=shuffle(alphabet).slice(0,18), answers={};
-    items.forEach(x=>answers[x]=vowels.has(x)?"Vowel":"Consonant");
-    return renderSort({...d,categories:["Vowel","Consonant"],items,answers});
-  }
-  function renderAlphabetListen(d) {
-    const letters=shuffle(alphabet).slice(0,10);
-    rounds=letters.map(x=>({audio:x,answer:x,options:shuffle([x,...shuffle(alphabet.filter(y=>y!==x)).slice(0,3)])})); index=0; return drawListen();
-  }
-  function renderMissingLetter(d) {
-    const starts=shuffle(alphabet.slice(0,24)).slice(0,10);
-    rounds=starts.map(x=>{const i=alphabet.indexOf(x);const ans=alphabet[i+1];return {prompt:`${x}  _  ${alphabet[i+2]}`,answer:ans};}); index=0; return drawSpelling();
-  }
-  function renderLetterWord(d) {
-    const examples={A:"Apple",B:"Ball",C:"Cat",D:"Dog",E:"Egg",F:"Fish",G:"Goat",H:"Hat",I:"Ice",J:"Jam",K:"Kiwi",L:"Lamp",M:"Moon",N:"Nose",O:"Orange",P:"Pen",Q:"Queen",R:"Rabbit",S:"Sun",T:"Toy",U:"Umbrella",V:"Van",W:"Watch",X:"X-ray",Y:"Yo-yo",Z:"Zebra"};
-    const letters=shuffle(alphabet).slice(0,10); d={...d,pairs:letters.map(x=>[x,examples[x]])}; return renderMatch(d);
-  }
-  function renderAlphabetSpeed(d) {
-    const letters=shuffle(alphabet).slice(0,10);
-    rounds=letters.map(x=>{const i=alphabet.indexOf(x);const answer=i<25?alphabet[i+1]:alphabet[i-1];const prompt=i<25?`What comes after ${x}?`:`What comes before ${x}?`;return {prompt,answer,options:shuffle([answer,...shuffle(alphabet.filter(y=>y!==answer)).slice(0,3)])}}); index=0; return drawChoice();
-  }
-
-  function renderChoice(d) {
-    rounds = sourceQuestions(d);
-    if (!rounds.length && (lesson.vocabulary || []).length) {
-      const vocab = lesson.vocabulary.filter(x => x.en && x.ar);
-      rounds = shuffle(vocab).slice(0, 10).map(x => ({prompt_ar:`ما معنى ${x.en}؟`, options:shuffle([x.ar, ...shuffle(vocab.filter(y=>y.ar!==x.ar)).slice(0,3).map(y=>y.ar)]), answer:x.ar}));
-    }
-    if (!rounds.length) return renderPractice(d);
-    drawChoice();
-  }
-  function drawChoice() {
-    clear(); setProgress(index, rounds.length); if (index >= rounds.length) return finish();
-    const r = rounds[index] || {}; const q = r.prompt_ar || r.question_ar || r.prompt || r.question || r.q || r.clue || r.sentence_en || "اختر الإجابة الصحيحة.";
-    const answer = r.answer ?? r.correct ?? r.correct_answer ?? r.target;
-    let opts = r.options || r.choices || r.answers || [];
-    if (!Array.isArray(opts)) opts = Object.values(opts || {});
-    if (!opts.length && answer !== undefined) opts = [answer, ...shuffle((lesson.vocabulary||[]).map(x=>x.en).filter(x=>x && x!==answer)).slice(0,3)];
-    const qEl=document.createElement("p"); qEl.textContent=String(q); if(latin(q))qEl.dataset.speakEn=String(q); area.appendChild(qEl);
-    const box=document.createElement("div"); box.className="g-options"; area.appendChild(box);
-    shuffle(opts).forEach(v=>{const b=button(typeof v==='object'?(v.text||v.label||JSON.stringify(v)):v);b.onclick=()=>{if(locked)return;locked=true;const val=typeof v==='object'?(v.value??v.text??v.label):v;const ok=String(val).toLowerCase()===String(answer).toLowerCase();if(ok)correct();else wrong(answer);next.classList.remove("hidden")};box.appendChild(b)});
-    next.onclick=()=>{index++;drawChoice()};
-  }
-
-  function pairData(d) {
-    let p = d.pairs || [];
-    if (p.length && Array.isArray(p[0])) return p.map((x,i)=>({id:i,left:x[0],right:x[1]}));
-    if (p.length && typeof p[0] === "object") return p.map((x,i)=>({id:i,left:x.left||x.en||x.question||x.a||x.front||x.word||x[0],right:x.right||x.ar||x.answer||x.b||x.back||x.meaning||x[1]})).filter(x=>x.left!==undefined&&x.right!==undefined);
-    const base=(lesson.matching&&lesson.matching.length?lesson.matching:lesson.vocabulary)||[];
-    return base.map((x,i)=>({id:i,left:x.en||x.left||x.word_en,right:x.ar||x.right||x.meaning_ar})).filter(x=>x.left&&x.right).slice(0,8);
-  }
-  function renderMatch(d) {
-    clear(); const p=shuffle(pairData(d)).slice(0, Number(d.round_size)||8); if(p.length<2)return renderPractice(d); setProgress(0,p.length); instruction.textContent=instruction.textContent||"طابق كل عنصر بما يناسبه.";
-    area.innerHTML='<div class="match-cols"><div class="match-col" id="matchLeft"></div><div class="match-col" id="matchRight"></div></div>';let chosen=null,done=0;
-    const left=shuffle(p.map(x=>({id:x.id,t:x.left}))), right=shuffle(p.map(x=>({id:x.id,t:x.right})));
-    const add=(col,x,side)=>{const b=button(x.t,"g-token");b.onclick=()=>{if(b.disabled)return;if(side==='l'){area.querySelectorAll('#matchLeft .selected').forEach(z=>z.classList.remove('selected'));b.classList.add('selected');chosen={id:x.id,b}}else if(chosen){if(chosen.id===x.id){chosen.b.disabled=true;b.disabled=true;chosen.b.classList.remove('selected');correct();done++;setProgress(done-1,p.length);chosen=null;if(done===p.length)setTimeout(finish,500)}else{feedback.textContent='❌ حاول مرة أخرى.';chosen.b.classList.remove('selected');chosen=null}}};col.appendChild(b)};
-    left.forEach(x=>add($("matchLeft"),x,'l'));right.forEach(x=>add($("matchRight"),x,'r'));
-  }
-
-  function renderMemory(d) {
-    clear(); const p=shuffle(pairData(d)).slice(0, Number(d.round_size)||6); if(p.length<2)return renderPractice(d); setProgress(0,p.length); instruction.textContent=instruction.textContent||"اكشف البطاقات وابحث عن الأزواج.";
-    const cards=shuffle(p.flatMap(x=>[{id:x.id,t:x.left},{id:x.id,t:x.right}]));const grid=document.createElement('div');grid.className='memory';area.appendChild(grid);let first=null,busy=false,done=0;
-    cards.forEach(c=>{const b=button('؟','g-token');b.onclick=()=>{if(busy||b.disabled||b===first?.b)return;b.textContent=c.t;if(latin(c.t))b.dataset.speakEn=c.t;if(!first){first={...c,b}}else if(first.id===c.id){first.b.disabled=true;b.disabled=true;correct();done++;setProgress(done-1,p.length);first=null;if(done===p.length)setTimeout(finish,500)}else{busy=true;const prev=first.b;first=null;setTimeout(()=>{prev.textContent='؟';b.textContent='؟';delete prev.dataset.speakEn;delete b.dataset.speakEn;busy=false},650)}};grid.appendChild(b)});
-  }
-
-  function sortSpec(d) {
-    if (d.groups && typeof d.groups === 'object') { const answers={}; const items=[]; Object.entries(d.groups).forEach(([cat,arr])=>(arr||[]).forEach(v=>{items.push(v);answers[String(v)]=cat})); return {cats:Object.keys(d.groups),items,answers}; }
-    const cats=d.buckets||d.baskets||d.categories||[]; const answers={...(d.answers||{})}; let items=d.items||[];
-    if (items.length && typeof items[0]==='object') { items=items.map(x=>{const text=x.text||x.item||x.word||x.value;answers[String(text)]=x.category||x.bucket||x.group||answers[String(text)];return text}); }
-    return {cats:Array.isArray(cats)?cats:Object.keys(cats||{}),items,answers};
-  }
-  function renderSort(d) {
-    clear(); const s=sortSpec(d); if(!s.cats.length||!s.items.length)return renderPractice(d);let pos=0;rounds=shuffle(s.items);setProgress(0,rounds.length);
-    const buckets=document.createElement('div');buckets.className='g-buckets';area.appendChild(buckets);const prompt=document.createElement('div');prompt.className='g-item-list';area.prepend(prompt);
-    s.cats.forEach(cat=>{const box=document.createElement('div');box.className='g-bucket';box.innerHTML=`<h3>${cat}</h3>`;const drop=button(`ضع هنا: ${cat}`,'g-token');drop.onclick=()=>answer(cat);box.appendChild(drop);buckets.appendChild(box)});
-    function draw(){prompt.innerHTML='';if(pos>=rounds.length)return finish();setProgress(pos,rounds.length);const item=rounds[pos];const p=document.createElement('h3');p.textContent=String(item);if(latin(item))p.dataset.speakEn=String(item);prompt.appendChild(p)}
-    function answer(cat){const item=rounds[pos];let expected=s.answers[String(item)];if(expected===undefined && d.categories && typeof d.categories==='object')expected=d.categories[item];if(String(expected)===String(cat)){correct();pos++;setTimeout(draw,250)}else wrong(expected)}draw();
-  }
-
-  function renderTrueFalse(d) {
-    rounds = sourceQuestions(d);
-    if(!rounds.length) rounds=(lesson.true_false||[]).map(x=>({prompt_ar:x.question||x.sentence_en,sentence_en:x.sentence_en,answer:!!x.answer}));
-    if(!rounds.length)return renderChoice(d);index=0;drawTF();
-  }
-  function drawTF(){clear();if(index>=rounds.length)return finish();setProgress(index,rounds.length);const r=rounds[index];const text=r.prompt_ar||r.question_ar||r.sentence_en||r.prompt||r.question||'اقرأ ثم اختر صح أو خطأ.';const p=document.createElement('p');p.textContent=text;if(latin(text))p.dataset.speakEn=text;area.appendChild(p);const box=document.createElement('div');box.className='g-options';area.appendChild(box);[['True','صح',true],['False','خطأ',false]].forEach(([en,ar,val])=>{const b=button(`${ar} — ${en}`);b.onclick=()=>{if(locked)return;locked=true;const expected=(typeof r.answer==='string')?r.answer.toLowerCase()==='true':Boolean(r.answer);if(val===expected)correct();else wrong(expected?'True':'False');next.classList.remove('hidden')};box.appendChild(b)});next.onclick=()=>{index++;drawTF()}}
-
-  function listenRounds(d){let r=sourceQuestions(d);if(r.length)return r;return shuffle((lesson.vocabulary||[]).filter(x=>x.en)).slice(0,Number(d.round_size)||10).map(x=>({audio:x.en,answer:x.en}));}
-  function renderListen(d){rounds=listenRounds(d);if(!rounds.length)return renderPractice(d);index=0;drawListen();}
-  function drawListen(){clear();if(index>=rounds.length)return finish();setProgress(index,rounds.length);const r=rounds[index];const heard=r.audio?.text_en||r.audio||r.text_en||r.word||r.answer;const answer=r.answer||r.correct||heard;let opts=r.options||r.choices||[];if(!opts.length)opts=[answer,...shuffle((lesson.vocabulary||[]).map(x=>x.en).filter(x=>x&&x!==answer)).slice(0,3)];const hear=button('🔊 استمع','btn ghost');hear.onclick=(ev)=>{ev.stopPropagation();speak(heard)};area.appendChild(hear);const box=document.createElement('div');box.className='g-options';area.appendChild(box);shuffle(opts).forEach(v=>{const b=button(v);b.onclick=()=>{if(locked)return;locked=true;if(String(v).toLowerCase()===String(answer).toLowerCase())correct();else wrong(answer);next.classList.remove('hidden')};box.appendChild(b)});speak(heard);next.onclick=()=>{index++;drawListen()}}
-
-  function orderRounds(d){let r=d.rounds||[];if(r.length)return r;if(d.items&&d.answer_order){const expected=d.answer_order.map(i=>d.items[i]);return [{tokens:d.items,answer:expected}]};if(d.sentences)return [{tokens:d.sentences,answer:d.sentences}];return [];}
-  function renderOrder(d){rounds=orderRounds(d);if(!rounds.length)return renderPractice(d);index=0;drawOrder();}
-  function drawOrder(){clear();if(index>=rounds.length)return finish();setProgress(index,rounds.length);const r=rounds[index];let tokens=r.tokens||r.items||r.words||[];let answer=r.answer||r.correct_order||r.answer_order||[];if(typeof answer==='string')answer=answer.split(/\s+/);if(Array.isArray(answer)&&answer.length&&typeof answer[0]==='number'&&r.items)answer=answer.map(i=>r.items[i]);const bank=document.createElement('div');bank.className='g-item-list';const zone=document.createElement('div');zone.className='g-order-zone';area.append(bank,zone);let selected=[];shuffle(tokens).forEach(tok=>{const b=button(tok,'g-token');b.onclick=()=>{if(b.disabled)return;b.disabled=true;selected.push(tok);const z=button(tok,'g-token');z.onclick=()=>{};zone.appendChild(z)};bank.appendChild(b)});const check=button('تحقق','btn primary');check.onclick=()=>{const exp=Array.isArray(answer)?answer.join(' '):String(answer);const got=selected.join(' ');if(got.trim().toLowerCase()===exp.trim().toLowerCase()){correct();index++;setTimeout(drawOrder,350)}else{wrong(exp);selected=[];setTimeout(drawOrder,650)}};area.appendChild(check)}
-
-  function spellingRounds(d){let r=d.rounds||d.questions||[];if(r.length)return r;const vocab=shuffle((lesson.vocabulary||[]).filter(x=>x.en&&x.en.replace(/\s/g,'').length>=3)).slice(0,Number(d.round_size)||8);return vocab.map(x=>({answer:x.en,prompt:shuffle(x.en.replace(/\s/g,'').split('')).join('  '),meaning:x.ar}));}
-  function renderSpelling(d){rounds=spellingRounds(d);if(!rounds.length)return renderPractice(d);index=0;drawSpelling();}
-  function drawSpelling(){clear();if(index>=rounds.length)return finish();setProgress(index,rounds.length);const r=rounds[index];const answer=Array.isArray(r.answer)?r.answer.join(''):String(r.answer||r.word||r.correct||'');const prompt=r.prompt||r.pattern||r.scrambled||shuffle(answer.replace(/\s/g,'').split('')).join('  ');const p=document.createElement('h3');p.textContent=String(prompt);if(latin(prompt))p.dataset.speakEn=String(prompt).replaceAll('_','');area.appendChild(p);if(r.meaning){const m=document.createElement('p');m.textContent=`المعنى: ${r.meaning}`;area.appendChild(m)}const input=document.createElement('input');input.className='text-answer';input.dir='ltr';input.placeholder='اكتب الإجابة';const check=button('تحقق','btn primary');check.onclick=()=>{if(input.value.trim().toLowerCase()===answer.trim().toLowerCase()){correct();index++;setTimeout(drawSpelling,300)}else wrong(answer)};area.append(input,check)}
-
-  function renderPractice(d){clear();setProgress(0,1);const wrap=document.createElement('div');wrap.className='g-practice';const data=d.data||d.answers||d.fields||d.model||d.note_ar||d.rule||null;let html='';if(typeof data==='string')html=`<p>${data}</p>`;else if(data&&typeof data==='object')html='<table>'+Object.entries(data).map(([k,v])=>`<tr><th>${k}</th><td>${Array.isArray(v)?v.join(', '):String(v)}</td></tr>`).join('')+'</table>';else html='<p>نفّذ النشاط باستعمال مفردات وجمل هذا الدرس. يمكنك الضغط على الكلمات الإنجليزية لسماعها.</p>';wrap.innerHTML=html;area.appendChild(wrap);const complete=button('أكملت النشاط ✓','btn primary');complete.onclick=()=>{correct('✅ تم إنجاز النشاط.');setTimeout(finish,500)};area.appendChild(complete)}
-
-  select.addEventListener("change", chooseLesson);
-  if ((catalog.lessons || []).length) chooseLesson(); else { title.textContent = "لا توجد دروس مبرمجة لهذا المستوى بعد."; area.innerHTML = ""; }
+"use strict";
+const $=id=>document.getElementById(id), catalogNode=$("gameCatalog");
+let catalog={lessons:[]};try{catalog=JSON.parse(catalogNode.textContent||"{}")}catch(_){ }
+const sel=$("lessonSelect"),info=$("lessonInfo"),modes=$("gameModes"),gameTitle=$("gameTitle"),gameInstruction=$("gameInstruction"),question=$("question"),area=$("playArea"),feedback=$("feedback"),nextBtn=$("next");
+let lesson=null,definition=null,items=[],i=0,score=0,timer=null,locked=false;
+const shuffle=a=>{const b=[...(a||[])];for(let n=b.length-1;n>0;n--){const j=Math.floor(Math.random()*(n+1));[b[n],b[j]]=[b[j],b[n]]}return b};
+const hasLatin=t=>/[A-Za-z]/.test(String(t||""));
+function speak(t){t=String(t||"").trim();if(!t||!hasLatin(t))return;if(window.teacherATSpeak){window.teacherATSpeak(t);return}if(!("speechSynthesis" in window))return;const u=new SpeechSynthesisUtterance(t);u.lang="en-US";u.rate=.82;speechSynthesis.cancel();speechSynthesis.speak(u)}
+function normalizeText(v){return String(v??"").trim().replace(/[’‘]/g,"'").replace(/\s+/g," ").replace(/\s+([,.!?;:])/g,"$1").toLowerCase()}
+function normalizeLetters(v){return normalizeText(v).replace(/[^a-z0-9]/g,"")}
+function reset(){clearInterval(timer);items=[];i=0;score=0;locked=false;feedback.textContent="";nextBtn.classList.add("hidden");$("score").textContent="0";$("counter").textContent="0";$("total").textContent="0";area.innerHTML="";question.textContent=""}
+function setCount(){$("counter").textContent=items.length?Math.min(i+1,items.length):0;$("total").textContent=items.length}
+function addScore(n=10){score+=n;$("score").textContent=score}
+function empty(msg="لا توجد عناصر كافية لهذه اللعبة في هذا الدرس."){question.textContent="";area.innerHTML=`<div class="game-empty">${msg}</div>`;$("counter").textContent="0";$("total").textContent="0"}
+function finish(){clearInterval(timer);question.textContent="أحسنت! انتهت اللعبة 🎉";area.innerHTML=`<p style="text-align:center;font-size:1.15rem">نتيجتك: <b>${score}</b> نقطة.</p>`;feedback.textContent="";nextBtn.classList.add("hidden");$("counter").textContent=$("total").textContent}
+function modeName(d){return d.title_ar||d.title||String(d.type||"لعبة").replaceAll("_"," ")}
+(catalog.lessons||[]).forEach((l,n)=>{const o=document.createElement("option");o.value=n;o.textContent=(l.unit_title_en?l.unit_title_en+" — ":"")+(l.title_en||l.title_ar||l.lesson_id);sel.appendChild(o)});
+sel.addEventListener("change",current);
+function current(){lesson=(catalog.lessons||[])[Number(sel.value)||0]||null;info.textContent=lesson?(lesson.title_ar||lesson.title_en):"لا يوجد محتوى";renderModes()}
+function renderModes(){reset();modes.innerHTML="";if(!lesson){empty("لا توجد دروس مبرمجة لهذا المستوى.");return}const defs=(lesson.game_definitions||[]).filter(d=>d&&d.engine&&d.play_data);if(!defs.length){empty();return}defs.forEach((d,n)=>{const b=document.createElement("button");b.type="button";b.className="g-mode"+(n===0?" active":"");b.textContent="🎮 "+modeName(d);b.addEventListener("click",()=>{modes.querySelectorAll(".g-mode").forEach(x=>x.classList.remove("active"));b.classList.add("active");start(d)});modes.appendChild(b)});start(defs[0])}
+function start(d){definition=d;reset();gameTitle.textContent=modeName(d);gameInstruction.textContent=d.instruction_ar||d.instruction||d.rule||"";const pd=d.play_data||{};switch(d.engine){case"choice":return playChoice(pd.rounds||[],false);case"speed_choice":return playChoice(pd.rounds||[],true,pd.time_seconds||60);case"listening":return playListening(pd.rounds||[]);case"matching":return playMatching(pd.pairs||[]);case"memory":return playMemory(pd.pairs||[]);case"order":return playOrder(pd.rounds||[]);case"true_false":return playTrueFalse(pd.rounds||[]);case"sorting":return playSorting(pd.categories||[],pd.items||[]);case"spelling":return playSpelling(pd.rounds||[]);case"fill":return playFill(pd.rounds||[]);default:return empty()}}
+function markChoice(button,ok,answer){if(locked)return;locked=true;button.classList.add(ok?"correct":"wrong");if(ok){addScore();feedback.textContent="✅ أحسنت!"}else feedback.textContent="❌ الإجابة الصحيحة: "+answer;nextBtn.classList.remove("hidden")}
+function playChoice(rounds,speed=false,seconds=60){items=(rounds||[]).filter(r=>Array.isArray(r.options)&&r.options.length>=2&&r.answer!==undefined);if(!items.length)return empty();items=shuffle(items).slice(0,12);drawChoice();if(speed){let sec=Number(seconds)||60;const tick=()=>{if(i>=items.length)return;gameInstruction.textContent=`⏱️ تحدي السرعة — ${sec} ثانية`;sec--;if(sec<0)finish()};tick();timer=setInterval(tick,1000)}}
+function drawChoice(){locked=false;nextBtn.classList.add("hidden");if(i>=items.length)return finish();setCount();const x=items[i];question.textContent=x.prompt||"اختر الإجابة الصحيحة.";if(hasLatin(question.textContent))question.onclick=()=>speak(question.textContent);area.innerHTML='<div class="g-options"></div>';const box=area.firstChild;shuffle(x.options).forEach(v=>{const b=document.createElement("button");b.type="button";b.className="g-option";b.textContent=v;b.addEventListener("click",()=>{if(hasLatin(v))speak(v);markChoice(b,normalizeText(v)===normalizeText(x.answer),x.answer)});box.appendChild(b)});nextBtn.onclick=()=>{i++;drawChoice()}}
+function playListening(rounds){items=(rounds||[]).filter(r=>r.audio&&Array.isArray(r.options)&&r.options.length>=2&&r.answer!==undefined);if(!items.length)return empty();items=shuffle(items).slice(0,10);drawListening()}
+function drawListening(){locked=false;nextBtn.classList.add("hidden");if(i>=items.length)return finish();setCount();const x=items[i];question.textContent=x.prompt||"استمع ثم اختر ما سمعت.";area.innerHTML='<button class="btn primary game-audio" type="button">🔊 استمع مرة أخرى</button><div class="g-options"></div>';const audioBtn=area.querySelector(".game-audio"),box=area.querySelector(".g-options");audioBtn.onclick=()=>speak(x.audio);shuffle(x.options).forEach(v=>{const b=document.createElement("button");b.type="button";b.className="g-option";b.textContent=v;b.onclick=()=>{if(hasLatin(v))speak(v);markChoice(b,normalizeText(v)===normalizeText(x.answer),x.answer)};box.appendChild(b)});setTimeout(()=>speak(x.audio),180);nextBtn.onclick=()=>{i++;drawListening()}}
+function playMatching(pairs){const cleaned=(pairs||[]).filter(p=>p&&p.left!==undefined&&p.right!==undefined);items=shuffle(cleaned).slice(0,8);if(items.length<2)return empty("لا توجد أزواج كافية للمطابقة.");question.textContent=definition.instruction_ar||definition.instruction||"طابق كل عنصر بما يناسبه.";$("total").textContent=items.length;$("counter").textContent="0";const left=shuffle(items.map((x,n)=>({t:x.left,id:n}))),right=shuffle(items.map((x,n)=>({t:x.right,id:n})));area.innerHTML='<div class="match-cols"><div class="match-col" id="ml"></div><div class="match-col" id="mr"></div></div>';let chosen=null,done=0;function add(col,x,side){const b=document.createElement("button");b.type="button";b.className="g-token";b.textContent=x.t;b.onclick=()=>{if(hasLatin(x.t))speak(x.t);if(b.disabled)return;if(side==="l"){document.querySelectorAll("#ml .selected").forEach(z=>z.classList.remove("selected"));b.classList.add("selected");chosen={id:x.id,b}}else if(chosen){if(chosen.id===x.id){chosen.b.disabled=true;b.disabled=true;chosen.b.classList.remove("selected");chosen=null;done++;addScore();$("counter").textContent=done;feedback.textContent="✅ صحيح";if(done===items.length)setTimeout(finish,500)}else{feedback.textContent="❌ ليست المطابقة الصحيحة، حاول مرة أخرى.";chosen.b.classList.remove("selected");chosen=null}}};col.appendChild(b)}left.forEach(x=>add($("ml"),x,"l"));right.forEach(x=>add($("mr"),x,"r"))}
+function playMemory(pairs){const p=shuffle((pairs||[]).filter(x=>x&&x.left!==undefined&&x.right!==undefined)).slice(0,6);if(p.length<2)return empty("لا توجد أزواج كافية للذاكرة.");const cards=shuffle(p.flatMap((x,n)=>[{text:x.left,id:n},{text:x.right,id:n}]));items=p;$("total").textContent=p.length;$("counter").textContent="0";question.textContent="اكشف بطاقتين وحاول العثور على الزوج الصحيح.";area.innerHTML='<div class="memory-grid"></div>';const grid=area.firstChild;let open=[],done=0,busy=false;cards.forEach(c=>{const b=document.createElement("button");b.type="button";b.className="memory-card covered";b.textContent="✦";b.onclick=()=>{if(busy||b.disabled||open.some(x=>x.b===b))return;b.classList.remove("covered");b.textContent=c.text;if(hasLatin(c.text))speak(c.text);open.push({b,c});if(open.length===2){busy=true;setTimeout(()=>{if(open[0].c.id===open[1].c.id){open.forEach(x=>x.b.disabled=true);done++;addScore();$("counter").textContent=done;feedback.textContent="✅ زوج صحيح";if(done===p.length)setTimeout(finish,350)}else{open.forEach(x=>{x.b.classList.add("covered");x.b.textContent="✦"});feedback.textContent="حاول تذكّر مكان البطاقات."}open=[];busy=false},650)}};grid.appendChild(b)})}
+function playOrder(rounds){items=(rounds||[]).filter(r=>Array.isArray(r.tokens)&&r.tokens.length>=2&&r.answer);if(!items.length)return empty("لا توجد جمل مناسبة للترتيب.");items=items.slice(0,8);drawOrder()}
+function drawOrder(){if(i>=items.length)return finish();setCount();feedback.textContent="";const x=items[i],chosen=[];question.textContent=x.prompt||"رتّب العناصر بالترتيب الصحيح.";area.innerHTML='<div class="order-answer" id="orderAnswer"></div><div class="order-box" id="orderTokens"></div><div class="order-actions"><button class="btn primary" type="button" id="checkOrder">تحقق</button><button class="btn ghost" type="button" id="undoOrder">تراجع</button><button class="btn ghost" type="button" id="resetOrder">إعادة</button></div>';const box=$("orderTokens"),ans=$("orderAnswer");shuffle(x.tokens.map((t,n)=>({t,n}))).forEach(obj=>{const b=document.createElement("button");b.type="button";b.className="g-token";b.textContent=obj.t;b.dataset.tokenId=obj.n;b.onclick=()=>{if(b.disabled)return;if(hasLatin(obj.t))speak(obj.t);chosen.push({text:obj.t,b});b.disabled=true;ans.textContent=chosen.map(z=>z.text).join(" ")};box.appendChild(b)});function redraw(){ans.textContent=chosen.map(z=>z.text).join(" ")}$("undoOrder").onclick=()=>{const last=chosen.pop();if(last)last.b.disabled=false;redraw()};$("resetOrder").onclick=()=>{chosen.splice(0).forEach(z=>z.b.disabled=false);redraw();feedback.textContent=""};$("checkOrder").onclick=()=>{const built=chosen.map(z=>z.text).join(" ");if(normalizeText(built)===normalizeText(x.answer)){addScore();feedback.textContent="✅ ترتيب صحيح";setTimeout(()=>{i++;drawOrder()},500)}else{feedback.textContent="❌ الترتيب غير صحيح بعد. يمكنك التراجع أو إعادة المحاولة."}}}
+function playTrueFalse(rounds){items=(rounds||[]).filter(r=>r.statement&&typeof r.answer==="boolean");if(!items.length)return empty("لا توجد عبارات صح أو خطأ في هذه اللعبة.");items=shuffle(items).slice(0,10);drawTF()}
+function drawTF(){if(i>=items.length)return finish();setCount();locked=false;const x=items[i];question.textContent=x.statement;if(hasLatin(x.statement))question.onclick=()=>speak(x.statement);area.innerHTML='<div class="g-options"><button class="g-option" type="button" data-v="true">✅ صحيح</button><button class="g-option" type="button" data-v="false">❌ خطأ</button></div>';area.querySelectorAll("button").forEach(b=>b.onclick=()=>{if(locked)return;locked=true;const v=b.dataset.v==="true",ok=v===x.answer;b.classList.add(ok?"correct":"wrong");if(ok){addScore();feedback.textContent="✅ أحسنت!"}else feedback.textContent="❌ الإجابة الصحيحة: "+(x.answer?"صحيح":"خطأ");setTimeout(()=>{i++;drawTF()},650)})}
+function playSorting(categories,rows){items=(rows||[]).filter(r=>r.text&&r.category&&categories.includes(r.category));if(categories.length<2||items.length<3)return empty("لا توجد عناصر تصنيف كافية.");items=shuffle(items).slice(0,12);drawSort(categories)}
+function drawSort(categories){if(i>=items.length)return finish();setCount();locked=false;const x=items[i];question.textContent=`ضع «${x.text}» في المجموعة الصحيحة.`;area.innerHTML='<div class="sort-categories"></div><div class="g-options"></div>';const badges=area.querySelector(".sort-categories"),box=area.querySelector(".g-options");categories.forEach(c=>{const s=document.createElement("span");s.className="sort-badge";s.textContent=c;badges.appendChild(s)});shuffle(categories).forEach(c=>{const b=document.createElement("button");b.type="button";b.className="g-option";b.textContent=c;b.onclick=()=>{if(locked)return;locked=true;const ok=normalizeText(c)===normalizeText(x.category);b.classList.add(ok?"correct":"wrong");if(ok){addScore();feedback.textContent="✅ صحيح"}else feedback.textContent="❌ المجموعة الصحيحة: "+x.category;setTimeout(()=>{i++;drawSort(categories)},650)};box.appendChild(b)})}
+function playSpelling(rounds){items=(rounds||[]).filter(r=>r.word);if(!items.length)return empty("لا توجد كلمات مناسبة لتحدي الإملاء.");items=shuffle(items).slice(0,10);drawSpelling()}
+function drawSpelling(){if(i>=items.length)return finish();setCount();const x=items[i],letters=shuffle(String(x.word).replace(/\s/g,"").split(""));question.textContent="رتّب الحروف ثم اكتب الكلمة الصحيحة.";area.innerHTML=`<div class="scramble">${letters.join("  ")}</div>${x.hint?`<p class="g-hint">المعنى: <b>${x.hint}</b></p>`:""}<input id="spellInput" class="text-answer game-input" dir="ltr" autocomplete="off" placeholder="اكتب الكلمة"><button id="checkSpell" class="btn primary" type="button">تحقق</button>`;$("checkSpell").onclick=()=>{const v=$("spellInput").value;if(normalizeLetters(v)===normalizeLetters(x.word)){addScore();feedback.textContent="✅ صحيح";setTimeout(()=>{i++;drawSpelling()},500)}else feedback.textContent="❌ حاول مرة أخرى."}}
+function playFill(rounds){items=(rounds||[]).filter(r=>r.prompt&&r.answer!==undefined);if(!items.length)return empty("لا توجد جمل كافية للإكمال.");items=items.slice(0,10);drawFill()}
+function drawFill(){if(i>=items.length)return finish();setCount();const x=items[i];question.textContent=x.prompt;if(hasLatin(x.prompt))question.onclick=()=>speak(x.prompt.replace(/_+/g,String(x.answer)));area.innerHTML='<input id="fillInput" class="text-answer game-input" dir="ltr" autocomplete="off" placeholder="اكتب الإجابة"><button id="checkFill" class="btn primary" type="button">تحقق</button>';$("checkFill").onclick=()=>{const v=$("fillInput").value;if(normalizeText(v)===normalizeText(x.answer)){addScore();feedback.textContent="✅ صحيح";setTimeout(()=>{i++;drawFill()},500)}else feedback.textContent="❌ حاول مرة أخرى. راجع الجملة جيدًا."}}
+if((catalog.lessons||[]).length)current();else empty("لا توجد دروس مبرمجة لهذا المستوى بعد.");
 })();

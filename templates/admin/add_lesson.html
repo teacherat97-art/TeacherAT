@@ -1,7 +1,7 @@
 {% extends "base.html" %}
-{% set title = "إضافة درس جديد" %}
+{% set title = "إضافة امتحان جديد" if exam_mode else "إضافة درس جديد" %}
 {% block content %}
-<section class="page-hero"><div><h1>إضافة درس جديد</h1><p>أضف الدرس داخل الوحدة المختارة.</p></div></section>
+<section class="page-hero"><div><h1>{{ "إضافة امتحان جديد" if exam_mode else "إضافة درس جديد" }}</h1><p>{{ "أضف امتحانًا أو مقترح مراجعة داخل قسم الامتحانات." if exam_mode else "أضف الدرس داخل الوحدة المختارة." }}</p></div></section>
 <section class="section"><div class="panel" style="max-width:900px;margin:auto;">
 <form method="POST">
 <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
@@ -24,13 +24,13 @@
 </select><br><br>
 {% endif %}
 
-<label>عنوان الدرس بالعربية</label><input type="text" name="title_ar" class="text-answer" required><br><br>
-<label>عنوان الدرس بالإنجليزية</label><input type="text" name="title_en" class="text-answer"><br><br>
-<label>رقم الدرس</label><input type="number" name="lesson_order" class="text-answer" value="1" required><br><br>
+<label>{{ "عنوان الامتحان بالعربية" if exam_mode else "عنوان الدرس بالعربية" }}</label><input type="text" name="title_ar" class="text-answer" required><br><br>
+<label>{{ "عنوان الامتحان بالإنجليزية" if exam_mode else "عنوان الدرس بالإنجليزية" }}</label><input type="text" name="title_en" class="text-answer"><br><br>
+<label>{{ "رقم الامتحان / الترتيب" if exam_mode else "رقم الدرس" }}</label><input type="number" name="lesson_order" class="text-answer" value="1" required><br><br>
 <label>نوع الوصول</label><select name="access_type" class="text-answer" required><option value="free">مجاني</option><option value="premium">خاص بالمشتركين</option></select><br><br>
 <label>وصف قصير</label><textarea name="short_description" class="text-answer" rows="3"></textarea><br><br>
-<label>نص الدرس</label><textarea name="lesson_text" class="text-answer" rows="8"></textarea><br><br>
-<button type="submit" class="btn primary">حفظ الدرس</button>
+<label>{{ "نص الامتحان أو التعليمات" if exam_mode else "نص الدرس" }}</label><textarea name="lesson_text" class="text-answer" rows="8"></textarea><br><br>
+<button type="submit" class="btn primary">{{ "حفظ الامتحان" if exam_mode else "حفظ الدرس" }}</button>
 <a class="btn ghost" href="{{ url_for('content_library') }}">العودة إلى الدروس والدورات</a>
 </form></div></section>
 {% endblock %}

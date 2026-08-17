@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% set title = "الامتحانات والمقترحات" %}
+{% block content %}
+<section class="page-hero">
+  <div>
+    <span class="lesson-label">📝 Exams</span>
+    <h1>الامتحانات والمقترحات</h1>
+    <p>{{ grade.name_ar }}{% if stream %} — {{ stream.name_ar }}{% endif %} — {{ term.name_ar }}. اختر المادة للوصول إلى امتحانات الفصل ومقترحات المراجعة.</p>
+  </div>
+</section>
+<section class="section">
+  {% if exam_rows %}
+  <div class="cards">
+    {% for row in exam_rows %}
+    <div class="card magnetic exam-section-card">
+      <span class="lesson-label">📄 {{ row.subject.name_ar }}</span>
+      <h3>{{ row.subject.name_ar }}</h3>
+      {% if row.subject.name_en %}<p dir="ltr">{{ row.subject.name_en }}</p>{% endif %}
+      {% if row.unit %}
+        <p>عدد الامتحانات والمقترحات المنشورة: <strong>{{ row.exam_count }}</strong></p>
+        <div class="hero-actions">
+          <a class="btn primary" href="{{ url_for('content_unit_lessons', unit_id=row.unit.id) }}">فتح الامتحانات</a>
+          {% if row.can_manage %}
+          <a class="btn ghost" href="{{ url_for('admin_add_lesson', unit_id=row.unit.id, mode='exam') }}">+ إضافة امتحان</a>
+          {% endif %}
+        </div>
+      {% else %}
+        <p>لم تتم إضافة امتحانات لهذه المادة بعد.</p>
+        {% if row.can_manage %}
+        <form method="POST" action="{{ url_for('ensure_term_exam_unit', term_db_id=term.id, subject_id=row.subject.id) }}">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+          <button class="btn primary" type="submit">+ إضافة أول امتحان</button>
+        </form>
+        {% endif %}
+      {% endif %}
+    </div>
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="empty-state"><h3>أضف المواد إلى هذا الفصل أولاً، ثم ستظهر هنا أقسام الامتحانات.</h3></div>
+  {% endif %}
+</section>
+{% endblock %}
