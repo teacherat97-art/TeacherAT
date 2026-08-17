@@ -10,8 +10,12 @@ from typing import Any, Dict, List, Optional
 from datetime import datetime, timedelta
 from io import BytesIO
 import logging
+import smtplib
+import ssl
+from email.message import EmailMessage
 from werkzeug.utils import secure_filename
 from sqlalchemy import text
+from itsdangerous import URLSafeTimedSerializer, BadSignature, SignatureExpired
 
 from flask import Flask, render_template, request, redirect, url_for, send_file, abort, session
 from flask_login import LoginManager, current_user, login_required, login_user, logout_user
@@ -75,6 +79,62 @@ db.init_app(app)
 configure_security(app)
 logging.basicConfig(level=os.getenv("LOG_LEVEL", "INFO"))
 logger = logging.getLogger("teacherat")
+
+
+PASSWORD_RESET_TOKEN_MAX_AGE = int(os.getenv("PASSWORD_RESET_TOKEN_MAX_AGE", "3600"))
+
+def _password_reset_serializer():
+    return URLSafeTimedSerializer(app.config["SECRET_KEY"], salt="teacherat-password-reset-v1")
+
+def _public_base_url() -> str:
+    configured = (os.getenv("PUBLIC_BASE_URL") or "").strip().rstrip("/")
+    if configured:
+        return configured
+    return request.host_url.rstrip("/")
+
+def _send_password_reset_email(user: User, reset_request: PasswordResetRequest) -> bool:
+    smtp_host = (os.getenv("SMTP_HOST") or "").strip()
+    smtp_user = (os.getenv("SMTP_USERNAME") or "").strip()
+    smtp_password = os.getenv("SMTP_PASSWORD") or ""
+    from_email = (os.getenv("SMTP_FROM_EMAIL") or smtp_user or TEACHERAT_EMAIL).strip()
+    if not smtp_host or not smtp_user or not smtp_password or not from_email or not user.email:
+        logger.warning("Password-reset email is not configured; missing SMTP settings or user email.")
+        return False
+
+    try:
+        smtp_port = int(os.getenv("SMTP_PORT", "587"))
+    except ValueError:
+        smtp_port = 587
+    use_tls = (os.getenv("SMTP_USE_TLS", "true").strip().lower() not in {"0", "false", "no"})
+
+    token = _password_reset_serializer().dumps({
+        "request_id": reset_request.id,
+        "user_id": user.id,
+        "email": (user.email or "").strip().lower(),
+    })
+    reset_url = f"{_public_base_url()}{url_for('reset_password_token', token=token)}"
+
+    msg = EmailMessage()
+    msg["Subject"] = "TeacherAT - إعادة تعيين كلمة المرور"
+    msg["From"] = f"TeacherAT <{from_email}>"
+    msg["To"] = user.email
+    msg.set_content(
+        "مرحبًا،\n\n"
+        "تلقينا طلبًا لإعادة تعيين كلمة المرور لحسابك في TeacherAT.\n"
+        "افتح الرابط التالي واختر كلمة مرور جديدة:\n\n"
+        f"{reset_url}\n\n"
+        f"صلاحية الرابط: {PASSWORD_RESET_TOKEN_MAX_AGE // 60} دقيقة.\n"
+        "إذا لم تطلب إعادة التعيين فتجاهل هذه الرسالة.\n\n"
+        "TeacherAT"
+    )
+
+    context = ssl.create_default_context()
+    with smtplib.SMTP(smtp_host, smtp_port, timeout=15) as server:
+        if use_tls:
+            server.starttls(context=context)
+        server.login(smtp_user, smtp_password)
+        server.send_message(msg)
+    return True
 
 login_manager = LoginManager()
 login_manager.login_view = "login"
@@ -1361,8 +1421,11 @@ def login():
 
         email_or_phone = request.form.get("email_or_phone", "").strip()
         password = request.form.get("password", "")
+        lookup_email = email_or_phone.lower()
 
-        user = User.query.filter((User.email == email_or_phone) | (User.phone == email_or_phone)).first()
+        user = User.query.filter(
+            (db.func.lower(User.email) == lookup_email) | (User.phone == email_or_phone)
+        ).first()
 
         if not user or not user.check_password(password):
             record_rate_event("login_failed", 15 * 60)
@@ -1417,36 +1480,124 @@ def change_password():
 @app.route("/forgot-password", methods=["GET", "POST"])
 def forgot_password():
     message = None
+    message_type = "guide"
     if request.method == "POST":
-        generic_message = "إذا كانت البيانات مرتبطة بحساب، فقد تم إرسال الطلب للإدارة. تواصل عبر واتساب للتحقق من الهوية قبل تعيين كلمة مرور جديدة."
+        generic_message = "إذا كانت البيانات مرتبطة بحساب يملك بريدًا إلكترونيًا، فستصلك رسالة تحتوي على رابط آمن لإعادة تعيين كلمة المرور."
         if session_rate_limited("forgot_password", 5, 15 * 60):
-            message = generic_message
-            return render_template("auth/forgot_password.html", message=message, alpha_state="guide"), 429
+            return render_template("auth/forgot_password.html", message=generic_message, alpha_state="guide"), 429
         record_rate_event("forgot_password", 15 * 60)
+
         identifier = request.form.get("identifier", "").strip()
         if identifier:
-            lookup = identifier.lower() if "@" in identifier else identifier
-            user = User.query.filter((User.email == lookup) | (User.phone == lookup)).first()
-            cutoff = datetime.utcnow() - timedelta(minutes=15)
-            recent_count = PasswordResetRequest.query.filter(
-                PasswordResetRequest.identifier == lookup,
-                PasswordResetRequest.created_at >= cutoff,
-            ).count()
-            existing = PasswordResetRequest.query.filter_by(
-                user_id=user.id if user else None,
-                identifier=lookup,
-                status="pending",
+            lookup_email = identifier.lower()
+            user = User.query.filter(
+                (db.func.lower(User.email) == lookup_email) | (User.phone == identifier)
             ).first()
-            if recent_count < 3 and not existing:
-                db.session.add(PasswordResetRequest(
-                    user_id=user.id if user else None,
-                    identifier=lookup,
-                    status="pending",
-                ))
-                db.session.commit()
-        # Deliberately identical response whether an account exists or is throttled.
+
+            # Keep the same public response whether the account exists or not.
+            if user and user.email and user.is_active_account:
+                cutoff = datetime.utcnow() - timedelta(minutes=15)
+                recent_count = PasswordResetRequest.query.filter(
+                    PasswordResetRequest.user_id == user.id,
+                    PasswordResetRequest.created_at >= cutoff,
+                ).count()
+                if recent_count < 3:
+                    reset_request = PasswordResetRequest(
+                        user_id=user.id,
+                        identifier=(user.email or identifier).strip().lower(),
+                        status="email_pending",
+                    )
+                    db.session.add(reset_request)
+                    db.session.commit()
+                    try:
+                        if _send_password_reset_email(user, reset_request):
+                            reset_request.status = "email_sent"
+                            db.session.commit()
+                        else:
+                            db.session.delete(reset_request)
+                            db.session.commit()
+                    except Exception:
+                        logger.exception("Unable to send password-reset email for user id=%s", user.id)
+                        try:
+                            db.session.delete(reset_request)
+                            db.session.commit()
+                        except Exception:
+                            db.session.rollback()
+
         message = generic_message
-    return render_template("auth/forgot_password.html", message=message, alpha_state="guide")
+        message_type = "success"
+
+    return render_template("auth/forgot_password.html", message=message, alpha_state=message_type)
+
+
+@app.route("/reset-password/<token>", methods=["GET", "POST"])
+def reset_password_token(token):
+    try:
+        payload = _password_reset_serializer().loads(token, max_age=PASSWORD_RESET_TOKEN_MAX_AGE)
+    except SignatureExpired:
+        return render_template(
+            "auth/reset_password.html",
+            invalid=True,
+            message="انتهت صلاحية رابط إعادة تعيين كلمة المرور. اطلب رابطًا جديدًا.",
+            alpha_state="try_again",
+        ), 400
+    except BadSignature:
+        return render_template(
+            "auth/reset_password.html",
+            invalid=True,
+            message="رابط إعادة تعيين كلمة المرور غير صالح.",
+            alpha_state="try_again",
+        ), 400
+
+    try:
+        request_id = int(payload.get("request_id"))
+        user_id = int(payload.get("user_id"))
+    except (TypeError, ValueError):
+        abort(400)
+
+    reset_request = db.session.get(PasswordResetRequest, request_id)
+    user = db.session.get(User, user_id)
+    token_email = (payload.get("email") or "").strip().lower()
+    valid = bool(
+        reset_request
+        and user
+        and reset_request.user_id == user.id
+        and reset_request.status == "email_sent"
+        and user.email
+        and user.email.strip().lower() == token_email
+    )
+    if not valid:
+        return render_template(
+            "auth/reset_password.html",
+            invalid=True,
+            message="هذا الرابط غير صالح أو تم استخدامه من قبل. اطلب رابطًا جديدًا.",
+            alpha_state="try_again",
+        ), 400
+
+    message = None
+    if request.method == "POST":
+        new_password = request.form.get("new_password", "")
+        confirm_password = request.form.get("confirm_password", "")
+        if len(new_password) < 8:
+            message = "كلمة المرور الجديدة يجب أن تكون 8 أحرف على الأقل."
+        elif new_password != confirm_password:
+            message = "تأكيد كلمة المرور لا يطابق كلمة المرور الجديدة."
+        else:
+            user.set_password(new_password)
+            now = datetime.utcnow()
+            PasswordResetRequest.query.filter(
+                PasswordResetRequest.user_id == user.id,
+                PasswordResetRequest.status.in_(["email_pending", "email_sent", "pending"]),
+            ).update({"status": "resolved", "resolved_at": now}, synchronize_session=False)
+            db.session.commit()
+            return render_template(
+                "auth/reset_password.html",
+                success=True,
+                message="تم تعيين كلمة المرور الجديدة بنجاح. يمكنك الآن تسجيل الدخول.",
+                alpha_state="success",
+            )
+
+    return render_template("auth/reset_password.html", message=message, alpha_state="guide")
 
 
 @app.route("/admin")
