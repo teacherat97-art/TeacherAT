@@ -246,9 +246,105 @@
             ],
             "answer": "cheese",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى tomatoes؟",
+            "options": [
+              "طماطم",
+              "بصل",
+              "برتقال",
+              "دجاج"
+            ],
+            "answer": "طماطم",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «طماطم»؟",
+            "options": [
+              "tomatoes",
+              "onions",
+              "oranges",
+              "chicken"
+            ],
+            "answer": "tomatoes",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى onions؟",
+            "options": [
+              "بصل",
+              "طماطم",
+              "برتقال",
+              "دجاج"
+            ],
+            "answer": "بصل",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "tomatoes",
+            "right_ar": "طماطم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "onions",
+            "right_ar": "بصل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "oranges",
+            "right_ar": "برتقال",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "chicken",
+            "right_ar": "دجاج",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "cheese",
+            "right_ar": "جبن",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "fish",
+            "right_ar": "سمك",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "water",
+            "right_ar": "ماء",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "lamb",
+            "right_ar": "لحم الخروف / خروف",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -275,7 +371,7 @@
       "mini_quiz": {
         "id": "u4_s1_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit4/section1/tool/4AP_U4_S1_L01_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -497,9 +593,105 @@
             ],
             "answer": "soda",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى tomatoes؟",
+            "options": [
+              "طماطم",
+              "بيتزا",
+              "بطاطا مقلية",
+              "جبن"
+            ],
+            "answer": "طماطم",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «طماطم»؟",
+            "options": [
+              "tomatoes",
+              "pizza",
+              "fries",
+              "cheese"
+            ],
+            "answer": "tomatoes",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى pizza؟",
+            "options": [
+              "بيتزا",
+              "طماطم",
+              "بطاطا مقلية",
+              "جبن"
+            ],
+            "answer": "بيتزا",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "tomatoes",
+            "right_ar": "طماطم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "pizza",
+            "right_ar": "بيتزا",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "fries",
+            "right_ar": "بطاطا مقلية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "cheese",
+            "right_ar": "جبن",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "soda",
+            "right_ar": "مشروب غازي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "water",
+            "right_ar": "ماء",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "yogurt",
+            "right_ar": "لبن / ياغورت",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "fruit",
+            "right_ar": "فواكه",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -526,7 +718,7 @@
       "mini_quiz": {
         "id": "u4_s1_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit4/section1/tool/4AP_U4_S1_L02_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -749,9 +941,105 @@
             ],
             "answer": "thirsty",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى bird؟",
+            "options": [
+              "طائر",
+              "فتاة",
+              "قميص",
+              "الأول"
+            ],
+            "answer": "طائر",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «طائر»؟",
+            "options": [
+              "bird",
+              "girl",
+              "shirt",
+              "first"
+            ],
+            "answer": "bird",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى girl؟",
+            "options": [
+              "فتاة",
+              "طائر",
+              "قميص",
+              "الأول"
+            ],
+            "answer": "فتاة",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bird",
+            "right_ar": "طائر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "girl",
+            "right_ar": "فتاة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "shirt",
+            "right_ar": "قميص",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "first",
+            "right_ar": "الأول",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "thirsty",
+            "right_ar": "عطشان",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "nurse",
+            "right_ar": "ممرضة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "burger",
+            "right_ar": "برغر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "soup",
+            "right_ar": "حساء",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -778,7 +1066,7 @@
       "mini_quiz": {
         "id": "u4_s1_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit4/section1/tool/4AP_U4_S1_L03_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -984,9 +1272,105 @@
             ],
             "answer": "stomachache",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى unhealthy food؟",
+            "options": [
+              "طعام غير صحي",
+              "مشروب غازي",
+              "كعكة",
+              "شوكولاتة"
+            ],
+            "answer": "طعام غير صحي",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «طعام غير صحي»؟",
+            "options": [
+              "unhealthy food",
+              "soda",
+              "cake",
+              "chocolate"
+            ],
+            "answer": "unhealthy food",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى soda؟",
+            "options": [
+              "مشروب غازي",
+              "طعام غير صحي",
+              "كعكة",
+              "شوكولاتة"
+            ],
+            "answer": "مشروب غازي",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "unhealthy food",
+            "right_ar": "طعام غير صحي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "soda",
+            "right_ar": "مشروب غازي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "cake",
+            "right_ar": "كعكة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "chocolate",
+            "right_ar": "شوكولاتة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "stomachache",
+            "right_ar": "ألم في المعدة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "toothache",
+            "right_ar": "ألم الأسنان",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "meal",
+            "right_ar": "وجبة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "brush your teeth",
+            "right_ar": "نظّف أسنانك",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -1013,7 +1397,7 @@
       "mini_quiz": {
         "id": "u4_s1_l4_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit4/section1/tool/4AP_U4_S1_L04_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -1288,9 +1672,105 @@
             ],
             "answer": "12:00",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى breakfast؟",
+            "options": [
+              "الفطور",
+              "الغداء",
+              "العشاء",
+              "الساعة 7:00"
+            ],
+            "answer": "الفطور",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «الفطور»؟",
+            "options": [
+              "breakfast",
+              "lunch",
+              "dinner",
+              "7:00"
+            ],
+            "answer": "breakfast",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى lunch؟",
+            "options": [
+              "الغداء",
+              "الفطور",
+              "العشاء",
+              "الساعة 7:00"
+            ],
+            "answer": "الغداء",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "breakfast",
+            "right_ar": "الفطور",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "lunch",
+            "right_ar": "الغداء",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "dinner",
+            "right_ar": "العشاء",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "7:00",
+            "right_ar": "الساعة 7:00",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "12:00",
+            "right_ar": "الساعة 12:00",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "20:30",
+            "right_ar": "الساعة 20:30",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "soup",
+            "right_ar": "حساء",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "fish",
+            "right_ar": "سمك",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -1317,7 +1797,7 @@
       "mini_quiz": {
         "id": "u4_s1_l5_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit4/section1/tool/4AP_U4_S1_L05_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -1514,9 +1994,105 @@
             ],
             "answer": "ear",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى head؟",
+            "options": [
+              "رأس",
+              "سن",
+              "ظهر",
+              "أنف"
+            ],
+            "answer": "رأس",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «رأس»؟",
+            "options": [
+              "head",
+              "tooth",
+              "back",
+              "nose"
+            ],
+            "answer": "head",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى tooth؟",
+            "options": [
+              "سن",
+              "رأس",
+              "ظهر",
+              "أنف"
+            ],
+            "answer": "سن",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "head",
+            "right_ar": "رأس",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "tooth",
+            "right_ar": "سن",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "back",
+            "right_ar": "ظهر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "nose",
+            "right_ar": "أنف",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "ear",
+            "right_ar": "أذن",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "stomach",
+            "right_ar": "معدة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "leg",
+            "right_ar": "ساق",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "eye",
+            "right_ar": "عين",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -1543,7 +2119,7 @@
       "mini_quiz": {
         "id": "u4_s2_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit4/section2/tool/4AP_U4_S2_L01_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -1614,11 +2190,11 @@
         },
         {
           "sentence_en": "Does he/she have a ...?",
-          "meaning_ar": "سؤال نموذجي مستهدف في درس «المشاكل الصحية»."
+          "meaning_ar": "هل لديه/لديها ...؟"
         },
         {
           "sentence_en": "Do they have a ...?",
-          "meaning_ar": "سؤال نموذجي مستهدف في درس «المشاكل الصحية»."
+          "meaning_ar": "هل لديهم ...؟"
         },
         {
           "sentence_en": "Yes, he/she does.",
@@ -1736,9 +2312,98 @@
             ],
             "answer": "stomachache",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى headache؟",
+            "options": [
+              "صداع",
+              "ألم الأسنان",
+              "سيلان الأنف",
+              "ألم الحلق"
+            ],
+            "answer": "صداع",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «صداع»؟",
+            "options": [
+              "headache",
+              "toothache",
+              "runny nose",
+              "sore throat"
+            ],
+            "answer": "headache",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى toothache؟",
+            "options": [
+              "ألم الأسنان",
+              "صداع",
+              "سيلان الأنف",
+              "ألم الحلق"
+            ],
+            "answer": "ألم الأسنان",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "headache",
+            "right_ar": "صداع",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "toothache",
+            "right_ar": "ألم الأسنان",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "runny nose",
+            "right_ar": "سيلان الأنف",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "sore throat",
+            "right_ar": "ألم الحلق",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "stomachache",
+            "right_ar": "ألم في المعدة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "backache",
+            "right_ar": "ألم الظهر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "cough",
+            "right_ar": "سعال",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -1765,7 +2430,7 @@
       "mini_quiz": {
         "id": "u4_s2_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 75
       },
       "source_tool_file": "unit4/section2/tool/4AP_U4_S2_L02_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -1947,9 +2612,105 @@
             ],
             "answer": "tooth",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى health؟",
+            "options": [
+              "الصحة",
+              "صحي",
+              "غير صحي",
+              "ثلاثة"
+            ],
+            "answer": "الصحة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «الصحة»؟",
+            "options": [
+              "health",
+              "healthy",
+              "unhealthy",
+              "three"
+            ],
+            "answer": "health",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى healthy؟",
+            "options": [
+              "صحي",
+              "الصحة",
+              "غير صحي",
+              "ثلاثة"
+            ],
+            "answer": "صحي",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "health",
+            "right_ar": "الصحة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "healthy",
+            "right_ar": "صحي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "unhealthy",
+            "right_ar": "غير صحي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "three",
+            "right_ar": "ثلاثة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "tooth",
+            "right_ar": "سن",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "mouth",
+            "right_ar": "فم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bath",
+            "right_ar": "حمّام",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "mother",
+            "right_ar": "أم",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -1976,7 +2737,7 @@
       "mini_quiz": {
         "id": "u4_s2_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit4/section2/tool/4AP_U4_S2_L03_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -2190,9 +2951,105 @@
             ],
             "answer": "healthy food",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى toothache؟",
+            "options": [
+              "ألم الأسنان",
+              "ألم في المعدة",
+              "صداع",
+              "ألم الحلق"
+            ],
+            "answer": "ألم الأسنان",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «ألم الأسنان»؟",
+            "options": [
+              "toothache",
+              "stomachache",
+              "headache",
+              "sore throat"
+            ],
+            "answer": "toothache",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى stomachache؟",
+            "options": [
+              "ألم في المعدة",
+              "ألم الأسنان",
+              "صداع",
+              "ألم الحلق"
+            ],
+            "answer": "ألم في المعدة",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "toothache",
+            "right_ar": "ألم الأسنان",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "stomachache",
+            "right_ar": "ألم في المعدة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "headache",
+            "right_ar": "صداع",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "sore throat",
+            "right_ar": "ألم الحلق",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "healthy food",
+            "right_ar": "طعام صحي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "soda",
+            "right_ar": "مشروب غازي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "aspirin",
+            "right_ar": "أسبرين",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "medicine",
+            "right_ar": "دواء",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -2219,7 +3076,7 @@
       "mini_quiz": {
         "id": "u4_s2_l4_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit4/section2/tool/4AP_U4_S2_L04_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -2417,9 +3274,105 @@
             ],
             "answer": "headache",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى doctor؟",
+            "options": [
+              "طبيب",
+              "مريض",
+              "يشعر",
+              "ألم في المعدة"
+            ],
+            "answer": "طبيب",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «طبيب»؟",
+            "options": [
+              "doctor",
+              "patient",
+              "feel",
+              "stomachache"
+            ],
+            "answer": "doctor",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى patient؟",
+            "options": [
+              "مريض",
+              "طبيب",
+              "يشعر",
+              "ألم في المعدة"
+            ],
+            "answer": "مريض",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "doctor",
+            "right_ar": "طبيب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "patient",
+            "right_ar": "مريض",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "feel",
+            "right_ar": "يشعر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "stomachache",
+            "right_ar": "ألم في المعدة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "headache",
+            "right_ar": "صداع",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "fever",
+            "right_ar": "حمّى",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "medicine",
+            "right_ar": "دواء",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bed",
+            "right_ar": "سرير",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -2446,7 +3399,7 @@
       "mini_quiz": {
         "id": "u4_s2_l5_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit4/section2/tool/4AP_U4_S2_L05_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",

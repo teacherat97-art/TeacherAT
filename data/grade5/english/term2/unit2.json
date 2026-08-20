@@ -175,9 +175,98 @@
             ],
             "answer": "school",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى hotel؟",
+            "options": [
+              "فندق",
+              "البلدية",
+              "مركز تجاري",
+              "حديقة عامة"
+            ],
+            "answer": "فندق",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «فندق»؟",
+            "options": [
+              "hotel",
+              "town hall",
+              "mall",
+              "park"
+            ],
+            "answer": "hotel",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى town hall؟",
+            "options": [
+              "البلدية",
+              "فندق",
+              "مركز تجاري",
+              "حديقة عامة"
+            ],
+            "answer": "البلدية",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "hotel",
+            "right_ar": "فندق",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "town hall",
+            "right_ar": "البلدية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "mall",
+            "right_ar": "مركز تجاري",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "park",
+            "right_ar": "حديقة عامة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "school",
+            "right_ar": "مدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "police station",
+            "right_ar": "مركز الشرطة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "buildings",
+            "right_ar": "مبانٍ",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -204,7 +293,7 @@
       "mini_quiz": {
         "id": "u2_s1_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 75
       },
       "source_tool_file": "02_Unit2_Section1_Lessons_01_04/5AP_Unit2_Section1_Lesson01_I_Get_Ready_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -380,9 +469,105 @@
             ],
             "answer": "library",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى bookshop؟",
+            "options": [
+              "مكتبة لبيع الكتب",
+              "مدرسة ابتدائية",
+              "مقهى إنترنت",
+              "متجر ألعاب"
+            ],
+            "answer": "مكتبة لبيع الكتب",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مكتبة لبيع الكتب»؟",
+            "options": [
+              "bookshop",
+              "primary school",
+              "cybercafé",
+              "toy shop"
+            ],
+            "answer": "bookshop",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى primary school؟",
+            "options": [
+              "مدرسة ابتدائية",
+              "مكتبة لبيع الكتب",
+              "مقهى إنترنت",
+              "متجر ألعاب"
+            ],
+            "answer": "مدرسة ابتدائية",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bookshop",
+            "right_ar": "مكتبة لبيع الكتب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "primary school",
+            "right_ar": "مدرسة ابتدائية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "cybercafé",
+            "right_ar": "مقهى إنترنت",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "toy shop",
+            "right_ar": "متجر ألعاب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "library",
+            "right_ar": "مكتبة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "town hall",
+            "right_ar": "البلدية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "garden",
+            "right_ar": "حديقة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "shops",
+            "right_ar": "متاجر",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -409,7 +594,7 @@
       "mini_quiz": {
         "id": "u2_s1_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "02_Unit2_Section1_Lessons_01_04/5AP_Unit2_Section1_Lesson02_Reading_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -639,9 +824,105 @@
             ],
             "answer": "pharmacy",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى school؟",
+            "options": [
+              "مدرسة",
+              "مستشفى",
+              "بنك",
+              "ملعب"
+            ],
+            "answer": "مدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مدرسة»؟",
+            "options": [
+              "school",
+              "hospital",
+              "bank",
+              "stadium"
+            ],
+            "answer": "school",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى hospital؟",
+            "options": [
+              "مستشفى",
+              "مدرسة",
+              "بنك",
+              "ملعب"
+            ],
+            "answer": "مستشفى",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "school",
+            "right_ar": "مدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "hospital",
+            "right_ar": "مستشفى",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bank",
+            "right_ar": "بنك",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "stadium",
+            "right_ar": "ملعب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "pharmacy",
+            "right_ar": "صيدلية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "post office",
+            "right_ar": "مكتب البريد",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "library",
+            "right_ar": "مكتبة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "café",
+            "right_ar": "مقهى",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -668,7 +949,7 @@
       "mini_quiz": {
         "id": "u2_s1_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "02_Unit2_Section1_Lessons_01_04/5AP_Unit2_Section1_Lesson03_I_Read_and_Interact_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -851,9 +1132,105 @@
             ],
             "answer": "bookshop",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى university؟",
+            "options": [
+              "جامعة",
+              "مطار",
+              "فندق",
+              "مركز تجاري"
+            ],
+            "answer": "جامعة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «جامعة»؟",
+            "options": [
+              "university",
+              "airport",
+              "hotel",
+              "mall"
+            ],
+            "answer": "university",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى airport؟",
+            "options": [
+              "مطار",
+              "جامعة",
+              "فندق",
+              "مركز تجاري"
+            ],
+            "answer": "مطار",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "university",
+            "right_ar": "جامعة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "airport",
+            "right_ar": "مطار",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "hotel",
+            "right_ar": "فندق",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "mall",
+            "right_ar": "مركز تجاري",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bookshop",
+            "right_ar": "مكتبة لبيع الكتب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "schools",
+            "right_ar": "مدارس",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "mosque",
+            "right_ar": "مسجد",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "shops",
+            "right_ar": "متاجر",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -880,7 +1257,7 @@
       "mini_quiz": {
         "id": "u2_s1_l4_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "02_Unit2_Section1_Lessons_01_04/5AP_Unit2_Section1_Lesson04_I_Read_and_Repeat_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -909,7 +1286,7 @@
         },
         {
           "word_en": "between",
-          "meaning_ar": "مفردة مستهدفة في الدرس"
+          "meaning_ar": "بين"
         },
         {
           "word_en": "behind",
@@ -963,7 +1340,7 @@
       "structures": [
         {
           "sentence_en": "Is there a hotel in your hometown?",
-          "meaning_ar": "سؤال نموذجي مستهدف في درس «أقرأ وأكتشف»."
+          "meaning_ar": "هل يوجد فندق في مدينتك؟"
         },
         {
           "sentence_en": "Where is it?",
@@ -1090,9 +1467,288 @@
             ],
             "answer": "in front of",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى next to؟",
+            "options": [
+              "بجانب",
+              "بين",
+              "خلف",
+              "مقابل"
+            ],
+            "answer": "بجانب",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «بجانب»؟",
+            "options": [
+              "next to",
+              "between",
+              "behind",
+              "opposite"
+            ],
+            "answer": "next to",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى between؟",
+            "options": [
+              "بين",
+              "بجانب",
+              "خلف",
+              "مقابل"
+            ],
+            "answer": "بين",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «بين»؟",
+            "options": [
+              "between",
+              "next to",
+              "behind",
+              "opposite"
+            ],
+            "answer": "between",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى behind؟",
+            "options": [
+              "خلف",
+              "بجانب",
+              "بين",
+              "مقابل"
+            ],
+            "answer": "خلف",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «خلف»؟",
+            "options": [
+              "behind",
+              "next to",
+              "between",
+              "opposite"
+            ],
+            "answer": "behind",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى opposite؟",
+            "options": [
+              "مقابل",
+              "بجانب",
+              "بين",
+              "خلف"
+            ],
+            "answer": "مقابل",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مقابل»؟",
+            "options": [
+              "opposite",
+              "next to",
+              "between",
+              "behind"
+            ],
+            "answer": "opposite",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_05",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى in front of؟",
+            "options": [
+              "أمام",
+              "بجانب",
+              "بين",
+              "خلف"
+            ],
+            "answer": "أمام",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_05",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «أمام»؟",
+            "options": [
+              "in front of",
+              "next to",
+              "between",
+              "behind"
+            ],
+            "answer": "in front of",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_06",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى hotel؟",
+            "options": [
+              "فندق",
+              "بجانب",
+              "بين",
+              "خلف"
+            ],
+            "answer": "فندق",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_06",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «فندق»؟",
+            "options": [
+              "hotel",
+              "next to",
+              "between",
+              "behind"
+            ],
+            "answer": "hotel",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_07",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى library؟",
+            "options": [
+              "مكتبة",
+              "بجانب",
+              "بين",
+              "خلف"
+            ],
+            "answer": "مكتبة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_07",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مكتبة»؟",
+            "options": [
+              "library",
+              "next to",
+              "between",
+              "behind"
+            ],
+            "answer": "library",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_08",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى bank؟",
+            "options": [
+              "بنك",
+              "بجانب",
+              "بين",
+              "خلف"
+            ],
+            "answer": "بنك",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_08",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «بنك»؟",
+            "options": [
+              "bank",
+              "next to",
+              "between",
+              "behind"
+            ],
+            "answer": "bank",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "next to",
+            "right_ar": "بجانب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "between",
+            "right_ar": "بين",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "behind",
+            "right_ar": "خلف",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "opposite",
+            "right_ar": "مقابل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "in front of",
+            "right_ar": "أمام",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "hotel",
+            "right_ar": "فندق",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "library",
+            "right_ar": "مكتبة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bank",
+            "right_ar": "بنك",
+            "points": 5
+          },
+          {
+            "id": "auto_match_09",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "town hall",
+            "right_ar": "البلدية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_10",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "school",
+            "right_ar": "مدرسة",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -1119,7 +1775,7 @@
       "mini_quiz": {
         "id": "u2_s1_l5_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "02_Unit2_Section1_Lessons_05_08/5AP_Unit2_Section1_Lesson05_I_Read_and_Discover_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -1292,9 +1948,98 @@
             ],
             "answer": "bank",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى town؟",
+            "options": [
+              "مدينة صغيرة",
+              "قرية",
+              "البلدة / المدينة التي أسكن فيها",
+              "مكتبة"
+            ],
+            "answer": "مدينة صغيرة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مدينة صغيرة»؟",
+            "options": [
+              "town",
+              "village",
+              "hometown",
+              "library"
+            ],
+            "answer": "town",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى village؟",
+            "options": [
+              "قرية",
+              "مدينة صغيرة",
+              "البلدة / المدينة التي أسكن فيها",
+              "مكتبة"
+            ],
+            "answer": "قرية",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "town",
+            "right_ar": "مدينة صغيرة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "village",
+            "right_ar": "قرية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "hometown",
+            "right_ar": "البلدة / المدينة التي أسكن فيها",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "library",
+            "right_ar": "مكتبة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bank",
+            "right_ar": "بنك",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "school",
+            "right_ar": "مدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "hotel",
+            "right_ar": "فندق",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -1321,7 +2066,7 @@
       "mini_quiz": {
         "id": "u2_s1_l6_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 75
       },
       "source_tool_file": "02_Unit2_Section1_Lessons_05_08/5AP_Unit2_Section1_Lesson06_I_Read_and_Understand_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -1350,7 +2095,7 @@
         },
         {
           "word_en": "between",
-          "meaning_ar": "مفردة مستهدفة في الدرس"
+          "meaning_ar": "بين"
         },
         {
           "word_en": "opposite",
@@ -1514,9 +2259,288 @@
             ],
             "answer": "in front of",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى next to؟",
+            "options": [
+              "بجانب",
+              "بين",
+              "مقابل",
+              "خلف"
+            ],
+            "answer": "بجانب",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «بجانب»؟",
+            "options": [
+              "next to",
+              "between",
+              "opposite",
+              "behind"
+            ],
+            "answer": "next to",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى between؟",
+            "options": [
+              "بين",
+              "بجانب",
+              "مقابل",
+              "خلف"
+            ],
+            "answer": "بين",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «بين»؟",
+            "options": [
+              "between",
+              "next to",
+              "opposite",
+              "behind"
+            ],
+            "answer": "between",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى opposite؟",
+            "options": [
+              "مقابل",
+              "بجانب",
+              "بين",
+              "خلف"
+            ],
+            "answer": "مقابل",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مقابل»؟",
+            "options": [
+              "opposite",
+              "next to",
+              "between",
+              "behind"
+            ],
+            "answer": "opposite",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى behind؟",
+            "options": [
+              "خلف",
+              "بجانب",
+              "بين",
+              "مقابل"
+            ],
+            "answer": "خلف",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «خلف»؟",
+            "options": [
+              "behind",
+              "next to",
+              "between",
+              "opposite"
+            ],
+            "answer": "behind",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_05",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى in front of؟",
+            "options": [
+              "أمام",
+              "بجانب",
+              "بين",
+              "مقابل"
+            ],
+            "answer": "أمام",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_05",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «أمام»؟",
+            "options": [
+              "in front of",
+              "next to",
+              "between",
+              "opposite"
+            ],
+            "answer": "in front of",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_06",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى bank؟",
+            "options": [
+              "بنك",
+              "بجانب",
+              "بين",
+              "مقابل"
+            ],
+            "answer": "بنك",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_06",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «بنك»؟",
+            "options": [
+              "bank",
+              "next to",
+              "between",
+              "opposite"
+            ],
+            "answer": "bank",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_07",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى library؟",
+            "options": [
+              "مكتبة",
+              "بجانب",
+              "بين",
+              "مقابل"
+            ],
+            "answer": "مكتبة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_07",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مكتبة»؟",
+            "options": [
+              "library",
+              "next to",
+              "between",
+              "opposite"
+            ],
+            "answer": "library",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_08",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى town hall؟",
+            "options": [
+              "البلدية",
+              "بجانب",
+              "بين",
+              "مقابل"
+            ],
+            "answer": "البلدية",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_08",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «البلدية»؟",
+            "options": [
+              "town hall",
+              "next to",
+              "between",
+              "opposite"
+            ],
+            "answer": "town hall",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "next to",
+            "right_ar": "بجانب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "between",
+            "right_ar": "بين",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "opposite",
+            "right_ar": "مقابل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "behind",
+            "right_ar": "خلف",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "in front of",
+            "right_ar": "أمام",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bank",
+            "right_ar": "بنك",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "library",
+            "right_ar": "مكتبة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "town hall",
+            "right_ar": "البلدية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_09",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "café",
+            "right_ar": "مقهى",
+            "points": 5
+          },
+          {
+            "id": "auto_match_10",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "hotel",
+            "right_ar": "فندق",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": []
@@ -1524,7 +2548,7 @@
       "mini_quiz": {
         "id": "u2_s1_l7_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "02_Unit2_Section1_Lessons_05_08/5AP_Unit2_Section1_Lesson07_I_Read_and_Discover_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -1630,7 +2654,7 @@
         },
         {
           "word_en": "between",
-          "meaning_ar": "مفردة مستهدفة في الدرس"
+          "meaning_ar": "بين"
         },
         {
           "word_en": "in front of",
@@ -1746,9 +2770,288 @@
             ],
             "answer": "hotel",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى bank؟",
+            "options": [
+              "بنك",
+              "مدرسة",
+              "مقهى",
+              "ملعب"
+            ],
+            "answer": "بنك",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «بنك»؟",
+            "options": [
+              "bank",
+              "school",
+              "café",
+              "stadium"
+            ],
+            "answer": "bank",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى school؟",
+            "options": [
+              "مدرسة",
+              "بنك",
+              "مقهى",
+              "ملعب"
+            ],
+            "answer": "مدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مدرسة»؟",
+            "options": [
+              "school",
+              "bank",
+              "café",
+              "stadium"
+            ],
+            "answer": "school",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى café؟",
+            "options": [
+              "مقهى",
+              "بنك",
+              "مدرسة",
+              "ملعب"
+            ],
+            "answer": "مقهى",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مقهى»؟",
+            "options": [
+              "café",
+              "bank",
+              "school",
+              "stadium"
+            ],
+            "answer": "café",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى stadium؟",
+            "options": [
+              "ملعب",
+              "بنك",
+              "مدرسة",
+              "مقهى"
+            ],
+            "answer": "ملعب",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «ملعب»؟",
+            "options": [
+              "stadium",
+              "bank",
+              "school",
+              "café"
+            ],
+            "answer": "stadium",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_05",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى hotel؟",
+            "options": [
+              "فندق",
+              "بنك",
+              "مدرسة",
+              "مقهى"
+            ],
+            "answer": "فندق",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_05",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «فندق»؟",
+            "options": [
+              "hotel",
+              "bank",
+              "school",
+              "café"
+            ],
+            "answer": "hotel",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_06",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى mall؟",
+            "options": [
+              "مركز تجاري",
+              "بنك",
+              "مدرسة",
+              "مقهى"
+            ],
+            "answer": "مركز تجاري",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_06",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مركز تجاري»؟",
+            "options": [
+              "mall",
+              "bank",
+              "school",
+              "café"
+            ],
+            "answer": "mall",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_07",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى market؟",
+            "options": [
+              "سوق",
+              "بنك",
+              "مدرسة",
+              "مقهى"
+            ],
+            "answer": "سوق",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_07",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «سوق»؟",
+            "options": [
+              "market",
+              "bank",
+              "school",
+              "café"
+            ],
+            "answer": "market",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_08",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى post office؟",
+            "options": [
+              "مكتب البريد",
+              "بنك",
+              "مدرسة",
+              "مقهى"
+            ],
+            "answer": "مكتب البريد",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_08",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مكتب البريد»؟",
+            "options": [
+              "post office",
+              "bank",
+              "school",
+              "café"
+            ],
+            "answer": "post office",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bank",
+            "right_ar": "بنك",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "school",
+            "right_ar": "مدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "café",
+            "right_ar": "مقهى",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "stadium",
+            "right_ar": "ملعب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "hotel",
+            "right_ar": "فندق",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "mall",
+            "right_ar": "مركز تجاري",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "market",
+            "right_ar": "سوق",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "post office",
+            "right_ar": "مكتب البريد",
+            "points": 5
+          },
+          {
+            "id": "auto_match_09",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "airport",
+            "right_ar": "مطار",
+            "points": 5
+          },
+          {
+            "id": "auto_match_10",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "library",
+            "right_ar": "مكتبة",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": []
@@ -1756,7 +3059,7 @@
       "mini_quiz": {
         "id": "u2_s1_l8_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "02_Unit2_Section1_Lessons_05_08/5AP_Unit2_Section1_Lesson08_I_Learn_and_Enjoy_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -1955,9 +3258,105 @@
             ],
             "answer": "hospital",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى cousin؟",
+            "options": [
+              "ابن / بنت العم أو الخال",
+              "أخ",
+              "عمة / خالة",
+              "البلدة / المدينة التي أسكن فيها"
+            ],
+            "answer": "ابن / بنت العم أو الخال",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «ابن / بنت العم أو الخال»؟",
+            "options": [
+              "cousin",
+              "brother",
+              "aunt",
+              "hometown"
+            ],
+            "answer": "cousin",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى brother؟",
+            "options": [
+              "أخ",
+              "ابن / بنت العم أو الخال",
+              "عمة / خالة",
+              "البلدة / المدينة التي أسكن فيها"
+            ],
+            "answer": "أخ",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "cousin",
+            "right_ar": "ابن / بنت العم أو الخال",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "brother",
+            "right_ar": "أخ",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "aunt",
+            "right_ar": "عمة / خالة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "hometown",
+            "right_ar": "البلدة / المدينة التي أسكن فيها",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "hospital",
+            "right_ar": "مستشفى",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "mosque",
+            "right_ar": "مسجد",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "school",
+            "right_ar": "مدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "port",
+            "right_ar": "ميناء",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -1984,7 +3383,7 @@
       "mini_quiz": {
         "id": "u2_s1_l9_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "02_Unit2_Section1_Lessons_09_10/5AP_Unit2_Section1_Lesson09_I_Learn_to_Write_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -2155,7 +3554,7 @@
       "structures": [
         {
           "sentence_en": "Excuse me. Can you show me the way to the library, please?",
-          "meaning_ar": "سؤال نموذجي مستهدف في درس «أقرأ وأتفاعل»."
+          "meaning_ar": "عذرًا، هل يمكنك أن تريني الطريق إلى المكتبة من فضلك؟"
         },
         {
           "sentence_en": "Can you show me the way to the ...?",
@@ -2266,9 +3665,105 @@
             ],
             "answer": "go straight ahead",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى library؟",
+            "options": [
+              "مكتبة",
+              "البلدية",
+              "مسجد",
+              "سوبرماركت"
+            ],
+            "answer": "مكتبة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مكتبة»؟",
+            "options": [
+              "library",
+              "town hall",
+              "mosque",
+              "supermarket"
+            ],
+            "answer": "library",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى town hall؟",
+            "options": [
+              "البلدية",
+              "مكتبة",
+              "مسجد",
+              "سوبرماركت"
+            ],
+            "answer": "البلدية",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "library",
+            "right_ar": "مكتبة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "town hall",
+            "right_ar": "البلدية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "mosque",
+            "right_ar": "مسجد",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "supermarket",
+            "right_ar": "سوبرماركت",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "go straight ahead",
+            "right_ar": "اذهب مستقيمًا",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "turn right",
+            "right_ar": "انعطف يمينًا",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "turn left",
+            "right_ar": "انعطف يسارًا",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "first turn",
+            "right_ar": "أول منعطف",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -2289,7 +3784,7 @@
       "mini_quiz": {
         "id": "u2_s2_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "02_Unit2_Section2_Lessons_01_05/5AP_Unit2_Section2_Lesson01_I_Read_and_Interact_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -2423,9 +3918,84 @@
             ],
             "answer": "yellow building",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى go along this road؟",
+            "options": [
+              "واصل السير على هذا الطريق",
+              "انعطف يمينًا",
+              "بجانب",
+              "مسجد"
+            ],
+            "answer": "واصل السير على هذا الطريق",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «واصل السير على هذا الطريق»؟",
+            "options": [
+              "go along this road",
+              "turn right",
+              "next to",
+              "mosque"
+            ],
+            "answer": "go along this road",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى turn right؟",
+            "options": [
+              "انعطف يمينًا",
+              "واصل السير على هذا الطريق",
+              "بجانب",
+              "مسجد"
+            ],
+            "answer": "انعطف يمينًا",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "go along this road",
+            "right_ar": "واصل السير على هذا الطريق",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "turn right",
+            "right_ar": "انعطف يمينًا",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "next to",
+            "right_ar": "بجانب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "mosque",
+            "right_ar": "مسجد",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "yellow building",
+            "right_ar": "مبنى أصفر",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": []
@@ -2433,7 +4003,7 @@
       "mini_quiz": {
         "id": "u2_s2_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 65
       },
       "source_tool_file": "02_Unit2_Section2_Lessons_01_05/5AP_Unit2_Section2_Lesson02_I_Read_and_Discover_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -2633,9 +4203,105 @@
             ],
             "answer": "mosque",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى traffic lights؟",
+            "options": [
+              "إشارات المرور",
+              "الضوء الأخضر",
+              "ممر الراجلين",
+              "سوبرماركت"
+            ],
+            "answer": "إشارات المرور",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «إشارات المرور»؟",
+            "options": [
+              "traffic lights",
+              "green light",
+              "zebra crossing",
+              "supermarket"
+            ],
+            "answer": "traffic lights",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى green light؟",
+            "options": [
+              "الضوء الأخضر",
+              "إشارات المرور",
+              "ممر الراجلين",
+              "سوبرماركت"
+            ],
+            "answer": "الضوء الأخضر",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "traffic lights",
+            "right_ar": "إشارات المرور",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "green light",
+            "right_ar": "الضوء الأخضر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "zebra crossing",
+            "right_ar": "ممر الراجلين",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "supermarket",
+            "right_ar": "سوبرماركت",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "mosque",
+            "right_ar": "مسجد",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "opposite",
+            "right_ar": "مقابل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "straight ahead",
+            "right_ar": "إلى الأمام مباشرة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "left",
+            "right_ar": "يسار",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": []
@@ -2643,7 +4309,7 @@
       "mini_quiz": {
         "id": "u2_s2_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "02_Unit2_Section2_Lessons_01_05/5AP_Unit2_Section2_Lesson03_I_Read_and_Understand_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -2809,9 +4475,105 @@
             ],
             "answer": "traffic lights",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى school؟",
+            "options": [
+              "مدرسة",
+              "رصيف",
+              "الطريق الرئيسي",
+              "المنعطف الثاني"
+            ],
+            "answer": "مدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مدرسة»؟",
+            "options": [
+              "school",
+              "pavement",
+              "main road",
+              "second turn"
+            ],
+            "answer": "school",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى pavement؟",
+            "options": [
+              "رصيف",
+              "مدرسة",
+              "الطريق الرئيسي",
+              "المنعطف الثاني"
+            ],
+            "answer": "رصيف",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "school",
+            "right_ar": "مدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "pavement",
+            "right_ar": "رصيف",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "main road",
+            "right_ar": "الطريق الرئيسي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "second turn",
+            "right_ar": "المنعطف الثاني",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "traffic lights",
+            "right_ar": "إشارات المرور",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "zebra crossing",
+            "right_ar": "ممر الراجلين",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "green light",
+            "right_ar": "الضوء الأخضر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "police station",
+            "right_ar": "مركز الشرطة",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": []
@@ -2819,7 +4581,7 @@
       "mini_quiz": {
         "id": "u2_s2_l4_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "02_Unit2_Section2_Lessons_01_05/5AP_Unit2_Section2_Lesson04_I_Read_and_Discover_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -2994,9 +4756,105 @@
             ],
             "answer": "butcher's",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى supermarket؟",
+            "options": [
+              "سوبرماركت",
+              "متجر ألعاب",
+              "مكتب البريد",
+              "مسجد"
+            ],
+            "answer": "سوبرماركت",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «سوبرماركت»؟",
+            "options": [
+              "supermarket",
+              "toy store",
+              "post office",
+              "mosque"
+            ],
+            "answer": "supermarket",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى toy store؟",
+            "options": [
+              "متجر ألعاب",
+              "سوبرماركت",
+              "مكتب البريد",
+              "مسجد"
+            ],
+            "answer": "متجر ألعاب",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "supermarket",
+            "right_ar": "سوبرماركت",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "toy store",
+            "right_ar": "متجر ألعاب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "post office",
+            "right_ar": "مكتب البريد",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "mosque",
+            "right_ar": "مسجد",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "butcher's",
+            "right_ar": "محل الجزّار",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "library",
+            "right_ar": "مكتبة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "school",
+            "right_ar": "مدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "café",
+            "right_ar": "مقهى",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -3017,7 +4875,7 @@
       "mini_quiz": {
         "id": "u2_s2_l5_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "02_Unit2_Section2_Lessons_01_05/5AP_Unit2_Section2_Lesson05_I_Learn_and_Enjoy_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -3156,9 +5014,90 @@
             ],
             "answer": "mosque",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى library؟",
+            "options": [
+              "مكتبة",
+              "البلدية",
+              "مكتبة لبيع الكتب",
+              "مسجد"
+            ],
+            "answer": "مكتبة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مكتبة»؟",
+            "options": [
+              "library",
+              "town hall",
+              "bookshop",
+              "mosque"
+            ],
+            "answer": "library",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى town hall؟",
+            "options": [
+              "البلدية",
+              "مكتبة",
+              "مكتبة لبيع الكتب",
+              "مسجد"
+            ],
+            "answer": "البلدية",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «البلدية»؟",
+            "options": [
+              "town hall",
+              "library",
+              "bookshop",
+              "mosque"
+            ],
+            "answer": "town hall",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "library",
+            "right_ar": "مكتبة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "town hall",
+            "right_ar": "البلدية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bookshop",
+            "right_ar": "مكتبة لبيع الكتب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "mosque",
+            "right_ar": "مسجد",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -3185,7 +5124,7 @@
       "mini_quiz": {
         "id": "u2_s2_l6_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 20
+        "total_points": 60
       },
       "source_tool_file": "02_Unit2_Section2_Lessons_06_07/5AP_Unit2_Section2_Lesson06_I_Learn_to_Write_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -3320,9 +5259,84 @@
             ],
             "answer": "opposite",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى hotel؟",
+            "options": [
+              "فندق",
+              "مكتب البريد",
+              "اذهب مستقيمًا",
+              "انعطف يسارًا"
+            ],
+            "answer": "فندق",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «فندق»؟",
+            "options": [
+              "hotel",
+              "post office",
+              "go straight ahead",
+              "turn left"
+            ],
+            "answer": "hotel",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى post office؟",
+            "options": [
+              "مكتب البريد",
+              "فندق",
+              "اذهب مستقيمًا",
+              "انعطف يسارًا"
+            ],
+            "answer": "مكتب البريد",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "hotel",
+            "right_ar": "فندق",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "post office",
+            "right_ar": "مكتب البريد",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "go straight ahead",
+            "right_ar": "اذهب مستقيمًا",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "turn left",
+            "right_ar": "انعطف يسارًا",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "opposite",
+            "right_ar": "مقابل",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": []
@@ -3330,7 +5344,7 @@
       "mini_quiz": {
         "id": "u2_s2_l7_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 65
       },
       "source_tool_file": "02_Unit2_Section2_Lessons_06_07/5AP_Unit2_Section2_Lesson07_I_Write_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",

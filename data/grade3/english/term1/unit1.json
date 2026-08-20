@@ -103,54 +103,6 @@
             ],
             "answer": "I'm your teacher of English.",
             "points": 1
-          },
-          {
-            "id": "gen_mcq004",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Hello",
-              "Goodbye",
-              "Thank you"
-            ],
-            "answer": "Hello",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq005",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Hello, I'm Lina.",
-              "Hello, I'm Maria.",
-              "Hello, Miss Sara."
-            ],
-            "answer": "Hello, I'm Lina.",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq006",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "I'm your teacher of English.",
-              "I'm your friend.",
-              "I'm eight."
-            ],
-            "answer": "I'm your teacher of English.",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq009",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Hello, I'm Maria.",
-              "Hello, I'm Lina.",
-              "Hello, Miss Sara."
-            ],
-            "answer": "Hello, I'm Maria.",
-            "points": 5
           }
         ],
         "matching": [],
@@ -169,20 +121,6 @@
             "sentence_en": "Hello, I'm ____.",
             "answer": "Maria",
             "points": 5
-          },
-          {
-            "id": "u1_l1_fill_001",
-            "instruction_ar": "أكمل الجملة.",
-            "sentence_en": "Hello, I'm ____.",
-            "answer": "Lina",
-            "points": 1
-          },
-          {
-            "id": "u1_l1_fill_002",
-            "instruction_ar": "أكمل الجملة.",
-            "sentence_en": "Hello, I'm ____.",
-            "answer": "Maria",
-            "points": 1
           }
         ],
         "writing": []
@@ -190,7 +128,7 @@
       "mini_quiz": {
         "id": "u1_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 35
+        "total_points": 13
       },
       "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson01_Hello_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -389,103 +327,62 @@
             "points": 1
           },
           {
-            "id": "gen_mcq007",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى morning؟",
             "options": [
-              "Good morning",
-              "Good evening",
-              "Good night"
+              "الصباح",
+              "بعد الظهر",
+              "المساء",
+              "الليل"
             ],
-            "answer": "Good morning",
+            "answer": "الصباح",
             "points": 5
           },
           {
-            "id": "gen_mcq008",
+            "id": "auto_vocab_en_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «الصباح»؟",
             "options": [
-              "Good afternoon",
-              "Good morning",
-              "Goodbye"
+              "morning",
+              "afternoon",
+              "evening",
+              "night"
             ],
-            "answer": "Good afternoon",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq009",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Good evening",
-              "Good morning",
-              "See you"
-            ],
-            "answer": "Good evening",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq010",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Goodbye",
-              "Hello",
-              "Good morning"
-            ],
-            "answer": "Goodbye",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq011",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "See you",
-              "Hi",
-              "Good afternoon"
-            ],
-            "answer": "See you",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq012",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Good night",
-              "Good evening",
-              "Hello"
-            ],
-            "answer": "Good night",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq017",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "See you",
-              "Hello",
-              "Good afternoon"
-            ],
-            "answer": "See you",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq018",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Good night",
-              "Good evening",
-              "Hi"
-            ],
-            "answer": "Good night",
+            "answer": "morning",
             "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "morning",
+            "right_ar": "الصباح",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "afternoon",
+            "right_ar": "بعد الظهر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "evening",
+            "right_ar": "المساء",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "night",
+            "right_ar": "الليل",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [
           {
@@ -515,34 +412,6 @@
             "sentence_en": "See ____.",
             "answer": "you",
             "points": 5
-          },
-          {
-            "id": "u1_l2_fill_001",
-            "instruction_ar": "أكمل العبارة.",
-            "sentence_en": "Good ________.",
-            "answer": "morning",
-            "points": 1
-          },
-          {
-            "id": "u1_l2_fill_002",
-            "instruction_ar": "أكمل العبارة.",
-            "sentence_en": "Good ________.",
-            "answer": "afternoon",
-            "points": 1
-          },
-          {
-            "id": "u1_l2_fill_003",
-            "instruction_ar": "أكمل العبارة.",
-            "sentence_en": "Good ________.",
-            "answer": "evening",
-            "points": 1
-          },
-          {
-            "id": "u1_l2_fill_004",
-            "instruction_ar": "أكمل العبارة.",
-            "sentence_en": "See ____.",
-            "answer": "you",
-            "points": 1
           }
         ],
         "writing": []
@@ -550,7 +419,7 @@
       "mini_quiz": {
         "id": "u1_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 70
+        "total_points": 56
       },
       "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson02_Greetings_Farewells_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -728,90 +597,6 @@
             ],
             "answer": "Nice to meet you.",
             "points": 1
-          },
-          {
-            "id": "gen_mcq006",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "What's your name?",
-              "How are you?",
-              "How old are you?"
-            ],
-            "answer": "What's your name?",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq007",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "I'm Lina.",
-              "I'm fine.",
-              "I'm eight."
-            ],
-            "answer": "I'm Lina.",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq008",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "I'm",
-              "What's",
-              "My"
-            ],
-            "answer": "I'm",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq009",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "What's",
-              "I'm",
-              "It's"
-            ],
-            "answer": "What's",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq010",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Nice to meet you.",
-              "Good night.",
-              "I'm sick."
-            ],
-            "answer": "Nice to meet you.",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq015",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "My name is Lina.",
-              "I'm fine.",
-              "Hello, Maria."
-            ],
-            "answer": "My name is Lina.",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq016",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Nice to meet you.",
-              "See you.",
-              "Good morning."
-            ],
-            "answer": "Nice to meet you.",
-            "points": 5
           }
         ],
         "matching": [],
@@ -844,34 +629,6 @@
             "sentence_en": "Nice to meet ____.",
             "answer": "you",
             "points": 5
-          },
-          {
-            "id": "u1_l3_fill_001",
-            "instruction_ar": "أكمل بالكلمة المناسبة.",
-            "sentence_en": "What's ____ name?",
-            "answer": "your",
-            "points": 1
-          },
-          {
-            "id": "u1_l3_fill_002",
-            "instruction_ar": "أكمل بالكلمة المناسبة.",
-            "sentence_en": "My name ____ Lina.",
-            "answer": "is",
-            "points": 1
-          },
-          {
-            "id": "u1_l3_fill_003",
-            "instruction_ar": "أكمل بالكلمة المناسبة.",
-            "sentence_en": "____ Lina.",
-            "answer": "I'm",
-            "points": 1
-          },
-          {
-            "id": "u1_l3_fill_004",
-            "instruction_ar": "أكمل بالكلمة المناسبة.",
-            "sentence_en": "Nice to meet ____.",
-            "answer": "you",
-            "points": 1
           }
         ],
         "writing": [
@@ -898,7 +655,7 @@
       "mini_quiz": {
         "id": "u1_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 64
+        "total_points": 25
       },
       "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson03_Whats_Your_Name_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -1035,78 +792,6 @@
             ],
             "answer": "sick",
             "points": 1
-          },
-          {
-            "id": "gen_mcq005",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "How are you?",
-              "What's your name?",
-              "How old are you?"
-            ],
-            "answer": "How are you?",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq006",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "I'm fine.",
-              "I'm Lina.",
-              "I'm eight."
-            ],
-            "answer": "I'm fine.",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq007",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "sad",
-              "good",
-              "fine"
-            ],
-            "answer": "sad",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq008",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "sick",
-              "okay",
-              "good"
-            ],
-            "answer": "sick",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq013",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "sad",
-              "sick",
-              "good"
-            ],
-            "answer": "sad",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq014",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "fine",
-              "sick",
-              "okay"
-            ],
-            "answer": "sick",
-            "points": 5
           }
         ],
         "matching": [],
@@ -1139,34 +824,6 @@
             "sentence_en": "I'm ___.",
             "answer": "sick",
             "points": 5
-          },
-          {
-            "id": "u1_l4_fill_001",
-            "instruction_ar": "أكمل السؤال.",
-            "sentence_en": "How ___ you?",
-            "answer": "are",
-            "points": 1
-          },
-          {
-            "id": "u1_l4_fill_002",
-            "instruction_ar": "أكمل الإجابة.",
-            "sentence_en": "I'm ___, thank you.",
-            "answer": "fine",
-            "points": 1
-          },
-          {
-            "id": "u1_l4_fill_003",
-            "instruction_ar": "أكمل الجملة.",
-            "sentence_en": "I'm ___.",
-            "answer": "sad",
-            "points": 1
-          },
-          {
-            "id": "u1_l4_fill_004",
-            "instruction_ar": "أكمل الجملة.",
-            "sentence_en": "I'm ___.",
-            "answer": "sick",
-            "points": 1
           }
         ],
         "writing": [
@@ -1193,7 +850,7 @@
       "mini_quiz": {
         "id": "u1_l4_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 58
+        "total_points": 24
       },
       "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson04_How_Are_You_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -1284,66 +941,6 @@
             ],
             "answer": "I'm 6.",
             "points": 1
-          },
-          {
-            "id": "gen_mcq004",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "How old are you?",
-              "How are you?",
-              "What's your name?"
-            ],
-            "answer": "How old are you?",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq005",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "I'm 8.",
-              "I'm fine.",
-              "I'm Lina."
-            ],
-            "answer": "I'm 8.",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq006",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "I'm 6.",
-              "I'm sad.",
-              "My name is Lina."
-            ],
-            "answer": "I'm 6.",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq010",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "6",
-              "8",
-              "9"
-            ],
-            "answer": "6",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq011",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "7",
-              "8",
-              "10"
-            ],
-            "answer": "8",
-            "points": 5
           }
         ],
         "matching": [],
@@ -1369,27 +966,6 @@
             "sentence_en": "I'm ___.",
             "answer": "6",
             "points": 5
-          },
-          {
-            "id": "u1_l5_fill_001",
-            "instruction_ar": "أكمل السؤال.",
-            "sentence_en": "How ___ are you?",
-            "answer": "old",
-            "points": 1
-          },
-          {
-            "id": "u1_l5_fill_002",
-            "instruction_ar": "أكمل جواب الكتاب.",
-            "sentence_en": "I'm ___.",
-            "answer": "8",
-            "points": 1
-          },
-          {
-            "id": "u1_l5_fill_003",
-            "instruction_ar": "أكمل جواب الكتاب.",
-            "sentence_en": "I'm ___.",
-            "answer": "6",
-            "points": 1
           }
         ],
         "writing": [
@@ -1416,7 +992,7 @@
       "mini_quiz": {
         "id": "u1_l5_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 46
+        "total_points": 18
       },
       "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson05_How_Old_Are_You_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -1496,7 +1072,48 @@
         "يعد عناصر بسيطة ويختار العدد المناسب.",
         "يرتب الأعداد من 1 إلى 10 ويكمل العدد الناقص."
       ],
-      "vocabulary": [],
+      "vocabulary": [
+        {
+          "word_en": "one",
+          "meaning_ar": "1"
+        },
+        {
+          "word_en": "two",
+          "meaning_ar": "2"
+        },
+        {
+          "word_en": "three",
+          "meaning_ar": "3"
+        },
+        {
+          "word_en": "four",
+          "meaning_ar": "4"
+        },
+        {
+          "word_en": "five",
+          "meaning_ar": "5"
+        },
+        {
+          "word_en": "six",
+          "meaning_ar": "6"
+        },
+        {
+          "word_en": "seven",
+          "meaning_ar": "7"
+        },
+        {
+          "word_en": "eight",
+          "meaning_ar": "8"
+        },
+        {
+          "word_en": "nine",
+          "meaning_ar": "9"
+        },
+        {
+          "word_en": "ten",
+          "meaning_ar": "10"
+        }
+      ],
       "structures": [],
       "reading": null,
       "listening_prompts": [],
@@ -1551,171 +1168,146 @@
             "points": 1
           },
           {
-            "id": "gen_mcq005",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى one؟",
             "options": [
-              "three",
-              "five",
-              "eight"
-            ],
-            "answer": "three",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq006",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "six",
-              "seven",
-              "ten"
-            ],
-            "answer": "seven",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq007",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "6",
-              "9",
-              "10"
-            ],
-            "answer": "9",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq008",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "4",
-              "5",
-              "8"
-            ],
-            "answer": "4",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq009",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
+              "1",
               "2",
               "3",
               "4"
             ],
-            "answer": "3",
+            "answer": "1",
             "points": 5
           },
           {
-            "id": "gen_mcq010",
+            "id": "auto_vocab_en_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «1»؟",
             "options": [
-              "4",
-              "5",
-              "6"
+              "one",
+              "two",
+              "three",
+              "four"
             ],
-            "answer": "5",
+            "answer": "one",
             "points": 5
           },
           {
-            "id": "gen_mcq011",
+            "id": "auto_vocab_mcq_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "7",
-              "8",
-              "9"
-            ],
-            "answer": "8",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq012",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "8",
-              "9",
-              "10"
-            ],
-            "answer": "10",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq013",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى two؟",
             "options": [
               "2",
+              "1",
               "3",
-              "5"
+              "4"
             ],
             "answer": "2",
             "points": 5
           },
           {
-            "id": "gen_mcq014",
+            "id": "auto_vocab_en_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «2»؟",
             "options": [
-              "1",
-              "4",
-              "7"
+              "two",
+              "one",
+              "three",
+              "four"
             ],
-            "answer": "4",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq015",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "6",
-              "8",
-              "9"
-            ],
-            "answer": "6",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq016",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "5",
-              "8",
-              "10"
-            ],
-            "answer": "8",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq017",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "7",
-              "9",
-              "10"
-            ],
-            "answer": "10",
+            "answer": "two",
             "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "one",
+            "right_ar": "1",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "two",
+            "right_ar": "2",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "three",
+            "right_ar": "3",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "four",
+            "right_ar": "4",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "five",
+            "right_ar": "5",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "six",
+            "right_ar": "6",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "seven",
+            "right_ar": "7",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "eight",
+            "right_ar": "8",
+            "points": 5
+          }
+        ],
         "true_false": [],
-        "fill_blanks": [],
+        "fill_blanks": [
+          {
+            "id": "u1_l6_missing_001",
+            "instruction_ar": "أكمل الفراغ.",
+            "sentence_en": "1 2 __ 4 5",
+            "answer": "3",
+            "points": 1
+          },
+          {
+            "id": "u1_l6_missing_002",
+            "instruction_ar": "أكمل الفراغ.",
+            "sentence_en": "5 6 __ 8 9 10",
+            "answer": "7",
+            "points": 1
+          },
+          {
+            "id": "u1_l6_missing_003",
+            "instruction_ar": "أكمل الفراغ.",
+            "sentence_en": "7 8 9 __",
+            "answer": "10",
+            "points": 1
+          }
+        ],
         "writing": []
       },
       "mini_quiz": {
         "id": "u1_l6_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 69
+        "total_points": 67
       },
       "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson06_Numbers_1_10_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -1826,15 +1418,15 @@
       "structures": [
         {
           "sentence_en": "Who's this woman?",
-          "meaning_ar": "سؤال نموذجي مستهدف في درس «عائلتي»."
+          "meaning_ar": "من هذه المرأة؟"
         },
         {
           "sentence_en": "Who's this man?",
-          "meaning_ar": "سؤال نموذجي مستهدف في درس «عائلتي»."
+          "meaning_ar": "من هذا الرجل؟"
         },
         {
           "sentence_en": "Who's this girl?",
-          "meaning_ar": "سؤال نموذجي مستهدف في درس «عائلتي»."
+          "meaning_ar": "من هذه الفتاة؟"
         },
         {
           "sentence_en": "Who is he?",
@@ -1870,7 +1462,7 @@
         },
         {
           "sentence_en": "This boy?",
-          "meaning_ar": "سؤال نموذجي مستهدف في درس «عائلتي»."
+          "meaning_ar": "وهذا الولد؟"
         }
       ],
       "reading": null,
@@ -2011,127 +1603,90 @@
             "points": 1
           },
           {
-            "id": "gen_mcq007",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى grandfather؟",
             "options": [
-              "الأب",
-              "الأم",
-              "الأخ"
-            ],
-            "answer": "الأب",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq008",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "الأخت",
+              "الجد",
               "الجدة",
-              "الابنة"
+              "الأب",
+              "الأم"
             ],
-            "answer": "الأخت",
+            "answer": "الجد",
             "points": 5
           },
           {
-            "id": "gen_mcq009",
+            "id": "auto_vocab_en_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "he",
-              "she",
-              "I"
-            ],
-            "answer": "he",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq010",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "she",
-              "he",
-              "you"
-            ],
-            "answer": "she",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq011",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "He's my father.",
-              "She's my mother.",
-              "I'm 8."
-            ],
-            "answer": "He's my father.",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq012",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "She's my mother.",
-              "He's my brother.",
-              "I'm fine."
-            ],
-            "answer": "She's my mother.",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq019",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "father",
-              "mother",
-              "brother"
-            ],
-            "answer": "father",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq020",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «الجد»؟",
             "options": [
               "grandfather",
               "grandmother",
-              "sister"
+              "father",
+              "mother"
             ],
-            "answer": "grandmother",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq021",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Who is she?",
-              "Who is he?",
-              "How old are you?"
-            ],
-            "answer": "Who is she?",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq022",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "He's my brother.",
-              "She's my sister.",
-              "He's my father."
-            ],
-            "answer": "He's my brother.",
+            "answer": "grandfather",
             "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "grandfather",
+            "right_ar": "الجد",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "grandmother",
+            "right_ar": "الجدة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "father",
+            "right_ar": "الأب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "mother",
+            "right_ar": "الأم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "son",
+            "right_ar": "الابن",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "daughter",
+            "right_ar": "الابنة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "brother",
+            "right_ar": "الأخ",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "sister",
+            "right_ar": "الأخت",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [
           {
@@ -2175,48 +1730,6 @@
             "sentence_en": "How old are ___? I'm 5.",
             "answer": "you",
             "points": 5
-          },
-          {
-            "id": "u1_l7_fill_001",
-            "instruction_ar": "أكمل بالضمير المناسب.",
-            "sentence_en": "Who is he? ___'s my grandpa.",
-            "answer": "He",
-            "points": 1
-          },
-          {
-            "id": "u1_l7_fill_002",
-            "instruction_ar": "أكمل بالضمير المناسب.",
-            "sentence_en": "How old are you? ___'m 10.",
-            "answer": "I",
-            "points": 1
-          },
-          {
-            "id": "u1_l7_fill_003",
-            "instruction_ar": "أكمل بالضمير المناسب.",
-            "sentence_en": "How old is she? ___'s 5.",
-            "answer": "She",
-            "points": 1
-          },
-          {
-            "id": "u1_l7_fill_004",
-            "instruction_ar": "أكمل بالضمير المناسب.",
-            "sentence_en": "Who is he? ___'s my dad.",
-            "answer": "He",
-            "points": 1
-          },
-          {
-            "id": "u1_l7_fill_005",
-            "instruction_ar": "أكمل بالضمير المناسب.",
-            "sentence_en": "Who is she? ___'s my mum.",
-            "answer": "She",
-            "points": 1
-          },
-          {
-            "id": "u1_l7_fill_006",
-            "instruction_ar": "أكمل بالضمير المناسب.",
-            "sentence_en": "How old are ___? I'm 5.",
-            "answer": "you",
-            "points": 1
           }
         ],
         "writing": [
@@ -2243,7 +1756,7 @@
       "mini_quiz": {
         "id": "u1_l7_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 92
+        "total_points": 86
       },
       "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson07_My_Family_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -2440,143 +1953,122 @@
             "points": 1
           },
           {
-            "id": "gen_mcq007",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى friend؟",
             "options": [
-              "Walid",
-              "Amine",
-              "Peter"
+              "صديق",
+              "أصدقاء",
+              "يعيش / أسكن",
+              "يعيش / يسكن"
             ],
-            "answer": "Walid",
+            "answer": "صديق",
             "points": 5
           },
           {
-            "id": "gen_mcq008",
+            "id": "auto_vocab_en_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «صديق»؟",
             "options": [
-              "I live in Algiers.",
-              "I lives in Algiers.",
-              "I living in Algiers."
+              "friend",
+              "friends",
+              "live",
+              "lives"
             ],
-            "answer": "I live in Algiers.",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq009",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Arabic",
-              "arabic",
-              "ArAbic"
-            ],
-            "answer": "Arabic",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq010",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "London",
-              "Algiers",
-              "Paris"
-            ],
-            "answer": "London",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq011",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "English",
-              "French",
-              "Arabic"
-            ],
-            "answer": "English",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq012",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "He lives",
-              "He live",
-              "He living"
-            ],
-            "answer": "He lives",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq018",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "I live in Algiers.",
-              "He lives in London.",
-              "I speak French."
-            ],
-            "answer": "I live in Algiers.",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq019",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "He lives in London.",
-              "I live in Algiers.",
-              "He speaks French."
-            ],
-            "answer": "He lives in London.",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq020",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "He speaks English.",
-              "I speak Arabic.",
-              "He lives in London."
-            ],
-            "answer": "He speaks English.",
+            "answer": "friend",
             "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "friend",
+            "right_ar": "صديق",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "friends",
+            "right_ar": "أصدقاء",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "live",
+            "right_ar": "يعيش / أسكن",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "lives",
+            "right_ar": "يعيش / يسكن",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "speak",
+            "right_ar": "أتحدث / يتحدث بصيغة I",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "speaks",
+            "right_ar": "يتحدث بصيغة he/she",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Algiers",
+            "right_ar": "الجزائر العاصمة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "London",
+            "right_ar": "لندن",
+            "points": 5
+          }
+        ],
         "true_false": [
           {
             "id": "u1_l8_tf_001",
             "instruction_ar": "اختر صحيح أو خطأ.",
             "sentence_en": "Walid lives in Algiers.",
             "answer": true,
-            "points": 1
+            "points": 1,
+            "question_ar": "Walid lives in Algiers."
           },
           {
             "id": "u1_l8_tf_002",
             "instruction_ar": "اختر صحيح أو خطأ.",
             "sentence_en": "Walid speaks only English.",
             "answer": false,
-            "points": 1
+            "points": 1,
+            "question_ar": "Walid speaks only English."
           },
           {
             "id": "u1_l8_tf_003",
             "instruction_ar": "اختر صحيح أو خطأ.",
             "sentence_en": "Peter lives in London.",
             "answer": true,
-            "points": 1
+            "points": 1,
+            "question_ar": "Peter lives in London."
           },
           {
             "id": "u1_l8_tf_004",
             "instruction_ar": "اختر صحيح أو خطأ.",
             "sentence_en": "Peter speaks French.",
             "answer": false,
-            "points": 1
+            "points": 1,
+            "question_ar": "Peter speaks French."
           }
         ],
         "fill_blanks": [
@@ -2614,41 +2106,6 @@
             "sentence_en": "This is my ___.",
             "answer": "friend",
             "points": 5
-          },
-          {
-            "id": "u1_l8_fill_001",
-            "instruction_ar": "أكمل بالفعل الصحيح.",
-            "sentence_en": "I ___ in Algiers.",
-            "answer": "live",
-            "points": 1
-          },
-          {
-            "id": "u1_l8_fill_002",
-            "instruction_ar": "أكمل بالفعل الصحيح.",
-            "sentence_en": "He ___ in London.",
-            "answer": "lives",
-            "points": 1
-          },
-          {
-            "id": "u1_l8_fill_003",
-            "instruction_ar": "أكمل بالفعل الصحيح.",
-            "sentence_en": "I ___ English.",
-            "answer": "speak",
-            "points": 1
-          },
-          {
-            "id": "u1_l8_fill_004",
-            "instruction_ar": "أكمل بالفعل الصحيح.",
-            "sentence_en": "He ___ English.",
-            "answer": "speaks",
-            "points": 1
-          },
-          {
-            "id": "u1_l8_fill_005",
-            "instruction_ar": "أكمل الكلمة.",
-            "sentence_en": "This is my ___.",
-            "answer": "friend",
-            "points": 1
           }
         ],
         "writing": []
@@ -2771,103 +2228,88 @@
             "points": 1
           },
           {
-            "id": "gen_mcq005",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى six؟",
             "options": [
-              "i",
-              "e",
-              "a"
+              "ستة",
+              "استمع",
+              "أخت",
+              "اللغة الإنجليزية"
             ],
-            "answer": "i",
+            "answer": "ستة",
             "points": 5
           },
           {
-            "id": "gen_mcq006",
+            "id": "auto_vocab_en_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «ستة»؟",
             "options": [
               "six",
-              "sun",
-              "cat"
+              "listen",
+              "sister",
+              "English"
             ],
             "answer": "six",
             "points": 5
           },
           {
-            "id": "gen_mcq007",
+            "id": "auto_vocab_mcq_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى listen؟",
             "options": [
-              "sister",
-              "sester",
-              "saster"
+              "استمع",
+              "ستة",
+              "أخت",
+              "اللغة الإنجليزية"
             ],
-            "answer": "sister",
+            "answer": "استمع",
             "points": 5
           },
           {
-            "id": "gen_mcq008",
+            "id": "auto_vocab_en_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "English",
-              "six",
-              "sister"
-            ],
-            "answer": "English",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq013",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "six",
-              "sister",
-              "listen"
-            ],
-            "answer": "six",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq014",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «استمع»؟",
             "options": [
               "listen",
-              "English",
-              "six"
+              "six",
+              "sister",
+              "English"
             ],
             "answer": "listen",
             "points": 5
-          },
+          }
+        ],
+        "matching": [
           {
-            "id": "gen_mcq015",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "sister",
-              "six",
-              "English"
-            ],
-            "answer": "sister",
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "six",
+            "right_ar": "ستة",
             "points": 5
           },
           {
-            "id": "gen_mcq016",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "English",
-              "listen",
-              "sister"
-            ],
-            "answer": "English",
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "listen",
+            "right_ar": "استمع",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "sister",
+            "right_ar": "أخت",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "English",
+            "right_ar": "اللغة الإنجليزية",
             "points": 5
           }
         ],
-        "matching": [],
         "true_false": [
           {
             "id": "u1_l9_tf_001",
@@ -3073,114 +2515,6 @@
             ],
             "answer": "U",
             "points": 1
-          },
-          {
-            "id": "gen_mcq005",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "i",
-              "j",
-              "l"
-            ],
-            "answer": "i",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq006",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "J",
-              "L",
-              "T"
-            ],
-            "answer": "J",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq007",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "t",
-              "T",
-              "U"
-            ],
-            "answer": "t",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq008",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "u",
-              "l",
-              "U"
-            ],
-            "answer": "U",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq009",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "I",
-              "J",
-              "L"
-            ],
-            "answer": "I",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq010",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "J",
-              "T",
-              "U"
-            ],
-            "answer": "J",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq011",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "I",
-              "L",
-              "T"
-            ],
-            "answer": "L",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq012",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "T",
-              "U",
-              "J"
-            ],
-            "answer": "T",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq013",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "L",
-              "U",
-              "I"
-            ],
-            "answer": "U",
-            "points": 5
           }
         ],
         "matching": [],
@@ -3191,7 +2525,7 @@
       "mini_quiz": {
         "id": "u1_l10_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 49
+        "total_points": 4
       },
       "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson10_My_Handwriting_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",

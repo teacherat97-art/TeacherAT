@@ -149,7 +149,112 @@
         }
       ],
       "exercises": {
-        "multiple_choice": [],
+        "multiple_choice": [
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى father؟",
+            "options": [
+              "أب",
+              "جرّاح",
+              "مستشفى",
+              "هواية"
+            ],
+            "answer": "أب",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «أب»؟",
+            "options": [
+              "father",
+              "surgeon",
+              "hospital",
+              "hobby"
+            ],
+            "answer": "father",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى surgeon؟",
+            "options": [
+              "جرّاح",
+              "أب",
+              "مستشفى",
+              "هواية"
+            ],
+            "answer": "جرّاح",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «جرّاح»؟",
+            "options": [
+              "surgeon",
+              "father",
+              "hospital",
+              "hobby"
+            ],
+            "answer": "surgeon",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى hospital؟",
+            "options": [
+              "مستشفى",
+              "أب",
+              "جرّاح",
+              "هواية"
+            ],
+            "answer": "مستشفى",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مستشفى»؟",
+            "options": [
+              "hospital",
+              "father",
+              "surgeon",
+              "hobby"
+            ],
+            "answer": "hospital",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى hobby؟",
+            "options": [
+              "هواية",
+              "أب",
+              "جرّاح",
+              "مستشفى"
+            ],
+            "answer": "هواية",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «هواية»؟",
+            "options": [
+              "hobby",
+              "father",
+              "surgeon",
+              "hospital"
+            ],
+            "answer": "hobby",
+            "points": 5
+          }
+        ],
         "matching": [
           {
             "id": "auto_match_01",
@@ -234,7 +339,7 @@
       "mini_quiz": {
         "id": "u1_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 40
+        "total_points": 80
       },
       "source_tool_file": "01_Unit1_Section1_Lessons_01_04/TeacherAT_5AP_U1_L01_I_Get_Ready_tool.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -384,7 +489,112 @@
         }
       ],
       "exercises": {
-        "multiple_choice": [],
+        "multiple_choice": [
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى surgeon؟",
+            "options": [
+              "جرّاح",
+              "حلاق",
+              "بنّاء",
+              "معلم"
+            ],
+            "answer": "جرّاح",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «جرّاح»؟",
+            "options": [
+              "surgeon",
+              "barber",
+              "builder",
+              "teacher"
+            ],
+            "answer": "surgeon",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى barber؟",
+            "options": [
+              "حلاق",
+              "جرّاح",
+              "بنّاء",
+              "معلم"
+            ],
+            "answer": "حلاق",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «حلاق»؟",
+            "options": [
+              "barber",
+              "surgeon",
+              "builder",
+              "teacher"
+            ],
+            "answer": "barber",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى builder؟",
+            "options": [
+              "بنّاء",
+              "جرّاح",
+              "حلاق",
+              "معلم"
+            ],
+            "answer": "بنّاء",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «بنّاء»؟",
+            "options": [
+              "builder",
+              "surgeon",
+              "barber",
+              "teacher"
+            ],
+            "answer": "builder",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى teacher؟",
+            "options": [
+              "معلم",
+              "جرّاح",
+              "حلاق",
+              "بنّاء"
+            ],
+            "answer": "معلم",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «معلم»؟",
+            "options": [
+              "teacher",
+              "surgeon",
+              "barber",
+              "builder"
+            ],
+            "answer": "teacher",
+            "points": 5
+          }
+        ],
         "matching": [
           {
             "id": "auto_match_01",
@@ -469,7 +679,7 @@
       "mini_quiz": {
         "id": "u1_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 40
+        "total_points": 80
       },
       "source_tool_file": "01_Unit1_Section1_Lessons_01_04/TeacherAT_5AP_U1_L02_I_Interact_tool.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -593,7 +803,112 @@
         }
       ],
       "exercises": {
-        "multiple_choice": [],
+        "multiple_choice": [
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى uncle؟",
+            "options": [
+              "عم / خال",
+              "صحفي",
+              "محطة تلفزيونية",
+              "عمل / وظيفة"
+            ],
+            "answer": "عم / خال",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «عم / خال»؟",
+            "options": [
+              "uncle",
+              "journalist",
+              "TV station",
+              "job"
+            ],
+            "answer": "uncle",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى journalist؟",
+            "options": [
+              "صحفي",
+              "عم / خال",
+              "محطة تلفزيونية",
+              "عمل / وظيفة"
+            ],
+            "answer": "صحفي",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «صحفي»؟",
+            "options": [
+              "journalist",
+              "uncle",
+              "TV station",
+              "job"
+            ],
+            "answer": "journalist",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى TV station؟",
+            "options": [
+              "محطة تلفزيونية",
+              "عم / خال",
+              "صحفي",
+              "عمل / وظيفة"
+            ],
+            "answer": "محطة تلفزيونية",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «محطة تلفزيونية»؟",
+            "options": [
+              "TV station",
+              "uncle",
+              "journalist",
+              "job"
+            ],
+            "answer": "TV station",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى job؟",
+            "options": [
+              "عمل / وظيفة",
+              "عم / خال",
+              "صحفي",
+              "محطة تلفزيونية"
+            ],
+            "answer": "عمل / وظيفة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «عمل / وظيفة»؟",
+            "options": [
+              "job",
+              "uncle",
+              "journalist",
+              "TV station"
+            ],
+            "answer": "job",
+            "points": 5
+          }
+        ],
         "matching": [
           {
             "id": "auto_match_01",
@@ -678,7 +993,7 @@
       "mini_quiz": {
         "id": "u1_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 40
+        "total_points": 80
       },
       "source_tool_file": "01_Unit1_Section1_Lessons_01_04/TeacherAT_5AP_U1_L03_I_Read_and_Discover_tool.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -816,7 +1131,112 @@
         }
       ],
       "exercises": {
-        "multiple_choice": [],
+        "multiple_choice": [
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى carpenter؟",
+            "options": [
+              "نجّار",
+              "ورشة",
+              "طاولة",
+              "كرسي"
+            ],
+            "answer": "نجّار",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «نجّار»؟",
+            "options": [
+              "carpenter",
+              "workshop",
+              "table",
+              "chair"
+            ],
+            "answer": "carpenter",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى workshop؟",
+            "options": [
+              "ورشة",
+              "نجّار",
+              "طاولة",
+              "كرسي"
+            ],
+            "answer": "ورشة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «ورشة»؟",
+            "options": [
+              "workshop",
+              "carpenter",
+              "table",
+              "chair"
+            ],
+            "answer": "workshop",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى table؟",
+            "options": [
+              "طاولة",
+              "نجّار",
+              "ورشة",
+              "كرسي"
+            ],
+            "answer": "طاولة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «طاولة»؟",
+            "options": [
+              "table",
+              "carpenter",
+              "workshop",
+              "chair"
+            ],
+            "answer": "table",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى chair؟",
+            "options": [
+              "كرسي",
+              "نجّار",
+              "ورشة",
+              "طاولة"
+            ],
+            "answer": "كرسي",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «كرسي»؟",
+            "options": [
+              "chair",
+              "carpenter",
+              "workshop",
+              "table"
+            ],
+            "answer": "chair",
+            "points": 5
+          }
+        ],
         "matching": [
           {
             "id": "auto_match_01",
@@ -901,7 +1321,7 @@
       "mini_quiz": {
         "id": "u1_l4_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 40
+        "total_points": 80
       },
       "source_tool_file": "01_Unit1_Section1_Lessons_01_04/TeacherAT_5AP_U1_L04_I_Read_and_Understand_tool.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -1036,7 +1456,112 @@
         }
       ],
       "exercises": {
-        "multiple_choice": [],
+        "multiple_choice": [
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى scientist؟",
+            "options": [
+              "عالِم",
+              "اختراع",
+              "اختراعات",
+              "مخبر / مختبر"
+            ],
+            "answer": "عالِم",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «عالِم»؟",
+            "options": [
+              "scientist",
+              "invention",
+              "inventions",
+              "lab"
+            ],
+            "answer": "scientist",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى invention؟",
+            "options": [
+              "اختراع",
+              "عالِم",
+              "اختراعات",
+              "مخبر / مختبر"
+            ],
+            "answer": "اختراع",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «اختراع»؟",
+            "options": [
+              "invention",
+              "scientist",
+              "inventions",
+              "lab"
+            ],
+            "answer": "invention",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى inventions؟",
+            "options": [
+              "اختراعات",
+              "عالِم",
+              "اختراع",
+              "مخبر / مختبر"
+            ],
+            "answer": "اختراعات",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «اختراعات»؟",
+            "options": [
+              "inventions",
+              "scientist",
+              "invention",
+              "lab"
+            ],
+            "answer": "inventions",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى lab؟",
+            "options": [
+              "مخبر / مختبر",
+              "عالِم",
+              "اختراع",
+              "اختراعات"
+            ],
+            "answer": "مخبر / مختبر",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مخبر / مختبر»؟",
+            "options": [
+              "lab",
+              "scientist",
+              "invention",
+              "inventions"
+            ],
+            "answer": "lab",
+            "points": 5
+          }
+        ],
         "matching": [
           {
             "id": "auto_match_01",
@@ -1102,7 +1627,7 @@
       "mini_quiz": {
         "id": "u1_l5_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 40
+        "total_points": 80
       },
       "source_tool_file": "01_Unit1_Section1_Lessons_05_08/TeacherAT_5AP_U1_L05_I_Read_and_Discover_tool.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -1219,7 +1744,112 @@
         }
       ],
       "exercises": {
-        "multiple_choice": [],
+        "multiple_choice": [
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى doctor؟",
+            "options": [
+              "طبيب",
+              "معلم",
+              "كهربائي",
+              "دهان / رسام"
+            ],
+            "answer": "طبيب",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «طبيب»؟",
+            "options": [
+              "doctor",
+              "teacher",
+              "electrician",
+              "painter"
+            ],
+            "answer": "doctor",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى teacher؟",
+            "options": [
+              "معلم",
+              "طبيب",
+              "كهربائي",
+              "دهان / رسام"
+            ],
+            "answer": "معلم",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «معلم»؟",
+            "options": [
+              "teacher",
+              "doctor",
+              "electrician",
+              "painter"
+            ],
+            "answer": "teacher",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى electrician؟",
+            "options": [
+              "كهربائي",
+              "طبيب",
+              "معلم",
+              "دهان / رسام"
+            ],
+            "answer": "كهربائي",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «كهربائي»؟",
+            "options": [
+              "electrician",
+              "doctor",
+              "teacher",
+              "painter"
+            ],
+            "answer": "electrician",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى painter؟",
+            "options": [
+              "دهان / رسام",
+              "طبيب",
+              "معلم",
+              "كهربائي"
+            ],
+            "answer": "دهان / رسام",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «دهان / رسام»؟",
+            "options": [
+              "painter",
+              "doctor",
+              "teacher",
+              "electrician"
+            ],
+            "answer": "painter",
+            "points": 5
+          }
+        ],
         "matching": [
           {
             "id": "auto_match_01",
@@ -1285,7 +1915,7 @@
       "mini_quiz": {
         "id": "u1_l6_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 40
+        "total_points": 80
       },
       "source_tool_file": "01_Unit1_Section1_Lessons_05_08/TeacherAT_5AP_U1_L06_I_Learn_and_Enjoy_tool.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -1526,7 +2156,7 @@
         },
         {
           "word_en": "drawing",
-          "meaning_ar": "الرسم"
+          "meaning_ar": "الرسم بالقلم أو القلم الرصاص"
         },
         {
           "word_en": "horse-riding",
@@ -1627,7 +2257,112 @@
         }
       ],
       "exercises": {
-        "multiple_choice": [],
+        "multiple_choice": [
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى colouring؟",
+            "options": [
+              "التلوين",
+              "العزف على الكمان",
+              "مشاهدة الرسوم المتحركة",
+              "الصيد"
+            ],
+            "answer": "التلوين",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «التلوين»؟",
+            "options": [
+              "colouring",
+              "playing the violin",
+              "watching cartoons",
+              "fishing"
+            ],
+            "answer": "colouring",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى playing the violin؟",
+            "options": [
+              "العزف على الكمان",
+              "التلوين",
+              "مشاهدة الرسوم المتحركة",
+              "الصيد"
+            ],
+            "answer": "العزف على الكمان",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «العزف على الكمان»؟",
+            "options": [
+              "playing the violin",
+              "colouring",
+              "watching cartoons",
+              "fishing"
+            ],
+            "answer": "playing the violin",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى watching cartoons؟",
+            "options": [
+              "مشاهدة الرسوم المتحركة",
+              "التلوين",
+              "العزف على الكمان",
+              "الصيد"
+            ],
+            "answer": "مشاهدة الرسوم المتحركة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مشاهدة الرسوم المتحركة»؟",
+            "options": [
+              "watching cartoons",
+              "colouring",
+              "playing the violin",
+              "fishing"
+            ],
+            "answer": "watching cartoons",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى fishing؟",
+            "options": [
+              "الصيد",
+              "التلوين",
+              "العزف على الكمان",
+              "مشاهدة الرسوم المتحركة"
+            ],
+            "answer": "الصيد",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «الصيد»؟",
+            "options": [
+              "fishing",
+              "colouring",
+              "playing the violin",
+              "watching cartoons"
+            ],
+            "answer": "fishing",
+            "points": 5
+          }
+        ],
         "matching": [
           {
             "id": "auto_match_01",
@@ -1682,7 +2417,7 @@
             "id": "auto_match_08",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "drawing",
-            "right_ar": "الرسم",
+            "right_ar": "الرسم بالقلم أو القلم الرصاص",
             "points": 5
           }
         ],
@@ -1712,7 +2447,7 @@
       "mini_quiz": {
         "id": "u1_s2_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 40
+        "total_points": 80
       },
       "source_tool_file": "01_Unit1_Section2_Lessons_01_04/TeacherAT_5AP_U1_S2_L01_I_Read_and_Interact_tool.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -1737,7 +2472,7 @@
       "vocabulary": [
         {
           "word_en": "painting",
-          "meaning_ar": "الرسم"
+          "meaning_ar": "الرسم بالألوان"
         },
         {
           "word_en": "playing",
@@ -1757,7 +2492,7 @@
         },
         {
           "word_en": "drawing",
-          "meaning_ar": "الرسم"
+          "meaning_ar": "الرسم بالقلم أو القلم الرصاص"
         },
         {
           "word_en": "karate",
@@ -1834,13 +2569,118 @@
         }
       ],
       "exercises": {
-        "multiple_choice": [],
+        "multiple_choice": [
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى painting؟",
+            "options": [
+              "الرسم",
+              "اللعب",
+              "ركوب الدراجة",
+              "كرة القدم"
+            ],
+            "answer": "الرسم",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «الرسم»؟",
+            "options": [
+              "painting",
+              "playing",
+              "biking",
+              "football"
+            ],
+            "answer": "painting",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى playing؟",
+            "options": [
+              "اللعب",
+              "الرسم",
+              "ركوب الدراجة",
+              "كرة القدم"
+            ],
+            "answer": "اللعب",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «اللعب»؟",
+            "options": [
+              "playing",
+              "painting",
+              "biking",
+              "football"
+            ],
+            "answer": "playing",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى biking؟",
+            "options": [
+              "ركوب الدراجة",
+              "الرسم",
+              "اللعب",
+              "كرة القدم"
+            ],
+            "answer": "ركوب الدراجة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «ركوب الدراجة»؟",
+            "options": [
+              "biking",
+              "painting",
+              "playing",
+              "football"
+            ],
+            "answer": "biking",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى football؟",
+            "options": [
+              "كرة القدم",
+              "الرسم",
+              "اللعب",
+              "ركوب الدراجة"
+            ],
+            "answer": "كرة القدم",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «كرة القدم»؟",
+            "options": [
+              "football",
+              "painting",
+              "playing",
+              "biking"
+            ],
+            "answer": "football",
+            "points": 5
+          }
+        ],
         "matching": [
           {
             "id": "auto_match_01",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "painting",
-            "right_ar": "الرسم",
+            "right_ar": "الرسم بالألوان",
             "points": 5
           },
           {
@@ -1875,7 +2715,7 @@
             "id": "auto_match_06",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "drawing",
-            "right_ar": "الرسم",
+            "right_ar": "الرسم بالقلم أو القلم الرصاص",
             "points": 5
           },
           {
@@ -1900,7 +2740,7 @@
       "mini_quiz": {
         "id": "u1_s2_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 40
+        "total_points": 80
       },
       "source_tool_file": "01_Unit1_Section2_Lessons_01_04/TeacherAT_5AP_U1_S2_L02_I_Read_and_Discover_tool.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -2053,9 +2893,84 @@
             ],
             "answer": "riding his bike",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى making cakes؟",
+            "options": [
+              "صنع الكعك",
+              "مشاهدة التلفاز",
+              "الاستماع إلى المذياع",
+              "قراءة الكتب"
+            ],
+            "answer": "صنع الكعك",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «صنع الكعك»؟",
+            "options": [
+              "making cakes",
+              "watching TV",
+              "listening to the radio",
+              "reading books"
+            ],
+            "answer": "making cakes",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى watching TV؟",
+            "options": [
+              "مشاهدة التلفاز",
+              "صنع الكعك",
+              "الاستماع إلى المذياع",
+              "قراءة الكتب"
+            ],
+            "answer": "مشاهدة التلفاز",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "making cakes",
+            "right_ar": "صنع الكعك",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "watching TV",
+            "right_ar": "مشاهدة التلفاز",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "listening to the radio",
+            "right_ar": "الاستماع إلى المذياع",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "reading books",
+            "right_ar": "قراءة الكتب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "riding his bike",
+            "right_ar": "ركوب دراجته",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -2082,7 +2997,7 @@
       "mini_quiz": {
         "id": "u1_s2_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 65
       },
       "source_tool_file": "01_Unit1_Section2_Lessons_01_04/TeacherAT_5AP_U1_S2_L03_I_Read_and_Understand_tool.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -2233,7 +3148,7 @@
         },
         {
           "word_en": "painting",
-          "meaning_ar": "الرسم"
+          "meaning_ar": "الرسم بالألوان"
         },
         {
           "word_en": "swimming",
@@ -2245,7 +3160,7 @@
         },
         {
           "word_en": "drawing",
-          "meaning_ar": "الرسم"
+          "meaning_ar": "الرسم بالقلم أو القلم الرصاص"
         },
         {
           "word_en": "playing football",
@@ -2410,9 +3325,105 @@
             ],
             "answer": "biking",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى watching TV؟",
+            "options": [
+              "مشاهدة التلفاز",
+              "الطبخ",
+              "صيد السمك",
+              "الجري"
+            ],
+            "answer": "مشاهدة التلفاز",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مشاهدة التلفاز»؟",
+            "options": [
+              "watching TV",
+              "cooking",
+              "fishing",
+              "running"
+            ],
+            "answer": "watching TV",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى cooking؟",
+            "options": [
+              "الطبخ",
+              "مشاهدة التلفاز",
+              "صيد السمك",
+              "الجري"
+            ],
+            "answer": "الطبخ",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "watching TV",
+            "right_ar": "مشاهدة التلفاز",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "cooking",
+            "right_ar": "الطبخ",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "fishing",
+            "right_ar": "صيد السمك",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "running",
+            "right_ar": "الجري",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "biking",
+            "right_ar": "ركوب الدراجة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "reading",
+            "right_ar": "القراءة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "painting",
+            "right_ar": "الرسم بالألوان",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "swimming",
+            "right_ar": "السباحة",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -2439,7 +3450,7 @@
       "mini_quiz": {
         "id": "u1_s2_l5_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "01_Unit1_Section2_Lessons_05_07/5AP_Unit1_Section2_Lesson05_I_Learn_and_Enjoy_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"

@@ -21,7 +21,8 @@
   </optgroup>
 </select><br><br>
 <label>اسم ولي الأمر</label><input type="text" name="parent_name" class="text-answer" required><br><br>
-<label>رقم هاتف ولي الأمر</label><input type="text" name="parent_phone" class="text-answer" required><br><br>
+<label>البريد الإلكتروني</label><input type="email" name="email" class="text-answer" autocomplete="email" required><p style="margin-top:6px;color:#ccc;">يُستخدم لتسجيل الدخول واسترجاع كلمة المرور.</p><br>
+<label>رقم هاتف ولي الأمر (اختياري)</label><input type="tel" name="parent_phone" class="text-answer" autocomplete="tel"><br><br>
 <label>كلمة المرور</label><input type="password" name="password" class="text-answer" required><br><br>
 <button type="submit" class="btn primary">إنشاء الحساب</button>
 </form></div></section>{% endblock %}

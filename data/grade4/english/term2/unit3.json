@@ -210,9 +210,105 @@
             ],
             "answer": "rope skipping",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى break time؟",
+            "options": [
+              "وقت الاستراحة",
+              "استمتع",
+              "ساحة المدرسة",
+              "الغميضة"
+            ],
+            "answer": "وقت الاستراحة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «وقت الاستراحة»؟",
+            "options": [
+              "break time",
+              "have fun",
+              "schoolyard",
+              "hide-and-seek"
+            ],
+            "answer": "break time",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى have fun؟",
+            "options": [
+              "استمتع",
+              "وقت الاستراحة",
+              "ساحة المدرسة",
+              "الغميضة"
+            ],
+            "answer": "استمتع",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "break time",
+            "right_ar": "وقت الاستراحة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "have fun",
+            "right_ar": "استمتع",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "schoolyard",
+            "right_ar": "ساحة المدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "hide-and-seek",
+            "right_ar": "الغميضة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "rope skipping",
+            "right_ar": "نط الحبل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "swimming",
+            "right_ar": "السباحة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "summer",
+            "right_ar": "الصيف",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "beach",
+            "right_ar": "الشاطئ",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -239,7 +335,7 @@
       "mini_quiz": {
         "id": "u3_s1_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit3/section1/tool/4AP_U3_S1_L01_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -433,9 +529,98 @@
             ],
             "answer": "four",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى horse؟",
+            "options": [
+              "حصان",
+              "كرة القدم",
+              "قصير",
+              "صغير"
+            ],
+            "answer": "حصان",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «حصان»؟",
+            "options": [
+              "horse",
+              "football",
+              "short",
+              "small"
+            ],
+            "answer": "horse",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى football؟",
+            "options": [
+              "كرة القدم",
+              "حصان",
+              "قصير",
+              "صغير"
+            ],
+            "answer": "كرة القدم",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "horse",
+            "right_ar": "حصان",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "football",
+            "right_ar": "كرة القدم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "short",
+            "right_ar": "قصير",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "small",
+            "right_ar": "صغير",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "four",
+            "right_ar": "أربعة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "tall",
+            "right_ar": "طويل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "ball",
+            "right_ar": "كرة",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -462,7 +647,7 @@
       "mini_quiz": {
         "id": "u3_s1_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 75
       },
       "source_tool_file": "unit3/section1/tool/4AP_U3_S1_L02_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -532,7 +717,7 @@
         },
         {
           "word_en": "drawing",
-          "meaning_ar": "الرسم"
+          "meaning_ar": "الرسم بالقلم أو القلم الرصاص"
         },
         {
           "word_en": "water-balloon fighting",
@@ -677,9 +862,105 @@
             ],
             "answer": "playing sudoku",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى playing hopscotch؟",
+            "options": [
+              "لعب الحجلة",
+              "لعب الغميضة",
+              "لعب الشطرنج",
+              "لعب ألعاب الفيديو"
+            ],
+            "answer": "لعب الحجلة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «لعب الحجلة»؟",
+            "options": [
+              "playing hopscotch",
+              "playing hide-and-seek",
+              "playing chess",
+              "playing video games"
+            ],
+            "answer": "playing hopscotch",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى playing hide-and-seek؟",
+            "options": [
+              "لعب الغميضة",
+              "لعب الحجلة",
+              "لعب الشطرنج",
+              "لعب ألعاب الفيديو"
+            ],
+            "answer": "لعب الغميضة",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "playing hopscotch",
+            "right_ar": "لعب الحجلة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "playing hide-and-seek",
+            "right_ar": "لعب الغميضة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "playing chess",
+            "right_ar": "لعب الشطرنج",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "playing video games",
+            "right_ar": "لعب ألعاب الفيديو",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "playing sudoku",
+            "right_ar": "لعب السودوكو",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "playing on the seesaw",
+            "right_ar": "اللعب على الأرجوحة المتوازنة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "rope skipping",
+            "right_ar": "نط الحبل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "playing on the slide",
+            "right_ar": "اللعب على الزحليقة",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -706,7 +987,7 @@
       "mini_quiz": {
         "id": "u3_s1_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit3/section1/tool/4AP_U3_S1_L03_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -736,7 +1017,7 @@
       "vocabulary": [
         {
           "word_en": "drawing",
-          "meaning_ar": "الرسم"
+          "meaning_ar": "الرسم بالقلم أو القلم الرصاص"
         },
         {
           "word_en": "cartoons",
@@ -909,9 +1190,105 @@
             ],
             "answer": "video games",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى drawing؟",
+            "options": [
+              "الرسم",
+              "رسوم متحركة",
+              "مشاهدة الرسوم المتحركة",
+              "الغميضة"
+            ],
+            "answer": "الرسم",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «الرسم»؟",
+            "options": [
+              "drawing",
+              "cartoons",
+              "watching cartoons",
+              "hide-and-seek"
+            ],
+            "answer": "drawing",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى cartoons؟",
+            "options": [
+              "رسوم متحركة",
+              "الرسم",
+              "مشاهدة الرسوم المتحركة",
+              "الغميضة"
+            ],
+            "answer": "رسوم متحركة",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "drawing",
+            "right_ar": "الرسم بالقلم أو القلم الرصاص",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "cartoons",
+            "right_ar": "رسوم متحركة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "watching cartoons",
+            "right_ar": "مشاهدة الرسوم المتحركة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "hide-and-seek",
+            "right_ar": "الغميضة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "video games",
+            "right_ar": "ألعاب فيديو",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "rope skipping",
+            "right_ar": "نط الحبل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "swing",
+            "right_ar": "أرجوحة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "fun time activities",
+            "right_ar": "أنشطة وقت الفراغ",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -938,7 +1315,7 @@
       "mini_quiz": {
         "id": "u3_s1_l4_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit3/section1/tool/4AP_U3_S1_L04_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -1137,9 +1514,105 @@
             ],
             "answer": "Sudoku",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Hide-and-seek؟",
+            "options": [
+              "الغميضة",
+              "نط الحبل",
+              "كرة القدم",
+              "الرسم"
+            ],
+            "answer": "الغميضة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «الغميضة»؟",
+            "options": [
+              "Hide-and-seek",
+              "Rope skipping",
+              "Football",
+              "Drawing"
+            ],
+            "answer": "Hide-and-seek",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Rope skipping؟",
+            "options": [
+              "نط الحبل",
+              "الغميضة",
+              "كرة القدم",
+              "الرسم"
+            ],
+            "answer": "نط الحبل",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Hide-and-seek",
+            "right_ar": "الغميضة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Rope skipping",
+            "right_ar": "نط الحبل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Football",
+            "right_ar": "كرة القدم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Drawing",
+            "right_ar": "الرسم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Sudoku",
+            "right_ar": "سودوكو",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Swimming",
+            "right_ar": "السباحة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Colouring",
+            "right_ar": "التلوين",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Chess",
+            "right_ar": "الشطرنج",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -1166,7 +1639,7 @@
       "mini_quiz": {
         "id": "u3_s1_l5_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit3/section1/tool/4AP_U3_S1_L05_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -1239,7 +1712,7 @@
       "structures": [
         {
           "sentence_en": "What is your favourite sport at weekends?",
-          "meaning_ar": "سؤال نموذجي مستهدف في درس «رياضاتي المفضلة»."
+          "meaning_ar": "ما رياضتك المفضلة في عطلة نهاية الأسبوع؟"
         },
         {
           "sentence_en": "I play football with my team.",
@@ -1259,7 +1732,7 @@
         },
         {
           "sentence_en": "Do you like to play ...?",
-          "meaning_ar": "سؤال نموذجي مستهدف في درس «رياضاتي المفضلة»."
+          "meaning_ar": "هل تحب أن تلعب ...؟"
         },
         {
           "sentence_en": "I like to play ...",
@@ -1382,9 +1855,105 @@
             ],
             "answer": "train",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى favourite sport؟",
+            "options": [
+              "الرياضة المفضلة",
+              "كرة القدم",
+              "كرة اليد",
+              "قاعة الرياضة"
+            ],
+            "answer": "الرياضة المفضلة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «الرياضة المفضلة»؟",
+            "options": [
+              "favourite sport",
+              "football",
+              "handball",
+              "gym"
+            ],
+            "answer": "favourite sport",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى football؟",
+            "options": [
+              "كرة القدم",
+              "الرياضة المفضلة",
+              "كرة اليد",
+              "قاعة الرياضة"
+            ],
+            "answer": "كرة القدم",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "favourite sport",
+            "right_ar": "الرياضة المفضلة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "football",
+            "right_ar": "كرة القدم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "handball",
+            "right_ar": "كرة اليد",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "gym",
+            "right_ar": "قاعة الرياضة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "train",
+            "right_ar": "يتدرّب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "team",
+            "right_ar": "فريق",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "weekend",
+            "right_ar": "عطلة نهاية الأسبوع",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "after school",
+            "right_ar": "بعد المدرسة",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -1411,7 +1980,7 @@
       "mini_quiz": {
         "id": "u3_s2_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit3/section2/tool/4AP_U3_S2_L01_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -1614,9 +2183,105 @@
             ],
             "answer": "father",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى car؟",
+            "options": [
+              "سيارة",
+              "مزرعة",
+              "ساحة",
+              "بعيد"
+            ],
+            "answer": "سيارة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «سيارة»؟",
+            "options": [
+              "car",
+              "farm",
+              "yard",
+              "far"
+            ],
+            "answer": "car",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى farm؟",
+            "options": [
+              "مزرعة",
+              "سيارة",
+              "ساحة",
+              "بعيد"
+            ],
+            "answer": "مزرعة",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "car",
+            "right_ar": "سيارة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "farm",
+            "right_ar": "مزرعة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "yard",
+            "right_ar": "ساحة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "far",
+            "right_ar": "بعيد",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "father",
+            "right_ar": "أب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "shark",
+            "right_ar": "قرش",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "star",
+            "right_ar": "نجمة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "barn",
+            "right_ar": "حظيرة",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -1643,7 +2308,7 @@
       "mini_quiz": {
         "id": "u3_s2_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit3/section2/tool/4AP_U3_S2_L02_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -1858,9 +2523,105 @@
             ],
             "answer": "basketball",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى swimming؟",
+            "options": [
+              "السباحة",
+              "التزلج",
+              "كرة اليد",
+              "كرة القدم"
+            ],
+            "answer": "السباحة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «السباحة»؟",
+            "options": [
+              "swimming",
+              "skiing",
+              "handball",
+              "football"
+            ],
+            "answer": "swimming",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى skiing؟",
+            "options": [
+              "التزلج",
+              "السباحة",
+              "كرة اليد",
+              "كرة القدم"
+            ],
+            "answer": "التزلج",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "swimming",
+            "right_ar": "السباحة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "skiing",
+            "right_ar": "التزلج",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "handball",
+            "right_ar": "كرة اليد",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "football",
+            "right_ar": "كرة القدم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "basketball",
+            "right_ar": "كرة السلة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "karate",
+            "right_ar": "الكاراتيه",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "hopscotch",
+            "right_ar": "الحجلة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "hide-and-seek",
+            "right_ar": "الغميضة",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -1887,7 +2648,7 @@
       "mini_quiz": {
         "id": "u3_s2_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit3/section2/tool/4AP_U3_S2_L03_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -1921,7 +2682,7 @@
         },
         {
           "word_en": "football player",
-          "meaning_ar": "لاعب كرة قدم"
+          "meaning_ar": "لاعب في كرة القدم"
         },
         {
           "word_en": "handball player",
@@ -2110,9 +2871,105 @@
             ],
             "answer": "running",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى footballer؟",
+            "options": [
+              "لاعب كرة قدم",
+              "لاعب كرة يد",
+              "كرة السلة",
+              "الجري"
+            ],
+            "answer": "لاعب كرة قدم",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «لاعب كرة قدم»؟",
+            "options": [
+              "footballer",
+              "football player",
+              "handball player",
+              "basketball"
+            ],
+            "answer": "footballer",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى football player؟",
+            "options": [
+              "لاعب كرة قدم",
+              "لاعب كرة يد",
+              "كرة السلة",
+              "الجري"
+            ],
+            "answer": "لاعب كرة قدم",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "footballer",
+            "right_ar": "لاعب كرة قدم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "football player",
+            "right_ar": "لاعب في كرة القدم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "handball player",
+            "right_ar": "لاعب كرة يد",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "basketball",
+            "right_ar": "كرة السلة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "running",
+            "right_ar": "الجري",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "swimming",
+            "right_ar": "السباحة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "video games",
+            "right_ar": "ألعاب فيديو",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "friends",
+            "right_ar": "أصدقاء",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -2139,7 +2996,7 @@
       "mini_quiz": {
         "id": "u3_s2_l4_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit3/section2/tool/4AP_U3_S2_L04_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -2346,9 +3203,105 @@
             ],
             "answer": "Running",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Football؟",
+            "options": [
+              "كرة القدم",
+              "كرة اليد",
+              "كرة السلة",
+              "نط الحبل"
+            ],
+            "answer": "كرة القدم",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «كرة القدم»؟",
+            "options": [
+              "Football",
+              "Handball",
+              "Basketball",
+              "Rope skipping"
+            ],
+            "answer": "Football",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Handball؟",
+            "options": [
+              "كرة اليد",
+              "كرة القدم",
+              "كرة السلة",
+              "نط الحبل"
+            ],
+            "answer": "كرة اليد",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Football",
+            "right_ar": "كرة القدم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Handball",
+            "right_ar": "كرة اليد",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Basketball",
+            "right_ar": "كرة السلة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Rope skipping",
+            "right_ar": "نط الحبل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Running",
+            "right_ar": "الجري",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Swimming",
+            "right_ar": "السباحة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Seesaw",
+            "right_ar": "أرجوحة متوازنة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Swing",
+            "right_ar": "أرجوحة",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -2375,7 +3328,7 @@
       "mini_quiz": {
         "id": "u3_s2_l5_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit3/section2/tool/4AP_U3_S2_L05_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",

@@ -54,11 +54,7 @@
         },
         {
           "word_en": "pets",
-          "meaning_ar": "مفردة مستهدفة في الدرس"
-        },
-        {
-          "word_en": "describing_words",
-          "meaning_ar": "مفردة مستهدفة في الدرس"
+          "meaning_ar": "حيوانات أليفة"
         }
       ],
       "structures": [],
@@ -153,163 +149,206 @@
             "points": 5
           },
           {
-            "id": "gen_mcq006",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى big؟",
+            "options": [
+              "كبير",
+              "صغير",
+              "طويل",
+              "قصير"
+            ],
+            "answer": "كبير",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «كبير»؟",
             "options": [
               "big",
-              "small"
+              "small",
+              "long",
+              "short"
             ],
             "answer": "big",
             "points": 5
           },
           {
-            "id": "gen_mcq007",
+            "id": "auto_vocab_mcq_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى small؟",
             "options": [
+              "صغير",
+              "كبير",
+              "طويل",
+              "قصير"
+            ],
+            "answer": "صغير",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «صغير»؟",
+            "options": [
+              "small",
               "big",
-              "small"
+              "long",
+              "short"
             ],
             "answer": "small",
             "points": 5
           },
           {
-            "id": "gen_mcq008",
+            "id": "auto_vocab_mcq_03",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى long؟",
+            "options": [
+              "طويل",
+              "كبير",
+              "صغير",
+              "قصير"
+            ],
+            "answer": "طويل",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «طويل»؟",
             "options": [
               "long",
+              "big",
+              "small",
               "short"
             ],
             "answer": "long",
             "points": 5
           },
           {
-            "id": "gen_mcq009",
+            "id": "auto_vocab_mcq_04",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى short؟",
             "options": [
-              "long",
-              "short"
+              "قصير",
+              "كبير",
+              "صغير",
+              "طويل"
+            ],
+            "answer": "قصير",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «قصير»؟",
+            "options": [
+              "short",
+              "big",
+              "small",
+              "long"
             ],
             "answer": "short",
             "points": 5
           },
           {
-            "id": "gen_mcq010",
+            "id": "auto_vocab_mcq_05",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى tail؟",
             "options": [
-              "goldfish",
-              "chick",
-              "dog",
-              "cat",
-              "hamster",
-              "rabbit",
-              "canary"
+              "ذيل",
+              "كبير",
+              "صغير",
+              "طويل"
             ],
-            "answer": "goldfish",
+            "answer": "ذيل",
             "points": 5
           },
           {
-            "id": "gen_mcq011",
+            "id": "auto_vocab_en_05",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «ذيل»؟",
             "options": [
-              "goldfish",
-              "chick",
-              "dog",
-              "cat",
-              "hamster",
-              "rabbit",
-              "canary"
+              "tail",
+              "big",
+              "small",
+              "long"
             ],
-            "answer": "chick",
+            "answer": "tail",
             "points": 5
           },
           {
-            "id": "gen_mcq012",
+            "id": "auto_vocab_mcq_06",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى pets؟",
             "options": [
-              "goldfish",
-              "chick",
-              "dog",
-              "cat",
-              "hamster",
-              "rabbit",
-              "canary"
+              "حيوانات أليفة",
+              "كبير",
+              "صغير",
+              "طويل"
             ],
-            "answer": "dog",
+            "answer": "حيوانات أليفة",
             "points": 5
           },
           {
-            "id": "gen_mcq013",
+            "id": "auto_vocab_en_06",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «حيوانات أليفة»؟",
             "options": [
-              "goldfish",
-              "chick",
-              "dog",
-              "cat",
-              "hamster",
-              "rabbit",
-              "canary"
+              "pets",
+              "big",
+              "small",
+              "long"
             ],
-            "answer": "cat",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq014",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "goldfish",
-              "chick",
-              "dog",
-              "cat",
-              "hamster",
-              "rabbit",
-              "canary"
-            ],
-            "answer": "hamster",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq015",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "goldfish",
-              "chick",
-              "dog",
-              "cat",
-              "hamster",
-              "rabbit",
-              "canary"
-            ],
-            "answer": "rabbit",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq016",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "goldfish",
-              "chick",
-              "dog",
-              "cat",
-              "hamster",
-              "rabbit",
-              "canary"
-            ],
-            "answer": "canary",
+            "answer": "pets",
             "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "big",
+            "right_ar": "كبير",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "small",
+            "right_ar": "صغير",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "long",
+            "right_ar": "طويل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "short",
+            "right_ar": "قصير",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "tail",
+            "right_ar": "ذيل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "pets",
+            "right_ar": "حيوانات أليفة",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": []
@@ -317,7 +356,7 @@
       "mini_quiz": {
         "id": "u5_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 80
+        "total_points": 75
       },
       "source_tool_file": "educational_tool/Unit_05/3AP_Unit5_Lesson01_Pets_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -412,14 +451,6 @@
         {
           "word_en": "white",
           "meaning_ar": "أبيض"
-        },
-        {
-          "word_en": "animal_parts",
-          "meaning_ar": "مفردة مستهدفة في الدرس"
-        },
-        {
-          "word_en": "describing_words",
-          "meaning_ar": "مفردة مستهدفة في الدرس"
         }
       ],
       "structures": [],
@@ -469,119 +500,279 @@
       "exercises": {
         "multiple_choice": [
           {
-            "id": "gen_mcq001",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى fin؟",
             "options": [
-              "tail",
-              "bill",
-              "small",
-              "long"
+              "زعنفة",
+              "ذيل",
+              "منقار",
+              "صغير"
             ],
-            "answer": "bill",
+            "answer": "زعنفة",
             "points": 5
           },
           {
-            "id": "gen_mcq002",
+            "id": "auto_vocab_en_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «زعنفة»؟",
             "options": [
+              "fin",
               "tail",
               "bill",
-              "small",
-              "long"
+              "small"
+            ],
+            "answer": "fin",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى tail؟",
+            "options": [
+              "ذيل",
+              "زعنفة",
+              "منقار",
+              "صغير"
+            ],
+            "answer": "ذيل",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «ذيل»؟",
+            "options": [
+              "tail",
+              "fin",
+              "bill",
+              "small"
             ],
             "answer": "tail",
             "points": 5
           },
           {
-            "id": "gen_mcq003",
+            "id": "auto_vocab_mcq_03",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى bill؟",
             "options": [
-              "tail",
-              "small",
-              "long",
-              "bill"
+              "منقار",
+              "زعنفة",
+              "ذيل",
+              "صغير"
             ],
-            "answer": "long",
+            "answer": "منقار",
             "points": 5
           },
           {
-            "id": "gen_mcq004",
+            "id": "auto_vocab_en_03",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «منقار»؟",
             "options": [
+              "bill",
+              "fin",
               "tail",
+              "small"
+            ],
+            "answer": "bill",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى small؟",
+            "options": [
+              "صغير",
+              "زعنفة",
+              "ذيل",
+              "منقار"
+            ],
+            "answer": "صغير",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «صغير»؟",
+            "options": [
               "small",
-              "long",
+              "fin",
+              "tail",
               "bill"
             ],
             "answer": "small",
             "points": 5
           },
           {
-            "id": "gen_mcq005",
+            "id": "auto_vocab_mcq_05",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى big؟",
             "options": [
-              "Have you got a pet?",
-              "What colour is it?",
-              "What is it?"
+              "كبير",
+              "زعنفة",
+              "ذيل",
+              "منقار"
             ],
-            "answer": "Have you got a pet?",
+            "answer": "كبير",
             "points": 5
           },
           {
-            "id": "gen_mcq006",
+            "id": "auto_vocab_en_05",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «كبير»؟",
             "options": [
-              "What is it?",
-              "Has it got a tail?",
-              "What colour is it?"
+              "big",
+              "fin",
+              "tail",
+              "bill"
             ],
-            "answer": "What is it?",
+            "answer": "big",
             "points": 5
           },
           {
-            "id": "gen_mcq007",
+            "id": "auto_vocab_mcq_06",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى long؟",
             "options": [
-              "What colour is it?",
-              "Have you got a pet?",
-              "What is it?"
+              "طويل",
+              "زعنفة",
+              "ذيل",
+              "منقار"
             ],
-            "answer": "What colour is it?",
+            "answer": "طويل",
             "points": 5
           },
           {
-            "id": "gen_mcq008",
+            "id": "auto_vocab_en_06",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «طويل»؟",
             "options": [
-              "Yes, I have.",
-              "No, I have not.",
-              "Yes, it has."
+              "long",
+              "fin",
+              "tail",
+              "bill"
             ],
-            "answer": "Yes, I have.",
+            "answer": "long",
             "points": 5
           },
           {
-            "id": "gen_mcq009",
+            "id": "auto_vocab_mcq_07",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى short؟",
             "options": [
-              "No, it has not.",
-              "No, I have not.",
-              "Yes, I have."
+              "قصير",
+              "زعنفة",
+              "ذيل",
+              "منقار"
             ],
-            "answer": "No, I have not.",
+            "answer": "قصير",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_07",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «قصير»؟",
+            "options": [
+              "short",
+              "fin",
+              "tail",
+              "bill"
+            ],
+            "answer": "short",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_08",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى brown؟",
+            "options": [
+              "بني",
+              "زعنفة",
+              "ذيل",
+              "منقار"
+            ],
+            "answer": "بني",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_08",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «بني»؟",
+            "options": [
+              "brown",
+              "fin",
+              "tail",
+              "bill"
+            ],
+            "answer": "brown",
             "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "fin",
+            "right_ar": "زعنفة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "tail",
+            "right_ar": "ذيل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bill",
+            "right_ar": "منقار",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "small",
+            "right_ar": "صغير",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "big",
+            "right_ar": "كبير",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "long",
+            "right_ar": "طويل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "short",
+            "right_ar": "قصير",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "brown",
+            "right_ar": "بني",
+            "points": 5
+          },
+          {
+            "id": "auto_match_09",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "white",
+            "right_ar": "أبيض",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": []
@@ -589,7 +780,7 @@
       "mini_quiz": {
         "id": "u5_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 45
+        "total_points": 80
       },
       "source_tool_file": "educational_tool/Unit_05/3AP_Unit5_Lesson02_I_Have_Got_a_Pet_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -665,67 +856,147 @@
       "exercises": {
         "multiple_choice": [
           {
-            "id": "gen_mcq001",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى long hair؟",
+            "options": [
+              "شعر طويل",
+              "دمية",
+              "صندوق",
+              "ثعلب"
+            ],
+            "answer": "شعر طويل",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «شعر طويل»؟",
+            "options": [
+              "long hair",
+              "doll",
+              "box",
+              "fox"
+            ],
+            "answer": "long hair",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى doll؟",
+            "options": [
+              "دمية",
+              "شعر طويل",
+              "صندوق",
+              "ثعلب"
+            ],
+            "answer": "دمية",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «دمية»؟",
             "options": [
               "doll",
-              "fox",
-              "box"
+              "long hair",
+              "box",
+              "fox"
             ],
             "answer": "doll",
             "points": 5
           },
           {
-            "id": "gen_mcq002",
+            "id": "auto_vocab_mcq_03",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى box؟",
             "options": [
-              "frog",
+              "صندوق",
+              "شعر طويل",
+              "دمية",
+              "ثعلب"
+            ],
+            "answer": "صندوق",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «صندوق»؟",
+            "options": [
               "box",
-              "doll"
+              "long hair",
+              "doll",
+              "fox"
             ],
             "answer": "box",
             "points": 5
           },
           {
-            "id": "gen_mcq003",
+            "id": "auto_vocab_mcq_04",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى fox؟",
+            "options": [
+              "ثعلب",
+              "شعر طويل",
+              "دمية",
+              "صندوق"
+            ],
+            "answer": "ثعلب",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «ثعلب»؟",
             "options": [
               "fox",
-              "box",
-              "frog"
+              "long hair",
+              "doll",
+              "box"
             ],
             "answer": "fox",
             "points": 5
-          },
+          }
+        ],
+        "matching": [
           {
-            "id": "gen_mcq004",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "doll",
-              "frog",
-              "fox"
-            ],
-            "answer": "frog",
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "long hair",
+            "right_ar": "شعر طويل",
             "points": 5
           },
           {
-            "id": "gen_mcq005",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "long hair",
-              "frog",
-              "box"
-            ],
-            "answer": "long hair",
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "doll",
+            "right_ar": "دمية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "box",
+            "right_ar": "صندوق",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "fox",
+            "right_ar": "ثعلب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "frog",
+            "right_ar": "ضفدع",
             "points": 5
           }
         ],
-        "matching": [],
         "true_false": [],
         "fill_blanks": [
           {
@@ -769,7 +1040,7 @@
       "mini_quiz": {
         "id": "u5_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 50
+        "total_points": 90
       },
       "source_tool_file": "educational_tool/Unit_05/3AP_Unit5_Lesson03_My_Phonics_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -878,54 +1149,6 @@
             ],
             "answer": "s",
             "points": 5
-          },
-          {
-            "id": "gen_mcq005",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "o",
-              "q",
-              "s"
-            ],
-            "answer": "o",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq006",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "f",
-              "q",
-              "o"
-            ],
-            "answer": "q",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq007",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "s",
-              "f",
-              "q"
-            ],
-            "answer": "f",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq008",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "s",
-              "o",
-              "f"
-            ],
-            "answer": "s",
-            "points": 5
           }
         ],
         "matching": [],
@@ -936,7 +1159,7 @@
       "mini_quiz": {
         "id": "u5_l4_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 40
+        "total_points": 20
       },
       "source_tool_file": "educational_tool/Unit_05/3AP_Unit5_Lesson04_My_Handwriting_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",

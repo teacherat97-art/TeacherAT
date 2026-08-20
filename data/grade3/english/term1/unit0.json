@@ -207,139 +207,90 @@
             "points": 5
           },
           {
-            "id": "gen_mcq007",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Look؟",
             "options": [
               "انظر",
-              "اكتب",
-              "استمع"
+              "اقرأ",
+              "ابحث / أوجد",
+              "اكتب"
             ],
             "answer": "انظر",
             "points": 5
           },
           {
-            "id": "gen_mcq008",
+            "id": "auto_vocab_en_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «انظر»؟",
             "options": [
+              "Look",
               "Read",
               "Find",
               "Write"
             ],
-            "answer": "Read",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq009",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Circle",
-              "Underline",
-              "Match"
-            ],
-            "answer": "Circle",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq010",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Ask",
-              "Answer",
-              "Say"
-            ],
-            "answer": "Answer",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq011",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Point",
-              "Listen",
-              "Find"
-            ],
-            "answer": "Point",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq012",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "كرّر",
-              "اسأل",
-              "اكتب"
-            ],
-            "answer": "كرّر",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq013",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Listen",
-              "Read",
-              "Write"
-            ],
-            "answer": "Listen",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq014",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Say",
-              "Repeat",
-              "Ask"
-            ],
-            "answer": "Repeat",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq015",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Circle",
-              "Underline",
-              "Match"
-            ],
-            "answer": "Underline",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq016",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Ask",
-              "Answer",
-              "Find"
-            ],
-            "answer": "Answer",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq017",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Point",
-              "Look",
-              "Say"
-            ],
-            "answer": "Point",
+            "answer": "Look",
             "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Look",
+            "right_ar": "انظر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Read",
+            "right_ar": "اقرأ",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Find",
+            "right_ar": "ابحث / أوجد",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Write",
+            "right_ar": "اكتب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Circle",
+            "right_ar": "ضع دائرة حول",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Underline",
+            "right_ar": "ضع خطًا تحت",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Match",
+            "right_ar": "طابق / صِل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Ask",
+            "right_ar": "اسأل",
+            "points": 5
+          }
+        ],
         "true_false": [
           {
             "id": "tf01",
@@ -402,34 +353,6 @@
             "sentence_en": "_____ the question.",
             "answer": "Answer",
             "points": 5
-          },
-          {
-            "id": "fill01",
-            "instruction_ar": "أكمل الفراغ.",
-            "sentence_en": "_____ the picture.",
-            "answer": "Look",
-            "points": 5
-          },
-          {
-            "id": "fill02",
-            "instruction_ar": "أكمل الفراغ.",
-            "sentence_en": "_____ the word.",
-            "answer": "Read",
-            "points": 5
-          },
-          {
-            "id": "fill03",
-            "instruction_ar": "أكمل الفراغ.",
-            "sentence_en": "_____ carefully.",
-            "answer": "Listen",
-            "points": 5
-          },
-          {
-            "id": "fill04",
-            "instruction_ar": "أكمل الفراغ.",
-            "sentence_en": "_____ the question.",
-            "answer": "Answer",
-            "points": 5
           }
         ],
         "writing": []
@@ -437,7 +360,7 @@
       "mini_quiz": {
         "id": "pre_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 145
+        "total_points": 120
       },
       "source_tool_file": "educational_tool/Preliminary/3AP_Preliminary_Lesson01_Book_Instructions_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -460,178 +383,573 @@
         "يميّز بين Vowels وConsonants وفق التصنيف المعروض في الكتاب.",
         "يكمل الحروف الناقصة ويصنف الحروف تصنيفًا تفاعليًا."
       ],
-      "vocabulary": [],
-      "structures": [],
+      "vocabulary": [
+        {
+          "word_en": "A / a",
+          "meaning_ar": "الحرف A",
+          "example_en": "Apple"
+        },
+        {
+          "word_en": "B / b",
+          "meaning_ar": "الحرف B",
+          "example_en": "Ball, Bus"
+        },
+        {
+          "word_en": "C / c",
+          "meaning_ar": "الحرف C",
+          "example_en": "Car, Cow"
+        },
+        {
+          "word_en": "D / d",
+          "meaning_ar": "الحرف D",
+          "example_en": "Dog, Dolphin"
+        },
+        {
+          "word_en": "E / e",
+          "meaning_ar": "الحرف E",
+          "example_en": "Eye, Elephant"
+        },
+        {
+          "word_en": "F / f",
+          "meaning_ar": "الحرف F",
+          "example_en": "Frog, Fish"
+        },
+        {
+          "word_en": "G / g",
+          "meaning_ar": "الحرف G",
+          "example_en": "Gift, Grapes"
+        },
+        {
+          "word_en": "H / h",
+          "meaning_ar": "الحرف H",
+          "example_en": "House, Horse"
+        },
+        {
+          "word_en": "I / i",
+          "meaning_ar": "الحرف I",
+          "example_en": "Milk, Ice cream"
+        },
+        {
+          "word_en": "J / j",
+          "meaning_ar": "الحرف J",
+          "example_en": "Jacket, Jam"
+        },
+        {
+          "word_en": "K / k",
+          "meaning_ar": "الحرف K",
+          "example_en": "Kiwi, Koala"
+        },
+        {
+          "word_en": "L / l",
+          "meaning_ar": "الحرف L",
+          "example_en": "Lion, Lamp"
+        },
+        {
+          "word_en": "M / m",
+          "meaning_ar": "الحرف M",
+          "example_en": "Monkey, Map"
+        },
+        {
+          "word_en": "N / n",
+          "meaning_ar": "الحرف N",
+          "example_en": "Nest, Nurse"
+        },
+        {
+          "word_en": "O / o",
+          "meaning_ar": "الحرف O",
+          "example_en": "Orange, Oven"
+        },
+        {
+          "word_en": "P / p",
+          "meaning_ar": "الحرف P",
+          "example_en": "Pillow, Pencil"
+        },
+        {
+          "word_en": "Q / q",
+          "meaning_ar": "الحرف Q",
+          "example_en": "Queen, Quarter"
+        },
+        {
+          "word_en": "R / r",
+          "meaning_ar": "الحرف R",
+          "example_en": "Rabbit, Ring"
+        },
+        {
+          "word_en": "S / s",
+          "meaning_ar": "الحرف S",
+          "example_en": "Sun, Star"
+        },
+        {
+          "word_en": "T / t",
+          "meaning_ar": "الحرف T",
+          "example_en": "Taxi, Tree"
+        },
+        {
+          "word_en": "U / u",
+          "meaning_ar": "الحرف U",
+          "example_en": "Umbrella, Cup"
+        },
+        {
+          "word_en": "V / v",
+          "meaning_ar": "الحرف V",
+          "example_en": "Violin, Volcano"
+        },
+        {
+          "word_en": "W / w",
+          "meaning_ar": "الحرف W",
+          "example_en": "Window, Watch"
+        },
+        {
+          "word_en": "X / x",
+          "meaning_ar": "الحرف X",
+          "example_en": "Fox, Fax"
+        },
+        {
+          "word_en": "Y / y",
+          "meaning_ar": "الحرف Y",
+          "example_en": "Yogurt, Toy"
+        },
+        {
+          "word_en": "Z / z",
+          "meaning_ar": "الحرف Z",
+          "example_en": "Zebra, Zipper"
+        }
+      ],
+      "structures": [
+        {
+          "sentence_en": "There are 26 letters in the English alphabet.",
+          "meaning_ar": "توجد 26 حرفًا في الأبجدية الإنجليزية."
+        },
+        {
+          "sentence_en": "A is a big letter. a is a small letter.",
+          "meaning_ar": "A حرف كبير، و a حرف صغير."
+        },
+        {
+          "sentence_en": "Vowels: A, E, I, O, U.",
+          "meaning_ar": "حروف العلة المستهدفة في هذا النشاط: A, E, I, O, U."
+        },
+        {
+          "sentence_en": "The other letters are consonants.",
+          "meaning_ar": "بقية الحروف Consonants."
+        }
+      ],
       "reading": null,
-      "listening_prompts": [],
+      "listening_prompts": [
+        {
+          "id": "alpha_listen_01",
+          "instruction_ar": "اضغط واستمع إلى اسم الحرف.",
+          "text_en": "A"
+        },
+        {
+          "id": "alpha_listen_02",
+          "instruction_ar": "اضغط واستمع إلى اسم الحرف.",
+          "text_en": "B"
+        },
+        {
+          "id": "alpha_listen_03",
+          "instruction_ar": "اضغط واستمع إلى اسم الحرف.",
+          "text_en": "C"
+        },
+        {
+          "id": "alpha_listen_04",
+          "instruction_ar": "اضغط واستمع إلى اسم الحرف.",
+          "text_en": "D"
+        },
+        {
+          "id": "alpha_listen_05",
+          "instruction_ar": "اضغط واستمع إلى اسم الحرف.",
+          "text_en": "E"
+        },
+        {
+          "id": "alpha_listen_06",
+          "instruction_ar": "اضغط واستمع إلى اسم الحرف.",
+          "text_en": "F"
+        },
+        {
+          "id": "alpha_listen_07",
+          "instruction_ar": "اضغط واستمع إلى اسم الحرف.",
+          "text_en": "G"
+        },
+        {
+          "id": "alpha_listen_08",
+          "instruction_ar": "اضغط واستمع إلى اسم الحرف.",
+          "text_en": "H"
+        },
+        {
+          "id": "alpha_listen_09",
+          "instruction_ar": "اضغط واستمع إلى اسم الحرف.",
+          "text_en": "I"
+        },
+        {
+          "id": "alpha_listen_10",
+          "instruction_ar": "اضغط واستمع إلى اسم الحرف.",
+          "text_en": "J"
+        },
+        {
+          "id": "alpha_listen_11",
+          "instruction_ar": "اضغط واستمع إلى اسم الحرف.",
+          "text_en": "K"
+        },
+        {
+          "id": "alpha_listen_12",
+          "instruction_ar": "اضغط واستمع إلى اسم الحرف.",
+          "text_en": "L"
+        },
+        {
+          "id": "alpha_listen_13",
+          "instruction_ar": "اضغط واستمع إلى اسم الحرف.",
+          "text_en": "M"
+        },
+        {
+          "id": "alpha_listen_14",
+          "instruction_ar": "اضغط واستمع إلى اسم الحرف.",
+          "text_en": "N"
+        },
+        {
+          "id": "alpha_listen_15",
+          "instruction_ar": "اضغط واستمع إلى اسم الحرف.",
+          "text_en": "O"
+        },
+        {
+          "id": "alpha_listen_16",
+          "instruction_ar": "اضغط واستمع إلى اسم الحرف.",
+          "text_en": "P"
+        },
+        {
+          "id": "alpha_listen_17",
+          "instruction_ar": "اضغط واستمع إلى اسم الحرف.",
+          "text_en": "Q"
+        },
+        {
+          "id": "alpha_listen_18",
+          "instruction_ar": "اضغط واستمع إلى اسم الحرف.",
+          "text_en": "R"
+        },
+        {
+          "id": "alpha_listen_19",
+          "instruction_ar": "اضغط واستمع إلى اسم الحرف.",
+          "text_en": "S"
+        },
+        {
+          "id": "alpha_listen_20",
+          "instruction_ar": "اضغط واستمع إلى اسم الحرف.",
+          "text_en": "T"
+        },
+        {
+          "id": "alpha_listen_21",
+          "instruction_ar": "اضغط واستمع إلى اسم الحرف.",
+          "text_en": "U"
+        },
+        {
+          "id": "alpha_listen_22",
+          "instruction_ar": "اضغط واستمع إلى اسم الحرف.",
+          "text_en": "V"
+        },
+        {
+          "id": "alpha_listen_23",
+          "instruction_ar": "اضغط واستمع إلى اسم الحرف.",
+          "text_en": "W"
+        },
+        {
+          "id": "alpha_listen_24",
+          "instruction_ar": "اضغط واستمع إلى اسم الحرف.",
+          "text_en": "X"
+        },
+        {
+          "id": "alpha_listen_25",
+          "instruction_ar": "اضغط واستمع إلى اسم الحرف.",
+          "text_en": "Y"
+        },
+        {
+          "id": "alpha_listen_26",
+          "instruction_ar": "اضغط واستمع إلى اسم الحرف.",
+          "text_en": "Z"
+        }
+      ],
       "exercises": {
         "multiple_choice": [
           {
-            "id": "gen_mcq001",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "id": "alpha_mcq_next_01",
+            "instruction_ar": "اختر الحرف الصحيح.",
+            "question_ar": "أي حرف يأتي بعد A؟",
             "options": [
-              "A",
-              "E",
-              "H"
-            ],
-            "answer": "A",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq002",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "D",
               "B",
-              "P"
+              "C",
+              "D"
             ],
             "answer": "B",
             "points": 5
           },
           {
-            "id": "gen_mcq003",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "id": "alpha_mcq_next_02",
+            "instruction_ar": "اختر الحرف الصحيح.",
+            "question_ar": "أي حرف يأتي بعد B؟",
             "options": [
-              "J",
+              "C",
+              "A",
+              "D"
+            ],
+            "answer": "C",
+            "points": 5
+          },
+          {
+            "id": "alpha_mcq_next_03",
+            "instruction_ar": "اختر الحرف الصحيح.",
+            "question_ar": "أي حرف يأتي بعد C؟",
+            "options": [
+              "D",
+              "A",
+              "B"
+            ],
+            "answer": "D",
+            "points": 5
+          },
+          {
+            "id": "alpha_mcq_next_04",
+            "instruction_ar": "اختر الحرف الصحيح.",
+            "question_ar": "أي حرف يأتي بعد D؟",
+            "options": [
+              "E",
+              "A",
+              "B"
+            ],
+            "answer": "E",
+            "points": 5
+          },
+          {
+            "id": "alpha_mcq_next_05",
+            "instruction_ar": "اختر الحرف الصحيح.",
+            "question_ar": "أي حرف يأتي بعد E؟",
+            "options": [
+              "F",
+              "A",
+              "B"
+            ],
+            "answer": "F",
+            "points": 5
+          },
+          {
+            "id": "alpha_mcq_next_06",
+            "instruction_ar": "اختر الحرف الصحيح.",
+            "question_ar": "أي حرف يأتي بعد F؟",
+            "options": [
               "G",
-              "K"
+              "A",
+              "B"
             ],
             "answer": "G",
             "points": 5
           },
           {
-            "id": "gen_mcq004",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "id": "alpha_mcq_next_07",
+            "instruction_ar": "اختر الحرف الصحيح.",
+            "question_ar": "أي حرف يأتي بعد G؟",
             "options": [
-              "N",
-              "M",
-              "W"
-            ],
-            "answer": "M",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq005",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "O",
-              "Q",
-              "U"
-            ],
-            "answer": "Q",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq006",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "R",
+              "H",
               "A",
-              "I"
+              "B"
             ],
-            "answer": "R",
+            "answer": "H",
             "points": 5
           },
           {
-            "id": "gen_mcq007",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "B",
-              "V",
-              "W"
-            ],
-            "answer": "V",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq008",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "id": "alpha_mcq_next_08",
+            "instruction_ar": "اختر الحرف الصحيح.",
+            "question_ar": "أي حرف يأتي بعد H؟",
             "options": [
               "I",
-              "Y",
-              "U"
+              "A",
+              "B"
             ],
-            "answer": "Y",
+            "answer": "I",
             "points": 5
           },
           {
-            "id": "gen_mcq009",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "id": "alpha_mcq_case_01",
+            "instruction_ar": "اختر الحرف الصغير المطابق.",
+            "question_ar": "ما الحرف الصغير المطابق لـ A؟",
             "options": [
-              "Apple",
-              "Ball",
-              "Cat"
+              "a",
+              "b",
+              "c"
             ],
-            "answer": "Apple",
+            "answer": "a",
             "points": 5
           },
           {
-            "id": "gen_mcq010",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "id": "alpha_mcq_case_02",
+            "instruction_ar": "اختر الحرف الصغير المطابق.",
+            "question_ar": "ما الحرف الصغير المطابق لـ B؟",
             "options": [
-              "Bus",
-              "Cow",
-              "Dog"
+              "b",
+              "a",
+              "c"
             ],
-            "answer": "Bus",
+            "answer": "b",
             "points": 5
           },
           {
-            "id": "gen_mcq011",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "id": "alpha_mcq_case_03",
+            "instruction_ar": "اختر الحرف الصغير المطابق.",
+            "question_ar": "ما الحرف الصغير المطابق لـ C؟",
             "options": [
-              "Jam",
-              "Kiwi",
-              "Lamp"
+              "c",
+              "a",
+              "b"
             ],
-            "answer": "Jam",
+            "answer": "c",
             "points": 5
           },
           {
-            "id": "gen_mcq012",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "id": "alpha_mcq_case_04",
+            "instruction_ar": "اختر الحرف الصغير المطابق.",
+            "question_ar": "ما الحرف الصغير المطابق لـ D؟",
             "options": [
-              "Queen",
-              "Rabbit",
-              "Sun"
+              "d",
+              "a",
+              "b"
             ],
-            "answer": "Queen",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq013",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Zebra",
-              "Toy",
-              "Watch"
-            ],
-            "answer": "Zebra",
+            "answer": "d",
             "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "alpha_match_01",
+            "instruction_ar": "طابق الحرف الكبير بنظيره الصغير.",
+            "left_en": "A",
+            "right_ar": "a",
+            "points": 5
+          },
+          {
+            "id": "alpha_match_02",
+            "instruction_ar": "طابق الحرف الكبير بنظيره الصغير.",
+            "left_en": "B",
+            "right_ar": "b",
+            "points": 5
+          },
+          {
+            "id": "alpha_match_03",
+            "instruction_ar": "طابق الحرف الكبير بنظيره الصغير.",
+            "left_en": "C",
+            "right_ar": "c",
+            "points": 5
+          },
+          {
+            "id": "alpha_match_04",
+            "instruction_ar": "طابق الحرف الكبير بنظيره الصغير.",
+            "left_en": "D",
+            "right_ar": "d",
+            "points": 5
+          },
+          {
+            "id": "alpha_match_05",
+            "instruction_ar": "طابق الحرف الكبير بنظيره الصغير.",
+            "left_en": "E",
+            "right_ar": "e",
+            "points": 5
+          },
+          {
+            "id": "alpha_match_06",
+            "instruction_ar": "طابق الحرف الكبير بنظيره الصغير.",
+            "left_en": "F",
+            "right_ar": "f",
+            "points": 5
+          },
+          {
+            "id": "alpha_match_07",
+            "instruction_ar": "طابق الحرف الكبير بنظيره الصغير.",
+            "left_en": "G",
+            "right_ar": "g",
+            "points": 5
+          },
+          {
+            "id": "alpha_match_08",
+            "instruction_ar": "طابق الحرف الكبير بنظيره الصغير.",
+            "left_en": "H",
+            "right_ar": "h",
+            "points": 5
+          },
+          {
+            "id": "alpha_match_09",
+            "instruction_ar": "طابق الحرف الكبير بنظيره الصغير.",
+            "left_en": "I",
+            "right_ar": "i",
+            "points": 5
+          },
+          {
+            "id": "alpha_match_10",
+            "instruction_ar": "طابق الحرف الكبير بنظيره الصغير.",
+            "left_en": "J",
+            "right_ar": "j",
+            "points": 5
+          }
+        ],
         "true_false": [],
-        "fill_blanks": [],
+        "fill_blanks": [
+          {
+            "id": "alpha_fill_01",
+            "instruction_ar": "أكمل الحرف الناقص.",
+            "sentence_en": "A ___ C",
+            "answer": "B",
+            "points": 5
+          },
+          {
+            "id": "alpha_fill_02",
+            "instruction_ar": "أكمل الحرف الناقص.",
+            "sentence_en": "B ___ D",
+            "answer": "C",
+            "points": 5
+          },
+          {
+            "id": "alpha_fill_03",
+            "instruction_ar": "أكمل الحرف الناقص.",
+            "sentence_en": "C ___ E",
+            "answer": "D",
+            "points": 5
+          },
+          {
+            "id": "alpha_fill_04",
+            "instruction_ar": "أكمل الحرف الناقص.",
+            "sentence_en": "D ___ F",
+            "answer": "E",
+            "points": 5
+          },
+          {
+            "id": "alpha_fill_05",
+            "instruction_ar": "أكمل الحرف الناقص.",
+            "sentence_en": "E ___ G",
+            "answer": "F",
+            "points": 5
+          },
+          {
+            "id": "alpha_fill_06",
+            "instruction_ar": "أكمل الحرف الناقص.",
+            "sentence_en": "F ___ H",
+            "answer": "G",
+            "points": 5
+          },
+          {
+            "id": "alpha_fill_07",
+            "instruction_ar": "أكمل الحرف الناقص.",
+            "sentence_en": "G ___ I",
+            "answer": "H",
+            "points": 5
+          },
+          {
+            "id": "alpha_fill_08",
+            "instruction_ar": "أكمل الحرف الناقص.",
+            "sentence_en": "H ___ J",
+            "answer": "I",
+            "points": 5
+          }
+        ],
         "writing": []
       },
       "mini_quiz": {
         "id": "pre_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 65
+        "total_points": 150
       },
       "source_tool_file": "educational_tool/Preliminary/3AP_Preliminary_Lesson02_English_Alphabet_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -668,6 +986,167 @@
             "instruction_ar": "اختر كلمة أو جملة من الدرس واقرأها بصوت واضح."
           }
         ]
+      },
+      "interactive_activities": {
+        "visual_choice": [
+          {
+            "id": "lw01",
+            "instruction_ar": "اختر الكلمة المرتبطة بالحرف.",
+            "options": [
+              "Apple",
+              "Ball",
+              "Cat"
+            ],
+            "answer": "Apple"
+          },
+          {
+            "id": "lw02",
+            "instruction_ar": "اختر الكلمة المرتبطة بالحرف.",
+            "options": [
+              "Bus",
+              "Cow",
+              "Dog"
+            ],
+            "answer": "Bus"
+          },
+          {
+            "id": "lw03",
+            "instruction_ar": "اختر الكلمة المرتبطة بالحرف.",
+            "options": [
+              "Jam",
+              "Kiwi",
+              "Lamp"
+            ],
+            "answer": "Jam"
+          },
+          {
+            "id": "lw04",
+            "instruction_ar": "اختر الكلمة المرتبطة بالحرف.",
+            "options": [
+              "Queen",
+              "Rabbit",
+              "Sun"
+            ],
+            "answer": "Queen"
+          },
+          {
+            "id": "lw05",
+            "instruction_ar": "اختر الكلمة المرتبطة بالحرف.",
+            "options": [
+              "Zebra",
+              "Toy",
+              "Watch"
+            ],
+            "answer": "Zebra"
+          }
+        ],
+        "listen_and_choose": [
+          {
+            "id": "lc01",
+            "instruction_ar": "اضغط زر الصوت، استمع إلى اسم الحرف، ثم اختره.",
+            "audio": {
+              "text_en": "A"
+            },
+            "options": [
+              "A",
+              "E",
+              "H"
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "lc02",
+            "instruction_ar": "اضغط زر الصوت، استمع إلى اسم الحرف، ثم اختره.",
+            "audio": {
+              "text_en": "B"
+            },
+            "options": [
+              "D",
+              "B",
+              "P"
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "lc03",
+            "instruction_ar": "اضغط زر الصوت، استمع إلى اسم الحرف، ثم اختره.",
+            "audio": {
+              "text_en": "G"
+            },
+            "options": [
+              "J",
+              "G",
+              "K"
+            ],
+            "answer": "G"
+          },
+          {
+            "id": "lc04",
+            "instruction_ar": "اضغط زر الصوت، استمع إلى اسم الحرف، ثم اختره.",
+            "audio": {
+              "text_en": "M"
+            },
+            "options": [
+              "N",
+              "M",
+              "W"
+            ],
+            "answer": "M"
+          },
+          {
+            "id": "lc05",
+            "instruction_ar": "اضغط زر الصوت، استمع إلى اسم الحرف، ثم اختره.",
+            "audio": {
+              "text_en": "Q"
+            },
+            "options": [
+              "O",
+              "Q",
+              "U"
+            ],
+            "answer": "Q"
+          },
+          {
+            "id": "lc06",
+            "instruction_ar": "اضغط زر الصوت، استمع إلى اسم الحرف، ثم اختره.",
+            "audio": {
+              "text_en": "R"
+            },
+            "options": [
+              "R",
+              "A",
+              "I"
+            ],
+            "answer": "R"
+          },
+          {
+            "id": "lc07",
+            "instruction_ar": "اضغط زر الصوت، استمع إلى اسم الحرف، ثم اختره.",
+            "audio": {
+              "text_en": "V"
+            },
+            "options": [
+              "B",
+              "V",
+              "W"
+            ],
+            "answer": "V"
+          },
+          {
+            "id": "lc08",
+            "instruction_ar": "اضغط زر الصوت، استمع إلى اسم الحرف، ثم اختره.",
+            "audio": {
+              "text_en": "Y"
+            },
+            "options": [
+              "I",
+              "Y",
+              "U"
+            ],
+            "answer": "Y"
+          }
+        ],
+        "action_simulation": []
       }
     }
   ]

@@ -207,9 +207,105 @@
             ],
             "answer": "staffroom",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى school؟",
+            "options": [
+              "مدرسة",
+              "قسم / قاعة الدراسة",
+              "مكتبة",
+              "مطعم المدرسة"
+            ],
+            "answer": "مدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مدرسة»؟",
+            "options": [
+              "school",
+              "classroom",
+              "library",
+              "canteen"
+            ],
+            "answer": "school",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى classroom؟",
+            "options": [
+              "قسم / قاعة الدراسة",
+              "مدرسة",
+              "مكتبة",
+              "مطعم المدرسة"
+            ],
+            "answer": "قسم / قاعة الدراسة",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "school",
+            "right_ar": "مدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "classroom",
+            "right_ar": "قسم / قاعة الدراسة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "library",
+            "right_ar": "مكتبة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "canteen",
+            "right_ar": "مطعم المدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "staffroom",
+            "right_ar": "قاعة الأساتذة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "headmaster's office",
+            "right_ar": "مكتب المدير",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "schoolyard",
+            "right_ar": "ساحة المدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "toilets",
+            "right_ar": "مراحيض",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -236,7 +332,7 @@
       "mini_quiz": {
         "id": "u2_s1_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit2/section1/tool/4AP_U2_S1_L01_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -451,9 +547,105 @@
             ],
             "answer": "ruler",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى school؟",
+            "options": [
+              "مدرسة",
+              "قسم / قاعة الدراسة",
+              "قاعة الإعلام الآلي",
+              "مكتبة"
+            ],
+            "answer": "مدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مدرسة»؟",
+            "options": [
+              "school",
+              "classroom",
+              "computer room",
+              "library"
+            ],
+            "answer": "school",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى classroom؟",
+            "options": [
+              "قسم / قاعة الدراسة",
+              "مدرسة",
+              "قاعة الإعلام الآلي",
+              "مكتبة"
+            ],
+            "answer": "قسم / قاعة الدراسة",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "school",
+            "right_ar": "مدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "classroom",
+            "right_ar": "قسم / قاعة الدراسة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "computer room",
+            "right_ar": "قاعة الإعلام الآلي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "library",
+            "right_ar": "مكتبة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "ruler",
+            "right_ar": "مسطرة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "swimming pool",
+            "right_ar": "مسبح",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "glue",
+            "right_ar": "غراء",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "book",
+            "right_ar": "كتاب",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -480,7 +672,7 @@
       "mini_quiz": {
         "id": "u2_s1_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit2/section1/tool/4AP_U2_S1_L02_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -696,9 +888,105 @@
             ],
             "answer": "garden",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى tree؟",
+            "options": [
+              "شجرة",
+              "أشجار",
+              "ساحة",
+              "أزهار"
+            ],
+            "answer": "شجرة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «شجرة»؟",
+            "options": [
+              "tree",
+              "trees",
+              "yard",
+              "flowers"
+            ],
+            "answer": "tree",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى trees؟",
+            "options": [
+              "أشجار",
+              "شجرة",
+              "ساحة",
+              "أزهار"
+            ],
+            "answer": "أشجار",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "tree",
+            "right_ar": "شجرة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "trees",
+            "right_ar": "أشجار",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "yard",
+            "right_ar": "ساحة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "flowers",
+            "right_ar": "أزهار",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "garden",
+            "right_ar": "حديقة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "tap",
+            "right_ar": "صنبور",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "toilet",
+            "right_ar": "مرحاض",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "library",
+            "right_ar": "مكتبة",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -725,7 +1013,7 @@
       "mini_quiz": {
         "id": "u2_s1_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit2/section1/tool/4AP_U2_S1_L03_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -924,9 +1212,105 @@
             ],
             "answer": "computer",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى desk and chair؟",
+            "options": [
+              "طاولة وكرسي",
+              "طاولة مدرسية",
+              "خريطة",
+              "سبورة"
+            ],
+            "answer": "طاولة وكرسي",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «طاولة وكرسي»؟",
+            "options": [
+              "desk and chair",
+              "desk",
+              "map",
+              "board"
+            ],
+            "answer": "desk and chair",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى desk؟",
+            "options": [
+              "طاولة مدرسية",
+              "طاولة وكرسي",
+              "خريطة",
+              "سبورة"
+            ],
+            "answer": "طاولة مدرسية",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "desk and chair",
+            "right_ar": "طاولة وكرسي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "desk",
+            "right_ar": "طاولة مدرسية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "map",
+            "right_ar": "خريطة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "board",
+            "right_ar": "سبورة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "computer",
+            "right_ar": "حاسوب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bookcase",
+            "right_ar": "خزانة كتب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "lockers",
+            "right_ar": "خزائن",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "classroom",
+            "right_ar": "قسم / قاعة الدراسة",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -953,7 +1337,7 @@
       "mini_quiz": {
         "id": "u2_s1_l4_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit2/section1/tool/4AP_U2_S1_L04_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -1129,9 +1513,144 @@
             ],
             "answer": "she",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى I؟",
+            "options": [
+              "أنا",
+              "أنت",
+              "هو",
+              "هي"
+            ],
+            "answer": "أنا",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «أنا»؟",
+            "options": [
+              "I",
+              "you",
+              "he",
+              "she"
+            ],
+            "answer": "I",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى you؟",
+            "options": [
+              "أنت",
+              "أنا",
+              "هو",
+              "هي"
+            ],
+            "answer": "أنت",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «أنت»؟",
+            "options": [
+              "you",
+              "I",
+              "he",
+              "she"
+            ],
+            "answer": "you",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى he؟",
+            "options": [
+              "هو",
+              "أنا",
+              "أنت",
+              "هي"
+            ],
+            "answer": "هو",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «هو»؟",
+            "options": [
+              "he",
+              "I",
+              "you",
+              "she"
+            ],
+            "answer": "he",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "I",
+            "right_ar": "أنا",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "you",
+            "right_ar": "أنت",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "he",
+            "right_ar": "هو",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "she",
+            "right_ar": "هي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "it",
+            "right_ar": "هو / هي لغير العاقل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "we",
+            "right_ar": "نحن",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "they",
+            "right_ar": "هم / هن",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "friend",
+            "right_ar": "صديق",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -1158,7 +1677,7 @@
       "mini_quiz": {
         "id": "u2_s1_l5_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 10
+        "total_points": 80
       },
       "source_tool_file": "unit2/section1/tool/4AP_U2_S1_L05_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -1224,7 +1743,7 @@
         },
         {
           "word_en": "large",
-          "meaning_ar": "كبير"
+          "meaning_ar": "كبير / واسع"
         },
         {
           "word_en": "many",
@@ -1385,9 +1904,105 @@
             ],
             "answer": "schoolyard",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى school؟",
+            "options": [
+              "مدرسة",
+              "كبير",
+              "جميل / لطيف",
+              "قسم / قاعة الدراسة"
+            ],
+            "answer": "مدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مدرسة»؟",
+            "options": [
+              "school",
+              "big",
+              "nice",
+              "classroom"
+            ],
+            "answer": "school",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى big؟",
+            "options": [
+              "كبير",
+              "مدرسة",
+              "جميل / لطيف",
+              "قسم / قاعة الدراسة"
+            ],
+            "answer": "كبير",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "school",
+            "right_ar": "مدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "big",
+            "right_ar": "كبير",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "nice",
+            "right_ar": "جميل / لطيف",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "classroom",
+            "right_ar": "قسم / قاعة الدراسة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "schoolyard",
+            "right_ar": "ساحة المدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "canteen",
+            "right_ar": "مطعم المدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "computer room",
+            "right_ar": "قاعة الإعلام الآلي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "flowers",
+            "right_ar": "أزهار",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -1414,7 +2029,7 @@
       "mini_quiz": {
         "id": "u2_s1_l6_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit2/section1/tool/4AP_U2_S1_L06_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -1594,9 +2209,105 @@
             ],
             "answer": "Schoolyard",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Classroom؟",
+            "options": [
+              "قسم / قاعة الدراسة",
+              "قاعة الأساتذة",
+              "مكتبة",
+              "مطعم المدرسة"
+            ],
+            "answer": "قسم / قاعة الدراسة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «قسم / قاعة الدراسة»؟",
+            "options": [
+              "Classroom",
+              "Staffroom",
+              "Library",
+              "Canteen"
+            ],
+            "answer": "Classroom",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Staffroom؟",
+            "options": [
+              "قاعة الأساتذة",
+              "قسم / قاعة الدراسة",
+              "مكتبة",
+              "مطعم المدرسة"
+            ],
+            "answer": "قاعة الأساتذة",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Classroom",
+            "right_ar": "قسم / قاعة الدراسة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Staffroom",
+            "right_ar": "قاعة الأساتذة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Library",
+            "right_ar": "مكتبة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Canteen",
+            "right_ar": "مطعم المدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Schoolyard",
+            "right_ar": "ساحة المدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Computer Room",
+            "right_ar": "قاعة الإعلام الآلي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Headmaster's Office",
+            "right_ar": "مكتب المدير",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Toilets",
+            "right_ar": "مراحيض",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -1623,7 +2334,7 @@
       "mini_quiz": {
         "id": "u2_s1_l7_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit2/section1/tool/4AP_U2_S1_L07_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -1821,9 +2532,105 @@
             ],
             "answer": "headmaster's office",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى classroom؟",
+            "options": [
+              "قسم / قاعة الدراسة",
+              "قسمي",
+              "القسم 2",
+              "القسم 3"
+            ],
+            "answer": "قسم / قاعة الدراسة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «قسم / قاعة الدراسة»؟",
+            "options": [
+              "classroom",
+              "my classroom",
+              "Classroom 2",
+              "Classroom 3"
+            ],
+            "answer": "classroom",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى my classroom؟",
+            "options": [
+              "قسمي",
+              "قسم / قاعة الدراسة",
+              "القسم 2",
+              "القسم 3"
+            ],
+            "answer": "قسمي",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "classroom",
+            "right_ar": "قسم / قاعة الدراسة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "my classroom",
+            "right_ar": "قسمي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Classroom 2",
+            "right_ar": "القسم 2",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Classroom 3",
+            "right_ar": "القسم 3",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "headmaster's office",
+            "right_ar": "مكتب المدير",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "staffroom",
+            "right_ar": "قاعة الأساتذة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "schoolyard",
+            "right_ar": "ساحة المدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "canteen",
+            "right_ar": "مطعم المدرسة",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -1850,7 +2657,7 @@
       "mini_quiz": {
         "id": "u2_s2_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit2/section2/tool/4AP_U2_S2_L01_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -2045,9 +2852,105 @@
             ],
             "answer": "brother",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى there؟",
+            "options": [
+              "هناك",
+              "هذا / هذه",
+              "أب",
+              "أم"
+            ],
+            "answer": "هناك",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «هناك»؟",
+            "options": [
+              "there",
+              "this",
+              "father",
+              "mother"
+            ],
+            "answer": "there",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى this؟",
+            "options": [
+              "هذا / هذه",
+              "هناك",
+              "أب",
+              "أم"
+            ],
+            "answer": "هذا / هذه",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "there",
+            "right_ar": "هناك",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "this",
+            "right_ar": "هذا / هذه",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "father",
+            "right_ar": "أب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "mother",
+            "right_ar": "أم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "brother",
+            "right_ar": "أخ",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "three",
+            "right_ar": "ثلاثة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "think",
+            "right_ar": "يفكر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "thank you",
+            "right_ar": "شكرًا لك",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -2074,7 +2977,7 @@
       "mini_quiz": {
         "id": "u2_s2_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit2/section2/tool/4AP_U2_S2_L02_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -2253,9 +3156,84 @@
             ],
             "answer": "right",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى ball؟",
+            "options": [
+              "كرة",
+              "صندوق",
+              "طريق",
+              "يسار"
+            ],
+            "answer": "كرة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «كرة»؟",
+            "options": [
+              "ball",
+              "box",
+              "road",
+              "left"
+            ],
+            "answer": "ball",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى box؟",
+            "options": [
+              "صندوق",
+              "كرة",
+              "طريق",
+              "يسار"
+            ],
+            "answer": "صندوق",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "ball",
+            "right_ar": "كرة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "box",
+            "right_ar": "صندوق",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "road",
+            "right_ar": "طريق",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "left",
+            "right_ar": "يسار",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "right",
+            "right_ar": "يمين",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -2282,7 +3260,7 @@
       "mini_quiz": {
         "id": "u2_s2_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 65
       },
       "source_tool_file": "unit2/section2/tool/4AP_U2_S2_L03_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -2467,9 +3445,91 @@
             ],
             "answer": "staffroom",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى canteen؟",
+            "options": [
+              "مطعم المدرسة",
+              "مكتبة",
+              "قاعة الإعلام الآلي",
+              "قسم / قاعة الدراسة"
+            ],
+            "answer": "مطعم المدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مطعم المدرسة»؟",
+            "options": [
+              "canteen",
+              "library",
+              "computer room",
+              "classroom"
+            ],
+            "answer": "canteen",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى library؟",
+            "options": [
+              "مكتبة",
+              "مطعم المدرسة",
+              "قاعة الإعلام الآلي",
+              "قسم / قاعة الدراسة"
+            ],
+            "answer": "مكتبة",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "canteen",
+            "right_ar": "مطعم المدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "library",
+            "right_ar": "مكتبة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "computer room",
+            "right_ar": "قاعة الإعلام الآلي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "classroom",
+            "right_ar": "قسم / قاعة الدراسة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "staffroom",
+            "right_ar": "قاعة الأساتذة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "school",
+            "right_ar": "مدرسة",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -2496,7 +3556,7 @@
       "mini_quiz": {
         "id": "u2_s2_l4_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 70
       },
       "source_tool_file": "unit2/section2/tool/4AP_U2_S2_L04_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -2704,9 +3764,105 @@
             ],
             "answer": "On the left",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Small؟",
+            "options": [
+              "صغير",
+              "جميل / لطيف",
+              "بجانب",
+              "مقابل"
+            ],
+            "answer": "صغير",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «صغير»؟",
+            "options": [
+              "Small",
+              "Nice",
+              "Next to",
+              "Opposite"
+            ],
+            "answer": "Small",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Nice؟",
+            "options": [
+              "جميل / لطيف",
+              "صغير",
+              "بجانب",
+              "مقابل"
+            ],
+            "answer": "جميل / لطيف",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Small",
+            "right_ar": "صغير",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Nice",
+            "right_ar": "جميل / لطيف",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Next to",
+            "right_ar": "بجانب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Opposite",
+            "right_ar": "مقابل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "On the left",
+            "right_ar": "على اليسار",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "On the right",
+            "right_ar": "على اليمين",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Behind",
+            "right_ar": "خلف",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "In front of",
+            "right_ar": "أمام",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -2733,7 +3889,7 @@
       "mini_quiz": {
         "id": "u2_s2_l5_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit2/section2/tool/4AP_U2_S2_L05_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",

@@ -80,12 +80,8 @@
           "meaning_ar": "غرفة الدراسة"
         },
         {
-          "word_en": "parts_of_house",
-          "meaning_ar": "مفردة مستهدفة في الدرس"
-        },
-        {
           "word_en": "furniture",
-          "meaning_ar": "مفردة مستهدفة في الدرس"
+          "meaning_ar": "أثاث"
         }
       ],
       "structures": [],
@@ -275,18 +271,286 @@
             "points": 5
           },
           {
-            "id": "gen_mcq021",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "_____ three toilets.",
+            "question_ar": "ما معنى house؟",
             "options": [
-              "There is",
-              "There are"
+              "منزل",
+              "غرفة النوم",
+              "غرفة الجلوس",
+              "مطبخ"
             ],
-            "answer": "There are",
+            "answer": "منزل",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «منزل»؟",
+            "options": [
+              "house",
+              "bedroom",
+              "living room",
+              "kitchen"
+            ],
+            "answer": "house",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى bedroom؟",
+            "options": [
+              "غرفة النوم",
+              "منزل",
+              "غرفة الجلوس",
+              "مطبخ"
+            ],
+            "answer": "غرفة النوم",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «غرفة النوم»؟",
+            "options": [
+              "bedroom",
+              "house",
+              "living room",
+              "kitchen"
+            ],
+            "answer": "bedroom",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى living room؟",
+            "options": [
+              "غرفة الجلوس",
+              "منزل",
+              "غرفة النوم",
+              "مطبخ"
+            ],
+            "answer": "غرفة الجلوس",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «غرفة الجلوس»؟",
+            "options": [
+              "living room",
+              "house",
+              "bedroom",
+              "kitchen"
+            ],
+            "answer": "living room",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى kitchen؟",
+            "options": [
+              "مطبخ",
+              "منزل",
+              "غرفة النوم",
+              "غرفة الجلوس"
+            ],
+            "answer": "مطبخ",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مطبخ»؟",
+            "options": [
+              "kitchen",
+              "house",
+              "bedroom",
+              "living room"
+            ],
+            "answer": "kitchen",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_05",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى bathroom؟",
+            "options": [
+              "حمّام",
+              "منزل",
+              "غرفة النوم",
+              "غرفة الجلوس"
+            ],
+            "answer": "حمّام",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_05",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «حمّام»؟",
+            "options": [
+              "bathroom",
+              "house",
+              "bedroom",
+              "living room"
+            ],
+            "answer": "bathroom",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_06",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى dining room؟",
+            "options": [
+              "غرفة الطعام",
+              "منزل",
+              "غرفة النوم",
+              "غرفة الجلوس"
+            ],
+            "answer": "غرفة الطعام",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_06",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «غرفة الطعام»؟",
+            "options": [
+              "dining room",
+              "house",
+              "bedroom",
+              "living room"
+            ],
+            "answer": "dining room",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_07",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى garage؟",
+            "options": [
+              "مرأب",
+              "منزل",
+              "غرفة النوم",
+              "غرفة الجلوس"
+            ],
+            "answer": "مرأب",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_07",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مرأب»؟",
+            "options": [
+              "garage",
+              "house",
+              "bedroom",
+              "living room"
+            ],
+            "answer": "garage",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_08",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى garden؟",
+            "options": [
+              "حديقة",
+              "منزل",
+              "غرفة النوم",
+              "غرفة الجلوس"
+            ],
+            "answer": "حديقة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_08",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «حديقة»؟",
+            "options": [
+              "garden",
+              "house",
+              "bedroom",
+              "living room"
+            ],
+            "answer": "garden",
             "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "house",
+            "right_ar": "منزل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bedroom",
+            "right_ar": "غرفة النوم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "living room",
+            "right_ar": "غرفة الجلوس",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "kitchen",
+            "right_ar": "مطبخ",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bathroom",
+            "right_ar": "حمّام",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "dining room",
+            "right_ar": "غرفة الطعام",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "garage",
+            "right_ar": "مرأب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "garden",
+            "right_ar": "حديقة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_09",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "hallway",
+            "right_ar": "رواق",
+            "points": 5
+          },
+          {
+            "id": "auto_match_10",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "stairs",
+            "right_ar": "سلالم",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [
           {
@@ -358,7 +622,7 @@
       "mini_quiz": {
         "id": "u3_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 110
+        "total_points": 145
       },
       "source_tool_file": "educational_tool/Unit_03/3AP_Unit3_Lesson1_Parts_of_the_House_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -498,28 +762,6 @@
             "points": 5
           },
           {
-            "id": "gen_mcq003",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "opposite",
-              "next to"
-            ],
-            "answer": "opposite",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq005",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "next to",
-              "opposite"
-            ],
-            "answer": "next to",
-            "points": 5
-          },
-          {
             "id": "gen_mcq007",
             "instruction_ar": "اختر الإجابة الصحيحة.",
             "question_ar": "Where's she?",
@@ -556,43 +798,89 @@
             "points": 5
           },
           {
-            "id": "gen_mcq010",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى bedroom؟",
             "options": [
-              "next to",
-              "opposite",
-              "in"
+              "غرفة النوم",
+              "حمّام",
+              "غرفة الجلوس",
+              "غرفة الطعام"
             ],
-            "answer": "next to",
+            "answer": "غرفة النوم",
             "points": 5
           },
           {
-            "id": "gen_mcq011",
+            "id": "auto_vocab_en_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «غرفة النوم»؟",
             "options": [
-              "next to",
-              "opposite",
-              "under"
+              "bedroom",
+              "bathroom",
+              "living room",
+              "dining room"
             ],
-            "answer": "opposite",
+            "answer": "bedroom",
             "points": 5
           },
           {
-            "id": "gen_mcq012",
+            "id": "auto_vocab_mcq_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى bathroom؟",
             "options": [
-              "She's in the bedroom.",
-              "She's in the kitchen.",
-              "He's in the bathroom."
+              "حمّام",
+              "غرفة النوم",
+              "غرفة الجلوس",
+              "غرفة الطعام"
             ],
-            "answer": "She's in the bedroom.",
+            "answer": "حمّام",
             "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bedroom",
+            "right_ar": "غرفة النوم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bathroom",
+            "right_ar": "حمّام",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "living room",
+            "right_ar": "غرفة الجلوس",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "dining room",
+            "right_ar": "غرفة الطعام",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "next to",
+            "right_ar": "بجانب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "opposite",
+            "right_ar": "مقابل",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [
           {
@@ -615,7 +903,7 @@
       "mini_quiz": {
         "id": "u3_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 60
+        "total_points": 80
       },
       "source_tool_file": "educational_tool/Unit_03/3AP_Unit3_Lesson02_My_House_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -722,29 +1010,6 @@
       "exercises": {
         "multiple_choice": [
           {
-            "id": "u3_l3_mc_001",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Algiers",
-              "London",
-              "Paris"
-            ],
-            "answer": "London",
-            "points": 1
-          },
-          {
-            "id": "u3_l3_mc_002",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "a house",
-              "a flat"
-            ],
-            "answer": "a house",
-            "points": 1
-          },
-          {
             "id": "gen_mcq003",
             "instruction_ar": "اختر الإجابة الصحيحة.",
             "question_ar": "Adam lives in:",
@@ -780,31 +1045,129 @@
             "points": 5
           },
           {
-            "id": "gen_mcq006",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى house؟",
             "options": [
-              "next to the kitchen",
-              "opposite the kitchen",
-              "next to the bathroom"
+              "منزل",
+              "غرفة نوم",
+              "غرفة الجلوس",
+              "غرفة الطعام"
             ],
-            "answer": "next to the kitchen",
+            "answer": "منزل",
             "points": 5
           },
           {
-            "id": "gen_mcq007",
+            "id": "auto_vocab_en_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «منزل»؟",
             "options": [
-              "opposite the living room",
-              "next to the living room",
-              "opposite the bathroom"
+              "house",
+              "bedroom",
+              "living room",
+              "dining room"
             ],
-            "answer": "opposite the living room",
+            "answer": "house",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى bedroom؟",
+            "options": [
+              "غرفة نوم",
+              "منزل",
+              "غرفة الجلوس",
+              "غرفة الطعام"
+            ],
+            "answer": "غرفة نوم",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «غرفة نوم»؟",
+            "options": [
+              "bedroom",
+              "house",
+              "living room",
+              "dining room"
+            ],
+            "answer": "bedroom",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى living room؟",
+            "options": [
+              "غرفة الجلوس",
+              "منزل",
+              "غرفة نوم",
+              "غرفة الطعام"
+            ],
+            "answer": "غرفة الجلوس",
             "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "house",
+            "right_ar": "منزل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bedroom",
+            "right_ar": "غرفة نوم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "living room",
+            "right_ar": "غرفة الجلوس",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "dining room",
+            "right_ar": "غرفة الطعام",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "kitchen",
+            "right_ar": "مطبخ",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bathroom",
+            "right_ar": "حمام",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "next to",
+            "right_ar": "بجانب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "opposite",
+            "right_ar": "مقابل",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": []
@@ -812,7 +1175,7 @@
       "mini_quiz": {
         "id": "u3_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 27
+        "total_points": 80
       },
       "source_tool_file": "educational_tool/Unit_03/3AP_Unit3_Lesson03_My_House_Reading_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -918,115 +1281,168 @@
       "exercises": {
         "multiple_choice": [
           {
-            "id": "gen_mcq001",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى bin؟",
+            "options": [
+              "سلة مهملات",
+              "سرير",
+              "فطيرة",
+              "قلم"
+            ],
+            "answer": "سلة مهملات",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «سلة مهملات»؟",
             "options": [
               "bin",
               "bed",
-              "bee"
+              "pie",
+              "pen"
             ],
             "answer": "bin",
             "points": 5
           },
           {
-            "id": "gen_mcq002",
+            "id": "auto_vocab_mcq_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى bed؟",
+            "options": [
+              "سرير",
+              "سلة مهملات",
+              "فطيرة",
+              "قلم"
+            ],
+            "answer": "سرير",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «سرير»؟",
             "options": [
               "bed",
-              "red",
-              "bin"
+              "bin",
+              "pie",
+              "pen"
             ],
             "answer": "bed",
             "points": 5
           },
           {
-            "id": "gen_mcq003",
+            "id": "auto_vocab_mcq_03",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى pie؟",
+            "options": [
+              "فطيرة",
+              "سلة مهملات",
+              "سرير",
+              "قلم"
+            ],
+            "answer": "فطيرة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «فطيرة»؟",
             "options": [
               "pie",
-              "pear",
+              "bin",
+              "bed",
               "pen"
             ],
             "answer": "pie",
             "points": 5
           },
           {
-            "id": "gen_mcq004",
+            "id": "auto_vocab_mcq_04",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى pen؟",
+            "options": [
+              "قلم",
+              "سلة مهملات",
+              "سرير",
+              "فطيرة"
+            ],
+            "answer": "قلم",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «قلم»؟",
             "options": [
               "pen",
-              "pear",
+              "bin",
+              "bed",
               "pie"
             ],
             "answer": "pen",
             "points": 5
-          },
+          }
+        ],
+        "matching": [
           {
-            "id": "gen_mcq005",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "bull",
-              "bear",
-              "bin"
-            ],
-            "answer": "bull",
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bin",
+            "right_ar": "سلة مهملات",
             "points": 5
           },
           {
-            "id": "gen_mcq006",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "bear",
-              "bee",
-              "bed"
-            ],
-            "answer": "bear",
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bed",
+            "right_ar": "سرير",
             "points": 5
           },
           {
-            "id": "gen_mcq007",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "pear",
-              "pie",
-              "pen"
-            ],
-            "answer": "pear",
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "pie",
+            "right_ar": "فطيرة",
             "points": 5
           },
           {
-            "id": "gen_mcq008",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "bee",
-              "bear",
-              "bed"
-            ],
-            "answer": "bee",
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "pen",
+            "right_ar": "قلم",
             "points": 5
           },
           {
-            "id": "gen_mcq009",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "red",
-              "bed",
-              "bin"
-            ],
-            "answer": "red",
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bull",
+            "right_ar": "ثور",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bear",
+            "right_ar": "دب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "pear",
+            "right_ar": "إجاص",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bee",
+            "right_ar": "نحلة",
             "points": 5
           }
         ],
-        "matching": [],
         "true_false": [],
         "fill_blanks": [
           {
@@ -1070,7 +1486,7 @@
       "mini_quiz": {
         "id": "u3_l4_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 70
+        "total_points": 105
       },
       "source_tool_file": "educational_tool/Unit_03/3AP_Unit3_Lesson04_My_Phonics_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -1098,152 +1514,7 @@
       "reading": null,
       "listening_prompts": [],
       "exercises": {
-        "multiple_choice": [
-          {
-            "id": "gen_mcq001",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "N",
-            "options": [
-              "n",
-              "m",
-              "h"
-            ],
-            "answer": "n",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq002",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "P",
-            "options": [
-              "p",
-              "b",
-              "q"
-            ],
-            "answer": "p",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq003",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "R",
-            "options": [
-              "r",
-              "n",
-              "p"
-            ],
-            "answer": "r",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq004",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "n",
-            "options": [
-              "N",
-              "M",
-              "H"
-            ],
-            "answer": "N",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq005",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "p",
-            "options": [
-              "P",
-              "B",
-              "R"
-            ],
-            "answer": "P",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq006",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "r",
-            "options": [
-              "R",
-              "P",
-              "N"
-            ],
-            "answer": "R",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq007",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "n",
-              "p",
-              "r"
-            ],
-            "answer": "n",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq008",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "r",
-              "p",
-              "n"
-            ],
-            "answer": "p",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq009",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "p",
-              "n",
-              "r"
-            ],
-            "answer": "r",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq010",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "N",
-              "P",
-              "R"
-            ],
-            "answer": "N",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq011",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "R",
-              "P",
-              "N"
-            ],
-            "answer": "P",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq012",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "P",
-              "N",
-              "R"
-            ],
-            "answer": "R",
-            "points": 5
-          }
-        ],
+        "multiple_choice": [],
         "matching": [],
         "true_false": [],
         "fill_blanks": [],
@@ -1252,7 +1523,7 @@
       "mini_quiz": {
         "id": "u3_l5_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 60
+        "total_points": 0
       },
       "source_tool_file": "educational_tool/Unit_03/3AP_Unit3_Lesson05_My_Handwriting_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",

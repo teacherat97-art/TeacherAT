@@ -151,7 +151,112 @@
         }
       ],
       "exercises": {
-        "multiple_choice": [],
+        "multiple_choice": [
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Look؟",
+            "options": [
+              "انظر",
+              "اقرأ",
+              "جد / ابحث",
+              "اكتب"
+            ],
+            "answer": "انظر",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «انظر»؟",
+            "options": [
+              "Look",
+              "Read",
+              "Find",
+              "Write"
+            ],
+            "answer": "Look",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Read؟",
+            "options": [
+              "اقرأ",
+              "انظر",
+              "جد / ابحث",
+              "اكتب"
+            ],
+            "answer": "اقرأ",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «اقرأ»؟",
+            "options": [
+              "Read",
+              "Look",
+              "Find",
+              "Write"
+            ],
+            "answer": "Read",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Find؟",
+            "options": [
+              "جد / ابحث",
+              "انظر",
+              "اقرأ",
+              "اكتب"
+            ],
+            "answer": "جد / ابحث",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «جد / ابحث»؟",
+            "options": [
+              "Find",
+              "Look",
+              "Read",
+              "Write"
+            ],
+            "answer": "Find",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Write؟",
+            "options": [
+              "اكتب",
+              "انظر",
+              "اقرأ",
+              "جد / ابحث"
+            ],
+            "answer": "اكتب",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «اكتب»؟",
+            "options": [
+              "Write",
+              "Look",
+              "Read",
+              "Find"
+            ],
+            "answer": "Write",
+            "points": 5
+          }
+        ],
         "matching": [
           {
             "id": "auto_match_01",
@@ -236,7 +341,7 @@
       "mini_quiz": {
         "id": "pre_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 40
+        "total_points": 80
       },
       "source_tool_file": "preliminary/tool/4AP_PRE_L01_tool.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -307,7 +412,7 @@
       "structures": [
         {
           "sentence_en": "Hi! What’s your name?",
-          "meaning_ar": "سؤال نموذجي مستهدف في درس «التحيات والتعارف»."
+          "meaning_ar": "مرحبًا! ما اسمك؟"
         },
         {
           "sentence_en": "My name is Amir.",
@@ -370,19 +475,115 @@
         }
       ],
       "exercises": {
-        "multiple_choice": [],
+        "multiple_choice": [
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Hello!؟",
+            "options": [
+              "مرحبًا!",
+              "صباح الخير",
+              "تحية بعد الظهر",
+              "مساء الخير"
+            ],
+            "answer": "مرحبًا!",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مرحبًا!»؟",
+            "options": [
+              "Hello!",
+              "Hi!",
+              "Good morning",
+              "Good afternoon"
+            ],
+            "answer": "Hello!",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Hi!؟",
+            "options": [
+              "مرحبًا!",
+              "صباح الخير",
+              "تحية بعد الظهر",
+              "مساء الخير"
+            ],
+            "answer": "مرحبًا!",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مرحبًا!»؟",
+            "options": [
+              "Hi!",
+              "Hello!",
+              "Good morning",
+              "Good afternoon"
+            ],
+            "answer": "Hi!",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Good morning؟",
+            "options": [
+              "صباح الخير",
+              "مرحبًا!",
+              "تحية بعد الظهر"
+            ],
+            "answer": "صباح الخير",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «صباح الخير»؟",
+            "options": [
+              "Good morning",
+              "Hello!",
+              "Hi!",
+              "Good afternoon"
+            ],
+            "answer": "Good morning",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Good afternoon؟",
+            "options": [
+              "تحية بعد الظهر",
+              "مرحبًا!",
+              "صباح الخير"
+            ],
+            "answer": "تحية بعد الظهر",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «تحية بعد الظهر»؟",
+            "options": [
+              "Good afternoon",
+              "Hello!",
+              "Hi!",
+              "Good morning"
+            ],
+            "answer": "Good afternoon",
+            "points": 5
+          }
+        ],
         "matching": [
           {
             "id": "auto_match_01",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "Hello!",
-            "right_ar": "مرحبًا!",
-            "points": 5
-          },
-          {
-            "id": "auto_match_02",
-            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
-            "left_en": "Hi!",
             "right_ar": "مرحبًا!",
             "points": 5
           },
@@ -420,13 +621,6 @@
             "left_en": "Goodbye",
             "right_ar": "إلى اللقاء",
             "points": 5
-          },
-          {
-            "id": "auto_match_08",
-            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
-            "left_en": "Bye",
-            "right_ar": "إلى اللقاء",
-            "points": 5
           }
         ],
         "true_false": [],
@@ -455,7 +649,7 @@
       "mini_quiz": {
         "id": "pre_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 40
+        "total_points": 80
       },
       "source_tool_file": "preliminary/tool/4AP_PRE_L02_tool.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -514,7 +708,7 @@
       "structures": [
         {
           "sentence_en": "Who is this?",
-          "meaning_ar": "سؤال نموذجي مستهدف في درس «أفراد الأسرة والألوان»."
+          "meaning_ar": "من هذا؟"
         },
         {
           "sentence_en": "This is my brother.",
@@ -522,7 +716,7 @@
         },
         {
           "sentence_en": "What colour is it?",
-          "meaning_ar": "سؤال نموذجي مستهدف في درس «أفراد الأسرة والألوان»."
+          "meaning_ar": "ما لونه؟"
         },
         {
           "sentence_en": "It is green.",
@@ -573,7 +767,112 @@
         }
       ],
       "exercises": {
-        "multiple_choice": [],
+        "multiple_choice": [
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى father؟",
+            "options": [
+              "أب",
+              "أم",
+              "أخ",
+              "أخت"
+            ],
+            "answer": "أب",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «أب»؟",
+            "options": [
+              "father",
+              "mother",
+              "brother",
+              "sister"
+            ],
+            "answer": "father",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى mother؟",
+            "options": [
+              "أم",
+              "أب",
+              "أخ",
+              "أخت"
+            ],
+            "answer": "أم",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «أم»؟",
+            "options": [
+              "mother",
+              "father",
+              "brother",
+              "sister"
+            ],
+            "answer": "mother",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى brother؟",
+            "options": [
+              "أخ",
+              "أب",
+              "أم",
+              "أخت"
+            ],
+            "answer": "أخ",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «أخ»؟",
+            "options": [
+              "brother",
+              "father",
+              "mother",
+              "sister"
+            ],
+            "answer": "brother",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى sister؟",
+            "options": [
+              "أخت",
+              "أب",
+              "أم",
+              "أخ"
+            ],
+            "answer": "أخت",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «أخت»؟",
+            "options": [
+              "sister",
+              "father",
+              "mother",
+              "brother"
+            ],
+            "answer": "sister",
+            "points": 5
+          }
+        ],
         "matching": [
           {
             "id": "auto_match_01",
@@ -658,7 +957,7 @@
       "mini_quiz": {
         "id": "pre_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 40
+        "total_points": 80
       },
       "source_tool_file": "preliminary/tool/4AP_PRE_L03_tool.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -806,7 +1105,7 @@
       "structures": [
         {
           "sentence_en": "What number is this?",
-          "meaning_ar": "سؤال نموذجي مستهدف في درس «الأعداد من 1 إلى 30»."
+          "meaning_ar": "ما هذا العدد؟"
         },
         {
           "sentence_en": "It is twenty-six.",
@@ -857,7 +1156,112 @@
         }
       ],
       "exercises": {
-        "multiple_choice": [],
+        "multiple_choice": [
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى one؟",
+            "options": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "answer": "1",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «1»؟",
+            "options": [
+              "one",
+              "two",
+              "three",
+              "four"
+            ],
+            "answer": "one",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى two؟",
+            "options": [
+              "2",
+              "1",
+              "3",
+              "4"
+            ],
+            "answer": "2",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «2»؟",
+            "options": [
+              "two",
+              "one",
+              "three",
+              "four"
+            ],
+            "answer": "two",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى three؟",
+            "options": [
+              "3",
+              "1",
+              "2",
+              "4"
+            ],
+            "answer": "3",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «3»؟",
+            "options": [
+              "three",
+              "one",
+              "two",
+              "four"
+            ],
+            "answer": "three",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى four؟",
+            "options": [
+              "4",
+              "1",
+              "2",
+              "3"
+            ],
+            "answer": "4",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «4»؟",
+            "options": [
+              "four",
+              "one",
+              "two",
+              "three"
+            ],
+            "answer": "four",
+            "points": 5
+          }
+        ],
         "matching": [
           {
             "id": "auto_match_01",
@@ -936,7 +1340,7 @@
       "mini_quiz": {
         "id": "pre_l4_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 40
+        "total_points": 80
       },
       "source_tool_file": "preliminary/tool/4AP_PRE_L04_tool.json",
       "schema_version": "teacherat_platform_lesson_v3"

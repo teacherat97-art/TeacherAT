@@ -140,7 +140,7 @@
           {
             "id": "mcq01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "You meet your friend in the morning. What do you say?",
             "options": [
               "Good morning",
               "Good night",
@@ -152,7 +152,7 @@
           {
             "id": "mcq02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "Choose the correct answer: How are you?",
             "options": [
               "I am fine, thanks.",
               "Goodbye.",
@@ -164,7 +164,7 @@
           {
             "id": "mcq03",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "Choose a farewell.",
             "options": [
               "Bye",
               "Hello",
@@ -176,7 +176,7 @@
           {
             "id": "mcq04",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "What do you say before sleeping?",
             "options": [
               "Good night",
               "Good afternoon",
@@ -186,67 +186,102 @@
             "points": 5
           },
           {
-            "id": "gen_mcq005",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Hi!؟",
             "options": [
+              "مرحبًا!",
+              "صباح الخير",
+              "مساء الخير / تحية بعد الظهر",
+              "مساء الخير"
+            ],
+            "answer": "مرحبًا!",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مرحبًا!»؟",
+            "options": [
+              "Hi!",
+              "Hello!",
               "Good morning",
-              "Good night",
-              "Goodbye"
+              "Good afternoon"
             ],
-            "answer": "Good morning",
+            "answer": "Hi!",
             "points": 5
           },
           {
-            "id": "gen_mcq006",
+            "id": "auto_vocab_mcq_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Hello!؟",
             "options": [
-              "I am fine, thanks.",
-              "Goodbye.",
-              "What is your name?"
+              "مرحبًا!",
+              "صباح الخير",
+              "مساء الخير / تحية بعد الظهر",
+              "مساء الخير"
             ],
-            "answer": "I am fine, thanks.",
+            "answer": "مرحبًا!",
             "points": 5
           },
           {
-            "id": "gen_mcq007",
+            "id": "auto_vocab_en_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مرحبًا!»؟",
             "options": [
-              "Bye",
-              "Hello",
-              "Good morning"
+              "Hello!",
+              "Hi!",
+              "Good morning",
+              "Good afternoon"
             ],
-            "answer": "Bye",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq008",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Good night",
-              "Good afternoon",
-              "Hi"
-            ],
-            "answer": "Good night",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq013",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Nice to meet you",
-              "How are you",
-              "Bye"
-            ],
-            "answer": "Nice to meet you",
+            "answer": "Hello!",
             "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Hi!",
+            "right_ar": "مرحبًا!",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Good morning",
+            "right_ar": "صباح الخير",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Good afternoon",
+            "right_ar": "مساء الخير / تحية بعد الظهر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Good evening",
+            "right_ar": "مساء الخير",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Good night",
+            "right_ar": "تصبح على خير",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Goodbye",
+            "right_ar": "إلى اللقاء",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [
           {
@@ -276,34 +311,6 @@
             "sentence_en": "Nice to _____ you!",
             "answer": "meet",
             "points": 5
-          },
-          {
-            "id": "fill01",
-            "instruction_ar": "أكمل الفراغ.",
-            "sentence_en": "How are you? — I am _____, thanks.",
-            "answer": "fine",
-            "points": 5
-          },
-          {
-            "id": "fill02",
-            "instruction_ar": "أكمل الفراغ.",
-            "sentence_en": "What is your _____?",
-            "answer": "name",
-            "points": 5
-          },
-          {
-            "id": "fill03",
-            "instruction_ar": "أكمل الفراغ.",
-            "sentence_en": "Good _____.",
-            "answer": "night",
-            "points": 5
-          },
-          {
-            "id": "fill04",
-            "instruction_ar": "أكمل الفراغ.",
-            "sentence_en": "Nice to _____ you!",
-            "answer": "meet",
-            "points": 5
           }
         ],
         "writing": [
@@ -330,7 +337,7 @@
       "mini_quiz": {
         "id": "pre_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 85
+        "total_points": 100
       },
       "source_tool_file": "00_Preliminary/TeacherAT_5AP_Preliminary_Lesson01_Greetings_and_Farewells_v3.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -393,7 +400,16 @@
           "meaning_ar": "العاشر"
         }
       ],
-      "structures": [],
+      "structures": [
+        {
+          "sentence_en": "1st = first, 2nd = second, 3rd = third",
+          "meaning_ar": "للأول والثاني والثالث صيغ خاصة."
+        },
+        {
+          "sentence_en": "4th–10th",
+          "meaning_ar": "تستعمل الأعداد الترتيبية لتحديد ترتيب شخص أو شيء في صف أو سباق."
+        }
+      ],
       "reading": null,
       "listening_prompts": [
         {
@@ -442,7 +458,7 @@
           {
             "id": "mcq01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "Which is 1st?",
             "options": [
               "first",
               "second",
@@ -454,7 +470,7 @@
           {
             "id": "mcq02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "Which is 5th?",
             "options": [
               "fifth",
               "fourth",
@@ -466,7 +482,7 @@
           {
             "id": "mcq03",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "Which short form means 'eighth'?",
             "options": [
               "8th",
               "7th",
@@ -476,55 +492,129 @@
             "points": 5
           },
           {
-            "id": "gen_mcq004",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى first؟",
+            "options": [
+              "الأول",
+              "الثاني",
+              "الثالث",
+              "الرابع"
+            ],
+            "answer": "الأول",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «الأول»؟",
             "options": [
               "first",
               "second",
-              "third"
+              "third",
+              "fourth"
             ],
             "answer": "first",
             "points": 5
           },
           {
-            "id": "gen_mcq005",
+            "id": "auto_vocab_mcq_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى second؟",
             "options": [
-              "fifth",
-              "fourth",
-              "sixth"
+              "الثاني",
+              "الأول",
+              "الثالث",
+              "الرابع"
             ],
-            "answer": "fifth",
+            "answer": "الثاني",
             "points": 5
           },
           {
-            "id": "gen_mcq006",
+            "id": "auto_vocab_en_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «الثاني»؟",
             "options": [
-              "8th",
-              "7th",
-              "9th"
+              "second",
+              "first",
+              "third",
+              "fourth"
             ],
-            "answer": "8th",
+            "answer": "second",
             "points": 5
           },
           {
-            "id": "gen_mcq012",
+            "id": "auto_vocab_mcq_03",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى third؟",
             "options": [
-              "sixth",
-              "seventh",
-              "eighth"
+              "الثالث",
+              "الأول",
+              "الثاني",
+              "الرابع"
             ],
-            "answer": "seventh",
+            "answer": "الثالث",
             "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "first",
+            "right_ar": "الأول",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "second",
+            "right_ar": "الثاني",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "third",
+            "right_ar": "الثالث",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "fourth",
+            "right_ar": "الرابع",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "fifth",
+            "right_ar": "الخامس",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "sixth",
+            "right_ar": "السادس",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "seventh",
+            "right_ar": "السابع",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "eighth",
+            "right_ar": "الثامن",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [
           {
@@ -561,41 +651,6 @@
             "sentence_en": "Nin___",
             "answer": "th",
             "points": 5
-          },
-          {
-            "id": "fill01",
-            "instruction_ar": "أكمل الفراغ.",
-            "sentence_en": "Fir___",
-            "answer": "st",
-            "points": 5
-          },
-          {
-            "id": "fill02",
-            "instruction_ar": "أكمل الفراغ.",
-            "sentence_en": "Seco___",
-            "answer": "nd",
-            "points": 5
-          },
-          {
-            "id": "fill03",
-            "instruction_ar": "أكمل الفراغ.",
-            "sentence_en": "Thi___",
-            "answer": "rd",
-            "points": 5
-          },
-          {
-            "id": "fill04",
-            "instruction_ar": "أكمل الفراغ.",
-            "sentence_en": "Fif___",
-            "answer": "th",
-            "points": 5
-          },
-          {
-            "id": "fill05",
-            "instruction_ar": "أكمل الفراغ.",
-            "sentence_en": "Nin___",
-            "answer": "th",
-            "points": 5
           }
         ],
         "writing": []
@@ -603,7 +658,7 @@
       "mini_quiz": {
         "id": "pre_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 85
+        "total_points": 105
       },
       "source_tool_file": "00_Preliminary/TeacherAT_5AP_Preliminary_Lesson02_Ordinal_Numbers_v3.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -743,7 +798,7 @@
           {
             "id": "mcq01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "35 = ?",
             "options": [
               "thirty-five",
               "fifty-three",
@@ -755,7 +810,7 @@
           {
             "id": "mcq02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "80 = ?",
             "options": [
               "eighty",
               "eighteen",
@@ -767,7 +822,7 @@
           {
             "id": "mcq03",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "100 = ?",
             "options": [
               "one hundred",
               "one thousand",
@@ -777,67 +832,129 @@
             "points": 5
           },
           {
-            "id": "gen_mcq004",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى thirty؟",
             "options": [
-              "thirty-five",
-              "fifty-three",
-              "thirty-four"
+              "ثلاثون",
+              "واحد وثلاثون",
+              "اثنان وثلاثون",
+              "ثلاثة وثلاثون"
             ],
-            "answer": "thirty-five",
+            "answer": "ثلاثون",
             "points": 5
           },
           {
-            "id": "gen_mcq005",
+            "id": "auto_vocab_en_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «ثلاثون»؟",
             "options": [
-              "eighty",
-              "eighteen",
-              "eight"
+              "thirty",
+              "thirty-one",
+              "thirty-two",
+              "thirty-three"
             ],
-            "answer": "eighty",
+            "answer": "thirty",
             "points": 5
           },
           {
-            "id": "gen_mcq006",
+            "id": "auto_vocab_mcq_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى thirty-one؟",
             "options": [
-              "one hundred",
-              "one thousand",
-              "ten"
+              "واحد وثلاثون",
+              "ثلاثون",
+              "اثنان وثلاثون",
+              "ثلاثة وثلاثون"
             ],
-            "answer": "one hundred",
+            "answer": "واحد وثلاثون",
             "points": 5
           },
           {
-            "id": "gen_mcq011",
+            "id": "auto_vocab_en_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «واحد وثلاثون»؟",
             "options": [
-              "37",
-              "73",
-              "35"
+              "thirty-one",
+              "thirty",
+              "thirty-two",
+              "thirty-three"
             ],
-            "answer": "37",
+            "answer": "thirty-one",
             "points": 5
           },
           {
-            "id": "gen_mcq012",
+            "id": "auto_vocab_mcq_03",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى thirty-two؟",
             "options": [
-              "19",
-              "90",
-              "80"
+              "اثنان وثلاثون",
+              "ثلاثون",
+              "واحد وثلاثون",
+              "ثلاثة وثلاثون"
             ],
-            "answer": "90",
+            "answer": "اثنان وثلاثون",
             "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "thirty",
+            "right_ar": "ثلاثون",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "thirty-one",
+            "right_ar": "واحد وثلاثون",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "thirty-two",
+            "right_ar": "اثنان وثلاثون",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "thirty-three",
+            "right_ar": "ثلاثة وثلاثون",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "thirty-four",
+            "right_ar": "أربعة وثلاثون",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "thirty-five",
+            "right_ar": "خمسة وثلاثون",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "thirty-six",
+            "right_ar": "ستة وثلاثون",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "thirty-seven",
+            "right_ar": "سبعة وثلاثون",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [
           {
@@ -867,34 +984,6 @@
             "sentence_en": "70 = _____",
             "answer": "seventy",
             "points": 5
-          },
-          {
-            "id": "fill01",
-            "instruction_ar": "أكمل الفراغ.",
-            "sentence_en": "31 = thirty-_____",
-            "answer": "one",
-            "points": 5
-          },
-          {
-            "id": "fill02",
-            "instruction_ar": "أكمل الفراغ.",
-            "sentence_en": "38 = thirty-_____",
-            "answer": "eight",
-            "points": 5
-          },
-          {
-            "id": "fill03",
-            "instruction_ar": "أكمل الفراغ.",
-            "sentence_en": "50 = _____",
-            "answer": "fifty",
-            "points": 5
-          },
-          {
-            "id": "fill04",
-            "instruction_ar": "أكمل الفراغ.",
-            "sentence_en": "70 = _____",
-            "answer": "seventy",
-            "points": 5
           }
         ],
         "writing": []
@@ -902,7 +991,7 @@
       "mini_quiz": {
         "id": "pre_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 80
+        "total_points": 100
       },
       "source_tool_file": "00_Preliminary/TeacherAT_5AP_Preliminary_Lesson03_Cardinal_Numbers_v3.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -957,7 +1046,16 @@
           "meaning_ar": "نجمة"
         }
       ],
-      "structures": [],
+      "structures": [
+        {
+          "sentence_en": "square, oval, crescent, heart, triangle, circle, rectangle, star",
+          "meaning_ar": "هذه هي الأشكال الأساسية المعروضة في الدرس."
+        },
+        {
+          "sentence_en": "The Algerian flag has a rectangle, a crescent and a star.",
+          "meaning_ar": "يمكن التعرف على المستطيل والهلال والنجمة في العلم الجزائري."
+        }
+      ],
       "reading": null,
       "listening_prompts": [
         {
@@ -1006,7 +1104,7 @@
           {
             "id": "mcq01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "Which shape is round?",
             "options": [
               "circle",
               "square",
@@ -1018,7 +1116,7 @@
           {
             "id": "mcq02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "Which shape has three sides?",
             "options": [
               "triangle",
               "rectangle",
@@ -1030,7 +1128,7 @@
           {
             "id": "mcq03",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "Which shape is in the Algerian flag?",
             "options": [
               "crescent",
               "heart",
@@ -1040,67 +1138,129 @@
             "points": 5
           },
           {
-            "id": "gen_mcq004",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Square؟",
             "options": [
-              "circle",
-              "square",
-              "triangle"
+              "مربع",
+              "بيضاوي",
+              "هلال",
+              "قلب"
             ],
-            "answer": "circle",
+            "answer": "مربع",
             "points": 5
           },
           {
-            "id": "gen_mcq005",
+            "id": "auto_vocab_en_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مربع»؟",
             "options": [
-              "triangle",
-              "rectangle",
-              "oval"
+              "Square",
+              "Oval",
+              "Crescent",
+              "Heart"
             ],
-            "answer": "triangle",
+            "answer": "Square",
             "points": 5
           },
           {
-            "id": "gen_mcq006",
+            "id": "auto_vocab_mcq_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Oval؟",
             "options": [
-              "crescent",
-              "heart",
-              "oval"
+              "بيضاوي",
+              "مربع",
+              "هلال",
+              "قلب"
             ],
-            "answer": "crescent",
+            "answer": "بيضاوي",
             "points": 5
           },
           {
-            "id": "gen_mcq010",
+            "id": "auto_vocab_en_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «بيضاوي»؟",
             "options": [
-              "rectangle",
-              "circle",
-              "heart"
+              "Oval",
+              "Square",
+              "Crescent",
+              "Heart"
             ],
-            "answer": "rectangle",
+            "answer": "Oval",
             "points": 5
           },
           {
-            "id": "gen_mcq011",
+            "id": "auto_vocab_mcq_03",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Crescent؟",
             "options": [
-              "oval",
-              "star",
-              "square"
+              "هلال",
+              "مربع",
+              "بيضاوي",
+              "قلب"
             ],
-            "answer": "star",
+            "answer": "هلال",
             "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Square",
+            "right_ar": "مربع",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Oval",
+            "right_ar": "بيضاوي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Crescent",
+            "right_ar": "هلال",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Heart",
+            "right_ar": "قلب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Triangle",
+            "right_ar": "مثلث",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Circle",
+            "right_ar": "دائرة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Rectangle",
+            "right_ar": "مستطيل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Star",
+            "right_ar": "نجمة",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [
           {
@@ -1123,27 +1283,6 @@
             "sentence_en": "A door can look like a _____.",
             "answer": "rectangle",
             "points": 5
-          },
-          {
-            "id": "fill01",
-            "instruction_ar": "أكمل الفراغ.",
-            "sentence_en": "A _____ has three sides.",
-            "answer": "triangle",
-            "points": 5
-          },
-          {
-            "id": "fill02",
-            "instruction_ar": "أكمل الفراغ.",
-            "sentence_en": "The moon shape is a _____.",
-            "answer": "crescent",
-            "points": 5
-          },
-          {
-            "id": "fill03",
-            "instruction_ar": "أكمل الفراغ.",
-            "sentence_en": "A door can look like a _____.",
-            "answer": "rectangle",
-            "points": 5
           }
         ],
         "writing": []
@@ -1151,7 +1290,7 @@
       "mini_quiz": {
         "id": "pre_l4_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 70
+        "total_points": 95
       },
       "source_tool_file": "00_Preliminary/TeacherAT_5AP_Preliminary_Lesson04_Shapes_v3.json",
       "schema_version": "teacherat_platform_lesson_v3"

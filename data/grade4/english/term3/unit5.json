@@ -230,9 +230,105 @@
             ],
             "answer": "turkey",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى horse؟",
+            "options": [
+              "حصان",
+              "أرنب",
+              "دجاج",
+              "بطة"
+            ],
+            "answer": "حصان",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «حصان»؟",
+            "options": [
+              "horse",
+              "rabbit",
+              "chicken",
+              "duck"
+            ],
+            "answer": "horse",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى rabbit؟",
+            "options": [
+              "أرنب",
+              "حصان",
+              "دجاج",
+              "بطة"
+            ],
+            "answer": "أرنب",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "horse",
+            "right_ar": "حصان",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "rabbit",
+            "right_ar": "أرنب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "chicken",
+            "right_ar": "دجاج",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "duck",
+            "right_ar": "بطة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "turkey",
+            "right_ar": "ديك رومي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "grass",
+            "right_ar": "عشب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "grains",
+            "right_ar": "حبوب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "fur",
+            "right_ar": "فراء",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -259,7 +355,7 @@
       "mini_quiz": {
         "id": "u5_s1_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit5/section1/tool/4AP_U5_S1_L01_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -450,9 +546,105 @@
             ],
             "answer": "burn",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى bird؟",
+            "options": [
+              "طائر",
+              "فتاة",
+              "الأول",
+              "سيدي"
+            ],
+            "answer": "طائر",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «طائر»؟",
+            "options": [
+              "bird",
+              "girl",
+              "first",
+              "sir"
+            ],
+            "answer": "bird",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى girl؟",
+            "options": [
+              "فتاة",
+              "طائر",
+              "الأول",
+              "سيدي"
+            ],
+            "answer": "فتاة",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bird",
+            "right_ar": "طائر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "girl",
+            "right_ar": "فتاة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "first",
+            "right_ar": "الأول",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "sir",
+            "right_ar": "سيدي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "burn",
+            "right_ar": "يحترق",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "tree",
+            "right_ar": "شجرة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "meat",
+            "right_ar": "لحم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "grass",
+            "right_ar": "عشب",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -479,7 +671,7 @@
       "mini_quiz": {
         "id": "u5_s1_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit5/section1/tool/4AP_U5_S1_L02_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -745,9 +937,105 @@
             ],
             "answer": "chicken",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى rabbit؟",
+            "options": [
+              "أرنب",
+              "حصان",
+              "ماعز",
+              "بطة"
+            ],
+            "answer": "أرنب",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «أرنب»؟",
+            "options": [
+              "rabbit",
+              "horse",
+              "goat",
+              "duck"
+            ],
+            "answer": "rabbit",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى horse؟",
+            "options": [
+              "حصان",
+              "أرنب",
+              "ماعز",
+              "بطة"
+            ],
+            "answer": "حصان",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "rabbit",
+            "right_ar": "أرنب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "horse",
+            "right_ar": "حصان",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "goat",
+            "right_ar": "ماعز",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "duck",
+            "right_ar": "بطة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "chicken",
+            "right_ar": "دجاج",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "hen",
+            "right_ar": "دجاجة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "donkey",
+            "right_ar": "حمار",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "cat",
+            "right_ar": "قط",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -774,7 +1062,7 @@
       "mini_quiz": {
         "id": "u5_s1_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit5/section1/tool/4AP_U5_S1_L03_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -894,7 +1182,7 @@
         },
         {
           "sentence_en": "How many ... are there?",
-          "meaning_ar": "سؤال نموذجي مستهدف في درس «أقرأ وأنجز – في المزرعة»."
+          "meaning_ar": "كم عدد ... الموجود؟"
         },
         {
           "sentence_en": "This is ...",
@@ -1009,9 +1297,105 @@
             ],
             "answer": "hen",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى farm؟",
+            "options": [
+              "مزرعة",
+              "بقرة",
+              "عجل",
+              "كتاكيت"
+            ],
+            "answer": "مزرعة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مزرعة»؟",
+            "options": [
+              "farm",
+              "cow",
+              "calf",
+              "chicks"
+            ],
+            "answer": "farm",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى cow؟",
+            "options": [
+              "بقرة",
+              "مزرعة",
+              "عجل",
+              "كتاكيت"
+            ],
+            "answer": "بقرة",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "farm",
+            "right_ar": "مزرعة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "cow",
+            "right_ar": "بقرة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "calf",
+            "right_ar": "عجل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "chicks",
+            "right_ar": "كتاكيت",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "hen",
+            "right_ar": "دجاجة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "sheep",
+            "right_ar": "خروف",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "lambs",
+            "right_ar": "حملان",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "horse",
+            "right_ar": "حصان",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -1038,7 +1422,7 @@
       "mini_quiz": {
         "id": "u5_s1_l4_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit5/section1/tool/4AP_U5_S1_L04_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -1258,9 +1642,105 @@
             ],
             "answer": "black",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى zoo؟",
+            "options": [
+              "حديقة الحيوانات",
+              "حمار وحشي",
+              "أسد",
+              "خطوط"
+            ],
+            "answer": "حديقة الحيوانات",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «حديقة الحيوانات»؟",
+            "options": [
+              "zoo",
+              "zebra",
+              "lion",
+              "stripes"
+            ],
+            "answer": "zoo",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى zebra؟",
+            "options": [
+              "حمار وحشي",
+              "حديقة الحيوانات",
+              "أسد",
+              "خطوط"
+            ],
+            "answer": "حمار وحشي",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "zoo",
+            "right_ar": "حديقة الحيوانات",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "zebra",
+            "right_ar": "حمار وحشي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "lion",
+            "right_ar": "أسد",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "stripes",
+            "right_ar": "خطوط",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "black",
+            "right_ar": "أسود",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "white",
+            "right_ar": "أبيض",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "brown",
+            "right_ar": "بني",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "big",
+            "right_ar": "كبير",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -1287,7 +1767,7 @@
       "mini_quiz": {
         "id": "u5_s2_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit5/section2/tool/4AP_U5_S2_L01_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -1562,9 +2042,105 @@
             ],
             "answer": "tiger",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى gazelle؟",
+            "options": [
+              "غزال",
+              "أسد",
+              "فيل",
+              "زرافة"
+            ],
+            "answer": "غزال",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «غزال»؟",
+            "options": [
+              "gazelle",
+              "lion",
+              "elephant",
+              "giraffe"
+            ],
+            "answer": "gazelle",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى lion؟",
+            "options": [
+              "أسد",
+              "غزال",
+              "فيل",
+              "زرافة"
+            ],
+            "answer": "أسد",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "gazelle",
+            "right_ar": "غزال",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "lion",
+            "right_ar": "أسد",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "elephant",
+            "right_ar": "فيل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "giraffe",
+            "right_ar": "زرافة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "tiger",
+            "right_ar": "نمر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "wolf",
+            "right_ar": "ذئب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "rhinoceros",
+            "right_ar": "وحيد القرن",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "fox",
+            "right_ar": "ثعلب",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -1591,7 +2167,7 @@
       "mini_quiz": {
         "id": "u5_s2_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit5/section2/tool/4AP_U5_S2_L02_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -1638,7 +2214,7 @@
         },
         {
           "word_en": "quick",
-          "meaning_ar": "سريع"
+          "meaning_ar": "سريع / خاطف"
         },
         {
           "word_en": "India",
@@ -1831,9 +2407,105 @@
             ],
             "answer": "quick",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى tiger؟",
+            "options": [
+              "نمر",
+              "حيوان بري",
+              "قوي",
+              "سريع"
+            ],
+            "answer": "نمر",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «نمر»؟",
+            "options": [
+              "tiger",
+              "wild animal",
+              "strong",
+              "fast"
+            ],
+            "answer": "tiger",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى wild animal؟",
+            "options": [
+              "حيوان بري",
+              "نمر",
+              "قوي",
+              "سريع"
+            ],
+            "answer": "حيوان بري",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "tiger",
+            "right_ar": "نمر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "wild animal",
+            "right_ar": "حيوان بري",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "strong",
+            "right_ar": "قوي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "fast",
+            "right_ar": "سريع",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "quick",
+            "right_ar": "سريع / خاطف",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "India",
+            "right_ar": "الهند",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "meat",
+            "right_ar": "لحم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "orange fur",
+            "right_ar": "فراء برتقالي",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -1860,7 +2532,7 @@
       "mini_quiz": {
         "id": "u5_s2_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit5/section2/tool/4AP_U5_S2_L03_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",

@@ -112,103 +112,168 @@
       "exercises": {
         "multiple_choice": [
           {
-            "id": "gen_mcq001",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى plate؟",
+            "options": [
+              "صحن",
+              "ملعقة",
+              "شوكة",
+              "كعكة"
+            ],
+            "answer": "صحن",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «صحن»؟",
             "options": [
               "plate",
-              "cake",
-              "fork"
+              "spoon",
+              "fork",
+              "cake"
             ],
             "answer": "plate",
             "points": 5
           },
           {
-            "id": "gen_mcq002",
+            "id": "auto_vocab_mcq_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى spoon؟",
+            "options": [
+              "ملعقة",
+              "صحن",
+              "شوكة",
+              "كعكة"
+            ],
+            "answer": "ملعقة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «ملعقة»؟",
             "options": [
               "spoon",
-              "knife",
-              "glass"
+              "plate",
+              "fork",
+              "cake"
             ],
             "answer": "spoon",
             "points": 5
           },
           {
-            "id": "gen_mcq003",
+            "id": "auto_vocab_mcq_03",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى fork؟",
+            "options": [
+              "شوكة",
+              "صحن",
+              "ملعقة",
+              "كعكة"
+            ],
+            "answer": "شوكة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «شوكة»؟",
             "options": [
               "fork",
+              "plate",
               "spoon",
-              "sweet"
+              "cake"
             ],
             "answer": "fork",
             "points": 5
           },
           {
-            "id": "gen_mcq004",
+            "id": "auto_vocab_mcq_04",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى cake؟",
+            "options": [
+              "كعكة",
+              "صحن",
+              "ملعقة",
+              "شوكة"
+            ],
+            "answer": "كعكة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «كعكة»؟",
             "options": [
               "cake",
-              "candles",
-              "plate"
+              "plate",
+              "spoon",
+              "fork"
             ],
             "answer": "cake",
             "points": 5
-          },
+          }
+        ],
+        "matching": [
           {
-            "id": "gen_mcq005",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "sweet",
-              "glass",
-              "cake"
-            ],
-            "answer": "sweet",
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "plate",
+            "right_ar": "صحن",
             "points": 5
           },
           {
-            "id": "gen_mcq006",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "candles",
-              "fork",
-              "knife"
-            ],
-            "answer": "candles",
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "spoon",
+            "right_ar": "ملعقة",
             "points": 5
           },
           {
-            "id": "gen_mcq007",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "knife",
-              "spoon",
-              "plate"
-            ],
-            "answer": "knife",
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "fork",
+            "right_ar": "شوكة",
             "points": 5
           },
           {
-            "id": "gen_mcq008",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "glass",
-              "cake",
-              "fork"
-            ],
-            "answer": "glass",
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "cake",
+            "right_ar": "كعكة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "sweet",
+            "right_ar": "حلوى",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "candles",
+            "right_ar": "شموع",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "knife",
+            "right_ar": "سكين",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "glass",
+            "right_ar": "كأس",
             "points": 5
           }
         ],
-        "matching": [],
         "true_false": [],
         "fill_blanks": [
           {
@@ -273,7 +338,7 @@
       "mini_quiz": {
         "id": "u6_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 80
+        "total_points": 120
       },
       "source_tool_file": "educational_tool/Unit_06/3AP_Unit6_Lesson01_Birthday_Vocabulary_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -369,7 +434,7 @@
         },
         {
           "sentence_en": "What time is the party?",
-          "meaning_ar": "سؤال نموذجي مستهدف في درس «حفلة عيد ميلادي»."
+          "meaning_ar": "في أي وقت تبدأ الحفلة؟"
         },
         {
           "sentence_en": "It's at three.",
@@ -463,51 +528,129 @@
             "points": 5
           },
           {
-            "id": "gen_mcq004",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى mouth؟",
             "options": [
-              "on",
-              "at"
+              "فم",
+              "عين",
+              "أنف",
+              "أذن"
             ],
-            "answer": "on",
+            "answer": "فم",
             "points": 5
           },
           {
-            "id": "gen_mcq005",
+            "id": "auto_vocab_en_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «فم»؟",
             "options": [
-              "on",
-              "at"
+              "mouth",
+              "eye",
+              "nose",
+              "ear"
             ],
-            "answer": "at",
+            "answer": "mouth",
             "points": 5
           },
           {
-            "id": "gen_mcq006",
+            "id": "auto_vocab_mcq_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى eye؟",
             "options": [
-              "a",
-              "an"
+              "عين",
+              "فم",
+              "أنف",
+              "أذن"
             ],
-            "answer": "a",
+            "answer": "عين",
             "points": 5
           },
           {
-            "id": "gen_mcq007",
+            "id": "auto_vocab_en_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «عين»؟",
             "options": [
-              "a",
-              "an"
+              "eye",
+              "mouth",
+              "nose",
+              "ear"
             ],
-            "answer": "an",
+            "answer": "eye",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى nose؟",
+            "options": [
+              "أنف",
+              "فم",
+              "عين",
+              "أذن"
+            ],
+            "answer": "أنف",
             "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "mouth",
+            "right_ar": "فم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "eye",
+            "right_ar": "عين",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "nose",
+            "right_ar": "أنف",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "ear",
+            "right_ar": "أذن",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "cheek",
+            "right_ar": "خد",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "lip",
+            "right_ar": "شفة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "soda",
+            "right_ar": "مشروب غازي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "apple",
+            "right_ar": "تفاحة",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -534,7 +677,7 @@
       "mini_quiz": {
         "id": "u6_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 35
+        "total_points": 80
       },
       "source_tool_file": "educational_tool/Unit_06/3AP_Unit6_Lesson02_My_Birthday_Party_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -649,51 +792,168 @@
       "exercises": {
         "multiple_choice": [
           {
-            "id": "gen_mcq012",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى red؟",
+            "options": [
+              "أحمر",
+              "قلم",
+              "حقيبة",
+              "عشرة"
+            ],
+            "answer": "أحمر",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «أحمر»؟",
+            "options": [
+              "red",
+              "pen",
+              "bag",
+              "ten"
+            ],
+            "answer": "red",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى pen؟",
+            "options": [
+              "قلم",
+              "أحمر",
+              "حقيبة",
+              "عشرة"
+            ],
+            "answer": "قلم",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «قلم»؟",
             "options": [
               "pen",
-              "pan"
+              "red",
+              "bag",
+              "ten"
             ],
             "answer": "pen",
             "points": 5
           },
           {
-            "id": "gen_mcq013",
+            "id": "auto_vocab_mcq_03",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى bag؟",
             "options": [
-              "bed",
-              "bad"
+              "حقيبة",
+              "أحمر",
+              "قلم",
+              "عشرة"
             ],
-            "answer": "bed",
+            "answer": "حقيبة",
             "points": 5
           },
           {
-            "id": "gen_mcq014",
+            "id": "auto_vocab_en_03",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «حقيبة»؟",
+            "options": [
+              "bag",
+              "red",
+              "pen",
+              "ten"
+            ],
+            "answer": "bag",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى ten؟",
+            "options": [
+              "عشرة",
+              "أحمر",
+              "قلم",
+              "حقيبة"
+            ],
+            "answer": "عشرة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «عشرة»؟",
             "options": [
               "ten",
-              "tan"
+              "red",
+              "pen",
+              "bag"
             ],
             "answer": "ten",
             "points": 5
+          }
+        ],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "red",
+            "right_ar": "أحمر",
+            "points": 5
           },
           {
-            "id": "gen_mcq015",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "hat",
-              "het"
-            ],
-            "answer": "hat",
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "pen",
+            "right_ar": "قلم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bag",
+            "right_ar": "حقيبة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "ten",
+            "right_ar": "عشرة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "hat",
+            "right_ar": "قبعة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "cat",
+            "right_ar": "قطة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bed",
+            "right_ar": "سرير",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "pan",
+            "right_ar": "مقلاة",
             "points": 5
           }
         ],
-        "matching": [],
         "true_false": [],
         "fill_blanks": [
           {
@@ -779,7 +1039,7 @@
       "mini_quiz": {
         "id": "u6_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 75
+        "total_points": 135
       },
       "source_tool_file": "educational_tool/Unit_06/3AP_Unit6_Lesson03_My_Phonics_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -807,66 +1067,6 @@
       "listening_prompts": [],
       "exercises": {
         "multiple_choice": [
-          {
-            "id": "gen_mcq001",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "V",
-              "W",
-              "Y"
-            ],
-            "answer": "V",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq002",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "W",
-              "X",
-              "V"
-            ],
-            "answer": "W",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq003",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "X",
-              "Y",
-              "Z"
-            ],
-            "answer": "X",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq004",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Y",
-              "V",
-              "X"
-            ],
-            "answer": "Y",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq005",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Z",
-              "W",
-              "Y"
-            ],
-            "answer": "Z",
-            "points": 5
-          },
           {
             "id": "gen_mcq011",
             "instruction_ar": "اختر الإجابة الصحيحة.",
@@ -926,66 +1126,6 @@
             ],
             "answer": "Z",
             "points": 5
-          },
-          {
-            "id": "gen_mcq016",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "v",
-              "w",
-              "z"
-            ],
-            "answer": "v",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq017",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "w",
-              "x",
-              "v"
-            ],
-            "answer": "w",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq018",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "x",
-              "y",
-              "z"
-            ],
-            "answer": "x",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq019",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "y",
-              "v",
-              "w"
-            ],
-            "answer": "y",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq020",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "z",
-              "x",
-              "y"
-            ],
-            "answer": "z",
-            "points": 5
           }
         ],
         "matching": [],
@@ -1032,7 +1172,7 @@
       "mini_quiz": {
         "id": "u6_l4_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 100
+        "total_points": 50
       },
       "source_tool_file": "educational_tool/Unit_06/3AP_Unit6_Lesson04_My_Handwriting_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",

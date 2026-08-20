@@ -67,42 +67,6 @@
       "exercises": {
         "multiple_choice": [
           {
-            "id": "gen_mcq001",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "car",
-              "doll",
-              "kite"
-            ],
-            "answer": "car",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq002",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "kite",
-              "doll",
-              "car"
-            ],
-            "answer": "doll",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq003",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "doll",
-              "car",
-              "kite"
-            ],
-            "answer": "kite",
-            "points": 5
-          },
-          {
             "id": "gen_mcq004",
             "instruction_ar": "اختر الإجابة الصحيحة.",
             "question_ar": "What's your favourite toy?",
@@ -137,9 +101,91 @@
             ],
             "answer": "It's a kite.",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى car؟",
+            "options": [
+              "سيارة لعبة",
+              "دمية",
+              "طائرة ورقية"
+            ],
+            "answer": "سيارة لعبة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «سيارة لعبة»؟",
+            "options": [
+              "car",
+              "doll",
+              "kite"
+            ],
+            "answer": "car",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى doll؟",
+            "options": [
+              "دمية",
+              "سيارة لعبة",
+              "طائرة ورقية"
+            ],
+            "answer": "دمية",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «دمية»؟",
+            "options": [
+              "doll",
+              "car",
+              "kite"
+            ],
+            "answer": "doll",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى kite؟",
+            "options": [
+              "طائرة ورقية",
+              "سيارة لعبة",
+              "دمية"
+            ],
+            "answer": "طائرة ورقية",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "car",
+            "right_ar": "سيارة لعبة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "doll",
+            "right_ar": "دمية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "kite",
+            "right_ar": "طائرة ورقية",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": []
@@ -147,7 +193,7 @@
       "mini_quiz": {
         "id": "u4_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 30
+        "total_points": 55
       },
       "source_tool_file": "educational_tool/Unit_04/3AP_Unit4_Lesson01_My_Favourite_Toys_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -285,143 +331,168 @@
       "exercises": {
         "multiple_choice": [
           {
-            "id": "gen_mcq001",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى ball؟",
+            "options": [
+              "كرة",
+              "دب دمية",
+              "سيارة لعبة",
+              "دراجة"
+            ],
+            "answer": "كرة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «كرة»؟",
             "options": [
               "ball",
               "teddy bear",
               "car",
-              "bike",
-              "robot",
-              "doll",
-              "train",
-              "kite"
+              "bike"
             ],
             "answer": "ball",
             "points": 5
           },
           {
-            "id": "gen_mcq002",
+            "id": "auto_vocab_mcq_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى teddy bear؟",
             "options": [
-              "ball",
+              "دب دمية",
+              "كرة",
+              "سيارة لعبة",
+              "دراجة"
+            ],
+            "answer": "دب دمية",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «دب دمية»؟",
+            "options": [
               "teddy bear",
+              "ball",
               "car",
-              "bike",
-              "robot",
-              "doll",
-              "train",
-              "kite"
+              "bike"
             ],
             "answer": "teddy bear",
             "points": 5
           },
           {
-            "id": "gen_mcq003",
+            "id": "auto_vocab_mcq_03",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى car؟",
             "options": [
+              "سيارة لعبة",
+              "كرة",
+              "دب دمية",
+              "دراجة"
+            ],
+            "answer": "سيارة لعبة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «سيارة لعبة»؟",
+            "options": [
+              "car",
               "ball",
               "teddy bear",
-              "car",
-              "bike",
-              "robot",
-              "doll",
-              "train",
-              "kite"
+              "bike"
             ],
             "answer": "car",
             "points": 5
           },
           {
-            "id": "gen_mcq004",
+            "id": "auto_vocab_mcq_04",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى bike؟",
             "options": [
+              "دراجة",
+              "كرة",
+              "دب دمية",
+              "سيارة لعبة"
+            ],
+            "answer": "دراجة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «دراجة»؟",
+            "options": [
+              "bike",
               "ball",
               "teddy bear",
-              "car",
-              "bike",
-              "robot",
-              "doll",
-              "train",
-              "kite"
+              "car"
             ],
             "answer": "bike",
             "points": 5
-          },
+          }
+        ],
+        "matching": [
           {
-            "id": "gen_mcq005",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "ball",
-              "teddy bear",
-              "car",
-              "bike",
-              "robot",
-              "doll",
-              "train",
-              "kite"
-            ],
-            "answer": "robot",
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "ball",
+            "right_ar": "كرة",
             "points": 5
           },
           {
-            "id": "gen_mcq006",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "ball",
-              "teddy bear",
-              "car",
-              "bike",
-              "robot",
-              "doll",
-              "train",
-              "kite"
-            ],
-            "answer": "doll",
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "teddy bear",
+            "right_ar": "دب دمية",
             "points": 5
           },
           {
-            "id": "gen_mcq007",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "ball",
-              "teddy bear",
-              "car",
-              "bike",
-              "robot",
-              "doll",
-              "train",
-              "kite"
-            ],
-            "answer": "train",
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "car",
+            "right_ar": "سيارة لعبة",
             "points": 5
           },
           {
-            "id": "gen_mcq008",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "ball",
-              "teddy bear",
-              "car",
-              "bike",
-              "robot",
-              "doll",
-              "train",
-              "kite"
-            ],
-            "answer": "kite",
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bike",
+            "right_ar": "دراجة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "robot",
+            "right_ar": "روبوت",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "doll",
+            "right_ar": "دمية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "train",
+            "right_ar": "قطار لعبة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "kite",
+            "right_ar": "طائرة ورقية",
             "points": 5
           }
         ],
-        "matching": [],
         "true_false": [],
         "fill_blanks": [],
         "writing": []
@@ -429,7 +500,7 @@
       "mini_quiz": {
         "id": "u4_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 40
+        "total_points": 80
       },
       "source_tool_file": "educational_tool/Unit_04/3AP_Unit4_Lesson02_Toys_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -444,7 +515,12 @@
       "section_title_ar": null,
       "lesson_title_en": "My Phonics",
       "lesson_title_ar": "الصوتيات",
-      "objectives_ar": [],
+      "objectives_ar": [
+        "يتعرّف التلميذ على صوت a القصير /æ/ في كلمات الدرس.",
+        "يستمع إلى كلمات cat, bat, flat, man, hat, black وينطقها نطقًا واضحًا.",
+        "يميّز صوت /æ/ داخل الكلمات المستهدفة.",
+        "يربط الكلمة بصورتها ومعناها دون إدخال أصوات جديدة خارج الدرس."
+      ],
       "vocabulary": [
         {
           "word_en": "cat",
@@ -471,7 +547,12 @@
           "meaning_ar": "أسود"
         }
       ],
-      "structures": [],
+      "structures": [
+        {
+          "sentence_en": "cat, bat, flat, man, hat, black",
+          "meaning_ar": "كلمات الدرس التي تتدرب على صوت a القصير /æ/."
+        }
+      ],
       "reading": null,
       "listening_prompts": [
         {
@@ -508,79 +589,154 @@
       "exercises": {
         "multiple_choice": [
           {
-            "id": "gen_mcq007",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى cat؟",
+            "options": [
+              "قطة",
+              "خفاش",
+              "شقة",
+              "رجل"
+            ],
+            "answer": "قطة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «قطة»؟",
             "options": [
               "cat",
               "bat",
-              "flat"
+              "flat",
+              "man"
             ],
             "answer": "cat",
             "points": 5
           },
           {
-            "id": "gen_mcq008",
+            "id": "auto_vocab_mcq_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى bat؟",
+            "options": [
+              "خفاش",
+              "قطة",
+              "شقة",
+              "رجل"
+            ],
+            "answer": "خفاش",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «خفاش»؟",
             "options": [
               "bat",
               "cat",
-              "flat"
+              "flat",
+              "man"
             ],
             "answer": "bat",
             "points": 5
           },
           {
-            "id": "gen_mcq009",
+            "id": "auto_vocab_mcq_03",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى flat؟",
+            "options": [
+              "شقة",
+              "قطة",
+              "خفاش",
+              "رجل"
+            ],
+            "answer": "شقة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «شقة»؟",
             "options": [
               "flat",
               "cat",
-              "bat"
+              "bat",
+              "man"
             ],
             "answer": "flat",
             "points": 5
           },
           {
-            "id": "gen_mcq010",
+            "id": "auto_vocab_mcq_04",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى man؟",
+            "options": [
+              "رجل",
+              "قطة",
+              "خفاش",
+              "شقة"
+            ],
+            "answer": "رجل",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «رجل»؟",
             "options": [
               "man",
               "cat",
-              "bat"
+              "bat",
+              "flat"
             ],
             "answer": "man",
             "points": 5
-          },
+          }
+        ],
+        "matching": [
           {
-            "id": "gen_mcq011",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "hat",
-              "cat",
-              "bat"
-            ],
-            "answer": "hat",
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "cat",
+            "right_ar": "قطة",
             "points": 5
           },
           {
-            "id": "gen_mcq012",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "black",
-              "cat",
-              "bat"
-            ],
-            "answer": "black",
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bat",
+            "right_ar": "خفاش",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "flat",
+            "right_ar": "شقة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "man",
+            "right_ar": "رجل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "hat",
+            "right_ar": "قبعة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "black",
+            "right_ar": "أسود",
             "points": 5
           }
         ],
-        "matching": [],
         "true_false": [],
         "fill_blanks": [
           {
@@ -631,7 +787,7 @@
       "mini_quiz": {
         "id": "u4_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 60
+        "total_points": 100
       },
       "source_tool_file": "educational_tool/Unit_04/3AP_Unit4_Lesson03_My_Phonics_Short_A_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -693,318 +849,7 @@
       "reading": null,
       "listening_prompts": [],
       "exercises": {
-        "multiple_choice": [
-          {
-            "id": "gen_mcq001",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "C",
-            "options": [
-              "c",
-              "e",
-              "g"
-            ],
-            "answer": "c",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq002",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "A",
-            "options": [
-              "a",
-              "d",
-              "c"
-            ],
-            "answer": "a",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq003",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "D",
-            "options": [
-              "d",
-              "a",
-              "g"
-            ],
-            "answer": "d",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq004",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "E",
-            "options": [
-              "e",
-              "c",
-              "a"
-            ],
-            "answer": "e",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq005",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "G",
-            "options": [
-              "g",
-              "e",
-              "d"
-            ],
-            "answer": "g",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq006",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "c",
-            "options": [
-              "C",
-              "G",
-              "E"
-            ],
-            "answer": "C",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq007",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "a",
-            "options": [
-              "A",
-              "D",
-              "C"
-            ],
-            "answer": "A",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq008",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "d",
-            "options": [
-              "D",
-              "A",
-              "G"
-            ],
-            "answer": "D",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq009",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "e",
-            "options": [
-              "E",
-              "C",
-              "A"
-            ],
-            "answer": "E",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq010",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "g",
-            "options": [
-              "G",
-              "E",
-              "D"
-            ],
-            "answer": "G",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq011",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "c",
-              "a",
-              "e"
-            ],
-            "answer": "c",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq012",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "d",
-              "a",
-              "g"
-            ],
-            "answer": "a",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq013",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "d",
-              "g",
-              "a"
-            ],
-            "answer": "d",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq014",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "c",
-              "e",
-              "g"
-            ],
-            "answer": "e",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq015",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "a",
-              "d",
-              "g"
-            ],
-            "answer": "g",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq016",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "C",
-              "A",
-              "G"
-            ],
-            "answer": "C",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq017",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "D",
-              "A",
-              "E"
-            ],
-            "answer": "A",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq018",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "G",
-              "D",
-              "C"
-            ],
-            "answer": "D",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq019",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "E",
-              "C",
-              "A"
-            ],
-            "answer": "E",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq020",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "D",
-              "A",
-              "G"
-            ],
-            "answer": "G",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq021",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "C",
-              "A",
-              "D",
-              "E",
-              "G"
-            ],
-            "answer": "C",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq022",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "C",
-              "A",
-              "D",
-              "E",
-              "G"
-            ],
-            "answer": "A",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq023",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "C",
-              "A",
-              "D",
-              "E",
-              "G"
-            ],
-            "answer": "D",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq024",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "C",
-              "A",
-              "D",
-              "E",
-              "G"
-            ],
-            "answer": "E",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq025",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "C",
-              "A",
-              "D",
-              "E",
-              "G"
-            ],
-            "answer": "G",
-            "points": 5
-          }
-        ],
+        "multiple_choice": [],
         "matching": [],
         "true_false": [],
         "fill_blanks": [],
@@ -1013,7 +858,7 @@
       "mini_quiz": {
         "id": "u4_l4_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 125
+        "total_points": 0
       },
       "source_tool_file": "educational_tool/Unit_04/3AP_Unit4_Lesson04_My_Handwriting_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",

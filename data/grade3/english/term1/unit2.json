@@ -167,103 +167,102 @@
             "points": 1
           },
           {
-            "id": "gen_mcq005",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى school؟",
             "options": [
-              "القسم",
-              "الحديقة",
-              "ساحة اللعب"
-            ],
-            "answer": "القسم",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq006",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
+              "مدرسة",
+              "قسم / حجرة الدراسة",
               "ساحة اللعب",
-              "المقصف",
-              "دورات المياه"
+              "حديقة"
             ],
-            "answer": "ساحة اللعب",
+            "answer": "مدرسة",
             "points": 5
           },
           {
-            "id": "gen_mcq007",
+            "id": "auto_vocab_en_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مدرسة»؟",
             "options": [
-              "مقصف المدرسة",
-              "القسم",
-              "المدرسة"
-            ],
-            "answer": "مقصف المدرسة",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq008",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "garden",
+              "school",
               "classroom",
-              "toilets"
+              "playground",
+              "garden"
             ],
-            "answer": "garden",
+            "answer": "school",
             "points": 5
           },
           {
-            "id": "gen_mcq012",
+            "id": "auto_vocab_mcq_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى classroom؟",
+            "options": [
+              "قسم / حجرة الدراسة",
+              "مدرسة",
+              "ساحة اللعب",
+              "حديقة"
+            ],
+            "answer": "قسم / حجرة الدراسة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «قسم / حجرة الدراسة»؟",
             "options": [
               "classroom",
-              "garden",
-              "school"
+              "school",
+              "playground",
+              "garden"
             ],
             "answer": "classroom",
             "points": 5
-          },
+          }
+        ],
+        "matching": [
           {
-            "id": "gen_mcq013",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "canteen",
-              "playground",
-              "toilets"
-            ],
-            "answer": "playground",
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "school",
+            "right_ar": "مدرسة",
             "points": 5
           },
           {
-            "id": "gen_mcq014",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "garden",
-              "school",
-              "canteen"
-            ],
-            "answer": "canteen",
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "classroom",
+            "right_ar": "قسم / حجرة الدراسة",
             "points": 5
           },
           {
-            "id": "gen_mcq015",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "toilets",
-              "classroom",
-              "playground"
-            ],
-            "answer": "toilets",
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "playground",
+            "right_ar": "ساحة اللعب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "garden",
+            "right_ar": "حديقة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "canteen",
+            "right_ar": "مطعم / مقصف المدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "toilets",
+            "right_ar": "دورات المياه",
             "points": 5
           }
         ],
-        "matching": [],
         "true_false": [],
         "fill_blanks": [
           {
@@ -286,27 +285,6 @@
             "sentence_en": "This is the ________.",
             "answer": "canteen",
             "points": 5
-          },
-          {
-            "id": "u2_l1_fill_001",
-            "instruction_ar": "أكمل الكلمة.",
-            "sentence_en": "This is the ________.",
-            "answer": "classroom",
-            "points": 1
-          },
-          {
-            "id": "u2_l1_fill_002",
-            "instruction_ar": "أكمل الكلمة.",
-            "sentence_en": "This is the ________.",
-            "answer": "garden",
-            "points": 1
-          },
-          {
-            "id": "u2_l1_fill_003",
-            "instruction_ar": "أكمل الكلمة.",
-            "sentence_en": "This is the ________.",
-            "answer": "canteen",
-            "points": 1
           }
         ],
         "writing": [
@@ -333,7 +311,7 @@
       "mini_quiz": {
         "id": "u2_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 62
+        "total_points": 69
       },
       "source_tool_file": "educational_tool/Unit_02/3AP_Unit2_Lesson01_Places_in_the_School_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -522,103 +500,116 @@
             "points": 1
           },
           {
-            "id": "gen_mcq005",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى desk؟",
             "options": [
               "مكتب",
-              "نافذة",
-              "كرسي"
+              "كرسي",
+              "سلة المهملات",
+              "طاولة"
             ],
             "answer": "مكتب",
             "points": 5
           },
           {
-            "id": "gen_mcq006",
+            "id": "auto_vocab_en_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "board",
-              "door",
-              "bin"
-            ],
-            "answer": "board",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq007",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "ممحاة",
-              "طاولة",
-              "باب"
-            ],
-            "answer": "ممحاة",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq008",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "window",
-              "marker",
-              "chair"
-            ],
-            "answer": "window",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq009",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مكتب»؟",
             "options": [
               "desk",
               "chair",
-              "door"
+              "bin",
+              "table"
             ],
             "answer": "desk",
             "points": 5
           },
           {
-            "id": "gen_mcq010",
+            "id": "auto_vocab_mcq_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى chair؟",
             "options": [
-              "marker",
-              "eraser",
-              "bin"
+              "كرسي",
+              "مكتب",
+              "سلة المهملات",
+              "طاولة"
             ],
-            "answer": "eraser",
+            "answer": "كرسي",
             "points": 5
           },
           {
-            "id": "gen_mcq011",
+            "id": "auto_vocab_en_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "board",
-              "table",
-              "window"
-            ],
-            "answer": "window",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq012",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «كرسي»؟",
             "options": [
               "chair",
               "desk",
-              "board"
+              "bin",
+              "table"
             ],
             "answer": "chair",
             "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "desk",
+            "right_ar": "مكتب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "chair",
+            "right_ar": "كرسي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bin",
+            "right_ar": "سلة المهملات",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "table",
+            "right_ar": "طاولة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "eraser",
+            "right_ar": "ممحاة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "marker",
+            "right_ar": "قلم سبورة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "board",
+            "right_ar": "سبورة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "door",
+            "right_ar": "باب",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -639,7 +630,7 @@
       "mini_quiz": {
         "id": "u2_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 44
+        "total_points": 64
       },
       "source_tool_file": "educational_tool/Unit_02/3AP_Unit2_Lesson02_Classroom_Furniture_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -859,127 +850,103 @@
             "points": 1
           },
           {
-            "id": "gen_mcq006",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى school bag؟",
             "options": [
               "حقيبة مدرسية",
-              "مسطرة",
-              "كتاب"
+              "كراس",
+              "دفتر ملاحظات",
+              "آلة حاسبة"
             ],
             "answer": "حقيبة مدرسية",
             "points": 5
           },
           {
-            "id": "gen_mcq007",
+            "id": "auto_vocab_en_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "sharpener",
-              "rubber",
-              "ruler"
-            ],
-            "answer": "sharpener",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq008",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "scissors",
-              "compass",
-              "papers"
-            ],
-            "answer": "scissors",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq009",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "ممحاة",
-              "غراء",
-              "قلم رصاص"
-            ],
-            "answer": "ممحاة",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq010",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "It's a book.",
-              "I've got two books.",
-              "This is my school."
-            ],
-            "answer": "It's a book.",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq016",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «حقيبة مدرسية»؟",
             "options": [
               "school bag",
-              "book",
-              "pencil case"
+              "copybook",
+              "notebook",
+              "calculator"
             ],
             "answer": "school bag",
             "points": 5
           },
           {
-            "id": "gen_mcq017",
+            "id": "auto_vocab_mcq_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى copybook؟",
             "options": [
-              "pen",
-              "pencil",
-              "ruler"
+              "كراس",
+              "حقيبة مدرسية",
+              "دفتر ملاحظات",
+              "آلة حاسبة"
             ],
-            "answer": "pencil",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq018",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "rubber",
-              "sharpener",
-              "glue"
-            ],
-            "answer": "rubber",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq019",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "compass",
-              "scissors",
-              "ruler"
-            ],
-            "answer": "scissors",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq020",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "calculator",
-              "notebook",
-              "copybook"
-            ],
-            "answer": "calculator",
+            "answer": "كراس",
             "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "school bag",
+            "right_ar": "حقيبة مدرسية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "copybook",
+            "right_ar": "كراس",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "notebook",
+            "right_ar": "دفتر ملاحظات",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "calculator",
+            "right_ar": "آلة حاسبة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "book",
+            "right_ar": "كتاب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "papers",
+            "right_ar": "أوراق",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "pencil case",
+            "right_ar": "مقلمة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "glue",
+            "right_ar": "غراء",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [
           {
@@ -1023,7 +990,7 @@
       "mini_quiz": {
         "id": "u2_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 80
+        "total_points": 85
       },
       "source_tool_file": "educational_tool/Unit_02/3AP_Unit2_Lesson03_School_Supplies_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -1191,91 +1158,109 @@
             "points": 1
           },
           {
-            "id": "gen_mcq005",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى pencil؟",
             "options": [
-              "on",
-              "under",
-              "in"
+              "قلم رصاص",
+              "كتاب",
+              "كتب",
+              "ممحاة"
             ],
-            "answer": "under",
+            "answer": "قلم رصاص",
             "points": 5
           },
           {
-            "id": "gen_mcq007",
+            "id": "auto_vocab_en_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «قلم رصاص»؟",
             "options": [
-              "on",
-              "under",
-              "in"
+              "pencil",
+              "book",
+              "books",
+              "rubber"
             ],
-            "answer": "on",
+            "answer": "pencil",
             "points": 5
           },
           {
-            "id": "gen_mcq009",
+            "id": "auto_vocab_mcq_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى book؟",
             "options": [
-              "on",
-              "under",
-              "in"
+              "كتاب",
+              "قلم رصاص",
+              "كتب",
+              "ممحاة"
             ],
-            "answer": "in",
+            "answer": "كتاب",
             "points": 5
           },
           {
-            "id": "gen_mcq012",
+            "id": "auto_vocab_en_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «كتاب»؟",
             "options": [
-              "تحت",
-              "على",
-              "داخل"
+              "book",
+              "pencil",
+              "books",
+              "rubber"
             ],
-            "answer": "تحت",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq013",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "داخل",
-              "تحت",
-              "على"
-            ],
-            "answer": "داخل",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq014",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "in",
-              "on",
-              "under"
-            ],
-            "answer": "in",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq015",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "under",
-              "on",
-              "in"
-            ],
-            "answer": "under",
+            "answer": "book",
             "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "pencil",
+            "right_ar": "قلم رصاص",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "book",
+            "right_ar": "كتاب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "books",
+            "right_ar": "كتب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "rubber",
+            "right_ar": "ممحاة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "table",
+            "right_ar": "طاولة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "chair",
+            "right_ar": "كرسي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "schoolbag",
+            "right_ar": "محفظة مدرسية",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [
           {
@@ -1331,7 +1316,7 @@
       "mini_quiz": {
         "id": "u2_l4_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 59
+        "total_points": 79
       },
       "source_tool_file": "educational_tool/Unit_02/3AP_Unit2_Lesson04_Prepositions_of_Place_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -1410,7 +1395,7 @@
           {
             "id": "u2_l5_mcq_002",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "Day 1 is ...",
             "options": [
               "Sunday",
               "Monday",
@@ -1422,7 +1407,7 @@
           {
             "id": "u2_l5_mcq_003",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "Day 5 is ...",
             "options": [
               "Thursday",
               "Friday",
@@ -1434,7 +1419,7 @@
           {
             "id": "u2_l5_mcq_004",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "Day 7 is ...",
             "options": [
               "Saturday",
               "Sunday",
@@ -1442,138 +1427,6 @@
             ],
             "answer": "Saturday",
             "points": 1
-          },
-          {
-            "id": "gen_mcq019",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "7",
-              "5",
-              "6"
-            ],
-            "answer": "7",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq020",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Sunday",
-              "Monday",
-              "Saturday"
-            ],
-            "answer": "Sunday",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq021",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Thursday",
-              "Friday",
-              "Wednesday"
-            ],
-            "answer": "Thursday",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq022",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Saturday",
-              "Sunday",
-              "Friday"
-            ],
-            "answer": "Saturday",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq023",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Sunday",
-              "Monday",
-              "Wednesday"
-            ],
-            "answer": "Sunday",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq024",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Monday",
-              "Tuesday",
-              "Thursday"
-            ],
-            "answer": "Monday",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq025",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Tuesday",
-              "Wednesday",
-              "Friday"
-            ],
-            "answer": "Tuesday",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq026",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Wednesday",
-              "Thursday",
-              "Saturday"
-            ],
-            "answer": "Wednesday",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq027",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Thursday",
-              "Friday",
-              "Sunday"
-            ],
-            "answer": "Thursday",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq028",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Friday",
-              "Saturday",
-              "Monday"
-            ],
-            "answer": "Friday",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq029",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Saturday",
-              "Sunday",
-              "Tuesday"
-            ],
-            "answer": "Saturday",
-            "points": 5
           }
         ],
         "matching": [],
@@ -1662,20 +1515,6 @@
             "sentence_en": "Tu____day",
             "answer": "Tuesday",
             "points": 5
-          },
-          {
-            "id": "gen_fill017",
-            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "We____e__d__y",
-            "answer": "Wednesday",
-            "points": 5
-          },
-          {
-            "id": "gen_fill018",
-            "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
-            "sentence_en": "T____sday",
-            "answer": "Thursday",
-            "points": 5
           }
         ],
         "writing": []
@@ -1683,7 +1522,7 @@
       "mini_quiz": {
         "id": "u2_l5_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 129
+        "total_points": 64
       },
       "source_tool_file": "educational_tool/Unit_02/3AP_Unit2_Lesson05_Days_of_the_Week_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -1832,271 +1671,168 @@
       "exercises": {
         "multiple_choice": [
           {
-            "id": "gen_mcq001",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى red؟",
             "options": [
-              "red",
-              "pink",
-              "black"
+              "أحمر",
+              "وردي",
+              "أصفر",
+              "برتقالي"
             ],
-            "answer": "red",
+            "answer": "أحمر",
             "points": 5
           },
           {
-            "id": "gen_mcq002",
+            "id": "auto_vocab_en_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «أحمر»؟",
             "options": [
+              "red",
               "pink",
               "yellow",
-              "grey"
-            ],
-            "answer": "pink",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq003",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "yellow",
-              "orange",
-              "white"
-            ],
-            "answer": "yellow",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq004",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "orange",
-              "black",
-              "brown"
-            ],
-            "answer": "orange",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq005",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "black",
-              "grey",
-              "purple"
-            ],
-            "answer": "black",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq006",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "grey",
-              "white",
-              "blue"
-            ],
-            "answer": "grey",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq007",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "white",
-              "brown",
-              "green"
-            ],
-            "answer": "white",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq008",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "brown",
-              "purple",
-              "red"
-            ],
-            "answer": "brown",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq009",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "purple",
-              "blue",
-              "pink"
-            ],
-            "answer": "purple",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq010",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "blue",
-              "green",
-              "yellow"
-            ],
-            "answer": "blue",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq011",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "green",
-              "red",
-              "orange"
-            ],
-            "answer": "green",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq023",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "red",
-              "pink",
               "orange"
             ],
             "answer": "red",
             "points": 5
           },
           {
-            "id": "gen_mcq024",
+            "id": "auto_vocab_mcq_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى pink؟",
+            "options": [
+              "وردي",
+              "أحمر",
+              "أصفر",
+              "برتقالي"
+            ],
+            "answer": "وردي",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «وردي»؟",
             "options": [
               "pink",
+              "red",
               "yellow",
-              "black"
+              "orange"
             ],
             "answer": "pink",
             "points": 5
           },
           {
-            "id": "gen_mcq025",
+            "id": "auto_vocab_mcq_03",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى yellow؟",
+            "options": [
+              "أصفر",
+              "أحمر",
+              "وردي",
+              "برتقالي"
+            ],
+            "answer": "أصفر",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «أصفر»؟",
             "options": [
               "yellow",
-              "orange",
-              "grey"
+              "red",
+              "pink",
+              "orange"
             ],
             "answer": "yellow",
             "points": 5
           },
           {
-            "id": "gen_mcq026",
+            "id": "auto_vocab_mcq_04",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى orange؟",
+            "options": [
+              "برتقالي",
+              "أحمر",
+              "وردي",
+              "أصفر"
+            ],
+            "answer": "برتقالي",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «برتقالي»؟",
             "options": [
               "orange",
-              "black",
-              "white"
-            ],
-            "answer": "orange",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq027",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "black",
-              "grey",
-              "brown"
-            ],
-            "answer": "black",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq028",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "grey",
-              "white",
-              "purple"
-            ],
-            "answer": "grey",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq029",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "white",
-              "brown",
-              "blue"
-            ],
-            "answer": "white",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq030",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "brown",
-              "purple",
-              "green"
-            ],
-            "answer": "brown",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq031",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "purple",
-              "blue",
-              "red"
-            ],
-            "answer": "purple",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq032",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "blue",
-              "green",
-              "pink"
-            ],
-            "answer": "blue",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq033",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "green",
               "red",
+              "pink",
               "yellow"
             ],
-            "answer": "green",
+            "answer": "orange",
             "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "red",
+            "right_ar": "أحمر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "pink",
+            "right_ar": "وردي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "yellow",
+            "right_ar": "أصفر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "orange",
+            "right_ar": "برتقالي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "black",
+            "right_ar": "أسود",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "grey",
+            "right_ar": "رمادي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "white",
+            "right_ar": "أبيض",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "brown",
+            "right_ar": "بني",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [
           {
@@ -2182,7 +1918,7 @@
       "mini_quiz": {
         "id": "u2_l6_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 165
+        "total_points": 135
       },
       "source_tool_file": "educational_tool/Unit_02/3AP_Unit2_Lesson06_Colours_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -2338,127 +2074,116 @@
             "points": 5
           },
           {
-            "id": "gen_mcq009",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Arabic؟",
+            "options": [
+              "العربية",
+              "الرياضيات",
+              "العلوم والتكنولوجيا",
+              "الفرنسية"
+            ],
+            "answer": "العربية",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «العربية»؟",
             "options": [
               "Arabic",
               "maths",
-              "English"
+              "science and technology",
+              "French"
             ],
             "answer": "Arabic",
             "points": 5
           },
           {
-            "id": "gen_mcq010",
+            "id": "auto_vocab_mcq_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى maths؟",
+            "options": [
+              "الرياضيات",
+              "العربية",
+              "العلوم والتكنولوجيا",
+              "الفرنسية"
+            ],
+            "answer": "الرياضيات",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «الرياضيات»؟",
             "options": [
               "maths",
+              "Arabic",
               "science and technology",
-              "Islamic education"
+              "French"
             ],
             "answer": "maths",
             "points": 5
-          },
+          }
+        ],
+        "matching": [
           {
-            "id": "gen_mcq011",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "science and technology",
-              "French",
-              "civics"
-            ],
-            "answer": "science and technology",
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Arabic",
+            "right_ar": "العربية",
             "points": 5
           },
           {
-            "id": "gen_mcq012",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "French",
-              "English",
-              "arts"
-            ],
-            "answer": "French",
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "maths",
+            "right_ar": "الرياضيات",
             "points": 5
           },
           {
-            "id": "gen_mcq013",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "English",
-              "Islamic education",
-              "physical education"
-            ],
-            "answer": "English",
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "science and technology",
+            "right_ar": "العلوم والتكنولوجيا",
             "points": 5
           },
           {
-            "id": "gen_mcq014",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Islamic education",
-              "civics",
-              "history and geography"
-            ],
-            "answer": "Islamic education",
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "French",
+            "right_ar": "الفرنسية",
             "points": 5
           },
           {
-            "id": "gen_mcq015",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "civics",
-              "arts",
-              "Arabic"
-            ],
-            "answer": "civics",
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "English",
+            "right_ar": "الإنجليزية",
             "points": 5
           },
           {
-            "id": "gen_mcq016",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "arts",
-              "physical education",
-              "maths"
-            ],
-            "answer": "arts",
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Islamic education",
+            "right_ar": "التربية الإسلامية",
             "points": 5
           },
           {
-            "id": "gen_mcq017",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "physical education",
-              "history and geography",
-              "science and technology"
-            ],
-            "answer": "physical education",
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "civics",
+            "right_ar": "التربية المدنية",
             "points": 5
           },
           {
-            "id": "gen_mcq018",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "history and geography",
-              "Arabic",
-              "French"
-            ],
-            "answer": "history and geography",
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "arts",
+            "right_ar": "الفنون",
             "points": 5
           }
         ],
-        "matching": [],
         "true_false": [],
         "fill_blanks": [
           {
@@ -2495,7 +2220,7 @@
       "mini_quiz": {
         "id": "u2_l7_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 90
+        "total_points": 100
       },
       "source_tool_file": "educational_tool/Unit_02/3AP_Unit2_Lesson07_School_Subjects_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -2715,202 +2440,116 @@
             "points": 1
           },
           {
-            "id": "gen_mcq005",
+            "id": "auto_vocab_mcq_01",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Sit down؟",
+            "options": [
+              "اجلس",
+              "قف",
+              "اكتب على السبورة",
+              "أغلق الباب"
+            ],
+            "answer": "اجلس",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «اجلس»؟",
             "options": [
               "Sit down",
-              "Stand up"
-            ],
-            "answer": "Sit down",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq006",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Open the book",
-              "Open the window"
-            ],
-            "answer": "Open the window",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq007",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Can I borrow your pen?",
-              "Can I go out?"
-            ],
-            "answer": "Can I borrow your pen?",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq008",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "I'm happy.",
-              "I'm sorry."
-            ],
-            "answer": "I'm sorry.",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq009",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Sit down",
-              "Stand up"
-            ],
-            "answer": "Stand up",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq010",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Erase the board",
-              "Write on the board"
-            ],
-            "answer": "Erase the board",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq011",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Read",
-              "Be quiet!"
-            ],
-            "answer": "Be quiet!",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq012",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Open the door.",
-              "Close the door."
-            ],
-            "answer": "Close the door.",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq013",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
+              "Stand up",
               "Write on the board",
-              "Erase the board"
-            ],
-            "answer": "Write on the board",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq014",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Can you help me, please?",
-              "Sit down",
-              "Read"
-            ],
-            "answer": "Can you help me, please?",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq015",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "I don't understand",
-              "I'm sorry",
-              "Yes, sure."
-            ],
-            "answer": "I don't understand",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq016",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Stand up",
-              "Sit down",
-              "Be quiet!"
-            ],
-            "answer": "Stand up",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq017",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "May I come in?",
-              "Can I borrow your pen?",
-              "Can I go to the toilet?"
-            ],
-            "answer": "May I come in?",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq018",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Sit down",
-              "Stand up",
-              "Read"
+              "Close the door"
             ],
             "answer": "Sit down",
             "points": 5
           },
           {
-            "id": "gen_mcq019",
+            "id": "auto_vocab_mcq_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Stand up؟",
             "options": [
-              "Open the window",
-              "Close the door",
-              "Look at the board."
+              "قف",
+              "اجلس",
+              "اكتب على السبورة",
+              "أغلق الباب"
             ],
-            "answer": "Open the window",
+            "answer": "قف",
             "points": 5
           },
           {
-            "id": "gen_mcq020",
+            "id": "auto_vocab_en_02",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «قف»؟",
             "options": [
-              "Be quiet!",
-              "Draw",
-              "Stand up"
+              "Stand up",
+              "Sit down",
+              "Write on the board",
+              "Close the door"
             ],
-            "answer": "Be quiet!",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq021",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "Can I borrow your pen?",
-              "Can I sharpen my pencil?",
-              "May I come in?"
-            ],
-            "answer": "Can I borrow your pen?",
+            "answer": "Stand up",
             "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Sit down",
+            "right_ar": "اجلس",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Stand up",
+            "right_ar": "قف",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Write on the board",
+            "right_ar": "اكتب على السبورة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Close the door",
+            "right_ar": "أغلق الباب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Open the window",
+            "right_ar": "افتح النافذة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Look at the board.",
+            "right_ar": "انظر إلى السبورة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Read",
+            "right_ar": "اقرأ",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "I don't understand",
+            "right_ar": "أنا لا أفهم",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": []
@@ -2918,7 +2557,7 @@
       "mini_quiz": {
         "id": "u2_l8_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 89
+        "total_points": 64
       },
       "source_tool_file": "educational_tool/Unit_02/3AP_Unit2_Lesson08_Classroom_Language_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -2971,44 +2610,7 @@
         }
       ],
       "exercises": {
-        "multiple_choice": [
-          {
-            "id": "gen_mcq006",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "sun",
-              "bus",
-              "cup"
-            ],
-            "answer": "sun",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq007",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "mum",
-              "rug",
-              "bus"
-            ],
-            "answer": "rug",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq008",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "cup",
-              "sun",
-              "mum"
-            ],
-            "answer": "cup",
-            "points": 5
-          }
-        ],
+        "multiple_choice": [],
         "matching": [],
         "true_false": [],
         "fill_blanks": [
@@ -3053,7 +2655,7 @@
       "mini_quiz": {
         "id": "u2_l9_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 40
+        "total_points": 25
       },
       "source_tool_file": "educational_tool/Unit_02/3AP_Unit2_Lesson09_My_Phonics_Short_U_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -3114,152 +2716,7 @@
       "reading": null,
       "listening_prompts": [],
       "exercises": {
-        "multiple_choice": [
-          {
-            "id": "gen_mcq001",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "B",
-            "options": [
-              "b",
-              "d",
-              "p"
-            ],
-            "answer": "b",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq002",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "H",
-            "options": [
-              "n",
-              "h",
-              "k"
-            ],
-            "answer": "h",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq003",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "K",
-            "options": [
-              "k",
-              "h",
-              "m"
-            ],
-            "answer": "k",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq004",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "M",
-            "options": [
-              "w",
-              "n",
-              "m"
-            ],
-            "answer": "m",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq005",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "b",
-            "options": [
-              "D",
-              "B",
-              "P"
-            ],
-            "answer": "B",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq006",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "h",
-            "options": [
-              "H",
-              "N",
-              "K"
-            ],
-            "answer": "H",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq007",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "k",
-            "options": [
-              "X",
-              "K",
-              "H"
-            ],
-            "answer": "K",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq008",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "m",
-            "options": [
-              "W",
-              "M",
-              "N"
-            ],
-            "answer": "M",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq009",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "b",
-              "d",
-              "p"
-            ],
-            "answer": "b",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq010",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "n",
-              "h",
-              "k"
-            ],
-            "answer": "h",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq011",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "K",
-              "H",
-              "X"
-            ],
-            "answer": "K",
-            "points": 5
-          },
-          {
-            "id": "gen_mcq012",
-            "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "اختر الإجابة الصحيحة.",
-            "options": [
-              "N",
-              "W",
-              "M"
-            ],
-            "answer": "M",
-            "points": 5
-          }
-        ],
+        "multiple_choice": [],
         "matching": [],
         "true_false": [],
         "fill_blanks": [],
@@ -3268,7 +2725,7 @@
       "mini_quiz": {
         "id": "u2_l10_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 60
+        "total_points": 0
       },
       "source_tool_file": "educational_tool/Unit_02/3AP_Unit2_Lesson10_My_Handwriting_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",

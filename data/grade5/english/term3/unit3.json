@@ -187,9 +187,105 @@
             ],
             "answer": "bus",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى summer؟",
+            "options": [
+              "الصيف",
+              "العطلة",
+              "السفر",
+              "سيارة"
+            ],
+            "answer": "الصيف",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «الصيف»؟",
+            "options": [
+              "summer",
+              "holidays",
+              "travelling",
+              "car"
+            ],
+            "answer": "summer",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى holidays؟",
+            "options": [
+              "العطلة",
+              "الصيف",
+              "السفر",
+              "سيارة"
+            ],
+            "answer": "العطلة",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "summer",
+            "right_ar": "الصيف",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "holidays",
+            "right_ar": "العطلة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "travelling",
+            "right_ar": "السفر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "car",
+            "right_ar": "سيارة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bus",
+            "right_ar": "حافلة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "plane",
+            "right_ar": "طائرة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "motorbike",
+            "right_ar": "دراجة نارية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bike",
+            "right_ar": "دراجة",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -210,7 +306,7 @@
       "mini_quiz": {
         "id": "u3_s1_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "03_Unit3_Section1_Lessons_01_04/5AP_Unit3_Section1_Lesson01_I_Get_Ready_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -256,7 +352,7 @@
         },
         {
           "word_en": "taking photos",
-          "meaning_ar": "مفردة مستهدفة في الدرس"
+          "meaning_ar": "التقاط الصور"
         }
       ],
       "structures": [],
@@ -354,9 +450,208 @@
             ],
             "answer": "meeting friends",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى going to the beach؟",
+            "options": [
+              "الذهاب إلى الشاطئ",
+              "بناء قلاع رملية",
+              "زيارة المعالم",
+              "التخييم في الجبال"
+            ],
+            "answer": "الذهاب إلى الشاطئ",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «الذهاب إلى الشاطئ»؟",
+            "options": [
+              "going to the beach",
+              "building sandcastles",
+              "visiting monuments",
+              "camping in the mountains"
+            ],
+            "answer": "going to the beach",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى building sandcastles؟",
+            "options": [
+              "بناء قلاع رملية",
+              "الذهاب إلى الشاطئ",
+              "زيارة المعالم",
+              "التخييم في الجبال"
+            ],
+            "answer": "بناء قلاع رملية",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «بناء قلاع رملية»؟",
+            "options": [
+              "building sandcastles",
+              "going to the beach",
+              "visiting monuments",
+              "camping in the mountains"
+            ],
+            "answer": "building sandcastles",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى visiting monuments؟",
+            "options": [
+              "زيارة المعالم",
+              "الذهاب إلى الشاطئ",
+              "بناء قلاع رملية",
+              "التخييم في الجبال"
+            ],
+            "answer": "زيارة المعالم",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «زيارة المعالم»؟",
+            "options": [
+              "visiting monuments",
+              "going to the beach",
+              "building sandcastles",
+              "camping in the mountains"
+            ],
+            "answer": "visiting monuments",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى camping in the mountains؟",
+            "options": [
+              "التخييم في الجبال",
+              "الذهاب إلى الشاطئ",
+              "بناء قلاع رملية",
+              "زيارة المعالم"
+            ],
+            "answer": "التخييم في الجبال",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «التخييم في الجبال»؟",
+            "options": [
+              "camping in the mountains",
+              "going to the beach",
+              "building sandcastles",
+              "visiting monuments"
+            ],
+            "answer": "camping in the mountains",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_05",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى meeting friends؟",
+            "options": [
+              "لقاء الأصدقاء",
+              "الذهاب إلى الشاطئ",
+              "بناء قلاع رملية",
+              "زيارة المعالم"
+            ],
+            "answer": "لقاء الأصدقاء",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_05",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «لقاء الأصدقاء»؟",
+            "options": [
+              "meeting friends",
+              "going to the beach",
+              "building sandcastles",
+              "visiting monuments"
+            ],
+            "answer": "meeting friends",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_06",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى taking photos؟",
+            "options": [
+              "التقاط الصور",
+              "الذهاب إلى الشاطئ",
+              "بناء قلاع رملية",
+              "زيارة المعالم"
+            ],
+            "answer": "التقاط الصور",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_06",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «التقاط الصور»؟",
+            "options": [
+              "taking photos",
+              "going to the beach",
+              "building sandcastles",
+              "visiting monuments"
+            ],
+            "answer": "taking photos",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "going to the beach",
+            "right_ar": "الذهاب إلى الشاطئ",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "building sandcastles",
+            "right_ar": "بناء قلاع رملية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "visiting monuments",
+            "right_ar": "زيارة المعالم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "camping in the mountains",
+            "right_ar": "التخييم في الجبال",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "meeting friends",
+            "right_ar": "لقاء الأصدقاء",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "taking photos",
+            "right_ar": "التقاط الصور",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": []
@@ -364,7 +659,7 @@
       "mini_quiz": {
         "id": "u3_s1_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 70
       },
       "source_tool_file": "03_Unit3_Section1_Lessons_01_04/5AP_Unit3_Section1_Lesson02_I_Read_and_Interact_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -559,9 +854,105 @@
             ],
             "answer": "taking",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى going؟",
+            "options": [
+              "الذهاب",
+              "التزلج",
+              "اللعب",
+              "التخييم"
+            ],
+            "answer": "الذهاب",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «الذهاب»؟",
+            "options": [
+              "going",
+              "skiing",
+              "playing",
+              "camping"
+            ],
+            "answer": "going",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى skiing؟",
+            "options": [
+              "التزلج",
+              "الذهاب",
+              "اللعب",
+              "التخييم"
+            ],
+            "answer": "التزلج",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "going",
+            "right_ar": "الذهاب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "skiing",
+            "right_ar": "التزلج",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "playing",
+            "right_ar": "اللعب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "camping",
+            "right_ar": "التخييم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "taking",
+            "right_ar": "أخذ / التقاط",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "eating",
+            "right_ar": "الأكل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "seeing",
+            "right_ar": "الرؤية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "meeting",
+            "right_ar": "اللقاء",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": []
@@ -569,7 +960,7 @@
       "mini_quiz": {
         "id": "u3_s1_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "03_Unit3_Section1_Lessons_01_04/5AP_Unit3_Section1_Lesson03_I_Read_and_Discover_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -738,9 +1129,105 @@
             ],
             "answer": "sunny",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى summer؟",
+            "options": [
+              "الصيف",
+              "العطلة",
+              "عطلة",
+              "حار"
+            ],
+            "answer": "الصيف",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «الصيف»؟",
+            "options": [
+              "summer",
+              "holidays",
+              "vacation",
+              "hot"
+            ],
+            "answer": "summer",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى holidays؟",
+            "options": [
+              "العطلة",
+              "الصيف",
+              "عطلة",
+              "حار"
+            ],
+            "answer": "العطلة",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "summer",
+            "right_ar": "الصيف",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "holidays",
+            "right_ar": "العطلة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "vacation",
+            "right_ar": "عطلة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "hot",
+            "right_ar": "حار",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "sunny",
+            "right_ar": "مشمس",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Tipaza",
+            "right_ar": "تيبازة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "seaside city",
+            "right_ar": "مدينة ساحلية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "swimming",
+            "right_ar": "السباحة",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": []
@@ -748,7 +1235,7 @@
       "mini_quiz": {
         "id": "u3_s1_l4_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "03_Unit3_Section1_Lessons_01_04/5AP_Unit3_Section1_Lesson04_I_Read_and_Understand_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -908,9 +1395,91 @@
             ],
             "answer": "pictures",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى beach؟",
+            "options": [
+              "الشاطئ",
+              "حديقة ترفيهية",
+              "العطلة",
+              "وهران"
+            ],
+            "answer": "الشاطئ",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «الشاطئ»؟",
+            "options": [
+              "beach",
+              "leisure park",
+              "holidays",
+              "Oran"
+            ],
+            "answer": "beach",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى leisure park؟",
+            "options": [
+              "حديقة ترفيهية",
+              "الشاطئ",
+              "العطلة",
+              "وهران"
+            ],
+            "answer": "حديقة ترفيهية",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "beach",
+            "right_ar": "الشاطئ",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "leisure park",
+            "right_ar": "حديقة ترفيهية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "holidays",
+            "right_ar": "العطلة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Oran",
+            "right_ar": "وهران",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "pictures",
+            "right_ar": "صور",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "monuments",
+            "right_ar": "معالم",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -937,7 +1506,7 @@
       "mini_quiz": {
         "id": "u3_s1_l5_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 70
       },
       "source_tool_file": "03_Unit3_Section1_Lessons_05_08/5AP_Unit3_Section1_Lesson05_I_Read_and_Discover_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -1080,9 +1649,91 @@
             ],
             "answer": "swimming",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى water؟",
+            "options": [
+              "ماء",
+              "صحفي",
+              "جسر",
+              "جينز"
+            ],
+            "answer": "ماء",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «ماء»؟",
+            "options": [
+              "water",
+              "journalist",
+              "bridge",
+              "jeans"
+            ],
+            "answer": "water",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى journalist؟",
+            "options": [
+              "صحفي",
+              "ماء",
+              "جسر",
+              "جينز"
+            ],
+            "answer": "صحفي",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "water",
+            "right_ar": "ماء",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "journalist",
+            "right_ar": "صحفي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bridge",
+            "right_ar": "جسر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "jeans",
+            "right_ar": "جينز",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "swimming",
+            "right_ar": "السباحة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "winter",
+            "right_ar": "الشتاء",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": []
@@ -1090,7 +1741,7 @@
       "mini_quiz": {
         "id": "u3_s1_l6_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 70
       },
       "source_tool_file": "03_Unit3_Section1_Lessons_05_08/5AP_Unit3_Section1_Lesson06_I_Learn_and_Enjoy_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -1577,9 +2228,91 @@
             ],
             "answer": "destination",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى holidays؟",
+            "options": [
+              "العطلة",
+              "يزور / زيارة",
+              "الحديقة الوطنية لجرجرة",
+              "حديقة وطنية"
+            ],
+            "answer": "العطلة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «العطلة»؟",
+            "options": [
+              "holidays",
+              "visit",
+              "Djurdjura National Park",
+              "national park"
+            ],
+            "answer": "holidays",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى visit؟",
+            "options": [
+              "يزور / زيارة",
+              "العطلة",
+              "الحديقة الوطنية لجرجرة",
+              "حديقة وطنية"
+            ],
+            "answer": "يزور / زيارة",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "holidays",
+            "right_ar": "العطلة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "visit",
+            "right_ar": "يزور / زيارة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Djurdjura National Park",
+            "right_ar": "الحديقة الوطنية لجرجرة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "national park",
+            "right_ar": "حديقة وطنية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "destination",
+            "right_ar": "وجهة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "travel",
+            "right_ar": "سفر",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -1600,7 +2333,7 @@
       "mini_quiz": {
         "id": "u3_s2_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 70
       },
       "source_tool_file": "03_Unit3_Section2_Lessons_01_04/5AP_Unit3_Section2_Lesson02_I_Listen_and_Discover_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -1649,7 +2382,7 @@
         },
         {
           "word_en": "taking photos",
-          "meaning_ar": "مفردة مستهدفة في الدرس"
+          "meaning_ar": "التقاط الصور"
         }
       ],
       "structures": [],
@@ -1755,9 +2488,241 @@
             ],
             "answer": "warm",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى summer holidays؟",
+            "options": [
+              "العطلة الصيفية",
+              "مستغانم",
+              "سيارة",
+              "مدينة ساحلية"
+            ],
+            "answer": "العطلة الصيفية",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «العطلة الصيفية»؟",
+            "options": [
+              "summer holidays",
+              "Mostaganem",
+              "car",
+              "seaside city"
+            ],
+            "answer": "summer holidays",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Mostaganem؟",
+            "options": [
+              "مستغانم",
+              "العطلة الصيفية",
+              "سيارة",
+              "مدينة ساحلية"
+            ],
+            "answer": "مستغانم",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مستغانم»؟",
+            "options": [
+              "Mostaganem",
+              "summer holidays",
+              "car",
+              "seaside city"
+            ],
+            "answer": "Mostaganem",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى car؟",
+            "options": [
+              "سيارة",
+              "العطلة الصيفية",
+              "مستغانم",
+              "مدينة ساحلية"
+            ],
+            "answer": "سيارة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «سيارة»؟",
+            "options": [
+              "car",
+              "summer holidays",
+              "Mostaganem",
+              "seaside city"
+            ],
+            "answer": "car",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى seaside city؟",
+            "options": [
+              "مدينة ساحلية",
+              "العطلة الصيفية",
+              "مستغانم",
+              "سيارة"
+            ],
+            "answer": "مدينة ساحلية",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مدينة ساحلية»؟",
+            "options": [
+              "seaside city",
+              "summer holidays",
+              "Mostaganem",
+              "car"
+            ],
+            "answer": "seaside city",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_05",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى warm؟",
+            "options": [
+              "دافئ",
+              "العطلة الصيفية",
+              "مستغانم",
+              "سيارة"
+            ],
+            "answer": "دافئ",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_05",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «دافئ»؟",
+            "options": [
+              "warm",
+              "summer holidays",
+              "Mostaganem",
+              "car"
+            ],
+            "answer": "warm",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_06",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى sunny؟",
+            "options": [
+              "مشمس",
+              "العطلة الصيفية",
+              "مستغانم",
+              "سيارة"
+            ],
+            "answer": "مشمس",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_06",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مشمس»؟",
+            "options": [
+              "sunny",
+              "summer holidays",
+              "Mostaganem",
+              "car"
+            ],
+            "answer": "sunny",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_07",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى taking photos؟",
+            "options": [
+              "التقاط الصور",
+              "العطلة الصيفية",
+              "مستغانم",
+              "سيارة"
+            ],
+            "answer": "التقاط الصور",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_07",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «التقاط الصور»؟",
+            "options": [
+              "taking photos",
+              "summer holidays",
+              "Mostaganem",
+              "car"
+            ],
+            "answer": "taking photos",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "summer holidays",
+            "right_ar": "العطلة الصيفية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Mostaganem",
+            "right_ar": "مستغانم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "car",
+            "right_ar": "سيارة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "seaside city",
+            "right_ar": "مدينة ساحلية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "warm",
+            "right_ar": "دافئ",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "sunny",
+            "right_ar": "مشمس",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "taking photos",
+            "right_ar": "التقاط الصور",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": []
@@ -1765,7 +2730,7 @@
       "mini_quiz": {
         "id": "u3_s2_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 75
       },
       "source_tool_file": "03_Unit3_Section2_Lessons_01_04/5AP_Unit3_Section2_Lesson03_I_Read_and_Understand_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -2013,9 +2978,91 @@
             ],
             "answer": "bike",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى plane؟",
+            "options": [
+              "طائرة",
+              "قارب",
+              "سيارة",
+              "يتدرّب"
+            ],
+            "answer": "طائرة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «طائرة»؟",
+            "options": [
+              "plane",
+              "boat",
+              "car",
+              "train"
+            ],
+            "answer": "plane",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى boat؟",
+            "options": [
+              "قارب",
+              "طائرة",
+              "سيارة",
+              "يتدرّب"
+            ],
+            "answer": "قارب",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "plane",
+            "right_ar": "طائرة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "boat",
+            "right_ar": "قارب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "car",
+            "right_ar": "سيارة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "train",
+            "right_ar": "يتدرّب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bike",
+            "right_ar": "دراجة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "bus",
+            "right_ar": "حافلة",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -2042,7 +3089,7 @@
       "mini_quiz": {
         "id": "u3_s2_l5_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 70
       },
       "source_tool_file": "03_Unit3_Section2_Lessons_05_07/5AP_Unit3_Section2_Lesson05_I_Learn_and_Enjoy_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3"

@@ -14,7 +14,7 @@ import smtplib
 import ssl
 from email.message import EmailMessage
 from werkzeug.utils import secure_filename
-from sqlalchemy import text
+from sqlalchemy import text, or_
 from itsdangerous import URLSafeTimedSerializer, BadSignature, SignatureExpired
 
 from flask import Flask, render_template, request, redirect, url_for, send_file, abort, session
@@ -82,6 +82,44 @@ logger = logging.getLogger("teacherat")
 
 
 PASSWORD_RESET_TOKEN_MAX_AGE = int(os.getenv("PASSWORD_RESET_TOKEN_MAX_AGE", "3600"))
+
+_EMAIL_RE = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
+
+def normalize_email(value: str) -> str:
+    return (value or "").strip().lower()
+
+def valid_email(value: str) -> bool:
+    return bool(_EMAIL_RE.fullmatch(normalize_email(value)))
+
+def normalize_algerian_phone(value: str) -> str:
+    raw = re.sub(r"[\s().-]+", "", (value or "").strip())
+    if not raw:
+        return ""
+    if raw.startswith("00213"):
+        raw = "+213" + raw[5:]
+    elif raw.startswith("213") and not raw.startswith("+213"):
+        raw = "+" + raw
+    if re.fullmatch(r"0[5-7]\d{8}", raw):
+        return "+213" + raw[1:]
+    if re.fullmatch(r"\+213[5-7]\d{8}", raw):
+        return raw
+    return raw
+
+def phone_lookup_values(value: str) -> list[str]:
+    raw = (value or "").strip()
+    canonical = normalize_algerian_phone(raw)
+    values = []
+    for item in (raw, canonical):
+        if item and item not in values:
+            values.append(item)
+    if canonical.startswith("+213") and len(canonical) == 13:
+        local = "0" + canonical[4:]
+        if local not in values:
+            values.append(local)
+        intl00 = "00213" + canonical[4:]
+        if intl00 not in values:
+            values.append(intl00)
+    return values
 
 def _password_reset_serializer():
     return URLSafeTimedSerializer(app.config["SECRET_KEY"], salt="teacherat-password-reset-v1")
@@ -1017,7 +1055,7 @@ def collect_questions(lesson: Dict[str, Any]) -> List[Dict[str, Any]]:
             questions.append({"type": "fill_blanks", **question})
 
     matching_items = exercises.get("matching", [])
-    matching_options = [item.get("right_ar") for item in matching_items if item.get("right_ar")]
+    matching_options = list(dict.fromkeys(item.get("right_ar") for item in matching_items if item.get("right_ar")))
 
     for question in matching_items:
         if question.get("id") and question.get("left_en") and question.get("right_ar"):
@@ -1044,7 +1082,19 @@ def correct_answers(questions: List[Dict[str, Any]], form_data: Dict[str, str]) 
         question_id = question.get("id")
         user_answer = str(form_data.get(question_id, "")).strip()
         correct_answer = str(question.get("answer", "")).strip()
-        is_correct = normalize_text(user_answer) == normalize_text(correct_answer)
+        # Most educational answers may be compared case-insensitively, but some MCQs
+        # intentionally test capitalization or exact spacing (e.g. V vs v, “how old”
+        # vs “howold”). If two displayed options collapse to the same normalized text,
+        # preserve their exact visible distinction for scoring.
+        options = [str(value).strip() for value in (question.get("options") or [])]
+        normalized_options = [normalize_text(value) for value in options]
+        has_normalized_collision = len(set(normalized_options)) < len(normalized_options)
+        if has_normalized_collision:
+            user_exact = user_answer.replace("’", "'").replace("‘", "'")
+            correct_exact = correct_answer.replace("’", "'").replace("‘", "'")
+            is_correct = user_exact == correct_exact
+        else:
+            is_correct = normalize_text(user_answer) == normalize_text(correct_answer)
 
         if is_correct:
             score += int(question.get("points", 0) or 0)
@@ -1421,11 +1471,13 @@ def login():
 
         email_or_phone = request.form.get("email_or_phone", "").strip()
         password = request.form.get("password", "")
-        lookup_email = email_or_phone.lower()
+        lookup_email = normalize_email(email_or_phone)
 
-        user = User.query.filter(
-            (db.func.lower(User.email) == lookup_email) | (User.phone == email_or_phone)
-        ).first()
+        if "@" in email_or_phone:
+            user = User.query.filter(db.func.lower(User.email) == lookup_email).first()
+        else:
+            phone_values = phone_lookup_values(email_or_phone)
+            user = User.query.filter(User.phone.in_(phone_values)).first() if phone_values else None
 
         if not user or not user.check_password(password):
             record_rate_event("login_failed", 15 * 60)
@@ -1482,47 +1534,65 @@ def forgot_password():
     message = None
     message_type = "guide"
     if request.method == "POST":
-        generic_message = "إذا كانت البيانات مرتبطة بحساب يملك بريدًا إلكترونيًا، فستصلك رسالة تحتوي على رابط آمن لإعادة تعيين كلمة المرور."
+        generic_message = "إذا كانت البيانات مرتبطة بحساب قابل للاسترجاع، فستصلك تعليمات إعادة تعيين كلمة المرور عبر البريد الإلكتروني."
         if session_rate_limited("forgot_password", 5, 15 * 60):
+            logger.info("Password reset blocked: session rate limited")
             return render_template("auth/forgot_password.html", message=generic_message, alpha_state="guide"), 429
         record_rate_event("forgot_password", 15 * 60)
 
         identifier = request.form.get("identifier", "").strip()
+        user = None
         if identifier:
-            lookup_email = identifier.lower()
-            user = User.query.filter(
-                (db.func.lower(User.email) == lookup_email) | (User.phone == identifier)
-            ).first()
+            if "@" in identifier:
+                lookup_email = normalize_email(identifier)
+                if valid_email(lookup_email):
+                    user = User.query.filter(db.func.lower(User.email) == lookup_email).first()
+            else:
+                # Legacy/manual fallback only. The public form asks for email, but
+                # old accounts may still be discoverable internally by their phone.
+                values = phone_lookup_values(identifier)
+                if values:
+                    user = User.query.filter(User.phone.in_(values)).first()
 
-            # Keep the same public response whether the account exists or not.
-            if user and user.email and user.is_active_account:
-                cutoff = datetime.utcnow() - timedelta(minutes=15)
-                recent_count = PasswordResetRequest.query.filter(
-                    PasswordResetRequest.user_id == user.id,
-                    PasswordResetRequest.created_at >= cutoff,
-                ).count()
-                if recent_count < 3:
-                    reset_request = PasswordResetRequest(
-                        user_id=user.id,
-                        identifier=(user.email or identifier).strip().lower(),
-                        status="email_pending",
-                    )
-                    db.session.add(reset_request)
-                    db.session.commit()
+        # Always keep the public response generic to prevent account enumeration.
+        if not user:
+            logger.info("Password reset lookup: account not found")
+        elif not user.is_active_account:
+            logger.info("Password reset lookup: inactive account user_id=%s", user.id)
+        elif not user.email:
+            logger.info("Password reset lookup: account has no email user_id=%s", user.id)
+        else:
+            cutoff = datetime.utcnow() - timedelta(minutes=15)
+            recent_count = PasswordResetRequest.query.filter(
+                PasswordResetRequest.user_id == user.id,
+                PasswordResetRequest.created_at >= cutoff,
+            ).count()
+            if recent_count >= 3:
+                logger.info("Password reset blocked: account rate limited user_id=%s", user.id)
+            else:
+                reset_request = PasswordResetRequest(
+                    user_id=user.id,
+                    identifier=normalize_email(user.email),
+                    status="email_pending",
+                )
+                db.session.add(reset_request)
+                db.session.commit()
+                try:
+                    if _send_password_reset_email(user, reset_request):
+                        reset_request.status = "email_sent"
+                        db.session.commit()
+                        logger.info("Password reset email sent user_id=%s", user.id)
+                    else:
+                        db.session.delete(reset_request)
+                        db.session.commit()
+                        logger.warning("Password reset email not sent user_id=%s", user.id)
+                except Exception:
+                    logger.exception("Password reset SMTP failure user_id=%s", user.id)
                     try:
-                        if _send_password_reset_email(user, reset_request):
-                            reset_request.status = "email_sent"
-                            db.session.commit()
-                        else:
-                            db.session.delete(reset_request)
-                            db.session.commit()
+                        db.session.delete(reset_request)
+                        db.session.commit()
                     except Exception:
-                        logger.exception("Unable to send password-reset email for user id=%s", user.id)
-                        try:
-                            db.session.delete(reset_request)
-                            db.session.commit()
-                        except Exception:
-                            db.session.rollback()
+                        db.session.rollback()
 
         message = generic_message
         message_type = "success"
@@ -1985,21 +2055,27 @@ def register_student():
         grade = normalize_student_grade(raw_grade)
         stream_id = normalize_student_stream(raw_grade)
         parent_name = request.form.get("parent_name", "").strip()
-        parent_phone = request.form.get("parent_phone", "").strip()
+        email = normalize_email(request.form.get("email", ""))
+        parent_phone = normalize_algerian_phone(request.form.get("parent_phone", ""))
         password = request.form.get("password", "")
 
-        if not all([full_name, grade, parent_name, parent_phone, password]):
-            return render_template("auth/register_student.html", alpha_state="try_again")
+        if not all([full_name, grade, parent_name, email, password]):
+            return render_template("auth/register_student.html", error="يرجى ملء جميع الحقول المطلوبة، بما فيها البريد الإلكتروني.", alpha_state="try_again")
+        if not valid_email(email):
+            return render_template("auth/register_student.html", error="يرجى إدخال بريد إلكتروني صالح.", alpha_state="try_again")
         if raw_grade not in STUDENT_REGISTRATION_GRADES:
-            return render_template("auth/register_student.html", alpha_state="try_again")
+            return render_template("auth/register_student.html", error="السنة الدراسية المختارة غير صالحة.", alpha_state="try_again")
         if len(password) < 8:
-            return render_template("auth/register_student.html", alpha_state="try_again")
+            return render_template("auth/register_student.html", error="كلمة المرور يجب أن تكون 8 أحرف على الأقل.", alpha_state="try_again")
 
-        existing_user = User.query.filter_by(phone=parent_phone).first()
+        conditions = [db.func.lower(User.email) == email]
+        if parent_phone:
+            conditions.append(User.phone.in_(phone_lookup_values(parent_phone)))
+        existing_user = User.query.filter(or_(*conditions)).first()
         if existing_user:
-            return render_template("auth/register_student.html", alpha_state="try_again")
+            return render_template("auth/register_student.html", error="يوجد حساب مسجل بهذا البريد الإلكتروني أو رقم الهاتف.", alpha_state="try_again")
 
-        user = User(role="student", phone=parent_phone, is_active_account=True)
+        user = User(role="student", email=email, phone=parent_phone or None, is_active_account=True)
         user.set_password(password)
 
         student = StudentProfile(
@@ -2008,7 +2084,7 @@ def register_student():
             grade=grade,
             stream_id=stream_id,
             parent_name=parent_name,
-            parent_phone=parent_phone,
+            parent_phone=parent_phone or "",
             subscription_status="free",
         )
 
@@ -2033,7 +2109,7 @@ def register_teacher():
             return render_template("auth/register_teacher.html", error="تمت محاولات تسجيل كثيرة. انتظر قليلًا ثم أعد المحاولة.", alpha_state="try_again"), 429
         record_rate_event("register_teacher", 30 * 60)
         full_name = request.form.get("full_name", "").strip()
-        email = request.form.get("email", "").strip().lower()
+        email = normalize_email(request.form.get("email", ""))
         phone = request.form.get("phone", "").strip()
         bio = request.form.get("bio", "").strip()
         teaching_stage = request.form.get("teaching_stage", "").strip()
@@ -2059,7 +2135,9 @@ def register_teacher():
             if birth_date > datetime.utcnow().date():
                 return render_template("auth/register_teacher.html", alpha_state="try_again")
 
-        existing_user = User.query.filter((User.email == email) | (User.phone == phone)).first()
+        existing_user = User.query.filter(
+            (db.func.lower(User.email) == email) | (User.phone == phone)
+        ).first()
         if existing_user:
             return render_template("auth/register_teacher.html", alpha_state="try_again")
 

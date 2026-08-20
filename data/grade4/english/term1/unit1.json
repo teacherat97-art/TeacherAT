@@ -65,7 +65,24 @@
           "meaning_ar": "سنة من العمر"
         }
       ],
-      "structures": [],
+      "structures": [
+        {
+          "sentence_en": "This is my family.",
+          "meaning_ar": "جملة للتعريف بالعائلة."
+        },
+        {
+          "sentence_en": "There are five members in my family.",
+          "meaning_ar": "نموذج للتعبير عن عدد أفراد الأسرة."
+        },
+        {
+          "sentence_en": "my dad / my mum / my sister / my little brother",
+          "meaning_ar": "مفردات أساسية لوصف أفراد الأسرة."
+        },
+        {
+          "sentence_en": "I am 9 years old.",
+          "meaning_ar": "نموذج للتعبير عن العمر."
+        }
+      ],
       "reading": {
         "title_ar": "القراءة والفهم",
         "text_en": "Hello, welcome to my home! My name is Lina. I am 9 years old, and this is my lovely family. There are five members in my family: my dad Mohamed, my mum Amina, my sister Maria, my little brother Ali, and me."
@@ -113,7 +130,112 @@
         }
       ],
       "exercises": {
-        "multiple_choice": [],
+        "multiple_choice": [
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى family؟",
+            "options": [
+              "عائلة",
+              "أب",
+              "أم",
+              "أخت"
+            ],
+            "answer": "عائلة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «عائلة»؟",
+            "options": [
+              "family",
+              "father / dad",
+              "mother / mum",
+              "sister"
+            ],
+            "answer": "family",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى father / dad؟",
+            "options": [
+              "أب",
+              "عائلة",
+              "أم",
+              "أخت"
+            ],
+            "answer": "أب",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «أب»؟",
+            "options": [
+              "father / dad",
+              "family",
+              "mother / mum",
+              "sister"
+            ],
+            "answer": "father / dad",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى mother / mum؟",
+            "options": [
+              "أم",
+              "عائلة",
+              "أب",
+              "أخت"
+            ],
+            "answer": "أم",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «أم»؟",
+            "options": [
+              "mother / mum",
+              "family",
+              "father / dad",
+              "sister"
+            ],
+            "answer": "mother / mum",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى sister؟",
+            "options": [
+              "أخت",
+              "عائلة",
+              "أب",
+              "أم"
+            ],
+            "answer": "أخت",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «أخت»؟",
+            "options": [
+              "sister",
+              "family",
+              "father / dad",
+              "mother / mum"
+            ],
+            "answer": "sister",
+            "points": 5
+          }
+        ],
         "matching": [
           {
             "id": "auto_match_01",
@@ -179,7 +301,7 @@
       "mini_quiz": {
         "id": "u1_s1_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 40
+        "total_points": 80
       },
       "source_tool_file": "unit1/section1/tool/4AP_U1_S1_L01_tool.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -243,7 +365,28 @@
           "meaning_ar": "ابنة"
         }
       ],
-      "structures": [],
+      "structures": [
+        {
+          "sentence_en": "uncle / aunt",
+          "meaning_ar": "العم أو الخال / العمة أو الخالة بحسب السياق."
+        },
+        {
+          "sentence_en": "cousin",
+          "meaning_ar": "ابن أو بنت العم/الخال/العمة/الخالة."
+        },
+        {
+          "sentence_en": "nephew / niece",
+          "meaning_ar": "ابن الأخ أو الأخت / بنت الأخ أو الأخت."
+        },
+        {
+          "sentence_en": "grandfather / grandmother",
+          "meaning_ar": "الجد / الجدة."
+        },
+        {
+          "sentence_en": "He is my uncle. She is my niece.",
+          "meaning_ar": "نماذج للتعبير عن صلة القرابة."
+        }
+      ],
       "reading": {
         "title_ar": "القراءة والفهم",
         "text_en": "Hi, this is my uncle. My twin brother is Ahmed and this is his wife, Lina. His son, Ryadh, is 15, and his daughter, Marwa, is 12. They are my cousins. This is my aunt, Khadidja, my mum's sister. This is my father's brother, uncle Kamel. Nadhir is his son. He is 19, and Selma is his daughter. She is 14. Lina is my father's nephew's wife. Marwa and Selma are his nieces."
@@ -291,7 +434,112 @@
         }
       ],
       "exercises": {
-        "multiple_choice": [],
+        "multiple_choice": [
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى uncle؟",
+            "options": [
+              "عم / خال",
+              "عمة / خالة",
+              "ابن/بنت العم أو الخال",
+              "ابن الأخ أو الأخت"
+            ],
+            "answer": "عم / خال",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «عم / خال»؟",
+            "options": [
+              "uncle",
+              "aunt",
+              "cousin",
+              "nephew"
+            ],
+            "answer": "uncle",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى aunt؟",
+            "options": [
+              "عمة / خالة",
+              "عم / خال",
+              "ابن/بنت العم أو الخال",
+              "ابن الأخ أو الأخت"
+            ],
+            "answer": "عمة / خالة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «عمة / خالة»؟",
+            "options": [
+              "aunt",
+              "uncle",
+              "cousin",
+              "nephew"
+            ],
+            "answer": "aunt",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى cousin؟",
+            "options": [
+              "ابن/بنت العم أو الخال",
+              "عم / خال",
+              "عمة / خالة",
+              "ابن الأخ أو الأخت"
+            ],
+            "answer": "ابن/بنت العم أو الخال",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «ابن/بنت العم أو الخال»؟",
+            "options": [
+              "cousin",
+              "uncle",
+              "aunt",
+              "nephew"
+            ],
+            "answer": "cousin",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى nephew؟",
+            "options": [
+              "ابن الأخ أو الأخت",
+              "عم / خال",
+              "عمة / خالة",
+              "ابن/بنت العم أو الخال"
+            ],
+            "answer": "ابن الأخ أو الأخت",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «ابن الأخ أو الأخت»؟",
+            "options": [
+              "nephew",
+              "uncle",
+              "aunt",
+              "cousin"
+            ],
+            "answer": "nephew",
+            "points": 5
+          }
+        ],
         "matching": [
           {
             "id": "auto_match_01",
@@ -357,7 +605,7 @@
       "mini_quiz": {
         "id": "u1_s1_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 40
+        "total_points": 80
       },
       "source_tool_file": "unit1/section1/tool/4AP_U1_S1_L02_tool.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -417,7 +665,24 @@
           "meaning_ar": "العمر"
         }
       ],
-      "structures": [],
+      "structures": [
+        {
+          "sentence_en": "There are six members in my family.",
+          "meaning_ar": "للتعبير عن عدد أفراد العائلة."
+        },
+        {
+          "sentence_en": "My brother is 24. My sister is 15.",
+          "meaning_ar": "للتعبير عن العمر."
+        },
+        {
+          "sentence_en": "Grandfather = Grandpa / Grandmother = Grandma",
+          "meaning_ar": "ألفاظ القرابة الرسمية والمألوفة."
+        },
+        {
+          "sentence_en": "Father = Dad / Mother = Mum",
+          "meaning_ar": "صيغ بديلة شائعة لنفس العلاقة."
+        }
+      ],
       "reading": {
         "title_ar": "القراءة والفهم",
         "text_en": "Hi, I am Fatima. I am 9 years old. There are six members in my family. I have one brother and two sisters. My brother is 24. My sister is 15, and Selma is three."
@@ -465,7 +730,112 @@
         }
       ],
       "exercises": {
-        "multiple_choice": [],
+        "multiple_choice": [
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى family tree؟",
+            "options": [
+              "شجرة العائلة",
+              "فرد",
+              "الجد",
+              "الجدة"
+            ],
+            "answer": "شجرة العائلة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «شجرة العائلة»؟",
+            "options": [
+              "family tree",
+              "member",
+              "grandfather / grandpa",
+              "grandmother / grandma"
+            ],
+            "answer": "family tree",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى member؟",
+            "options": [
+              "فرد",
+              "شجرة العائلة",
+              "الجد",
+              "الجدة"
+            ],
+            "answer": "فرد",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «فرد»؟",
+            "options": [
+              "member",
+              "family tree",
+              "grandfather / grandpa",
+              "grandmother / grandma"
+            ],
+            "answer": "member",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى grandfather / grandpa؟",
+            "options": [
+              "الجد",
+              "شجرة العائلة",
+              "فرد",
+              "الجدة"
+            ],
+            "answer": "الجد",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «الجد»؟",
+            "options": [
+              "grandfather / grandpa",
+              "family tree",
+              "member",
+              "grandmother / grandma"
+            ],
+            "answer": "grandfather / grandpa",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى grandmother / grandma؟",
+            "options": [
+              "الجدة",
+              "شجرة العائلة",
+              "فرد",
+              "الجد"
+            ],
+            "answer": "الجدة",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «الجدة»؟",
+            "options": [
+              "grandmother / grandma",
+              "family tree",
+              "member",
+              "grandfather / grandpa"
+            ],
+            "answer": "grandmother / grandma",
+            "points": 5
+          }
+        ],
         "matching": [
           {
             "id": "auto_match_01",
@@ -531,7 +901,7 @@
       "mini_quiz": {
         "id": "u1_s1_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 40
+        "total_points": 80
       },
       "source_tool_file": "unit1/section1/tool/4AP_U1_S1_L03_tool.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -636,7 +1006,112 @@
         }
       ],
       "exercises": {
-        "multiple_choice": [],
+        "multiple_choice": [
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى sister؟",
+            "options": [
+              "أخت",
+              "بنت الأخ أو الأخت",
+              "يرى",
+              "يلتقي"
+            ],
+            "answer": "أخت",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «أخت»؟",
+            "options": [
+              "sister",
+              "niece",
+              "see",
+              "meet"
+            ],
+            "answer": "sister",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى niece؟",
+            "options": [
+              "بنت الأخ أو الأخت",
+              "أخت",
+              "يرى",
+              "يلتقي"
+            ],
+            "answer": "بنت الأخ أو الأخت",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «بنت الأخ أو الأخت»؟",
+            "options": [
+              "niece",
+              "sister",
+              "see",
+              "meet"
+            ],
+            "answer": "niece",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى see؟",
+            "options": [
+              "يرى",
+              "أخت",
+              "بنت الأخ أو الأخت",
+              "يلتقي"
+            ],
+            "answer": "يرى",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «يرى»؟",
+            "options": [
+              "see",
+              "sister",
+              "niece",
+              "meet"
+            ],
+            "answer": "see",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى meet؟",
+            "options": [
+              "يلتقي",
+              "أخت",
+              "بنت الأخ أو الأخت",
+              "يرى"
+            ],
+            "answer": "يلتقي",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «يلتقي»؟",
+            "options": [
+              "meet",
+              "sister",
+              "niece",
+              "see"
+            ],
+            "answer": "meet",
+            "points": 5
+          }
+        ],
         "matching": [
           {
             "id": "auto_match_01",
@@ -702,7 +1177,7 @@
       "mini_quiz": {
         "id": "u1_s1_l4_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 40
+        "total_points": 80
       },
       "source_tool_file": "unit1/section1/tool/4AP_U1_S1_L04_tool.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -827,7 +1302,112 @@
         }
       ],
       "exercises": {
-        "multiple_choice": [],
+        "multiple_choice": [
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى He؟",
+            "options": [
+              "هو",
+              "هي",
+              "أم",
+              "أب"
+            ],
+            "answer": "هو",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «هو»؟",
+            "options": [
+              "He",
+              "She",
+              "mother",
+              "father"
+            ],
+            "answer": "He",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى She؟",
+            "options": [
+              "هي",
+              "هو",
+              "أم",
+              "أب"
+            ],
+            "answer": "هي",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «هي»؟",
+            "options": [
+              "She",
+              "He",
+              "mother",
+              "father"
+            ],
+            "answer": "She",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى mother؟",
+            "options": [
+              "أم",
+              "هو",
+              "هي",
+              "أب"
+            ],
+            "answer": "أم",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_03",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «أم»؟",
+            "options": [
+              "mother",
+              "He",
+              "She",
+              "father"
+            ],
+            "answer": "mother",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى father؟",
+            "options": [
+              "أب",
+              "هو",
+              "هي",
+              "أم"
+            ],
+            "answer": "أب",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_04",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «أب»؟",
+            "options": [
+              "father",
+              "He",
+              "She",
+              "mother"
+            ],
+            "answer": "father",
+            "points": 5
+          }
+        ],
         "matching": [
           {
             "id": "auto_match_01",
@@ -893,7 +1473,7 @@
       "mini_quiz": {
         "id": "u1_s1_l5_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 40
+        "total_points": 80
       },
       "source_tool_file": "unit1/section1/tool/4AP_U1_S1_L05_tool.json",
       "schema_version": "teacherat_platform_lesson_v3"
@@ -1118,9 +1698,105 @@
             ],
             "answer": "pilot",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى teacher؟",
+            "options": [
+              "معلّم",
+              "طبيب أسنان",
+              "رجل إطفاء",
+              "شرطي"
+            ],
+            "answer": "معلّم",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «معلّم»؟",
+            "options": [
+              "teacher",
+              "dentist",
+              "fireman",
+              "policeman"
+            ],
+            "answer": "teacher",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى dentist؟",
+            "options": [
+              "طبيب أسنان",
+              "معلّم",
+              "رجل إطفاء",
+              "شرطي"
+            ],
+            "answer": "طبيب أسنان",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "teacher",
+            "right_ar": "معلّم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "dentist",
+            "right_ar": "طبيب أسنان",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "fireman",
+            "right_ar": "رجل إطفاء",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "policeman",
+            "right_ar": "شرطي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "pilot",
+            "right_ar": "طيار",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "doctor",
+            "right_ar": "طبيب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "painter",
+            "right_ar": "دهّان / رسّام",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "farmer",
+            "right_ar": "فلاح",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -1147,7 +1823,7 @@
       "mini_quiz": {
         "id": "u1_s1_l6_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit1/section1/tool/4AP_U1_S1_L06_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -1357,9 +2033,98 @@
             ],
             "answer": "dentist",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى miner؟",
+            "options": [
+              "عامل منجم",
+              "معلّم",
+              "رائد فضاء",
+              "رياضي"
+            ],
+            "answer": "عامل منجم",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «عامل منجم»؟",
+            "options": [
+              "miner",
+              "teacher",
+              "astronaut",
+              "athlete"
+            ],
+            "answer": "miner",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى teacher؟",
+            "options": [
+              "معلّم",
+              "عامل منجم",
+              "رائد فضاء",
+              "رياضي"
+            ],
+            "answer": "معلّم",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "miner",
+            "right_ar": "عامل منجم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "teacher",
+            "right_ar": "معلّم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "astronaut",
+            "right_ar": "رائد فضاء",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "athlete",
+            "right_ar": "رياضي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "dentist",
+            "right_ar": "طبيب أسنان",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "cook",
+            "right_ar": "طباخ",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "architect",
+            "right_ar": "مهندس معماري",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -1386,7 +2151,7 @@
       "mini_quiz": {
         "id": "u1_s1_l7_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 75
       },
       "source_tool_file": "unit1/section1/tool/4AP_U1_S1_L07_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -1605,9 +2370,105 @@
             ],
             "answer": "workshop",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى restaurant؟",
+            "options": [
+              "مطعم",
+              "مزرعة",
+              "مستشفى",
+              "مدرسة"
+            ],
+            "answer": "مطعم",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «مطعم»؟",
+            "options": [
+              "restaurant",
+              "farm",
+              "hospital",
+              "school"
+            ],
+            "answer": "restaurant",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى farm؟",
+            "options": [
+              "مزرعة",
+              "مطعم",
+              "مستشفى",
+              "مدرسة"
+            ],
+            "answer": "مزرعة",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "restaurant",
+            "right_ar": "مطعم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "farm",
+            "right_ar": "مزرعة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "hospital",
+            "right_ar": "مستشفى",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "school",
+            "right_ar": "مدرسة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "workshop",
+            "right_ar": "ورشة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "police station",
+            "right_ar": "مركز الشرطة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "cook",
+            "right_ar": "طباخ",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "farmer",
+            "right_ar": "فلاح",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -1634,7 +2495,7 @@
       "mini_quiz": {
         "id": "u1_s1_l8_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit1/section1/tool/4AP_U1_S1_L08_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -1865,9 +2726,105 @@
             ],
             "answer": "uncle",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى father؟",
+            "options": [
+              "أب",
+              "أم",
+              "أخ",
+              "أخت"
+            ],
+            "answer": "أب",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «أب»؟",
+            "options": [
+              "father",
+              "mother",
+              "brother",
+              "sister"
+            ],
+            "answer": "father",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى mother؟",
+            "options": [
+              "أم",
+              "أب",
+              "أخ",
+              "أخت"
+            ],
+            "answer": "أم",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "father",
+            "right_ar": "أب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "mother",
+            "right_ar": "أم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "brother",
+            "right_ar": "أخ",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "sister",
+            "right_ar": "أخت",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "uncle",
+            "right_ar": "عم / خال",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "aunt",
+            "right_ar": "عمة / خالة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "architect",
+            "right_ar": "مهندس معماري",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "farmer",
+            "right_ar": "فلاح",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -1894,7 +2851,7 @@
       "mini_quiz": {
         "id": "u1_s1_l9_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit1/section1/tool/4AP_U1_S1_L09_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -2118,9 +3075,105 @@
             ],
             "answer": "uncle",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى who؟",
+            "options": [
+              "من",
+              "ماذا / ما",
+              "أين",
+              "كم العمر"
+            ],
+            "answer": "من",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «من»؟",
+            "options": [
+              "who",
+              "what",
+              "where",
+              "how old"
+            ],
+            "answer": "who",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى what؟",
+            "options": [
+              "ماذا / ما",
+              "من",
+              "أين",
+              "كم العمر"
+            ],
+            "answer": "ماذا / ما",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "who",
+            "right_ar": "من",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "what",
+            "right_ar": "ماذا / ما",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "where",
+            "right_ar": "أين",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "how old",
+            "right_ar": "كم العمر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "uncle",
+            "right_ar": "عم / خال",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "teacher",
+            "right_ar": "معلّم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "city",
+            "right_ar": "مدينة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Batna",
+            "right_ar": "باتنة",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -2147,7 +3200,7 @@
       "mini_quiz": {
         "id": "u1_s1_l10_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit1/section1/tool/4AP_U1_S1_L10_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -2374,9 +3427,105 @@
             ],
             "answer": "carpenter",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى grandfather؟",
+            "options": [
+              "جد",
+              "مزرعة",
+              "فلاح",
+              "يربّي الحيوانات"
+            ],
+            "answer": "جد",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «جد»؟",
+            "options": [
+              "grandfather",
+              "farm",
+              "farmer",
+              "raises animals"
+            ],
+            "answer": "grandfather",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى farm؟",
+            "options": [
+              "مزرعة",
+              "جد",
+              "فلاح",
+              "يربّي الحيوانات"
+            ],
+            "answer": "مزرعة",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "grandfather",
+            "right_ar": "جد",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "farm",
+            "right_ar": "مزرعة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "farmer",
+            "right_ar": "فلاح",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "raises animals",
+            "right_ar": "يربّي الحيوانات",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "carpenter",
+            "right_ar": "نجّار",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "workshop",
+            "right_ar": "ورشة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "tables",
+            "right_ar": "طاولات",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "chairs",
+            "right_ar": "كراسٍ",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -2403,7 +3552,7 @@
       "mini_quiz": {
         "id": "u1_s1_l11_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit1/section1/tool/4AP_U1_S1_L11_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -2638,9 +3787,105 @@
             ],
             "answer": "cousin",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى mother؟",
+            "options": [
+              "أم",
+              "أب",
+              "عم / خال",
+              "عمة / خالة"
+            ],
+            "answer": "أم",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «أم»؟",
+            "options": [
+              "mother",
+              "father",
+              "uncle",
+              "aunt"
+            ],
+            "answer": "mother",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى father؟",
+            "options": [
+              "أب",
+              "أم",
+              "عم / خال",
+              "عمة / خالة"
+            ],
+            "answer": "أب",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "mother",
+            "right_ar": "أم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "father",
+            "right_ar": "أب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "uncle",
+            "right_ar": "عم / خال",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "aunt",
+            "right_ar": "عمة / خالة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "cousin",
+            "right_ar": "ابن / بنت العم أو الخال",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "teacher",
+            "right_ar": "معلّم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "dentist",
+            "right_ar": "طبيب أسنان",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "cook",
+            "right_ar": "طباخ",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -2667,7 +3912,7 @@
       "mini_quiz": {
         "id": "u1_s1_l12_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit1/section1/tool/4AP_U1_S1_L12_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -2869,9 +4114,105 @@
             ],
             "answer": "British",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى friend؟",
+            "options": [
+              "صديق",
+              "الجزائر",
+              "بريطانيا",
+              "جزائري"
+            ],
+            "answer": "صديق",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «صديق»؟",
+            "options": [
+              "friend",
+              "Algeria",
+              "Britain",
+              "Algerian"
+            ],
+            "answer": "friend",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Algeria؟",
+            "options": [
+              "الجزائر",
+              "صديق",
+              "بريطانيا",
+              "جزائري"
+            ],
+            "answer": "الجزائر",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "friend",
+            "right_ar": "صديق",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Algeria",
+            "right_ar": "الجزائر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Britain",
+            "right_ar": "بريطانيا",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Algerian",
+            "right_ar": "جزائري",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "British",
+            "right_ar": "بريطاني",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Arabic",
+            "right_ar": "اللغة العربية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Tamazight",
+            "right_ar": "الأمازيغية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "English",
+            "right_ar": "اللغة الإنجليزية",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -2898,7 +4239,7 @@
       "mini_quiz": {
         "id": "u1_s2_l1_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit1/section2/tool/4AP_U1_S2_L01_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -3118,9 +4459,105 @@
             ],
             "answer": "China",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Algeria؟",
+            "options": [
+              "الجزائر",
+              "بريطانيا",
+              "مصر",
+              "الولايات المتحدة الأمريكية"
+            ],
+            "answer": "الجزائر",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «الجزائر»؟",
+            "options": [
+              "Algeria",
+              "Britain",
+              "Egypt",
+              "The U.S.A"
+            ],
+            "answer": "Algeria",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Britain؟",
+            "options": [
+              "بريطانيا",
+              "الجزائر",
+              "مصر",
+              "الولايات المتحدة الأمريكية"
+            ],
+            "answer": "بريطانيا",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Algeria",
+            "right_ar": "الجزائر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Britain",
+            "right_ar": "بريطانيا",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Egypt",
+            "right_ar": "مصر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "The U.S.A",
+            "right_ar": "الولايات المتحدة الأمريكية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "China",
+            "right_ar": "الصين",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "France",
+            "right_ar": "فرنسا",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Algerian",
+            "right_ar": "جزائري",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "British",
+            "right_ar": "بريطاني",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -3147,7 +4584,7 @@
       "mini_quiz": {
         "id": "u1_s2_l2_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit1/section2/tool/4AP_U1_S2_L02_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -3206,11 +4643,11 @@
         },
         {
           "word_en": "speak",
-          "meaning_ar": "يتكلم"
+          "meaning_ar": "أتحدث / يتحدث بحسب الفاعل"
         },
         {
           "word_en": "speaks",
-          "meaning_ar": "يتكلم"
+          "meaning_ar": "يتكلم مع he / she"
         },
         {
           "word_en": "language",
@@ -3351,9 +4788,105 @@
             ],
             "answer": "American",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى English؟",
+            "options": [
+              "اللغة الإنجليزية",
+              "اللغة العربية",
+              "فرنسي",
+              "صيني"
+            ],
+            "answer": "اللغة الإنجليزية",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «اللغة الإنجليزية»؟",
+            "options": [
+              "English",
+              "Arabic",
+              "French",
+              "Chinese"
+            ],
+            "answer": "English",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Arabic؟",
+            "options": [
+              "اللغة العربية",
+              "اللغة الإنجليزية",
+              "فرنسي",
+              "صيني"
+            ],
+            "answer": "اللغة العربية",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "English",
+            "right_ar": "اللغة الإنجليزية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Arabic",
+            "right_ar": "اللغة العربية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "French",
+            "right_ar": "فرنسي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Chinese",
+            "right_ar": "صيني",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "American",
+            "right_ar": "أمريكي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "British",
+            "right_ar": "بريطاني",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Algerian",
+            "right_ar": "جزائري",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "speak",
+            "right_ar": "أتحدث / يتحدث بحسب الفاعل",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -3380,7 +4913,7 @@
       "mini_quiz": {
         "id": "u1_s2_l3_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit1/section2/tool/4AP_U1_S2_L03_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -3591,9 +5124,105 @@
             ],
             "answer": "French",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى English؟",
+            "options": [
+              "اللغة الإنجليزية",
+              "هي",
+              "بريطاني",
+              "شكل"
+            ],
+            "answer": "اللغة الإنجليزية",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «اللغة الإنجليزية»؟",
+            "options": [
+              "English",
+              "she",
+              "British",
+              "shape"
+            ],
+            "answer": "English",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى she؟",
+            "options": [
+              "هي",
+              "اللغة الإنجليزية",
+              "بريطاني",
+              "شكل"
+            ],
+            "answer": "هي",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "English",
+            "right_ar": "اللغة الإنجليزية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "she",
+            "right_ar": "هي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "British",
+            "right_ar": "بريطاني",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "shape",
+            "right_ar": "شكل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "French",
+            "right_ar": "فرنسي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "chair",
+            "right_ar": "كرسي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "China",
+            "right_ar": "الصين",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "change",
+            "right_ar": "يغيّر",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -3614,7 +5243,7 @@
       "mini_quiz": {
         "id": "u1_s2_l4_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit1/section2/tool/4AP_U1_S2_L04_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -3834,9 +5463,105 @@
             ],
             "answer": "nurse",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى dentist؟",
+            "options": [
+              "طبيب أسنان",
+              "طبيب",
+              "فلاح",
+              "تلميذ"
+            ],
+            "answer": "طبيب أسنان",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «طبيب أسنان»؟",
+            "options": [
+              "dentist",
+              "doctor",
+              "farmer",
+              "pupil"
+            ],
+            "answer": "dentist",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى doctor؟",
+            "options": [
+              "طبيب",
+              "طبيب أسنان",
+              "فلاح",
+              "تلميذ"
+            ],
+            "answer": "طبيب",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "dentist",
+            "right_ar": "طبيب أسنان",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "doctor",
+            "right_ar": "طبيب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "farmer",
+            "right_ar": "فلاح",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "pupil",
+            "right_ar": "تلميذ",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "nurse",
+            "right_ar": "ممرضة",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "father",
+            "right_ar": "أب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "China",
+            "right_ar": "الصين",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Chinese",
+            "right_ar": "صيني",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -3863,7 +5588,7 @@
       "mini_quiz": {
         "id": "u1_s2_l5_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit1/section2/tool/4AP_U1_S2_L05_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -4090,9 +5815,105 @@
             ],
             "answer": "Portuguese",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى friend؟",
+            "options": [
+              "صديق",
+              "روبرتو",
+              "البرازيل",
+              "برازيلي"
+            ],
+            "answer": "صديق",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «صديق»؟",
+            "options": [
+              "friend",
+              "Roberto",
+              "Brazil",
+              "Brazilian"
+            ],
+            "answer": "friend",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Roberto؟",
+            "options": [
+              "روبرتو",
+              "صديق",
+              "البرازيل",
+              "برازيلي"
+            ],
+            "answer": "روبرتو",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "friend",
+            "right_ar": "صديق",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Roberto",
+            "right_ar": "روبرتو",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Brazil",
+            "right_ar": "البرازيل",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Brazilian",
+            "right_ar": "برازيلي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Portuguese",
+            "right_ar": "اللغة البرتغالية",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "father",
+            "right_ar": "أب",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "mother",
+            "right_ar": "أم",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "painter",
+            "right_ar": "دهّان / رسّام",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -4119,7 +5940,7 @@
       "mini_quiz": {
         "id": "u1_s2_l6_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit1/section2/tool/4AP_U1_S2_L06_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
@@ -4338,9 +6159,105 @@
             ],
             "answer": "France",
             "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Algeria؟",
+            "options": [
+              "الجزائر",
+              "جزائري",
+              "بريطانيا",
+              "بريطاني"
+            ],
+            "answer": "الجزائر",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_en_01",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "أي كلمة إنجليزية تعني «الجزائر»؟",
+            "options": [
+              "Algeria",
+              "Algerian",
+              "Britain",
+              "British"
+            ],
+            "answer": "Algeria",
+            "points": 5
+          },
+          {
+            "id": "auto_vocab_mcq_02",
+            "instruction_ar": "اختر الإجابة الصحيحة.",
+            "question_ar": "ما معنى Algerian؟",
+            "options": [
+              "جزائري",
+              "الجزائر",
+              "بريطانيا",
+              "بريطاني"
+            ],
+            "answer": "جزائري",
+            "points": 5
           }
         ],
-        "matching": [],
+        "matching": [
+          {
+            "id": "auto_match_01",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Algeria",
+            "right_ar": "الجزائر",
+            "points": 5
+          },
+          {
+            "id": "auto_match_02",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Algerian",
+            "right_ar": "جزائري",
+            "points": 5
+          },
+          {
+            "id": "auto_match_03",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Britain",
+            "right_ar": "بريطانيا",
+            "points": 5
+          },
+          {
+            "id": "auto_match_04",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "British",
+            "right_ar": "بريطاني",
+            "points": 5
+          },
+          {
+            "id": "auto_match_05",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "France",
+            "right_ar": "فرنسا",
+            "points": 5
+          },
+          {
+            "id": "auto_match_06",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "French",
+            "right_ar": "فرنسي",
+            "points": 5
+          },
+          {
+            "id": "auto_match_07",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "China",
+            "right_ar": "الصين",
+            "points": 5
+          },
+          {
+            "id": "auto_match_08",
+            "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
+            "left_en": "Chinese",
+            "right_ar": "صيني",
+            "points": 5
+          }
+        ],
         "true_false": [],
         "fill_blanks": [],
         "writing": [
@@ -4367,7 +6284,7 @@
       "mini_quiz": {
         "id": "u1_s2_l7_quiz",
         "title_ar": "اختبار قصير",
-        "total_points": 25
+        "total_points": 80
       },
       "source_tool_file": "unit1/section2/tool/4AP_U1_S2_L07_tool.json",
       "schema_version": "teacherat_platform_lesson_v3",
