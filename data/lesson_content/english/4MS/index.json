@@ -7,10 +7,10 @@
   "grade_name_en": "4th Middle",
   "terms": [
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "term_number": 1,
-      "title_ar": "المنهج الكامل",
-      "title_en": "Complete Curriculum",
+      "title_ar": "الفصل الأول",
+      "title_en": "First Term",
       "units": [
         {
           "unit_id": "seq1",
@@ -159,7 +159,15 @@
               "section": null
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "term_id": "term2",
+      "term_number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": "Second Term",
+      "units": [
         {
           "unit_id": "seq2",
           "unit_order": 2,
@@ -279,7 +287,15 @@
               "section": null
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "term_id": "term3",
+      "term_number": 3,
+      "title_ar": "الفصل الثالث",
+      "title_en": "Third Term",
+      "units": [
         {
           "unit_id": "seq3",
           "unit_order": 3,

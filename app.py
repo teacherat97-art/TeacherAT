@@ -2864,6 +2864,7 @@ def learn_lesson(lesson_id):
             tool_url=lesson_content_tool_url(lesson_content),
             games_url=lesson_content_games_url(lesson_content),
             legacy_lesson=lesson,
+            can_access_premium=can_access_premium,
             alpha_state="lesson",
         )
 
@@ -3135,6 +3136,34 @@ def content_subject_units(subject_id, term_id=None):
     return render_template("content_subject_units.html", grade=grade, stream=subject.term.stream, subject=subject, term=subject.term, units=units, **content_admin_context(), alpha_state="guide")
 
 
+def canonical_lesson_rows_for_db_unit(unit):
+    """Return canonical Lesson Content rows for one existing DB unit.
+
+    This merges programmed content into the legacy term/unit/lesson navigation
+    without creating a second curriculum tree or changing existing lesson/file IDs.
+    """
+    try:
+        grade_id = normalize_student_grade(unit.subject.grade.grade_id)
+        index = load_lesson_content_index(grade_id)
+        if not index or not unit.subject or not unit.subject.term:
+            return {}
+        db_term_id = str(unit.subject.term.term_id or "")
+        term = next((t for t in (index.get("terms") or []) if str(t.get("term_id")) == db_term_id), None)
+        if not term:
+            return {}
+        unit_titles = {_norm_title(unit.title_en), _norm_title(unit.title_ar)} - {""}
+        units = term.get("units") or []
+        by_title = [u for u in units if unit_titles & {_norm_title(u.get("title_en")), _norm_title(u.get("title_ar"))}]
+        by_order = [u for u in units if int(u.get("unit_order") or -1) == int(unit.unit_order or -2)]
+        canonical_unit = (by_title or by_order or [None])[0]
+        if not canonical_unit:
+            return {}
+        rows = canonical_unit.get("lessons") or []
+        return {int(row.get("lesson_number") or -1): row for row in rows if row.get("lesson_number") is not None}
+    except (AttributeError, TypeError, ValueError):
+        return {}
+
+
 @app.route("/content/unit/<int:unit_id>")
 @login_required
 def content_unit_lessons(unit_id):
@@ -3153,7 +3182,9 @@ def content_unit_lessons(unit_id):
             by_teacher[teacher_key] = {"teacher_id": lesson.teacher_id, "teacher_name": teacher_name, "lessons": []}
             lesson_groups.append(by_teacher[teacher_key])
         by_teacher[teacher_key]["lessons"].append(lesson)
-    return render_template("content_unit_lessons.html", grade=grade, stream=unit.subject.term.stream, subject=unit.subject, term=unit.subject.term, unit=unit, lessons=lessons, lesson_groups=lesson_groups, is_exam_unit=is_exam_unit(unit), **content_admin_context(), alpha_state="guide")
+    canonical_by_order = canonical_lesson_rows_for_db_unit(unit)
+    canonical_lesson_rows = {lesson.id: canonical_by_order.get(int(lesson.lesson_order or -1)) for lesson in lessons}
+    return render_template("content_unit_lessons.html", grade=grade, stream=unit.subject.term.stream, subject=unit.subject, term=unit.subject.term, unit=unit, lessons=lessons, lesson_groups=lesson_groups, canonical_lesson_rows=canonical_lesson_rows, is_exam_unit=is_exam_unit(unit), **content_admin_context(), alpha_state="guide")
 
 
 @app.route("/content/exam-grade/<int:grade_db_id>")
