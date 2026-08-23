@@ -1,0 +1,364 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u4",
+      "order": 4,
+      "title_ar": "الغذاء والصحة",
+      "title_en": "Food and Health"
+    },
+    "section": {
+      "id": "u4_s1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Healthy Food"
+    },
+    "lesson": {
+      "id": "u4_s1_l5",
+      "number": 5,
+      "number_in_section": 5,
+      "title": "I Read and Do + My Handwriting – Healthy Food",
+      "title_ar": "أقرأ وأنجز + خطي – الطعام الصحي",
+      "canonical_title": "I Read and Do + My Handwriting – Healthy Food"
+    }
+  },
+  "objectives": [
+    "Read a short dialogue about lunch and food preferences.",
+    "Match meals with typical times.",
+    "Decide whether foods mentioned are healthy or unhealthy.",
+    "Form a simple present continuous question from word cards.",
+    "Identify food seen in a fridge.",
+    "Copy healthy-food vocabulary and short model sentences accurately."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "لاحظ شكل الكلمات أو الحروف المستهدفة، ثم ركز على الترتيب والمسافات والحرف الكبير قبل التدريب اليدوي.",
+      "text_en": "Today you will study: I Read and Do + My Handwriting – Healthy Food."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "breakfast",
+          "meaning_ar": "الفطور",
+          "speakable": true
+        },
+        {
+          "word": "lunch",
+          "meaning_ar": "الغداء",
+          "speakable": true
+        },
+        {
+          "word": "dinner",
+          "meaning_ar": "العشاء",
+          "speakable": true
+        },
+        {
+          "word": "7:00",
+          "meaning_ar": "الساعة 7:00",
+          "speakable": false
+        },
+        {
+          "word": "12:00",
+          "meaning_ar": "الساعة 12:00",
+          "speakable": false
+        },
+        {
+          "word": "20:30",
+          "meaning_ar": "الساعة 20:30",
+          "speakable": false
+        },
+        {
+          "word": "soup",
+          "meaning_ar": "حساء",
+          "speakable": true
+        },
+        {
+          "word": "fish",
+          "meaning_ar": "سمك",
+          "speakable": true
+        },
+        {
+          "word": "orange juice",
+          "meaning_ar": "عصير البرتقال",
+          "speakable": true
+        },
+        {
+          "word": "burger",
+          "meaning_ar": "برغر",
+          "speakable": true
+        },
+        {
+          "word": "fries",
+          "meaning_ar": "بطاطا مقلية",
+          "speakable": true
+        },
+        {
+          "word": "ketchup",
+          "meaning_ar": "كاتشب",
+          "speakable": true
+        },
+        {
+          "word": "pizza",
+          "meaning_ar": "بيتزا",
+          "speakable": true
+        },
+        {
+          "word": "fruit",
+          "meaning_ar": "فواكه",
+          "speakable": true
+        },
+        {
+          "word": "eggs",
+          "meaning_ar": "بيض",
+          "speakable": true
+        },
+        {
+          "word": "meat",
+          "meaning_ar": "لحم",
+          "speakable": true
+        },
+        {
+          "word": "water",
+          "meaning_ar": "ماء",
+          "speakable": true
+        },
+        {
+          "word": "chips",
+          "meaning_ar": "رقائق البطاطا",
+          "speakable": true
+        },
+        {
+          "word": "jam",
+          "meaning_ar": "مربى",
+          "speakable": true
+        },
+        {
+          "word": "vegetables",
+          "meaning_ar": "خضروات",
+          "speakable": true
+        },
+        {
+          "word": "milk",
+          "meaning_ar": "حليب",
+          "speakable": true
+        },
+        {
+          "word": "cake",
+          "meaning_ar": "كعكة",
+          "speakable": true
+        },
+        {
+          "word": "cheese",
+          "meaning_ar": "جبن",
+          "speakable": true
+        },
+        {
+          "word": "chocolate",
+          "meaning_ar": "شوكولاتة",
+          "speakable": true
+        },
+        {
+          "word": "healthy food",
+          "meaning_ar": "طعام صحي",
+          "speakable": true
+        },
+        {
+          "word": "unhealthy food",
+          "meaning_ar": "طعام غير صحي",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "What's for lunch?",
+          "meaning_ar": "ماذا يوجد للغداء؟",
+          "speakable": true
+        },
+        {
+          "text_en": "I want a burger with fries and ketchup.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز + خطي – الطعام الصحي».",
+          "speakable": true
+        },
+        {
+          "text_en": "I prefer soup, fish and fresh orange juice.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز + خطي – الطعام الصحي».",
+          "speakable": true
+        },
+        {
+          "text_en": "What are you doing?",
+          "meaning_ar": "ماذا تفعل؟",
+          "speakable": true
+        },
+        {
+          "text_en": "I am having pizza.",
+          "meaning_ar": "أنا أتناول البيتزا.",
+          "speakable": true
+        },
+        {
+          "text_en": "I eat healthy food.",
+          "meaning_ar": "أنا آكل طعامًا صحيًا.",
+          "speakable": true
+        },
+        {
+          "text_en": "I want / I prefer ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز + خطي – الطعام الصحي».",
+          "speakable": true
+        },
+        {
+          "text_en": "breakfast – lunch – dinner",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز + خطي – الطعام الصحي».",
+          "speakable": true
+        },
+        {
+          "text_en": "accurate copying, spacing, capitalization and punctuation",
+          "meaning_ar": "النسخ بدقة مع احترام المسافات والحروف الكبيرة وعلامات الترقيم.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "Read and Understand",
+      "text_en": "At twelve o'clock, Sami has lunch with his family. He wants a burger with fries, but his sister prefers soup, fish and fresh orange juice. Their mother says that healthy food helps them grow strong. Sami chooses fish and fruit for lunch."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "breakfast",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "lunch",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "dinner",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "7:00",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "12:00",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "20:30",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "handwriting",
+      "title_ar": "الكتابة بخط اليد",
+      "title_en": "Handwriting",
+      "text_en": null,
+      "speakable": false,
+      "items": [
+        {
+          "text_en": "breakfast",
+          "meaning_ar": "انسخ الكلمات والجمل بدقة، حافظ على المسافات بين الكلمات، وانتبه للحرف الكبير وعلامة الترقيم والتهجئة.",
+          "speakable": false
+        },
+        {
+          "text_en": "lunch",
+          "meaning_ar": "انسخ الكلمات والجمل بدقة، حافظ على المسافات بين الكلمات، وانتبه للحرف الكبير وعلامة الترقيم والتهجئة.",
+          "speakable": false
+        },
+        {
+          "text_en": "dinner",
+          "meaning_ar": "انسخ الكلمات والجمل بدقة، حافظ على المسافات بين الكلمات، وانتبه للحرف الكبير وعلامة الترقيم والتهجئة.",
+          "speakable": false
+        },
+        {
+          "text_en": "What's for lunch?",
+          "meaning_ar": "انسخ الكلمات والجمل بدقة، حافظ على المسافات بين الكلمات، وانتبه للحرف الكبير وعلامة الترقيم والتهجئة.",
+          "speakable": false
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "breakfast",
+            "breafast",
+            "breakkfast"
+          ],
+          "answer": "breakfast"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u4",
+      "lesson_id": "u4_s1_l5"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u4_s1_l5"
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u1",
+      "order": 1,
+      "title_ar": "المهن والوظائف والهوايات",
+      "title_en": "Jobs, Occupations and Hobbies"
+    },
+    "section": {
+      "id": "u1_s1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Section One"
+    },
+    "lesson": {
+      "id": "u1_l7",
+      "number": 7,
+      "number_in_section": 7,
+      "title": "I Learn to Write",
+      "title_ar": "أتعلم الكتابة",
+      "canonical_title": "I Learn to Write"
+    }
+  },
+  "objectives": [
+    "ينظم التلميذ معلومات شخص في جدول: صلة القرابة، العمر، المهنة، مكان العمل.",
+    "يحوّل المعلومات الموجودة في جدول إلى جمل صحيحة.",
+    "يرتب كلمات مبعثرة لتكوين جمل عن المهنة والعمر ومكان العمل.",
+    "يكتب فقرة قصيرة اعتمادًا على جدول معلومات."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "راجع النموذج والتراكيب، ثم اتبع خطوات الكتابة تدريجيًا قبل أن تنجز تدريبك القصير.",
+      "text_en": "Today you will study: I Learn to Write."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "She is a journalist.",
+          "meaning_ar": "هي صحفية.",
+          "speakable": true
+        },
+        {
+          "text_en": "She is 43.",
+          "meaning_ar": "عمرها 43 سنة.",
+          "speakable": true
+        },
+        {
+          "text_en": "She works for a TV channel.",
+          "meaning_ar": "تعمل لصالح قناة تلفزيونية.",
+          "speakable": true
+        },
+        {
+          "text_en": "My father is 47.",
+          "meaning_ar": "عمر والدي 47 سنة.",
+          "speakable": true
+        },
+        {
+          "text_en": "He is an engineer.",
+          "meaning_ar": "هو مهندس.",
+          "speakable": true
+        },
+        {
+          "text_en": "He works in an office.",
+          "meaning_ar": "يعمل في مكتب.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "اقرأ جدول المعلومات بالترتيب: صلة القرابة، العمر، المهنة، مكان العمل. حوّل كل معلومة إلى جملة، ثم اربط الجمل في فقرة قصيرة.",
+      "prompt_en": "This is my .... She/He is ... years old. She/He is a .... She/He works ...."
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u1",
+      "lesson_id": "u1_l7"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u1_l7"
+    }
+  }
+}

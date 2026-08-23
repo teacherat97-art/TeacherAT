@@ -1,0 +1,123 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term3",
+      "number": 3,
+      "title_ar": "الفصل الثالث",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u3",
+      "order": 3,
+      "title_ar": "العطل والسفر",
+      "title_en": "Holidays and Travelling"
+    },
+    "section": {
+      "id": "u3_s2",
+      "order": 2,
+      "title_ar": "السفر",
+      "title_en": "Travelling"
+    },
+    "lesson": {
+      "id": "u3_s2_l6",
+      "number": 14,
+      "number_in_section": 6,
+      "title": "I Learn to Write",
+      "title_ar": "أتعلم الكتابة",
+      "canonical_title": "I Learn to Write"
+    }
+  },
+  "objectives": [
+    "يقرأ التلميذ جدول معلومات عن عطلة ويحوّله إلى جمل صحيحة.",
+    "يكتب عن الوجهة ووسيلة النقل والفصل والطقس والنشاط.",
+    "يستعمل تراكيب: It is ... holidays. / The weather is ... / I prefer going to ... by ... / I love to visit ...",
+    "يربط المعلومات في فقرة قصيرة مترابطة.",
+    "يراجع مفردات Tamanrasset, Tissemsilt, plane, bus, autumn, spring, windy, sunny."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "راجع النموذج والتراكيب، ثم اتبع خطوات الكتابة تدريجيًا قبل أن تنجز تدريبك القصير.",
+      "text_en": "Today you will study: I Learn to Write."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "It is ... holidays.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أتعلم الكتابة».",
+          "speakable": true
+        },
+        {
+          "text_en": "The weather is ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أتعلم الكتابة».",
+          "speakable": true
+        },
+        {
+          "text_en": "I prefer going to ... by ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أتعلم الكتابة».",
+          "speakable": true
+        },
+        {
+          "text_en": "I love to visit ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أتعلم الكتابة».",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "title_ar": "شرح مبسط",
+      "title_en": "Quick Explanation",
+      "items": [
+        {
+          "text": "الكتابة الموجهة عن الوجهة ووسيلة النقل والفصل والطقس والنشاط"
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "اقرأ جدول العطلة وحدد الوجهة ووسيلة النقل والفصل والطقس والنشاط. حوّلها إلى جمل، ثم اربطها في فقرة قصيرة.",
+      "prompt_en": "It is ... holidays. The weather is .... I prefer going to ... by .... I love to visit ...."
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term3",
+      "unit_id": "u3",
+      "lesson_id": "u3_s2_l6"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u3_s2_l6"
+    }
+  }
+}

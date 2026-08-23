@@ -1,0 +1,301 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "1MS",
+    "level_name_ar": "السنة الأولى متوسط",
+    "level_name_en": "1st Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq2",
+      "order": 2,
+      "title_ar": "الحياة المدرسية",
+      "title_en": "School Life"
+    },
+    "section": {
+      "id": "seq2",
+      "order": 2,
+      "title_ar": "الحياة المدرسية",
+      "title_en": "School Life"
+    },
+    "lesson": {
+      "id": "1AM_SEQ2_L06",
+      "number": 6,
+      "number_in_section": 6,
+      "title": "Reading Comprehension",
+      "title_ar": "فهم المقروء",
+      "canonical_title": "Reading Comprehension"
+    }
+  },
+  "objectives": [
+    "Predict the topic of a school-life text from pictures and key words.",
+    "Read and understand a short message about preparations for Knowledge Day.",
+    "Identify the sender, receiver, topic, clubs and their activities.",
+    "Distinguish true and false statements using evidence from the text.",
+    "Recognize simple synonyms and opposites in context.",
+    "Write short sentences about current preparations for a school celebration."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Reading Comprehension."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "What type of text is it?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Who is the sender?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Who is the receiver?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "What is the text mainly about?",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Format",
+          "text": "message",
+          "speak_text": "message"
+        },
+        {
+          "label": "Sender",
+          "text": "Moncef",
+          "speak_text": "Moncef"
+        },
+        {
+          "label": "Receiver",
+          "text": "Sami",
+          "speak_text": "Sami"
+        },
+        {
+          "label": "",
+          "text": "Hello, Sami!",
+          "speak_text": "Hello, Sami!"
+        },
+        {
+          "label": "",
+          "text": "Today, we are preparing for Knowledge Day at school.",
+          "speak_text": "Today, we are preparing for Knowledge Day at school."
+        },
+        {
+          "label": "",
+          "text": "All the pupils are very busy.",
+          "speak_text": "All the pupils are very busy."
+        },
+        {
+          "label": "",
+          "text": "Now, the science club is working on projects and building robots.",
+          "speak_text": "Now, the science club is working on projects and building robots."
+        },
+        {
+          "label": "",
+          "text": "The art club is drawing posters.",
+          "speak_text": "The art club is drawing posters."
+        },
+        {
+          "label": "",
+          "text": "The music club is practising songs and preparing a show.",
+          "speak_text": "The music club is practising songs and preparing a show."
+        },
+        {
+          "label": "",
+          "text": "The sports club is getting ready for a basketball competition.",
+          "speak_text": "The sports club is getting ready for a basketball competition."
+        },
+        {
+          "label": "",
+          "text": "Everyone is excited and happy to celebrate Knowledge Day.",
+          "speak_text": "Everyone is excited and happy to celebrate Knowledge Day."
+        },
+        {
+          "label": "",
+          "text": "Best wishes,",
+          "speak_text": "Best wishes,"
+        },
+        {
+          "label": "",
+          "text": "Moncef",
+          "speak_text": "Moncef"
+        }
+      ],
+      "subtitle": "Reading text"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "Today, we are preparing for Knowledge Day at school.",
+          "speak_text": "Today, we are preparing for Knowledge Day at school."
+        },
+        {
+          "label": "",
+          "text": "All the pupils are very busy.",
+          "speak_text": "All the pupils are very busy."
+        },
+        {
+          "label": "",
+          "text": "The science club is working on projects and building robots.",
+          "speak_text": "The science club is working on projects and building robots."
+        },
+        {
+          "label": "",
+          "text": "The art club is drawing posters.",
+          "speak_text": "The art club is drawing posters."
+        },
+        {
+          "label": "",
+          "text": "The music club is practising songs and preparing a show.",
+          "speak_text": "The music club is practising songs and preparing a show."
+        },
+        {
+          "label": "",
+          "text": "The sports club is getting ready for a basketball competition.",
+          "speak_text": "The sports club is getting ready for a basketball competition."
+        },
+        {
+          "label": "",
+          "text": "Everyone is excited and happy to celebrate Knowledge Day.",
+          "speak_text": "Everyone is excited and happy to celebrate Knowledge Day."
+        }
+      ],
+      "subtitle": "Listening and pronunciation"
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "message",
+      "text_en": "Hello, Sami! Today, we are preparing for Knowledge Day at school. All the pupils are very busy. Now, the science club is working on projects and building robots. The art club is drawing posters. The music club is practising songs and preparing a show. The sports club is getting ready for a basketball competition. Everyone is excited and happy to celebrate Knowledge Day. Best wishes, Moncef",
+      "speakable": true
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "What type of text is it?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Who is the sender?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Who is the receiver?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "What is the text mainly about?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "students",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "glad",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Who sends the message?",
+          "options": [
+            "Moncef",
+            "Sami",
+            "The teacher"
+          ],
+          "answer": "Moncef"
+        },
+        {
+          "kind": "true_false",
+          "prompt": "All the pupils are busy.",
+          "answer": true
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: The science club is ___ robots.",
+          "answer": "building",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "1MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq2",
+      "lesson_id": "1AM_SEQ2_L06"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "1MS",
+      "lesson_id": "1AM_SEQ2_L06"
+    }
+  }
+}

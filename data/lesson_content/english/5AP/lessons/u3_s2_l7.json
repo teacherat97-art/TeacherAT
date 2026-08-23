@@ -1,0 +1,103 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term3",
+      "number": 3,
+      "title_ar": "الفصل الثالث",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u3",
+      "order": 3,
+      "title_ar": "العطل والسفر",
+      "title_en": "Holidays and Travelling"
+    },
+    "section": {
+      "id": "u3_s2",
+      "order": 2,
+      "title_ar": "السفر",
+      "title_en": "Travelling"
+    },
+    "lesson": {
+      "id": "u3_s2_l7",
+      "number": 15,
+      "number_in_section": 7,
+      "title": "I Write",
+      "title_ar": "أكتب",
+      "canonical_title": "I Write"
+    }
+  },
+  "objectives": [
+    "يحوّل التلميذ معلومات جدول إلى فقرة قصيرة متكاملة.",
+    "يكتب عن عطلة صيفية في وهران.",
+    "يذكر الوجهة ووسيلة النقل والفصل والطقس والنشاط.",
+    "يستعمل تراكيب سبق تعلمها بصورة مستقلة.",
+    "يكتب فقرة سليمة ومختصرة عن السفر والعطلة."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "راجع النموذج والتراكيب، ثم اتبع خطوات الكتابة تدريجيًا قبل أن تنجز تدريبك القصير.",
+      "text_en": "Today you will study: I Write."
+    },
+    {
+      "type": "note",
+      "title_ar": "شرح مبسط",
+      "title_en": "Quick Explanation",
+      "items": [
+        {
+          "text": "إنتاج فقرة قصيرة مستقلة عن العطلة"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "It is summer holidays. The weather is sunny. I am going to Oran by boat. I enjoy swimming.",
+      "speakable": true
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "اكتب فقرة قصيرة عن عطلة صيفية في وهران. اذكر الفصل والطقس والوجهة ووسيلة النقل والنشاط باستعمال التراكيب التي تعلمتها.",
+      "prompt_en": "It is summer holidays. I am going to Oran by .... The weather is .... I enjoy ...."
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term3",
+      "unit_id": "u3",
+      "lesson_id": "u3_s2_l7"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u3_s2_l7"
+    }
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "3AP",
+    "level_name_ar": "السنة الثالثة ابتدائي",
+    "level_name_en": "3rd Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u2",
+      "order": 2,
+      "title_ar": "مدرستي",
+      "title_en": "My School"
+    },
+    "section": null,
+    "lesson": {
+      "id": "u2_l1",
+      "number": 1,
+      "number_in_section": 1,
+      "title": "Places in the School",
+      "title_ar": "أماكن في المدرسة",
+      "canonical_title": "Places in the School"
+    }
+  },
+  "objectives": [
+    "يتعرف التلميذ على الأماكن الأساسية في المدرسة.",
+    "يربط اسم المكان بالصورة المناسبة.",
+    "يستمع إلى أسماء الأماكن ويميزها.",
+    "يستعمل مفردات الدرس في جمل قصيرة وبسيطة.",
+    "يميز بين school, classroom, playground, garden, canteen, toilets."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Places in the School."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "school",
+          "meaning_ar": "مدرسة",
+          "speakable": true
+        },
+        {
+          "word": "classroom",
+          "meaning_ar": "قسم / حجرة الدراسة",
+          "speakable": true
+        },
+        {
+          "word": "playground",
+          "meaning_ar": "ساحة اللعب",
+          "speakable": true
+        },
+        {
+          "word": "garden",
+          "meaning_ar": "حديقة",
+          "speakable": true
+        },
+        {
+          "word": "canteen",
+          "meaning_ar": "مطعم / مقصف المدرسة",
+          "speakable": true
+        },
+        {
+          "word": "toilets",
+          "meaning_ar": "دورات المياه",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "This is the school.",
+          "meaning_ar": "هذه المدرسة.",
+          "speakable": true
+        },
+        {
+          "text_en": "This is the classroom.",
+          "meaning_ar": "هذا القسم.",
+          "speakable": true
+        },
+        {
+          "text_en": "This is the playground.",
+          "meaning_ar": "هذه ساحة اللعب.",
+          "speakable": true
+        },
+        {
+          "text_en": "This is the garden.",
+          "meaning_ar": "هذه الحديقة.",
+          "speakable": true
+        },
+        {
+          "text_en": "This is the canteen.",
+          "meaning_ar": "هذا مطعم المدرسة.",
+          "speakable": true
+        },
+        {
+          "text_en": "These are the toilets.",
+          "meaning_ar": "هذه المراحيض.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "school",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "classroom",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "playground",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "garden",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "canteen",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "toilets",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "ما معنى classroom؟",
+          "options": [
+            "القسم",
+            "الحديقة",
+            "ساحة اللعب"
+          ],
+          "answer": "القسم"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: This is the ________.",
+          "answer": "classroom",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع 6 كلمات/عبارات أساسية من هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade3",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u2",
+      "lesson_id": "u2_l1"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "3AP",
+      "lesson_id": "u2_l1"
+    }
+  }
+}

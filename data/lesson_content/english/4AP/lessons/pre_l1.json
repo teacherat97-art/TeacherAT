@@ -1,0 +1,239 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "preliminary",
+      "order": 0,
+      "title_ar": "دروس تمهيدية",
+      "title_en": "Preliminary Lessons"
+    },
+    "section": null,
+    "lesson": {
+      "id": "pre_l1",
+      "number": 1,
+      "number_in_section": 1,
+      "title": "Class Instructions",
+      "title_ar": "تعليمات القسم",
+      "canonical_title": "Class Instructions"
+    }
+  },
+  "objectives": [
+    "يفهم التلميذ أشهر التعليمات المستعملة في القسم والكتاب.",
+    "يربط الأمر الإنجليزي بالفعل المطلوب تنفيذه.",
+    "يميّز بين تعليمات القراءة والكتابة والاستماع والمطابقة والترتيب.",
+    "يستجيب لتعليمات بسيطة مثل Look, Read, Write, Listen, Match, Circle وRepeat.",
+    "يستعمل Ask وAnswer في مواقف صفية بسيطة."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Class Instructions."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "Look",
+          "meaning_ar": "انظر",
+          "speakable": true
+        },
+        {
+          "word": "Read",
+          "meaning_ar": "اقرأ",
+          "speakable": true
+        },
+        {
+          "word": "Find",
+          "meaning_ar": "جد / ابحث",
+          "speakable": true
+        },
+        {
+          "word": "Write",
+          "meaning_ar": "اكتب",
+          "speakable": true
+        },
+        {
+          "word": "Circle",
+          "meaning_ar": "ضع دائرة حول",
+          "speakable": true
+        },
+        {
+          "word": "Underline",
+          "meaning_ar": "ضع خطًا تحت",
+          "speakable": true
+        },
+        {
+          "word": "Match",
+          "meaning_ar": "طابق",
+          "speakable": true
+        },
+        {
+          "word": "Ask",
+          "meaning_ar": "اسأل",
+          "speakable": true
+        },
+        {
+          "word": "Answer",
+          "meaning_ar": "أجب",
+          "speakable": true
+        },
+        {
+          "word": "Listen",
+          "meaning_ar": "استمع",
+          "speakable": true
+        },
+        {
+          "word": "Unscramble",
+          "meaning_ar": "رتب الحروف",
+          "speakable": true
+        },
+        {
+          "word": "Say",
+          "meaning_ar": "قل",
+          "speakable": true
+        },
+        {
+          "word": "Repeat",
+          "meaning_ar": "أعد / كرر",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Look at the picture.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «تعليمات القسم».",
+          "speakable": true
+        },
+        {
+          "text_en": "Okay.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «تعليمات القسم».",
+          "speakable": true
+        },
+        {
+          "text_en": "Read and circle the correct answer.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «تعليمات القسم».",
+          "speakable": true
+        },
+        {
+          "text_en": "What’s your name?",
+          "meaning_ar": "ما اسمك؟",
+          "speakable": true
+        },
+        {
+          "text_en": "My name is Sami.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «تعليمات القسم».",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Look",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Read",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Find",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Write",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Circle",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Underline",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "ما معنى Look؟",
+          "options": [
+            "انظر",
+            "اقرأ",
+            "جد / ابحث",
+            "اكتب"
+          ],
+          "answer": "انظر"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "preliminary",
+      "lesson_id": "pre_l1"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "pre_l1"
+    }
+  }
+}

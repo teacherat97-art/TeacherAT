@@ -1,0 +1,199 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4MS",
+    "level_name_ar": "السنة الرابعة متوسط",
+    "level_name_en": "4th Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Me, Universal Landmarks and Outstanding Figures in History, Literature and Arts"
+    },
+    "section": null,
+    "lesson": {
+      "id": "4AM-S1-L16",
+      "number": 16,
+      "number_in_section": 16,
+      "title": "Pronunciation — Consonant Clusters",
+      "title_ar": "",
+      "canonical_title": "Pronunciation — Consonant Clusters"
+    }
+  },
+  "objectives": [
+    "Recognise and pronounce consonant clusters in initial and final positions."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
+      "text_en": "Today you will study: Pronunciation — Consonant Clusters."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "cluster",
+          "meaning_en": "two or more consonant sounds together",
+          "example_en": "The word 'street' begins with a cluster.",
+          "speakable": true
+        },
+        {
+          "word": "street",
+          "meaning_en": "road in a town",
+          "example_en": "The street is busy.",
+          "speakable": true
+        },
+        {
+          "word": "place",
+          "meaning_en": "location",
+          "example_en": "This place is famous.",
+          "speakable": true
+        },
+        {
+          "word": "bridge",
+          "meaning_en": "structure over a gap",
+          "example_en": "The bridge crosses the river.",
+          "speakable": true
+        },
+        {
+          "word": "grand",
+          "meaning_en": "impressive or large",
+          "example_en": "It is a grand building.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ar": "القاعدة / التركيز اللغوي",
+      "title_en": "Grammar / Language Focus",
+      "topic": "consonant clusters in words",
+      "explanation_en": "Use the target language to express the lesson meaning accurately. Notice the model sentences, identify the pattern, and reuse it in a new context."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Read the model carefully.",
+          "speakable": true
+        },
+        {
+          "text_en": "Notice how form and meaning work together.",
+          "speakable": true
+        },
+        {
+          "text_en": "Use the same pattern with your own information.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
+      "text_en": "Read the model carefully. Notice how form and meaning work together. Use the same pattern with your own information. The word 'street' begins with a cluster. The street is busy.",
+      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Read the model carefully.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Notice how form and meaning work together.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Use the same pattern with your own information.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ],
+      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
+    },
+    {
+      "type": "speaking",
+      "title_ar": "التعبير الشفهي",
+      "title_en": "Speaking",
+      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
+      "prompt_en": "Say the target words slowly, then in full sentences."
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
+      "prompt_en": "Write five landmark words containing consonant clusters."
+    },
+    {
+      "type": "pronunciation",
+      "title_ar": "النطق",
+      "title_en": "Pronunciation",
+      "text_en": "{'focus': 'consonant clusters', 'explanation': 'A consonant cluster contains two or more consonant sounds together without an intervening vowel. Pronounce each sound clearly without adding an extra vowel.', 'examples': ['stone /st/', 'place /pl/', 'travel /tr/']}",
+      "speakable": true
+    },
+    {
+      "type": "skills",
+      "title_ar": "مهارات الدرس",
+      "title_en": "Lesson Skills",
+      "items": [
+        "Reading",
+        "Listening",
+        "Speaking / Interaction",
+        "Writing"
+      ],
+      "competencies": [
+        "interact",
+        "interpret",
+        "produce"
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "I can recognise and pronounce consonant clusters in initial and final positions."
+        },
+        {
+          "text": "I can use the key language for consonant clusters."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": false,
+      "reason": "4MS educational tool is not present in the current project."
+    },
+    "educational_games": {
+      "available": false,
+      "reason": "4MS educational games are not present in the current project."
+    }
+  }
+}

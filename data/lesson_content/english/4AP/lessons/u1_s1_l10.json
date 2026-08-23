@@ -1,0 +1,262 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u1",
+      "order": 1,
+      "title_ar": "العائلة والأصدقاء",
+      "title_en": "Family and Friends"
+    },
+    "section": {
+      "id": "u1_s1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Family"
+    },
+    "lesson": {
+      "id": "u1_s1_l10",
+      "number": 10,
+      "number_in_section": 10,
+      "title": "Who – What – Where – How Old",
+      "title_ar": "أدوات السؤال: Who / What / Where / How old",
+      "canonical_title": "Who – What – Where – How Old"
+    }
+  },
+  "objectives": [
+    "Understand and distinguish the question words who, what, where and how old.",
+    "Ask about a person, a job/name, a place of residence and age.",
+    "Answer simple questions about family members using short correct sentences.",
+    "Extract personal information from a short family-related text and organize it in a table."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Who – What – Where – How Old."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "who",
+          "meaning_ar": "من",
+          "speakable": true
+        },
+        {
+          "word": "what",
+          "meaning_ar": "ماذا / ما",
+          "speakable": true
+        },
+        {
+          "word": "where",
+          "meaning_ar": "أين",
+          "speakable": true
+        },
+        {
+          "word": "how old",
+          "meaning_ar": "كم العمر",
+          "speakable": true
+        },
+        {
+          "word": "uncle",
+          "meaning_ar": "عم / خال",
+          "speakable": true
+        },
+        {
+          "word": "teacher",
+          "meaning_ar": "معلّم",
+          "speakable": true
+        },
+        {
+          "word": "city",
+          "meaning_ar": "مدينة",
+          "speakable": true
+        },
+        {
+          "word": "Batna",
+          "meaning_ar": "باتنة",
+          "speakable": true
+        },
+        {
+          "word": "age",
+          "meaning_ar": "العمر",
+          "speakable": true
+        },
+        {
+          "word": "job",
+          "meaning_ar": "مهنة",
+          "speakable": true
+        },
+        {
+          "word": "family relationship",
+          "meaning_ar": "صلة القرابة",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Who is Mohamed? He is my uncle.",
+          "meaning_ar": "من هو محمد؟ إنه عمي / خالي.",
+          "speakable": true
+        },
+        {
+          "text_en": "What is his job? He is a teacher.",
+          "meaning_ar": "ما مهنته؟ إنه معلّم.",
+          "speakable": true
+        },
+        {
+          "text_en": "Where does he live? He lives in Batna.",
+          "meaning_ar": "أين يسكن؟ يسكن في باتنة.",
+          "speakable": true
+        },
+        {
+          "text_en": "How old is he? He is 30 years old.",
+          "meaning_ar": "كم عمره؟ عمره 30 سنة.",
+          "speakable": true
+        },
+        {
+          "text_en": "Who is ...?",
+          "meaning_ar": "من هو / هي ...؟",
+          "speakable": true
+        },
+        {
+          "text_en": "What is ...?",
+          "meaning_ar": "ما ...؟",
+          "speakable": true
+        },
+        {
+          "text_en": "Where does ... live?",
+          "meaning_ar": "أين يسكن / تسكن ...؟",
+          "speakable": true
+        },
+        {
+          "text_en": "How old is ...?",
+          "meaning_ar": "كم عمر ...؟",
+          "speakable": true
+        },
+        {
+          "text_en": "He is ...",
+          "meaning_ar": "هو ...",
+          "speakable": true
+        },
+        {
+          "text_en": "He lives in ...",
+          "meaning_ar": "هو يسكن في ...",
+          "speakable": true
+        },
+        {
+          "text_en": "He is ... years old.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أدوات السؤال: Who / What / Where / How old».",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "who",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "what",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "where",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "how old",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "uncle",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "teacher",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "who",
+            "wo",
+            "whho"
+          ],
+          "answer": "who"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u1",
+      "lesson_id": "u1_s1_l10"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u1_s1_l10"
+    }
+  }
+}

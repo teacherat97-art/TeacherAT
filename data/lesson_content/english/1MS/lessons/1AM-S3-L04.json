@@ -1,0 +1,684 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "1MS",
+    "level_name_ar": "السنة الأولى متوسط",
+    "level_name_en": "1st Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq3",
+      "order": 3,
+      "title_ar": "العطل والرحلات الماضية",
+      "title_en": "Past Holidays and Trips"
+    },
+    "section": {
+      "id": "seq3",
+      "order": 3,
+      "title_ar": "العطل والرحلات الماضية",
+      "title_en": "Past Holidays and Trips"
+    },
+    "lesson": {
+      "id": "1AM-S3-L04",
+      "number": 4,
+      "number_in_section": 4,
+      "title": "Past Simple Tense",
+      "title_ar": "زمن الماضي البسيط – رحلة عائلية ماضية",
+      "canonical_title": "Past Simple Tense"
+    }
+  },
+  "objectives": [
+    "Identify common past-time markers.",
+    "Recognize and use regular and irregular verbs in the past simple.",
+    "Form affirmative sentences in the past simple.",
+    "Form negative sentences with did not / didn't and with was not / were not.",
+    "Form yes/no and WH- questions in the past simple.",
+    "Use was and were to describe past states and weather."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Past Simple Tense – A Past Family Trip."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "yesterday",
+          "meaning_ar": "أمس",
+          "speakable": true
+        },
+        {
+          "word": "last week",
+          "meaning_ar": "الأسبوع الماضي",
+          "speakable": true
+        },
+        {
+          "word": "last Sunday",
+          "meaning_ar": "الأحد الماضي",
+          "speakable": true
+        },
+        {
+          "word": "last holiday",
+          "meaning_ar": "العطلة الماضية",
+          "speakable": true
+        },
+        {
+          "word": "last month",
+          "meaning_ar": "الشهر الماضي",
+          "speakable": true
+        },
+        {
+          "word": "last summer",
+          "meaning_ar": "الصيف الماضي",
+          "speakable": true
+        },
+        {
+          "word": "arrive",
+          "meaning_ar": "يصل",
+          "speakable": true
+        },
+        {
+          "word": "visit",
+          "meaning_ar": "يزور",
+          "speakable": true
+        },
+        {
+          "word": "walk",
+          "meaning_ar": "يمشي",
+          "speakable": true
+        },
+        {
+          "word": "enjoy",
+          "meaning_ar": "يستمتع",
+          "speakable": true
+        },
+        {
+          "word": "play",
+          "meaning_ar": "يلعب",
+          "speakable": true
+        },
+        {
+          "word": "listen",
+          "meaning_ar": "يستمع",
+          "speakable": true
+        },
+        {
+          "word": "watch",
+          "meaning_ar": "يشاهد",
+          "speakable": true
+        },
+        {
+          "word": "hate",
+          "meaning_ar": "يكره",
+          "speakable": true
+        },
+        {
+          "word": "be",
+          "meaning_ar": "يكون",
+          "speakable": true
+        },
+        {
+          "word": "buy",
+          "meaning_ar": "يشتري",
+          "speakable": true
+        },
+        {
+          "word": "drink",
+          "meaning_ar": "يشرب",
+          "speakable": true
+        },
+        {
+          "word": "eat",
+          "meaning_ar": "يأكل",
+          "speakable": true
+        },
+        {
+          "word": "go",
+          "meaning_ar": "يذهب",
+          "speakable": true
+        },
+        {
+          "word": "have",
+          "meaning_ar": "لديه",
+          "speakable": true
+        },
+        {
+          "word": "make",
+          "meaning_ar": "يصنع",
+          "speakable": true
+        },
+        {
+          "word": "meet",
+          "meaning_ar": "يلتقي",
+          "speakable": true
+        },
+        {
+          "word": "see",
+          "meaning_ar": "يرى",
+          "speakable": true
+        },
+        {
+          "word": "spend",
+          "meaning_ar": "يقضي",
+          "speakable": true
+        },
+        {
+          "word": "swim",
+          "meaning_ar": "يسبح",
+          "speakable": true
+        },
+        {
+          "word": "take",
+          "meaning_ar": "يأخذ",
+          "speakable": true
+        },
+        {
+          "word": "write",
+          "meaning_ar": "يكتب",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Subject + regular verb-ed + complement.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Subject + irregular past form + complement.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "We visited the museum.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "He liked the food.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "They went to the market.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "She ate local food.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I / He / She / It + was",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "You / We / They + were",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I / He / She / It + was not (wasn't)",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "You / We / They + were not (weren't)",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "It was snowy yesterday.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "They were not at home.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Subject + did not (didn't) + base verb + complement.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "After did not / didn't, use the base form of the verb.",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Past time markers",
+          "text": "yesterday",
+          "speak_text": "yesterday"
+        },
+        {
+          "label": "Past time markers",
+          "text": "last week",
+          "speak_text": "last week"
+        },
+        {
+          "label": "Past time markers",
+          "text": "last Sunday",
+          "speak_text": "last Sunday"
+        },
+        {
+          "label": "Past time markers",
+          "text": "last holiday",
+          "speak_text": "last holiday"
+        },
+        {
+          "label": "Past time markers",
+          "text": "last month",
+          "speak_text": "last month"
+        },
+        {
+          "label": "Past time markers",
+          "text": "last summer",
+          "speak_text": "last summer"
+        },
+        {
+          "label": "Base",
+          "text": "arrive",
+          "speak_text": "arrive"
+        },
+        {
+          "label": "Past",
+          "text": "arrived",
+          "speak_text": "arrived"
+        },
+        {
+          "label": "Base",
+          "text": "visit",
+          "speak_text": "visit"
+        },
+        {
+          "label": "Past",
+          "text": "visited",
+          "speak_text": "visited"
+        },
+        {
+          "label": "Base",
+          "text": "walk",
+          "speak_text": "walk"
+        },
+        {
+          "label": "Past",
+          "text": "walked",
+          "speak_text": "walked"
+        },
+        {
+          "label": "Base",
+          "text": "enjoy",
+          "speak_text": "enjoy"
+        },
+        {
+          "label": "Past",
+          "text": "enjoyed",
+          "speak_text": "enjoyed"
+        },
+        {
+          "label": "Base",
+          "text": "play",
+          "speak_text": "play"
+        },
+        {
+          "label": "Past",
+          "text": "played",
+          "speak_text": "played"
+        },
+        {
+          "label": "Base",
+          "text": "listen",
+          "speak_text": "listen"
+        },
+        {
+          "label": "Past",
+          "text": "listened",
+          "speak_text": "listened"
+        },
+        {
+          "label": "Base",
+          "text": "watch",
+          "speak_text": "watch"
+        },
+        {
+          "label": "Past",
+          "text": "watched",
+          "speak_text": "watched"
+        },
+        {
+          "label": "Base",
+          "text": "hate",
+          "speak_text": "hate"
+        },
+        {
+          "label": "Past",
+          "text": "hated",
+          "speak_text": "hated"
+        },
+        {
+          "label": "Base",
+          "text": "be",
+          "speak_text": "be"
+        },
+        {
+          "label": "Past",
+          "text": "was / were",
+          "speak_text": "was / were"
+        },
+        {
+          "label": "Base",
+          "text": "buy",
+          "speak_text": "buy"
+        },
+        {
+          "label": "Past",
+          "text": "bought",
+          "speak_text": "bought"
+        },
+        {
+          "label": "Base",
+          "text": "drink",
+          "speak_text": "drink"
+        },
+        {
+          "label": "Past",
+          "text": "drank",
+          "speak_text": "drank"
+        },
+        {
+          "label": "Base",
+          "text": "eat",
+          "speak_text": "eat"
+        },
+        {
+          "label": "Past",
+          "text": "ate",
+          "speak_text": "ate"
+        },
+        {
+          "label": "Base",
+          "text": "go",
+          "speak_text": "go"
+        },
+        {
+          "label": "Past",
+          "text": "went",
+          "speak_text": "went"
+        },
+        {
+          "label": "Base",
+          "text": "have",
+          "speak_text": "have"
+        },
+        {
+          "label": "Past",
+          "text": "had",
+          "speak_text": "had"
+        },
+        {
+          "label": "Base",
+          "text": "make",
+          "speak_text": "make"
+        },
+        {
+          "label": "Past",
+          "text": "made",
+          "speak_text": "made"
+        },
+        {
+          "label": "Base",
+          "text": "meet",
+          "speak_text": "meet"
+        },
+        {
+          "label": "Past",
+          "text": "met",
+          "speak_text": "met"
+        },
+        {
+          "label": "Base",
+          "text": "see",
+          "speak_text": "see"
+        },
+        {
+          "label": "Past",
+          "text": "saw",
+          "speak_text": "saw"
+        },
+        {
+          "label": "Base",
+          "text": "spend",
+          "speak_text": "spend"
+        },
+        {
+          "label": "Past",
+          "text": "spent",
+          "speak_text": "spent"
+        },
+        {
+          "label": "Base",
+          "text": "swim",
+          "speak_text": "swim"
+        },
+        {
+          "label": "Past",
+          "text": "swam",
+          "speak_text": "swam"
+        },
+        {
+          "label": "Base",
+          "text": "take",
+          "speak_text": "take"
+        },
+        {
+          "label": "Past",
+          "text": "took",
+          "speak_text": "took"
+        },
+        {
+          "label": "Base",
+          "text": "write",
+          "speak_text": "write"
+        },
+        {
+          "label": "Past",
+          "text": "wrote",
+          "speak_text": "wrote"
+        }
+      ],
+      "subtitle": "Key language"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Examples",
+          "text": "They didn't go to the cinema.",
+          "speak_text": "They didn't go to the cinema."
+        },
+        {
+          "label": "Examples",
+          "text": "He didn't eat spicy food.",
+          "speak_text": "He didn't eat spicy food."
+        },
+        {
+          "label": "Yes no rule",
+          "text": "Did + subject + base verb + complement?",
+          "speak_text": "Did + subject + base verb + complement?"
+        },
+        {
+          "label": "Wh rule",
+          "text": "WH-word + did + subject + base verb + complement?",
+          "speak_text": "WH-word + did + subject + base verb + complement?"
+        },
+        {
+          "label": "Important note",
+          "text": "After did, use the base form of the verb.",
+          "speak_text": "After did, use the base form of the verb."
+        },
+        {
+          "label": "Examples",
+          "text": "Did you see the Statue of Liberty?",
+          "speak_text": "Did you see the Statue of Liberty?"
+        },
+        {
+          "label": "Examples",
+          "text": "Where did you go last holiday?",
+          "speak_text": "Where did you go last holiday?"
+        },
+        {
+          "label": "Examples",
+          "text": "Was the weather rainy last night?",
+          "speak_text": "Was the weather rainy last night?"
+        }
+      ],
+      "subtitle": "Grammar"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Speakable items",
+          "text": "He didn't eat spicy food.",
+          "speak_text": "He didn't eat spicy food."
+        },
+        {
+          "label": "Speakable items",
+          "text": "Did you see the Statue of Liberty?",
+          "speak_text": "Did you see the Statue of Liberty?"
+        },
+        {
+          "label": "Speakable items",
+          "text": "Where did you go last holiday?",
+          "speak_text": "Where did you go last holiday?"
+        }
+      ],
+      "subtitle": "Listening and pronunciation"
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Last Sunday, Sami arrived in a new city with his family. They ate local food in a small restaurant and went to a busy market. Yesterday, they visited a famous monument and walked in the gardens. The weather was very hot, but they enjoyed their trip.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "When did Sami and his family arrive?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Did they go to the cinema?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Was the weather cold?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Last summer, I ___ to the mountains.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "We ___ games together.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Last summer, we ___ to Oran.",
+          "options": [
+            "go",
+            "went",
+            "goes"
+          ],
+          "answer": "went"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Correct the mistake: Last summer, I visit Paris.",
+          "answer": "Last summer, I visited Paris.",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "1MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq3",
+      "lesson_id": "1AM-S3-L04"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "1MS",
+      "lesson_id": "1AM-S3-L04"
+    }
+  }
+}

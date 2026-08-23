@@ -1,0 +1,259 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u2",
+      "order": 2,
+      "title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+      "title_en": "Home Town – City / Village: Amenities, Directions and Signs"
+    },
+    "section": {
+      "id": "u2_s1",
+      "order": 1,
+      "title_ar": "المرافق",
+      "title_en": "Amenities"
+    },
+    "lesson": {
+      "id": "u2_s1_l5",
+      "number": 5,
+      "number_in_section": 5,
+      "title": "I Read and Discover",
+      "title_ar": "أقرأ وأكتشف",
+      "canonical_title": "I Read and Discover"
+    }
+  },
+  "objectives": [
+    "يفهم التلميذ حواراً قصيراً عن السؤال عن وجود مرفق في مسقط الرأس.",
+    "يستعمل Is there ...? للسؤال عن وجود مرفق مفرد.",
+    "يجيب بـ Yes, there is. أو No, there isn't.",
+    "يستعمل تراكيب تحديد الموقع مثل next to وbetween وbehind وopposite وin front of.",
+    "يربط أسماء المرافق بمواقعها على خريطة بسيطة."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ النص بهدوء، ركّز على الفكرة العامة والتفاصيل، ثم راجع الكلمات والتراكيب التي تساعدك على الفهم.",
+      "text_en": "Today you will study: I Read and Discover."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "next to",
+          "meaning_ar": "بجانب",
+          "speakable": true
+        },
+        {
+          "word": "between",
+          "meaning_ar": "بين",
+          "speakable": true
+        },
+        {
+          "word": "behind",
+          "meaning_ar": "خلف",
+          "speakable": true
+        },
+        {
+          "word": "opposite",
+          "meaning_ar": "مقابل",
+          "speakable": true
+        },
+        {
+          "word": "in front of",
+          "meaning_ar": "أمام",
+          "speakable": true
+        },
+        {
+          "word": "hotel",
+          "meaning_ar": "فندق",
+          "speakable": true
+        },
+        {
+          "word": "library",
+          "meaning_ar": "مكتبة",
+          "speakable": true
+        },
+        {
+          "word": "bank",
+          "meaning_ar": "بنك",
+          "speakable": true
+        },
+        {
+          "word": "town hall",
+          "meaning_ar": "البلدية",
+          "speakable": true
+        },
+        {
+          "word": "school",
+          "meaning_ar": "مدرسة",
+          "speakable": true
+        },
+        {
+          "word": "supermarket",
+          "meaning_ar": "سوبرماركت",
+          "speakable": true
+        },
+        {
+          "word": "bakery",
+          "meaning_ar": "مخبزة",
+          "speakable": true
+        },
+        {
+          "word": "stadium",
+          "meaning_ar": "ملعب",
+          "speakable": true
+        },
+        {
+          "word": "police station",
+          "meaning_ar": "مركز الشرطة",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Is there a hotel in your hometown?",
+          "meaning_ar": "هل يوجد فندق في مدينتك؟",
+          "speakable": true
+        },
+        {
+          "text_en": "Where is it?",
+          "meaning_ar": "أين هو؟",
+          "speakable": true
+        },
+        {
+          "text_en": "Yes, there is.",
+          "meaning_ar": "نعم، يوجد.",
+          "speakable": true
+        },
+        {
+          "text_en": "No, there isn't.",
+          "meaning_ar": "لا، لا يوجد.",
+          "speakable": true
+        },
+        {
+          "text_en": "It is next to the library.",
+          "meaning_ar": "إنه بجانب المكتبة.",
+          "speakable": true
+        },
+        {
+          "text_en": "It is between the bank and the town hall.",
+          "meaning_ar": "إنه بين البنك والبلدية.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "Read and Understand",
+      "text_en": "Amina: Is there a hotel in your hometown? Karim: Yes, there is. Amina: Where is it? Karim: It is next to the library and opposite the bank."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "next to",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "between",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "behind",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "opposite",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "in front of",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "hotel",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "next to",
+            "nex to",
+            "nextt to"
+          ],
+          "answer": "next to"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u2",
+      "lesson_id": "u2_s1_l5"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u2_s1_l5"
+    }
+  }
+}

@@ -1,0 +1,715 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "2MS",
+    "level_name_ar": "السنة الثانية متوسط",
+    "level_name_en": "2nd Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq4",
+      "order": 4,
+      "title_ar": "أنا ورحلاتي",
+      "title_en": "Me and My Travels"
+    },
+    "section": {
+      "id": "seq4",
+      "order": 4,
+      "title_ar": "أنا ورحلاتي",
+      "title_en": "Me and My Travels"
+    },
+    "lesson": {
+      "id": "2AM_SEQ4_L03",
+      "number": 3,
+      "number_in_section": 3,
+      "title": "The Past Simple Tense (Regular and Irregular Verbs)",
+      "title_ar": "زمن الماضي البسيط: الأفعال المنتظمة وغير المنتظمة",
+      "canonical_title": "The Past Simple Tense (Regular and Irregular Verbs)"
+    }
+  },
+  "objectives": [
+    "Use the past simple to talk about finished actions in the past.",
+    "Recognize common past-time markers such as yesterday, last week, last year and ago.",
+    "Form affirmative, negative and interrogative sentences with regular verbs.",
+    "Apply -ed to regular verbs in affirmative past-simple sentences.",
+    "Use did not/didn't + verb stem in negative sentences and Did + subject + verb stem in questions.",
+    "Recognize and use selected irregular past forms.",
+    "Distinguish past simple from present or future forms when time markers make the time reference clear."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: The Past Simple Tense (Regular and Irregular Verbs)."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "The past simple describes an action that happened and finished in the past.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Past-time expressions help identify the tense.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "yesterday",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "last week",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "last month",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "last year",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "ago",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "in 2019",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "two years ago",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "one hour ago",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Subject + verb stem + ed",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I played football.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "They enjoyed their stay.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "She visited a museum.",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Structure",
+          "text": "Subject + didn't + verb stem",
+          "speak_text": "Subject + didn't + verb stem"
+        },
+        {
+          "label": "Note",
+          "text": "didn't = did not",
+          "speak_text": "didn't = did not"
+        },
+        {
+          "label": "Examples",
+          "text": "I didn't play football.",
+          "speak_text": "I didn't play football."
+        },
+        {
+          "label": "Examples",
+          "text": "They didn't enjoy their stay.",
+          "speak_text": "They didn't enjoy their stay."
+        },
+        {
+          "label": "Examples",
+          "text": "She didn't visit the museum.",
+          "speak_text": "She didn't visit the museum."
+        },
+        {
+          "label": "Structure",
+          "text": "Did + subject + verb stem + ?",
+          "speak_text": "Did + subject + verb stem +?"
+        },
+        {
+          "label": "Examples",
+          "text": "Did you play football?",
+          "speak_text": "Did you play football?"
+        },
+        {
+          "label": "Examples",
+          "text": "Did they enjoy their stay?",
+          "speak_text": "Did they enjoy their stay?"
+        },
+        {
+          "label": "Examples",
+          "text": "Did she visit the museum?",
+          "speak_text": "Did she visit the museum?"
+        },
+        {
+          "label": "Base",
+          "text": "play",
+          "speak_text": "play"
+        },
+        {
+          "label": "Base",
+          "text": "enjoy",
+          "speak_text": "enjoy"
+        },
+        {
+          "label": "Base",
+          "text": "stay",
+          "speak_text": "stay"
+        },
+        {
+          "label": "Base",
+          "text": "travel",
+          "speak_text": "travel"
+        },
+        {
+          "label": "Base",
+          "text": "listen",
+          "speak_text": "listen"
+        },
+        {
+          "label": "Base",
+          "text": "ask",
+          "speak_text": "ask"
+        },
+        {
+          "label": "Base",
+          "text": "camp",
+          "speak_text": "camp"
+        },
+        {
+          "label": "Base",
+          "text": "like",
+          "speak_text": "like"
+        },
+        {
+          "label": "Base",
+          "text": "visit",
+          "speak_text": "visit"
+        },
+        {
+          "label": "Base",
+          "text": "locate",
+          "speak_text": "locate"
+        },
+        {
+          "label": "Base",
+          "text": "correct",
+          "speak_text": "correct"
+        },
+        {
+          "label": "Base",
+          "text": "compare",
+          "speak_text": "compare"
+        },
+        {
+          "label": "Base",
+          "text": "live",
+          "speak_text": "live"
+        },
+        {
+          "label": "Base",
+          "text": "hope",
+          "speak_text": "hope"
+        },
+        {
+          "label": "Base",
+          "text": "move",
+          "speak_text": "move"
+        },
+        {
+          "label": "Base",
+          "text": "organise",
+          "speak_text": "organise"
+        },
+        {
+          "label": "Base",
+          "text": "carry",
+          "speak_text": "carry"
+        },
+        {
+          "label": "Base",
+          "text": "try",
+          "speak_text": "try"
+        },
+        {
+          "label": "Past",
+          "text": "played",
+          "speak_text": "played"
+        },
+        {
+          "label": "Past",
+          "text": "enjoyed",
+          "speak_text": "enjoyed"
+        },
+        {
+          "label": "Past",
+          "text": "stayed",
+          "speak_text": "stayed"
+        },
+        {
+          "label": "Past",
+          "text": "travelled",
+          "speak_text": "travelled"
+        },
+        {
+          "label": "Past",
+          "text": "listened",
+          "speak_text": "listened"
+        },
+        {
+          "label": "Past",
+          "text": "asked",
+          "speak_text": "asked"
+        },
+        {
+          "label": "Past",
+          "text": "camped",
+          "speak_text": "camped"
+        },
+        {
+          "label": "Past",
+          "text": "liked",
+          "speak_text": "liked"
+        },
+        {
+          "label": "Past",
+          "text": "visited",
+          "speak_text": "visited"
+        },
+        {
+          "label": "Past",
+          "text": "located",
+          "speak_text": "located"
+        },
+        {
+          "label": "Past",
+          "text": "corrected",
+          "speak_text": "corrected"
+        },
+        {
+          "label": "Past",
+          "text": "compared",
+          "speak_text": "compared"
+        },
+        {
+          "label": "Past",
+          "text": "lived",
+          "speak_text": "lived"
+        },
+        {
+          "label": "Past",
+          "text": "hoped",
+          "speak_text": "hoped"
+        },
+        {
+          "label": "Past",
+          "text": "moved",
+          "speak_text": "moved"
+        },
+        {
+          "label": "Past",
+          "text": "organised",
+          "speak_text": "organised"
+        },
+        {
+          "label": "Past",
+          "text": "carried",
+          "speak_text": "carried"
+        },
+        {
+          "label": "Past",
+          "text": "tried",
+          "speak_text": "tried"
+        },
+        {
+          "label": "Rule",
+          "text": "Irregular verbs do not all form the past by adding -ed. Their past forms must be learned.",
+          "speak_text": "Irregular verbs do not all form the past by adding -ed. Their past forms must be learned."
+        },
+        {
+          "label": "Infinitive",
+          "text": "to be",
+          "speak_text": "to be"
+        },
+        {
+          "label": "Past",
+          "text": "was / were",
+          "speak_text": "was / were"
+        },
+        {
+          "label": "Infinitive",
+          "text": "to buy",
+          "speak_text": "to buy"
+        },
+        {
+          "label": "Past",
+          "text": "bought",
+          "speak_text": "bought"
+        },
+        {
+          "label": "Infinitive",
+          "text": "to go",
+          "speak_text": "to go"
+        },
+        {
+          "label": "Past",
+          "text": "went",
+          "speak_text": "went"
+        },
+        {
+          "label": "Infinitive",
+          "text": "to make",
+          "speak_text": "to make"
+        },
+        {
+          "label": "Past",
+          "text": "made",
+          "speak_text": "made"
+        },
+        {
+          "label": "Infinitive",
+          "text": "to do",
+          "speak_text": "to do"
+        },
+        {
+          "label": "Past",
+          "text": "did",
+          "speak_text": "did"
+        },
+        {
+          "label": "Infinitive",
+          "text": "to give",
+          "speak_text": "to give"
+        },
+        {
+          "label": "Past",
+          "text": "gave",
+          "speak_text": "gave"
+        },
+        {
+          "label": "Infinitive",
+          "text": "to understand",
+          "speak_text": "to understand"
+        },
+        {
+          "label": "Past",
+          "text": "understood",
+          "speak_text": "understood"
+        },
+        {
+          "label": "Infinitive",
+          "text": "to come",
+          "speak_text": "to come"
+        },
+        {
+          "label": "Past",
+          "text": "came",
+          "speak_text": "came"
+        },
+        {
+          "label": "Infinitive",
+          "text": "to read",
+          "speak_text": "to read"
+        },
+        {
+          "label": "Past",
+          "text": "read",
+          "speak_text": "read"
+        },
+        {
+          "label": "Infinitive",
+          "text": "to spend",
+          "speak_text": "to spend"
+        },
+        {
+          "label": "Past",
+          "text": "spent",
+          "speak_text": "spent"
+        },
+        {
+          "label": "Infinitive",
+          "text": "to forget",
+          "speak_text": "to forget"
+        },
+        {
+          "label": "Past",
+          "text": "forgot",
+          "speak_text": "forgot"
+        },
+        {
+          "label": "Infinitive",
+          "text": "to take",
+          "speak_text": "to take"
+        },
+        {
+          "label": "Past",
+          "text": "took",
+          "speak_text": "took"
+        },
+        {
+          "label": "Infinitive",
+          "text": "to build",
+          "speak_text": "to build"
+        },
+        {
+          "label": "Past",
+          "text": "built",
+          "speak_text": "built"
+        },
+        {
+          "label": "Negative structure",
+          "text": "Subject + didn't + verb stem",
+          "speak_text": "Subject + didn't + verb stem"
+        },
+        {
+          "label": "Question structure",
+          "text": "Did + subject + verb stem + ?",
+          "speak_text": "Did + subject + verb stem +?"
+        }
+      ],
+      "subtitle": "Grammar"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Instruction",
+          "text": "Use time markers to decide whether the sentence refers to the present, past or future.",
+          "speak_text": "Use time markers to decide whether the sentence refers to the present, past or future."
+        },
+        {
+          "label": "Marker",
+          "text": "last weekend",
+          "speak_text": "last weekend"
+        },
+        {
+          "label": "Expected time",
+          "text": "past",
+          "speak_text": "past"
+        },
+        {
+          "label": "Marker",
+          "text": "now",
+          "speak_text": "now"
+        },
+        {
+          "label": "Expected time",
+          "text": "present",
+          "speak_text": "present"
+        },
+        {
+          "label": "Marker",
+          "text": "in 1990",
+          "speak_text": "in 1990"
+        },
+        {
+          "label": "Expected time",
+          "text": "past",
+          "speak_text": "past"
+        },
+        {
+          "label": "Marker",
+          "text": "soon",
+          "speak_text": "soon"
+        },
+        {
+          "label": "Expected time",
+          "text": "future",
+          "speak_text": "future"
+        },
+        {
+          "label": "Marker",
+          "text": "next year",
+          "speak_text": "next year"
+        },
+        {
+          "label": "Expected time",
+          "text": "future",
+          "speak_text": "future"
+        },
+        {
+          "label": "Marker",
+          "text": "in 2010",
+          "speak_text": "in 2010"
+        },
+        {
+          "label": "Expected time",
+          "text": "past",
+          "speak_text": "past"
+        },
+        {
+          "label": "Expected time",
+          "text": "past",
+          "speak_text": "past"
+        }
+      ],
+      "subtitle": "Tense awareness"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Sentences",
+          "text": "I didn't play football.",
+          "speak_text": "I didn't play football."
+        },
+        {
+          "label": "Sentences",
+          "text": "Did you play football?",
+          "speak_text": "Did you play football?"
+        },
+        {
+          "label": "Sentences",
+          "text": "Sihem travelled to Tipaza.",
+          "speak_text": "Sihem travelled to Tipaza."
+        },
+        {
+          "label": "Sentences",
+          "text": "We went to Sidi Okba.",
+          "speak_text": "We went to Sidi Okba."
+        },
+        {
+          "label": "Sentences",
+          "text": "We bought some souvenirs.",
+          "speak_text": "We bought some souvenirs."
+        },
+        {
+          "label": "Sentences",
+          "text": "They built a bridge in 1990.",
+          "speak_text": "They built a bridge in 1990."
+        }
+      ],
+      "subtitle": "Listening and pronunciation"
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "I move to a new house.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "They enjoy their stay.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Sihem travels to Tipaza.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Daoud and his family camp near the sea.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "They don't enjoy their stay in Mostaganem.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Sihem doesn't travel to Tipaza.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "They ___ to Canada last year.",
+          "options": [
+            "travel",
+            "travelled",
+            "will travel"
+          ],
+          "answer": "travelled"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: Last winter, we ___ our holidays in Biskra. (spend)",
+          "answer": "spent",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "2MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq4",
+      "lesson_id": "2AM_SEQ4_L03"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "2MS",
+      "lesson_id": "2AM_SEQ4_L03"
+    }
+  }
+}

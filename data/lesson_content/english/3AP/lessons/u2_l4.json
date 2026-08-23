@@ -1,0 +1,214 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "3AP",
+    "level_name_ar": "السنة الثالثة ابتدائي",
+    "level_name_en": "3rd Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u2",
+      "order": 2,
+      "title_ar": "مدرستي",
+      "title_en": "My School"
+    },
+    "section": null,
+    "lesson": {
+      "id": "u2_l4",
+      "number": 4,
+      "number_in_section": 4,
+      "title": "Prepositions of Place",
+      "title_ar": "حروف الجر للمكان",
+      "canonical_title": "Prepositions of Place"
+    }
+  },
+  "objectives": [
+    "يتعرف التلميذ على حروف الجر للمكان: on, under, in.",
+    "يفهم سؤال المكان: Where is it?",
+    "يصف مكان أداة مدرسية باستعمال: The ... is on/under/in ...",
+    "يميز بين الجمل الصحيحة والخاطئة بحسب الصورة.",
+    "يعيد توظيف مفردات الأدوات المدرسية وأثاث القسم في وصف المكان."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Prepositions of Place."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "pencil",
+          "meaning_ar": "قلم رصاص",
+          "speakable": true
+        },
+        {
+          "word": "book",
+          "meaning_ar": "كتاب",
+          "speakable": true
+        },
+        {
+          "word": "books",
+          "meaning_ar": "كتب",
+          "speakable": true
+        },
+        {
+          "word": "rubber",
+          "meaning_ar": "ممحاة",
+          "speakable": true
+        },
+        {
+          "word": "table",
+          "meaning_ar": "طاولة",
+          "speakable": true
+        },
+        {
+          "word": "chair",
+          "meaning_ar": "كرسي",
+          "speakable": true
+        },
+        {
+          "word": "schoolbag",
+          "meaning_ar": "محفظة مدرسية",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "The pencil is on the table.",
+          "meaning_ar": "قلم الرصاص فوق الطاولة.",
+          "speakable": true
+        },
+        {
+          "text_en": "The pencil is under the table.",
+          "meaning_ar": "قلم الرصاص تحت الطاولة.",
+          "speakable": true
+        },
+        {
+          "text_en": "The book is on the chair.",
+          "meaning_ar": "الكتاب فوق الكرسي.",
+          "speakable": true
+        },
+        {
+          "text_en": "The books are in the schoolbag.",
+          "meaning_ar": "الكتب داخل المحفظة.",
+          "speakable": true
+        },
+        {
+          "text_en": "The rubber is on the table.",
+          "meaning_ar": "الممحاة فوق الطاولة.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "on",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "under",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "in",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Where is it?",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "The pencil is under the table.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "The book is on the chair.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "ما معنى under؟",
+          "options": [
+            "تحت",
+            "على",
+            "داخل"
+          ],
+          "answer": "تحت"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: The pencil is ___ the table.",
+          "answer": "under",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع 7 كلمات/عبارات أساسية من هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade3",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u2",
+      "lesson_id": "u2_l4"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "3AP",
+      "lesson_id": "u2_l4"
+    }
+  }
+}

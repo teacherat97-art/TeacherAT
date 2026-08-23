@@ -1,0 +1,199 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4MS",
+    "level_name_ar": "السنة الرابعة متوسط",
+    "level_name_en": "4th Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq2",
+      "order": 2,
+      "title_ar": "",
+      "title_en": "Me, My Personality and Life Experiences"
+    },
+    "section": null,
+    "lesson": {
+      "id": "4AM-S2-L12",
+      "number": 12,
+      "number_in_section": 12,
+      "title": "Pronunciation 2 — -ed Endings",
+      "title_ar": "",
+      "canonical_title": "Pronunciation 2 — -ed Endings"
+    }
+  },
+  "objectives": [
+    "Discriminate and pronounce the three -ed endings correctly."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
+      "text_en": "Today you will study: Pronunciation 2 — -ed Endings."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "wanted",
+          "meaning_en": "past form ending /ɪd/",
+          "example_en": "I wanted to learn.",
+          "speakable": true
+        },
+        {
+          "word": "helped",
+          "meaning_en": "past form ending /t/",
+          "example_en": "She helped me.",
+          "speakable": true
+        },
+        {
+          "word": "loved",
+          "meaning_en": "past form ending /d/",
+          "example_en": "They loved the story.",
+          "speakable": true
+        },
+        {
+          "word": "needed",
+          "meaning_en": "past form ending /ɪd/",
+          "example_en": "We needed time.",
+          "speakable": true
+        },
+        {
+          "word": "worked",
+          "meaning_en": "past form ending /t/",
+          "example_en": "He worked hard.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ar": "القاعدة / التركيز اللغوي",
+      "title_en": "Grammar / Language Focus",
+      "topic": "-ed pronunciation /t/ /d/ /ɪd/",
+      "explanation_en": "Use the target language to express the lesson meaning accurately. Notice the model sentences, identify the pattern, and reuse it in a new context."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Read the model carefully.",
+          "speakable": true
+        },
+        {
+          "text_en": "Notice how form and meaning work together.",
+          "speakable": true
+        },
+        {
+          "text_en": "Use the same pattern with your own information.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
+      "text_en": "Read the model carefully. Notice how form and meaning work together. Use the same pattern with your own information. I wanted to learn. She helped me.",
+      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Read the model carefully.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Notice how form and meaning work together.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Use the same pattern with your own information.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ],
+      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
+    },
+    {
+      "type": "speaking",
+      "title_ar": "التعبير الشفهي",
+      "title_en": "Speaking",
+      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
+      "prompt_en": "Talk for one minute about past verbs."
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
+      "prompt_en": "Write a coherent paragraph about past verbs."
+    },
+    {
+      "type": "pronunciation",
+      "title_ar": "النطق",
+      "title_en": "Pronunciation",
+      "text_en": "{'focus': '-ed endings', 'explanation': 'Regular past -ed is pronounced /t/ after most voiceless sounds, /d/ after most voiced sounds and vowels, and /ɪd/ after /t/ or /d/.', 'examples': ['worked /t/', 'played /d/', 'wanted /ɪd/']}",
+      "speakable": true
+    },
+    {
+      "type": "skills",
+      "title_ar": "مهارات الدرس",
+      "title_en": "Lesson Skills",
+      "items": [
+        "Reading",
+        "Listening",
+        "Speaking / Interaction",
+        "Writing"
+      ],
+      "competencies": [
+        "interact",
+        "interpret",
+        "produce"
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "I can discriminate and pronounce the three -ed endings correctly."
+        },
+        {
+          "text": "I can use the key language for pronunciation 2 — -ed endings."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": false,
+      "reason": "4MS educational tool is not present in the current project."
+    },
+    "educational_games": {
+      "available": false,
+      "reason": "4MS educational games are not present in the current project."
+    }
+  }
+}

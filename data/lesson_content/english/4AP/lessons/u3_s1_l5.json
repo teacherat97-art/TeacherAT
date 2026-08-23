@@ -1,0 +1,261 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u3",
+      "order": 3,
+      "title_ar": "أنشطة وقت الفراغ والألعاب",
+      "title_en": "Fun Time Activities and Games"
+    },
+    "section": {
+      "id": "u3_s1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Fun Time Activities"
+    },
+    "lesson": {
+      "id": "u3_s1_l5",
+      "number": 5,
+      "number_in_section": 5,
+      "title": "My Handwriting – Fun Time Activities",
+      "title_ar": "خطي – أنشطة وقت الفراغ",
+      "canonical_title": "My Handwriting – Fun Time Activities"
+    }
+  },
+  "objectives": [
+    "Copy familiar fun-time vocabulary accurately.",
+    "Practise correct letter formation, spacing and capitalization.",
+    "Reinforce spelling of Section One activity words.",
+    "Copy short preference sentences with correct punctuation."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "لاحظ شكل الكلمات أو الحروف المستهدفة، ثم ركز على الترتيب والمسافات والحرف الكبير قبل التدريب اليدوي.",
+      "text_en": "Today you will study: My Handwriting – Fun Time Activities."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "Hide-and-seek",
+          "meaning_ar": "الغميضة",
+          "speakable": true
+        },
+        {
+          "word": "Rope skipping",
+          "meaning_ar": "نط الحبل",
+          "speakable": true
+        },
+        {
+          "word": "Football",
+          "meaning_ar": "كرة القدم",
+          "speakable": true
+        },
+        {
+          "word": "Drawing",
+          "meaning_ar": "الرسم",
+          "speakable": true
+        },
+        {
+          "word": "Sudoku",
+          "meaning_ar": "سودوكو",
+          "speakable": true
+        },
+        {
+          "word": "Swimming",
+          "meaning_ar": "السباحة",
+          "speakable": true
+        },
+        {
+          "word": "Colouring",
+          "meaning_ar": "التلوين",
+          "speakable": true
+        },
+        {
+          "word": "Chess",
+          "meaning_ar": "الشطرنج",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "I love cartoons.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «خطي – أنشطة وقت الفراغ».",
+          "speakable": true
+        },
+        {
+          "text_en": "I love playing hide-and-seek.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «خطي – أنشطة وقت الفراغ».",
+          "speakable": true
+        },
+        {
+          "text_en": "Rope skipping",
+          "meaning_ar": "نط الحبل",
+          "speakable": true
+        },
+        {
+          "text_en": "accurate copying",
+          "meaning_ar": "النسخ بدقة مع احترام المسافات والحروف الكبيرة وعلامات الترقيم.",
+          "speakable": true
+        },
+        {
+          "text_en": "capital letters",
+          "meaning_ar": "استعمال الحروف الكبيرة في مواضعها الصحيحة.",
+          "speakable": true
+        },
+        {
+          "text_en": "full stop",
+          "meaning_ar": "وضع النقطة في نهاية الجملة.",
+          "speakable": true
+        },
+        {
+          "text_en": "hyphen in hide-and-seek",
+          "meaning_ar": "استعمال الشرطة في الكلمة المركبة بصورة صحيحة.",
+          "speakable": true
+        },
+        {
+          "text_en": "spelling of activity words",
+          "meaning_ar": "التهجئة المستهدفة في هذا الدرس.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Hide-and-seek",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Rope skipping",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Football",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Drawing",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Sudoku",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Swimming",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "handwriting",
+      "title_ar": "الكتابة بخط اليد",
+      "title_en": "Handwriting",
+      "text_en": null,
+      "speakable": false,
+      "items": [
+        {
+          "text_en": "Hide-and-seek",
+          "meaning_ar": "انسخ الكلمات والجمل بدقة، حافظ على المسافات بين الكلمات، وانتبه للحرف الكبير وعلامة الترقيم والتهجئة.",
+          "speakable": false
+        },
+        {
+          "text_en": "Rope skipping",
+          "meaning_ar": "انسخ الكلمات والجمل بدقة، حافظ على المسافات بين الكلمات، وانتبه للحرف الكبير وعلامة الترقيم والتهجئة.",
+          "speakable": false
+        },
+        {
+          "text_en": "Football",
+          "meaning_ar": "انسخ الكلمات والجمل بدقة، حافظ على المسافات بين الكلمات، وانتبه للحرف الكبير وعلامة الترقيم والتهجئة.",
+          "speakable": false
+        },
+        {
+          "text_en": "I love cartoons.",
+          "meaning_ar": "انسخ الكلمات والجمل بدقة، حافظ على المسافات بين الكلمات، وانتبه للحرف الكبير وعلامة الترقيم والتهجئة.",
+          "speakable": false
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "Hide-and-seek",
+            "Hide-ad-seek",
+            "Hide-annd-seek"
+          ],
+          "answer": "Hide-and-seek"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع 8 كلمات/عبارات أساسية من هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u3",
+      "lesson_id": "u3_s1_l5"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u3_s1_l5"
+    }
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u1",
+      "order": 1,
+      "title_ar": "المهن والوظائف والهوايات",
+      "title_en": "Jobs, Occupations and Hobbies"
+    },
+    "section": {
+      "id": "u1_s2",
+      "order": 2,
+      "title_ar": "الهوايات",
+      "title_en": "Hobbies"
+    },
+    "lesson": {
+      "id": "u1_s2_l1",
+      "number": 9,
+      "number_in_section": 1,
+      "title": "I Read and Interact",
+      "title_ar": "أقرأ وأتفاعل",
+      "canonical_title": "I Read and Interact"
+    }
+  },
+  "objectives": [
+    "يتعرف التلميذ على مفردات الهوايات الأساسية الواردة في الدرس.",
+    "يسأل عن الهواية المفضلة باستعمال: What's your favourite hobby?",
+    "يجيب عن الهوايات باستعمال love / like / enjoy / prefer.",
+    "يميز بين هوايات الأشخاص من خلال القراءة والمطابقة.",
+    "يرتب كلمات مبعثرة لتكوين سؤال صحيح عن الهواية."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ النص بهدوء، ركّز على الفكرة العامة والتفاصيل، ثم راجع الكلمات والتراكيب التي تساعدك على الفهم.",
+      "text_en": "Today you will study: I Read and Interact."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "colouring",
+          "meaning_ar": "التلوين",
+          "speakable": true
+        },
+        {
+          "word": "playing the violin",
+          "meaning_ar": "العزف على الكمان",
+          "speakable": true
+        },
+        {
+          "word": "watching cartoons",
+          "meaning_ar": "مشاهدة الرسوم المتحركة",
+          "speakable": true
+        },
+        {
+          "word": "fishing",
+          "meaning_ar": "الصيد",
+          "speakable": true
+        },
+        {
+          "word": "painting",
+          "meaning_ar": "الرسم بالألوان",
+          "speakable": true
+        },
+        {
+          "word": "jogging",
+          "meaning_ar": "الركض الخفيف",
+          "speakable": true
+        },
+        {
+          "word": "playing with dolls",
+          "meaning_ar": "اللعب بالدمى",
+          "speakable": true
+        },
+        {
+          "word": "drawing",
+          "meaning_ar": "الرسم بالقلم أو القلم الرصاص",
+          "speakable": true
+        },
+        {
+          "word": "horse-riding",
+          "meaning_ar": "ركوب الخيل",
+          "speakable": true
+        },
+        {
+          "word": "playing chess",
+          "meaning_ar": "لعب الشطرنج",
+          "speakable": true
+        },
+        {
+          "word": "reading books",
+          "meaning_ar": "قراءة الكتب",
+          "speakable": true
+        },
+        {
+          "word": "camping",
+          "meaning_ar": "التخييم",
+          "speakable": true
+        },
+        {
+          "word": "making puppets",
+          "meaning_ar": "صنع الدمى المتحركة",
+          "speakable": true
+        },
+        {
+          "word": "playing football",
+          "meaning_ar": "لعب كرة القدم",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "like / love / enjoy / prefer + hobby",
+          "meaning_ar": "نستعمل like / love / enjoy / prefer للتعبير عن الهوايات والتفضيلات.",
+          "speakable": true
+        },
+        {
+          "text_en": "I love reading books.",
+          "meaning_ar": "أحب قراءة الكتب.",
+          "speakable": true
+        },
+        {
+          "text_en": "I enjoy making puppets.",
+          "meaning_ar": "أستمتع بصنع الدمى.",
+          "speakable": true
+        },
+        {
+          "text_en": "I prefer horse-riding.",
+          "meaning_ar": "أفضل ركوب الخيل.",
+          "speakable": true
+        },
+        {
+          "text_en": "What's your favourite hobby?",
+          "meaning_ar": "ما هوايتك المفضلة؟",
+          "speakable": true
+        },
+        {
+          "text_en": "I enjoy horse-riding.",
+          "meaning_ar": "أستمتع بركوب الخيل.",
+          "speakable": true
+        },
+        {
+          "text_en": "I love playing football.",
+          "meaning_ar": "أحب لعب كرة القدم.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "Read and Understand",
+      "text_en": "Samir: What's your favourite hobby? Yasmine: I enjoy drawing and colouring. Samir: I love playing chess, but I prefer horse-riding at the weekend. Yasmine: Those are great hobbies!"
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "colouring",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "playing the violin",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "watching cartoons",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "fishing",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "painting",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "jogging",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "ما معنى colouring؟",
+          "options": [
+            "التلوين",
+            "العزف على الكمان",
+            "مشاهدة الرسوم المتحركة",
+            "الصيد"
+          ],
+          "answer": "التلوين"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u1",
+      "lesson_id": "u1_s2_l1"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u1_s2_l1"
+    }
+  }
+}

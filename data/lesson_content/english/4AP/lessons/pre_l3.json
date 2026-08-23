@@ -1,0 +1,209 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "preliminary",
+      "order": 0,
+      "title_ar": "دروس تمهيدية",
+      "title_en": "Preliminary Lessons"
+    },
+    "section": null,
+    "lesson": {
+      "id": "pre_l3",
+      "number": 3,
+      "number_in_section": 3,
+      "title": "Family Members and Colours",
+      "title_ar": "أفراد الأسرة والألوان",
+      "canonical_title": "Family Members and Colours"
+    }
+  },
+  "objectives": [
+    "يراجع التلميذ أسماء أفراد الأسرة الأساسية: father, mother, brother, sister.",
+    "يميز بين أفراد الأسرة من خلال الصور والكلمات.",
+    "يراجع الألوان الأساسية: red, blue, green, yellow.",
+    "يربط اللون باسمه ويستعمله في وصف بسيط.",
+    "يستعمل This is my … للتعريف بفرد من الأسرة في أمثلة تعليمية بسيطة."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Family Members and Colours."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "father",
+          "meaning_ar": "أب",
+          "speakable": true
+        },
+        {
+          "word": "mother",
+          "meaning_ar": "أم",
+          "speakable": true
+        },
+        {
+          "word": "brother",
+          "meaning_ar": "أخ",
+          "speakable": true
+        },
+        {
+          "word": "sister",
+          "meaning_ar": "أخت",
+          "speakable": true
+        },
+        {
+          "word": "red",
+          "meaning_ar": "أحمر",
+          "speakable": true
+        },
+        {
+          "word": "blue",
+          "meaning_ar": "أزرق",
+          "speakable": true
+        },
+        {
+          "word": "green",
+          "meaning_ar": "أخضر",
+          "speakable": true
+        },
+        {
+          "word": "yellow",
+          "meaning_ar": "أصفر",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Who is this?",
+          "meaning_ar": "من هذا؟",
+          "speakable": true
+        },
+        {
+          "text_en": "This is my brother.",
+          "meaning_ar": "جملة للتعريف بشيء في درس «أفراد الأسرة والألوان».",
+          "speakable": true
+        },
+        {
+          "text_en": "What colour is it?",
+          "meaning_ar": "ما لونه؟",
+          "speakable": true
+        },
+        {
+          "text_en": "It is green.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أفراد الأسرة والألوان».",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "father",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "mother",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "brother",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "sister",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "red",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "blue",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "ما معنى father؟",
+          "options": [
+            "أب",
+            "أم",
+            "أخ",
+            "أخت"
+          ],
+          "answer": "أب"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع 8 كلمات/عبارات أساسية من هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "preliminary",
+      "lesson_id": "pre_l3"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "pre_l3"
+    }
+  }
+}

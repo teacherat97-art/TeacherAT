@@ -1,0 +1,216 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u2",
+      "order": 2,
+      "title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+      "title_en": "Home Town – City / Village: Amenities, Directions and Signs"
+    },
+    "section": {
+      "id": "u2_s1",
+      "order": 1,
+      "title_ar": "المرافق",
+      "title_en": "Amenities"
+    },
+    "lesson": {
+      "id": "u2_s1_l2",
+      "number": 2,
+      "number_in_section": 2,
+      "title": "Reading",
+      "title_ar": "قراءة",
+      "canonical_title": "Reading"
+    }
+  },
+  "objectives": [
+    "يقرأ التلميذ حواراً قصيراً حول طلب الاتجاه إلى مرفق في المدينة.",
+    "يفهم السؤال: Is there a bookshop nearby?",
+    "يفهم: Where is it? Can you show me the way, please?",
+    "يتعرف على تعليمات الاتجاه: Go along the main road.",
+    "يفهم وصف الموقع باستعمال between.",
+    "يستخرج معلومات من حوار ويجيب عن أسئلة الفهم.",
+    "يكمل حواراً جديداً اعتماداً على خريطة."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ النص بهدوء، ركّز على الفكرة العامة والتفاصيل، ثم راجع الكلمات والتراكيب التي تساعدك على الفهم.",
+      "text_en": "Today you will study: Reading."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "bookshop",
+          "meaning_ar": "مكتبة لبيع الكتب",
+          "speakable": true
+        },
+        {
+          "word": "primary school",
+          "meaning_ar": "مدرسة ابتدائية",
+          "speakable": true
+        },
+        {
+          "word": "cybercafé",
+          "meaning_ar": "مقهى إنترنت",
+          "speakable": true
+        },
+        {
+          "word": "toy shop",
+          "meaning_ar": "متجر ألعاب",
+          "speakable": true
+        },
+        {
+          "word": "library",
+          "meaning_ar": "مكتبة",
+          "speakable": true
+        },
+        {
+          "word": "town hall",
+          "meaning_ar": "البلدية",
+          "speakable": true
+        },
+        {
+          "word": "garden",
+          "meaning_ar": "حديقة",
+          "speakable": true
+        },
+        {
+          "word": "shops",
+          "meaning_ar": "متاجر",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Is there a bookshop nearby?",
+          "meaning_ar": "هل توجد مكتبة لبيع الكتب بالقرب من هنا؟",
+          "speakable": true
+        },
+        {
+          "text_en": "Where is it?",
+          "meaning_ar": "أين هو؟",
+          "speakable": true
+        },
+        {
+          "text_en": "Can you show me the way, please?",
+          "meaning_ar": "هل يمكنك أن تريني الطريق من فضلك؟",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "Read and Understand",
+      "text_en": "Yacine: Excuse me! Is there a bookshop nearby? Sara: Yes, there is. Yacine: Where is it? Can you show me the way, please? Sara: Go along the main road. The bookshop is between the primary school and the cybercafé. Yacine: Thank you!"
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "bookshop",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "primary school",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "cybercafé",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "toy shop",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "library",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "town hall",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "bookshop",
+            "bookhop",
+            "booksshop"
+          ],
+          "answer": "bookshop"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع 8 كلمات/عبارات أساسية من هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u2",
+      "lesson_id": "u2_s1_l2"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u2_s1_l2"
+    }
+  }
+}

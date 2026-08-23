@@ -1,0 +1,347 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "3MS",
+    "level_name_ar": "السنة الثالثة متوسط",
+    "level_name_en": "3rd Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "title_en": "Me, My Abilities, My Interests and My Personality"
+    },
+    "section": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "title_en": "Me, My Abilities, My Interests and My Personality"
+    },
+    "lesson": {
+      "id": "3AM_SEQ1_L01",
+      "number": 1,
+      "number_in_section": 1,
+      "title": "Can / Can't for Ability and Inability",
+      "title_ar": "Can و Can’t للتعبير عن القدرة وعدم القدرة",
+      "canonical_title": "Can / Can't for Ability and Inability"
+    }
+  },
+  "objectives": [
+    "Understand and use can to express ability.",
+    "Understand and use can't to express inability.",
+    "Ask and answer questions about abilities using Can ...?",
+    "Use the base form of the verb after can and can't.",
+    "Give short and full answers about personal abilities."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Can / Can't for Ability and Inability."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "play tennis",
+          "meaning_ar": "يلعب التنس",
+          "speakable": true
+        },
+        {
+          "word": "ride a bike",
+          "meaning_ar": "يركب الدراجة",
+          "speakable": true
+        },
+        {
+          "word": "sing",
+          "meaning_ar": "يغني",
+          "speakable": true
+        },
+        {
+          "word": "read",
+          "meaning_ar": "يقرأ",
+          "speakable": true
+        },
+        {
+          "word": "play the guitar",
+          "meaning_ar": "يعزف على الغيتار",
+          "speakable": true
+        },
+        {
+          "word": "speak English",
+          "meaning_ar": "يتحدث الإنجليزية",
+          "speakable": true
+        },
+        {
+          "word": "help people",
+          "meaning_ar": "يساعد الناس",
+          "speakable": true
+        },
+        {
+          "word": "solve an exercise",
+          "meaning_ar": "يحل تمرينًا",
+          "speakable": true
+        },
+        {
+          "word": "open the door",
+          "meaning_ar": "يفتح الباب",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Expressing ability and inability",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Affirmative",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Subject + can + base verb + complement.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Use can before the base form of a verb to say that someone is able to do something.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I can swim.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "He can play tennis.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "They can speak English.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Negative",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Subject + can't + base verb + complement.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "cannot",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Use can't or cannot before the base form of a verb to say that someone is not able to do something.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I can't ride a bike.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "She can't play the guitar.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "We cannot solve this exercise.",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Grammar",
+          "text": "Subject + can + base verb + complement.. Use can before the base form of a verb to say that someone is able to do something.",
+          "speak_text": "Subject + can + base verb + complement.. Use can before the base form of a verb to say that someone is able to do something."
+        },
+        {
+          "label": "Grammar",
+          "text": "Subject + can't + base verb + complement.. Use can't or cannot before the base form of a verb to say that someone is not able to do something.",
+          "speak_text": "Subject + can't + base verb + complement.. Use can't or cannot before the base form of a verb to say that someone is not able to do something."
+        },
+        {
+          "label": "Grammar",
+          "text": "Can + subject + base verb + complement?. Put can before the subject to ask about ability.",
+          "speak_text": "Can + subject + base verb + complement?. Put can before the subject to ask about ability."
+        },
+        {
+          "label": "Examples",
+          "text": "Can you sing?",
+          "speak_text": "Can you sing?"
+        },
+        {
+          "label": "Examples",
+          "text": "Can Ali ride a bike?",
+          "speak_text": "Can Ali ride a bike?"
+        },
+        {
+          "label": "Examples",
+          "text": "Can they read English books?",
+          "speak_text": "Can they read English books?"
+        },
+        {
+          "label": "Short answers",
+          "text": "Can you swim?. No, I can't.. Yes, I can.",
+          "speak_text": "Can you swim?. No, I can't.. Yes, I can."
+        },
+        {
+          "label": "Short answers",
+          "text": "Can he play tennis?. No, he can't.. Yes, he can.",
+          "speak_text": "Can he play tennis?. No, he can't.. Yes, he can."
+        },
+        {
+          "label": "Short answers",
+          "text": "Can they sing?. No, they can't.. Yes, they can.",
+          "speak_text": "Can they sing?. No, they can't.. Yes, they can."
+        },
+        {
+          "label": "",
+          "text": "After can or can't, use the base form of the verb without to and without -s.",
+          "speak_text": "After can or can't, use the base form of the verb without to and without -s."
+        },
+        {
+          "label": "Incorrect",
+          "text": "He can helps people.",
+          "speak_text": "He can helps people."
+        },
+        {
+          "label": "Incorrect",
+          "text": "She can't to ride a bike.",
+          "speak_text": "She can't to ride a bike."
+        },
+        {
+          "label": "Incorrect",
+          "text": "What Sofiane can do?",
+          "speak_text": "What Sofiane can do?"
+        }
+      ],
+      "subtitle": "Language focus"
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "play tennis",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "ride a bike",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "sing",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "read",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "play the guitar",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "speak English",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Meriem is a good swimmer. She ___ swim very well.",
+          "options": [
+            "can",
+            "can't",
+            "can to"
+          ],
+          "answer": "can"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Correct the mistake: Amine can helps people.",
+          "answer": "Amine can help people.",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "3MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq1",
+      "lesson_id": "3AM_SEQ1_L01"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "3MS",
+      "lesson_id": "3AM_SEQ1_L01"
+    }
+  }
+}

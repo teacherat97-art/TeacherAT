@@ -1,0 +1,274 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u1",
+      "order": 1,
+      "title_ar": "المهن والوظائف والهوايات",
+      "title_en": "Jobs, Occupations and Hobbies"
+    },
+    "section": {
+      "id": "u1_s2",
+      "order": 2,
+      "title_ar": "الهوايات",
+      "title_en": "Hobbies"
+    },
+    "lesson": {
+      "id": "u1_s2_l5",
+      "number": 13,
+      "number_in_section": 5,
+      "title": "I Learn and Enjoy",
+      "title_ar": "أتعلم وأستمتع",
+      "canonical_title": "I Learn and Enjoy"
+    }
+  },
+  "objectives": [
+    "يراجع التلميذ مفردات الهوايات والأفعال المرتبطة بها.",
+    "يتعرف على الهواية من صورة أو وصف قصير.",
+    "يعيد ترتيب حروف كلمات الهوايات لتكوين الكلمة الصحيحة.",
+    "يرتب أيام الأسبوع ترتيبًا صحيحًا.",
+    "يربط بين اليوم والهواية ويكوّن جملة صحيحة باستعمال on مع أيام الأسبوع.",
+    "يثبت استعمال تراكيب مثل: I love / I enjoy / I like / I prefer + hobby."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: I Learn and Enjoy."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "watching TV",
+          "meaning_ar": "مشاهدة التلفاز",
+          "speakable": true
+        },
+        {
+          "word": "cooking",
+          "meaning_ar": "الطبخ",
+          "speakable": true
+        },
+        {
+          "word": "fishing",
+          "meaning_ar": "صيد السمك",
+          "speakable": true
+        },
+        {
+          "word": "running",
+          "meaning_ar": "الجري",
+          "speakable": true
+        },
+        {
+          "word": "biking",
+          "meaning_ar": "ركوب الدراجة",
+          "speakable": true
+        },
+        {
+          "word": "reading",
+          "meaning_ar": "القراءة",
+          "speakable": true
+        },
+        {
+          "word": "painting",
+          "meaning_ar": "الرسم بالألوان",
+          "speakable": true
+        },
+        {
+          "word": "swimming",
+          "meaning_ar": "السباحة",
+          "speakable": true
+        },
+        {
+          "word": "playing video games",
+          "meaning_ar": "لعب ألعاب الفيديو",
+          "speakable": true
+        },
+        {
+          "word": "drawing",
+          "meaning_ar": "الرسم بالقلم أو القلم الرصاص",
+          "speakable": true
+        },
+        {
+          "word": "playing football",
+          "meaning_ar": "لعب كرة القدم",
+          "speakable": true
+        },
+        {
+          "word": "jogging",
+          "meaning_ar": "الهرولة",
+          "speakable": true
+        },
+        {
+          "word": "reading stories",
+          "meaning_ar": "قراءة القصص",
+          "speakable": true
+        },
+        {
+          "word": "Sunday",
+          "meaning_ar": "الأحد",
+          "speakable": true
+        },
+        {
+          "word": "Monday",
+          "meaning_ar": "الاثنين",
+          "speakable": true
+        },
+        {
+          "word": "Tuesday",
+          "meaning_ar": "الثلاثاء",
+          "speakable": true
+        },
+        {
+          "word": "Wednesday",
+          "meaning_ar": "الأربعاء",
+          "speakable": true
+        },
+        {
+          "word": "Thursday",
+          "meaning_ar": "الخميس",
+          "speakable": true
+        },
+        {
+          "word": "Friday",
+          "meaning_ar": "الجمعة",
+          "speakable": true
+        },
+        {
+          "word": "Saturday",
+          "meaning_ar": "السبت",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "I love painting on Sundays.",
+          "meaning_ar": "أحب الرسم أيام الأحد.",
+          "speakable": true
+        },
+        {
+          "text_en": "I enjoy jogging on Fridays.",
+          "meaning_ar": "أستمتع بالهرولة أيام الجمعة.",
+          "speakable": true
+        },
+        {
+          "text_en": "I like reading stories on Saturdays.",
+          "meaning_ar": "أحب قراءة القصص أيام السبت.",
+          "speakable": true
+        },
+        {
+          "text_en": "I prefer biking on Tuesdays.",
+          "meaning_ar": "أفضل ركوب الدراجة أيام الثلاثاء.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "watching TV",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "cooking",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "fishing",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "running",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "biking",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "reading",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "watching TV",
+            "watchng TV",
+            "watchiing TV"
+          ],
+          "answer": "watching TV"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u1",
+      "lesson_id": "u1_s2_l5"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u1_s2_l5"
+    }
+  }
+}

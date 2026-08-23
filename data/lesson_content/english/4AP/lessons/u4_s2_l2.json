@@ -1,0 +1,231 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u4",
+      "order": 4,
+      "title_ar": "الغذاء والصحة",
+      "title_en": "Food and Health"
+    },
+    "section": {
+      "id": "u4_s2",
+      "order": 2,
+      "title_ar": "",
+      "title_en": "Health"
+    },
+    "lesson": {
+      "id": "u4_s2_l2",
+      "number": 7,
+      "number_in_section": 2,
+      "title": "Health Problems",
+      "title_ar": "المشاكل الصحية",
+      "canonical_title": "Health Problems"
+    }
+  },
+  "objectives": [
+    "Recognize and name common health problems.",
+    "Ask and answer simple yes/no questions about health problems.",
+    "Distinguish between headache, toothache, stomachache, backache, sore throat and runny nose."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Health Problems."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "headache",
+          "meaning_ar": "صداع",
+          "speakable": true
+        },
+        {
+          "word": "toothache",
+          "meaning_ar": "ألم الأسنان",
+          "speakable": true
+        },
+        {
+          "word": "runny nose",
+          "meaning_ar": "سيلان الأنف",
+          "speakable": true
+        },
+        {
+          "word": "sore throat",
+          "meaning_ar": "ألم الحلق",
+          "speakable": true
+        },
+        {
+          "word": "stomachache",
+          "meaning_ar": "ألم في المعدة",
+          "speakable": true
+        },
+        {
+          "word": "backache",
+          "meaning_ar": "ألم الظهر",
+          "speakable": true
+        },
+        {
+          "word": "cough",
+          "meaning_ar": "سعال",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Does he have a headache? Yes, he does.",
+          "meaning_ar": "هل لديه صداع؟ نعم.",
+          "speakable": true
+        },
+        {
+          "text_en": "Does she have a runny nose? No, she does not.",
+          "meaning_ar": "هل لديها سيلان الأنف؟ لا.",
+          "speakable": true
+        },
+        {
+          "text_en": "Do they have a cough? Yes, they do.",
+          "meaning_ar": "هل لديهم سعال؟ نعم.",
+          "speakable": true
+        },
+        {
+          "text_en": "Does he/she have a ...?",
+          "meaning_ar": "هل لديه/لديها ...؟",
+          "speakable": true
+        },
+        {
+          "text_en": "Do they have a ...?",
+          "meaning_ar": "هل لديهم ...؟",
+          "speakable": true
+        },
+        {
+          "text_en": "Yes, he/she does.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «المشاكل الصحية».",
+          "speakable": true
+        },
+        {
+          "text_en": "No, he/she does not.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «المشاكل الصحية».",
+          "speakable": true
+        },
+        {
+          "text_en": "Yes, they do.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «المشاكل الصحية».",
+          "speakable": true
+        },
+        {
+          "text_en": "No, they do not.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «المشاكل الصحية».",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "headache",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "toothache",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "runny nose",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "sore throat",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "stomachache",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "backache",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "headache",
+            "headche",
+            "headaache"
+          ],
+          "answer": "headache"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع 7 كلمات/عبارات أساسية من هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u4",
+      "lesson_id": "u4_s2_l2"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u4_s2_l2"
+    }
+  }
+}

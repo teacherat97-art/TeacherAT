@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% set title = unit.title_ar or unit.title_en %}
+{% block content %}
+<section class="page-hero"><div><span class="lesson-label">{{ index.grade_name_ar }}</span><h1>{{ unit.title_ar or unit.title_en }}</h1>{% if unit.title_en and unit.title_ar %}<p dir="ltr">{{ unit.title_en }}</p>{% endif %}</div></section>
+{% if sections and not active_section_id %}
+<section class="section"><div class="cards">
+{% for section in sections %}<a class="card magnetic" href="{{ url_for('lesson_content_unit', grade_id=grade_id, term_id=term.term_id, unit_id=unit.unit_id, section=section.id) }}"><span class="lesson-label">Section {{ section.order }}</span><h3>{{ section.title_ar or section.title_en or ('Section ' ~ section.order) }}</h3>{% if section.title_en and section.title_ar %}<p dir="ltr">{{ section.title_en }}</p>{% endif %}<small>{{ section.lesson_count }} درس</small></a>{% endfor %}
+</div></section>
+{% else %}
+<section class="section">
+{% if sections and active_section_id %}{% set active = (sections | selectattr('id', 'equalto', active_section_id) | list | first) %}<div class="panel"><a class="btn ghost" href="{{ url_for('lesson_content_unit', grade_id=grade_id, term_id=term.term_id, unit_id=unit.unit_id) }}">← الأقسام</a>{% if active %}<h2>{{ active.title_ar or active.title_en }}</h2>{% if active.title_en and active.title_ar %}<p dir="ltr">{{ active.title_en }}</p>{% endif %}{% endif %}</div>{% endif %}
+<div class="cards">{% for lesson in unit.lessons or [] %}{% set show_lesson = (not active_section_id) or (lesson.section and lesson.section.id == active_section_id) %}{% if show_lesson %}<a class="card magnetic" href="{{ url_for('lesson_content_page', grade_id=grade_id, term_id=term.term_id, unit_id=unit.unit_id, lesson_id=lesson.lesson_id) }}"><span class="lesson-label">Lesson {{ lesson.number_in_section if lesson.section else lesson.lesson_number }}</span><h3>{{ lesson.title_ar or lesson.title }}</h3>{% if lesson.title and lesson.title_ar %}<p dir="ltr">{{ lesson.title }}</p>{% endif %}{% if lesson.section and (lesson.section.title_ar or lesson.section.title_en) %}<small>{{ lesson.section.title_ar or lesson.section.title_en }}</small>{% endif %}</a>{% endif %}{% endfor %}</div></section>
+{% endif %}
+{% endblock %}

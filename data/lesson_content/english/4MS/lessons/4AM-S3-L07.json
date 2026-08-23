@@ -1,0 +1,192 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4MS",
+    "level_name_ar": "السنة الرابعة متوسط",
+    "level_name_en": "4th Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq3",
+      "order": 3,
+      "title_ar": "",
+      "title_en": "Me, My Community and Citizenship"
+    },
+    "section": null,
+    "lesson": {
+      "id": "4AM-S3-L07",
+      "number": 7,
+      "number_in_section": 7,
+      "title": "Eating Habits and Table Manners",
+      "title_ar": "",
+      "canonical_title": "Eating Habits and Table Manners"
+    }
+  },
+  "objectives": [
+    "Talk about family eating habits and table manners."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
+      "text_en": "Today you will study: Eating Habits and Table Manners."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "habit",
+          "meaning_en": "regular behaviour",
+          "example_en": "Eating breakfast is a healthy habit.",
+          "speakable": true
+        },
+        {
+          "word": "manners",
+          "meaning_en": "polite social behaviour",
+          "example_en": "Good table manners matter.",
+          "speakable": true
+        },
+        {
+          "word": "meal",
+          "meaning_en": "food eaten at one time",
+          "example_en": "We share an evening meal.",
+          "speakable": true
+        },
+        {
+          "word": "polite",
+          "meaning_en": "showing respect",
+          "example_en": "It is polite to wait.",
+          "speakable": true
+        },
+        {
+          "word": "waste",
+          "meaning_en": "use carelessly",
+          "example_en": "Do not waste food.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ar": "القاعدة / التركيز اللغوي",
+      "title_en": "Grammar / Language Focus",
+      "topic": "simple present",
+      "explanation_en": "Use the simple present for facts, routines, opinions and stable information. Add -s/-es with he, she and it in affirmative sentences; use do/does for questions and negatives."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "A good citizen respects public spaces.",
+          "speakable": true
+        },
+        {
+          "text_en": "She helps her neighbours.",
+          "speakable": true
+        },
+        {
+          "text_en": "Do you agree with this idea?",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
+      "text_en": "A good citizen respects public spaces. She helps her neighbours. Do you agree with this idea? Eating breakfast is a healthy habit. Good table manners matter.",
+      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "A good citizen respects public spaces.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "She helps her neighbours.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Do you agree with this idea?",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ],
+      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
+    },
+    {
+      "type": "speaking",
+      "title_ar": "التعبير الشفهي",
+      "title_en": "Speaking",
+      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
+      "prompt_en": "Share your view about eating habits and manners and support it with reasons."
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
+      "prompt_en": "Write a structured response about eating habits and manners."
+    },
+    {
+      "type": "skills",
+      "title_ar": "مهارات الدرس",
+      "title_en": "Lesson Skills",
+      "items": [
+        "Reading",
+        "Listening",
+        "Speaking / Interaction",
+        "Writing"
+      ],
+      "competencies": [
+        "interact",
+        "interpret",
+        "produce"
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "I can talk about family eating habits and table manners."
+        },
+        {
+          "text": "I can use the key language for eating habits and table manners."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": false,
+      "reason": "4MS educational tool is not present in the current project."
+    },
+    "educational_games": {
+      "available": false,
+      "reason": "4MS educational games are not present in the current project."
+    }
+  }
+}

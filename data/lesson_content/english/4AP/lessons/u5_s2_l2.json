@@ -1,0 +1,328 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term3",
+      "number": 3,
+      "title_ar": "الفصل الثالث",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u5",
+      "order": 5,
+      "title_ar": "الحيوانات",
+      "title_en": "Animals"
+    },
+    "section": {
+      "id": "u5_s2",
+      "order": 2,
+      "title_ar": "",
+      "title_en": "Zoo Animals"
+    },
+    "lesson": {
+      "id": "u5_s2_l2",
+      "number": 6,
+      "number_in_section": 2,
+      "title": "Wild Animals",
+      "title_ar": "الحيوانات البرية",
+      "canonical_title": "Wild Animals"
+    }
+  },
+  "objectives": [
+    "Recognize and name common wild animals.",
+    "Identify basic animal habitats.",
+    "Identify simple animal food.",
+    "Describe an animal using legs, colour, tail and speed.",
+    "Read and complete short animal fact cards."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Wild Animals."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "gazelle",
+          "meaning_ar": "غزال",
+          "speakable": true
+        },
+        {
+          "word": "lion",
+          "meaning_ar": "أسد",
+          "speakable": true
+        },
+        {
+          "word": "elephant",
+          "meaning_ar": "فيل",
+          "speakable": true
+        },
+        {
+          "word": "giraffe",
+          "meaning_ar": "زرافة",
+          "speakable": true
+        },
+        {
+          "word": "tiger",
+          "meaning_ar": "نمر",
+          "speakable": true
+        },
+        {
+          "word": "wolf",
+          "meaning_ar": "ذئب",
+          "speakable": true
+        },
+        {
+          "word": "rhinoceros",
+          "meaning_ar": "وحيد القرن",
+          "speakable": true
+        },
+        {
+          "word": "fox",
+          "meaning_ar": "ثعلب",
+          "speakable": true
+        },
+        {
+          "word": "gorilla",
+          "meaning_ar": "غوريلا",
+          "speakable": true
+        },
+        {
+          "word": "monkey",
+          "meaning_ar": "قرد",
+          "speakable": true
+        },
+        {
+          "word": "forest",
+          "meaning_ar": "غابة",
+          "speakable": true
+        },
+        {
+          "word": "savanna",
+          "meaning_ar": "السافانا",
+          "speakable": true
+        },
+        {
+          "word": "desert",
+          "meaning_ar": "صحراء",
+          "speakable": true
+        },
+        {
+          "word": "sea",
+          "meaning_ar": "بحر",
+          "speakable": true
+        },
+        {
+          "word": "ocean",
+          "meaning_ar": "محيط",
+          "speakable": true
+        },
+        {
+          "word": "meat",
+          "meaning_ar": "لحم",
+          "speakable": true
+        },
+        {
+          "word": "fruits",
+          "meaning_ar": "فواكه",
+          "speakable": true
+        },
+        {
+          "word": "seeds",
+          "meaning_ar": "بذور",
+          "speakable": true
+        },
+        {
+          "word": "leaves",
+          "meaning_ar": "أوراق",
+          "speakable": true
+        },
+        {
+          "word": "insects",
+          "meaning_ar": "حشرات",
+          "speakable": true
+        },
+        {
+          "word": "legs",
+          "meaning_ar": "أرجل",
+          "speakable": true
+        },
+        {
+          "word": "tail",
+          "meaning_ar": "ذيل",
+          "speakable": true
+        },
+        {
+          "word": "colour",
+          "meaning_ar": "لون",
+          "speakable": true
+        },
+        {
+          "word": "fast",
+          "meaning_ar": "سريع",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "This is a lion. It lives in the savanna. It eats meat.",
+          "meaning_ar": "هذا أسد. يعيش في السافانا ويأكل اللحم.",
+          "speakable": true
+        },
+        {
+          "text_en": "It has four legs.",
+          "meaning_ar": "له أربع أرجل.",
+          "speakable": true
+        },
+        {
+          "text_en": "It has a beautiful brown colour.",
+          "meaning_ar": "له لون بني جميل.",
+          "speakable": true
+        },
+        {
+          "text_en": "This is a monkey. It lives in the forest.",
+          "meaning_ar": "هذا قرد. يعيش في الغابة.",
+          "speakable": true
+        },
+        {
+          "text_en": "It eats fruits, seeds, leaves and insects.",
+          "meaning_ar": "يأكل الفواكه والبذور والأوراق والحشرات.",
+          "speakable": true
+        },
+        {
+          "text_en": "It has a long tail.",
+          "meaning_ar": "له ذيل طويل.",
+          "speakable": true
+        },
+        {
+          "text_en": "This is a ...",
+          "meaning_ar": "جملة للتعريف بشيء في درس «الحيوانات البرية».",
+          "speakable": true
+        },
+        {
+          "text_en": "It lives in the ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «الحيوانات البرية».",
+          "speakable": true
+        },
+        {
+          "text_en": "It eats ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «الحيوانات البرية».",
+          "speakable": true
+        },
+        {
+          "text_en": "It has ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «الحيوانات البرية».",
+          "speakable": true
+        },
+        {
+          "text_en": "It is ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «الحيوانات البرية».",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "gazelle",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "lion",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "elephant",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "giraffe",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "tiger",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "wolf",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "gazelle",
+            "gazlle",
+            "gazeelle"
+          ],
+          "answer": "gazelle"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term3",
+      "unit_id": "u5",
+      "lesson_id": "u5_s2_l2"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u5_s2_l2"
+    }
+  }
+}

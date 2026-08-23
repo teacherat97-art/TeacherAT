@@ -1,0 +1,245 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u1",
+      "order": 1,
+      "title_ar": "المهن والوظائف والهوايات",
+      "title_en": "Jobs, Occupations and Hobbies"
+    },
+    "section": {
+      "id": "u1_s1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Section One"
+    },
+    "lesson": {
+      "id": "u1_l4",
+      "number": 4,
+      "number_in_section": 4,
+      "title": "I Read and Understand",
+      "title_ar": "أقرأ وأفهم",
+      "canonical_title": "I Read and Understand"
+    }
+  },
+  "objectives": [
+    "يقرأ التلميذ نصًا قصيرًا عن Karim the Carpenter ويفهم معلوماته الأساسية.",
+    "يستخرج من النص صلة القرابة والعمر والمهنة ومكان العمل وما يصنعه الشخص.",
+    "يميز بين what و where في الأسئلة.",
+    "يجيب عن أسئلة حول المهنة ومكان العمل.",
+    "يرتب كلمات مبعثرة لتكوين جملة صحيحة عن المهنة ومكان العمل.",
+    "يكشف الأخطاء في نص قصير بالرجوع إلى معلومات النص الأصلي."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: I Read and Understand."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "carpenter",
+          "meaning_ar": "نجّار",
+          "speakable": true
+        },
+        {
+          "word": "workshop",
+          "meaning_ar": "ورشة",
+          "speakable": true
+        },
+        {
+          "word": "table",
+          "meaning_ar": "طاولة",
+          "speakable": true
+        },
+        {
+          "word": "chair",
+          "meaning_ar": "كرسي",
+          "speakable": true
+        },
+        {
+          "word": "make",
+          "meaning_ar": "يصنع",
+          "speakable": true
+        },
+        {
+          "word": "works",
+          "meaning_ar": "يعمل",
+          "speakable": true
+        },
+        {
+          "word": "job",
+          "meaning_ar": "عمل / وظيفة",
+          "speakable": true
+        },
+        {
+          "word": "age",
+          "meaning_ar": "العمر",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "What's your job?",
+          "meaning_ar": "ما مهنتك؟",
+          "speakable": true
+        },
+        {
+          "text_en": "I am a carpenter.",
+          "meaning_ar": "أنا نجار.",
+          "speakable": true
+        },
+        {
+          "text_en": "What do you make?",
+          "meaning_ar": "ماذا تصنع؟",
+          "speakable": true
+        },
+        {
+          "text_en": "I make tables and chairs.",
+          "meaning_ar": "أصنع طاولات وكراسي.",
+          "speakable": true
+        },
+        {
+          "text_en": "Where do you work?",
+          "meaning_ar": "أين تعمل؟",
+          "speakable": true
+        },
+        {
+          "text_en": "I work in a workshop.",
+          "meaning_ar": "أعمل في ورشة.",
+          "speakable": true
+        },
+        {
+          "text_en": "What is your father's job?",
+          "meaning_ar": "ما مهنة والدك؟",
+          "speakable": true
+        },
+        {
+          "text_en": "Where does he work?",
+          "meaning_ar": "أين يعمل؟",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "Karim is my uncle. He is 37 years old. He is a carpenter. He makes beautiful tables and chairs. He works in a workshop. He loves his job.",
+      "speakable": true
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "carpenter",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "workshop",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "table",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "chair",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "make",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "works",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "ما معنى carpenter؟",
+          "options": [
+            "نجّار",
+            "ورشة",
+            "طاولة",
+            "كرسي"
+          ],
+          "answer": "نجّار"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع 8 كلمات/عبارات أساسية من هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u1",
+      "lesson_id": "u1_l4"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u1_l4"
+    }
+  }
+}

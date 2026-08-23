@@ -1,0 +1,135 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u2",
+      "order": 2,
+      "title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+      "title_en": "Home Town – City / Village: Amenities, Directions and Signs"
+    },
+    "section": {
+      "id": "u2_s1",
+      "order": 1,
+      "title_ar": "المرافق",
+      "title_en": "Amenities"
+    },
+    "lesson": {
+      "id": "u2_s1_l10",
+      "number": 10,
+      "number_in_section": 10,
+      "title": "I Write",
+      "title_ar": "أكتب",
+      "canonical_title": "I Write"
+    }
+  },
+  "objectives": [
+    "يكتب التلميذ فقرة قصيرة انطلاقاً من جدول معلومات.",
+    "يذكر اسم الشخص وصلته العائلية.",
+    "يذكر مسقط الرأس.",
+    "يصف المرافق الموجودة في المكان.",
+    "يوظف There is وThere are بشكل صحيح.",
+    "يستعمل الحرف الكبير وعلامات الترقيم الأساسية.",
+    "يربط الجمل لتكوين فقرة قصيرة وواضحة."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "راجع النموذج والتراكيب، ثم اتبع خطوات الكتابة تدريجيًا قبل أن تنجز تدريبك القصير.",
+      "text_en": "Today you will study: I Write."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "[Name] is my [family relation].",
+          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس.",
+          "speakable": true
+        },
+        {
+          "text_en": "He/She lives in [hometown].",
+          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس.",
+          "speakable": true
+        },
+        {
+          "text_en": "There is a/an [singular amenity].",
+          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس.",
+          "speakable": true
+        },
+        {
+          "text_en": "There are [plural amenities].",
+          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "title_ar": "شرح مبسط",
+      "title_en": "Quick Explanation",
+      "items": [
+        {
+          "text": "هذا درس إنتاج كتابي نهائي للقسم الأول: يحول التلميذ معلومات منظمة إلى فقرة قصيرة عن فرد من العائلة ومسقط رأسه والمرافق الموجودة فيه."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "Razane is my aunt. She lives in Algiers. There is a big port and a university in her hometown. There are malls too.",
+      "speakable": true
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "اكتب فقرة قصيرة من جدول المعلومات: الاسم وصلة القرابة، مسقط الرأس، ثم المرافق الموجودة فيه. اربط الجمل ولا تكتب قائمة منفصلة.",
+      "prompt_en": "[Name] is my .... He/She lives in .... There is .... There are ...."
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u2",
+      "lesson_id": "u2_s1_l10"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u2_s1_l10"
+    }
+  }
+}

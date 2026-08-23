@@ -1,0 +1,267 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term3",
+      "number": 3,
+      "title_ar": "الفصل الثالث",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u5",
+      "order": 5,
+      "title_ar": "الحيوانات",
+      "title_en": "Animals"
+    },
+    "section": {
+      "id": "u5_s1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Farm Animals"
+    },
+    "lesson": {
+      "id": "u5_s1_l1",
+      "number": 1,
+      "number_in_section": 1,
+      "title": "Favourite Animals",
+      "title_ar": "الحيوانات المفضلة",
+      "canonical_title": "Favourite Animals"
+    }
+  },
+  "objectives": [
+    "Recognize and name common farm animals.",
+    "Express likes and preferences about animals.",
+    "Describe simple animal characteristics such as fur, size and strength.",
+    "Identify simple animal food."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Favourite Animals."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "horse",
+          "meaning_ar": "حصان",
+          "speakable": true
+        },
+        {
+          "word": "rabbit",
+          "meaning_ar": "أرنب",
+          "speakable": true
+        },
+        {
+          "word": "chicken",
+          "meaning_ar": "دجاج",
+          "speakable": true
+        },
+        {
+          "word": "duck",
+          "meaning_ar": "بطة",
+          "speakable": true
+        },
+        {
+          "word": "turkey",
+          "meaning_ar": "ديك رومي",
+          "speakable": true
+        },
+        {
+          "word": "grass",
+          "meaning_ar": "عشب",
+          "speakable": true
+        },
+        {
+          "word": "grains",
+          "meaning_ar": "حبوب",
+          "speakable": true
+        },
+        {
+          "word": "fur",
+          "meaning_ar": "فراء",
+          "speakable": true
+        },
+        {
+          "word": "big",
+          "meaning_ar": "كبير",
+          "speakable": true
+        },
+        {
+          "word": "strong",
+          "meaning_ar": "قوي",
+          "speakable": true
+        },
+        {
+          "word": "beautiful",
+          "meaning_ar": "جميل",
+          "speakable": true
+        },
+        {
+          "word": "chicks",
+          "meaning_ar": "كتاكيت",
+          "speakable": true
+        },
+        {
+          "word": "baby",
+          "meaning_ar": "صغير الحيوان",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "I love the horse. It is big and strong.",
+          "meaning_ar": "أحب الحصان. إنه كبير وقوي.",
+          "speakable": true
+        },
+        {
+          "text_en": "I prefer the rabbit. Its fur is beautiful.",
+          "meaning_ar": "أفضل الأرنب. فراؤه جميل.",
+          "speakable": true
+        },
+        {
+          "text_en": "The chicken has chicks.",
+          "meaning_ar": "للدجاجة كتاكيت.",
+          "speakable": true
+        },
+        {
+          "text_en": "The chickens eat grains.",
+          "meaning_ar": "الدجاج يأكل الحبوب.",
+          "speakable": true
+        },
+        {
+          "text_en": "I love the ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «الحيوانات المفضلة».",
+          "speakable": true
+        },
+        {
+          "text_en": "I prefer the ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «الحيوانات المفضلة».",
+          "speakable": true
+        },
+        {
+          "text_en": "It is ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «الحيوانات المفضلة».",
+          "speakable": true
+        },
+        {
+          "text_en": "Its fur is ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «الحيوانات المفضلة».",
+          "speakable": true
+        },
+        {
+          "text_en": "It eats ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «الحيوانات المفضلة».",
+          "speakable": true
+        },
+        {
+          "text_en": "They eat ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «الحيوانات المفضلة».",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "horse",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "rabbit",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "chicken",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "duck",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "turkey",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "grass",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "horse",
+            "hose",
+            "horrse"
+          ],
+          "answer": "horse"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term3",
+      "unit_id": "u5",
+      "lesson_id": "u5_s1_l1"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u5_s1_l1"
+    }
+  }
+}

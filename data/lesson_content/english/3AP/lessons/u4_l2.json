@@ -1,0 +1,180 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "3AP",
+    "level_name_ar": "السنة الثالثة ابتدائي",
+    "level_name_en": "3rd Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u4",
+      "order": 4,
+      "title_ar": "وقت اللعب",
+      "title_en": "My Playtime"
+    },
+    "section": null,
+    "lesson": {
+      "id": "u4_l2",
+      "number": 2,
+      "number_in_section": 2,
+      "title": "Toys",
+      "title_ar": "الألعاب",
+      "canonical_title": "Toys"
+    }
+  },
+  "objectives": [
+    "يتعرف التلميذ على أسماء الألعاب الواردة في الدرس.",
+    "يقرأ كلمات الألعاب ويربطها بالصور.",
+    "يرتب الحروف لتكوين كلمات صحيحة.",
+    "يسأل ويجيب عن اللعبة واللون المفضلين.",
+    "يصحح وصف لون اللعبة باستعمال: No, it's a ...",
+    "يراجع السؤال: Where is my ...? والجواب: Here I am."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Toys."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "ball",
+          "meaning_ar": "كرة",
+          "speakable": true
+        },
+        {
+          "word": "teddy bear",
+          "meaning_ar": "دب دمية",
+          "speakable": true
+        },
+        {
+          "word": "car",
+          "meaning_ar": "سيارة لعبة",
+          "speakable": true
+        },
+        {
+          "word": "bike",
+          "meaning_ar": "دراجة",
+          "speakable": true
+        },
+        {
+          "word": "robot",
+          "meaning_ar": "روبوت",
+          "speakable": true
+        },
+        {
+          "word": "doll",
+          "meaning_ar": "دمية",
+          "speakable": true
+        },
+        {
+          "word": "train",
+          "meaning_ar": "قطار لعبة",
+          "speakable": true
+        },
+        {
+          "word": "kite",
+          "meaning_ar": "طائرة ورقية",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "ball",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "teddy bear",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "car",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "bike",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "robot",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "doll",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "ما معنى ball؟",
+          "options": [
+            "كرة",
+            "دب دمية",
+            "سيارة لعبة",
+            "دراجة"
+          ],
+          "answer": "كرة"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع 8 كلمات/عبارات أساسية من هذا الدرس."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade3",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u4",
+      "lesson_id": "u4_l2"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "3AP",
+      "lesson_id": "u4_l2"
+    }
+  }
+}

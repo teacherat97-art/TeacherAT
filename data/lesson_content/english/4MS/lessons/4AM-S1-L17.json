@@ -1,0 +1,200 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4MS",
+    "level_name_ar": "السنة الرابعة متوسط",
+    "level_name_en": "4th Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Me, Universal Landmarks and Outstanding Figures in History, Literature and Arts"
+    },
+    "section": null,
+    "lesson": {
+      "id": "4AM-S1-L17",
+      "number": 17,
+      "number_in_section": 17,
+      "title": "Pronunciation — Diphthongs",
+      "title_ar": "",
+      "canonical_title": "Pronunciation — Diphthongs"
+    }
+  },
+  "objectives": [
+    "Recognise and pronounce common English diphthongs accurately."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
+      "text_en": "Today you will study: Pronunciation — Diphthongs."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "diphthong",
+          "meaning_en": "a vowel sound that moves from one vowel quality to another",
+          "example_en": "The word eye contains a diphthong.",
+          "speakable": true
+        },
+        {
+          "word": "sound",
+          "meaning_en": "what we hear when a word is spoken",
+          "example_en": "Listen to the vowel sound.",
+          "speakable": true
+        },
+        {
+          "word": "vowel",
+          "meaning_en": "a speech sound made without blocking the airflow",
+          "example_en": "English vowel sounds can be short, long or diphthongs.",
+          "speakable": true
+        },
+        {
+          "word": "pronounce",
+          "meaning_en": "to say a word or sound",
+          "example_en": "Pronounce each word clearly.",
+          "speakable": true
+        },
+        {
+          "word": "contrast",
+          "meaning_en": "a noticeable difference between sounds",
+          "example_en": "Hear the contrast between eye and ear.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ar": "القاعدة / التركيز اللغوي",
+      "title_en": "Grammar / Language Focus",
+      "topic": "diphthongs in common words",
+      "explanation_en": "Use the target language to express the lesson meaning accurately. Notice the model sentences, identify the pattern, and reuse it in a new context."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Read the model carefully.",
+          "speakable": true
+        },
+        {
+          "text_en": "Notice how form and meaning work together.",
+          "speakable": true
+        },
+        {
+          "text_en": "Use the same pattern with your own information.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
+      "text_en": "Read the model carefully. Notice how form and meaning work together. Use the same pattern with your own information. The word eye contains a diphthong. Listen to the vowel sound.",
+      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Read the model carefully.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Notice how form and meaning work together.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Use the same pattern with your own information.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ],
+      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
+    },
+    {
+      "type": "speaking",
+      "title_ar": "التعبير الشفهي",
+      "title_en": "Speaking",
+      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
+      "prompt_en": "Say the seven model words, then add one word you know for two of the diphthongs."
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
+      "prompt_en": "Write the model words in groups according to their diphthong."
+    },
+    {
+      "type": "pronunciation",
+      "title_ar": "النطق",
+      "title_en": "Pronunciation",
+      "text_en": "{'focus': 'diphthongs in common words', 'examples': ['hair /eə/', 'eye /aɪ/', 'mouth /aʊ/', 'ear /ɪə/', 'nose /əʊ/', 'name /eɪ/', 'boy /ɔɪ/']}",
+      "speakable": true
+    },
+    {
+      "type": "skills",
+      "title_ar": "مهارات الدرس",
+      "title_en": "Lesson Skills",
+      "items": [
+        "Reading",
+        "Listening",
+        "Speaking / Interaction",
+        "Writing"
+      ],
+      "competencies": [
+        "interact",
+        "interpret",
+        "produce"
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "I can recognise and pronounce common English diphthongs accurately."
+        },
+        {
+          "text": "I can use the key language for diphthongs."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": false,
+      "reason": "4MS educational tool is not present in the current project."
+    },
+    "educational_games": {
+      "available": false,
+      "reason": "4MS educational games are not present in the current project."
+    }
+  },
+  "tts_locale": "en-GB"
+}

@@ -1,0 +1,195 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u2",
+      "order": 2,
+      "title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+      "title_en": "Home Town – City / Village: Amenities, Directions and Signs"
+    },
+    "section": {
+      "id": "u2_s2",
+      "order": 2,
+      "title_ar": "الاتجاهات والإشارات",
+      "title_en": "Directions and Signs"
+    },
+    "lesson": {
+      "id": "u2_s2_l4",
+      "number": 14,
+      "number_in_section": 4,
+      "title": "I Read and Discover",
+      "title_ar": "أقرأ وأكتشف",
+      "canonical_title": "I Read and Discover"
+    }
+  },
+  "objectives": [
+    "يقرأ التلميذ فقرة قصيرة تصف الطريق إلى المدرسة.",
+    "يحدد أوامر الاتجاه الموجودة في النص.",
+    "يفهم pavement و main road و traffic lights و zebra crossing.",
+    "يستخرج ترتيب الخطوات من فقرة مكتوبة.",
+    "يفهم أن المدرسة تقع opposite the police station.",
+    "يميز دلالة ألوان إشارة المرور الأساسية."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ النص بهدوء، ركّز على الفكرة العامة والتفاصيل، ثم راجع الكلمات والتراكيب التي تساعدك على الفهم.",
+      "text_en": "Today you will study: I Read and Discover."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "school",
+          "meaning_ar": "مدرسة",
+          "speakable": true
+        },
+        {
+          "word": "pavement",
+          "meaning_ar": "رصيف",
+          "speakable": true
+        },
+        {
+          "word": "main road",
+          "meaning_ar": "الطريق الرئيسي",
+          "speakable": true
+        },
+        {
+          "word": "second turn",
+          "meaning_ar": "المنعطف الثاني",
+          "speakable": true
+        },
+        {
+          "word": "traffic lights",
+          "meaning_ar": "إشارات المرور",
+          "speakable": true
+        },
+        {
+          "word": "zebra crossing",
+          "meaning_ar": "ممر الراجلين",
+          "speakable": true
+        },
+        {
+          "word": "green light",
+          "meaning_ar": "الضوء الأخضر",
+          "speakable": true
+        },
+        {
+          "word": "police station",
+          "meaning_ar": "مركز الشرطة",
+          "speakable": true
+        },
+        {
+          "word": "opposite",
+          "meaning_ar": "مقابل",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "Read and Understand",
+      "text_en": "I walk to school on the pavement. I go along the main road and take the second turn on the right. At the traffic lights, I cross at the zebra crossing when the light is green. My school is opposite the police station."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "school",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "pavement",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "main road",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "second turn",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "traffic lights",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "zebra crossing",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "school",
+            "schol",
+            "schoool"
+          ],
+          "answer": "school"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u2",
+      "lesson_id": "u2_s2_l4"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u2_s2_l4"
+    }
+  }
+}

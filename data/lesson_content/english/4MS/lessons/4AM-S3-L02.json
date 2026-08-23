@@ -1,0 +1,198 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4MS",
+    "level_name_ar": "السنة الرابعة متوسط",
+    "level_name_en": "4th Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq3",
+      "order": 3,
+      "title_ar": "",
+      "title_en": "Me, My Community and Citizenship"
+    },
+    "section": null,
+    "lesson": {
+      "id": "4AM-S3-L02",
+      "number": 2,
+      "number_in_section": 2,
+      "title": "Listening to Advice",
+      "title_ar": "",
+      "canonical_title": "Listening to Advice"
+    }
+  },
+  "objectives": [
+    "Listen to advice, gather information and express an opinion."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
+      "text_en": "Today you will study: Listening to Advice."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "citizen",
+          "meaning_en": "a member of a country or community",
+          "example_en": "A good citizen respects others.",
+          "speakable": true
+        },
+        {
+          "word": "community",
+          "meaning_en": "people living or working together",
+          "example_en": "Our community can solve problems together.",
+          "speakable": true
+        },
+        {
+          "word": "responsibility",
+          "meaning_en": "a duty",
+          "example_en": "Protecting public spaces is a responsibility.",
+          "speakable": true
+        },
+        {
+          "word": "advice",
+          "meaning_en": "a recommendation",
+          "example_en": "Her advice was useful.",
+          "speakable": true
+        },
+        {
+          "word": "opinion",
+          "meaning_en": "what someone thinks",
+          "example_en": "I respect your opinion.",
+          "speakable": true
+        },
+        {
+          "word": "argument",
+          "meaning_en": "a reason supporting a view",
+          "example_en": "Give a clear argument.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ar": "القاعدة / التركيز اللغوي",
+      "title_en": "Grammar / Language Focus",
+      "topic": "sequencers and opinion language",
+      "explanation_en": "Sequencers show the order of actions or ideas. Use first to begin, then/next/after that for middle steps, and finally for the last step."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "First, meet at the station.",
+          "speakable": true
+        },
+        {
+          "text_en": "Next, walk to the museum.",
+          "speakable": true
+        },
+        {
+          "text_en": "Finally, return to the main square.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
+      "text_en": "First, meet at the station. Next, walk to the museum. Finally, return to the main square. A good citizen respects others. Our community can solve problems together.",
+      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "First, meet at the station.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Next, walk to the museum.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Finally, return to the main square.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ],
+      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
+    },
+    {
+      "type": "speaking",
+      "title_ar": "التعبير الشفهي",
+      "title_en": "Speaking",
+      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
+      "prompt_en": "Share your view about advice and support it with reasons."
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
+      "prompt_en": "Write a structured response about advice."
+    },
+    {
+      "type": "skills",
+      "title_ar": "مهارات الدرس",
+      "title_en": "Lesson Skills",
+      "items": [
+        "Reading",
+        "Listening",
+        "Speaking / Interaction",
+        "Writing"
+      ],
+      "competencies": [
+        "interact",
+        "interpret",
+        "produce"
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "I can listen to advice, gather information and express an opinion."
+        },
+        {
+          "text": "I can use the key language for listening to advice."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": false,
+      "reason": "4MS educational tool is not present in the current project."
+    },
+    "educational_games": {
+      "available": false,
+      "reason": "4MS educational games are not present in the current project."
+    }
+  }
+}

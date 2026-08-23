@@ -1,0 +1,219 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "2MS",
+    "level_name_ar": "السنة الثانية متوسط",
+    "level_name_en": "2nd Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq4",
+      "order": 4,
+      "title_ar": "أنا ورحلاتي",
+      "title_en": "Me and My Travels"
+    },
+    "section": {
+      "id": "seq4",
+      "order": 4,
+      "title_ar": "أنا ورحلاتي",
+      "title_en": "Me and My Travels"
+    },
+    "lesson": {
+      "id": "2AM_SEQ4_L01",
+      "number": 1,
+      "number_in_section": 1,
+      "title": "The Future Simple Tense",
+      "title_ar": "زمن المستقبل البسيط",
+      "canonical_title": "The Future Simple Tense"
+    }
+  },
+  "objectives": [
+    "Recognize and use the future simple with will.",
+    "Talk about things that will happen in the future.",
+    "Express spontaneous decisions with will.",
+    "Form affirmative, negative and interrogative sentences in the future simple.",
+    "Use common future time expressions such as tomorrow, soon, next week and next year."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: The Future Simple Tense."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "They will arrive at nine o'clock.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I will help him.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Subject + will + verb stem",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "will = 'll",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I will go to Paris soon.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "She'll visit the museum next week.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "We will travel next year.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Subject + will not + verb stem",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "will not = won't",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "We won't travel tomorrow.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "He will not stay at home.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Will + subject + verb stem + ?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Will you be here next week?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Will she send postcards?",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "They will arrive at nine o'clock.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "I will help him.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Zineb / go / Jijel / next summer",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "they / be / home / at 11",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "children / not play / tennis / tomorrow afternoon",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "you / visit / the pyramids / next month",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "He will goes tomorrow.",
+            "He will go tomorrow.",
+            "He will going tomorrow."
+          ],
+          "answer": "He will go tomorrow."
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: I ___ visit the museum next week.",
+          "answer": "will",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "2MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq4",
+      "lesson_id": "2AM_SEQ4_L01"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "2MS",
+      "lesson_id": "2AM_SEQ4_L01"
+    }
+  }
+}

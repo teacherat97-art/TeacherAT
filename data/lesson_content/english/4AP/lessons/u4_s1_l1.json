@@ -1,0 +1,287 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u4",
+      "order": 4,
+      "title_ar": "الغذاء والصحة",
+      "title_en": "Food and Health"
+    },
+    "section": {
+      "id": "u4_s1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Healthy Food"
+    },
+    "lesson": {
+      "id": "u4_s1_l1",
+      "number": 1,
+      "number_in_section": 1,
+      "title": "Kinds of Food",
+      "title_ar": "أنواع الطعام",
+      "canonical_title": "Kinds of Food"
+    }
+  },
+  "objectives": [
+    "Recognize and name common food and drink items.",
+    "Classify food into simple categories such as fruit, vegetables, meat and snacks.",
+    "Read a shopping list and match words to pictures.",
+    "Build a basic healthy-food vocabulary bank."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Kinds of Food."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "tomatoes",
+          "meaning_ar": "طماطم",
+          "speakable": true
+        },
+        {
+          "word": "onions",
+          "meaning_ar": "بصل",
+          "speakable": true
+        },
+        {
+          "word": "oranges",
+          "meaning_ar": "برتقال",
+          "speakable": true
+        },
+        {
+          "word": "chicken",
+          "meaning_ar": "دجاج",
+          "speakable": true
+        },
+        {
+          "word": "cheese",
+          "meaning_ar": "جبن",
+          "speakable": true
+        },
+        {
+          "word": "fish",
+          "meaning_ar": "سمك",
+          "speakable": true
+        },
+        {
+          "word": "water",
+          "meaning_ar": "ماء",
+          "speakable": true
+        },
+        {
+          "word": "lamb",
+          "meaning_ar": "لحم الخروف / خروف",
+          "speakable": true
+        },
+        {
+          "word": "lettuce",
+          "meaning_ar": "خس",
+          "speakable": true
+        },
+        {
+          "word": "chips",
+          "meaning_ar": "رقائق البطاطا",
+          "speakable": true
+        },
+        {
+          "word": "bananas",
+          "meaning_ar": "موز",
+          "speakable": true
+        },
+        {
+          "word": "chocolate",
+          "meaning_ar": "شوكولاتة",
+          "speakable": true
+        },
+        {
+          "word": "strawberry",
+          "meaning_ar": "فراولة",
+          "speakable": true
+        },
+        {
+          "word": "soda",
+          "meaning_ar": "مشروب غازي",
+          "speakable": true
+        },
+        {
+          "word": "apple",
+          "meaning_ar": "تفاحة",
+          "speakable": true
+        },
+        {
+          "word": "potatoes",
+          "meaning_ar": "بطاطا",
+          "speakable": true
+        },
+        {
+          "word": "fruit",
+          "meaning_ar": "فواكه",
+          "speakable": true
+        },
+        {
+          "word": "vegetables",
+          "meaning_ar": "خضروات",
+          "speakable": true
+        },
+        {
+          "word": "meat",
+          "meaning_ar": "لحم",
+          "speakable": true
+        },
+        {
+          "word": "snacks",
+          "meaning_ar": "وجبات خفيفة",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "An apple is fruit.",
+          "meaning_ar": "التفاحة من الفواكه.",
+          "speakable": true
+        },
+        {
+          "text_en": "Lettuce is a vegetable.",
+          "meaning_ar": "الخس من الخضروات.",
+          "speakable": true
+        },
+        {
+          "text_en": "Chicken is meat.",
+          "meaning_ar": "الدجاج من اللحوم.",
+          "speakable": true
+        },
+        {
+          "text_en": "Chocolate is a snack.",
+          "meaning_ar": "الشوكولاتة وجبة خفيفة.",
+          "speakable": true
+        },
+        {
+          "text_en": "food categories",
+          "meaning_ar": "تصنيف الطعام إلى فواكه وخضروات ولحوم ووجبات خفيفة.",
+          "speakable": true
+        },
+        {
+          "text_en": "This is ... / These are ...",
+          "meaning_ar": "هذا/هذه ... / هذه (للجمع) ...",
+          "speakable": true
+        },
+        {
+          "text_en": "It is fruit / It is a vegetable / It is meat / It is a snack.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أنواع الطعام».",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "tomatoes",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "onions",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "oranges",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "chicken",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "cheese",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "fish",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "tomatoes",
+            "tomaoes",
+            "tomattoes"
+          ],
+          "answer": "tomatoes"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u4",
+      "lesson_id": "u4_s1_l1"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u4_s1_l1"
+    }
+  }
+}

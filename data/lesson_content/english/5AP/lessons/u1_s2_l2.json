@@ -1,0 +1,225 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u1",
+      "order": 1,
+      "title_ar": "المهن والوظائف والهوايات",
+      "title_en": "Jobs, Occupations and Hobbies"
+    },
+    "section": {
+      "id": "u1_s2",
+      "order": 2,
+      "title_ar": "الهوايات",
+      "title_en": "Hobbies"
+    },
+    "lesson": {
+      "id": "u1_s2_l2",
+      "number": 10,
+      "number_in_section": 2,
+      "title": "I Read and Discover",
+      "title_ar": "أقرأ وأكتشف",
+      "canonical_title": "I Read and Discover"
+    }
+  },
+  "objectives": [
+    "يفهم التلميذ حوارًا قصيرًا حول الهوايات.",
+    "يعبّر عن الهوايات باستعمال love و prefer.",
+    "يتعرف على كلمات الهوايات: painting, playing, biking.",
+    "يميز بصريًا وسمعيًا كلمات تنتهي أو ترتبط بصيغة -ing في سياق الهوايات.",
+    "ينسخ ويصنف مفردات الهوايات وفق النمط الصوتي/الكتابي المعروض في الدرس."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ النص بهدوء، ركّز على الفكرة العامة والتفاصيل، ثم راجع الكلمات والتراكيب التي تساعدك على الفهم.",
+      "text_en": "Today you will study: I Read and Discover."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "painting",
+          "meaning_ar": "الرسم بالألوان",
+          "speakable": true
+        },
+        {
+          "word": "playing",
+          "meaning_ar": "اللعب",
+          "speakable": true
+        },
+        {
+          "word": "biking",
+          "meaning_ar": "ركوب الدراجة",
+          "speakable": true
+        },
+        {
+          "word": "football",
+          "meaning_ar": "كرة القدم",
+          "speakable": true
+        },
+        {
+          "word": "jogging",
+          "meaning_ar": "الركض الخفيف",
+          "speakable": true
+        },
+        {
+          "word": "drawing",
+          "meaning_ar": "الرسم بالقلم أو القلم الرصاص",
+          "speakable": true
+        },
+        {
+          "word": "karate",
+          "meaning_ar": "الكاراتيه",
+          "speakable": true
+        },
+        {
+          "word": "fishing",
+          "meaning_ar": "الصيد",
+          "speakable": true
+        },
+        {
+          "word": "swimming",
+          "meaning_ar": "السباحة",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "What's your hobby?",
+          "meaning_ar": "ما هوايتك؟",
+          "speakable": true
+        },
+        {
+          "text_en": "I love painting.",
+          "meaning_ar": "أحب الرسم.",
+          "speakable": true
+        },
+        {
+          "text_en": "Do you like playing video games on weekends?",
+          "meaning_ar": "هل تحب لعب ألعاب الفيديو في عطلة نهاية الأسبوع؟",
+          "speakable": true
+        },
+        {
+          "text_en": "No, I don't. I prefer riding my bike.",
+          "meaning_ar": "لا. أفضل ركوب دراجتي.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "Read and Understand",
+      "text_en": "Lina: What's your hobby? Amine: I love painting. Lina: Do you like playing video games on weekends? Amine: No, I don't. I prefer riding my bike, and I also enjoy fishing."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "painting",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "playing",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "biking",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "football",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "jogging",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "drawing",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "ما معنى painting؟",
+          "options": [
+            "الرسم",
+            "اللعب",
+            "ركوب الدراجة",
+            "كرة القدم"
+          ],
+          "answer": "الرسم"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u1",
+      "lesson_id": "u1_s2_l2"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u1_s2_l2"
+    }
+  }
+}

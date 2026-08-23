@@ -1,0 +1,203 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "preliminary",
+      "order": 0,
+      "title_ar": "دروس تمهيدية",
+      "title_en": "Preliminary Lessons"
+    },
+    "section": null,
+    "lesson": {
+      "id": "pre_l4",
+      "number": 4,
+      "number_in_section": 4,
+      "title": "Shapes",
+      "title_ar": "الأشكال",
+      "canonical_title": "Shapes"
+    }
+  },
+  "objectives": [
+    "يتعرف التلميذ على أسماء الأشكال الأساسية بالإنجليزية.",
+    "يربط اسم الشكل بصورته.",
+    "يميّز الأشكال داخل رسوم وصور بسيطة.",
+    "يتعرف على الأشكال الموجودة في العلم الجزائري مثل rectangle وcrescent وstar."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Shapes."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "Square",
+          "meaning_ar": "مربع",
+          "speakable": true
+        },
+        {
+          "word": "Oval",
+          "meaning_ar": "بيضاوي",
+          "speakable": true
+        },
+        {
+          "word": "Crescent",
+          "meaning_ar": "هلال",
+          "speakable": true
+        },
+        {
+          "word": "Heart",
+          "meaning_ar": "قلب",
+          "speakable": true
+        },
+        {
+          "word": "Triangle",
+          "meaning_ar": "مثلث",
+          "speakable": true
+        },
+        {
+          "word": "Circle",
+          "meaning_ar": "دائرة",
+          "speakable": true
+        },
+        {
+          "word": "Rectangle",
+          "meaning_ar": "مستطيل",
+          "speakable": true
+        },
+        {
+          "word": "Star",
+          "meaning_ar": "نجمة",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "square, oval, crescent, heart, triangle, circle, rectangle, star",
+          "meaning_ar": "هذه هي الأشكال الأساسية المعروضة في الدرس.",
+          "speakable": true
+        },
+        {
+          "text_en": "The Algerian flag has a rectangle, a crescent and a star.",
+          "meaning_ar": "يمكن التعرف على المستطيل والهلال والنجمة في العلم الجزائري.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Square",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Oval",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Crescent",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Heart",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Triangle",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Circle",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Which shape is round?",
+          "options": [
+            "circle",
+            "square",
+            "triangle"
+          ],
+          "answer": "circle"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: A _____ has three sides.",
+          "answer": "triangle",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع 8 كلمات/عبارات أساسية من هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "preliminary",
+      "lesson_id": "pre_l4"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "pre_l4"
+    }
+  }
+}

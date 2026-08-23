@@ -1,0 +1,224 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "3MS",
+    "level_name_ar": "السنة الثالثة متوسط",
+    "level_name_en": "3rd Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "title_en": "Me, My Abilities, My Interests and My Personality"
+    },
+    "section": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "title_en": "Me, My Abilities, My Interests and My Personality"
+    },
+    "lesson": {
+      "id": "3AM_SEQ1_L05",
+      "number": 5,
+      "number_in_section": 5,
+      "title": "Formation of Adjectives",
+      "title_ar": "اشتقاق الصفات",
+      "canonical_title": "Formation of Adjectives"
+    }
+  },
+  "objectives": [
+    "Understand that an adjective describes a person, thing or place.",
+    "Recognize adjectives used to describe personality, qualities and things.",
+    "Form adjectives from selected nouns and verbs using suffixes.",
+    "Form opposites of selected adjectives using the prefixes im-, un-, dis-, in-, il- and ir-.",
+    "Use suitable adjectives in meaningful sentences."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Formation of Adjectives."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Houda is kind.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "This car is expensive.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Algeria is a large country.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "old",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "young",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "tidy",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "sociable",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "small",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "long",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "red",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "cool",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "happy",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "sad",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "shy",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Houda is kind.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "This car is expensive.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Algeria is a large country.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "old",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "young",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "tidy",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Rosa doesn't show any nervousness. She is ___.",
+          "options": [
+            "calm",
+            "nervous",
+            "messy"
+          ],
+          "answer": "calm"
+        },
+        {
+          "kind": "true_false",
+          "prompt": "In English, an adjective changes when the noun is plural.",
+          "answer": false
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: Sami is always ___ to people. (kind)",
+          "answer": "kind",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "3MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq1",
+      "lesson_id": "3AM_SEQ1_L05"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "3MS",
+      "lesson_id": "3AM_SEQ1_L05"
+    }
+  }
+}

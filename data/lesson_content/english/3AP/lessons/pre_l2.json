@@ -1,0 +1,305 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "3AP",
+    "level_name_ar": "السنة الثالثة ابتدائي",
+    "level_name_en": "3rd Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "preliminary",
+      "order": 0,
+      "title_ar": "دروس تمهيدية",
+      "title_en": "Preliminary Lessons"
+    },
+    "section": null,
+    "lesson": {
+      "id": "pre_l2",
+      "number": 2,
+      "number_in_section": 2,
+      "title": "The English Alphabet",
+      "title_ar": "الحروف الإنجليزية",
+      "canonical_title": "The English Alphabet"
+    }
+  },
+  "objectives": [
+    "يتعرف التلميذ على الحروف الإنجليزية الستة والعشرين بالترتيب.",
+    "يميّز بين الحرف الكبير Big letter والحرف الصغير Small letter.",
+    "يربط الحرف الكبير بنظيره الصغير.",
+    "يتعرف على الكلمات المصورة الواردة في صفحات الكتاب.",
+    "يميّز بين Vowels وConsonants وفق التصنيف المعروض في الكتاب.",
+    "يكمل الحروف الناقصة ويصنف الحروف تصنيفًا تفاعليًا."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: The English Alphabet."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "A / a",
+          "meaning_ar": "الحرف A",
+          "speakable": true
+        },
+        {
+          "word": "B / b",
+          "meaning_ar": "الحرف B",
+          "speakable": true
+        },
+        {
+          "word": "C / c",
+          "meaning_ar": "الحرف C",
+          "speakable": true
+        },
+        {
+          "word": "D / d",
+          "meaning_ar": "الحرف D",
+          "speakable": true
+        },
+        {
+          "word": "E / e",
+          "meaning_ar": "الحرف E",
+          "speakable": true
+        },
+        {
+          "word": "F / f",
+          "meaning_ar": "الحرف F",
+          "speakable": true
+        },
+        {
+          "word": "G / g",
+          "meaning_ar": "الحرف G",
+          "speakable": true
+        },
+        {
+          "word": "H / h",
+          "meaning_ar": "الحرف H",
+          "speakable": true
+        },
+        {
+          "word": "I / i",
+          "meaning_ar": "الحرف I",
+          "speakable": true
+        },
+        {
+          "word": "J / j",
+          "meaning_ar": "الحرف J",
+          "speakable": true
+        },
+        {
+          "word": "K / k",
+          "meaning_ar": "الحرف K",
+          "speakable": true
+        },
+        {
+          "word": "L / l",
+          "meaning_ar": "الحرف L",
+          "speakable": true
+        },
+        {
+          "word": "M / m",
+          "meaning_ar": "الحرف M",
+          "speakable": true
+        },
+        {
+          "word": "N / n",
+          "meaning_ar": "الحرف N",
+          "speakable": true
+        },
+        {
+          "word": "O / o",
+          "meaning_ar": "الحرف O",
+          "speakable": true
+        },
+        {
+          "word": "P / p",
+          "meaning_ar": "الحرف P",
+          "speakable": true
+        },
+        {
+          "word": "Q / q",
+          "meaning_ar": "الحرف Q",
+          "speakable": true
+        },
+        {
+          "word": "R / r",
+          "meaning_ar": "الحرف R",
+          "speakable": true
+        },
+        {
+          "word": "S / s",
+          "meaning_ar": "الحرف S",
+          "speakable": true
+        },
+        {
+          "word": "T / t",
+          "meaning_ar": "الحرف T",
+          "speakable": true
+        },
+        {
+          "word": "U / u",
+          "meaning_ar": "الحرف U",
+          "speakable": true
+        },
+        {
+          "word": "V / v",
+          "meaning_ar": "الحرف V",
+          "speakable": true
+        },
+        {
+          "word": "W / w",
+          "meaning_ar": "الحرف W",
+          "speakable": true
+        },
+        {
+          "word": "X / x",
+          "meaning_ar": "الحرف X",
+          "speakable": true
+        },
+        {
+          "word": "Y / y",
+          "meaning_ar": "الحرف Y",
+          "speakable": true
+        },
+        {
+          "word": "Z / z",
+          "meaning_ar": "الحرف Z",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "There are 26 letters in the English alphabet.",
+          "meaning_ar": "توجد 26 حرفًا في الأبجدية الإنجليزية.",
+          "speakable": true
+        },
+        {
+          "text_en": "A is a big letter. a is a small letter.",
+          "meaning_ar": "A حرف كبير، و a حرف صغير.",
+          "speakable": true
+        },
+        {
+          "text_en": "Vowels: A, E, I, O, U.",
+          "meaning_ar": "حروف العلة المستهدفة في هذا النشاط: A, E, I, O, U.",
+          "speakable": true
+        },
+        {
+          "text_en": "The other letters are consonants.",
+          "meaning_ar": "بقية الحروف Consonants.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "A",
+          "instruction": "اضغط واستمع إلى اسم الحرف.",
+          "speakable": true
+        },
+        {
+          "text_en": "B",
+          "instruction": "اضغط واستمع إلى اسم الحرف.",
+          "speakable": true
+        },
+        {
+          "text_en": "C",
+          "instruction": "اضغط واستمع إلى اسم الحرف.",
+          "speakable": true
+        },
+        {
+          "text_en": "D",
+          "instruction": "اضغط واستمع إلى اسم الحرف.",
+          "speakable": true
+        },
+        {
+          "text_en": "E",
+          "instruction": "اضغط واستمع إلى اسم الحرف.",
+          "speakable": true
+        },
+        {
+          "text_en": "F",
+          "instruction": "اضغط واستمع إلى اسم الحرف.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي حرف يأتي بعد A؟",
+          "options": [
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "B"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: A ___ C",
+          "answer": "B",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade3",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "preliminary",
+      "lesson_id": "pre_l2"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "3AP",
+      "lesson_id": "pre_l2"
+    }
+  }
+}

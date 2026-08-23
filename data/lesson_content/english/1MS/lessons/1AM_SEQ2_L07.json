@@ -1,0 +1,276 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "1MS",
+    "level_name_ar": "السنة الأولى متوسط",
+    "level_name_en": "1st Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq2",
+      "order": 2,
+      "title_ar": "الحياة المدرسية",
+      "title_en": "School Life"
+    },
+    "section": {
+      "id": "seq2",
+      "order": 2,
+      "title_ar": "الحياة المدرسية",
+      "title_en": "School Life"
+    },
+    "lesson": {
+      "id": "1AM_SEQ2_L07",
+      "number": 7,
+      "number_in_section": 7,
+      "title": "Writing",
+      "title_ar": "الكتابة",
+      "canonical_title": "Writing"
+    }
+  },
+  "objectives": [
+    "Understand a simple writing situation about preparing a group project.",
+    "Use information from a table to plan a short report.",
+    "Describe what group members are doing using the present continuous.",
+    "State the tools each group member is using.",
+    "Link people, tasks and tools in clear sentences.",
+    "Write a short coherent report about a project presentation."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "راجع النموذج والتراكيب، ثم اتبع خطوات الكتابة تدريجيًا قبل أن تنجز تدريبك القصير.",
+      "text_en": "Today you will study: Writing."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Project Presentation",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Our group is preparing a project about charity.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I am writing about charity on my laptop.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Youssef is drawing posters using wall sheets and coloured pencils.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Rami is printing pictures using papers and a printer.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Fatima is searching for information in books.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "We are working together to prepare our project presentation.",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Context",
+          "text": "A group is preparing a project about charity. The English teacher wants a short report explaining what each member is doing and which tools are being used.",
+          "speak_text": "A group is preparing a project about charity. The English teacher wants a short report explaining what each member is doing and which tools are being used."
+        },
+        {
+          "label": "Purpose",
+          "text": "Write a short report about the group project preparation.",
+          "speak_text": "Write a short report about the group project preparation."
+        },
+        {
+          "label": "Topic",
+          "text": "Charity project",
+          "speak_text": "Charity project"
+        },
+        {
+          "label": "Text type",
+          "text": "short report",
+          "speak_text": "short report"
+        }
+      ],
+      "subtitle": "Writing situation"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Grammar focus",
+          "text": "Present Continuous: am/is/are + verb-ing",
+          "speak_text": "am/is/are + verb-ing"
+        },
+        {
+          "label": "Use",
+          "text": "Describe actions happening during the project preparation.",
+          "speak_text": "Describe actions happening during the project preparation."
+        },
+        {
+          "label": "Useful connectors",
+          "text": "First",
+          "speak_text": "First"
+        },
+        {
+          "label": "Useful connectors",
+          "text": "Also",
+          "speak_text": "Also"
+        },
+        {
+          "label": "Useful connectors",
+          "text": "Meanwhile",
+          "speak_text": "Meanwhile"
+        },
+        {
+          "label": "Useful connectors",
+          "text": "Finally",
+          "speak_text": "Finally"
+        }
+      ],
+      "subtitle": "Language support"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "Identify each group member, task and tool in the table.",
+          "speak_text": "Identify each group member, task and tool in the table."
+        },
+        {
+          "label": "Step",
+          "text": "1",
+          "speak_text": ""
+        },
+        {
+          "label": "",
+          "text": "Use the present continuous to say what each member is doing.",
+          "speak_text": "Use the present continuous to say what each member is doing."
+        },
+        {
+          "label": "Step",
+          "text": "2",
+          "speak_text": ""
+        },
+        {
+          "label": "",
+          "text": "Add the tool or tools used for each task.",
+          "speak_text": "Add the tool or tools used for each task."
+        },
+        {
+          "label": "Step",
+          "text": "3",
+          "speak_text": ""
+        },
+        {
+          "label": "",
+          "text": "Put the sentences in a logical order to form a short report.",
+          "speak_text": "Put the sentences in a logical order to form a short report."
+        },
+        {
+          "label": "Step",
+          "text": "4",
+          "speak_text": ""
+        },
+        {
+          "label": "",
+          "text": "Check am/is/are, verb-ing forms, spelling, capitals and punctuation.",
+          "speak_text": "Check am/is/are, verb-ing forms, spelling, capitals and punctuation."
+        },
+        {
+          "label": "Step",
+          "text": "5",
+          "speak_text": ""
+        }
+      ],
+      "subtitle": "Writing process"
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "استعمل معلومات الجدول لتحديد الشخص والمهمة والأداة، ثم اكتب تقريرًا قصيرًا بالمضارع المستمر. ابدأ بجملة عن المشروع، ثم اكتب جملة لكل عضو، واختم بجملة عن العمل الجماعي.",
+      "prompt_en": "Our group is preparing a project. [Name] is [verb-ing] using [tool]."
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Youssef ___ posters.",
+          "options": [
+            "is drawing",
+            "are drawing",
+            "am drawing"
+          ],
+          "answer": "is drawing"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: Our group is preparing a project about ___.",
+          "answer": "charity",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "1MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq2",
+      "lesson_id": "1AM_SEQ2_L07"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "1MS",
+      "lesson_id": "1AM_SEQ2_L07"
+    }
+  }
+}

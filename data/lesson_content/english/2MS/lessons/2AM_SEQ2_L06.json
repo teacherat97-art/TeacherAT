@@ -1,0 +1,405 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "2MS",
+    "level_name_ar": "السنة الثانية متوسط",
+    "level_name_en": "2nd Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq2",
+      "order": 2,
+      "title_ar": "أنا والتسوق",
+      "title_en": "Me and My Shopping"
+    },
+    "section": {
+      "id": "seq2",
+      "order": 2,
+      "title_ar": "أنا والتسوق",
+      "title_en": "Me and My Shopping"
+    },
+    "lesson": {
+      "id": "2AM_SEQ2_L06",
+      "number": 6,
+      "number_in_section": 6,
+      "title": "Reading: At the Shopping Centre",
+      "title_ar": "قراءة: في مركز التسوق",
+      "canonical_title": "Reading: At the Shopping Centre"
+    }
+  },
+  "objectives": [
+    "Understand a short text about shopping for clothes and food.",
+    "Identify specific information about people, clothes and food purchases.",
+    "Classify food into vegetables, fruit, grain products and protein food.",
+    "Identify what a pronoun refers to in a text.",
+    "Review countable and uncountable nouns.",
+    "Use How many and How much correctly.",
+    "Correct basic spelling, quantifier and subject-verb agreement errors.",
+    "Review clear l and dark l pronunciation.",
+    "Write correct sentences using shopping-related vocabulary with appropriate capitalization and punctuation."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Reading: At the Shopping Centre."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Is Mrs Benslim at home?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Is she at the shopping centre?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "What does she buy for her daughter?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "What does she buy for her husband?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "We need a bottle of oil.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "What size are these shoes?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "The table is round in shape.",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "At the Shopping Centre",
+          "speak_text": "At the Shopping Centre"
+        },
+        {
+          "label": "Place",
+          "text": "shopping centre",
+          "speak_text": "shopping centre"
+        },
+        {
+          "label": "Daughter clothes",
+          "text": "dress",
+          "speak_text": "dress"
+        },
+        {
+          "label": "Daughter clothes",
+          "text": "pair of shoes",
+          "speak_text": "pair of shoes"
+        },
+        {
+          "label": "Husband clothes",
+          "text": "slippers",
+          "speak_text": "slippers"
+        },
+        {
+          "label": "Husband clothes",
+          "text": "trousers",
+          "speak_text": "trousers"
+        },
+        {
+          "label": "Mrs benslim clothes",
+          "text": "purple blouse",
+          "speak_text": "purple blouse"
+        },
+        {
+          "label": "Food",
+          "text": "carrots",
+          "speak_text": "carrots"
+        },
+        {
+          "label": "Food",
+          "text": "potatoes",
+          "speak_text": "potatoes"
+        },
+        {
+          "label": "Food",
+          "text": "oranges",
+          "speak_text": "oranges"
+        },
+        {
+          "label": "Food",
+          "text": "bread",
+          "speak_text": "bread"
+        },
+        {
+          "label": "Food",
+          "text": "eggs",
+          "speak_text": "eggs"
+        }
+      ],
+      "subtitle": "Reading"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Countable",
+          "text": "dress",
+          "speak_text": "dress"
+        },
+        {
+          "label": "Countable",
+          "text": "shoes",
+          "speak_text": "shoes"
+        },
+        {
+          "label": "Countable",
+          "text": "blouse",
+          "speak_text": "blouse"
+        },
+        {
+          "label": "Countable",
+          "text": "slippers",
+          "speak_text": "slippers"
+        },
+        {
+          "label": "Uncountable",
+          "text": "bread",
+          "speak_text": "bread"
+        },
+        {
+          "label": "Uncountable",
+          "text": "cheese",
+          "speak_text": "cheese"
+        },
+        {
+          "label": "Uncountable",
+          "text": "sugar",
+          "speak_text": "sugar"
+        },
+        {
+          "label": "Noun",
+          "text": "eggs",
+          "speak_text": "eggs"
+        },
+        {
+          "label": "Noun",
+          "text": "flour",
+          "speak_text": "flour"
+        },
+        {
+          "label": "Noun",
+          "text": "water",
+          "speak_text": "water"
+        },
+        {
+          "label": "Noun",
+          "text": "oranges",
+          "speak_text": "oranges"
+        },
+        {
+          "label": "Noun",
+          "text": "books",
+          "speak_text": "books"
+        },
+        {
+          "label": "Incorrect",
+          "text": "caike",
+          "speak_text": "caike"
+        },
+        {
+          "label": "Incorrect",
+          "text": "flower",
+          "speak_text": "flower"
+        },
+        {
+          "label": "Incorrect",
+          "text": "much eggs",
+          "speak_text": "much eggs"
+        },
+        {
+          "label": "Incorrect",
+          "text": "I just needs two",
+          "speak_text": "I just needs two"
+        }
+      ],
+      "subtitle": "Language review"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Focus",
+          "text": "clear l [l] and dark l [ɫ]",
+          "speak_text": "clear l [l] and dark l [ɫ]"
+        },
+        {
+          "label": "Items",
+          "text": "family",
+          "speak_text": "family"
+        },
+        {
+          "label": "Items",
+          "text": "ball",
+          "speak_text": "ball"
+        },
+        {
+          "label": "Items",
+          "text": "blouse",
+          "speak_text": "blouse"
+        },
+        {
+          "label": "Items",
+          "text": "kilo",
+          "speak_text": "kilo"
+        },
+        {
+          "label": "Items",
+          "text": "purple",
+          "speak_text": "purple"
+        }
+      ],
+      "subtitle": "Pronunciation review"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Instruction",
+          "text": "Write meaningful sentences using oil, size and shape. Use capital letters and correct punctuation.",
+          "speak_text": "Write meaningful sentences using oil, size and shape. Use capital letters and correct punctuation."
+        }
+      ],
+      "subtitle": "Writing"
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "At the Shopping Centre",
+      "text_en": "Mrs Benslim and her daughter are at a shopping centre. Mrs Benslim is shopping for her family. She chooses a dress and a pair of shoes for her daughter, slippers and trousers for her husband, and a purple blouse for herself. Later, she goes to the supermarket and buys carrots, potatoes, oranges, bread and eggs.",
+      "speakable": true
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Mrs Benslim and her daughter are at a shopping centre. Mrs Benslim is shopping for her family. She chooses a dress and a pair of shoes for her daughter, slippers and trousers for her husband, and a purple blouse for herself. Later, she goes to the supermarket and buys carrots, potatoes, oranges, bread and eggs.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Is Mrs Benslim at home?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Is she at the shopping centre?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "What does she buy for her daughter?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "What does she buy for her husband?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "What does 'it' refer to in the sentence about the purple blouse?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Where is Mrs Benslim?",
+          "options": [
+            "At home",
+            "At the shopping centre",
+            "At school"
+          ],
+          "answer": "At the shopping centre"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: ___ eggs do you want?",
+          "answer": "How many",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "2MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq2",
+      "lesson_id": "2AM_SEQ2_L06"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "2MS",
+      "lesson_id": "2AM_SEQ2_L06"
+    }
+  }
+}

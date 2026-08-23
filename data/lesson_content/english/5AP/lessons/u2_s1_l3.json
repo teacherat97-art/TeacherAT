@@ -1,0 +1,284 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u2",
+      "order": 2,
+      "title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+      "title_en": "Home Town – City / Village: Amenities, Directions and Signs"
+    },
+    "section": {
+      "id": "u2_s1",
+      "order": 1,
+      "title_ar": "المرافق",
+      "title_en": "Amenities"
+    },
+    "lesson": {
+      "id": "u2_s1_l3",
+      "number": 3,
+      "number_in_section": 3,
+      "title": "I Read and Interact",
+      "title_ar": "أقرأ وأتفاعل",
+      "canonical_title": "I Read and Interact"
+    }
+  },
+  "objectives": [
+    "يميز التلميذ بين city و town و village من خلال الصور.",
+    "يتعرف على أسماء المرافق الأساسية في مسقط الرأس.",
+    "يقرأ تراكيب There is a ... لوصف وجود مرفق واحد.",
+    "يربط اسم المرفق بالصورة المناسبة.",
+    "يوظف مفردات المرافق في وصف بسيط للمدينة أو القرية."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ النص بهدوء، ركّز على الفكرة العامة والتفاصيل، ثم راجع الكلمات والتراكيب التي تساعدك على الفهم.",
+      "text_en": "Today you will study: I Read and Interact."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "school",
+          "meaning_ar": "مدرسة",
+          "speakable": true
+        },
+        {
+          "word": "hospital",
+          "meaning_ar": "مستشفى",
+          "speakable": true
+        },
+        {
+          "word": "bank",
+          "meaning_ar": "بنك",
+          "speakable": true
+        },
+        {
+          "word": "stadium",
+          "meaning_ar": "ملعب",
+          "speakable": true
+        },
+        {
+          "word": "pharmacy",
+          "meaning_ar": "صيدلية",
+          "speakable": true
+        },
+        {
+          "word": "post office",
+          "meaning_ar": "مكتب البريد",
+          "speakable": true
+        },
+        {
+          "word": "library",
+          "meaning_ar": "مكتبة",
+          "speakable": true
+        },
+        {
+          "word": "café",
+          "meaning_ar": "مقهى",
+          "speakable": true
+        },
+        {
+          "word": "airport",
+          "meaning_ar": "مطار",
+          "speakable": true
+        },
+        {
+          "word": "restaurant",
+          "meaning_ar": "مطعم",
+          "speakable": true
+        },
+        {
+          "word": "supermarket",
+          "meaning_ar": "سوبرماركت",
+          "speakable": true
+        },
+        {
+          "word": "bookshop",
+          "meaning_ar": "مكتبة لبيع الكتب",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "There is a/an + amenity.",
+          "meaning_ar": "يوجد / توجد + اسم مرفق مفرد.",
+          "speakable": true
+        },
+        {
+          "text_en": "There is a school.",
+          "meaning_ar": "توجد مدرسة.",
+          "speakable": true
+        },
+        {
+          "text_en": "There is a hospital.",
+          "meaning_ar": "يوجد مستشفى.",
+          "speakable": true
+        },
+        {
+          "text_en": "There is a bank.",
+          "meaning_ar": "يوجد بنك.",
+          "speakable": true
+        },
+        {
+          "text_en": "There is a stadium.",
+          "meaning_ar": "يوجد ملعب.",
+          "speakable": true
+        },
+        {
+          "text_en": "There is a pharmacy.",
+          "meaning_ar": "توجد صيدلية.",
+          "speakable": true
+        },
+        {
+          "text_en": "There is a post office.",
+          "meaning_ar": "يوجد مكتب بريد.",
+          "speakable": true
+        },
+        {
+          "text_en": "There is a library.",
+          "meaning_ar": "توجد مكتبة.",
+          "speakable": true
+        },
+        {
+          "text_en": "There is a café.",
+          "meaning_ar": "يوجد مقهى.",
+          "speakable": true
+        },
+        {
+          "text_en": "There is an airport.",
+          "meaning_ar": "يوجد مطار.",
+          "speakable": true
+        },
+        {
+          "text_en": "There is a restaurant.",
+          "meaning_ar": "يوجد مطعم.",
+          "speakable": true
+        },
+        {
+          "text_en": "There is a supermarket.",
+          "meaning_ar": "يوجد سوبرماركت.",
+          "speakable": true
+        },
+        {
+          "text_en": "There is a bookshop.",
+          "meaning_ar": "توجد مكتبة لبيع الكتب.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "Read and Understand",
+      "text_en": "I live in a small town. There is a school, a hospital, a bank and a pharmacy. There is also a library and a café. These places are useful for the people in my hometown."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "school",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "hospital",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "bank",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "stadium",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "pharmacy",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "post office",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "school",
+            "schol",
+            "schoool"
+          ],
+          "answer": "school"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u2",
+      "lesson_id": "u2_s1_l3"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u2_s1_l3"
+    }
+  }
+}

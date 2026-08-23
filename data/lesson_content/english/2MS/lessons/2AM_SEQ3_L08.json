@@ -1,0 +1,493 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "2MS",
+    "level_name_ar": "السنة الثانية متوسط",
+    "level_name_en": "2nd Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq3",
+      "order": 3,
+      "title_ar": "أنا وصحتي",
+      "title_en": "Me and My Health"
+    },
+    "section": {
+      "id": "seq3",
+      "order": 3,
+      "title_ar": "أنا وصحتي",
+      "title_en": "Me and My Health"
+    },
+    "lesson": {
+      "id": "2AM_SEQ3_L08",
+      "number": 8,
+      "number_in_section": 8,
+      "title": "Food Groups, Healthy Eating and Recipe Writing",
+      "title_ar": "مجموعات الغذاء والأكل الصحي وكتابة وصفة",
+      "canonical_title": "Food Groups, Healthy Eating and Recipe Writing"
+    }
+  },
+  "objectives": [
+    "Identify the four main food groups presented in the lesson.",
+    "Locate explicit information in a short text about carbohydrates, proteins, fats, vitamins and minerals.",
+    "Resolve a pronoun reference in context.",
+    "Recognise synonyms in context.",
+    "Review must/mustn't and have to/don't have to in health advice.",
+    "Use sequencing words and the imperative to present a simple recipe."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "راجع النموذج والتراكيب، ثم اتبع خطوات الكتابة تدريجيًا قبل أن تنجز تدريبك القصير.",
+      "text_en": "Today you will study: Food Groups, Healthy Eating and Recipe Writing."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "How many food groups are presented?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Which set contains carbohydrate sources?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "In which foods can we find proteins?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "What is another name for fats?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Where can we find vitamins and minerals?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Doctors say that we must eat healthy food because it is necessary to our health. They also say that we mustn't eat unhealthy food all the time.",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "The Four Food Groups",
+          "speak_text": "The Four Food Groups"
+        },
+        {
+          "label": "Carbohydrates",
+          "text": "cereals",
+          "speak_text": "cereals"
+        },
+        {
+          "label": "Carbohydrates",
+          "text": "potatoes",
+          "speak_text": "potatoes"
+        },
+        {
+          "label": "Carbohydrates",
+          "text": "lentils",
+          "speak_text": "lentils"
+        },
+        {
+          "label": "Proteins",
+          "text": "eggs",
+          "speak_text": "eggs"
+        },
+        {
+          "label": "Proteins",
+          "text": "fish",
+          "speak_text": "fish"
+        },
+        {
+          "label": "Proteins",
+          "text": "meat",
+          "speak_text": "meat"
+        },
+        {
+          "label": "Proteins",
+          "text": "milk",
+          "speak_text": "milk"
+        },
+        {
+          "label": "Fats lipids",
+          "text": "cheese",
+          "speak_text": "cheese"
+        },
+        {
+          "label": "Fats lipids",
+          "text": "dark chocolate",
+          "speak_text": "dark chocolate"
+        },
+        {
+          "label": "Fats lipids",
+          "text": "olive oil",
+          "speak_text": "olive oil"
+        },
+        {
+          "label": "Vitamins and minerals",
+          "text": "fruit",
+          "speak_text": "fruit"
+        },
+        {
+          "label": "Vitamins and minerals",
+          "text": "green vegetables",
+          "speak_text": "green vegetables"
+        }
+      ],
+      "subtitle": "Reading"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Options",
+          "text": "three",
+          "speak_text": "three"
+        },
+        {
+          "label": "Options",
+          "text": "four",
+          "speak_text": "four"
+        },
+        {
+          "label": "Options",
+          "text": "five",
+          "speak_text": "five"
+        },
+        {
+          "label": "Options",
+          "text": "cheese only",
+          "speak_text": "cheese only"
+        },
+        {
+          "label": "Options",
+          "text": "cereals, potatoes and lentils",
+          "speak_text": "cereals, potatoes and lentils"
+        },
+        {
+          "label": "Options",
+          "text": "eggs and fish",
+          "speak_text": "eggs and fish"
+        },
+        {
+          "label": "Pronoun",
+          "text": "they",
+          "speak_text": "they"
+        },
+        {
+          "label": "Refers to",
+          "text": "fats / lipids",
+          "speak_text": "fats / lipids"
+        },
+        {
+          "label": "Vocabulary in context",
+          "text": "have to",
+          "speak_text": "have to"
+        },
+        {
+          "label": "Text equivalent",
+          "text": "must",
+          "speak_text": "must"
+        },
+        {
+          "label": "Vocabulary in context",
+          "text": "very important",
+          "speak_text": "very important"
+        },
+        {
+          "label": "Text equivalent",
+          "text": "essential",
+          "speak_text": "essential"
+        }
+      ],
+      "subtitle": "Reading comprehension"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Word bank",
+          "text": "health",
+          "speak_text": "health"
+        },
+        {
+          "label": "Word bank",
+          "text": "time",
+          "speak_text": "time"
+        },
+        {
+          "label": "Word bank",
+          "text": "must",
+          "speak_text": "must"
+        },
+        {
+          "label": "Word bank",
+          "text": "mustn't",
+          "speak_text": "mustn't"
+        },
+        {
+          "label": "Have to review",
+          "text": "Mike is advised to follow a diet.",
+          "speak_text": "Mike is advised to follow a diet."
+        },
+        {
+          "label": "Have to review",
+          "text": "I am late and need transport.",
+          "speak_text": "I am late and need transport."
+        },
+        {
+          "label": "Have to review",
+          "text": "It is hot outside.",
+          "speak_text": "It is hot outside."
+        },
+        {
+          "label": "Have to review",
+          "text": "Danny is ill.",
+          "speak_text": "Danny is ill."
+        },
+        {
+          "label": "Items",
+          "text": "groups",
+          "speak_text": "groups"
+        },
+        {
+          "label": "Items",
+          "text": "stops",
+          "speak_text": "stops"
+        },
+        {
+          "label": "Items",
+          "text": "lentils",
+          "speak_text": "lentils"
+        },
+        {
+          "label": "Items",
+          "text": "helps",
+          "speak_text": "helps"
+        },
+        {
+          "label": "Items",
+          "text": "proteins",
+          "speak_text": "proteins"
+        },
+        {
+          "label": "Items",
+          "text": "starches",
+          "speak_text": "starches"
+        },
+        {
+          "label": "Items",
+          "text": "vitamins",
+          "speak_text": "vitamins"
+        },
+        {
+          "label": "Items",
+          "text": "tins",
+          "speak_text": "tins"
+        },
+        {
+          "label": "Items",
+          "text": "beans",
+          "speak_text": "beans"
+        },
+        {
+          "label": "Items",
+          "text": "apricots",
+          "speak_text": "apricots"
+        },
+        {
+          "label": "Items",
+          "text": "fats",
+          "speak_text": "fats"
+        },
+        {
+          "label": "Items",
+          "text": "starts",
+          "speak_text": "starts"
+        },
+        {
+          "label": "Items",
+          "text": "misses",
+          "speak_text": "misses"
+        },
+        {
+          "label": "Items",
+          "text": "lipids",
+          "speak_text": "lipids"
+        },
+        {
+          "label": "Items",
+          "text": "sentences",
+          "speak_text": "sentences"
+        },
+        {
+          "label": "Items",
+          "text": "passes",
+          "speak_text": "passes"
+        }
+      ],
+      "subtitle": "Language mastery"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "Carbohydrates give us energy.",
+          "speak_text": "Carbohydrates give us energy."
+        },
+        {
+          "label": "",
+          "text": "Proteins are found in eggs, fish, meat and milk.",
+          "speak_text": "Proteins are found in eggs, fish, meat and milk."
+        },
+        {
+          "label": "",
+          "text": "Fruit and vegetables provide vitamins and minerals.",
+          "speak_text": "Fruit and vegetables provide vitamins and minerals."
+        },
+        {
+          "label": "",
+          "text": "First, mix the ingredients. Then, add a little water. Finally, let the pie cool before serving.",
+          "speak_text": "First, mix the ingredients. Then, add a little water. Finally, let the pie cool before serving."
+        }
+      ],
+      "subtitle": "Listening and pronunciation"
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "The Four Food Groups",
+      "text_en": "A healthy diet contains different kinds of nutrients. Carbohydrates give us energy and can be found in foods such as cereals, potatoes and lentils. Proteins occur in foods such as eggs, fish, meat and milk. Fats, also called lipids, can be found in foods such as cheese, dark chocolate and olive oil. Fruit and green vegetables provide important vitamins and minerals. Eating foods from different groups helps us build a varied diet.",
+      "speakable": true
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "How many food groups are presented?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Which set contains carbohydrate sources?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "In which foods can we find proteins?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "What is another name for fats?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Where can we find vitamins and minerals?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Doctors say that we must eat healthy food because it is necessary to our health. They also say that we mustn't eat unhealthy food all the time.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "اكتب وصفًا قصيرًا لوصفة بسيطة: ابدأ باسم الوصفة والمكونات، ثم رتب الخطوات باستعمال First, Then, Next وFinally، واستعمل فعل الأمر في كل خطوة.",
+      "prompt_en": "First, wash .... Then, cut .... Next, add .... Finally, serve ...."
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Doctors say we ___ eat a balanced diet.",
+          "options": [
+            "must",
+            "mustn't"
+          ],
+          "answer": "must"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: ___, mix the flour and butter.",
+          "answer": "First",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "2MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq3",
+      "lesson_id": "2AM_SEQ3_L08"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "2MS",
+      "lesson_id": "2AM_SEQ3_L08"
+    }
+  }
+}

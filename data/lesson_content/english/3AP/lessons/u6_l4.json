@@ -1,0 +1,132 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "3AP",
+    "level_name_ar": "السنة الثالثة ابتدائي",
+    "level_name_en": "3rd Primary",
+    "term": {
+      "id": "term3",
+      "number": 3,
+      "title_ar": "الفصل الثالث",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u6",
+      "order": 6,
+      "title_ar": "عيد ميلادي المميز",
+      "title_en": "My Fancy Birthday"
+    },
+    "section": null,
+    "lesson": {
+      "id": "u6_l4",
+      "number": 4,
+      "number_in_section": 4,
+      "title": "My Handwriting",
+      "title_ar": "خطّي",
+      "canonical_title": "My Handwriting"
+    }
+  },
+  "objectives": [
+    "يتعرف على الحروف v و w و x و y و z بصيغتيها الصغيرة والكبيرة.",
+    "يميز بين الحرف الصغير والحرف الكبير لكل حرف.",
+    "يتعرف على اسم كل حرف ونطقه.",
+    "يتدرب على ترتيب الحروف من v إلى z.",
+    "يتدرب رقميًا على التتبع البصري والاختيار والتمييز، مع إبقاء الكتابة اليدوية الفعلية للنشاط الورقي."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "لاحظ شكل الكلمات أو الحروف المستهدفة، ثم ركز على الترتيب والمسافات والحرف الكبير قبل التدريب اليدوي.",
+      "text_en": "Today you will study: My Handwriting."
+    },
+    {
+      "type": "handwriting",
+      "title_ar": "الكتابة بخط اليد",
+      "title_en": "Handwriting",
+      "text_en": null,
+      "speakable": false,
+      "items": [
+        {
+          "text_en": "v / V",
+          "meaning_ar": "رتب الحروف من v إلى z وميّز بين الحرف الصغير والكبير لكل واحد.",
+          "speakable": false
+        },
+        {
+          "text_en": "w / W",
+          "meaning_ar": "رتب الحروف من v إلى z وميّز بين الحرف الصغير والكبير لكل واحد.",
+          "speakable": false
+        },
+        {
+          "text_en": "x / X",
+          "meaning_ar": "رتب الحروف من v إلى z وميّز بين الحرف الصغير والكبير لكل واحد.",
+          "speakable": false
+        },
+        {
+          "text_en": "y / Y",
+          "meaning_ar": "رتب الحروف من v إلى z وميّز بين الحرف الصغير والكبير لكل واحد.",
+          "speakable": false
+        },
+        {
+          "text_en": "z / Z",
+          "meaning_ar": "رتب الحروف من v إلى z وميّز بين الحرف الصغير والكبير لكل واحد.",
+          "speakable": false
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Choose the big letter for v.",
+          "options": [
+            "V",
+            "v",
+            "W"
+          ],
+          "answer": "V",
+          "comparison_mode": "exact"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: v, w, __, y, z",
+          "answer": "x",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع أهداف الدرس والأمثلة الأساسية قبل الانتقال إلى التدريب."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade3",
+      "subject_id": "english",
+      "term_id": "term3",
+      "unit_id": "u6",
+      "lesson_id": "u6_l4"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "3AP",
+      "lesson_id": "u6_l4"
+    }
+  }
+}

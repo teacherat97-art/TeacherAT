@@ -1,0 +1,84 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u1",
+      "order": 1,
+      "title_ar": "المهن والوظائف والهوايات",
+      "title_en": "Jobs, Occupations and Hobbies"
+    },
+    "section": {
+      "id": "u1_s1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Section One"
+    },
+    "lesson": {
+      "id": "u1_l8",
+      "number": 8,
+      "number_in_section": 8,
+      "title": "I Write",
+      "title_ar": "أكتب",
+      "canonical_title": "I Write"
+    }
+  },
+  "objectives": [
+    "يكتب التلميذ جملًا مترابطة انطلاقًا من جدول معلومات.",
+    "يصف شخصًا من العائلة بذكر صلة القرابة والعمر والمهنة ومكان العمل.",
+    "يوظف He is و He works في إنتاج كتابي قصير صحيح."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "راجع النموذج والتراكيب، ثم اتبع خطوات الكتابة تدريجيًا قبل أن تنجز تدريبك القصير.",
+      "text_en": "Today you will study: I Write."
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "اكتب فقرة قصيرة عن فرد من العائلة. اذكر صلة القرابة والعمر والمهنة ومكان العمل، واستعمل He is / She is و He works / She works بصورة صحيحة.",
+      "prompt_en": "My ... is ... years old. He/She is a .... He/She works in/at ...."
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع أهداف الدرس والأمثلة الأساسية قبل الانتقال إلى التدريب."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u1",
+      "lesson_id": "u1_l8"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u1_l8"
+    }
+  }
+}

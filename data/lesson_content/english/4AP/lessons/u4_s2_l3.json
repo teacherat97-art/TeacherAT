@@ -1,0 +1,261 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u4",
+      "order": 4,
+      "title_ar": "الغذاء والصحة",
+      "title_en": "Food and Health"
+    },
+    "section": {
+      "id": "u4_s2",
+      "order": 2,
+      "title_ar": "",
+      "title_en": "Health"
+    },
+    "lesson": {
+      "id": "u4_s2_l3",
+      "number": 8,
+      "number_in_section": 3,
+      "title": "My Phonics – th Sound in Health",
+      "title_ar": "الصوتيات – صوت th في Health",
+      "canonical_title": "My Phonics – th Sound in Health"
+    }
+  },
+  "objectives": [
+    "Recognize the target 'th' sound as in 'health'.",
+    "Identify words that contain the same target sound.",
+    "Differentiate target-sound words from distractors.",
+    "Read familiar health-related words containing 'th'."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "استمع إلى الأمثلة، ركز على الصوت أو النبرة المستهدفة، ثم قارن الكلمات والجمل قبل التدريب القصير.",
+      "text_en": "Today you will study: My Phonics – th Sound in Health."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "health",
+          "meaning_ar": "الصحة",
+          "speakable": true
+        },
+        {
+          "word": "healthy",
+          "meaning_ar": "صحي",
+          "speakable": true
+        },
+        {
+          "word": "unhealthy",
+          "meaning_ar": "غير صحي",
+          "speakable": true
+        },
+        {
+          "word": "three",
+          "meaning_ar": "ثلاثة",
+          "speakable": true
+        },
+        {
+          "word": "tooth",
+          "meaning_ar": "سن",
+          "speakable": true
+        },
+        {
+          "word": "mouth",
+          "meaning_ar": "فم",
+          "speakable": true
+        },
+        {
+          "word": "bath",
+          "meaning_ar": "حمّام",
+          "speakable": true
+        },
+        {
+          "word": "mother",
+          "meaning_ar": "أم",
+          "speakable": true
+        },
+        {
+          "word": "brother",
+          "meaning_ar": "أخ",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "target th sound as in 'health'",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «الصوتيات – صوت th في Health».",
+          "speakable": true
+        },
+        {
+          "text_en": "same-sound discrimination",
+          "meaning_ar": "التمييز بين الكلمات التي تحمل الصوت نفسه.",
+          "speakable": true
+        },
+        {
+          "text_en": "visual recognition of th spelling",
+          "meaning_ar": "التهجئة المستهدفة في هذا الدرس.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "phonics",
+      "title_ar": "الصوتيات",
+      "title_en": "Phonics",
+      "text_en": "th sound in health",
+      "speakable": false,
+      "items": [
+        {
+          "text_en": "health",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "healthy",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "unhealthy",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "three",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "tooth",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "mouth",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "bath",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "mother",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "health",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "healthy",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "unhealthy",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "three",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "tooth",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "mouth",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Which word begins with the th sound practised in this lesson?",
+          "options": [
+            "three",
+            "mother",
+            "burger"
+          ],
+          "answer": "three"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u4",
+      "lesson_id": "u4_s2_l3"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u4_s2_l3"
+    }
+  }
+}

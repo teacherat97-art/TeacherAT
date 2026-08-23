@@ -1,0 +1,229 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u2",
+      "order": 2,
+      "title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+      "title_en": "Home Town – City / Village: Amenities, Directions and Signs"
+    },
+    "section": {
+      "id": "u2_s1",
+      "order": 1,
+      "title_ar": "المرافق",
+      "title_en": "Amenities"
+    },
+    "lesson": {
+      "id": "u2_s1_l7",
+      "number": 7,
+      "number_in_section": 7,
+      "title": "I Read and Discover",
+      "title_ar": "أقرأ وأكتشف",
+      "canonical_title": "I Read and Discover"
+    }
+  },
+  "objectives": [
+    "يفهم التلميذ تعليمات اتجاه بسيطة على خريطة.",
+    "يستعمل go straight ahead وturn left وturn right.",
+    "يفهم first turn عند إعطاء اتجاه.",
+    "يربط تعليمات الاتجاه بمرافق مثل bank, library, town hall, hotel, bakery, butcher's, stadium, police station, supermarket, school.",
+    "يحدد موقع مرفق بالنسبة إلى مرفق آخر باستعمال between وopposite وnext to."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ النص بهدوء، ركّز على الفكرة العامة والتفاصيل، ثم راجع الكلمات والتراكيب التي تساعدك على الفهم.",
+      "text_en": "Today you will study: I Read and Discover."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "next to",
+          "meaning_ar": "بجانب",
+          "speakable": true
+        },
+        {
+          "word": "between",
+          "meaning_ar": "بين",
+          "speakable": true
+        },
+        {
+          "word": "opposite",
+          "meaning_ar": "مقابل",
+          "speakable": true
+        },
+        {
+          "word": "behind",
+          "meaning_ar": "خلف",
+          "speakable": true
+        },
+        {
+          "word": "in front of",
+          "meaning_ar": "أمام",
+          "speakable": true
+        },
+        {
+          "word": "bank",
+          "meaning_ar": "بنك",
+          "speakable": true
+        },
+        {
+          "word": "library",
+          "meaning_ar": "مكتبة",
+          "speakable": true
+        },
+        {
+          "word": "town hall",
+          "meaning_ar": "البلدية",
+          "speakable": true
+        },
+        {
+          "word": "café",
+          "meaning_ar": "مقهى",
+          "speakable": true
+        },
+        {
+          "word": "hotel",
+          "meaning_ar": "فندق",
+          "speakable": true
+        },
+        {
+          "word": "bakery",
+          "meaning_ar": "مخبزة",
+          "speakable": true
+        },
+        {
+          "word": "butcher's",
+          "meaning_ar": "محل الجزّار",
+          "speakable": true
+        },
+        {
+          "word": "stadium",
+          "meaning_ar": "ملعب",
+          "speakable": true
+        },
+        {
+          "word": "police station",
+          "meaning_ar": "مركز الشرطة",
+          "speakable": true
+        },
+        {
+          "word": "supermarket",
+          "meaning_ar": "سوبرماركت",
+          "speakable": true
+        },
+        {
+          "word": "school",
+          "meaning_ar": "مدرسة",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "Read and Understand",
+      "text_en": "To reach the library, go straight ahead and take the first turn on the left. The library is next to the bank. The café is opposite the library, and the hotel is behind the town hall."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "next to",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "between",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "opposite",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "behind",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "in front of",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "bank",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "next to",
+            "nex to",
+            "nextt to"
+          ],
+          "answer": "next to"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u2",
+      "lesson_id": "u2_s1_l7"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u2_s1_l7"
+    }
+  }
+}

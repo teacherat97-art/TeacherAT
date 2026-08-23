@@ -1,0 +1,158 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "3AP",
+    "level_name_ar": "السنة الثالثة ابتدائي",
+    "level_name_en": "3rd Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u1",
+      "order": 1,
+      "title_ar": "أنا، عائلتي وأصدقائي",
+      "title_en": "Me, My Family and My Friends"
+    },
+    "section": null,
+    "lesson": {
+      "id": "u1_l10",
+      "number": 10,
+      "number_in_section": 10,
+      "title": "My Handwriting",
+      "title_ar": "الكتابة بخط اليد",
+      "canonical_title": "My Handwriting"
+    }
+  },
+  "objectives": [
+    "يتعرّف التلميذ على أشكال الحروف i, j, l, t, u الصغيرة.",
+    "يتعرّف على أشكال الحروف I, J, L, T, U الكبيرة.",
+    "يميّز بين الحرف الكبير والحرف الصغير.",
+    "يربط كل حرف كبير بنظيره الصغير.",
+    "يتدرّب بصريًا على اتجاه وشكل الحروف قبل كتابتها يدويًا خارج الشاشة.",
+    "يعيد ترتيب الحروف ويختار الشكل الصحيح للحرف."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "لاحظ شكل الكلمات أو الحروف المستهدفة، ثم ركز على الترتيب والمسافات والحرف الكبير قبل التدريب اليدوي.",
+      "text_en": "Today you will study: My Handwriting."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "I",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "J",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "L",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "T",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "U",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "handwriting",
+      "title_ar": "الكتابة بخط اليد",
+      "title_en": "Handwriting",
+      "text_en": null,
+      "speakable": false,
+      "items": [
+        {
+          "text_en": "i / I",
+          "meaning_ar": "طابق الحرف الصغير بالحرف الكبير، ولاحظ شكل كل حرف قبل الكتابة اليدوية.",
+          "speakable": false
+        },
+        {
+          "text_en": "j / J",
+          "meaning_ar": "طابق الحرف الصغير بالحرف الكبير، ولاحظ شكل كل حرف قبل الكتابة اليدوية.",
+          "speakable": false
+        },
+        {
+          "text_en": "l / L",
+          "meaning_ar": "طابق الحرف الصغير بالحرف الكبير، ولاحظ شكل كل حرف قبل الكتابة اليدوية.",
+          "speakable": false
+        },
+        {
+          "text_en": "t / T",
+          "meaning_ar": "طابق الحرف الصغير بالحرف الكبير، ولاحظ شكل كل حرف قبل الكتابة اليدوية.",
+          "speakable": false
+        },
+        {
+          "text_en": "u / U",
+          "meaning_ar": "طابق الحرف الصغير بالحرف الكبير، ولاحظ شكل كل حرف قبل الكتابة اليدوية.",
+          "speakable": false
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "ما الحرف الصغير المقابل لـ I؟",
+          "options": [
+            "i",
+            "j",
+            "l"
+          ],
+          "answer": "i"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade3",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u1",
+      "lesson_id": "u1_l10"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "3AP",
+      "lesson_id": "u1_l10"
+    }
+  }
+}

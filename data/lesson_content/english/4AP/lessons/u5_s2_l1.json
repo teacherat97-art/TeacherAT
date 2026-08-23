@@ -1,0 +1,257 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term3",
+      "number": 3,
+      "title_ar": "الفصل الثالث",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u5",
+      "order": 5,
+      "title_ar": "الحيوانات",
+      "title_en": "Animals"
+    },
+    "section": {
+      "id": "u5_s2",
+      "order": 2,
+      "title_ar": "",
+      "title_en": "Zoo Animals"
+    },
+    "lesson": {
+      "id": "u5_s2_l1",
+      "number": 5,
+      "number_in_section": 1,
+      "title": "At the Zoo",
+      "title_ar": "في حديقة الحيوانات",
+      "canonical_title": "At the Zoo"
+    }
+  },
+  "objectives": [
+    "Understand a short conversation at the zoo.",
+    "Name common zoo animals introduced in context.",
+    "Express favourite zoo animals.",
+    "Describe simple animal appearance and ability."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: At the Zoo."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "zoo",
+          "meaning_ar": "حديقة الحيوانات",
+          "speakable": true
+        },
+        {
+          "word": "zebra",
+          "meaning_ar": "حمار وحشي",
+          "speakable": true
+        },
+        {
+          "word": "lion",
+          "meaning_ar": "أسد",
+          "speakable": true
+        },
+        {
+          "word": "stripes",
+          "meaning_ar": "خطوط",
+          "speakable": true
+        },
+        {
+          "word": "black",
+          "meaning_ar": "أسود",
+          "speakable": true
+        },
+        {
+          "word": "white",
+          "meaning_ar": "أبيض",
+          "speakable": true
+        },
+        {
+          "word": "brown",
+          "meaning_ar": "بني",
+          "speakable": true
+        },
+        {
+          "word": "big",
+          "meaning_ar": "كبير",
+          "speakable": true
+        },
+        {
+          "word": "beautiful",
+          "meaning_ar": "جميل",
+          "speakable": true
+        },
+        {
+          "word": "fast",
+          "meaning_ar": "سريع",
+          "speakable": true
+        },
+        {
+          "word": "favourite",
+          "meaning_ar": "مفضل",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "My favourite one is the zebra.",
+          "meaning_ar": "المفضل لدي هو الحمار الوحشي.",
+          "speakable": true
+        },
+        {
+          "text_en": "It has black and white stripes.",
+          "meaning_ar": "له خطوط سوداء وبيضاء.",
+          "speakable": true
+        },
+        {
+          "text_en": "I love the lion.",
+          "meaning_ar": "أحب الأسد.",
+          "speakable": true
+        },
+        {
+          "text_en": "It is big.",
+          "meaning_ar": "إنه كبير.",
+          "speakable": true
+        },
+        {
+          "text_en": "It has a beautiful brown colour.",
+          "meaning_ar": "له لون بني جميل.",
+          "speakable": true
+        },
+        {
+          "text_en": "It runs very fast.",
+          "meaning_ar": "إنه يجري بسرعة كبيرة.",
+          "speakable": true
+        },
+        {
+          "text_en": "My favourite one is the ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «في حديقة الحيوانات».",
+          "speakable": true
+        },
+        {
+          "text_en": "I love the ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «في حديقة الحيوانات».",
+          "speakable": true
+        },
+        {
+          "text_en": "It has ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «في حديقة الحيوانات».",
+          "speakable": true
+        },
+        {
+          "text_en": "It is ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «في حديقة الحيوانات».",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "zoo",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "zebra",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "lion",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "stripes",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "black",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "white",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "zoo",
+            "zo",
+            "zooo"
+          ],
+          "answer": "zoo"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term3",
+      "unit_id": "u5",
+      "lesson_id": "u5_s2_l1"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u5_s2_l1"
+    }
+  }
+}

@@ -1,0 +1,317 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term3",
+      "number": 3,
+      "title_ar": "الفصل الثالث",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u5",
+      "order": 5,
+      "title_ar": "الحيوانات",
+      "title_en": "Animals"
+    },
+    "section": {
+      "id": "u5_s1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Farm Animals"
+    },
+    "lesson": {
+      "id": "u5_s1_l3",
+      "number": 3,
+      "number_in_section": 3,
+      "title": "Domestic Animals",
+      "title_ar": "الحيوانات الأليفة وحيوانات المزرعة",
+      "canonical_title": "Domestic Animals"
+    }
+  },
+  "objectives": [
+    "Recognize and name common domestic and farm animals.",
+    "Match adult animals with their babies.",
+    "Identify simple body features of animals.",
+    "Recognize what some animals eat."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Domestic Animals."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "rabbit",
+          "meaning_ar": "أرنب",
+          "speakable": true
+        },
+        {
+          "word": "horse",
+          "meaning_ar": "حصان",
+          "speakable": true
+        },
+        {
+          "word": "goat",
+          "meaning_ar": "ماعز",
+          "speakable": true
+        },
+        {
+          "word": "duck",
+          "meaning_ar": "بطة",
+          "speakable": true
+        },
+        {
+          "word": "chicken",
+          "meaning_ar": "دجاج",
+          "speakable": true
+        },
+        {
+          "word": "hen",
+          "meaning_ar": "دجاجة",
+          "speakable": true
+        },
+        {
+          "word": "donkey",
+          "meaning_ar": "حمار",
+          "speakable": true
+        },
+        {
+          "word": "cat",
+          "meaning_ar": "قط",
+          "speakable": true
+        },
+        {
+          "word": "sheep",
+          "meaning_ar": "خروف",
+          "speakable": true
+        },
+        {
+          "word": "cow",
+          "meaning_ar": "بقرة",
+          "speakable": true
+        },
+        {
+          "word": "dog",
+          "meaning_ar": "كلب",
+          "speakable": true
+        },
+        {
+          "word": "foal",
+          "meaning_ar": "مهر",
+          "speakable": true
+        },
+        {
+          "word": "calf",
+          "meaning_ar": "عجل",
+          "speakable": true
+        },
+        {
+          "word": "chick",
+          "meaning_ar": "كتكوت",
+          "speakable": true
+        },
+        {
+          "word": "lamb",
+          "meaning_ar": "لحم الخروف / خروف",
+          "speakable": true
+        },
+        {
+          "word": "tail",
+          "meaning_ar": "ذيل",
+          "speakable": true
+        },
+        {
+          "word": "feathers",
+          "meaning_ar": "ريش",
+          "speakable": true
+        },
+        {
+          "word": "wings",
+          "meaning_ar": "أجنحة",
+          "speakable": true
+        },
+        {
+          "word": "fur",
+          "meaning_ar": "فراء",
+          "speakable": true
+        },
+        {
+          "word": "horns",
+          "meaning_ar": "قرون",
+          "speakable": true
+        },
+        {
+          "word": "grass",
+          "meaning_ar": "عشب",
+          "speakable": true
+        },
+        {
+          "word": "grains",
+          "meaning_ar": "حبوب",
+          "speakable": true
+        },
+        {
+          "word": "plants",
+          "meaning_ar": "نباتات",
+          "speakable": true
+        },
+        {
+          "word": "carrots",
+          "meaning_ar": "جزر",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "A rabbit eats carrots.",
+          "meaning_ar": "الأرنب يأكل الجزر.",
+          "speakable": true
+        },
+        {
+          "text_en": "A sheep eats grass.",
+          "meaning_ar": "الخروف يأكل العشب.",
+          "speakable": true
+        },
+        {
+          "text_en": "A chicken eats grains.",
+          "meaning_ar": "الدجاج يأكل الحبوب.",
+          "speakable": true
+        },
+        {
+          "text_en": "A horse has a long tail.",
+          "meaning_ar": "للحصان ذيل طويل.",
+          "speakable": true
+        },
+        {
+          "text_en": "A duck has feathers and wings.",
+          "meaning_ar": "للبطة ريش وأجنحة.",
+          "speakable": true
+        },
+        {
+          "text_en": "A rabbit has beautiful fur.",
+          "meaning_ar": "للأرنب فراء جميل.",
+          "speakable": true
+        },
+        {
+          "text_en": "It has ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «الحيوانات الأليفة وحيوانات المزرعة».",
+          "speakable": true
+        },
+        {
+          "text_en": "A ... eats ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «الحيوانات الأليفة وحيوانات المزرعة».",
+          "speakable": true
+        },
+        {
+          "text_en": "The baby of a ... is a ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «الحيوانات الأليفة وحيوانات المزرعة».",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "rabbit",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "horse",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "goat",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "duck",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "chicken",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "hen",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "rabbit",
+            "rabit",
+            "rabbbit"
+          ],
+          "answer": "rabbit"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term3",
+      "unit_id": "u5",
+      "lesson_id": "u5_s1_l3"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u5_s1_l3"
+    }
+  }
+}

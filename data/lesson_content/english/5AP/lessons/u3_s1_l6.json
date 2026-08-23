@@ -1,0 +1,173 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term3",
+      "number": 3,
+      "title_ar": "الفصل الثالث",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u3",
+      "order": 3,
+      "title_ar": "العطل والسفر",
+      "title_en": "Holidays and Travelling"
+    },
+    "section": {
+      "id": "u3_s1",
+      "order": 1,
+      "title_ar": "العطل",
+      "title_en": "Holidays"
+    },
+    "lesson": {
+      "id": "u3_s1_l6",
+      "number": 6,
+      "number_in_section": 6,
+      "title": "I Learn and Enjoy",
+      "title_ar": "أتعلم وأستمتع",
+      "canonical_title": "I Learn and Enjoy"
+    }
+  },
+  "objectives": [
+    "يراجع التلميذ أسماء فصول السنة الأربعة.",
+    "يربط أوصاف الطقس بالصور المناسبة.",
+    "يسترجع مفردات سبق تعلمها في الوحدة.",
+    "يكمل كلمات ناقصة الحروف اعتمادًا على الصورة والسياق.",
+    "يميز العلاقة بين الفصل والطقس والنشاط."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: I Learn and Enjoy."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "water",
+          "meaning_ar": "ماء",
+          "speakable": true
+        },
+        {
+          "word": "journalist",
+          "meaning_ar": "صحفي",
+          "speakable": true
+        },
+        {
+          "word": "bridge",
+          "meaning_ar": "جسر",
+          "speakable": true
+        },
+        {
+          "word": "jeans",
+          "meaning_ar": "جينز",
+          "speakable": true
+        },
+        {
+          "word": "swimming",
+          "meaning_ar": "السباحة",
+          "speakable": true
+        },
+        {
+          "word": "winter",
+          "meaning_ar": "الشتاء",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "water",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "journalist",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "bridge",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "jeans",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "swimming",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "winter",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "water",
+            "waer",
+            "watter"
+          ],
+          "answer": "water"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع 6 كلمات/عبارات أساسية من هذا الدرس."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term3",
+      "unit_id": "u3",
+      "lesson_id": "u3_s1_l6"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u3_s1_l6"
+    }
+  }
+}

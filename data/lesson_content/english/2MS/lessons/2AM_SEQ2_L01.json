@@ -1,0 +1,231 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "2MS",
+    "level_name_ar": "السنة الثانية متوسط",
+    "level_name_en": "2nd Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq2",
+      "order": 2,
+      "title_ar": "أنا والتسوق",
+      "title_en": "Me and My Shopping"
+    },
+    "section": {
+      "id": "seq2",
+      "order": 2,
+      "title_ar": "أنا والتسوق",
+      "title_en": "Me and My Shopping"
+    },
+    "lesson": {
+      "id": "2AM_SEQ2_L01",
+      "number": 1,
+      "number_in_section": 1,
+      "title": "Countable Nouns / Uncountable Nouns",
+      "title_ar": "الأسماء المعدودة وغير المعدودة",
+      "canonical_title": "Countable Nouns / Uncountable Nouns"
+    }
+  },
+  "objectives": [
+    "Distinguish between countable and uncountable nouns.",
+    "Recognize that countable nouns can have singular and plural forms.",
+    "Recognize that common uncountable nouns normally do not take a plural form.",
+    "Use suitable containers, quantities and measures to make uncountable nouns countable."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Countable Nouns / Uncountable Nouns."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "quantity/container + of + uncountable noun",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "There is a bottle of milk on the table.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I drink a glass of water each morning.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Mum buys two litres of oil and one kilogram of meat.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "A slice of bread is good for you.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Dad drinks a cup of coffee before work.",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "Countable nouns can be counted.",
+          "speak_text": "Countable nouns can be counted."
+        },
+        {
+          "label": "",
+          "text": "Uncountable nouns cannot normally be counted as separate units.",
+          "speak_text": "Uncountable nouns cannot normally be counted as separate units."
+        },
+        {
+          "label": "",
+          "text": "a glass of water",
+          "speak_text": "a glass of water"
+        },
+        {
+          "label": "",
+          "text": "a bottle of oil",
+          "speak_text": "a bottle of oil"
+        },
+        {
+          "label": "",
+          "text": "a litre of milk",
+          "speak_text": "a litre of milk"
+        },
+        {
+          "label": "",
+          "text": "a slice of bread",
+          "speak_text": "a slice of bread"
+        },
+        {
+          "label": "",
+          "text": "one kilogram of sugar",
+          "speak_text": "one kilogram of sugar"
+        },
+        {
+          "label": "",
+          "text": "a cup of coffee",
+          "speak_text": "a cup of coffee"
+        },
+        {
+          "label": "",
+          "text": "three jars of jam",
+          "speak_text": "three jars of jam"
+        }
+      ],
+      "subtitle": "Listening and pronunciation"
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "There is ___ of milk on the table.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "I drink ___ of water each morning.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Mum buys ___ of oil.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "A ___ of bread is good for you.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Dad drinks ___ of coffee before work.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Which is correct?",
+          "options": [
+            "a slice of bread",
+            "a slice of water",
+            "a slice of oil"
+          ],
+          "answer": "a slice of bread"
+        },
+        {
+          "kind": "true_false",
+          "prompt": "Egg is a countable noun.",
+          "answer": true
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: a ___ of water",
+          "answer": "glass",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "2MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq2",
+      "lesson_id": "2AM_SEQ2_L01"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "2MS",
+      "lesson_id": "2AM_SEQ2_L01"
+    }
+  }
+}

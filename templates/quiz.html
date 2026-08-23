@@ -3,23 +3,24 @@
 {% block content %}
 <section class="page-hero"><div><h1>التمارين</h1><p dir="ltr" class="ta-speakable" data-speak="{{ lesson.lesson_title_en }}">{{ lesson.lesson_title_en }}</p></div><div class="alpha-guide alpha-{{ alpha_state or 'welcome' }}"><div class="alpha-bubble">{{ alpha_states.get(alpha_state or 'welcome', alpha_states.welcome) }}</div><img src="{{ url_for('static', filename=alpha_image_for_state(alpha_state or 'welcome')) }}" alt="Alpha AT"></div></section>
 <section class="section" id="teacherat-quiz-root">
-  {% if lesson.listening_prompts %}<div class="panel"><h2>تدريب الاستماع</h2>{% for item in lesson.listening_prompts %}<div class="question-card"><h3>{{ item.instruction_ar }}</h3><p class="foreign ta-speakable" dir="ltr" data-speak="{{ item.text_en }}">{{ item.text_en }}</p><button type="button" class="btn ghost ta-listen-btn" data-speak="{{ item.text_en }}">🔊 استمع</button></div>{% endfor %}</div>{% endif %}
+  {% if lesson.listening_prompts %}<div class="panel"><h2>تدريب الاستماع</h2>{% for item in lesson.listening_prompts %}<div class="question-card"><h3>{{ item.instruction_ar or item.instruction_en }}</h3><p class="foreign ta-speakable" dir="ltr" data-speak="{{ item.text_en }}">{{ item.text_en }}</p><button type="button" class="btn ghost ta-listen-btn" data-speak="{{ item.text_en }}">🔊 استمع</button></div>{% endfor %}</div>{% endif %}
   {% if questions %}<form method="post" class="quiz-form"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><h2>تمارين التصحيح الآلي</h2>
-    {% for question in questions %}<div class="question-card"><h3>{{ question.instruction_ar }}</h3>
-      {% if question.question_ar %}<p>{{ question.question_ar }}</p>{% endif %}
-      {% if question.sentence_en %}<p class="foreign ta-speakable" dir="ltr" data-speak="{{ question.sentence_en }}">{{ question.sentence_en }}</p>{% endif %}
-      {% if question.hint_ar %}<small>{{ question.hint_ar }}</small>{% endif %}
+    {% for question in questions %}<div class="question-card"><h3>{{ question.instruction_ar or question.instruction_en }}</h3>
+      {% set q_ar = question.question_ar|default('', true)|trim %}
+      {% set q_en = question.question_en|default('', true)|trim %}
+      {% set s_en = question.sentence_en|default('', true)|trim %}
+      {% if q_ar %}<p>{{ q_ar }}</p>{% elif q_en %}<p class="foreign ta-speakable" dir="ltr" data-speak="{{ q_en }}">{{ q_en }}</p>{% endif %}
+      {% if s_en and s_en != q_ar and s_en != q_en %}<p class="foreign ta-speakable" dir="ltr" data-speak="{{ s_en }}">{{ s_en }}</p>{% endif %}
+      {% if question.hint_ar or question.hint_en %}<small>{{ question.hint_ar or question.hint_en }}</small>{% endif %}
       {% if question.type in ["multiple_choice", "true_false", "matching"] %}<div class="options">{% for option in question.options %}<label><input type="radio" name="{{ question.id }}" value="{{ option }}" required><span dir="auto" class="ta-option-text">{{ option }}</span></label>{% endfor %}</div>
       {% elif question.type == "fill_blanks" %}<input class="text-answer" name="{{ question.id }}" placeholder="اكتب الإجابة هنا" required>{% endif %}
     </div>{% endfor %}<button class="btn primary" type="submit">تصحيح الإجابات</button></form>{% endif %}
-  {% if lesson.exercises and lesson.exercises.writing %}<div class="panel"><h2>تدريب الكتابة</h2>{% for item in lesson.exercises.writing %}<div class="question-card"><h3>{{ item.instruction_ar }}</h3><p dir="ltr" class="foreign ta-speakable" data-speak="{{ item.prompt_en }}">{{ item.prompt_en }}</p><input class="text-answer" placeholder="اكتب هنا للتدريب فقط"></div>{% endfor %}</div>{% endif %}
+  {% if lesson.exercises and lesson.exercises.writing %}<div class="panel"><h2>تدريب الكتابة</h2>{% for item in lesson.exercises.writing %}<div class="question-card"><h3>{{ item.instruction_ar or item.instruction_en }}</h3><p dir="ltr" class="foreign ta-speakable" data-speak="{{ item.prompt_en }}">{{ item.prompt_en }}</p><input class="text-answer" placeholder="اكتب هنا للتدريب فقط"></div>{% endfor %}</div>{% endif %}
   {% if lesson.achievements %}<div class="panel"><h2>الإنجازات</h2>{% for item in lesson.achievements %}<div class="question-card"><h3>{{ item.title_ar }}</h3><p>الشرط: {{ item.condition }}</p><p>النقاط الإضافية: {{ item.reward_points }}</p></div>{% endfor %}</div>{% endif %}
 </section>
 <style>.ta-speakable,.ta-option-text{cursor:pointer}</style>
 <script>
 function speakText(text){text=String(text||'').trim();if(!text||!(/[A-Za-z]/.test(text))||!('speechSynthesis' in window))return;const u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=.82;window.speechSynthesis.cancel();window.speechSynthesis.speak(u)}
-function teacherATEnglishParts(text){const m=String(text||'').match(/[A-Za-z][A-Za-z0-9'’/+-]*(?:\s+[A-Za-z][A-Za-z0-9'’/+-]*)*/g);return m?m.join('. '):''}
-document.querySelectorAll('#teacherat-quiz-root p,#teacherat-quiz-root strong,#teacherat-quiz-root span').forEach(el=>{if(el.closest('input,select,textarea')||el.classList.contains('ta-speakable')||el.classList.contains('ta-option-text'))return;const en=teacherATEnglishParts(el.textContent);if(en){el.classList.add('ta-speakable');el.dataset.speak=en;el.title='اضغط للاستماع'}});
 document.addEventListener('click',function(e){const b=e.target.closest('.ta-listen-btn');if(b){speakText(b.dataset.speak);return}const el=e.target.closest('.ta-speakable,.ta-option-text');if(el&&/[A-Za-z]/.test(el.dataset.speak||el.textContent))speakText(el.dataset.speak||el.textContent)});
 </script>
 {% endblock %}

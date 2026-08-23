@@ -21,8 +21,11 @@
   {% for item in results %}
   <div class="result-card {{ 'correct' if item.is_correct else 'wrong' }}">
     <strong>{{ 'إجابة صحيحة' if item.is_correct else 'إجابة تحتاج مراجعة' }}</strong>
-    {% if item.question.question_ar %}<p>{{ item.question.question_ar }}</p>{% endif %}
-    {% if item.question.sentence_en %}<p dir="ltr">{{ item.question.sentence_en }}</p>{% endif %}
+    {% set q_ar = item.question.question_ar|default('', true)|trim %}
+    {% set q_en = item.question.question_en|default('', true)|trim %}
+    {% set s_en = item.question.sentence_en|default('', true)|trim %}
+    {% if q_ar %}<p>{{ q_ar }}</p>{% elif q_en %}<p dir="ltr">{{ q_en }}</p>{% endif %}
+    {% if s_en and s_en != q_ar and s_en != q_en %}<p dir="ltr">{{ s_en }}</p>{% endif %}
     <p>إجابتك: <span dir="auto">{{ item.user_answer }}</span></p>
     <p>الإجابة الصحيحة: <span dir="auto">{{ item.correct_answer }}</span></p>
   </div>

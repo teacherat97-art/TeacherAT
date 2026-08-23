@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "teacherat_lesson_content_v1",
+  "title": "TeacherAT Canonical Lesson Content",
+  "type": "object",
+  "required": ["schema_version", "platform", "resource_type", "curriculum", "objectives", "content_blocks", "lesson_links"],
+  "properties": {
+    "schema_version": {"const": "teacherat_lesson_content_v1"},
+    "platform": {"const": "TeacherAT"},
+    "resource_type": {"const": "lesson_content"},
+    "curriculum": {
+      "type": "object",
+      "required": ["country", "subject", "level", "term", "sequence_or_unit", "lesson"],
+      "properties": {
+        "country": {"const": "Algeria"},
+        "subject": {"const": "English"},
+        "level": {"enum": ["3AP", "4AP", "5AP", "1MS", "2MS", "3MS", "4MS"]},
+        "term": {"type": "object", "required": ["id"]},
+        "sequence_or_unit": {"type": "object", "required": ["id", "order"]},
+        "section": {"type": ["object", "null"]},
+        "lesson": {
+          "type": "object",
+          "required": ["id", "number", "title", "canonical_title"],
+          "properties": {
+            "id": {"type": "string", "minLength": 1},
+            "number": {"type": ["integer", "number"]},
+            "title": {"type": "string", "minLength": 1},
+            "canonical_title": {"type": "string", "minLength": 1}
+          }
+        }
+      }
+    },
+    "objectives": {"type": "array", "items": {"type": "string"}},
+    "content_blocks": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["type"],
+        "properties": {
+          "type": {"enum": ["introduction", "vocabulary", "grammar", "language_focus", "structures", "examples", "reading", "listening", "dialogue", "speaking", "writing", "phonics", "pronunciation", "handwriting", "skills", "note", "table", "mini_practice", "summary"]}
+        }
+      }
+    },
+    "lesson_links": {
+      "type": "object",
+      "required": ["educational_tool", "educational_games"],
+      "properties": {
+        "educational_tool": {"type": "object", "required": ["available"]},
+        "educational_games": {"type": "object", "required": ["available"]}
+      }
+    }
+  }
+}

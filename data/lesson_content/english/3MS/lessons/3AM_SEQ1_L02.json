@@ -1,0 +1,497 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "3MS",
+    "level_name_ar": "السنة الثالثة متوسط",
+    "level_name_en": "3rd Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "title_en": "Me, My Abilities, My Interests and My Personality"
+    },
+    "section": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "title_en": "Me, My Abilities, My Interests and My Personality"
+    },
+    "lesson": {
+      "id": "3AM_SEQ1_L02",
+      "number": 2,
+      "number_in_section": 2,
+      "title": "The Present Simple Tense",
+      "title_ar": "زمن المضارع البسيط",
+      "canonical_title": "The Present Simple Tense"
+    }
+  },
+  "objectives": [
+    "Use the present simple to talk about regular activities and general truths.",
+    "Form affirmative present simple sentences correctly.",
+    "Use the third-person singular -s with he, she and it.",
+    "Form negative sentences with don't and doesn't.",
+    "Form questions with do and does.",
+    "Use common frequency expressions with the present simple.",
+    "Transform affirmative sentences into negative and interrogative forms."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: The Present Simple Tense."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "repair cars",
+          "meaning_ar": "يصلح السيارات",
+          "speakable": true
+        },
+        {
+          "word": "go to school",
+          "meaning_ar": "يذهب إلى المدرسة",
+          "speakable": true
+        },
+        {
+          "word": "go running",
+          "meaning_ar": "يذهب للجري",
+          "speakable": true
+        },
+        {
+          "word": "play video games",
+          "meaning_ar": "يلعب ألعاب الفيديو",
+          "speakable": true
+        },
+        {
+          "word": "leave school",
+          "meaning_ar": "يغادر المدرسة",
+          "speakable": true
+        },
+        {
+          "word": "make bread",
+          "meaning_ar": "يصنع الخبز",
+          "speakable": true
+        },
+        {
+          "word": "watch action films",
+          "meaning_ar": "يشاهد أفلام الحركة",
+          "speakable": true
+        },
+        {
+          "word": "practice volleyball",
+          "meaning_ar": "يمارس الكرة الطائرة",
+          "speakable": true
+        },
+        {
+          "word": "arrive at school",
+          "meaning_ar": "يصل إلى المدرسة",
+          "speakable": true
+        },
+        {
+          "word": "play chess",
+          "meaning_ar": "يلعب الشطرنج",
+          "speakable": true
+        },
+        {
+          "word": "eat vegetables",
+          "meaning_ar": "يأكل الخضروات",
+          "speakable": true
+        },
+        {
+          "word": "build houses",
+          "meaning_ar": "يبني المنازل",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "repair cars",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "go to school",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "go running",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "play video games",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "leave school",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "make bread",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "watch action films",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "practice volleyball",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "arrive at school",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "play chess",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "eat vegetables",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "build houses",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Present Simple",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "regular activities and habits",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Examples",
+          "text": "I walk to school every day.",
+          "speak_text": "I walk to school every day."
+        },
+        {
+          "label": "Examples",
+          "text": "They play chess on Saturdays.",
+          "speak_text": "They play chess on Saturdays."
+        },
+        {
+          "label": "Uses",
+          "text": "Use: facts and general truths",
+          "speak_text": "facts and general truths"
+        },
+        {
+          "label": "Examples",
+          "text": "Plants need water.",
+          "speak_text": "Plants need water."
+        },
+        {
+          "label": "Examples",
+          "text": "The sun rises in the east.",
+          "speak_text": "The sun rises in the east."
+        },
+        {
+          "label": "Patterns",
+          "text": "I/You/We/They + base verb.",
+          "speak_text": "I/You/We/They + base verb."
+        },
+        {
+          "label": "Patterns",
+          "text": "He/She/It + verb + s.",
+          "speak_text": "He/She/It + verb + s."
+        },
+        {
+          "label": "Examples",
+          "text": "I like music.",
+          "speak_text": "I like music."
+        },
+        {
+          "label": "Examples",
+          "text": "We play chess.",
+          "speak_text": "We play chess."
+        },
+        {
+          "label": "Examples",
+          "text": "She likes music.",
+          "speak_text": "She likes music."
+        },
+        {
+          "label": "Examples",
+          "text": "A mechanic repairs cars.",
+          "speak_text": "A mechanic repairs cars."
+        },
+        {
+          "label": "Rule note",
+          "text": "With he, she or it, the verb normally takes -s in the affirmative form.",
+          "speak_text": "With he, she or it, the verb normally takes -s in the affirmative form."
+        },
+        {
+          "label": "Patterns",
+          "text": "I/You/We/They + don't + base verb.",
+          "speak_text": "I/You/We/They + don't + base verb."
+        },
+        {
+          "label": "Patterns",
+          "text": "He/She/It + doesn't + base verb.",
+          "speak_text": "He/She/It + doesn't + base verb."
+        },
+        {
+          "label": "Examples",
+          "text": "They don't like music.",
+          "speak_text": "They don't like music."
+        },
+        {
+          "label": "Examples",
+          "text": "She doesn't like music.",
+          "speak_text": "She doesn't like music."
+        },
+        {
+          "label": "Examples",
+          "text": "Nabil doesn't play video games.",
+          "speak_text": "Nabil doesn't play video games."
+        },
+        {
+          "label": "Rule note",
+          "text": "After don't or doesn't, use the base form of the verb.",
+          "speak_text": "After don't or doesn't, use the base form of the verb."
+        },
+        {
+          "label": "Patterns",
+          "text": "Do + I/you/we/they + base verb?",
+          "speak_text": "Do + I/you/we/they + base verb?"
+        },
+        {
+          "label": "Patterns",
+          "text": "Does + he/she/it + base verb?",
+          "speak_text": "Does + he/she/it + base verb?"
+        },
+        {
+          "label": "Examples",
+          "text": "Do you play chess?",
+          "speak_text": "Do you play chess?"
+        },
+        {
+          "label": "Examples",
+          "text": "Does she like music?",
+          "speak_text": "Does she like music?"
+        },
+        {
+          "label": "Examples",
+          "text": "When do you go running?",
+          "speak_text": "When do you go running?"
+        },
+        {
+          "label": "Rule note",
+          "text": "After do or does, use the base form of the verb.",
+          "speak_text": "After do or does, use the base form of the verb."
+        }
+      ],
+      "subtitle": "Grammar"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "Key words and expressions",
+          "speak_text": "Key words and expressions"
+        },
+        {
+          "label": "Items",
+          "text": "always",
+          "speak_text": "always"
+        },
+        {
+          "label": "Items",
+          "text": "usually",
+          "speak_text": "usually"
+        },
+        {
+          "label": "Items",
+          "text": "often",
+          "speak_text": "often"
+        },
+        {
+          "label": "Items",
+          "text": "regularly",
+          "speak_text": "regularly"
+        },
+        {
+          "label": "Items",
+          "text": "rarely",
+          "speak_text": "rarely"
+        },
+        {
+          "label": "Items",
+          "text": "never",
+          "speak_text": "never"
+        },
+        {
+          "label": "Items",
+          "text": "once a week",
+          "speak_text": "once a week"
+        },
+        {
+          "label": "Items",
+          "text": "five times a week",
+          "speak_text": "five times a week"
+        },
+        {
+          "label": "Items",
+          "text": "every day",
+          "speak_text": "every day"
+        },
+        {
+          "label": "Items",
+          "text": "every Saturday",
+          "speak_text": "every Saturday"
+        },
+        {
+          "label": "Examples",
+          "text": "I always go to school on foot.",
+          "speak_text": "I always go to school on foot."
+        },
+        {
+          "label": "Examples",
+          "text": "Our English teacher always arrives early.",
+          "speak_text": "Our English teacher always arrives early."
+        },
+        {
+          "label": "Examples",
+          "text": "We practice sport twice a week.",
+          "speak_text": "We practice sport twice a week."
+        }
+      ],
+      "subtitle": "Frequency language"
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "repair cars",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "go to school",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "go running",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "play video games",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "leave school",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "make bread",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "A baker ___ bread every morning.",
+          "options": [
+            "make",
+            "makes",
+            "don't make"
+          ],
+          "answer": "makes"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Correct the mistake: A mechanic repair cars.",
+          "answer": "A mechanic repairs cars.",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "3MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq1",
+      "lesson_id": "3AM_SEQ1_L02"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "3MS",
+      "lesson_id": "3AM_SEQ1_L02"
+    }
+  }
+}

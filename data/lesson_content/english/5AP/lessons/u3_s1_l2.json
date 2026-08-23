@@ -1,0 +1,180 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term3",
+      "number": 3,
+      "title_ar": "الفصل الثالث",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u3",
+      "order": 3,
+      "title_ar": "العطل والسفر",
+      "title_en": "Holidays and Travelling"
+    },
+    "section": {
+      "id": "u3_s1",
+      "order": 1,
+      "title_ar": "العطل",
+      "title_en": "Holidays"
+    },
+    "lesson": {
+      "id": "u3_s1_l2",
+      "number": 2,
+      "number_in_section": 2,
+      "title": "I Read and Interact",
+      "title_ar": "أقرأ وأتفاعل",
+      "canonical_title": "I Read and Interact"
+    }
+  },
+  "objectives": [
+    "يقرأ التلميذ نصًا قصيرًا عن رحلة شتوية ويفهم تفاصيله الأساسية.",
+    "يستخرج من النص: season, weather, destination, means of transport, activity.",
+    "يتعرف على الفصول الأربعة وأوصاف الطقس المرتبطة بها.",
+    "يربط وجهات جزائرية بأنشطة عطلة مناسبة.",
+    "يستعمل تراكيب: Where are we going for … holidays? / We are going to …",
+    "يتحدث بصورة بسيطة عن خطط العطلة والأنشطة."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ النص بهدوء، ركّز على الفكرة العامة والتفاصيل، ثم راجع الكلمات والتراكيب التي تساعدك على الفهم.",
+      "text_en": "Today you will study: I Read and Interact."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "going to the beach",
+          "meaning_ar": "الذهاب إلى الشاطئ",
+          "speakable": true
+        },
+        {
+          "word": "building sandcastles",
+          "meaning_ar": "بناء قلاع رملية",
+          "speakable": true
+        },
+        {
+          "word": "visiting monuments",
+          "meaning_ar": "زيارة المعالم",
+          "speakable": true
+        },
+        {
+          "word": "camping in the mountains",
+          "meaning_ar": "التخييم في الجبال",
+          "speakable": true
+        },
+        {
+          "word": "meeting friends",
+          "meaning_ar": "لقاء الأصدقاء",
+          "speakable": true
+        },
+        {
+          "word": "taking photos",
+          "meaning_ar": "التقاط الصور",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "Read and Understand",
+      "text_en": "It is winter. My family is going to the mountains by bus. The weather is cold and snowy. We are staying in a small hotel. I am taking photos and enjoying the snow."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "going to the beach",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "building sandcastles",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "visiting monuments",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "camping in the mountains",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "meeting friends",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "taking photos",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "going to the beach",
+            "going to he beach",
+            "going to tthe beach"
+          ],
+          "answer": "going to the beach"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع 6 كلمات/عبارات أساسية من هذا الدرس."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term3",
+      "unit_id": "u3",
+      "lesson_id": "u3_s1_l2"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u3_s1_l2"
+    }
+  }
+}

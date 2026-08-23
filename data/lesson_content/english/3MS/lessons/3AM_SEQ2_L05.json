@@ -1,0 +1,566 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "3MS",
+    "level_name_ar": "السنة الثالثة متوسط",
+    "level_name_en": "3rd Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq2",
+      "order": 2,
+      "title_ar": "أنا وأنماط الحياة",
+      "title_en": "Me and Lifestyles"
+    },
+    "section": {
+      "id": "seq2",
+      "order": 2,
+      "title_ar": "أنا وأنماط الحياة",
+      "title_en": "Me and Lifestyles"
+    },
+    "lesson": {
+      "id": "3AM_SEQ2_L05",
+      "number": 5,
+      "number_in_section": 5,
+      "title": "Pronunciation: Vowel Sounds and Silent Letters",
+      "title_ar": "النطق: أصوات حروف العلة والحروف الصامتة",
+      "canonical_title": "Pronunciation: Vowel Sounds and Silent Letters"
+    }
+  },
+  "objectives": [
+    "Recognize and pronounce the target short and long vowel sounds.",
+    "Classify words according to their vowel sound.",
+    "Recognize common silent letters in English words.",
+    "Distinguish between pronounced and silent letters in familiar words."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "استمع إلى الأمثلة، ركز على الصوت أو النبرة المستهدفة، ثم قارن الكلمات والجمل قبل التدريب القصير.",
+      "text_en": "Today you will study: Pronunciation: Vowel Sounds and Silent Letters."
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Sound",
+          "text": "/ʌ/",
+          "speak_text": ""
+        },
+        {
+          "label": "Examples",
+          "text": "fun",
+          "speak_text": "fun"
+        },
+        {
+          "label": "Examples",
+          "text": "but",
+          "speak_text": "but"
+        },
+        {
+          "label": "Examples",
+          "text": "club",
+          "speak_text": "club"
+        },
+        {
+          "label": "Examples",
+          "text": "cut",
+          "speak_text": "cut"
+        },
+        {
+          "label": "Examples",
+          "text": "come",
+          "speak_text": "come"
+        },
+        {
+          "label": "Sound",
+          "text": "/æ/",
+          "speak_text": ""
+        },
+        {
+          "label": "Examples",
+          "text": "cap",
+          "speak_text": "cap"
+        },
+        {
+          "label": "Examples",
+          "text": "match",
+          "speak_text": "match"
+        },
+        {
+          "label": "Examples",
+          "text": "cat",
+          "speak_text": "cat"
+        },
+        {
+          "label": "Examples",
+          "text": "sad",
+          "speak_text": "sad"
+        },
+        {
+          "label": "Examples",
+          "text": "hand",
+          "speak_text": "hand"
+        },
+        {
+          "label": "Sound",
+          "text": "/e/",
+          "speak_text": "/e/"
+        },
+        {
+          "label": "Examples",
+          "text": "red",
+          "speak_text": "red"
+        },
+        {
+          "label": "Examples",
+          "text": "head",
+          "speak_text": "head"
+        },
+        {
+          "label": "Examples",
+          "text": "said",
+          "speak_text": "said"
+        },
+        {
+          "label": "Examples",
+          "text": "many",
+          "speak_text": "many"
+        },
+        {
+          "label": "Examples",
+          "text": "friend",
+          "speak_text": "friend"
+        },
+        {
+          "label": "Sound",
+          "text": "/ʊ/",
+          "speak_text": ""
+        },
+        {
+          "label": "Examples",
+          "text": "foot",
+          "speak_text": "foot"
+        },
+        {
+          "label": "Examples",
+          "text": "put",
+          "speak_text": "put"
+        },
+        {
+          "label": "Examples",
+          "text": "book",
+          "speak_text": "book"
+        },
+        {
+          "label": "Examples",
+          "text": "look",
+          "speak_text": "look"
+        },
+        {
+          "label": "Sound",
+          "text": "/ə/",
+          "speak_text": ""
+        },
+        {
+          "label": "Examples",
+          "text": "about",
+          "speak_text": "about"
+        },
+        {
+          "label": "Examples",
+          "text": "avoid",
+          "speak_text": "avoid"
+        },
+        {
+          "label": "Examples",
+          "text": "ruler",
+          "speak_text": "ruler"
+        },
+        {
+          "label": "Examples",
+          "text": "brother",
+          "speak_text": "brother"
+        },
+        {
+          "label": "Examples",
+          "text": "smaller",
+          "speak_text": "smaller"
+        },
+        {
+          "label": "Sound",
+          "text": "/uː/",
+          "speak_text": "/uː/"
+        },
+        {
+          "label": "Examples",
+          "text": "cool",
+          "speak_text": "cool"
+        },
+        {
+          "label": "Examples",
+          "text": "juice",
+          "speak_text": "juice"
+        },
+        {
+          "label": "Examples",
+          "text": "food",
+          "speak_text": "food"
+        },
+        {
+          "label": "Examples",
+          "text": "blue",
+          "speak_text": "blue"
+        },
+        {
+          "label": "Sound",
+          "text": "/ɜː/",
+          "speak_text": ""
+        },
+        {
+          "label": "Examples",
+          "text": "hurt",
+          "speak_text": "hurt"
+        },
+        {
+          "label": "Examples",
+          "text": "first",
+          "speak_text": "first"
+        },
+        {
+          "label": "Examples",
+          "text": "third",
+          "speak_text": "third"
+        },
+        {
+          "label": "Examples",
+          "text": "girl",
+          "speak_text": "girl"
+        },
+        {
+          "label": "Letter",
+          "text": "w",
+          "speak_text": "w"
+        },
+        {
+          "label": "Examples",
+          "text": "answer",
+          "speak_text": "answer"
+        },
+        {
+          "label": "Examples",
+          "text": "write",
+          "speak_text": "write"
+        },
+        {
+          "label": "Examples",
+          "text": "wrong",
+          "speak_text": "wrong"
+        },
+        {
+          "label": "Examples",
+          "text": "who",
+          "speak_text": "who"
+        },
+        {
+          "label": "Examples",
+          "text": "wrinkle",
+          "speak_text": "wrinkle"
+        },
+        {
+          "label": "Letter",
+          "text": "t",
+          "speak_text": "t"
+        },
+        {
+          "label": "Examples",
+          "text": "listen",
+          "speak_text": "listen"
+        },
+        {
+          "label": "Examples",
+          "text": "fasten",
+          "speak_text": "fasten"
+        },
+        {
+          "label": "Examples",
+          "text": "castle",
+          "speak_text": "castle"
+        },
+        {
+          "label": "Examples",
+          "text": "whistle",
+          "speak_text": "whistle"
+        },
+        {
+          "label": "Examples",
+          "text": "mustn't",
+          "speak_text": "mustn't"
+        },
+        {
+          "label": "Letter",
+          "text": "k",
+          "speak_text": "k"
+        },
+        {
+          "label": "Examples",
+          "text": "know",
+          "speak_text": "know"
+        },
+        {
+          "label": "Examples",
+          "text": "knot",
+          "speak_text": "knot"
+        },
+        {
+          "label": "Examples",
+          "text": "knife",
+          "speak_text": "knife"
+        },
+        {
+          "label": "Examples",
+          "text": "knock",
+          "speak_text": "knock"
+        },
+        {
+          "label": "Examples",
+          "text": "knee",
+          "speak_text": "knee"
+        },
+        {
+          "label": "Examples",
+          "text": "knob",
+          "speak_text": "knob"
+        },
+        {
+          "label": "Letter",
+          "text": "h",
+          "speak_text": "h"
+        },
+        {
+          "label": "Examples",
+          "text": "honest",
+          "speak_text": "honest"
+        },
+        {
+          "label": "Examples",
+          "text": "hour",
+          "speak_text": "hour"
+        },
+        {
+          "label": "Examples",
+          "text": "mechanic",
+          "speak_text": "mechanic"
+        },
+        {
+          "label": "Examples",
+          "text": "white",
+          "speak_text": "white"
+        },
+        {
+          "label": "Examples",
+          "text": "school",
+          "speak_text": "school"
+        },
+        {
+          "label": "Examples",
+          "text": "when",
+          "speak_text": "when"
+        },
+        {
+          "label": "Letter",
+          "text": "l",
+          "speak_text": "l"
+        },
+        {
+          "label": "Examples",
+          "text": "walk",
+          "speak_text": "walk"
+        },
+        {
+          "label": "Examples",
+          "text": "should",
+          "speak_text": "should"
+        },
+        {
+          "label": "Examples",
+          "text": "could",
+          "speak_text": "could"
+        },
+        {
+          "label": "Examples",
+          "text": "half",
+          "speak_text": "half"
+        },
+        {
+          "label": "Examples",
+          "text": "calm",
+          "speak_text": "calm"
+        },
+        {
+          "label": "Letter",
+          "text": "gh",
+          "speak_text": "gh"
+        },
+        {
+          "label": "Examples",
+          "text": "night",
+          "speak_text": "night"
+        },
+        {
+          "label": "Examples",
+          "text": "high",
+          "speak_text": "high"
+        },
+        {
+          "label": "Examples",
+          "text": "height",
+          "speak_text": "height"
+        },
+        {
+          "label": "Examples",
+          "text": "ought",
+          "speak_text": "ought"
+        },
+        {
+          "label": "Examples",
+          "text": "right",
+          "speak_text": "right"
+        },
+        {
+          "label": "Examples",
+          "text": "through",
+          "speak_text": "through"
+        },
+        {
+          "label": "Letter",
+          "text": "n",
+          "speak_text": "n"
+        },
+        {
+          "label": "Examples",
+          "text": "column",
+          "speak_text": "column"
+        },
+        {
+          "label": "Examples",
+          "text": "autumn",
+          "speak_text": "autumn"
+        },
+        {
+          "label": "Letter",
+          "text": "u",
+          "speak_text": "u"
+        },
+        {
+          "label": "Examples",
+          "text": "guitar",
+          "speak_text": "guitar"
+        },
+        {
+          "label": "Examples",
+          "text": "guess",
+          "speak_text": "guess"
+        },
+        {
+          "label": "Examples",
+          "text": "build",
+          "speak_text": "build"
+        },
+        {
+          "label": "Examples",
+          "text": "biscuit",
+          "speak_text": "biscuit"
+        },
+        {
+          "label": "Examples",
+          "text": "guide",
+          "speak_text": "guide"
+        },
+        {
+          "label": "Letter",
+          "text": "d",
+          "speak_text": "d"
+        },
+        {
+          "label": "Examples",
+          "text": "Wednesday",
+          "speak_text": "Wednesday"
+        },
+        {
+          "label": "Examples",
+          "text": "handsome",
+          "speak_text": "handsome"
+        },
+        {
+          "label": "Examples",
+          "text": "sandwich",
+          "speak_text": "sandwich"
+        }
+      ],
+      "subtitle": "Pronunciation focus"
+    },
+    {
+      "type": "pronunciation",
+      "title_ar": "النطق",
+      "title_en": "Pronunciation",
+      "text_en": "Pronunciation: Vowel Sounds and Silent Letters",
+      "speakable": false,
+      "items": []
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Which letter is silent in “wrong”?",
+          "options": [
+            "w",
+            "r",
+            "g"
+          ],
+          "answer": "w"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع أهداف الدرس والأمثلة الأساسية قبل الانتقال إلى التدريب."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "3MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq2",
+      "lesson_id": "3AM_SEQ2_L05"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "3MS",
+      "lesson_id": "3AM_SEQ2_L05"
+    }
+  }
+}

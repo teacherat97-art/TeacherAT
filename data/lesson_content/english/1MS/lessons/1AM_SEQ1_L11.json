@@ -1,0 +1,258 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "1MS",
+    "level_name_ar": "السنة الأولى متوسط",
+    "level_name_en": "1st Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "العادات والتفضيلات",
+      "title_en": "Habits and Preferences"
+    },
+    "section": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "العادات والتفضيلات",
+      "title_en": "Habits and Preferences"
+    },
+    "lesson": {
+      "id": "1AM_SEQ1_L11",
+      "number": 11,
+      "number_in_section": 11,
+      "title": "Present Simple Tense",
+      "title_ar": "زمن المضارع البسيط",
+      "canonical_title": "Present Simple Tense"
+    }
+  },
+  "objectives": [
+    "Understand a short text about a morning routine.",
+    "Use the present simple to describe habits and preferences.",
+    "Form affirmative and negative sentences in the present simple.",
+    "Form yes/no and WH- questions with do and does.",
+    "Use be and have correctly in the present simple.",
+    "Apply third-person singular spelling rules."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Present Simple Tense."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Every morning, Karim gets up early. First, he washes his face. Then, he has breakfast and brushes his teeth. After that, he gets dressed and goes to school. He is never late for school.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "We use the present simple to describe habits and preferences.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Usually add -s",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "play → plays",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "cook → cooks",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Add -es after s, z, o, x, sh, ch",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "go → goes",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "wash → washes",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "watch → watches",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "consonant + y → ies",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "study → studies",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Does she study English?",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "Karim's Morning Routine",
+          "speak_text": "Karim's Morning Routine"
+        },
+        {
+          "label": "Sequence",
+          "text": "Karim gets up early and washes his face.",
+          "speak_text": "Karim gets up early and washes his face."
+        },
+        {
+          "label": "Sequence",
+          "text": "He has breakfast and brushes his teeth.",
+          "speak_text": "He has breakfast and brushes his teeth."
+        },
+        {
+          "label": "Sequence",
+          "text": "He gets dressed and goes to school.",
+          "speak_text": "He gets dressed and goes to school."
+        },
+        {
+          "label": "Sequence",
+          "text": "He is never late for school.",
+          "speak_text": "He is never late for school."
+        }
+      ],
+      "subtitle": "Reading"
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "Karim's Morning Routine",
+      "text_en": "Every morning, Karim gets up early. First, he washes his face. Then, he has breakfast and brushes his teeth. After that, he gets dressed and goes to school. He is never late for school.",
+      "speakable": true
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Every morning, Karim gets up early. First, he washes his face. Then, he has breakfast and brushes his teeth. After that, he gets dressed and goes to school. He is never late for school.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Does she study English?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "I (am/is) at home.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "You (have/has) rice and fish for lunch.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "They (is/are) in the house.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Sara always (have/has) toast and milk for breakfast.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "I ___ at home.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": "am"
+        },
+        {
+          "kind": "true_false",
+          "prompt": "We use the present simple to describe habits and preferences.",
+          "answer": true
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: What ___ Adel do in the morning?",
+          "answer": "does",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "1MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq1",
+      "lesson_id": "1AM_SEQ1_L11"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "1MS",
+      "lesson_id": "1AM_SEQ1_L11"
+    }
+  }
+}

@@ -1,0 +1,466 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "2MS",
+    "level_name_ar": "السنة الثانية متوسط",
+    "level_name_en": "2nd Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq2",
+      "order": 2,
+      "title_ar": "أنا والتسوق",
+      "title_en": "Me and My Shopping"
+    },
+    "section": {
+      "id": "seq2",
+      "order": 2,
+      "title_ar": "أنا والتسوق",
+      "title_en": "Me and My Shopping"
+    },
+    "lesson": {
+      "id": "2AM_SEQ2_L07",
+      "number": 7,
+      "number_in_section": 7,
+      "title": "Reading: This Is My Town",
+      "title_ar": "قراءة: هذه مدينتي",
+      "canonical_title": "Reading: This Is My Town"
+    }
+  },
+  "objectives": [
+    "Understand a short descriptive text about a town.",
+    "Locate places on a simple town plan using spatial relationships.",
+    "Recognize equivalent words such as old/ancient, called/named, each/every and next to/near.",
+    "Use adjectives of shape: rectangular, circular, oval and cubic.",
+    "Distinguish pronounced and silent r in familiar words.",
+    "Reorder words to produce a coherent paragraph describing a village."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Reading: This Is My Town."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "old",
+          "meaning_ar": "قديم",
+          "speakable": true
+        },
+        {
+          "word": "called",
+          "meaning_ar": "يُسمى",
+          "speakable": true
+        },
+        {
+          "word": "each",
+          "meaning_ar": "كل واحد",
+          "speakable": true
+        },
+        {
+          "word": "next to",
+          "meaning_ar": "بجانب",
+          "speakable": true
+        },
+        {
+          "word": "square",
+          "meaning_ar": "ساحة",
+          "speakable": true
+        },
+        {
+          "word": "market",
+          "meaning_ar": "سوق",
+          "speakable": true
+        },
+        {
+          "word": "museum",
+          "meaning_ar": "متحف",
+          "speakable": true
+        },
+        {
+          "word": "hotel",
+          "meaning_ar": "فندق",
+          "speakable": true
+        },
+        {
+          "word": "restaurant",
+          "meaning_ar": "مطعم",
+          "speakable": true
+        },
+        {
+          "word": "bookshop",
+          "meaning_ar": "مكتبة لبيع الكتب",
+          "speakable": true
+        },
+        {
+          "word": "bank",
+          "meaning_ar": "بنك",
+          "speakable": true
+        },
+        {
+          "word": "cinema",
+          "meaning_ar": "سينما",
+          "speakable": true
+        },
+        {
+          "word": "park",
+          "meaning_ar": "حديقة",
+          "speakable": true
+        },
+        {
+          "word": "toy store",
+          "meaning_ar": "متجر ألعاب",
+          "speakable": true
+        },
+        {
+          "word": "in the town centre",
+          "meaning_ar": "في وسط المدينة",
+          "speakable": true
+        },
+        {
+          "word": "at the end of",
+          "meaning_ar": "في نهاية",
+          "speakable": true
+        },
+        {
+          "word": "opposite",
+          "meaning_ar": "مقابل",
+          "speakable": true
+        },
+        {
+          "word": "between",
+          "meaning_ar": "بين",
+          "speakable": true
+        },
+        {
+          "word": "on the other side",
+          "meaning_ar": "على الجانب الآخر",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "This Is My Town",
+          "speak_text": "This Is My Town"
+        },
+        {
+          "label": "Central place",
+          "text": "Market Square",
+          "speak_text": "Market Square"
+        },
+        {
+          "label": "Museum location",
+          "text": "at the end of Market Square",
+          "speak_text": "at the end of Market Square"
+        },
+        {
+          "label": "Hotel location",
+          "text": "in Main Street, opposite Market Square and next to the restaurant",
+          "speak_text": "in Main Street, opposite Market Square and next to the restaurant"
+        },
+        {
+          "label": "Bookshop location",
+          "text": "between the bank and the cinema",
+          "speak_text": "between the bank and the cinema"
+        },
+        {
+          "label": "Park location",
+          "text": "next to the toy store",
+          "speak_text": "next to the toy store"
+        }
+      ],
+      "subtitle": "Reading"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Focus",
+          "text": "pronounced r and silent r",
+          "speak_text": "pronounced r and silent r"
+        },
+        {
+          "label": "Rule summary",
+          "text": "The letter r is pronounced when it is followed by a vowel sound in the same word.",
+          "speak_text": "The letter r is pronounced when it is followed by a vowel sound in the same word."
+        },
+        {
+          "label": "Rule summary",
+          "text": "In the non-rhotic pronunciation model used in this lesson, r is silent before a consonant or at the end of a word when no following vowel links to it.",
+          "speak_text": "In the non-rhotic pronunciation model used in this lesson, r is silent before a consonant or at the end of a word when no following vowel links to it."
+        },
+        {
+          "label": "Practice",
+          "text": "market",
+          "speak_text": "market"
+        },
+        {
+          "label": "Practice",
+          "text": "here",
+          "speak_text": "here"
+        },
+        {
+          "label": "Practice",
+          "text": "very",
+          "speak_text": "very"
+        },
+        {
+          "label": "Practice",
+          "text": "store",
+          "speak_text": "store"
+        }
+      ],
+      "subtitle": "Pronunciation"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Task",
+          "text": "Reorder words to write a meaningful paragraph about a village.",
+          "speak_text": "Reorder words to write a meaningful paragraph about a village."
+        },
+        {
+          "label": "Word groups",
+          "text": "I / live / in / a / small / village",
+          "speak_text": "I / live / in / a / small / village"
+        },
+        {
+          "label": "Word groups",
+          "text": "It / is / quiet / and / nice",
+          "speak_text": "It / is / quiet / and / nice"
+        },
+        {
+          "label": "Word groups",
+          "text": "There / are / not / many / people / in / my / village",
+          "speak_text": "There / are / not / many / people / in / my / village"
+        },
+        {
+          "label": "Word groups",
+          "text": "There / are / not / many / cars / too",
+          "speak_text": "There / are / not / many / cars / too"
+        },
+        {
+          "label": "Word groups",
+          "text": "I / get up / early / because / there / is / a lot / of / work / to do",
+          "speak_text": "I / get up / early / because / there / is / a lot / of / work / to do"
+        },
+        {
+          "label": "Word groups",
+          "text": "quiet = calm",
+          "speak_text": "quiet = calm"
+        },
+        {
+          "label": "Model paragraph",
+          "text": "I live in a small village. It is quiet and nice. There are not many people in my village. There are not many cars, too. I get up early because there is a lot of work to do.",
+          "speak_text": "I live in a small village. It is quiet and nice. There are not many people in my village. There are not many cars, too. I get up early because there is a lot of work to do."
+        }
+      ],
+      "subtitle": "Writing"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "Market Square",
+          "speak_text": "Market Square"
+        },
+        {
+          "label": "",
+          "text": "museum",
+          "speak_text": "museum"
+        },
+        {
+          "label": "",
+          "text": "hotel",
+          "speak_text": "hotel"
+        },
+        {
+          "label": "",
+          "text": "restaurant",
+          "speak_text": "restaurant"
+        },
+        {
+          "label": "",
+          "text": "bookshop",
+          "speak_text": "bookshop"
+        },
+        {
+          "label": "",
+          "text": "bank",
+          "speak_text": "bank"
+        },
+        {
+          "label": "",
+          "text": "cinema",
+          "speak_text": "cinema"
+        },
+        {
+          "label": "",
+          "text": "park",
+          "speak_text": "park"
+        },
+        {
+          "label": "",
+          "text": "toy store",
+          "speak_text": "toy store"
+        },
+        {
+          "label": "",
+          "text": "opposite",
+          "speak_text": "opposite"
+        },
+        {
+          "label": "",
+          "text": "next to",
+          "speak_text": "next to"
+        },
+        {
+          "label": "",
+          "text": "between",
+          "speak_text": "between"
+        },
+        {
+          "label": "",
+          "text": "rectangular",
+          "speak_text": "rectangular"
+        },
+        {
+          "label": "",
+          "text": "circular",
+          "speak_text": "circular"
+        },
+        {
+          "label": "",
+          "text": "oval",
+          "speak_text": "oval"
+        },
+        {
+          "label": "",
+          "text": "cubic",
+          "speak_text": "cubic"
+        }
+      ],
+      "subtitle": "Listening and pronunciation"
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "This Is My Town",
+      "text_en": "Our town is old. In the centre, there is a square called Market Square because a market takes place there every morning. A museum stands at one end of the square and contains old photographs of the town. In Main Street, the hotel is opposite Market Square and next to the restaurant. The bookshop is between the bank and the cinema. On the other side, there is a park next to the toy store.",
+      "speakable": true
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Our town is old. In the centre, there is a square called Market Square because a market takes place there every morning. A museum stands at one end of the square and contains old photographs of the town. In Main Street, the hotel is opposite Market Square and next to the restaurant. The bookshop is between the bank and the cinema. On the other side, there is a park next to the toy store.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "old",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "called",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "each",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "next to",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "market",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Why is the square called Market Square?",
+          "options": [
+            "Because there is a market there every morning",
+            "Because the museum is there",
+            "Because it is next to the cinema"
+          ],
+          "answer": "Because there is a market there every morning"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "2MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq2",
+      "lesson_id": "2AM_SEQ2_L07"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "2MS",
+      "lesson_id": "2AM_SEQ2_L07"
+    }
+  }
+}

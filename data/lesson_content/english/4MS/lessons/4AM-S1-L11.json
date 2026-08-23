@@ -1,0 +1,192 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4MS",
+    "level_name_ar": "السنة الرابعة متوسط",
+    "level_name_en": "4th Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Me, Universal Landmarks and Outstanding Figures in History, Literature and Arts"
+    },
+    "section": null,
+    "lesson": {
+      "id": "4AM-S1-L11",
+      "number": 11,
+      "number_in_section": 11,
+      "title": "Questions about Historic Tourist Attractions",
+      "title_ar": "",
+      "canonical_title": "Questions about Historic Tourist Attractions"
+    }
+  },
+  "objectives": [
+    "Ask and answer Wh- and yes/no questions to obtain information about historic attractions."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
+      "text_en": "Today you will study: Questions about Historic Tourist Attractions."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "when",
+          "meaning_en": "asks about time",
+          "example_en": "When was it built?",
+          "speakable": true
+        },
+        {
+          "word": "where",
+          "meaning_en": "asks about place",
+          "example_en": "Where is it located?",
+          "speakable": true
+        },
+        {
+          "word": "who",
+          "meaning_en": "asks about a person",
+          "example_en": "Who designed it?",
+          "speakable": true
+        },
+        {
+          "word": "how high",
+          "meaning_en": "asks about height",
+          "example_en": "How high is it?",
+          "speakable": true
+        },
+        {
+          "word": "visit",
+          "meaning_en": "go to see a place",
+          "example_en": "Did you visit it?",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ar": "القاعدة / التركيز اللغوي",
+      "title_en": "Grammar / Language Focus",
+      "topic": "Wh- questions and yes/no questions in the past",
+      "explanation_en": "Use question words such as who, what, when, where, why and how to ask for specific information. In the simple past, use question word + did + subject + base verb, except when the question word is the subject."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Where did they build the monument?",
+          "speakable": true
+        },
+        {
+          "text_en": "When did the writer publish the novel?",
+          "speakable": true
+        },
+        {
+          "text_en": "Who designed the building?",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
+      "text_en": "Where did they build the monument? When did the writer publish the novel? Who designed the building? When was it built? Where is it located?",
+      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Where did they build the monument?",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "When did the writer publish the novel?",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Who designed the building?",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ],
+      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
+    },
+    {
+      "type": "speaking",
+      "title_ar": "التعبير الشفهي",
+      "title_en": "Speaking",
+      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
+      "prompt_en": "Interview a partner about a historic attraction."
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
+      "prompt_en": "Write six questions and answers about a landmark."
+    },
+    {
+      "type": "skills",
+      "title_ar": "مهارات الدرس",
+      "title_en": "Lesson Skills",
+      "items": [
+        "Reading",
+        "Listening",
+        "Speaking / Interaction",
+        "Writing"
+      ],
+      "competencies": [
+        "interact",
+        "interpret",
+        "produce"
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "I can ask and answer Wh- and yes/no questions to obtain information about historic attractions."
+        },
+        {
+          "text": "I can use the key language for questions about historic tourist attractions."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": false,
+      "reason": "4MS educational tool is not present in the current project."
+    },
+    "educational_games": {
+      "available": false,
+      "reason": "4MS educational games are not present in the current project."
+    }
+  }
+}

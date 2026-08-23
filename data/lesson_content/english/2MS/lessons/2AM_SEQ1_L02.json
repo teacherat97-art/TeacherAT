@@ -1,0 +1,219 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "2MS",
+    "level_name_ar": "السنة الثانية متوسط",
+    "level_name_en": "2nd Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "أنا وأصدقائي وعائلتي",
+      "title_en": "Me, My Friends and My Family"
+    },
+    "section": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "أنا وأصدقائي وعائلتي",
+      "title_en": "Me, My Friends and My Family"
+    },
+    "lesson": {
+      "id": "2AM_SEQ1_L02",
+      "number": 2,
+      "number_in_section": 2,
+      "title": "Personal Pronouns and Possessives",
+      "title_ar": "الضمائر الشخصية والملكية",
+      "canonical_title": "Personal Pronouns and Possessives"
+    }
+  },
+  "objectives": [
+    "Distinguish subject pronouns from object pronouns.",
+    "Use possessive adjectives before nouns.",
+    "Use possessive pronouns without a following noun.",
+    "Choose pronouns and possessives according to person and number.",
+    "Avoid confusing its with it's."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Personal Pronouns and Possessives."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "A subject pronoun tells us who or what performs the action. It normally comes before the verb.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I love my grandmother. She always tells me nice stories.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Lilya and Sofia are cousins. They like reading books.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "This is my horse. It is called Sugar.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "This is Tommy. He likes eating watermelon.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "An object pronoun receives the action or follows a preposition.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Can you help me, please?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I play tennis with him.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Our teachers are very kind to us.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I can see them.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "A possessive adjective comes before a noun. It shows who owns or is connected with something.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "my",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "your",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "his",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "I love my grandmother. She always tells me nice stories.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Lilya and Sofia are cousins. They like reading books.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "This is my horse. It is called Sugar.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "This is Tommy. He likes eating watermelon.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Can you help me, please?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "I play tennis with him.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "I love my grandmother. ___ tells me nice stories.",
+          "options": [
+            "She",
+            "Her",
+            "Hers"
+          ],
+          "answer": "She"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: This is ___ book. (I)",
+          "answer": "my",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "2MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq1",
+      "lesson_id": "2AM_SEQ1_L02"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "2MS",
+      "lesson_id": "2AM_SEQ1_L02"
+    }
+  }
+}

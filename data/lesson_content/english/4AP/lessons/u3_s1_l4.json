@@ -1,0 +1,243 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u3",
+      "order": 3,
+      "title_ar": "أنشطة وقت الفراغ والألعاب",
+      "title_en": "Fun Time Activities and Games"
+    },
+    "section": {
+      "id": "u3_s1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Fun Time Activities"
+    },
+    "lesson": {
+      "id": "u3_s1_l4",
+      "number": 4,
+      "number_in_section": 4,
+      "title": "I Read and Do – Likes, Loves and Prefers",
+      "title_ar": "أقرأ وأنجز – التعبير عن الإعجاب والحب والتفضيل",
+      "canonical_title": "I Read and Do – Likes, Loves and Prefers"
+    }
+  },
+  "objectives": [
+    "Read and understand a short dialogue about leisure preferences.",
+    "Identify activities a speaker likes, loves or prefers.",
+    "Use like, love and prefer correctly with activity expressions.",
+    "Answer true/false and completion questions based on a short text."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ النص بهدوء، ركّز على الفكرة العامة والتفاصيل، ثم راجع الكلمات والتراكيب التي تساعدك على الفهم.",
+      "text_en": "Today you will study: I Read and Do – Likes, Loves and Prefers."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "drawing",
+          "meaning_ar": "الرسم بالقلم أو القلم الرصاص",
+          "speakable": true
+        },
+        {
+          "word": "cartoons",
+          "meaning_ar": "رسوم متحركة",
+          "speakable": true
+        },
+        {
+          "word": "watching cartoons",
+          "meaning_ar": "مشاهدة الرسوم المتحركة",
+          "speakable": true
+        },
+        {
+          "word": "hide-and-seek",
+          "meaning_ar": "الغميضة",
+          "speakable": true
+        },
+        {
+          "word": "video games",
+          "meaning_ar": "ألعاب فيديو",
+          "speakable": true
+        },
+        {
+          "word": "rope skipping",
+          "meaning_ar": "نط الحبل",
+          "speakable": true
+        },
+        {
+          "word": "swing",
+          "meaning_ar": "أرجوحة",
+          "speakable": true
+        },
+        {
+          "word": "fun time activities",
+          "meaning_ar": "أنشطة وقت الفراغ",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "I prefer to play hide-and-seek and video games.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – التعبير عن الإعجاب والحب والتفضيل».",
+          "speakable": true
+        },
+        {
+          "text_en": "I love drawing and watching cartoons.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – التعبير عن الإعجاب والحب والتفضيل».",
+          "speakable": true
+        },
+        {
+          "text_en": "I like playing rope skipping.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – التعبير عن الإعجاب والحب والتفضيل».",
+          "speakable": true
+        },
+        {
+          "text_en": "She likes watching cartoons.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – التعبير عن الإعجاب والحب والتفضيل».",
+          "speakable": true
+        },
+        {
+          "text_en": "She loves playing on a swing.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – التعبير عن الإعجاب والحب والتفضيل».",
+          "speakable": true
+        },
+        {
+          "text_en": "I like + activity / -ing",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – التعبير عن الإعجاب والحب والتفضيل».",
+          "speakable": true
+        },
+        {
+          "text_en": "I love + activity / -ing",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – التعبير عن الإعجاب والحب والتفضيل».",
+          "speakable": true
+        },
+        {
+          "text_en": "I prefer + to-infinitive or activity expression",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – التعبير عن الإعجاب والحب والتفضيل».",
+          "speakable": true
+        },
+        {
+          "text_en": "likes / loves / prefers for he or she",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – التعبير عن الإعجاب والحب والتفضيل».",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "Read and Understand",
+      "text_en": "Lina loves drawing and watching cartoons. Her brother likes playing rope skipping with his friends. Lina prefers to play hide-and-seek after school. They enjoy different fun time activities."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "drawing",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "cartoons",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "watching cartoons",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "hide-and-seek",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "video games",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "rope skipping",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "drawing",
+            "draing",
+            "drawwing"
+          ],
+          "answer": "drawing"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع 8 كلمات/عبارات أساسية من هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u3",
+      "lesson_id": "u3_s1_l4"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u3_s1_l4"
+    }
+  }
+}

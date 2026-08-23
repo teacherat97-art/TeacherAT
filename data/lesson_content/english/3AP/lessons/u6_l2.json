@@ -1,0 +1,253 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "3AP",
+    "level_name_ar": "السنة الثالثة ابتدائي",
+    "level_name_en": "3rd Primary",
+    "term": {
+      "id": "term3",
+      "number": 3,
+      "title_ar": "الفصل الثالث",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u6",
+      "order": 6,
+      "title_ar": "عيد ميلادي المميز",
+      "title_en": "My Fancy Birthday"
+    },
+    "section": null,
+    "lesson": {
+      "id": "u6_l2",
+      "number": 2,
+      "number_in_section": 2,
+      "title": "My Birthday Party",
+      "title_ar": "حفلة عيد ميلادي",
+      "canonical_title": "My Birthday Party"
+    }
+  },
+  "objectives": [
+    "يفهم حوارًا بسيطًا حول حفلة عيد الميلاد.",
+    "يسأل ويجيب عن يوم ووقت حفلة عيد الميلاد.",
+    "يستعمل on مع اليوم وat مع الوقت.",
+    "يميز استعمال a وan قبل الكلمات.",
+    "يتعرف على مفردات أجزاء الوجه الظاهرة في الدرس.",
+    "يستعمل عبارات بسيطة لتقديم الطعام أو الشراب والشكر."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: My Birthday Party."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "mouth",
+          "meaning_ar": "فم",
+          "speakable": true
+        },
+        {
+          "word": "eye",
+          "meaning_ar": "عين",
+          "speakable": true
+        },
+        {
+          "word": "nose",
+          "meaning_ar": "أنف",
+          "speakable": true
+        },
+        {
+          "word": "ear",
+          "meaning_ar": "أذن",
+          "speakable": true
+        },
+        {
+          "word": "cheek",
+          "meaning_ar": "خد",
+          "speakable": true
+        },
+        {
+          "word": "lip",
+          "meaning_ar": "شفة",
+          "speakable": true
+        },
+        {
+          "word": "soda",
+          "meaning_ar": "مشروب غازي",
+          "speakable": true
+        },
+        {
+          "word": "apple",
+          "meaning_ar": "تفاحة",
+          "speakable": true
+        },
+        {
+          "word": "biscuit",
+          "meaning_ar": "بسكويت",
+          "speakable": true
+        },
+        {
+          "word": "ice cream",
+          "meaning_ar": "مثلجات",
+          "speakable": true
+        },
+        {
+          "word": "happy",
+          "meaning_ar": "سعيد",
+          "speakable": true
+        },
+        {
+          "word": "birthday",
+          "meaning_ar": "عيد ميلاد",
+          "speakable": true
+        },
+        {
+          "word": "party",
+          "meaning_ar": "حفلة",
+          "speakable": true
+        },
+        {
+          "word": "Saturday",
+          "meaning_ar": "السبت",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "I'm happy. My birthday party is on Saturday.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «حفلة عيد ميلادي».",
+          "speakable": true
+        },
+        {
+          "text_en": "Happy birthday, Rassim!",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «حفلة عيد ميلادي».",
+          "speakable": true
+        },
+        {
+          "text_en": "Thanks, Aissem.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «حفلة عيد ميلادي».",
+          "speakable": true
+        },
+        {
+          "text_en": "What time is the party?",
+          "meaning_ar": "في أي وقت تبدأ الحفلة؟",
+          "speakable": true
+        },
+        {
+          "text_en": "It's at three.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «حفلة عيد ميلادي».",
+          "speakable": true
+        },
+        {
+          "text_en": "Have a sweet, please!",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «حفلة عيد ميلادي».",
+          "speakable": true
+        },
+        {
+          "text_en": "Thanks.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «حفلة عيد ميلادي».",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "mouth",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "eye",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "nose",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "ear",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "cheek",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "lip",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Rassim's birthday is on ...",
+          "options": [
+            "Monday",
+            "Saturday"
+          ],
+          "answer": "Saturday"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade3",
+      "subject_id": "english",
+      "term_id": "term3",
+      "unit_id": "u6",
+      "lesson_id": "u6_l2"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "3AP",
+      "lesson_id": "u6_l2"
+    }
+  }
+}

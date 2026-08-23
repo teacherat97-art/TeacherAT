@@ -1,0 +1,198 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4MS",
+    "level_name_ar": "السنة الرابعة متوسط",
+    "level_name_en": "4th Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq2",
+      "order": 2,
+      "title_ar": "",
+      "title_en": "Me, My Personality and Life Experiences"
+    },
+    "section": null,
+    "lesson": {
+      "id": "4AM-S2-L10",
+      "number": 10,
+      "number_in_section": 10,
+      "title": "Prefixes of Opposites",
+      "title_ar": "",
+      "canonical_title": "Prefixes of Opposites"
+    }
+  },
+  "objectives": [
+    "Form and use opposite personality adjectives."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
+      "text_en": "Today you will study: Prefixes of Opposites."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "patient",
+          "meaning_en": "able to wait calmly",
+          "example_en": "He is patient.",
+          "speakable": true
+        },
+        {
+          "word": "impatient",
+          "meaning_en": "not patient",
+          "example_en": "He is sometimes impatient.",
+          "speakable": true
+        },
+        {
+          "word": "honest",
+          "meaning_en": "truthful",
+          "example_en": "She is honest.",
+          "speakable": true
+        },
+        {
+          "word": "dishonest",
+          "meaning_en": "not honest",
+          "example_en": "Dishonest behaviour hurts trust.",
+          "speakable": true
+        },
+        {
+          "word": "active",
+          "meaning_en": "energetic",
+          "example_en": "He is active.",
+          "speakable": true
+        },
+        {
+          "word": "inactive",
+          "meaning_en": "not active",
+          "example_en": "The account is inactive.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ar": "القاعدة / التركيز اللغوي",
+      "title_en": "Grammar / Language Focus",
+      "topic": "negative prefixes: un-, im-, in-, dis-",
+      "explanation_en": "Some adjectives form opposites with prefixes such as un-, im-, in- and dis-. The correct prefix depends on the word, so learn common combinations as vocabulary rather than applying one prefix to every adjective."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "patient → impatient",
+          "speakable": true
+        },
+        {
+          "text_en": "honest → dishonest",
+          "speakable": true
+        },
+        {
+          "text_en": "active → inactive",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
+      "text_en": "patient → impatient honest → dishonest active → inactive He is patient. He is sometimes impatient.",
+      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "patient → impatient",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "honest → dishonest",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "active → inactive",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ],
+      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
+    },
+    {
+      "type": "speaking",
+      "title_ar": "التعبير الشفهي",
+      "title_en": "Speaking",
+      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
+      "prompt_en": "Talk for one minute about opposite traits."
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
+      "prompt_en": "Write a coherent paragraph about opposite traits."
+    },
+    {
+      "type": "skills",
+      "title_ar": "مهارات الدرس",
+      "title_en": "Lesson Skills",
+      "items": [
+        "Reading",
+        "Listening",
+        "Speaking / Interaction",
+        "Writing"
+      ],
+      "competencies": [
+        "interact",
+        "interpret",
+        "produce"
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "I can form and use opposite personality adjectives."
+        },
+        {
+          "text": "I can use the key language for prefixes of opposites."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": false,
+      "reason": "4MS educational tool is not present in the current project."
+    },
+    "educational_games": {
+      "available": false,
+      "reason": "4MS educational games are not present in the current project."
+    }
+  }
+}

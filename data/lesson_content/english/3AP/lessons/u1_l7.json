@@ -1,0 +1,276 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "3AP",
+    "level_name_ar": "السنة الثالثة ابتدائي",
+    "level_name_en": "3rd Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u1",
+      "order": 1,
+      "title_ar": "أنا، عائلتي وأصدقائي",
+      "title_en": "Me, My Family and My Friends"
+    },
+    "section": null,
+    "lesson": {
+      "id": "u1_l7",
+      "number": 7,
+      "number_in_section": 7,
+      "title": "My Family",
+      "title_ar": "عائلتي",
+      "canonical_title": "My Family"
+    }
+  },
+  "objectives": [
+    "يتعرف التلميذ على أفراد العائلة الأساسيين.",
+    "يسأل عن الشخص باستعمال: Who is he? / Who is she? / Who's this man? / Who's this woman?",
+    "يجيب باستعمال: He's my ... / She's my ... / This is my ...",
+    "يميّز بين he و she ويربطهما بالشخص المناسب.",
+    "يتعرف على الكلمات: man, woman, boy, girl.",
+    "يراجع I و you مع he و she بوصفها personal pronouns كما يعرض الكتاب.",
+    "يرتب حروف كلمات أفراد العائلة ويكمل جملًا بسيطة."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: My Family."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "grandfather",
+          "meaning_ar": "الجد",
+          "speakable": true
+        },
+        {
+          "word": "grandmother",
+          "meaning_ar": "الجدة",
+          "speakable": true
+        },
+        {
+          "word": "father",
+          "meaning_ar": "الأب",
+          "speakable": true
+        },
+        {
+          "word": "mother",
+          "meaning_ar": "الأم",
+          "speakable": true
+        },
+        {
+          "word": "son",
+          "meaning_ar": "الابن",
+          "speakable": true
+        },
+        {
+          "word": "daughter",
+          "meaning_ar": "الابنة",
+          "speakable": true
+        },
+        {
+          "word": "brother",
+          "meaning_ar": "الأخ",
+          "speakable": true
+        },
+        {
+          "word": "sister",
+          "meaning_ar": "الأخت",
+          "speakable": true
+        },
+        {
+          "word": "man",
+          "meaning_ar": "رجل",
+          "speakable": true
+        },
+        {
+          "word": "woman",
+          "meaning_ar": "امرأة",
+          "speakable": true
+        },
+        {
+          "word": "boy",
+          "meaning_ar": "ولد",
+          "speakable": true
+        },
+        {
+          "word": "girl",
+          "meaning_ar": "بنت",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Who's this woman?",
+          "meaning_ar": "من هذه المرأة؟",
+          "speakable": true
+        },
+        {
+          "text_en": "Who's this man?",
+          "meaning_ar": "من هذا الرجل؟",
+          "speakable": true
+        },
+        {
+          "text_en": "Who's this girl?",
+          "meaning_ar": "من هذه الفتاة؟",
+          "speakable": true
+        },
+        {
+          "text_en": "Who is he?",
+          "meaning_ar": "من هو؟",
+          "speakable": true
+        },
+        {
+          "text_en": "Who is she?",
+          "meaning_ar": "من هي؟",
+          "speakable": true
+        },
+        {
+          "text_en": "This is my mother.",
+          "meaning_ar": "هذه أمي.",
+          "speakable": true
+        },
+        {
+          "text_en": "He's my father.",
+          "meaning_ar": "إنه أبي.",
+          "speakable": true
+        },
+        {
+          "text_en": "She's my sister.",
+          "meaning_ar": "إنها أختي.",
+          "speakable": true
+        },
+        {
+          "text_en": "He's my brother.",
+          "meaning_ar": "إنه أخي.",
+          "speakable": true
+        },
+        {
+          "text_en": "She's my mother.",
+          "meaning_ar": "إنها أمي.",
+          "speakable": true
+        },
+        {
+          "text_en": "She is my sister.",
+          "meaning_ar": "هي أختي.",
+          "speakable": true
+        },
+        {
+          "text_en": "This boy?",
+          "meaning_ar": "وهذا الولد؟",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "grandfather",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "grandmother",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "father",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "mother",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "son",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "daughter",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "ما معنى father؟",
+          "options": [
+            "الأب",
+            "الأم",
+            "الأخ"
+          ],
+          "answer": "الأب"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: Who is he? ___'s my grandpa.",
+          "answer": "He",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade3",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u1",
+      "lesson_id": "u1_l7"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "3AP",
+      "lesson_id": "u1_l7"
+    }
+  }
+}

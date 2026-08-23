@@ -1,0 +1,198 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4MS",
+    "level_name_ar": "السنة الرابعة متوسط",
+    "level_name_en": "4th Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Me, Universal Landmarks and Outstanding Figures in History, Literature and Arts"
+    },
+    "section": null,
+    "lesson": {
+      "id": "4AM-S1-L07",
+      "number": 7,
+      "number_in_section": 7,
+      "title": "Strong Adjectives",
+      "title_ar": "",
+      "canonical_title": "Strong Adjectives"
+    }
+  },
+  "objectives": [
+    "Use strong adjectives to describe landmarks and outstanding figures vividly."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
+      "text_en": "Today you will study: Strong Adjectives."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "big",
+          "meaning_en": "large",
+          "example_en": "The building is big.",
+          "speakable": true
+        },
+        {
+          "word": "huge",
+          "meaning_en": "extremely big",
+          "example_en": "The fortress is huge.",
+          "speakable": true
+        },
+        {
+          "word": "beautiful",
+          "meaning_en": "attractive",
+          "example_en": "The garden is beautiful.",
+          "speakable": true
+        },
+        {
+          "word": "gorgeous",
+          "meaning_en": "extremely beautiful",
+          "example_en": "The hall is gorgeous.",
+          "speakable": true
+        },
+        {
+          "word": "interesting",
+          "meaning_en": "holding attention",
+          "example_en": "The story is interesting.",
+          "speakable": true
+        },
+        {
+          "word": "fascinating",
+          "meaning_en": "extremely interesting",
+          "example_en": "The exhibition is fascinating.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ar": "القاعدة / التركيز اللغوي",
+      "title_en": "Grammar / Language Focus",
+      "topic": "base adjectives and strong adjectives; avoid very + strong adjective",
+      "explanation_en": "Strong adjectives already contain the idea of 'very'. Prefer an intensifier such as absolutely with many strong adjectives instead of 'very'."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "The view is beautiful, but the palace is absolutely magnificent.",
+          "speakable": true
+        },
+        {
+          "text_en": "The journey was exhausting.",
+          "speakable": true
+        },
+        {
+          "text_en": "The old quarter is enormous.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
+      "text_en": "The view is beautiful, but the palace is absolutely magnificent. The journey was exhausting. The old quarter is enormous. The building is big. The fortress is huge.",
+      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "The view is beautiful, but the palace is absolutely magnificent.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "The journey was exhausting.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "The old quarter is enormous.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ],
+      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
+    },
+    {
+      "type": "speaking",
+      "title_ar": "التعبير الشفهي",
+      "title_en": "Speaking",
+      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
+      "prompt_en": "Replace weak descriptions with stronger adjectives."
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
+      "prompt_en": "Write four vivid descriptions of landmarks or famous people."
+    },
+    {
+      "type": "skills",
+      "title_ar": "مهارات الدرس",
+      "title_en": "Lesson Skills",
+      "items": [
+        "Reading",
+        "Listening",
+        "Speaking / Interaction",
+        "Writing"
+      ],
+      "competencies": [
+        "interact",
+        "interpret",
+        "produce"
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "I can use strong adjectives to describe landmarks and outstanding figures vividly."
+        },
+        {
+          "text": "I can use the key language for strong adjectives."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": false,
+      "reason": "4MS educational tool is not present in the current project."
+    },
+    "educational_games": {
+      "available": false,
+      "reason": "4MS educational games are not present in the current project."
+    }
+  }
+}

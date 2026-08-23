@@ -1,0 +1,208 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "3AP",
+    "level_name_ar": "السنة الثالثة ابتدائي",
+    "level_name_en": "3rd Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u3",
+      "order": 3,
+      "title_ar": "منزلي",
+      "title_en": "My Home"
+    },
+    "section": null,
+    "lesson": {
+      "id": "u3_l1",
+      "number": 1,
+      "number_in_section": 1,
+      "title": "Parts of the House",
+      "title_ar": "أجزاء المنزل",
+      "canonical_title": "Parts of the House"
+    }
+  },
+  "objectives": [
+    "يتعرف التلميذ على أجزاء المنزل ويسميها بالإنجليزية.",
+    "يربط بعض قطع الأثاث بالغرفة المناسبة.",
+    "يستعمل جملاً بسيطة للتعبير عن النشاط والمكان.",
+    "يميز بين There is و There are للتعبير عن المفرد والجمع."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Parts of the House."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "house",
+          "meaning_ar": "منزل",
+          "speakable": true
+        },
+        {
+          "word": "bedroom",
+          "meaning_ar": "غرفة النوم",
+          "speakable": true
+        },
+        {
+          "word": "living room",
+          "meaning_ar": "غرفة الجلوس",
+          "speakable": true
+        },
+        {
+          "word": "kitchen",
+          "meaning_ar": "مطبخ",
+          "speakable": true
+        },
+        {
+          "word": "bathroom",
+          "meaning_ar": "حمّام",
+          "speakable": true
+        },
+        {
+          "word": "dining room",
+          "meaning_ar": "غرفة الطعام",
+          "speakable": true
+        },
+        {
+          "word": "garage",
+          "meaning_ar": "مرأب",
+          "speakable": true
+        },
+        {
+          "word": "garden",
+          "meaning_ar": "حديقة",
+          "speakable": true
+        },
+        {
+          "word": "hallway",
+          "meaning_ar": "رواق",
+          "speakable": true
+        },
+        {
+          "word": "stairs",
+          "meaning_ar": "سلالم",
+          "speakable": true
+        },
+        {
+          "word": "toilet",
+          "meaning_ar": "مرحاض",
+          "speakable": true
+        },
+        {
+          "word": "study room",
+          "meaning_ar": "غرفة الدراسة",
+          "speakable": true
+        },
+        {
+          "word": "furniture",
+          "meaning_ar": "أثاث",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "house",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "bedroom",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "living room",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "kitchen",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "bathroom",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "dining room",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "اختر غرفة النوم.",
+          "options": [
+            "bedroom",
+            "kitchen",
+            "garage"
+          ],
+          "answer": "bedroom"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: I eat food in the _____.",
+          "answer": "dining room",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade3",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u3",
+      "lesson_id": "u3_l1"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "3AP",
+      "lesson_id": "u3_l1"
+    }
+  }
+}

@@ -1,0 +1,410 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "1MS",
+    "level_name_ar": "السنة الأولى متوسط",
+    "level_name_en": "1st Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "العادات والتفضيلات",
+      "title_en": "Habits and Preferences"
+    },
+    "section": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "العادات والتفضيلات",
+      "title_en": "Habits and Preferences"
+    },
+    "lesson": {
+      "id": "1AM_SEQ1_L04",
+      "number": 4,
+      "number_in_section": 4,
+      "title": "The Diphthongs",
+      "title_ar": "الأصوات الثنائية",
+      "canonical_title": "The Diphthongs"
+    }
+  },
+  "objectives": [
+    "Understand that a diphthong combines two vowel sounds within one syllable.",
+    "Recognize and distinguish the six target diphthongs /aɪ/, /eɪ/, /aʊ/, /əʊ/, /ɪə/ and /ɔɪ/.",
+    "Identify the target diphthong in familiar words.",
+    "Match words that contain the same diphthong.",
+    "Listen to and pronounce target words and short sentences accurately."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: The Diphthongs."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Hello, I'm a funny clown. I have big eyes, big ears, and a red nose. I play with toys.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I like to read at night.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "They play games every day.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "The boy enjoys his new toy.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I hear my friend very clear.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "She goes home and watches a show.",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "Pronunciation",
+          "speak_text": "Pronunciation"
+        }
+      ],
+      "subtitle": "Focus"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Definition",
+          "text": "A diphthong is a vowel sound in which the voice moves from one vowel position toward another in the same syllable.",
+          "speak_text": "A diphthong is a vowel sound in which the voice moves from one vowel position toward another in the same syllable."
+        },
+        {
+          "label": "Phoneme",
+          "text": "/aɪ/",
+          "speak_text": "/aɪ/"
+        },
+        {
+          "label": "Anchor",
+          "text": "I",
+          "speak_text": "I"
+        },
+        {
+          "label": "Examples",
+          "text": "I",
+          "speak_text": "I"
+        },
+        {
+          "label": "Examples",
+          "text": "eyes",
+          "speak_text": "eyes"
+        },
+        {
+          "label": "Examples",
+          "text": "time",
+          "speak_text": "time"
+        },
+        {
+          "label": "Examples",
+          "text": "life",
+          "speak_text": "life"
+        },
+        {
+          "label": "Examples",
+          "text": "night",
+          "speak_text": "night"
+        },
+        {
+          "label": "Examples",
+          "text": "like",
+          "speak_text": "like"
+        },
+        {
+          "label": "Phoneme",
+          "text": "/eɪ/",
+          "speak_text": "/eɪ/"
+        },
+        {
+          "label": "Anchor",
+          "text": "day",
+          "speak_text": "day"
+        },
+        {
+          "label": "Examples",
+          "text": "day",
+          "speak_text": "day"
+        },
+        {
+          "label": "Examples",
+          "text": "play",
+          "speak_text": "play"
+        },
+        {
+          "label": "Examples",
+          "text": "make",
+          "speak_text": "make"
+        },
+        {
+          "label": "Examples",
+          "text": "games",
+          "speak_text": "games"
+        },
+        {
+          "label": "Phoneme",
+          "text": "/aʊ/",
+          "speak_text": "/aʊ/"
+        },
+        {
+          "label": "Anchor",
+          "text": "house",
+          "speak_text": "house"
+        },
+        {
+          "label": "Examples",
+          "text": "house",
+          "speak_text": "house"
+        },
+        {
+          "label": "Examples",
+          "text": "clown",
+          "speak_text": "clown"
+        },
+        {
+          "label": "Examples",
+          "text": "town",
+          "speak_text": "town"
+        },
+        {
+          "label": "Examples",
+          "text": "brown",
+          "speak_text": "brown"
+        },
+        {
+          "label": "Phoneme",
+          "text": "/əʊ/",
+          "speak_text": ""
+        },
+        {
+          "label": "Anchor",
+          "text": "go",
+          "speak_text": "go"
+        },
+        {
+          "label": "Examples",
+          "text": "go",
+          "speak_text": "go"
+        },
+        {
+          "label": "Examples",
+          "text": "nose",
+          "speak_text": "nose"
+        },
+        {
+          "label": "Examples",
+          "text": "so",
+          "speak_text": "so"
+        },
+        {
+          "label": "Examples",
+          "text": "open",
+          "speak_text": "open"
+        },
+        {
+          "label": "Examples",
+          "text": "goes",
+          "speak_text": "goes"
+        },
+        {
+          "label": "Examples",
+          "text": "show",
+          "speak_text": "show"
+        },
+        {
+          "label": "Phoneme",
+          "text": "/ɪə/",
+          "speak_text": ""
+        },
+        {
+          "label": "Anchor",
+          "text": "year",
+          "speak_text": "year"
+        },
+        {
+          "label": "Examples",
+          "text": "year",
+          "speak_text": "year"
+        },
+        {
+          "label": "Examples",
+          "text": "ears",
+          "speak_text": "ears"
+        },
+        {
+          "label": "Examples",
+          "text": "dear",
+          "speak_text": "dear"
+        },
+        {
+          "label": "Examples",
+          "text": "near",
+          "speak_text": "near"
+        },
+        {
+          "label": "Examples",
+          "text": "hear",
+          "speak_text": "hear"
+        },
+        {
+          "label": "Examples",
+          "text": "clear",
+          "speak_text": "clear"
+        },
+        {
+          "label": "Phoneme",
+          "text": "/ɔɪ/",
+          "speak_text": ""
+        },
+        {
+          "label": "Anchor",
+          "text": "boy",
+          "speak_text": "boy"
+        },
+        {
+          "label": "Examples",
+          "text": "boy",
+          "speak_text": "boy"
+        },
+        {
+          "label": "Examples",
+          "text": "toys",
+          "speak_text": "toys"
+        },
+        {
+          "label": "Examples",
+          "text": "joy",
+          "speak_text": "joy"
+        },
+        {
+          "label": "Examples",
+          "text": "enjoy",
+          "speak_text": "enjoy"
+        }
+      ],
+      "subtitle": "Pronunciation focus"
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Hello, I'm a funny clown. I have big eyes, big ears, and a red nose. I play with toys.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "eyes",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "play",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "clown",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "nose",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "ears",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Listen to “clown”. Choose the correct answer.",
+          "options": [
+            "/aʊ/",
+            "/əʊ/",
+            "/ɔɪ/"
+          ],
+          "answer": "/aʊ/"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "1MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq1",
+      "lesson_id": "1AM_SEQ1_L04"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "1MS",
+      "lesson_id": "1AM_SEQ1_L04"
+    }
+  },
+  "tts_locale": "en-GB"
+}

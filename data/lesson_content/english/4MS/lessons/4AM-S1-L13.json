@@ -1,0 +1,192 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4MS",
+    "level_name_ar": "السنة الرابعة متوسط",
+    "level_name_en": "4th Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Me, Universal Landmarks and Outstanding Figures in History, Literature and Arts"
+    },
+    "section": null,
+    "lesson": {
+      "id": "4AM-S1-L13",
+      "number": 13,
+      "number_in_section": 13,
+      "title": "Comparing Ottoman Landmarks and Figures",
+      "title_ar": "",
+      "canonical_title": "Comparing Ottoman Landmarks and Figures"
+    }
+  },
+  "objectives": [
+    "Compare landmarks and retrieve key information about heritage and outstanding figures."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
+      "text_en": "Today you will study: Comparing Ottoman Landmarks and Figures."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "Ottoman",
+          "meaning_en": "related to the Ottoman period",
+          "example_en": "The building dates from the Ottoman period.",
+          "speakable": true
+        },
+        {
+          "word": "mosque",
+          "meaning_en": "Muslim place of worship",
+          "example_en": "The mosque has a tall minaret.",
+          "speakable": true
+        },
+        {
+          "word": "palace",
+          "meaning_en": "large important residence",
+          "example_en": "The palace has several courtyards.",
+          "speakable": true
+        },
+        {
+          "word": "architect",
+          "meaning_en": "person who designs buildings",
+          "example_en": "The architect planned the structure.",
+          "speakable": true
+        },
+        {
+          "word": "heritage",
+          "meaning_en": "historical inheritance",
+          "example_en": "The site is part of our heritage.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ar": "القاعدة / التركيز اللغوي",
+      "title_en": "Grammar / Language Focus",
+      "topic": "comparatives + information questions",
+      "explanation_en": "Use comparative adjectives to compare two people or things. Short adjectives usually take -er + than; many longer adjectives use more/less + adjective + than. Watch irregular forms such as good → better."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "A museum is quieter than a market.",
+          "speakable": true
+        },
+        {
+          "text_en": "This building is more impressive than the old station.",
+          "speakable": true
+        },
+        {
+          "text_en": "The second route is less crowded than the first.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
+      "text_en": "A museum is quieter than a market. This building is more impressive than the old station. The second route is less crowded than the first. The building dates from the Ottoman period. The mosque has a tall minaret.",
+      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "A museum is quieter than a market.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "This building is more impressive than the old station.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "The second route is less crowded than the first.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ],
+      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
+    },
+    {
+      "type": "speaking",
+      "title_ar": "التعبير الشفهي",
+      "title_en": "Speaking",
+      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
+      "prompt_en": "Compare two heritage sites using three sentences."
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
+      "prompt_en": "Write a short comparison and two information questions."
+    },
+    {
+      "type": "skills",
+      "title_ar": "مهارات الدرس",
+      "title_en": "Lesson Skills",
+      "items": [
+        "Reading",
+        "Listening",
+        "Speaking / Interaction",
+        "Writing"
+      ],
+      "competencies": [
+        "interact",
+        "interpret",
+        "produce"
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "I can compare landmarks and retrieve key information about heritage and outstanding figures."
+        },
+        {
+          "text": "I can use the key language for comparing ottoman landmarks and figures."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": false,
+      "reason": "4MS educational tool is not present in the current project."
+    },
+    "educational_games": {
+      "available": false,
+      "reason": "4MS educational games are not present in the current project."
+    }
+  }
+}

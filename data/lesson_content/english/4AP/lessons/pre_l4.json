@@ -1,0 +1,310 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "preliminary",
+      "order": 0,
+      "title_ar": "دروس تمهيدية",
+      "title_en": "Preliminary Lessons"
+    },
+    "section": null,
+    "lesson": {
+      "id": "pre_l4",
+      "number": 4,
+      "number_in_section": 4,
+      "title": "Numbers 1–30",
+      "title_ar": "الأعداد من 1 إلى 30",
+      "canonical_title": "Numbers 1–30"
+    }
+  },
+  "objectives": [
+    "يقرأ التلميذ الأعداد من 1 إلى 30 بالإنجليزية.",
+    "يربط الشكل الرقمي للاسم بصيغته المكتوبة.",
+    "يكتب أسماء الأعداد الأساسية من one إلى thirty.",
+    "يميّز بناء الأعداد من 21 إلى 29 باستعمال twenty- + الرقم.",
+    "يعيد ترتيب حروف أسماء بعض الأعداد لتكوين الكلمة الصحيحة.",
+    "يستعمل الأعداد في عمليات جمع بسيطة للمراجعة."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Numbers 1–30."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "one",
+          "meaning_ar": "1",
+          "speakable": true
+        },
+        {
+          "word": "two",
+          "meaning_ar": "2",
+          "speakable": true
+        },
+        {
+          "word": "three",
+          "meaning_ar": "3",
+          "speakable": true
+        },
+        {
+          "word": "four",
+          "meaning_ar": "4",
+          "speakable": true
+        },
+        {
+          "word": "five",
+          "meaning_ar": "5",
+          "speakable": true
+        },
+        {
+          "word": "six",
+          "meaning_ar": "6",
+          "speakable": true
+        },
+        {
+          "word": "seven",
+          "meaning_ar": "7",
+          "speakable": true
+        },
+        {
+          "word": "eight",
+          "meaning_ar": "8",
+          "speakable": true
+        },
+        {
+          "word": "nine",
+          "meaning_ar": "9",
+          "speakable": true
+        },
+        {
+          "word": "ten",
+          "meaning_ar": "10",
+          "speakable": true
+        },
+        {
+          "word": "eleven",
+          "meaning_ar": "11",
+          "speakable": true
+        },
+        {
+          "word": "twelve",
+          "meaning_ar": "12",
+          "speakable": true
+        },
+        {
+          "word": "thirteen",
+          "meaning_ar": "13",
+          "speakable": true
+        },
+        {
+          "word": "fourteen",
+          "meaning_ar": "14",
+          "speakable": true
+        },
+        {
+          "word": "fifteen",
+          "meaning_ar": "15",
+          "speakable": true
+        },
+        {
+          "word": "sixteen",
+          "meaning_ar": "16",
+          "speakable": true
+        },
+        {
+          "word": "seventeen",
+          "meaning_ar": "17",
+          "speakable": true
+        },
+        {
+          "word": "eighteen",
+          "meaning_ar": "18",
+          "speakable": true
+        },
+        {
+          "word": "nineteen",
+          "meaning_ar": "19",
+          "speakable": true
+        },
+        {
+          "word": "twenty",
+          "meaning_ar": "20",
+          "speakable": true
+        },
+        {
+          "word": "twenty-one",
+          "meaning_ar": "21",
+          "speakable": true
+        },
+        {
+          "word": "twenty-two",
+          "meaning_ar": "22",
+          "speakable": true
+        },
+        {
+          "word": "twenty-three",
+          "meaning_ar": "23",
+          "speakable": true
+        },
+        {
+          "word": "twenty-four",
+          "meaning_ar": "24",
+          "speakable": true
+        },
+        {
+          "word": "twenty-five",
+          "meaning_ar": "25",
+          "speakable": true
+        },
+        {
+          "word": "twenty-six",
+          "meaning_ar": "26",
+          "speakable": true
+        },
+        {
+          "word": "twenty-seven",
+          "meaning_ar": "27",
+          "speakable": true
+        },
+        {
+          "word": "twenty-eight",
+          "meaning_ar": "28",
+          "speakable": true
+        },
+        {
+          "word": "twenty-nine",
+          "meaning_ar": "29",
+          "speakable": true
+        },
+        {
+          "word": "thirty",
+          "meaning_ar": "30",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "What number is this?",
+          "meaning_ar": "ما هذا العدد؟",
+          "speakable": true
+        },
+        {
+          "text_en": "It is twenty-six.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «الأعداد من 1 إلى 30».",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "one",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "two",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "three",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "four",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "five",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "six",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "ما معنى one؟",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": "1"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "preliminary",
+      "lesson_id": "pre_l4"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "pre_l4"
+    }
+  }
+}

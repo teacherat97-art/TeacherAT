@@ -12,5 +12,6 @@
 <div class="g-card" id="playCard"><h2 id="gameTitle">اختر لعبة.</h2><p id="gameInstruction" class="g-instruction"></p><h3 id="question" class="g-question"></h3><div id="playArea"></div><div class="g-feedback" id="feedback"></div><button class="btn primary hidden" id="next" type="button">التالي</button></div>
 </div></section>
 <script type="application/json" id="gameCatalog">{{ game_catalog|tojson }}</script>
+<script type="application/json" id="requestedLessonId">{{ requested_lesson_id|tojson }}</script>
 <script src="{{ url_for('static', filename='js/english_games.js') }}"></script>
 {% endblock %}

@@ -1,0 +1,257 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u1",
+      "order": 1,
+      "title_ar": "العائلة والأصدقاء",
+      "title_en": "Family and Friends"
+    },
+    "section": {
+      "id": "u1_s2",
+      "order": 2,
+      "title_ar": "",
+      "title_en": "Friends"
+    },
+    "lesson": {
+      "id": "u1_s2_l5",
+      "number": 17,
+      "number_in_section": 5,
+      "title": "Yes / No Questions",
+      "title_ar": "أسئلة نعم / لا",
+      "canonical_title": "Yes / No Questions"
+    }
+  },
+  "objectives": [
+    "Ask and answer simple Yes/No questions about identity, family, nationality, language and jobs.",
+    "Distinguish questions beginning with am/is/are from questions beginning with do/does.",
+    "Use short affirmative and negative answers accurately.",
+    "Match questions to logically correct answers and build complete responses."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Yes / No Questions."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "dentist",
+          "meaning_ar": "طبيب أسنان",
+          "speakable": true
+        },
+        {
+          "word": "doctor",
+          "meaning_ar": "طبيب",
+          "speakable": true
+        },
+        {
+          "word": "farmer",
+          "meaning_ar": "فلاح",
+          "speakable": true
+        },
+        {
+          "word": "pupil",
+          "meaning_ar": "تلميذ",
+          "speakable": true
+        },
+        {
+          "word": "nurse",
+          "meaning_ar": "ممرضة",
+          "speakable": true
+        },
+        {
+          "word": "father",
+          "meaning_ar": "أب",
+          "speakable": true
+        },
+        {
+          "word": "China",
+          "meaning_ar": "الصين",
+          "speakable": true
+        },
+        {
+          "word": "Chinese",
+          "meaning_ar": "صيني",
+          "speakable": true
+        },
+        {
+          "word": "Algeria",
+          "meaning_ar": "الجزائر",
+          "speakable": true
+        },
+        {
+          "word": "Tunisian",
+          "meaning_ar": "تونسي",
+          "speakable": true
+        },
+        {
+          "word": "Egyptian",
+          "meaning_ar": "مصري",
+          "speakable": true
+        },
+        {
+          "word": "clinic",
+          "meaning_ar": "عيادة",
+          "speakable": true
+        },
+        {
+          "word": "restaurant",
+          "meaning_ar": "مطعم",
+          "speakable": true
+        },
+        {
+          "word": "English",
+          "meaning_ar": "اللغة الإنجليزية",
+          "speakable": true
+        },
+        {
+          "word": "Arabic",
+          "meaning_ar": "اللغة العربية",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Are you a dentist? — Yes, I am. / No, I am not.",
+          "meaning_ar": "هل أنت طبيب أسنان؟ نعم / لا.",
+          "speakable": true
+        },
+        {
+          "text_en": "Is he your father? — Yes, he is. / No, he is not.",
+          "meaning_ar": "هل هو أبوك؟ نعم / لا.",
+          "speakable": true
+        },
+        {
+          "text_en": "Is she from China? — Yes, she is.",
+          "meaning_ar": "هل هي من الصين؟ نعم.",
+          "speakable": true
+        },
+        {
+          "text_en": "Do you speak English? — Yes, I do. / No, I do not.",
+          "meaning_ar": "هل تتكلم الإنجليزية؟ نعم / لا.",
+          "speakable": true
+        },
+        {
+          "text_en": "Does he speak Arabic? — Yes, he does. / No, he does not.",
+          "meaning_ar": "هل يتكلم العربية؟ نعم / لا.",
+          "speakable": true
+        },
+        {
+          "text_en": "Does he work in a clinic? — No, he does not. He works in a restaurant.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أسئلة نعم / لا».",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "dentist",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "doctor",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "farmer",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "pupil",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "nurse",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "father",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "dentist",
+            "denist",
+            "denttist"
+          ],
+          "answer": "dentist"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u1",
+      "lesson_id": "u1_s2_l5"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u1_s2_l5"
+    }
+  }
+}

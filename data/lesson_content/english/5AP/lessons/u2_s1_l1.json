@@ -1,0 +1,204 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u2",
+      "order": 2,
+      "title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+      "title_en": "Home Town – City / Village: Amenities, Directions and Signs"
+    },
+    "section": {
+      "id": "u2_s1",
+      "order": 1,
+      "title_ar": "المرافق",
+      "title_en": "Amenities"
+    },
+    "lesson": {
+      "id": "u2_s1_l1",
+      "number": 1,
+      "number_in_section": 1,
+      "title": "I Get Ready",
+      "title_ar": "أستعد",
+      "canonical_title": "I Get Ready"
+    }
+  },
+  "objectives": [
+    "يفهم التلميذ حواراً بسيطاً حول السؤال عن مكان مرفق في المدينة.",
+    "يتعرف على مفردات أولية مرتبطة بالمرافق: hotel, town hall, mall, park, school, police station, buildings.",
+    "يفهم سؤال المكان: Is there a hotel in this town?",
+    "يفهم سؤال الاتجاه: Where is it? / Can you show me the way, please?",
+    "يفهم تعليمات اتجاه بسيطة مثل: Go straight ahead. Take the first turn on the right.",
+    "يحدد موقع مرفق على خريطة بسيطة اعتماداً على تعليمات الاتجاه."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: I Get Ready."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "hotel",
+          "meaning_ar": "فندق",
+          "speakable": true
+        },
+        {
+          "word": "town hall",
+          "meaning_ar": "البلدية",
+          "speakable": true
+        },
+        {
+          "word": "mall",
+          "meaning_ar": "مركز تجاري",
+          "speakable": true
+        },
+        {
+          "word": "park",
+          "meaning_ar": "حديقة عامة",
+          "speakable": true
+        },
+        {
+          "word": "school",
+          "meaning_ar": "مدرسة",
+          "speakable": true
+        },
+        {
+          "word": "police station",
+          "meaning_ar": "مركز الشرطة",
+          "speakable": true
+        },
+        {
+          "word": "buildings",
+          "meaning_ar": "مبانٍ",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Is there a hotel in this town?",
+          "meaning_ar": "هل يوجد فندق في هذه المدينة؟",
+          "speakable": true
+        },
+        {
+          "text_en": "Where is it?",
+          "meaning_ar": "أين هو؟",
+          "speakable": true
+        },
+        {
+          "text_en": "Can you show me the way, please?",
+          "meaning_ar": "هل يمكنك أن تريني الطريق من فضلك؟",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "hotel",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "town hall",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "mall",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "park",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "school",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "police station",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "hotel",
+            "hoel",
+            "hottel"
+          ],
+          "answer": "hotel"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع 7 كلمات/عبارات أساسية من هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u2",
+      "lesson_id": "u2_s1_l1"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u2_s1_l1"
+    }
+  }
+}

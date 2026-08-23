@@ -1,0 +1,226 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u4",
+      "order": 4,
+      "title_ar": "الغذاء والصحة",
+      "title_en": "Food and Health"
+    },
+    "section": {
+      "id": "u4_s2",
+      "order": 2,
+      "title_ar": "",
+      "title_en": "Health"
+    },
+    "lesson": {
+      "id": "u4_s2_l1",
+      "number": 6,
+      "number_in_section": 1,
+      "title": "Parts of My Body",
+      "title_ar": "أجزاء جسمي",
+      "canonical_title": "Parts of My Body"
+    }
+  },
+  "objectives": [
+    "Recognize and name basic parts of the body.",
+    "Match body-part words to pictures.",
+    "Use simple sentences to identify body parts."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Parts of My Body."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "head",
+          "meaning_ar": "رأس",
+          "speakable": true
+        },
+        {
+          "word": "tooth",
+          "meaning_ar": "سن",
+          "speakable": true
+        },
+        {
+          "word": "back",
+          "meaning_ar": "ظهر",
+          "speakable": true
+        },
+        {
+          "word": "nose",
+          "meaning_ar": "أنف",
+          "speakable": true
+        },
+        {
+          "word": "ear",
+          "meaning_ar": "أذن",
+          "speakable": true
+        },
+        {
+          "word": "stomach",
+          "meaning_ar": "معدة",
+          "speakable": true
+        },
+        {
+          "word": "leg",
+          "meaning_ar": "ساق",
+          "speakable": true
+        },
+        {
+          "word": "eye",
+          "meaning_ar": "عين",
+          "speakable": true
+        },
+        {
+          "word": "arm",
+          "meaning_ar": "ذراع",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "This is my head.",
+          "meaning_ar": "هذا رأسي.",
+          "speakable": true
+        },
+        {
+          "text_en": "This is my nose.",
+          "meaning_ar": "هذا أنفي.",
+          "speakable": true
+        },
+        {
+          "text_en": "This is my arm.",
+          "meaning_ar": "هذه ذراعي.",
+          "speakable": true
+        },
+        {
+          "text_en": "These are my eyes.",
+          "meaning_ar": "هاتان عيناي.",
+          "speakable": true
+        },
+        {
+          "text_en": "This is my ...",
+          "meaning_ar": "هذا/هذه ... الخاص بي.",
+          "speakable": true
+        },
+        {
+          "text_en": "These are my ...",
+          "meaning_ar": "هذه ... الخاصة بي (للجمع).",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "head",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "tooth",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "back",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "nose",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "ear",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "stomach",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "head",
+            "hed",
+            "heaad"
+          ],
+          "answer": "head"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u4",
+      "lesson_id": "u4_s2_l1"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u4_s2_l1"
+    }
+  }
+}

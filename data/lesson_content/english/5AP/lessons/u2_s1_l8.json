@@ -1,0 +1,259 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u2",
+      "order": 2,
+      "title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+      "title_en": "Home Town – City / Village: Amenities, Directions and Signs"
+    },
+    "section": {
+      "id": "u2_s1",
+      "order": 1,
+      "title_ar": "المرافق",
+      "title_en": "Amenities"
+    },
+    "lesson": {
+      "id": "u2_s1_l8",
+      "number": 8,
+      "number_in_section": 8,
+      "title": "I Learn and Enjoy",
+      "title_ar": "أتعلم وأستمتع",
+      "canonical_title": "I Learn and Enjoy"
+    }
+  },
+  "objectives": [
+    "يراجع التلميذ أسماء المرافق في المدينة والقرية.",
+    "يثبت استعمال There is وThere are.",
+    "يصحح أخطاء شائعة في الجملة الإنجليزية البسيطة.",
+    "يرتب كلمات لتكوين جمل صحيحة عن المرافق في مسقط الرأس.",
+    "يثبت حروف وتراكيب المكان: next to, opposite, between, in front of, behind.",
+    "يوظف المهارات السابقة في ألعاب قصيرة متنوعة."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: I Learn and Enjoy."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "bank",
+          "meaning_ar": "بنك",
+          "speakable": true
+        },
+        {
+          "word": "school",
+          "meaning_ar": "مدرسة",
+          "speakable": true
+        },
+        {
+          "word": "café",
+          "meaning_ar": "مقهى",
+          "speakable": true
+        },
+        {
+          "word": "stadium",
+          "meaning_ar": "ملعب",
+          "speakable": true
+        },
+        {
+          "word": "hotel",
+          "meaning_ar": "فندق",
+          "speakable": true
+        },
+        {
+          "word": "mall",
+          "meaning_ar": "مركز تجاري",
+          "speakable": true
+        },
+        {
+          "word": "market",
+          "meaning_ar": "سوق",
+          "speakable": true
+        },
+        {
+          "word": "post office",
+          "meaning_ar": "مكتب البريد",
+          "speakable": true
+        },
+        {
+          "word": "airport",
+          "meaning_ar": "مطار",
+          "speakable": true
+        },
+        {
+          "word": "library",
+          "meaning_ar": "مكتبة",
+          "speakable": true
+        },
+        {
+          "word": "theatre",
+          "meaning_ar": "مسرح",
+          "speakable": true
+        },
+        {
+          "word": "park",
+          "meaning_ar": "حديقة عامة",
+          "speakable": true
+        },
+        {
+          "word": "museum",
+          "meaning_ar": "متحف",
+          "speakable": true
+        },
+        {
+          "word": "bakery",
+          "meaning_ar": "مخبزة",
+          "speakable": true
+        },
+        {
+          "word": "cinema",
+          "meaning_ar": "سينما",
+          "speakable": true
+        },
+        {
+          "word": "town hall",
+          "meaning_ar": "البلدية",
+          "speakable": true
+        },
+        {
+          "word": "restaurant",
+          "meaning_ar": "مطعم",
+          "speakable": true
+        },
+        {
+          "word": "bookstore",
+          "meaning_ar": "مكتبة لبيع الكتب",
+          "speakable": true
+        },
+        {
+          "word": "next to",
+          "meaning_ar": "بجانب",
+          "speakable": true
+        },
+        {
+          "word": "opposite",
+          "meaning_ar": "مقابل",
+          "speakable": true
+        },
+        {
+          "word": "between",
+          "meaning_ar": "بين",
+          "speakable": true
+        },
+        {
+          "word": "in front of",
+          "meaning_ar": "أمام",
+          "speakable": true
+        },
+        {
+          "word": "behind",
+          "meaning_ar": "خلف",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "bank",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "school",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "café",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "stadium",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "hotel",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "mall",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "bank",
+            "bak",
+            "bannk"
+          ],
+          "answer": "bank"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u2",
+      "lesson_id": "u2_s1_l8"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u2_s1_l8"
+    }
+  }
+}

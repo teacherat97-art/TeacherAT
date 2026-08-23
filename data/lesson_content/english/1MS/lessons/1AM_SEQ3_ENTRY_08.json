@@ -1,0 +1,577 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "1MS",
+    "level_name_ar": "السنة الأولى متوسط",
+    "level_name_en": "1st Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq3",
+      "order": 3,
+      "title_ar": "العطل والرحلات الماضية",
+      "title_en": "Past Holidays and Trips"
+    },
+    "section": {
+      "id": "seq3",
+      "order": 3,
+      "title_ar": "العطل والرحلات الماضية",
+      "title_en": "Past Holidays and Trips"
+    },
+    "lesson": {
+      "id": "1AM_SEQ3_ENTRY_08",
+      "number": 8,
+      "number_in_section": 8,
+      "title": "Writing – My Last Holiday",
+      "title_ar": "الكتابة – عطلتي الأخيرة",
+      "canonical_title": "Writing – My Last Holiday"
+    }
+  },
+  "objectives": [
+    "Write a short email about a past holiday.",
+    "Organize information about time, destination, transport, accommodation, weather and activities.",
+    "Use the past simple accurately in a short personal text.",
+    "Use appropriate holiday and travel vocabulary."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "راجع النموذج والتراكيب، ثم اتبع خطوات الكتابة تدريجيًا قبل أن تنجز تدريبك القصير.",
+      "text_en": "Today you will study: Writing – My Last Holiday."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "holiday",
+          "meaning_ar": "عطلة",
+          "speakable": true
+        },
+        {
+          "word": "destination",
+          "meaning_ar": "وجهة",
+          "speakable": true
+        },
+        {
+          "word": "transport",
+          "meaning_ar": "وسيلة نقل",
+          "speakable": true
+        },
+        {
+          "word": "hotel",
+          "meaning_ar": "فندق",
+          "speakable": true
+        },
+        {
+          "word": "weather",
+          "meaning_ar": "الطقس",
+          "speakable": true
+        },
+        {
+          "word": "landmark",
+          "meaning_ar": "معلم بارز",
+          "speakable": true
+        },
+        {
+          "word": "souvenir",
+          "meaning_ar": "تذكار",
+          "speakable": true
+        },
+        {
+          "word": "activities",
+          "meaning_ar": "أنشطة",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Past Simple",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "visit",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "visited",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "stay",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "stayed",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "play",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "played",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "travel",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "travelled",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "go",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "went",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "eat",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "ate",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "take",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Skill",
+          "text": "Writing",
+          "speak_text": "Writing"
+        },
+        {
+          "label": "Topic",
+          "text": "Describing a past holiday",
+          "speak_text": "Describing a past holiday"
+        },
+        {
+          "label": "Communication goal",
+          "text": "Tell a friend about a completed holiday or trip.",
+          "speak_text": "Tell a friend about a completed holiday or trip."
+        }
+      ],
+      "subtitle": "Lesson focus"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Time",
+          "text": "Last summer...",
+          "speak_text": "Last summer..."
+        },
+        {
+          "label": "Time",
+          "text": "Last winter...",
+          "speak_text": "Last winter..."
+        },
+        {
+          "label": "Time",
+          "text": "Last spring...",
+          "speak_text": "Last spring..."
+        },
+        {
+          "label": "Time",
+          "text": "Last holiday...",
+          "speak_text": "Last holiday..."
+        },
+        {
+          "label": "Destination",
+          "text": "I went to ...",
+          "speak_text": "I went to..."
+        },
+        {
+          "label": "Destination",
+          "text": "I visited ...",
+          "speak_text": "I visited..."
+        },
+        {
+          "label": "Transport",
+          "text": "I travelled by plane.",
+          "speak_text": "I travelled by plane."
+        },
+        {
+          "label": "Transport",
+          "text": "I travelled by train.",
+          "speak_text": "I travelled by train."
+        },
+        {
+          "label": "Transport",
+          "text": "I travelled by bus.",
+          "speak_text": "I travelled by bus."
+        },
+        {
+          "label": "Transport",
+          "text": "I travelled by car.",
+          "speak_text": "I travelled by car."
+        },
+        {
+          "label": "Accommodation",
+          "text": "I stayed in a hotel.",
+          "speak_text": "I stayed in a hotel."
+        },
+        {
+          "label": "Accommodation",
+          "text": "I stayed with my family.",
+          "speak_text": "I stayed with my family."
+        },
+        {
+          "label": "Weather",
+          "text": "The weather was sunny.",
+          "speak_text": "The weather was sunny."
+        },
+        {
+          "label": "Weather",
+          "text": "It was hot.",
+          "speak_text": "It was hot."
+        },
+        {
+          "label": "Weather",
+          "text": "It was cold.",
+          "speak_text": "It was cold."
+        },
+        {
+          "label": "Weather",
+          "text": "It was rainy.",
+          "speak_text": "It was rainy."
+        },
+        {
+          "label": "Activities",
+          "text": "I visited landmarks.",
+          "speak_text": "I visited landmarks."
+        },
+        {
+          "label": "Activities",
+          "text": "I went shopping.",
+          "speak_text": "I went shopping."
+        },
+        {
+          "label": "Activities",
+          "text": "I took pictures.",
+          "speak_text": "I took pictures."
+        },
+        {
+          "label": "Activities",
+          "text": "I bought souvenirs.",
+          "speak_text": "I bought souvenirs."
+        },
+        {
+          "label": "Activities",
+          "text": "I ate local food.",
+          "speak_text": "I ate local food."
+        },
+        {
+          "label": "Activities",
+          "text": "I played on the beach.",
+          "speak_text": "I played on the beach."
+        },
+        {
+          "label": "Opinion",
+          "text": "It was amazing.",
+          "speak_text": "It was amazing."
+        },
+        {
+          "label": "Opinion",
+          "text": "I had a great time.",
+          "speak_text": "I had a great time."
+        },
+        {
+          "label": "Opinion",
+          "text": "I enjoyed my holiday.",
+          "speak_text": "I enjoyed my holiday."
+        }
+      ],
+      "subtitle": "Useful language"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Past",
+          "text": "took",
+          "speak_text": "took"
+        },
+        {
+          "label": "Base",
+          "text": "buy",
+          "speak_text": "buy"
+        },
+        {
+          "label": "Past",
+          "text": "bought",
+          "speak_text": "bought"
+        },
+        {
+          "label": "Base",
+          "text": "have",
+          "speak_text": "have"
+        },
+        {
+          "label": "Past",
+          "text": "had",
+          "speak_text": "had"
+        },
+        {
+          "label": "Base",
+          "text": "be",
+          "speak_text": "be"
+        },
+        {
+          "label": "Past",
+          "text": "was/were",
+          "speak_text": "was/were"
+        },
+        {
+          "label": "Sentence patterns",
+          "text": "I went to + destination.",
+          "speak_text": "I went to + destination."
+        },
+        {
+          "label": "Sentence patterns",
+          "text": "I travelled by + means of transport.",
+          "speak_text": "I travelled by + means of transport."
+        },
+        {
+          "label": "Sentence patterns",
+          "text": "I stayed in + accommodation.",
+          "speak_text": "I stayed in + accommodation."
+        },
+        {
+          "label": "Sentence patterns",
+          "text": "The weather was + adjective.",
+          "speak_text": "The weather was + adjective."
+        },
+        {
+          "label": "Sentence patterns",
+          "text": "I + past verb + activity/object.",
+          "speak_text": "I + past verb + activity/object."
+        }
+      ],
+      "subtitle": "Grammar review"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "Choose when you went on holiday.",
+          "speak_text": "Choose when you went on holiday."
+        },
+        {
+          "label": "Step",
+          "text": "1",
+          "speak_text": ""
+        },
+        {
+          "label": "",
+          "text": "Name your destination.",
+          "speak_text": "Name your destination."
+        },
+        {
+          "label": "Step",
+          "text": "2",
+          "speak_text": ""
+        },
+        {
+          "label": "",
+          "text": "Say how you travelled.",
+          "speak_text": "Say how you travelled."
+        },
+        {
+          "label": "Step",
+          "text": "3",
+          "speak_text": ""
+        },
+        {
+          "label": "",
+          "text": "Say where you stayed.",
+          "speak_text": "Say where you stayed."
+        },
+        {
+          "label": "Step",
+          "text": "4",
+          "speak_text": ""
+        },
+        {
+          "label": "",
+          "text": "Describe the weather.",
+          "speak_text": "Describe the weather."
+        },
+        {
+          "label": "Step",
+          "text": "5",
+          "speak_text": ""
+        },
+        {
+          "label": "",
+          "text": "Mention two or three activities.",
+          "speak_text": "Mention two or three activities."
+        },
+        {
+          "label": "Step",
+          "text": "6",
+          "speak_text": ""
+        },
+        {
+          "label": "",
+          "text": "Finish with your opinion about the holiday.",
+          "speak_text": "Finish with your opinion about the holiday."
+        },
+        {
+          "label": "Step",
+          "text": "7",
+          "speak_text": ""
+        }
+      ],
+      "subtitle": "Writing strategy"
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "holiday",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "destination",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "transport",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "hotel",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "weather",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "landmark",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "خطط بريدك القصير بهذا الترتيب: التحية، متى وأين كانت العطلة، وسيلة النقل، الإقامة والطقس، الأنشطة، ثم الخاتمة. استعمل الماضي البسيط ومفردات السفر التي تعلمتها.",
+      "prompt_en": "Hi ..., Last holiday I went to ... by .... I stayed .... The weather was .... I .... Best wishes, ..."
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "How did you travel?",
+          "options": [
+            "By plane",
+            "Sunny",
+            "A hotel",
+            "Last summer"
+          ],
+          "answer": "By plane"
+        },
+        {
+          "kind": "true_false",
+          "prompt": "‘I went to Oran’ correctly describes a past trip.",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع 8 كلمات/عبارات أساسية من هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "1MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq3",
+      "lesson_id": "1AM_SEQ3_ENTRY_08"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "1MS",
+      "lesson_id": "1AM_SEQ3_ENTRY_08"
+    }
+  }
+}

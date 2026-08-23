@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% set title = index.grade_name_ar %}
+{% block content %}
+<section class="page-hero"><div><span class="lesson-label">Lesson Content</span><h1>{{ index.grade_name_ar }}</h1>{% if grade_id.endswith('MS') %}<p>اختر الـSequence ثم الدرس للوصول إلى المحتوى التعليمي.</p>{% else %}<p>اختر الفصل ثم الوحدة للوصول إلى الدرس المبرمج.</p>{% endif %}</div></section>
+<section class="section">
+{% for term in index.terms or [] %}
+{% if grade_id.endswith('MS') %}<div class="panel"><h2>Sequences</h2>{% else %}<div class="panel"><h2>{{ term.title_ar or term.title_en }}</h2>{% if term.title_en %}<p dir="ltr">{{ term.title_en }}</p>{% endif %}{% endif %}
+<div class="cards">
+{% for unit in term.units or [] %}
+<a class="card magnetic" href="{{ url_for('lesson_content_unit', grade_id=grade_id, term_id=term.term_id, unit_id=unit.unit_id) }}">
+<span class="lesson-label">{{ 'Sequence' if grade_id.endswith('MS') else 'Unit' }} {{ unit.unit_order }}</span>
+<h3>{{ unit.title_ar or unit.title_en }}</h3>{% if unit.title_en and unit.title_ar %}<p dir="ltr">{{ unit.title_en }}</p>{% endif %}<small>{{ unit.lessons|length }} درس</small>
+</a>
+{% endfor %}
+</div></div>
+{% endfor %}
+</section>
+{% endblock %}

@@ -1,0 +1,444 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "3MS",
+    "level_name_ar": "السنة الثالثة متوسط",
+    "level_name_en": "3rd Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "title_en": "Me, My Abilities, My Interests and My Personality"
+    },
+    "section": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "title_en": "Me, My Abilities, My Interests and My Personality"
+    },
+    "lesson": {
+      "id": "3AM_SEQ1_L03",
+      "number": 3,
+      "number_in_section": 3,
+      "title": "The Present Continuous Tense",
+      "title_ar": "زمن المضارع المستمر",
+      "canonical_title": "The Present Continuous Tense"
+    }
+  },
+  "objectives": [
+    "Understand when the present continuous is used.",
+    "Form affirmative present continuous sentences with am, is and are.",
+    "Form negative present continuous sentences with am not, isn't and aren't.",
+    "Ask questions using Am, Is and Are.",
+    "Use verb + -ing correctly in present continuous sentences.",
+    "Recognize time expressions that indicate an action happening now.",
+    "Describe what people are doing at the moment."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: The Present Continuous Tense."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "travel",
+          "meaning_ar": "يسافر",
+          "speakable": true
+        },
+        {
+          "word": "play",
+          "meaning_ar": "يلعب",
+          "speakable": true
+        },
+        {
+          "word": "explain",
+          "meaning_ar": "يشرح",
+          "speakable": true
+        },
+        {
+          "word": "do",
+          "meaning_ar": "يفعل",
+          "speakable": true
+        },
+        {
+          "word": "listen",
+          "meaning_ar": "يستمع",
+          "speakable": true
+        },
+        {
+          "word": "use",
+          "meaning_ar": "يستعمل",
+          "speakable": true
+        },
+        {
+          "word": "wash the clothes",
+          "meaning_ar": "يغسل الملابس",
+          "speakable": true
+        },
+        {
+          "word": "put out the fire",
+          "meaning_ar": "يطفئ الحريق",
+          "speakable": true
+        },
+        {
+          "word": "paint",
+          "meaning_ar": "طلاء",
+          "speakable": true
+        },
+        {
+          "word": "work on a school project",
+          "meaning_ar": "يعمل على مشروع مدرسي",
+          "speakable": true
+        },
+        {
+          "word": "prepare the lunch",
+          "meaning_ar": "يحضّر الغداء",
+          "speakable": true
+        },
+        {
+          "word": "sing",
+          "meaning_ar": "يغني",
+          "speakable": true
+        },
+        {
+          "word": "fish",
+          "meaning_ar": "سمك",
+          "speakable": true
+        },
+        {
+          "word": "hike",
+          "meaning_ar": "يتنزه سيرًا",
+          "speakable": true
+        },
+        {
+          "word": "play football",
+          "meaning_ar": "يلعب كرة القدم",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "travel",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "play",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "explain",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "do",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "listen",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "use",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "wash the clothes",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "put out the fire",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "paint",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "work on a school project",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "prepare the lunch",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "sing",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "fish",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "hike",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Name",
+          "text": "Present Continuous",
+          "speak_text": "Present Continuous"
+        },
+        {
+          "label": "Explanation",
+          "text": "The present continuous is used for actions happening now, at the moment of speaking.",
+          "speak_text": "The present continuous is used for actions happening now, at the moment of speaking."
+        },
+        {
+          "label": "Examples",
+          "text": "I am studying now.",
+          "speak_text": "I am studying now."
+        },
+        {
+          "label": "Examples",
+          "text": "She is washing the clothes at the moment.",
+          "speak_text": "She is washing the clothes at the moment."
+        },
+        {
+          "label": "Examples",
+          "text": "They are playing football right now.",
+          "speak_text": "They are playing football right now."
+        },
+        {
+          "label": "Patterns",
+          "text": "I + am + verb-ing.",
+          "speak_text": "I + am + verb-ing."
+        },
+        {
+          "label": "Patterns",
+          "text": "He/She/It + is + verb-ing.",
+          "speak_text": "He/She/It + is + verb-ing."
+        },
+        {
+          "label": "Patterns",
+          "text": "You/We/They + are + verb-ing.",
+          "speak_text": "You/We/They + are + verb-ing."
+        },
+        {
+          "label": "Examples",
+          "text": "I am travelling now.",
+          "speak_text": "I am travelling now."
+        },
+        {
+          "label": "Examples",
+          "text": "He is playing football.",
+          "speak_text": "He is playing football."
+        },
+        {
+          "label": "Examples",
+          "text": "She is preparing lunch.",
+          "speak_text": "She is preparing lunch."
+        },
+        {
+          "label": "Examples",
+          "text": "We are working on a school project.",
+          "speak_text": "We are working on a school project."
+        },
+        {
+          "label": "Examples",
+          "text": "They are hiking.",
+          "speak_text": "They are hiking."
+        },
+        {
+          "label": "Patterns",
+          "text": "I + am not + verb-ing.",
+          "speak_text": "I + am not + verb-ing."
+        },
+        {
+          "label": "Patterns",
+          "text": "He/She/It + is not (isn't) + verb-ing.",
+          "speak_text": "He/She/It + is not (isn't) + verb-ing."
+        },
+        {
+          "label": "Patterns",
+          "text": "You/We/They + are not (aren't) + verb-ing.",
+          "speak_text": "You/We/They + are not (aren't) + verb-ing."
+        },
+        {
+          "label": "Examples",
+          "text": "I am not travelling now.",
+          "speak_text": "I am not travelling now."
+        },
+        {
+          "label": "Examples",
+          "text": "He isn't playing football.",
+          "speak_text": "He isn't playing football."
+        },
+        {
+          "label": "Examples",
+          "text": "They aren't hiking at the moment.",
+          "speak_text": "They aren't hiking at the moment."
+        },
+        {
+          "label": "Patterns",
+          "text": "Am + I + verb-ing?",
+          "speak_text": "Am + I + verb-ing?"
+        },
+        {
+          "label": "Patterns",
+          "text": "Is + he/she/it + verb-ing?",
+          "speak_text": "Is + he/she/it + verb-ing?"
+        },
+        {
+          "label": "Patterns",
+          "text": "Are + you/we/they + verb-ing?",
+          "speak_text": "Are + you/we/they + verb-ing?"
+        },
+        {
+          "label": "Examples",
+          "text": "Am I speaking too fast?",
+          "speak_text": "Am I speaking too fast?"
+        },
+        {
+          "label": "Examples",
+          "text": "Is she listening to the teacher?",
+          "speak_text": "Is she listening to the teacher?"
+        },
+        {
+          "label": "Examples",
+          "text": "Are they playing football?",
+          "speak_text": "Are they playing football?"
+        },
+        {
+          "label": "Core rule",
+          "text": "Present continuous = subject + correct form of be + verb-ing.",
+          "speak_text": "Present continuous = subject + correct form of be + verb-ing."
+        }
+      ],
+      "subtitle": "Grammar"
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "travel",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "play",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "explain",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "do",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "listen",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "use",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "The children ___ in the garden now.",
+          "options": [
+            "are playing",
+            "is playing",
+            "playing"
+          ],
+          "answer": "are playing"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: Ayman ___ the computer now. (use)",
+          "answer": "is using",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "3MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq1",
+      "lesson_id": "3AM_SEQ1_L03"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "3MS",
+      "lesson_id": "3AM_SEQ1_L03"
+    }
+  }
+}

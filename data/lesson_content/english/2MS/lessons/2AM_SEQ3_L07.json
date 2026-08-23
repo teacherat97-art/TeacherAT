@@ -1,0 +1,386 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "2MS",
+    "level_name_ar": "السنة الثانية متوسط",
+    "level_name_en": "2nd Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq3",
+      "order": 3,
+      "title_ar": "أنا وصحتي",
+      "title_en": "Me and My Health"
+    },
+    "section": {
+      "id": "seq3",
+      "order": 3,
+      "title_ar": "أنا وصحتي",
+      "title_en": "Me and My Health"
+    },
+    "lesson": {
+      "id": "2AM_SEQ3_L07",
+      "number": 7,
+      "number_in_section": 7,
+      "title": "Reading: Healthy Food and Health",
+      "title_ar": "قراءة: الغذاء الصحي والصحة",
+      "canonical_title": "Reading: Healthy Food and Health"
+    }
+  },
+  "objectives": [
+    "Read a short health text and identify important information.",
+    "Understand why milk, fruit and vegetables are useful for health.",
+    "Use should and shouldn't to give health advice.",
+    "Recognise and correct simple language mistakes.",
+    "Distinguish the consonant sounds /ʃ/ and /tʃ/ in familiar words.",
+    "Reorder words to build a meaningful health-related sentence."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Reading: Healthy Food and Health."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Why can people include milk in a balanced diet?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Name some foods that can provide potassium.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "should / shouldn't",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Use should + verb stem to give positive advice.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Use shouldn't + verb stem to advise against an action.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "You ___ milk. (drink)",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "should drink milk.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "They ___ too much red meat. (not eat)",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "shouldn't eat too much red meat.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Faiza ___ to school on foot. (go)",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "should go to school on foot.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "The children ___ to bed too late. (not go)",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "shouldn't go to bed too late.",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "Food for a Healthy Body",
+          "speak_text": "Food for a Healthy Body"
+        },
+        {
+          "label": "Key vocabulary",
+          "text": "milk. a nutritious drink",
+          "speak_text": "milk. a nutritious drink"
+        },
+        {
+          "label": "Key vocabulary",
+          "text": "proteins. nutrients that help the body grow and repair itself",
+          "speak_text": "proteins. nutrients that help the body grow and repair itself"
+        },
+        {
+          "label": "Key vocabulary",
+          "text": "vitamins. substances needed in small amounts for good health",
+          "speak_text": "vitamins. substances needed in small amounts for good health"
+        },
+        {
+          "label": "Key vocabulary",
+          "text": "minerals. important nutrients such as calcium and potassium",
+          "speak_text": "minerals. important nutrients such as calcium and potassium"
+        },
+        {
+          "label": "Key vocabulary",
+          "text": "potassium. a mineral found in foods such as bananas, beans and lentils",
+          "speak_text": "potassium. a mineral found in foods such as bananas, beans and lentils"
+        },
+        {
+          "label": "Key vocabulary",
+          "text": "balanced diet. a diet containing suitable amounts of different healthy foods",
+          "speak_text": "balanced diet. a diet containing suitable amounts of different healthy foods"
+        }
+      ],
+      "subtitle": "Reading"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "Read and decide whether each statement is true or false.",
+          "speak_text": "Read and decide whether each statement is true or false."
+        },
+        {
+          "label": "Statement",
+          "text": "Milk can provide proteins and minerals.",
+          "speak_text": "Milk can provide proteins and minerals."
+        },
+        {
+          "label": "Statement",
+          "text": "Milk has no nutritional value.",
+          "speak_text": "Milk has no nutritional value."
+        },
+        {
+          "label": "",
+          "text": "Find the opposite.",
+          "speak_text": "Find the opposite."
+        },
+        {
+          "label": "Items",
+          "text": "important",
+          "speak_text": "important"
+        },
+        {
+          "label": "Items",
+          "text": "poor",
+          "speak_text": "poor"
+        }
+      ],
+      "subtitle": "Reading comprehension"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Focus",
+          "text": "/ʃ/",
+          "speak_text": ""
+        },
+        {
+          "label": "Focus",
+          "text": "/tʃ/",
+          "speak_text": "/tʃ/"
+        },
+        {
+          "label": "/ʃ/",
+          "text": "should",
+          "speak_text": "should"
+        },
+        {
+          "label": "/ʃ/",
+          "text": "shape",
+          "speak_text": "shape"
+        },
+        {
+          "label": "/ʃ/",
+          "text": "sugar",
+          "speak_text": "sugar"
+        },
+        {
+          "label": "/tʃ/",
+          "text": "which",
+          "speak_text": "which"
+        },
+        {
+          "label": "/tʃ/",
+          "text": "chair",
+          "speak_text": "chair"
+        },
+        {
+          "label": "/tʃ/",
+          "text": "rich",
+          "speak_text": "rich"
+        }
+      ],
+      "subtitle": "Pronunciation revision"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "You should drink enough water.",
+          "speak_text": "You should drink enough water."
+        },
+        {
+          "label": "",
+          "text": "You shouldn't eat too much unhealthy food.",
+          "speak_text": "You shouldn't eat too much unhealthy food."
+        },
+        {
+          "label": "",
+          "text": "Fruit and vegetables are important for a balanced diet.",
+          "speak_text": "Fruit and vegetables are important for a balanced diet."
+        },
+        {
+          "label": "",
+          "text": "Ginger juice mixed with honey is a good remedy for coughs.",
+          "speak_text": "Ginger juice mixed with honey is a good remedy for coughs."
+        }
+      ],
+      "subtitle": "Listening and pronunciation"
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "Food for a Healthy Body",
+      "text_en": "Milk gives the body useful nutrients such as proteins, fats, vitamins and minerals. It can be part of a balanced diet. Fruit and vegetables are also important because they provide vitamins and minerals. Some foods are especially rich in potassium. Eating a varied diet and choosing healthy food can help us stay well.",
+      "speakable": true
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Milk gives the body useful nutrients such as proteins, fats, vitamins and minerals. It can be part of a balanced diet. Fruit and vegetables are also important because they provide vitamins and minerals. Some foods are especially rich in potassium. Eating a varied diet and choosing healthy food can help us stay well.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "milk",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "proteins",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "vitamins",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "minerals",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "potassium",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "You ___ drink enough water.",
+          "options": [
+            "should",
+            "shouldn't"
+          ],
+          "answer": "should"
+        },
+        {
+          "kind": "true_false",
+          "prompt": "Milk can provide proteins.",
+          "answer": true
+        },
+        {
+          "kind": "fill",
+          "prompt": "Correct the mistake: We can't living without water.",
+          "answer": "We can't live without water.",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "2MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq3",
+      "lesson_id": "2AM_SEQ3_L07"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "2MS",
+      "lesson_id": "2AM_SEQ3_L07"
+    }
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u2",
+      "order": 2,
+      "title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+      "title_en": "Home Town – City / Village: Amenities, Directions and Signs"
+    },
+    "section": {
+      "id": "u2_s1",
+      "order": 1,
+      "title_ar": "المرافق",
+      "title_en": "Amenities"
+    },
+    "lesson": {
+      "id": "u2_s1_l9",
+      "number": 9,
+      "number_in_section": 9,
+      "title": "I Learn to Write",
+      "title_ar": "أتعلم الكتابة",
+      "canonical_title": "I Learn to Write"
+    }
+  },
+  "objectives": [
+    "يرتب التلميذ الكلمات لتكوين جمل صحيحة نحوياً.",
+    "يستعمل الحرف الكبير في بداية الجملة والأسماء الخاصة مثل Adiel وOran.",
+    "يستعمل النقطة والفاصلة عند الحاجة.",
+    "يكتب جملة أو أكثر عن شخص، صلة القرابة، مسقط الرأس والمرافق الموجودة فيه.",
+    "يوظف There is وThere are في الكتابة.",
+    "يراجع مفردات hometown وamenities في سياق كتابي."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "راجع النموذج والتراكيب، ثم اتبع خطوات الكتابة تدريجيًا قبل أن تنجز تدريبك القصير.",
+      "text_en": "Today you will study: I Learn to Write."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "cousin",
+          "meaning_ar": "ابن / بنت العم أو الخال",
+          "speakable": true
+        },
+        {
+          "word": "brother",
+          "meaning_ar": "أخ",
+          "speakable": true
+        },
+        {
+          "word": "aunt",
+          "meaning_ar": "عمة / خالة",
+          "speakable": true
+        },
+        {
+          "word": "hometown",
+          "meaning_ar": "البلدة / المدينة التي أسكن فيها",
+          "speakable": true
+        },
+        {
+          "word": "hospital",
+          "meaning_ar": "مستشفى",
+          "speakable": true
+        },
+        {
+          "word": "mosque",
+          "meaning_ar": "مسجد",
+          "speakable": true
+        },
+        {
+          "word": "school",
+          "meaning_ar": "مدرسة",
+          "speakable": true
+        },
+        {
+          "word": "port",
+          "meaning_ar": "ميناء",
+          "speakable": true
+        },
+        {
+          "word": "stadium",
+          "meaning_ar": "ملعب",
+          "speakable": true
+        },
+        {
+          "word": "market",
+          "meaning_ar": "سوق",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Adiel is Omar's brother.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أتعلم الكتابة».",
+          "speakable": true
+        },
+        {
+          "text_en": "He lives in Oran.",
+          "meaning_ar": "هو يسكن في وهران.",
+          "speakable": true
+        },
+        {
+          "text_en": "There is a hospital, a mosque and a school.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أتعلم الكتابة».",
+          "speakable": true
+        },
+        {
+          "text_en": "X is Y's cousin/aunt/brother/sister.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أتعلم الكتابة».",
+          "speakable": true
+        },
+        {
+          "text_en": "He/She lives in ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أتعلم الكتابة».",
+          "speakable": true
+        },
+        {
+          "text_en": "There is a ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أتعلم الكتابة».",
+          "speakable": true
+        },
+        {
+          "text_en": "There are ...",
+          "meaning_ar": "يوجد / توجد ... للجمع",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "cousin",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "brother",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "aunt",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "hometown",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "hospital",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "mosque",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "رتب المعلومات أولًا، ثم اكتب جملًا تبدأ بحرف كبير وتنتهي بعلامة ترقيم مناسبة. اذكر الشخص ومسقط الرأس وبعض المرافق باستعمال There is / There are.",
+      "prompt_en": "[Name] is my .... He/She lives in .... There is a .... There are ...."
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "cousin",
+            "couin",
+            "coussin"
+          ],
+          "answer": "cousin"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u2",
+      "lesson_id": "u2_s1_l9"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u2_s1_l9"
+    }
+  }
+}

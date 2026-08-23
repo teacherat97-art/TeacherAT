@@ -1,0 +1,192 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4MS",
+    "level_name_ar": "السنة الرابعة متوسط",
+    "level_name_en": "4th Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Me, Universal Landmarks and Outstanding Figures in History, Literature and Arts"
+    },
+    "section": null,
+    "lesson": {
+      "id": "4AM-S1-L03",
+      "number": 3,
+      "number_in_section": 3,
+      "title": "Describing Famous Monuments",
+      "title_ar": "",
+      "canonical_title": "Describing Famous Monuments"
+    }
+  },
+  "objectives": [
+    "Write a short informative paragraph about a famous monument."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
+      "text_en": "Today you will study: Describing Famous Monuments."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "monument",
+          "meaning_en": "a structure that commemorates or is historically important",
+          "example_en": "The monument attracts many visitors.",
+          "speakable": true
+        },
+        {
+          "word": "located",
+          "meaning_en": "situated",
+          "example_en": "It is located near the coast.",
+          "speakable": true
+        },
+        {
+          "word": "built",
+          "meaning_en": "constructed",
+          "example_en": "It was built many years ago.",
+          "speakable": true
+        },
+        {
+          "word": "height",
+          "meaning_en": "measurement from bottom to top",
+          "example_en": "Its height is impressive.",
+          "speakable": true
+        },
+        {
+          "word": "visitor",
+          "meaning_en": "a person who visits",
+          "example_en": "Many visitors take photos.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ar": "القاعدة / التركيز اللغوي",
+      "title_en": "Grammar / Language Focus",
+      "topic": "fact-file language: location, date, dimensions, function",
+      "explanation_en": "A fact file presents precise information in short categories such as name, location, date, dimensions and function. When turning it into a paragraph, connect the facts with complete sentences and avoid simply listing labels."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "The monument is located in the city centre.",
+          "speakable": true
+        },
+        {
+          "text_en": "It was completed in 1912.",
+          "speakable": true
+        },
+        {
+          "text_en": "It is 28 metres high and serves as a memorial.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
+      "text_en": "The monument is located in the city centre. It was completed in 1912. It is 28 metres high and serves as a memorial. The monument attracts many visitors. It is located near the coast.",
+      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "The monument is located in the city centre.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "It was completed in 1912.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "It is 28 metres high and serves as a memorial.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ],
+      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
+    },
+    {
+      "type": "speaking",
+      "title_ar": "التعبير الشفهي",
+      "title_en": "Speaking",
+      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
+      "prompt_en": "Present a monument from a fact file."
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
+      "prompt_en": "Turn a fact file into a coherent paragraph."
+    },
+    {
+      "type": "skills",
+      "title_ar": "مهارات الدرس",
+      "title_en": "Lesson Skills",
+      "items": [
+        "Reading",
+        "Listening",
+        "Speaking / Interaction",
+        "Writing"
+      ],
+      "competencies": [
+        "interact",
+        "interpret",
+        "produce"
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "I can write a short informative paragraph about a famous monument."
+        },
+        {
+          "text": "I can use the key language for describing famous monuments."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": false,
+      "reason": "4MS educational tool is not present in the current project."
+    },
+    "educational_games": {
+      "available": false,
+      "reason": "4MS educational games are not present in the current project."
+    }
+  }
+}

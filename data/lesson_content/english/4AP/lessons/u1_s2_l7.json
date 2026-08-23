@@ -1,0 +1,286 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u1",
+      "order": 1,
+      "title_ar": "العائلة والأصدقاء",
+      "title_en": "Family and Friends"
+    },
+    "section": {
+      "id": "u1_s2",
+      "order": 2,
+      "title_ar": "",
+      "title_en": "Friends"
+    },
+    "lesson": {
+      "id": "u1_s2_l7",
+      "number": 19,
+      "number_in_section": 7,
+      "title": "My Handwriting – Countries, Nationalities and Languages",
+      "title_ar": "خطي – البلدان والجنسيات واللغات",
+      "canonical_title": "My Handwriting – Countries, Nationalities and Languages"
+    }
+  },
+  "objectives": [
+    "Practise neat handwriting using familiar vocabulary from Section Two.",
+    "Copy short sentences with correct spacing, capitalization and punctuation.",
+    "Consolidate the spelling of countries, nationalities and languages already learned.",
+    "Maintain correct letter formation while copying words and sentences."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "لاحظ شكل الكلمات أو الحروف المستهدفة، ثم ركز على الترتيب والمسافات والحرف الكبير قبل التدريب اليدوي.",
+      "text_en": "Today you will study: My Handwriting – Countries, Nationalities and Languages."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "Algeria",
+          "meaning_ar": "الجزائر",
+          "speakable": true
+        },
+        {
+          "word": "Algerian",
+          "meaning_ar": "جزائري",
+          "speakable": true
+        },
+        {
+          "word": "Britain",
+          "meaning_ar": "بريطانيا",
+          "speakable": true
+        },
+        {
+          "word": "British",
+          "meaning_ar": "بريطاني",
+          "speakable": true
+        },
+        {
+          "word": "France",
+          "meaning_ar": "فرنسا",
+          "speakable": true
+        },
+        {
+          "word": "French",
+          "meaning_ar": "فرنسي",
+          "speakable": true
+        },
+        {
+          "word": "China",
+          "meaning_ar": "الصين",
+          "speakable": true
+        },
+        {
+          "word": "Chinese",
+          "meaning_ar": "صيني",
+          "speakable": true
+        },
+        {
+          "word": "Arabic",
+          "meaning_ar": "اللغة العربية",
+          "speakable": true
+        },
+        {
+          "word": "English",
+          "meaning_ar": "اللغة الإنجليزية",
+          "speakable": true
+        },
+        {
+          "word": "German",
+          "meaning_ar": "اللغة الألمانية / ألماني",
+          "speakable": true
+        },
+        {
+          "word": "Spanish",
+          "meaning_ar": "اللغة الإسبانية / إسباني",
+          "speakable": true
+        },
+        {
+          "word": "Portuguese",
+          "meaning_ar": "اللغة البرتغالية",
+          "speakable": true
+        },
+        {
+          "word": "languages",
+          "meaning_ar": "اللغات",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "I am from Algeria.",
+          "meaning_ar": "أنا من الجزائر.",
+          "speakable": true
+        },
+        {
+          "text_en": "I am Algerian.",
+          "meaning_ar": "أنا جزائري.",
+          "speakable": true
+        },
+        {
+          "text_en": "I love languages.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «خطي – البلدان والجنسيات واللغات».",
+          "speakable": true
+        },
+        {
+          "text_en": "I speak Arabic.",
+          "meaning_ar": "أتكلم العربية.",
+          "speakable": true
+        },
+        {
+          "text_en": "Britain — British",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «خطي – البلدان والجنسيات واللغات».",
+          "speakable": true
+        },
+        {
+          "text_en": "France — French",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «خطي – البلدان والجنسيات واللغات».",
+          "speakable": true
+        },
+        {
+          "text_en": "China — Chinese",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «خطي – البلدان والجنسيات واللغات».",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Algeria",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Algerian",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Britain",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "British",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "France",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "French",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "handwriting",
+      "title_ar": "الكتابة بخط اليد",
+      "title_en": "Handwriting",
+      "text_en": null,
+      "speakable": false,
+      "items": [
+        {
+          "text_en": "Algeria",
+          "meaning_ar": "انسخ الكلمات والجمل بدقة، حافظ على المسافات بين الكلمات، وانتبه للحرف الكبير وعلامة الترقيم والتهجئة.",
+          "speakable": false
+        },
+        {
+          "text_en": "Algerian",
+          "meaning_ar": "انسخ الكلمات والجمل بدقة، حافظ على المسافات بين الكلمات، وانتبه للحرف الكبير وعلامة الترقيم والتهجئة.",
+          "speakable": false
+        },
+        {
+          "text_en": "Britain",
+          "meaning_ar": "انسخ الكلمات والجمل بدقة، حافظ على المسافات بين الكلمات، وانتبه للحرف الكبير وعلامة الترقيم والتهجئة.",
+          "speakable": false
+        },
+        {
+          "text_en": "I am from Algeria.",
+          "meaning_ar": "انسخ الكلمات والجمل بدقة، حافظ على المسافات بين الكلمات، وانتبه للحرف الكبير وعلامة الترقيم والتهجئة.",
+          "speakable": false
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "Algeria",
+            "Algria",
+            "Algeeria"
+          ],
+          "answer": "Algeria"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u1",
+      "lesson_id": "u1_s2_l7"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u1_s2_l7"
+    }
+  }
+}

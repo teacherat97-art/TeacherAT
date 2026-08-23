@@ -1,0 +1,237 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u2",
+      "order": 2,
+      "title_ar": "المدرسة",
+      "title_en": "School"
+    },
+    "section": {
+      "id": "u2_s1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Section One"
+    },
+    "lesson": {
+      "id": "u2_s1_l1",
+      "number": 1,
+      "number_in_section": 1,
+      "title": "Places in School",
+      "title_ar": "أماكن في المدرسة",
+      "canonical_title": "Places in School"
+    }
+  },
+  "objectives": [
+    "Identify and name the main places and facilities in a school.",
+    "Read a short description of a school and extract factual information.",
+    "Distinguish between different school places from pictures.",
+    "Use simple sentences to describe what a school has."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Places in School."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "school",
+          "meaning_ar": "مدرسة",
+          "speakable": true
+        },
+        {
+          "word": "classroom",
+          "meaning_ar": "قسم / قاعة الدراسة",
+          "speakable": true
+        },
+        {
+          "word": "library",
+          "meaning_ar": "مكتبة",
+          "speakable": true
+        },
+        {
+          "word": "canteen",
+          "meaning_ar": "مطعم المدرسة",
+          "speakable": true
+        },
+        {
+          "word": "staffroom",
+          "meaning_ar": "قاعة الأساتذة",
+          "speakable": true
+        },
+        {
+          "word": "headmaster's office",
+          "meaning_ar": "مكتب المدير",
+          "speakable": true
+        },
+        {
+          "word": "schoolyard",
+          "meaning_ar": "ساحة المدرسة",
+          "speakable": true
+        },
+        {
+          "word": "toilets",
+          "meaning_ar": "مراحيض",
+          "speakable": true
+        },
+        {
+          "word": "computer room",
+          "meaning_ar": "قاعة الإعلام الآلي",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "My school is large.",
+          "meaning_ar": "مدرستي كبيرة.",
+          "speakable": true
+        },
+        {
+          "text_en": "There are 12 classrooms.",
+          "meaning_ar": "يوجد 12 قسمًا.",
+          "speakable": true
+        },
+        {
+          "text_en": "There is a library.",
+          "meaning_ar": "توجد مكتبة.",
+          "speakable": true
+        },
+        {
+          "text_en": "There is a canteen.",
+          "meaning_ar": "يوجد مطعم مدرسي.",
+          "speakable": true
+        },
+        {
+          "text_en": "There is a staffroom.",
+          "meaning_ar": "توجد قاعة للأساتذة.",
+          "speakable": true
+        },
+        {
+          "text_en": "There is a headmaster's office.",
+          "meaning_ar": "يوجد مكتب للمدير.",
+          "speakable": true
+        },
+        {
+          "text_en": "There is a schoolyard.",
+          "meaning_ar": "توجد ساحة مدرسة.",
+          "speakable": true
+        },
+        {
+          "text_en": "There are toilets.",
+          "meaning_ar": "توجد مراحيض.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "school",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "classroom",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "library",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "canteen",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "staffroom",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "headmaster's office",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "school",
+            "schol",
+            "schoool"
+          ],
+          "answer": "school"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u2",
+      "lesson_id": "u2_s1_l1"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u2_s1_l1"
+    }
+  }
+}

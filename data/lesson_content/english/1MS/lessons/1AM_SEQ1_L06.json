@@ -1,0 +1,230 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "1MS",
+    "level_name_ar": "السنة الأولى متوسط",
+    "level_name_en": "1st Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "العادات والتفضيلات",
+      "title_en": "Habits and Preferences"
+    },
+    "section": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "العادات والتفضيلات",
+      "title_en": "Habits and Preferences"
+    },
+    "lesson": {
+      "id": "1AM_SEQ1_L06",
+      "number": 6,
+      "number_in_section": 6,
+      "title": "Stress",
+      "title_ar": "النبر",
+      "canonical_title": "Stress"
+    }
+  },
+  "objectives": [
+    "Recognize that words can be divided into syllables.",
+    "Identify the stressed syllable in familiar two-syllable words.",
+    "Notice the lesson pattern: many two-syllable verbs are stressed on the second syllable.",
+    "Notice the lesson pattern: many two-syllable nouns are stressed on the first syllable.",
+    "Listen to and repeat words and short conversations with clear word stress."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "استمع إلى الأمثلة، ركز على الصوت أو النبرة المستهدفة، ثم قارن الكلمات والجمل قبل التدريب القصير.",
+      "text_en": "Today you will study: Stress."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "What do you like to do at weekends?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I enjoy playing the guitar.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I prefer exercising.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "What's your favourite hobby?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I play football. And you?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I play tennis.",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "Word stress in two-syllable words",
+          "speak_text": "Word stress in two-syllable words"
+        }
+      ],
+      "subtitle": "Focus"
+    },
+    {
+      "type": "pronunciation",
+      "title_ar": "النطق",
+      "title_en": "Pronunciation",
+      "text_en": "Stress",
+      "speakable": false,
+      "items": [
+        {
+          "text_en": "What do you like to do at weekends?",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "I enjoy playing the guitar.",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "I prefer exercising.",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "What's your favourite hobby?",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "I play football. And you?",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "I play tennis.",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "What do you like to do at weekends?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "I enjoy playing the guitar.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "I prefer exercising.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "What's your favourite hobby?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "I play football. And you?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "I play tennis.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "enjoy",
+          "options": [
+            "EN-joy",
+            "en-JOY"
+          ],
+          "answer": "en-JOY",
+          "comparison_mode": "exact"
+        },
+        {
+          "kind": "true_false",
+          "prompt": "In the word 'garden', the first syllable is stressed.",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "1MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq1",
+      "lesson_id": "1AM_SEQ1_L06"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "1MS",
+      "lesson_id": "1AM_SEQ1_L06"
+    }
+  }
+}

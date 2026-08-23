@@ -1,0 +1,241 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "3MS",
+    "level_name_ar": "السنة الثالثة متوسط",
+    "level_name_en": "3rd Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq3",
+      "order": 3,
+      "title_ar": "أنا والعالم العلمي",
+      "title_en": "Me and the Scientific World"
+    },
+    "section": {
+      "id": "seq3",
+      "order": 3,
+      "title_ar": "أنا والعالم العلمي",
+      "title_en": "Me and the Scientific World"
+    },
+    "lesson": {
+      "id": "3AM_SEQ3_L01",
+      "number": 1,
+      "number_in_section": 1,
+      "title": "The Past Continuous Tense",
+      "title_ar": "زمن الماضي المستمر",
+      "canonical_title": "The Past Continuous Tense"
+    }
+  },
+  "objectives": [
+    "Recognize the form and use of the past continuous.",
+    "Build affirmative, negative and interrogative sentences with was/were + verb-ing.",
+    "Describe actions that were in progress at a specific time in the past.",
+    "Use the past continuous in short scientific, school and everyday contexts.",
+    "Distinguish was from were according to the subject."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: The Past Continuous Tense."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "I / he / she / it + was + verb-ing",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "you / we / they + were + verb-ing",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I was doing an experiment.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "The scientist was giving a lecture.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "They were working in the laboratory.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I / he / she / it + was not + verb-ing",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "you / we / they + were not + verb-ing",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "was not = wasn't",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "were not = weren't",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "She wasn't using the computer.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "We weren't reading at that moment.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Was + I/he/she/it + verb-ing?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Were + you/we/they + verb-ing?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Was he revising his lesson?",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "She wasn't using the Internet.",
+          "speak_text": "She wasn't using the Internet."
+        },
+        {
+          "label": "",
+          "text": "Were you watching television?",
+          "speak_text": "Were you watching television?"
+        }
+      ],
+      "subtitle": "Listening and pronunciation"
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Yesterday at 4 p.m., Amine ___ his science lesson.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "The pupils ___ in the laboratory.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "While Lina ___ physics, her friends were studying maths.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "___ you watching a documentary when the electricity went off?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "He repaired the device.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "They read science magazines.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "The scientist ___ working.",
+          "options": [
+            "was",
+            "were"
+          ],
+          "answer": "was"
+        },
+        {
+          "kind": "true_false",
+          "prompt": "He was studying science.",
+          "answer": true
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: At 6 yesterday, I ___ (revise).",
+          "answer": "was revising",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "3MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq3",
+      "lesson_id": "3AM_SEQ3_L01"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "3MS",
+      "lesson_id": "3AM_SEQ3_L01"
+    }
+  }
+}

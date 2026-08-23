@@ -1,0 +1,195 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u2",
+      "order": 2,
+      "title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+      "title_en": "Home Town – City / Village: Amenities, Directions and Signs"
+    },
+    "section": {
+      "id": "u2_s2",
+      "order": 2,
+      "title_ar": "الاتجاهات والإشارات",
+      "title_en": "Directions and Signs"
+    },
+    "lesson": {
+      "id": "u2_s2_l3",
+      "number": 13,
+      "number_in_section": 3,
+      "title": "I Read and Understand",
+      "title_ar": "أقرأ وأفهم",
+      "canonical_title": "I Read and Understand"
+    }
+  },
+  "objectives": [
+    "يفهم التلميذ سلسلة اتجاهات للوصول إلى السوبرماركت.",
+    "يتعرف على traffic lights و zebra crossing.",
+    "يرتب خطوات الطريق ترتيبًا صحيحًا.",
+    "يفهم opposite في تحديد موقع المرفق.",
+    "يصحح أخطاء بسيطة في كلمات الاتجاه.",
+    "يميز بين left و right و straight ahead."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ النص بهدوء، ركّز على الفكرة العامة والتفاصيل، ثم راجع الكلمات والتراكيب التي تساعدك على الفهم.",
+      "text_en": "Today you will study: I Read and Understand."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "traffic lights",
+          "meaning_ar": "إشارات المرور",
+          "speakable": true
+        },
+        {
+          "word": "green light",
+          "meaning_ar": "الضوء الأخضر",
+          "speakable": true
+        },
+        {
+          "word": "zebra crossing",
+          "meaning_ar": "ممر الراجلين",
+          "speakable": true
+        },
+        {
+          "word": "supermarket",
+          "meaning_ar": "سوبرماركت",
+          "speakable": true
+        },
+        {
+          "word": "mosque",
+          "meaning_ar": "مسجد",
+          "speakable": true
+        },
+        {
+          "word": "opposite",
+          "meaning_ar": "مقابل",
+          "speakable": true
+        },
+        {
+          "word": "straight ahead",
+          "meaning_ar": "إلى الأمام مباشرة",
+          "speakable": true
+        },
+        {
+          "word": "left",
+          "meaning_ar": "يسار",
+          "speakable": true
+        },
+        {
+          "word": "right",
+          "meaning_ar": "يمين",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "Read and Understand",
+      "text_en": "Go straight ahead until you reach the traffic lights. Cross the road at the zebra crossing when the light is green. Turn left after the mosque. The supermarket is opposite the mosque."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "traffic lights",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "green light",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "zebra crossing",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "supermarket",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "mosque",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "opposite",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "traffic lights",
+            "trafficlights",
+            "trafic lights"
+          ],
+          "answer": "traffic lights"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u2",
+      "lesson_id": "u2_s2_l3"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u2_s2_l3"
+    }
+  }
+}

@@ -1,0 +1,450 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "2MS",
+    "level_name_ar": "السنة الثانية متوسط",
+    "level_name_en": "2nd Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq4",
+      "order": 4,
+      "title_ar": "أنا ورحلاتي",
+      "title_en": "Me and My Travels"
+    },
+    "section": {
+      "id": "seq4",
+      "order": 4,
+      "title_ar": "أنا ورحلاتي",
+      "title_en": "Me and My Travels"
+    },
+    "lesson": {
+      "id": "2AM_SEQ4_L09",
+      "number": 9,
+      "number_in_section": 9,
+      "title": "Reading: A Visit to Cairo and Future Holiday Plans",
+      "title_ar": "قراءة: زيارة إلى القاهرة وخطط العطلة المستقبلية",
+      "canonical_title": "Reading: A Visit to Cairo and Future Holiday Plans"
+    }
+  },
+  "objectives": [
+    "Understand a short text about travel plans and future activities.",
+    "Retrieve explicit information and distinguish correct from incorrect details.",
+    "Recognise synonyms in context.",
+    "Use 'be going to' to express intentions and planned actions.",
+    "Form nouns from verbs with -ion, -tion and -ation.",
+    "Distinguish consonant sounds /θ/ and /ð/ in familiar words.",
+    "Write a coherent paragraph about future holiday plans."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Reading: A Visit to Cairo and Future Holiday Plans."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Which country is Tahar visiting?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Is he planning a long stay in Cairo?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Does he plan to visit a tower?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Which river may he cross or travel on?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "What does he hope to do next year?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "subject + am/is/are + going to + verb stem",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Some nouns can be formed from verbs using suffixes such as -ion, -tion and -ation.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Next summer, I am going to spend time with my family. We are going to visit relatives and go to the beach. I am also going to visit a museum and do some shopping. We are going to enjoy our holiday together.",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "A Visit to Cairo",
+          "speak_text": "A Visit to Cairo"
+        },
+        {
+          "label": "Synonyms",
+          "text": "a lot of",
+          "speak_text": "a lot of"
+        },
+        {
+          "label": "Synonym",
+          "text": "many",
+          "speak_text": "many"
+        },
+        {
+          "label": "Synonyms",
+          "text": "stay",
+          "speak_text": "stay"
+        },
+        {
+          "label": "Synonym",
+          "text": "remain",
+          "speak_text": "remain"
+        },
+        {
+          "label": "Synonyms",
+          "text": "amazing",
+          "speak_text": "amazing"
+        },
+        {
+          "label": "Synonym",
+          "text": "wonderful",
+          "speak_text": "wonderful"
+        },
+        {
+          "label": "Synonyms",
+          "text": "come back",
+          "speak_text": "come back"
+        },
+        {
+          "label": "Synonym",
+          "text": "return",
+          "speak_text": "return"
+        }
+      ],
+      "subtitle": "Reading"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Use",
+          "text": "Express an intention or plan.",
+          "speak_text": "Express an intention or plan."
+        },
+        {
+          "label": "Examples",
+          "text": "I am going to drink water.",
+          "speak_text": "I am going to drink water."
+        },
+        {
+          "label": "Examples",
+          "text": "He is going to revise his lessons.",
+          "speak_text": "He is going to revise his lessons."
+        },
+        {
+          "label": "Examples",
+          "text": "They are going to take a rest.",
+          "speak_text": "They are going to take a rest."
+        },
+        {
+          "label": "Practice",
+          "text": "Adam has a test. He ___ his lessons.",
+          "speak_text": "Adam has a test. He ___ his lessons."
+        },
+        {
+          "label": "Practice",
+          "text": "They are tired. They ___ a rest.",
+          "speak_text": "They are tired. They ___ a rest."
+        },
+        {
+          "label": "Practice",
+          "text": "James is ill. He ___ a doctor.",
+          "speak_text": "James is ill. He ___ a doctor."
+        },
+        {
+          "label": "Practice",
+          "text": "They are hungry. They ___.",
+          "speak_text": "They are hungry. They ___."
+        },
+        {
+          "label": "Verb",
+          "text": "collect",
+          "speak_text": "collect"
+        },
+        {
+          "label": "Noun",
+          "text": "collection",
+          "speak_text": "collection"
+        },
+        {
+          "label": "Verb",
+          "text": "revise",
+          "speak_text": "revise"
+        },
+        {
+          "label": "Noun",
+          "text": "revision",
+          "speak_text": "revision"
+        },
+        {
+          "label": "Verb",
+          "text": "protect",
+          "speak_text": "protect"
+        },
+        {
+          "label": "Noun",
+          "text": "protection",
+          "speak_text": "protection"
+        },
+        {
+          "label": "Verb",
+          "text": "act",
+          "speak_text": "act"
+        },
+        {
+          "label": "Noun",
+          "text": "action",
+          "speak_text": "action"
+        },
+        {
+          "label": "Verb",
+          "text": "produce",
+          "speak_text": "produce"
+        },
+        {
+          "label": "Noun",
+          "text": "production",
+          "speak_text": "production"
+        },
+        {
+          "label": "Verb",
+          "text": "organise",
+          "speak_text": "organise"
+        },
+        {
+          "label": "Noun",
+          "text": "organisation",
+          "speak_text": "organisation"
+        },
+        {
+          "label": "Verb",
+          "text": "invite",
+          "speak_text": "invite"
+        },
+        {
+          "label": "Noun",
+          "text": "invitation",
+          "speak_text": "invitation"
+        },
+        {
+          "label": "Sounds",
+          "text": "/θ/",
+          "speak_text": ""
+        },
+        {
+          "label": "Sounds",
+          "text": "/ð/",
+          "speak_text": ""
+        },
+        {
+          "label": "Voiceless examples",
+          "text": "things",
+          "speak_text": "things"
+        },
+        {
+          "label": "Voiceless examples",
+          "text": "fourth",
+          "speak_text": "fourth"
+        },
+        {
+          "label": "Voiceless examples",
+          "text": "third",
+          "speak_text": "third"
+        },
+        {
+          "label": "Voiced examples",
+          "text": "other",
+          "speak_text": "other"
+        },
+        {
+          "label": "Voiced examples",
+          "text": "them",
+          "speak_text": "them"
+        },
+        {
+          "label": "Voiced examples",
+          "text": "that",
+          "speak_text": "that"
+        }
+      ],
+      "subtitle": "Mastery of language"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Task",
+          "text": "Write a short paragraph about what you are going to do during your next summer holidays.",
+          "speak_text": "Write a short paragraph about what you are going to do during your next summer holidays."
+        },
+        {
+          "label": "Ideas",
+          "text": "visit family",
+          "speak_text": "visit family"
+        },
+        {
+          "label": "Ideas",
+          "text": "go shopping",
+          "speak_text": "go shopping"
+        },
+        {
+          "label": "Ideas",
+          "text": "eat in restaurants",
+          "speak_text": "eat in restaurants"
+        },
+        {
+          "label": "Ideas",
+          "text": "go to the beach",
+          "speak_text": "go to the beach"
+        },
+        {
+          "label": "Ideas",
+          "text": "visit museums",
+          "speak_text": "visit museums"
+        }
+      ],
+      "subtitle": "Writing"
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "A Visit to Cairo",
+      "text_en": "Tahar is visiting Cairo, the capital of Egypt. His stay will be short, but he has several plans. He intends to visit a museum and see an ancient Egyptian collection. Because he enjoys photography, he also plans to go up a famous tower and take pictures of the city. He may eat at a restaurant there. If time allows, he will take a boat trip on the Nile. Tahar hopes to return to Egypt next year to discover more places.",
+      "speakable": true
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Tahar is visiting Cairo, the capital of Egypt. His stay will be short, but he has several plans. He intends to visit a museum and see an ancient Egyptian collection. Because he enjoys photography, he also plans to go up a famous tower and take pictures of the city. He may eat at a restaurant there. If time allows, he will take a boat trip on the Nile. Tahar hopes to return to Egypt next year to discover more places.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Which country is Tahar visiting?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Is he planning a long stay in Cairo?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Does he plan to visit a tower?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Which river may he cross or travel on?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "What does he hope to do next year?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Where is Tahar travelling?",
+          "options": [
+            "Cairo",
+            "London",
+            "Algiers"
+          ],
+          "answer": "Cairo"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: I ___ (drink) some water.",
+          "answer": "am going to drink",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "2MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq4",
+      "lesson_id": "2AM_SEQ4_L09"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "2MS",
+      "lesson_id": "2AM_SEQ4_L09"
+    }
+  }
+}

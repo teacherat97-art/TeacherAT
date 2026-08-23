@@ -1,0 +1,128 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term3",
+      "number": 3,
+      "title_ar": "الفصل الثالث",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u3",
+      "order": 3,
+      "title_ar": "العطل والسفر",
+      "title_en": "Holidays and Travelling"
+    },
+    "section": {
+      "id": "u3_s2",
+      "order": 2,
+      "title_ar": "السفر",
+      "title_en": "Travelling"
+    },
+    "lesson": {
+      "id": "u3_s2_l1",
+      "number": 9,
+      "number_in_section": 1,
+      "title": "I Read and Interact",
+      "title_ar": "أقرأ وأتفاعل",
+      "canonical_title": "I Read and Interact"
+    }
+  },
+  "objectives": [
+    "يتعرف التلميذ على وسائل النقل الأساسية المرتبطة بالسفر.",
+    "يفهم حوارًا بسيطًا عن وجهة العطلة ووسيلة السفر.",
+    "يسأل: Where are you going for holidays?",
+    "يسأل: How do you like to travel?",
+    "يجيب باستعمال: I am going to ... / I love travelling by ...",
+    "يستعمل by + means of transport استعمالًا صحيحًا."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ النص بهدوء، ركّز على الفكرة العامة والتفاصيل، ثم راجع الكلمات والتراكيب التي تساعدك على الفهم.",
+      "text_en": "Today you will study: I Read and Interact."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Where are you going for holidays?",
+          "meaning_ar": "إلى أين ستذهب في العطلة؟",
+          "speakable": true
+        },
+        {
+          "text_en": "How do you like to travel?",
+          "meaning_ar": "كيف تحب أن تسافر؟",
+          "speakable": true
+        },
+        {
+          "text_en": "I am going to London.",
+          "meaning_ar": "سأذهب إلى لندن.",
+          "speakable": true
+        },
+        {
+          "text_en": "I love travelling by plane.",
+          "meaning_ar": "أحب السفر بالطائرة.",
+          "speakable": true
+        },
+        {
+          "text_en": "That's amazing!",
+          "meaning_ar": "هذا رائع!",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "title_ar": "شرح مبسط",
+      "title_en": "Quick Explanation",
+      "items": [
+        {
+          "text": "وسائل النقل والتعبير عن وسيلة السفر المفضلة"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "Read and Understand",
+      "text_en": "A: Where are you going for holidays? B: I am going to London. A: How do you like to travel? B: I love travelling by plane. A: That's amazing!"
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term3",
+      "unit_id": "u3",
+      "lesson_id": "u3_s2_l1"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u3_s2_l1"
+    }
+  }
+}

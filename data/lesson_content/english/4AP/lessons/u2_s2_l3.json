@@ -1,0 +1,222 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u2",
+      "order": 2,
+      "title_ar": "المدرسة",
+      "title_en": "School"
+    },
+    "section": {
+      "id": "u2_s2",
+      "order": 2,
+      "title_ar": "",
+      "title_en": "Mapping"
+    },
+    "lesson": {
+      "id": "u2_s2_l3",
+      "number": 10,
+      "number_in_section": 3,
+      "title": "Locating Objects",
+      "title_ar": "تحديد مواقع الأشياء",
+      "canonical_title": "Locating Objects"
+    }
+  },
+  "objectives": [
+    "Use basic prepositions of place to locate objects.",
+    "Understand spatial relations in simple pictures.",
+    "Describe where an object is using a complete short sentence.",
+    "Differentiate behind, in, in front of, under, on and left/right position cues."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Locating Objects."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "ball",
+          "meaning_ar": "كرة",
+          "speakable": true
+        },
+        {
+          "word": "box",
+          "meaning_ar": "صندوق",
+          "speakable": true
+        },
+        {
+          "word": "road",
+          "meaning_ar": "طريق",
+          "speakable": true
+        },
+        {
+          "word": "left",
+          "meaning_ar": "يسار",
+          "speakable": true
+        },
+        {
+          "word": "right",
+          "meaning_ar": "يمين",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "The ball is behind the box.",
+          "meaning_ar": "الكرة خلف الصندوق.",
+          "speakable": true
+        },
+        {
+          "text_en": "The ball is in the box.",
+          "meaning_ar": "الكرة داخل الصندوق.",
+          "speakable": true
+        },
+        {
+          "text_en": "The ball is in front of the box.",
+          "meaning_ar": "الكرة أمام الصندوق.",
+          "speakable": true
+        },
+        {
+          "text_en": "The ball is under the box.",
+          "meaning_ar": "الكرة تحت الصندوق.",
+          "speakable": true
+        },
+        {
+          "text_en": "The ball is on the box.",
+          "meaning_ar": "الكرة فوق الصندوق.",
+          "speakable": true
+        },
+        {
+          "text_en": "Turn to the left.",
+          "meaning_ar": "انعطف إلى اليسار.",
+          "speakable": true
+        },
+        {
+          "text_en": "Turn to the right.",
+          "meaning_ar": "انعطف إلى اليمين.",
+          "speakable": true
+        },
+        {
+          "text_en": "in front of",
+          "meaning_ar": "أمام",
+          "speakable": true
+        },
+        {
+          "text_en": "to the left",
+          "meaning_ar": "إلى اليسار",
+          "speakable": true
+        },
+        {
+          "text_en": "to the right",
+          "meaning_ar": "إلى اليمين",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "ball",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "box",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "road",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "left",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "right",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "ball",
+            "bal",
+            "balll"
+          ],
+          "answer": "ball"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع 5 كلمات/عبارات أساسية من هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u2",
+      "lesson_id": "u2_s2_l3"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u2_s2_l3"
+    }
+  }
+}

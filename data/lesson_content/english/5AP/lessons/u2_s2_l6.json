@@ -1,0 +1,201 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u2",
+      "order": 2,
+      "title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+      "title_en": "Home Town – City / Village: Amenities, Directions and Signs"
+    },
+    "section": {
+      "id": "u2_s2",
+      "order": 2,
+      "title_ar": "الاتجاهات والإشارات",
+      "title_en": "Directions and Signs"
+    },
+    "lesson": {
+      "id": "u2_s2_l6",
+      "number": 16,
+      "number_in_section": 6,
+      "title": "I Learn to Write",
+      "title_ar": "أتعلم الكتابة",
+      "canonical_title": "I Learn to Write"
+    }
+  },
+  "objectives": [
+    "يحوّل التلميذ معلومات جدول بسيط إلى جمل صحيحة عن الطريق.",
+    "يكتب وجهة ثم يصف خطوات الوصول إليها بترتيب منطقي.",
+    "يوظف go straight ahead و go along this street و turn left و turn right.",
+    "يوظف next to و between لتحديد موقع المرفق.",
+    "يقرأ خريطة مبسطة ويربط بين المسار المكتوب والمكان على الخريطة.",
+    "يبني فقرة قصيرة مترابطة لشرح الطريق."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "راجع النموذج والتراكيب، ثم اتبع خطوات الكتابة تدريجيًا قبل أن تنجز تدريبك القصير.",
+      "text_en": "Today you will study: I Learn to Write."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "library",
+          "meaning_ar": "مكتبة",
+          "speakable": true
+        },
+        {
+          "word": "town hall",
+          "meaning_ar": "البلدية",
+          "speakable": true
+        },
+        {
+          "word": "bookshop",
+          "meaning_ar": "مكتبة لبيع الكتب",
+          "speakable": true
+        },
+        {
+          "word": "mosque",
+          "meaning_ar": "مسجد",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "To go to the mosque, go straight ahead.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أتعلم الكتابة».",
+          "speakable": true
+        },
+        {
+          "text_en": "Turn left.",
+          "meaning_ar": "انعطف يسارًا.",
+          "speakable": true
+        },
+        {
+          "text_en": "The mosque is next to the library.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أتعلم الكتابة».",
+          "speakable": true
+        },
+        {
+          "text_en": "To go to the bookshop, go along this street.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أتعلم الكتابة».",
+          "speakable": true
+        },
+        {
+          "text_en": "Turn right.",
+          "meaning_ar": "انعطف يمينًا.",
+          "speakable": true
+        },
+        {
+          "text_en": "The bookshop is between the library and the town hall.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أتعلم الكتابة».",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "library",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "town hall",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "bookshop",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "mosque",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "ابدأ بالوجهة، ثم اكتب خطوات الطريق بترتيب واضح. استعمل go straight ahead / go along this street / turn left / turn right، ثم حدد المكان بـ next to أو between.",
+      "prompt_en": "To go to ..., go straight ahead. Turn .... It is next to/between ...."
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "library",
+            "libary",
+            "librrary"
+          ],
+          "answer": "library"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع 4 كلمات/عبارات أساسية من هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u2",
+      "lesson_id": "u2_s2_l6"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u2_s2_l6"
+    }
+  }
+}

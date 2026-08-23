@@ -1,0 +1,247 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u2",
+      "order": 2,
+      "title_ar": "المدرسة",
+      "title_en": "School"
+    },
+    "section": {
+      "id": "u2_s1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Section One"
+    },
+    "lesson": {
+      "id": "u2_s1_l5",
+      "number": 5,
+      "number_in_section": 5,
+      "title": "Personal Pronouns",
+      "title_ar": "الضمائر الشخصية",
+      "canonical_title": "Personal Pronouns"
+    }
+  },
+  "objectives": [
+    "Recognize and use the personal pronouns I, you, he, she, it, we and they.",
+    "Replace names, people, animals and things with the correct subject pronoun.",
+    "Distinguish singular pronouns from plural pronouns.",
+    "Choose pronouns according to person, gender, number and whether the referent is a thing."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Personal Pronouns."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "I",
+          "meaning_ar": "أنا",
+          "speakable": true
+        },
+        {
+          "word": "you",
+          "meaning_ar": "أنت",
+          "speakable": true
+        },
+        {
+          "word": "he",
+          "meaning_ar": "هو",
+          "speakable": true
+        },
+        {
+          "word": "she",
+          "meaning_ar": "هي",
+          "speakable": true
+        },
+        {
+          "word": "it",
+          "meaning_ar": "هو / هي لغير العاقل",
+          "speakable": true
+        },
+        {
+          "word": "we",
+          "meaning_ar": "نحن",
+          "speakable": true
+        },
+        {
+          "word": "they",
+          "meaning_ar": "هم / هن",
+          "speakable": true
+        },
+        {
+          "word": "friend",
+          "meaning_ar": "صديق",
+          "speakable": true
+        },
+        {
+          "word": "school",
+          "meaning_ar": "مدرسة",
+          "speakable": true
+        },
+        {
+          "word": "flowers",
+          "meaning_ar": "أزهار",
+          "speakable": true
+        },
+        {
+          "word": "garden",
+          "meaning_ar": "حديقة",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Mohamed and I are friends. We love school.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «الضمائر الشخصية».",
+          "speakable": true
+        },
+        {
+          "text_en": "Flowers are in the garden. They are pink and red.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «الضمائر الشخصية».",
+          "speakable": true
+        },
+        {
+          "text_en": "This is my school. It is big.",
+          "meaning_ar": "جملة للتعريف بشيء في درس «الضمائر الشخصية».",
+          "speakable": true
+        },
+        {
+          "text_en": "He is a boy.",
+          "meaning_ar": "هو ولد.",
+          "speakable": true
+        },
+        {
+          "text_en": "She is a girl.",
+          "meaning_ar": "هي فتاة.",
+          "speakable": true
+        },
+        {
+          "text_en": "They are books.",
+          "meaning_ar": "إنها كتب.",
+          "speakable": true
+        },
+        {
+          "text_en": "It is a bag.",
+          "meaning_ar": "إنها حقيبة.",
+          "speakable": true
+        },
+        {
+          "text_en": "We are friends.",
+          "meaning_ar": "نحن أصدقاء.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "I",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "you",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "he",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "she",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "it",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "we",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "you",
+            "yu",
+            "yoou"
+          ],
+          "answer": "you"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u2",
+      "lesson_id": "u2_s1_l5"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u2_s1_l5"
+    }
+  }
+}

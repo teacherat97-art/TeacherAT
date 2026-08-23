@@ -1,0 +1,192 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4MS",
+    "level_name_ar": "السنة الرابعة متوسط",
+    "level_name_en": "4th Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Me, Universal Landmarks and Outstanding Figures in History, Literature and Arts"
+    },
+    "section": null,
+    "lesson": {
+      "id": "4AM-S1-L06",
+      "number": 6,
+      "number_in_section": 6,
+      "title": "Chronology — Organising Events",
+      "title_ar": "",
+      "canonical_title": "Chronology — Organising Events"
+    }
+  },
+  "objectives": [
+    "Organise actions and events with discourse markers of chronology."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
+      "text_en": "Today you will study: Chronology — Organising Events."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "first",
+          "meaning_en": "at the beginning",
+          "example_en": "First, he studied in his hometown.",
+          "speakable": true
+        },
+        {
+          "word": "later",
+          "meaning_en": "after some time",
+          "example_en": "Later, he moved abroad.",
+          "speakable": true
+        },
+        {
+          "word": "afterwards",
+          "meaning_en": "after that",
+          "example_en": "Afterwards, she returned home.",
+          "speakable": true
+        },
+        {
+          "word": "eventually",
+          "meaning_en": "in the end after a process",
+          "example_en": "Eventually, he became famous.",
+          "speakable": true
+        },
+        {
+          "word": "finally",
+          "meaning_en": "at the end",
+          "example_en": "Finally, the museum opened.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ar": "القاعدة / التركيز اللغوي",
+      "title_en": "Grammar / Language Focus",
+      "topic": "chronological discourse markers",
+      "explanation_en": "Chronological markers organise events in time. Use expressions such as first, then, later, after that and finally so the reader can follow the sequence clearly."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "First, he studied in his hometown.",
+          "speakable": true
+        },
+        {
+          "text_en": "Later, he moved to the capital.",
+          "speakable": true
+        },
+        {
+          "text_en": "Finally, he published his first book.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
+      "text_en": "First, he studied in his hometown. Later, he moved to the capital. Finally, he published his first book. Later, he moved abroad. Afterwards, she returned home.",
+      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "First, he studied in his hometown.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Later, he moved to the capital.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Finally, he published his first book.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ],
+      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
+    },
+    {
+      "type": "speaking",
+      "title_ar": "التعبير الشفهي",
+      "title_en": "Speaking",
+      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
+      "prompt_en": "Retell the events in the correct order."
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
+      "prompt_en": "Write a paragraph using first, then/later, afterwards and finally."
+    },
+    {
+      "type": "skills",
+      "title_ar": "مهارات الدرس",
+      "title_en": "Lesson Skills",
+      "items": [
+        "Reading",
+        "Listening",
+        "Speaking / Interaction",
+        "Writing"
+      ],
+      "competencies": [
+        "interact",
+        "interpret",
+        "produce"
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "I can organise actions and events with discourse markers of chronology."
+        },
+        {
+          "text": "I can use the key language for chronology — organising events."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": false,
+      "reason": "4MS educational tool is not present in the current project."
+    },
+    "educational_games": {
+      "available": false,
+      "reason": "4MS educational games are not present in the current project."
+    }
+  }
+}

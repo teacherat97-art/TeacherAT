@@ -1,0 +1,204 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u1",
+      "order": 1,
+      "title_ar": "المهن والوظائف والهوايات",
+      "title_en": "Jobs, Occupations and Hobbies"
+    },
+    "section": {
+      "id": "u1_s1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Section One"
+    },
+    "lesson": {
+      "id": "u1_l6",
+      "number": 6,
+      "number_in_section": 6,
+      "title": "I Learn and Enjoy",
+      "title_ar": "أتعلم وأستمتع",
+      "canonical_title": "I Learn and Enjoy"
+    }
+  },
+  "objectives": [
+    "يثبت التلميذ مفردات المهن وأماكن العمل بطريقة ألعاب تعليمية.",
+    "يرتب الحروف المبعثرة لاستخراج أسماء مهن.",
+    "يربط العامل بمكان العمل الصحيح.",
+    "يختار am / are / is لإكمال أسماء أو عبارات مرتبطة بالمهن.",
+    "يتعرف على علامات الترقيم الأساسية ويستعملها في جمل قصيرة."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: I Learn and Enjoy."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "doctor",
+          "meaning_ar": "طبيب",
+          "speakable": true
+        },
+        {
+          "word": "teacher",
+          "meaning_ar": "معلم",
+          "speakable": true
+        },
+        {
+          "word": "electrician",
+          "meaning_ar": "كهربائي",
+          "speakable": true
+        },
+        {
+          "word": "painter",
+          "meaning_ar": "دهان / رسام",
+          "speakable": true
+        },
+        {
+          "word": "dentist",
+          "meaning_ar": "طبيب أسنان",
+          "speakable": true
+        },
+        {
+          "word": "musician",
+          "meaning_ar": "موسيقي",
+          "speakable": true
+        },
+        {
+          "word": "journalist",
+          "meaning_ar": "صحفي",
+          "speakable": true
+        },
+        {
+          "word": "engineer",
+          "meaning_ar": "مهندس",
+          "speakable": true
+        },
+        {
+          "word": "hospital",
+          "meaning_ar": "مستشفى",
+          "speakable": true
+        },
+        {
+          "word": "garage",
+          "meaning_ar": "مرأب / ورشة سيارات",
+          "speakable": true
+        },
+        {
+          "word": "office",
+          "meaning_ar": "مكتب",
+          "speakable": true
+        },
+        {
+          "word": "barber's shop",
+          "meaning_ar": "محل الحلاق",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "doctor",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "teacher",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "electrician",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "painter",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "dentist",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "musician",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "ما معنى doctor؟",
+          "options": [
+            "طبيب",
+            "معلم",
+            "كهربائي",
+            "دهان / رسام"
+          ],
+          "answer": "طبيب"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u1",
+      "lesson_id": "u1_l6"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u1_l6"
+    }
+  }
+}

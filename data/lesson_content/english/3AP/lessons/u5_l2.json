@@ -1,0 +1,187 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "3AP",
+    "level_name_ar": "السنة الثالثة ابتدائي",
+    "level_name_en": "3rd Primary",
+    "term": {
+      "id": "term3",
+      "number": 3,
+      "title_ar": "الفصل الثالث",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u5",
+      "order": 5,
+      "title_ar": "حيواناتي الأليفة",
+      "title_en": "My Pets"
+    },
+    "section": null,
+    "lesson": {
+      "id": "u5_l2",
+      "number": 2,
+      "number_in_section": 2,
+      "title": "I Have Got a Pet",
+      "title_ar": "لدي حيوان أليف",
+      "canonical_title": "I Have Got a Pet"
+    }
+  },
+  "objectives": [
+    "يسأل التلميذ: Have you got a pet?",
+    "يجيب: Yes, I have. / No, I have not.",
+    "يستعمل have got مع I / you / we / they.",
+    "يستعمل has got مع he / she / it والأسماء المفردة.",
+    "يسأل عن الحيوان وصفاته: What is it? / What colour is it?",
+    "يستعمل مفردات أجزاء الحيوان: fin, tail, bill.",
+    "يصف الحيوان باستعمال: big, small, long, short والألوان.",
+    "يميز بين have got / has got و am / is في الجمل البسيطة."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: I Have Got a Pet."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "fin",
+          "meaning_ar": "زعنفة",
+          "speakable": true
+        },
+        {
+          "word": "tail",
+          "meaning_ar": "ذيل",
+          "speakable": true
+        },
+        {
+          "word": "bill",
+          "meaning_ar": "منقار",
+          "speakable": true
+        },
+        {
+          "word": "small",
+          "meaning_ar": "صغير",
+          "speakable": true
+        },
+        {
+          "word": "big",
+          "meaning_ar": "كبير",
+          "speakable": true
+        },
+        {
+          "word": "long",
+          "meaning_ar": "طويل",
+          "speakable": true
+        },
+        {
+          "word": "short",
+          "meaning_ar": "قصير",
+          "speakable": true
+        },
+        {
+          "word": "brown",
+          "meaning_ar": "بني",
+          "speakable": true
+        },
+        {
+          "word": "white",
+          "meaning_ar": "أبيض",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "fin",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "tail",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "bill",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "small",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "big",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "long",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "ما معنى fin؟",
+          "options": [
+            "زعنفة",
+            "ذيل",
+            "منقار",
+            "صغير"
+          ],
+          "answer": "زعنفة"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade3",
+      "subject_id": "english",
+      "term_id": "term3",
+      "unit_id": "u5",
+      "lesson_id": "u5_l2"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "3AP",
+      "lesson_id": "u5_l2"
+    }
+  }
+}

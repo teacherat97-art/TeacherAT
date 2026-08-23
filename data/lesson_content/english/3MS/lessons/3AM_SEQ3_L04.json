@@ -1,0 +1,773 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "3MS",
+    "level_name_ar": "السنة الثالثة متوسط",
+    "level_name_en": "3rd Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq3",
+      "order": 3,
+      "title_ar": "أنا والعالم العلمي",
+      "title_en": "Me and the Scientific World"
+    },
+    "section": {
+      "id": "seq3",
+      "order": 3,
+      "title_ar": "أنا والعالم العلمي",
+      "title_en": "Me and the Scientific World"
+    },
+    "lesson": {
+      "id": "3AM_SEQ3_L04",
+      "number": 4,
+      "number_in_section": 4,
+      "title": "Pronunciation of Consonant Sounds in English",
+      "title_ar": "نطق الأصوات الساكنة في الإنجليزية",
+      "canonical_title": "Pronunciation of Consonant Sounds in English"
+    }
+  },
+  "objectives": [
+    "Recognize selected English consonant sounds in familiar words.",
+    "Distinguish the consonant sounds /f/ and /v/.",
+    "Notice that the same consonant sound may be represented by different spellings.",
+    "Classify words according to their consonant sounds.",
+    "Pronounce lesson words clearly and accurately."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "استمع إلى الأمثلة، ركز على الصوت أو النبرة المستهدفة، ثم قارن الكلمات والجمل قبل التدريب القصير.",
+      "text_en": "Today you will study: Pronunciation of Consonant Sounds in English."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Which sound do you hear in 'phone'?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Which sound do you hear in 'view'?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Which sound do you hear in 'laugh'?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Which sound do you hear in 'revise'?",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Sound",
+          "text": "/f/",
+          "speak_text": "/f/"
+        },
+        {
+          "label": "Examples",
+          "text": "flag",
+          "speak_text": "flag"
+        },
+        {
+          "label": "Examples",
+          "text": "breakfast",
+          "speak_text": "breakfast"
+        },
+        {
+          "label": "Examples",
+          "text": "forget",
+          "speak_text": "forget"
+        },
+        {
+          "label": "Examples",
+          "text": "enough",
+          "speak_text": "enough"
+        },
+        {
+          "label": "Examples",
+          "text": "laugh",
+          "speak_text": "laugh"
+        },
+        {
+          "label": "Examples",
+          "text": "cough",
+          "speak_text": "cough"
+        },
+        {
+          "label": "Examples",
+          "text": "phone",
+          "speak_text": "phone"
+        },
+        {
+          "label": "Sound",
+          "text": "/v/",
+          "speak_text": "/v/"
+        },
+        {
+          "label": "Examples",
+          "text": "visitor",
+          "speak_text": "visitor"
+        },
+        {
+          "label": "Examples",
+          "text": "vain",
+          "speak_text": "vain"
+        },
+        {
+          "label": "Examples",
+          "text": "revise",
+          "speak_text": "revise"
+        },
+        {
+          "label": "Examples",
+          "text": "service",
+          "speak_text": "service"
+        },
+        {
+          "label": "Examples",
+          "text": "save",
+          "speak_text": "save"
+        },
+        {
+          "label": "Sound",
+          "text": "/dʒ/",
+          "speak_text": "/dʒ/"
+        },
+        {
+          "label": "Examples",
+          "text": "jump",
+          "speak_text": "jump"
+        },
+        {
+          "label": "Examples",
+          "text": "jam",
+          "speak_text": "jam"
+        },
+        {
+          "label": "Examples",
+          "text": "joke",
+          "speak_text": "joke"
+        },
+        {
+          "label": "Examples",
+          "text": "judge",
+          "speak_text": "judge"
+        },
+        {
+          "label": "Examples",
+          "text": "manager",
+          "speak_text": "manager"
+        },
+        {
+          "label": "Sound",
+          "text": "/ʒ/",
+          "speak_text": ""
+        },
+        {
+          "label": "Examples",
+          "text": "pleasure",
+          "speak_text": "pleasure"
+        },
+        {
+          "label": "Examples",
+          "text": "measure",
+          "speak_text": "measure"
+        },
+        {
+          "label": "Examples",
+          "text": "vision",
+          "speak_text": "vision"
+        },
+        {
+          "label": "Sound",
+          "text": "/p/",
+          "speak_text": "/p/"
+        },
+        {
+          "label": "Examples",
+          "text": "pen",
+          "speak_text": "pen"
+        },
+        {
+          "label": "Examples",
+          "text": "pop",
+          "speak_text": "pop"
+        },
+        {
+          "label": "Examples",
+          "text": "page",
+          "speak_text": "page"
+        },
+        {
+          "label": "Examples",
+          "text": "happy",
+          "speak_text": "happy"
+        },
+        {
+          "label": "Sound",
+          "text": "/b/",
+          "speak_text": "/b/"
+        },
+        {
+          "label": "Examples",
+          "text": "bike",
+          "speak_text": "bike"
+        },
+        {
+          "label": "Examples",
+          "text": "buy",
+          "speak_text": "buy"
+        },
+        {
+          "label": "Examples",
+          "text": "able",
+          "speak_text": "able"
+        },
+        {
+          "label": "Examples",
+          "text": "trouble",
+          "speak_text": "trouble"
+        },
+        {
+          "label": "Sound",
+          "text": "/k/",
+          "speak_text": "/k/"
+        },
+        {
+          "label": "Examples",
+          "text": "cry",
+          "speak_text": "cry"
+        },
+        {
+          "label": "Examples",
+          "text": "clock",
+          "speak_text": "clock"
+        },
+        {
+          "label": "Examples",
+          "text": "computer",
+          "speak_text": "computer"
+        },
+        {
+          "label": "Examples",
+          "text": "cake",
+          "speak_text": "cake"
+        },
+        {
+          "label": "Sound",
+          "text": "/g/",
+          "speak_text": "/g/"
+        },
+        {
+          "label": "Examples",
+          "text": "go",
+          "speak_text": "go"
+        },
+        {
+          "label": "Examples",
+          "text": "flag",
+          "speak_text": "flag"
+        },
+        {
+          "label": "Examples",
+          "text": "again",
+          "speak_text": "again"
+        },
+        {
+          "label": "Examples",
+          "text": "guide",
+          "speak_text": "guide"
+        },
+        {
+          "label": "Sound",
+          "text": "/t/",
+          "speak_text": "/t/"
+        },
+        {
+          "label": "Examples",
+          "text": "tea",
+          "speak_text": "tea"
+        },
+        {
+          "label": "Examples",
+          "text": "attend",
+          "speak_text": "attend"
+        },
+        {
+          "label": "Examples",
+          "text": "table",
+          "speak_text": "table"
+        },
+        {
+          "label": "Sound",
+          "text": "/d/",
+          "speak_text": "/d/"
+        },
+        {
+          "label": "Examples",
+          "text": "date",
+          "speak_text": "date"
+        },
+        {
+          "label": "Examples",
+          "text": "bread",
+          "speak_text": "bread"
+        },
+        {
+          "label": "Examples",
+          "text": "send",
+          "speak_text": "send"
+        },
+        {
+          "label": "Sound",
+          "text": "/θ/",
+          "speak_text": ""
+        },
+        {
+          "label": "Examples",
+          "text": "bath",
+          "speak_text": "bath"
+        },
+        {
+          "label": "Examples",
+          "text": "thunder",
+          "speak_text": "thunder"
+        },
+        {
+          "label": "Examples",
+          "text": "south",
+          "speak_text": "south"
+        },
+        {
+          "label": "Sound",
+          "text": "/ð/",
+          "speak_text": ""
+        },
+        {
+          "label": "Examples",
+          "text": "this",
+          "speak_text": "this"
+        },
+        {
+          "label": "Examples",
+          "text": "that",
+          "speak_text": "that"
+        },
+        {
+          "label": "Examples",
+          "text": "clothes",
+          "speak_text": "clothes"
+        },
+        {
+          "label": "Sound",
+          "text": "/s/",
+          "speak_text": "/s/"
+        },
+        {
+          "label": "Examples",
+          "text": "song",
+          "speak_text": "song"
+        },
+        {
+          "label": "Examples",
+          "text": "seat",
+          "speak_text": "seat"
+        },
+        {
+          "label": "Examples",
+          "text": "assist",
+          "speak_text": "assist"
+        },
+        {
+          "label": "Sound",
+          "text": "/z/",
+          "speak_text": "/z/"
+        },
+        {
+          "label": "Examples",
+          "text": "zero",
+          "speak_text": "zero"
+        },
+        {
+          "label": "Examples",
+          "text": "easy",
+          "speak_text": "easy"
+        },
+        {
+          "label": "Examples",
+          "text": "zebra",
+          "speak_text": "zebra"
+        },
+        {
+          "label": "Sound",
+          "text": "/ʃ/",
+          "speak_text": ""
+        },
+        {
+          "label": "Examples",
+          "text": "should",
+          "speak_text": "should"
+        },
+        {
+          "label": "Examples",
+          "text": "wash",
+          "speak_text": "wash"
+        },
+        {
+          "label": "Examples",
+          "text": "finish",
+          "speak_text": "finish"
+        },
+        {
+          "label": "Sound",
+          "text": "/tʃ/",
+          "speak_text": "/tʃ/"
+        },
+        {
+          "label": "Examples",
+          "text": "match",
+          "speak_text": "match"
+        },
+        {
+          "label": "Examples",
+          "text": "watch",
+          "speak_text": "watch"
+        },
+        {
+          "label": "Examples",
+          "text": "chair",
+          "speak_text": "chair"
+        },
+        {
+          "label": "Sound",
+          "text": "/r/",
+          "speak_text": "/r/"
+        },
+        {
+          "label": "Examples",
+          "text": "rose",
+          "speak_text": "rose"
+        },
+        {
+          "label": "Examples",
+          "text": "around",
+          "speak_text": "around"
+        },
+        {
+          "label": "Examples",
+          "text": "result",
+          "speak_text": "result"
+        },
+        {
+          "label": "Sound",
+          "text": "/m/",
+          "speak_text": "/m/"
+        },
+        {
+          "label": "Examples",
+          "text": "Monday",
+          "speak_text": "Monday"
+        },
+        {
+          "label": "Examples",
+          "text": "make",
+          "speak_text": "make"
+        },
+        {
+          "label": "Examples",
+          "text": "woman",
+          "speak_text": "woman"
+        },
+        {
+          "label": "Sound",
+          "text": "/n/",
+          "speak_text": "/n/"
+        },
+        {
+          "label": "Examples",
+          "text": "name",
+          "speak_text": "name"
+        },
+        {
+          "label": "Examples",
+          "text": "plane",
+          "speak_text": "plane"
+        },
+        {
+          "label": "Examples",
+          "text": "tin",
+          "speak_text": "tin"
+        },
+        {
+          "label": "Sound",
+          "text": "/ŋ/",
+          "speak_text": ""
+        },
+        {
+          "label": "Examples",
+          "text": "speaking",
+          "speak_text": "speaking"
+        },
+        {
+          "label": "Examples",
+          "text": "bang",
+          "speak_text": "bang"
+        },
+        {
+          "label": "Examples",
+          "text": "think",
+          "speak_text": "think"
+        },
+        {
+          "label": "Sound",
+          "text": "/h/",
+          "speak_text": "/h/"
+        },
+        {
+          "label": "Examples",
+          "text": "house",
+          "speak_text": "house"
+        },
+        {
+          "label": "Examples",
+          "text": "him",
+          "speak_text": "him"
+        },
+        {
+          "label": "Examples",
+          "text": "prohibition",
+          "speak_text": "prohibition"
+        },
+        {
+          "label": "Sound",
+          "text": "/l/",
+          "speak_text": "/l/"
+        },
+        {
+          "label": "Examples",
+          "text": "less",
+          "speak_text": "less"
+        },
+        {
+          "label": "Examples",
+          "text": "loud",
+          "speak_text": "loud"
+        },
+        {
+          "label": "Examples",
+          "text": "allow",
+          "speak_text": "allow"
+        },
+        {
+          "label": "Sound",
+          "text": "/w/",
+          "speak_text": "/w/"
+        },
+        {
+          "label": "Examples",
+          "text": "why",
+          "speak_text": "why"
+        },
+        {
+          "label": "Examples",
+          "text": "anywhere",
+          "speak_text": "anywhere"
+        },
+        {
+          "label": "Examples",
+          "text": "wonder",
+          "speak_text": "wonder"
+        },
+        {
+          "label": "Sound",
+          "text": "/j/",
+          "speak_text": "/j/"
+        },
+        {
+          "label": "Examples",
+          "text": "yesterday",
+          "speak_text": "yesterday"
+        },
+        {
+          "label": "Examples",
+          "text": "yellow",
+          "speak_text": "yellow"
+        },
+        {
+          "label": "Examples",
+          "text": "young",
+          "speak_text": "young"
+        },
+        {
+          "label": "Sound 1",
+          "text": "/f/",
+          "speak_text": "/f/"
+        },
+        {
+          "label": "Sound 2",
+          "text": "/v/",
+          "speak_text": "/v/"
+        },
+        {
+          "label": "Contrast note",
+          "text": "/f/ is voiceless, while /v/ is voiced.",
+          "speak_text": "/f/ is voiceless, while /v/ is voiced."
+        },
+        {
+          "label": "Spelling note",
+          "text": "The sound /f/ can appear in words with f, ph, or spellings such as gh in familiar examples.",
+          "speak_text": "The sound /f/ can appear in words with f, ph, or spellings such as gh in familiar examples."
+        }
+      ],
+      "subtitle": "Pronunciation"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Practice lines",
+          "text": "flag, breakfast, forget, enough, laugh, cough, phone",
+          "speak_text": "flag, breakfast, forget, enough, laugh, cough, phone"
+        },
+        {
+          "label": "Practice lines",
+          "text": "visitor, vain, revise, service, save",
+          "speak_text": "visitor, vain, revise, service, save"
+        },
+        {
+          "label": "Practice lines",
+          "text": "finger, foot, drive, phone, every, laugh, view, revise, enough",
+          "speak_text": "finger, foot, drive, phone, every, laugh, view, revise, enough"
+        }
+      ],
+      "subtitle": "Listening and pronunciation"
+    },
+    {
+      "type": "pronunciation",
+      "title_ar": "النطق",
+      "title_en": "Pronunciation",
+      "text_en": "Pronunciation of Consonant Sounds in English",
+      "speakable": false,
+      "items": [
+        {
+          "text_en": "Which sound do you hear in 'phone'?",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "Which sound do you hear in 'view'?",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "Which sound do you hear in 'laugh'?",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "Which sound do you hear in 'revise'?",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Which sound do you hear in 'phone'?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Which sound do you hear in 'view'?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Which sound do you hear in 'laugh'?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Which sound do you hear in 'revise'?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Choose the correct answer for “chair”.",
+          "options": [
+            "/tʃ/",
+            "/ʃ/",
+            "/dʒ/"
+          ],
+          "answer": "/tʃ/"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "3MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq3",
+      "lesson_id": "3AM_SEQ3_L04"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "3MS",
+      "lesson_id": "3AM_SEQ3_L04"
+    }
+  }
+}

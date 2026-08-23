@@ -1,0 +1,357 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "1MS",
+    "level_name_ar": "السنة الأولى متوسط",
+    "level_name_en": "1st Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq2",
+      "order": 2,
+      "title_ar": "الحياة المدرسية",
+      "title_en": "School Life"
+    },
+    "section": {
+      "id": "seq2",
+      "order": 2,
+      "title_ar": "الحياة المدرسية",
+      "title_en": "School Life"
+    },
+    "lesson": {
+      "id": "1AM_SEQ2_L03",
+      "number": 3,
+      "number_in_section": 3,
+      "title": "I Pronounce",
+      "title_ar": "أتدرّب على النطق",
+      "canonical_title": "I Pronounce"
+    }
+  },
+  "objectives": [
+    "Recognize and pronounce the /ŋ/ sound in -ing words.",
+    "Recognize and pronounce the /aʊ/ sound in familiar words.",
+    "Identify words that contain the same target sound as 'hear'.",
+    "Distinguish target sounds from distractor sounds.",
+    "Use correct intonation in short present-continuous conversations.",
+    "Identify rising and falling intonation in questions and answers."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: I Pronounce."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Are you collecting books now?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Yes, I'm collecting books for the head teacher.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I hear noise. Who are shouting in the playground?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "The boys are playing football, and they are shouting.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "What are you doing here?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I'm drawing and painting.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Are you working on your school project?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Yes, I am.",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "Pronunciation: /ŋ/, /aʊ/, and words containing the /ɪə/ sound as in 'hear'",
+          "speak_text": "/ŋ/, /aʊ/, and words containing the /ɪə/ sound as in 'hear'"
+        }
+      ],
+      "subtitle": "Focus"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "Read and repeat the words with the /ŋ/ sound.",
+          "speak_text": "Read and repeat the words with the /ŋ/ sound."
+        },
+        {
+          "label": "Sound",
+          "text": "/ŋ/",
+          "speak_text": ""
+        },
+        {
+          "label": "Words",
+          "text": "collecting",
+          "speak_text": "collecting"
+        },
+        {
+          "label": "Words",
+          "text": "shouting",
+          "speak_text": "shouting"
+        },
+        {
+          "label": "Words",
+          "text": "playing",
+          "speak_text": "playing"
+        },
+        {
+          "label": "Words",
+          "text": "sitting",
+          "speak_text": "sitting"
+        },
+        {
+          "label": "Words",
+          "text": "reading",
+          "speak_text": "reading"
+        },
+        {
+          "label": "Words",
+          "text": "writing",
+          "speak_text": "writing"
+        },
+        {
+          "label": "Words",
+          "text": "preparing",
+          "speak_text": "preparing"
+        },
+        {
+          "label": "Note",
+          "text": "The target /ŋ/ sound is heard in the -ing ending.",
+          "speak_text": "The target /ŋ/ sound is heard in the -ing ending."
+        },
+        {
+          "label": "",
+          "text": "Read and repeat the words with the /aʊ/ sound.",
+          "speak_text": "Read and repeat the words with the /aʊ/ sound."
+        },
+        {
+          "label": "Sound",
+          "text": "/aʊ/",
+          "speak_text": "/aʊ/"
+        },
+        {
+          "label": "Words",
+          "text": "now",
+          "speak_text": "now"
+        },
+        {
+          "label": "Words",
+          "text": "shouting",
+          "speak_text": "shouting"
+        },
+        {
+          "label": "Contrast words",
+          "text": "cow",
+          "speak_text": "cow"
+        },
+        {
+          "label": "Contrast words",
+          "text": "house",
+          "speak_text": "house"
+        },
+        {
+          "label": "Contrast words",
+          "text": "mouth",
+          "speak_text": "mouth"
+        },
+        {
+          "label": "Contrast words",
+          "text": "town",
+          "speak_text": "town"
+        },
+        {
+          "label": "Note",
+          "text": "Learners identify the same vowel sound in familiar words.",
+          "speak_text": "Learners identify the same vowel sound in familiar words."
+        },
+        {
+          "label": "",
+          "text": "Identify words that have the same sound as 'hear'.",
+          "speak_text": "Identify words that have the same sound as 'hear'."
+        },
+        {
+          "label": "Reference word",
+          "text": "hear",
+          "speak_text": "hear"
+        },
+        {
+          "label": "Same sound words",
+          "text": "dear",
+          "speak_text": "dear"
+        },
+        {
+          "label": "Same sound words",
+          "text": "ear",
+          "speak_text": "ear"
+        },
+        {
+          "label": "Same sound words",
+          "text": "near",
+          "speak_text": "near"
+        },
+        {
+          "label": "Same sound words",
+          "text": "here",
+          "speak_text": "here"
+        },
+        {
+          "label": "Same sound words",
+          "text": "clear",
+          "speak_text": "clear"
+        },
+        {
+          "label": "Distractors",
+          "text": "hair",
+          "speak_text": "hair"
+        },
+        {
+          "label": "Same sound words",
+          "text": "fear",
+          "speak_text": "fear"
+        },
+        {
+          "label": "Distractors",
+          "text": "car",
+          "speak_text": "car"
+        },
+        {
+          "label": "Distractors",
+          "text": "chair",
+          "speak_text": "chair"
+        }
+      ],
+      "subtitle": "Sound focus"
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Are you collecting books now?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Yes, I'm collecting books for the head teacher.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "I hear noise. Who are shouting in the playground?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "The boys are playing football, and they are shouting.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "What are you doing here?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "I'm drawing and painting.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Which word has a different vowel sound from the other three?",
+          "options": [
+            "cow",
+            "house",
+            "town",
+            "toy"
+          ],
+          "answer": "toy"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "1MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq2",
+      "lesson_id": "1AM_SEQ2_L03"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "1MS",
+      "lesson_id": "1AM_SEQ2_L03"
+    }
+  },
+  "tts_locale": "en-GB"
+}

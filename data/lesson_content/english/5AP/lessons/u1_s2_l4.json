@@ -1,0 +1,111 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u1",
+      "order": 1,
+      "title_ar": "المهن والوظائف والهوايات",
+      "title_en": "Jobs, Occupations and Hobbies"
+    },
+    "section": {
+      "id": "u1_s2",
+      "order": 2,
+      "title_ar": "الهوايات",
+      "title_en": "Hobbies"
+    },
+    "lesson": {
+      "id": "u1_s2_l4",
+      "number": 12,
+      "number_in_section": 4,
+      "title": "I Read and Discover",
+      "title_ar": "أقرأ وأكتشف",
+      "canonical_title": "I Read and Discover"
+    }
+  },
+  "objectives": [
+    "يقرأ التلميذ نصًا قصيرًا عن الهوايات المفضلة ويفهمه.",
+    "يستعمل love و enjoy للتعبير عن الهوايات.",
+    "يستعمل حروف الجر الزمنية الأساسية كما وردت في الدرس: on و at.",
+    "يميز صيغة الفعل الصحيحة مع الغائب المفرد: likes / enjoys / prefers.",
+    "يكمل جملًا مرتبطة بالهوايات والأيام وعطلة نهاية الأسبوع والليل."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: I Read and Discover."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "I love watching cartoons on weekends.",
+          "meaning_ar": "أحب مشاهدة الرسوم المتحركة في عطلة نهاية الأسبوع.",
+          "speakable": true
+        },
+        {
+          "text_en": "I love reading stories at night.",
+          "meaning_ar": "أحب قراءة القصص ليلًا.",
+          "speakable": true
+        },
+        {
+          "text_en": "I enjoy playing games on Tuesdays.",
+          "meaning_ar": "أستمتع بلعب الألعاب أيام الثلاثاء.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "Hello, my name is Mustapha. On weekends, I love watching cartoons and reading stories at night. I also enjoy playing games with my friends in the park on Tuesdays.",
+      "speakable": true
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u1",
+      "lesson_id": "u1_s2_l4"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u1_s2_l4"
+    }
+  }
+}

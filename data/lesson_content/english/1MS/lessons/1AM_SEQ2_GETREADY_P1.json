@@ -1,0 +1,332 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "1MS",
+    "level_name_ar": "السنة الأولى متوسط",
+    "level_name_en": "1st Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq2",
+      "order": 2,
+      "title_ar": "الحياة المدرسية",
+      "title_en": "School Life"
+    },
+    "section": {
+      "id": "seq2",
+      "order": 2,
+      "title_ar": "الحياة المدرسية",
+      "title_en": "School Life"
+    },
+    "lesson": {
+      "id": "1AM_SEQ2_GETREADY_P1",
+      "number": 1,
+      "number_in_section": 1,
+      "title": "Get Ready – Part One: Oral Interaction",
+      "title_ar": "استعد – الجزء الأول: التفاعل الشفهي",
+      "canonical_title": "Get Ready – Part One: Oral Interaction"
+    }
+  },
+  "objectives": [
+    "Understand a short oral conversation about activities happening at school.",
+    "Identify the general topic and specific details in a spoken exchange.",
+    "Recognize and use the present continuous to describe actions happening now.",
+    "Use what and where questions to ask about current activities.",
+    "Talk briefly about school subjects, places and activities."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Get Ready – Part One: Oral Interaction."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "break time",
+          "meaning_ar": "وقت الاستراحة",
+          "speakable": true
+        },
+        {
+          "word": "school yard",
+          "meaning_ar": "ساحة المدرسة",
+          "speakable": true
+        },
+        {
+          "word": "maths homework",
+          "meaning_ar": "واجب الرياضيات",
+          "speakable": true
+        },
+        {
+          "word": "story",
+          "meaning_ar": "قصة",
+          "speakable": true
+        },
+        {
+          "word": "lab",
+          "meaning_ar": "مخبر",
+          "speakable": true
+        },
+        {
+          "word": "plants",
+          "meaning_ar": "نباتات",
+          "speakable": true
+        },
+        {
+          "word": "seeds",
+          "meaning_ar": "بذور",
+          "speakable": true
+        },
+        {
+          "word": "pots",
+          "meaning_ar": "أصص نباتات",
+          "speakable": true
+        },
+        {
+          "word": "P.E.",
+          "meaning_ar": "التربية البدنية",
+          "speakable": true
+        },
+        {
+          "word": "school life",
+          "meaning_ar": "الحياة المدرسية",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "break time",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "school yard",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "maths homework",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "story",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "lab",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "plants",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "seeds",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "pots",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "P.E.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "school life",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Use am, is or are plus a verb ending in -ing to describe an action happening now.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I am doing my maths homework.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I am reading a story.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "They are learning about plants.",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Models",
+          "text": "They are growing seeds in pots.",
+          "speak_text": "They are growing seeds in pots."
+        },
+        {
+          "label": "Models",
+          "text": "The boys are playing football.",
+          "speak_text": "The boys are playing football."
+        },
+        {
+          "label": "Explanation",
+          "text": "Use what to ask about an activity and where to ask about a place.",
+          "speak_text": "Use what to ask about an activity and where to ask about a place."
+        },
+        {
+          "label": "Models",
+          "text": "What are you doing now?",
+          "speak_text": "What are you doing now?"
+        },
+        {
+          "label": "Models",
+          "text": "What are your friends doing today?",
+          "speak_text": "What are your friends doing today?"
+        },
+        {
+          "label": "Models",
+          "text": "Where are you going?",
+          "speak_text": "Where are you going?"
+        },
+        {
+          "label": "Time words",
+          "text": "now",
+          "speak_text": "now"
+        },
+        {
+          "label": "Time words",
+          "text": "today",
+          "speak_text": "today"
+        }
+      ],
+      "subtitle": "Language focus"
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "break time",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "school yard",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "maths homework",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "story",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "lab",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "plants",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "What is the speaker doing?",
+          "options": [
+            "Reading a story",
+            "Playing football",
+            "Eating lunch"
+          ],
+          "answer": "Reading a story"
+        },
+        {
+          "kind": "true_false",
+          "prompt": "The speaker is doing maths homework.",
+          "answer": true
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: ___ are you doing now?",
+          "answer": "What",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "1MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq2",
+      "lesson_id": "1AM_SEQ2_GETREADY_P1"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "1MS",
+      "lesson_id": "1AM_SEQ2_GETREADY_P1"
+    }
+  }
+}

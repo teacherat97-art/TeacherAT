@@ -1,0 +1,108 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u1",
+      "order": 1,
+      "title_ar": "المهن والوظائف والهوايات",
+      "title_en": "Jobs, Occupations and Hobbies"
+    },
+    "section": {
+      "id": "u1_s2",
+      "order": 2,
+      "title_ar": "الهوايات",
+      "title_en": "Hobbies"
+    },
+    "lesson": {
+      "id": "u1_s2_l7",
+      "number": 15,
+      "number_in_section": 7,
+      "title": "I Write",
+      "title_ar": "أكتب",
+      "canonical_title": "I Write"
+    }
+  },
+  "objectives": [
+    "يوظف التلميذ معلومات جدول لكتابة جمل مترابطة.",
+    "يجمع في الجملة بين صلة القرابة والمهنة والهواية واليوم.",
+    "يطبق قاعدة الفعل مع المفرد الغائب مثل: works / enjoys / likes.",
+    "يستعمل on مع أيام الأسبوع.",
+    "ينتج كتابة قصيرة صحيحة اعتمادًا على معطيات محددة."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "راجع النموذج والتراكيب، ثم اتبع خطوات الكتابة تدريجيًا قبل أن تنجز تدريبك القصير.",
+      "text_en": "Today you will study: I Write."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "My cousin is an electrician.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أكتب».",
+          "speakable": true
+        },
+        {
+          "text_en": "He does sport on Sundays.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أكتب».",
+          "speakable": true
+        },
+        {
+          "text_en": "He enjoys doing sport on Sundays.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أكتب».",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "حوّل بيانات الجدول إلى جمل مترابطة عن صلة القرابة والمهنة والهواية واليوم. انتبه إلى works / enjoys / likes مع he أو she.",
+      "prompt_en": "My cousin is a .... He/She works .... He/She enjoys ... on ...."
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u1",
+      "lesson_id": "u1_s2_l7"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u1_s2_l7"
+    }
+  }
+}

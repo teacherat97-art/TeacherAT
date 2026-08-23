@@ -204,6 +204,105 @@ def read_json(path: Path) -> Dict[str, Any]:
         return json.load(file)
 
 
+LESSON_CONTENT_DIR = DATA_DIR / "lesson_content" / "english"
+LESSON_CONTENT_GRADES = {"3AP", "4AP", "5AP", "1MS", "2MS", "3MS", "4MS"}
+
+
+def lesson_content_index_path(grade_id: str) -> Path:
+    return LESSON_CONTENT_DIR / normalize_student_grade(grade_id) / "index.json"
+
+
+def load_lesson_content_index(grade_id: str) -> Optional[Dict[str, Any]]:
+    path = lesson_content_index_path(grade_id)
+    if not path.exists():
+        return None
+    try:
+        payload = read_json(path)
+    except (json.JSONDecodeError, OSError):
+        return None
+    return payload if isinstance(payload, dict) else None
+
+
+def load_lesson_content(grade_id: str, lesson_id: str) -> Optional[Dict[str, Any]]:
+    safe_id = str(lesson_id or "").strip()
+    if not re.fullmatch(r"[A-Za-z0-9_-]+", safe_id):
+        return None
+    path = LESSON_CONTENT_DIR / normalize_student_grade(grade_id) / "lessons" / f"{safe_id}.json"
+    if not path.exists():
+        return None
+    try:
+        payload = read_json(path)
+    except (json.JSONDecodeError, OSError):
+        return None
+    return payload if isinstance(payload, dict) and payload.get("resource_type") == "lesson_content" else None
+
+
+def lesson_content_available(grade_id: str) -> bool:
+    return load_lesson_content_index(grade_id) is not None
+
+
+def _norm_title(value: Any) -> str:
+    value = re.sub(r"[^a-z0-9]+", " ", str(value or "").lower()).strip()
+    return re.sub(r"\s+", " ", value)
+
+
+def resolve_lesson_content_for_db_lesson(lesson) -> Optional[Dict[str, Any]]:
+    """Resolve a legacy/database lesson to canonical JSON without changing DB schema."""
+    try:
+        grade_id = normalize_student_grade(get_lesson_grade_id(lesson))
+        index = load_lesson_content_index(grade_id)
+        if not index or not lesson.unit or not lesson.unit.subject or not lesson.unit.subject.term:
+            return None
+        db_term_id = str(lesson.unit.subject.term.term_id or "")
+        terms = index.get("terms") or []
+        term_candidates = [t for t in terms if str(t.get("term_id")) == db_term_id]
+        if not term_candidates and grade_id.endswith("MS"):
+            term_candidates = terms
+        if not term_candidates:
+            term_candidates = terms
+        unit_title_candidates = {_norm_title(lesson.unit.title_en), _norm_title(lesson.unit.title_ar)} - {""}
+        lesson_title_candidates = {_norm_title(lesson.title_en), _norm_title(lesson.title_ar)} - {""}
+        for term in term_candidates:
+            units = term.get("units") or []
+            ordered = [u for u in units if int(u.get("unit_order") or -1) == int(lesson.unit.unit_order or -2)]
+            titled = [u for u in units if unit_title_candidates & {_norm_title(u.get("title_en")), _norm_title(u.get("title_ar"))}]
+            # Never search unrelated units silently. If no scoped unit can be identified,
+            # return None so the existing legacy renderer remains the safe fallback.
+            candidates = titled or ordered
+            for unit in candidates:
+                rows = unit.get("lessons") or []
+                # Prefer exact title, then stable lesson order.
+                for row in rows:
+                    if lesson_title_candidates & {_norm_title(row.get("title")), _norm_title(row.get("title_ar"))}:
+                        return load_lesson_content(grade_id, row.get("lesson_id"))
+                for row in rows:
+                    if int(row.get("lesson_number") or -1) == int(lesson.lesson_order or -2):
+                        return load_lesson_content(grade_id, row.get("lesson_id"))
+        return None
+    except (AttributeError, TypeError, ValueError):
+        return None
+
+
+def lesson_content_tool_url(payload: Dict[str, Any]) -> Optional[str]:
+    link = ((payload.get("lesson_links") or {}).get("educational_tool") or {})
+    if not link.get("available"):
+        return None
+    try:
+        return url_for("lesson_page", grade_id=link["grade_id"], subject_id=link["subject_id"], term_id=link["term_id"], unit_id=link["unit_id"], lesson_id=link["lesson_id"])
+    except (KeyError, TypeError):
+        return None
+
+
+def lesson_content_games_url(payload: Dict[str, Any]) -> Optional[str]:
+    link = ((payload.get("lesson_links") or {}).get("educational_games") or {})
+    if not link.get("available"):
+        return None
+    try:
+        return url_for("english_games", grade_id=link["grade_id"], lesson_id=link["lesson_id"])
+    except (KeyError, TypeError):
+        return None
+
+
 def load_settings() -> Dict[str, Any]:
     if not SETTINGS_FILE.exists():
         return {
@@ -1055,18 +1154,25 @@ def collect_questions(lesson: Dict[str, Any]) -> List[Dict[str, Any]]:
             questions.append({"type": "fill_blanks", **question})
 
     matching_items = exercises.get("matching", [])
-    matching_options = list(dict.fromkeys(item.get("right_ar") for item in matching_items if item.get("right_ar")))
+    def matching_target(item: Dict[str, Any]) -> str:
+        return str(item.get("right_ar") or item.get("right_en") or "").strip()
+
+    matching_options = list(dict.fromkeys(matching_target(item) for item in matching_items if matching_target(item)))
 
     for question in matching_items:
-        if question.get("id") and question.get("left_en") and question.get("right_ar"):
+        target = matching_target(question)
+        if question.get("id") and question.get("left_en") and target:
+            has_arabic_target = bool(re.search(r"[\u0600-\u06FF]", target))
             questions.append({
                 "type": "matching",
                 "id": question.get("id"),
-                "instruction_ar": question.get("instruction_ar", "اختر المعنى الصحيح."),
-                "question_ar": f"ما معنى: {question.get('left_en')}؟",
+                "instruction_ar": question.get("instruction_ar", "") if has_arabic_target else "",
+                "instruction_en": question.get("instruction_en", "") if not has_arabic_target else "",
+                "question_ar": f"ما معنى: {question.get('left_en')}؟" if has_arabic_target else "",
+                "question_en": (question.get("instruction_en") or f"Choose the correct match for: {question.get('left_en')}") if not has_arabic_target else "",
                 "sentence_en": question.get("left_en"),
                 "options": matching_options,
-                "answer": question.get("right_ar"),
+                "answer": target,
                 "points": question.get("points", 5),
             })
 
@@ -1082,6 +1188,11 @@ def correct_answers(questions: List[Dict[str, Any]], form_data: Dict[str, str]) 
         question_id = question.get("id")
         user_answer = str(form_data.get(question_id, "")).strip()
         correct_answer = str(question.get("answer", "")).strip()
+        accepted_answers = [str(value).strip() for value in (question.get("accepted_answers") or []) if str(value).strip()]
+        if correct_answer and correct_answer not in accepted_answers:
+            accepted_answers.insert(0, correct_answer)
+        if not accepted_answers:
+            accepted_answers = [correct_answer]
         # Most educational answers may be compared case-insensitively, but some MCQs
         # intentionally test capitalization or exact spacing (e.g. V vs v, “how old”
         # vs “howold”). If two displayed options collapse to the same normalized text,
@@ -1091,10 +1202,10 @@ def correct_answers(questions: List[Dict[str, Any]], form_data: Dict[str, str]) 
         has_normalized_collision = len(set(normalized_options)) < len(normalized_options)
         if has_normalized_collision:
             user_exact = user_answer.replace("’", "'").replace("‘", "'")
-            correct_exact = correct_answer.replace("’", "'").replace("‘", "'")
-            is_correct = user_exact == correct_exact
+            accepted_exact = [value.replace("’", "'").replace("‘", "'") for value in accepted_answers]
+            is_correct = user_exact in accepted_exact
         else:
-            is_correct = normalize_text(user_answer) == normalize_text(correct_answer)
+            is_correct = any(normalize_text(user_answer) == normalize_text(value) for value in accepted_answers)
 
         if is_correct:
             score += int(question.get("points", 0) or 0)
@@ -1199,7 +1310,7 @@ def educational_games():
 
 @app.route("/games/english/<grade_id>")
 def english_games(grade_id):
-    if grade_id not in {"3AP", "4AP", "5AP"}:
+    if grade_id not in {"3AP", "4AP", "5AP", "1MS", "2MS", "3MS"}:
         return render_template("404.html", message="هذا المستوى غير متاح في ألعاب الإنجليزية حالياً.", alpha_state="try_again"), 404
 
     if (
@@ -1217,7 +1328,7 @@ def english_games(grade_id):
     allowed, reason = resource_access("game", f"english:{grade_id}", grade_id, consume_trial=True)
     if not allowed:
         return resource_locked_page(reason, grade_id)
-    return render_template("games/english.html", grade_id=grade_id, access_reason=reason, game_catalog=build_english_game_catalog(grade_id), alpha_state="quiz")
+    return render_template("games/english.html", grade_id=grade_id, access_reason=reason, game_catalog=build_english_game_catalog(grade_id), requested_lesson_id=request.args.get("lesson_id", ""), alpha_state="quiz")
 
 
 def build_english_game_catalog(game_grade_id: str) -> Dict[str, Any]:
@@ -1226,7 +1337,7 @@ def build_english_game_catalog(game_grade_id: str) -> Dict[str, Any]:
     Adding or replacing lesson JSON automatically feeds the same game engines;
     no per-lesson game code is required.
     """
-    grade_map = {"3AP": "grade3", "4AP": "grade4", "5AP": "grade5"}
+    grade_map = {"3AP": "grade3", "4AP": "grade4", "5AP": "grade5", "1MS": "middle1", "2MS": "middle2", "3MS": "middle3"}
     catalog_grade_id = grade_map.get(normalize_student_grade(game_grade_id), game_grade_id)
 
     # Final TeacherAT game content is stored separately from the educational-tool lessons.
@@ -1328,9 +1439,15 @@ def admin_access_offers():
         ("game", "english:3AP", "3AP", "ألعاب الإنجليزية — السنة الثالثة ابتدائي"),
         ("game", "english:4AP", "4AP", "ألعاب الإنجليزية — السنة الرابعة ابتدائي"),
         ("game", "english:5AP", "5AP", "ألعاب الإنجليزية — السنة الخامسة ابتدائي"),
+        ("game", "english:1MS", "1MS", "ألعاب الإنجليزية — السنة الأولى متوسط"),
+        ("game", "english:2MS", "2MS", "ألعاب الإنجليزية — السنة الثانية متوسط"),
+        ("game", "english:3MS", "3MS", "ألعاب الإنجليزية — السنة الثالثة متوسط"),
         ("tool", "3AP", "3AP", "الأداة التعليمية — السنة الثالثة ابتدائي"),
         ("tool", "4AP", "4AP", "الأداة التعليمية — السنة الرابعة ابتدائي"),
         ("tool", "5AP", "5AP", "الأداة التعليمية — السنة الخامسة ابتدائي"),
+        ("tool", "1MS", "1MS", "الأداة التعليمية — السنة الأولى متوسط"),
+        ("tool", "2MS", "2MS", "الأداة التعليمية — السنة الثانية متوسط"),
+        ("tool", "3MS", "3MS", "الأداة التعليمية — السنة الثالثة متوسط"),
     ]
     if request.method == "POST":
         resource_type = request.form.get("resource_type", "").strip()
@@ -2739,6 +2856,17 @@ def learn_lesson(lesson_id):
             alpha_state="locked"
         ), 403
 
+    lesson_content = resolve_lesson_content_for_db_lesson(lesson)
+    if lesson_content:
+        return render_template(
+            "lesson_content.html",
+            lesson_content=lesson_content,
+            tool_url=lesson_content_tool_url(lesson_content),
+            games_url=lesson_content_games_url(lesson_content),
+            legacy_lesson=lesson,
+            alpha_state="lesson",
+        )
+
     return render_template(
         "learn_lesson.html",
         lesson=lesson,
@@ -2891,7 +3019,7 @@ def content_grade_terms(grade_db_id):
         return render_template("content_grade_streams.html", grade=grade, streams=streams, **content_admin_context(), alpha_state="guide")
 
     terms = _grade_direct_terms(grade)
-    return render_template("content_grade_terms.html", grade=grade, terms=terms, **content_admin_context(), alpha_state="guide")
+    return render_template("content_grade_terms.html", grade=grade, terms=terms, has_lesson_content=lesson_content_available(grade.grade_id), **content_admin_context(), alpha_state="guide")
 
 
 @app.route("/content/stream/<int:stream_id>")
@@ -3047,6 +3175,89 @@ def content_secondary_tracks(year_key):
     if grade:
         return redirect(url_for("content_grade_terms", grade_db_id=grade.id))
     return render_template("404.html", message="لم يتم العثور على السنة الثانوية.", alpha_state="try_again"), 404
+
+
+def _lesson_content_access_denied(grade_id: str):
+    grade_id = normalize_student_grade(grade_id)
+    if grade_id not in LESSON_CONTENT_GRADES or not lesson_content_available(grade_id):
+        return render_template("404.html", message="محتوى الدروس غير متاح لهذا المستوى حالياً.", alpha_state="try_again"), 404
+    if current_user.is_authenticated and current_user.role == "student" and not student_can_access_grade(grade_id):
+        return render_template("404.html", message="هذا المحتوى غير متاح لمستواك الدراسي.", alpha_state="locked"), 403
+    # Keep the existing TeacherAT subscription/access policy; do not create a new entitlement path.
+    allowed, reason = resource_access("tool", grade_id, grade_id, consume_trial=False)
+    if not allowed:
+        return resource_locked_page(reason, grade_id)
+    return None
+
+
+@app.route("/lesson-content/<grade_id>")
+@login_required
+def lesson_content_grade(grade_id: str):
+    denied = _lesson_content_access_denied(grade_id)
+    if denied:
+        return denied
+    index = load_lesson_content_index(grade_id)
+    return render_template("lesson_content_index.html", index=index, grade_id=normalize_student_grade(grade_id), alpha_state="guide")
+
+
+@app.route("/lesson-content/<grade_id>/<term_id>/<unit_id>")
+@login_required
+def lesson_content_unit(grade_id: str, term_id: str, unit_id: str):
+    denied = _lesson_content_access_denied(grade_id)
+    if denied:
+        return denied
+    index = load_lesson_content_index(grade_id)
+    term = next((t for t in (index.get("terms") or []) if str(t.get("term_id")) == term_id), None)
+    unit = next((u for u in ((term or {}).get("units") or []) if str(u.get("unit_id")) == unit_id), None)
+    if not term or not unit:
+        return render_template("404.html", message="لم يتم العثور على الوحدة أو الـSequence.", alpha_state="try_again"), 404
+
+    # Optional Section navigation layer; existing lesson URLs stay unchanged.
+    section_rows = []
+    seen_sections = set()
+    for row in (unit.get("lessons") or []):
+        section = row.get("section") or {}
+        section_id = str(section.get("id") or "").strip()
+        if not section_id or section_id in seen_sections:
+            continue
+        seen_sections.add(section_id)
+        section_rows.append({
+            "id": section_id,
+            "order": section.get("order"),
+            "title_ar": section.get("title_ar"),
+            "title_en": section.get("title_en"),
+            "lesson_count": sum(1 for item in (unit.get("lessons") or []) if str(((item.get("section") or {}).get("id") or "")) == section_id),
+        })
+    section_rows.sort(key=lambda x: (int(x.get("order") or 999), str(x.get("id") or "")))
+    active_section_id = str(request.args.get("section") or "").strip()
+    if active_section_id and active_section_id not in {section["id"] for section in section_rows}:
+        return render_template("404.html", message="لم يتم العثور على القسم المطلوب.", alpha_state="try_again"), 404
+
+    return render_template(
+        "lesson_content_unit.html", index=index, term=term, unit=unit,
+        grade_id=normalize_student_grade(grade_id), sections=section_rows,
+        active_section_id=active_section_id, alpha_state="guide"
+    )
+
+
+@app.route("/lesson-content/<grade_id>/<term_id>/<unit_id>/<lesson_id>")
+@login_required
+def lesson_content_page(grade_id: str, term_id: str, unit_id: str, lesson_id: str):
+    denied = _lesson_content_access_denied(grade_id)
+    if denied:
+        return denied
+    payload = load_lesson_content(grade_id, lesson_id)
+    if not payload:
+        return render_template("404.html", message="لم يتم العثور على محتوى هذا الدرس.", alpha_state="try_again"), 404
+    cur = payload.get("curriculum") or {}
+    term = cur.get("term") or {}; unit = cur.get("sequence_or_unit") or {}
+    if str(term.get("id")) != term_id or str(unit.get("id")) != unit_id:
+        return render_template("404.html", message="هوية الدرس لا تطابق مسار المنهج.", alpha_state="try_again"), 404
+    return render_template(
+        "lesson_content.html", lesson_content=payload,
+        tool_url=lesson_content_tool_url(payload), games_url=lesson_content_games_url(payload),
+        legacy_lesson=None, alpha_state="lesson"
+    )
 
 
 @app.route("/<grade_id>")

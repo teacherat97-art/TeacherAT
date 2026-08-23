@@ -1,0 +1,273 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u1",
+      "order": 1,
+      "title_ar": "العائلة والأصدقاء",
+      "title_en": "Family and Friends"
+    },
+    "section": {
+      "id": "u1_s1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Family"
+    },
+    "lesson": {
+      "id": "u1_s1_l11",
+      "number": 11,
+      "number_in_section": 11,
+      "title": "I Read and Do – Family Jobs",
+      "title_ar": "أقرأ وأنجز – مهن العائلة",
+      "canonical_title": "I Read and Do – Family Jobs"
+    }
+  },
+  "objectives": [
+    "Read a short text about a family member and identify relationship, job and workplace/context.",
+    "Distinguish correct from incorrect statements about a short text.",
+    "Complete a short paragraph about a family member using familiar occupation vocabulary.",
+    "Consolidate previously learned family and job vocabulary."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ النص بهدوء، ركّز على الفكرة العامة والتفاصيل، ثم راجع الكلمات والتراكيب التي تساعدك على الفهم.",
+      "text_en": "Today you will study: I Read and Do – Family Jobs."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "grandfather",
+          "meaning_ar": "جد",
+          "speakable": true
+        },
+        {
+          "word": "farm",
+          "meaning_ar": "مزرعة",
+          "speakable": true
+        },
+        {
+          "word": "farmer",
+          "meaning_ar": "فلاح",
+          "speakable": true
+        },
+        {
+          "word": "raises animals",
+          "meaning_ar": "يربّي الحيوانات",
+          "speakable": true
+        },
+        {
+          "word": "carpenter",
+          "meaning_ar": "نجّار",
+          "speakable": true
+        },
+        {
+          "word": "workshop",
+          "meaning_ar": "ورشة",
+          "speakable": true
+        },
+        {
+          "word": "tables",
+          "meaning_ar": "طاولات",
+          "speakable": true
+        },
+        {
+          "word": "chairs",
+          "meaning_ar": "كراسٍ",
+          "speakable": true
+        },
+        {
+          "word": "cook",
+          "meaning_ar": "طباخ",
+          "speakable": true
+        },
+        {
+          "word": "nurse",
+          "meaning_ar": "ممرضة",
+          "speakable": true
+        },
+        {
+          "word": "teacher",
+          "meaning_ar": "معلّم",
+          "speakable": true
+        },
+        {
+          "word": "dentist",
+          "meaning_ar": "طبيب أسنان",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "My grandfather is a farmer. He works on a farm.",
+          "meaning_ar": "جدي فلاح. يعمل في مزرعة.",
+          "speakable": true
+        },
+        {
+          "text_en": "Mustapha's father is a carpenter. He works in his workshop.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – مهن العائلة».",
+          "speakable": true
+        },
+        {
+          "text_en": "He makes tables and chairs.",
+          "meaning_ar": "هو يصنع الطاولات والكراسي.",
+          "speakable": true
+        },
+        {
+          "text_en": "My aunt is a nurse. She gives injections.",
+          "meaning_ar": "عمتي / خالتي ممرضة. تعطي الحقن.",
+          "speakable": true
+        },
+        {
+          "text_en": "This is the farm of my grandfather.",
+          "meaning_ar": "جملة للتعريف بشيء في درس «أقرأ وأنجز – مهن العائلة».",
+          "speakable": true
+        },
+        {
+          "text_en": "He is a farmer.",
+          "meaning_ar": "هو فلاح.",
+          "speakable": true
+        },
+        {
+          "text_en": "He raises animals.",
+          "meaning_ar": "هو يربّي الحيوانات.",
+          "speakable": true
+        },
+        {
+          "text_en": "My ... is a ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – مهن العائلة».",
+          "speakable": true
+        },
+        {
+          "text_en": "He/She works in ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – مهن العائلة».",
+          "speakable": true
+        },
+        {
+          "text_en": "He/She makes ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – مهن العائلة».",
+          "speakable": true
+        },
+        {
+          "text_en": "He/She gives ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – مهن العائلة».",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "Read and Understand",
+      "text_en": "My grandfather is a farmer and he works on a farm. My uncle is a carpenter; he makes tables and chairs in his workshop. My aunt is a nurse and she helps patients. Everyone in my family has an important job."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "grandfather",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "farm",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "farmer",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "raises animals",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "carpenter",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "workshop",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "grandfather",
+            "grandather",
+            "grandffather"
+          ],
+          "answer": "grandfather"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u1",
+      "lesson_id": "u1_s1_l11"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u1_s1_l11"
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "3AP",
+    "level_name_ar": "السنة الثالثة ابتدائي",
+    "level_name_en": "3rd Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u4",
+      "order": 4,
+      "title_ar": "وقت اللعب",
+      "title_en": "My Playtime"
+    },
+    "section": null,
+    "lesson": {
+      "id": "u4_l4",
+      "number": 4,
+      "number_in_section": 4,
+      "title": "My Handwriting – c, a, d, e, g",
+      "title_ar": "الكتابة – الحروف c, a, d, e, g",
+      "canonical_title": "My Handwriting – c, a, d, e, g"
+    }
+  },
+  "objectives": [
+    "يتعرف التلميذ على أشكال الحروف c و a و d و e و g.",
+    "يميز بين الحروف الصغيرة c, a, d, e, g والحروف الكبيرة C, A, D, E, G.",
+    "يتدرب بصرياً على اتجاه وشكل كتابة الحروف.",
+    "يطابق الحرف الصغير مع نظيره الكبير.",
+    "يميز الحروف المتقاربة بصرياً.",
+    "يحاكي التدريب على الكتابة اليدوية رقمياً مع الحفاظ على هدف الدرس الأصلي."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "لاحظ شكل الكلمات أو الحروف المستهدفة، ثم ركز على الترتيب والمسافات والحرف الكبير قبل التدريب اليدوي.",
+      "text_en": "Today you will study: My Handwriting – c, a, d, e, g."
+    },
+    {
+      "type": "handwriting",
+      "title_ar": "الكتابة بخط اليد",
+      "title_en": "Handwriting",
+      "text_en": null,
+      "speakable": false,
+      "items": [
+        {
+          "text_en": "c / C",
+          "meaning_ar": "قارن بين الحروف المتقاربة بصريًا وطابق كل حرف صغير بنظيره الكبير.",
+          "speakable": false
+        },
+        {
+          "text_en": "a / A",
+          "meaning_ar": "قارن بين الحروف المتقاربة بصريًا وطابق كل حرف صغير بنظيره الكبير.",
+          "speakable": false
+        },
+        {
+          "text_en": "d / D",
+          "meaning_ar": "قارن بين الحروف المتقاربة بصريًا وطابق كل حرف صغير بنظيره الكبير.",
+          "speakable": false
+        },
+        {
+          "text_en": "e / E",
+          "meaning_ar": "قارن بين الحروف المتقاربة بصريًا وطابق كل حرف صغير بنظيره الكبير.",
+          "speakable": false
+        },
+        {
+          "text_en": "g / G",
+          "meaning_ar": "قارن بين الحروف المتقاربة بصريًا وطابق كل حرف صغير بنظيره الكبير.",
+          "speakable": false
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Choose the big letter for c.",
+          "options": [
+            "C",
+            "c",
+            "A"
+          ],
+          "answer": "C",
+          "comparison_mode": "exact"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع أهداف الدرس والأمثلة الأساسية قبل الانتقال إلى التدريب."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade3",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u4",
+      "lesson_id": "u4_l4"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "3AP",
+      "lesson_id": "u4_l4"
+    }
+  }
+}

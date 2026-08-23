@@ -1,0 +1,228 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "3AP",
+    "level_name_ar": "السنة الثالثة ابتدائي",
+    "level_name_en": "3rd Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u2",
+      "order": 2,
+      "title_ar": "مدرستي",
+      "title_en": "My School"
+    },
+    "section": null,
+    "lesson": {
+      "id": "u2_l2",
+      "number": 2,
+      "number_in_section": 2,
+      "title": "Classroom Furniture",
+      "title_ar": "أثاث وأشياء القسم",
+      "canonical_title": "Classroom Furniture"
+    }
+  },
+  "objectives": [
+    "يتعرف التلميذ على أثاث وأشياء القسم الأساسية.",
+    "يربط الكلمات بالصور والمعاني المناسبة.",
+    "يكمل الكلمات الناقصة المرتبطة بالمدرسة والقسم.",
+    "يميز مفردات Classroom Furniture عن كلمات من موضوعات أخرى.",
+    "يوظف مفردات المدرسة السابقة مع مفردات هذا الدرس في نص بسيط."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Classroom Furniture."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "desk",
+          "meaning_ar": "مكتب",
+          "speakable": true
+        },
+        {
+          "word": "chair",
+          "meaning_ar": "كرسي",
+          "speakable": true
+        },
+        {
+          "word": "bin",
+          "meaning_ar": "سلة المهملات",
+          "speakable": true
+        },
+        {
+          "word": "table",
+          "meaning_ar": "طاولة",
+          "speakable": true
+        },
+        {
+          "word": "eraser",
+          "meaning_ar": "ممحاة",
+          "speakable": true
+        },
+        {
+          "word": "marker",
+          "meaning_ar": "قلم سبورة",
+          "speakable": true
+        },
+        {
+          "word": "board",
+          "meaning_ar": "سبورة",
+          "speakable": true
+        },
+        {
+          "word": "door",
+          "meaning_ar": "باب",
+          "speakable": true
+        },
+        {
+          "word": "window",
+          "meaning_ar": "نافذة",
+          "speakable": true
+        },
+        {
+          "word": "school",
+          "meaning_ar": "مدرسة",
+          "speakable": true
+        },
+        {
+          "word": "garden",
+          "meaning_ar": "حديقة",
+          "speakable": true
+        },
+        {
+          "word": "playground",
+          "meaning_ar": "ساحة اللعب",
+          "speakable": true
+        },
+        {
+          "word": "canteen",
+          "meaning_ar": "مطعم المدرسة",
+          "speakable": true
+        },
+        {
+          "word": "classroom",
+          "meaning_ar": "قسم / قاعة الدراسة",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "This is my school.",
+          "meaning_ar": "هذه مدرستي.",
+          "speakable": true
+        },
+        {
+          "text_en": "There are: a garden, a playground, a canteen, and many classrooms.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أثاث وأشياء القسم».",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "desk",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "chair",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "bin",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "table",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "eraser",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "marker",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "ما معنى desk؟",
+          "options": [
+            "مكتب",
+            "نافذة",
+            "كرسي"
+          ],
+          "answer": "مكتب"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade3",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u2",
+      "lesson_id": "u2_l2"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "3AP",
+      "lesson_id": "u2_l2"
+    }
+  }
+}

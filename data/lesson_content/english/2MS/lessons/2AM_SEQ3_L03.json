@@ -1,0 +1,266 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "2MS",
+    "level_name_ar": "السنة الثانية متوسط",
+    "level_name_en": "2nd Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq3",
+      "order": 3,
+      "title_ar": "أنا وصحتي",
+      "title_en": "Me and My Health"
+    },
+    "section": {
+      "id": "seq3",
+      "order": 3,
+      "title_ar": "أنا وصحتي",
+      "title_en": "Me and My Health"
+    },
+    "lesson": {
+      "id": "2AM_SEQ3_L03",
+      "number": 3,
+      "number_in_section": 3,
+      "title": "Should / Shouldn't for Advice",
+      "title_ar": "Should و Shouldn’t لتقديم النصيحة",
+      "canonical_title": "Should / Shouldn't for Advice"
+    }
+  },
+  "objectives": [
+    "Use should and shouldn't to give advice.",
+    "Use should in affirmative, negative and interrogative forms.",
+    "Use the verb stem after should and shouldn't.",
+    "Apply advice structures to health and everyday situations.",
+    "Review previously learned must, mustn't and has to when rewriting sentences."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Should / Shouldn't for Advice."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "affirmative",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "subject + should + verb stem",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "You should eat healthy food.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "negative",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "subject + shouldn't + verb stem",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "They shouldn't drink too much coffee.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "interrogative",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Should + subject + verb stem?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Should I see a doctor?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "WH-question",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "question word + should + subject + verb stem?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "What should Asma take for a bad cough?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "He should practise a sport.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "You're ill. You should see a doctor.",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Function",
+          "text": "giving and asking for advice",
+          "speak_text": "giving and asking for advice"
+        },
+        {
+          "label": "Forms",
+          "text": "subject + should + verb stem. You should eat healthy food.",
+          "speak_text": "subject + should + verb stem. You should eat healthy food."
+        },
+        {
+          "label": "Forms",
+          "text": "subject + shouldn't + verb stem. They shouldn't drink too much coffee.",
+          "speak_text": "subject + shouldn't + verb stem. They shouldn't drink too much coffee."
+        },
+        {
+          "label": "Forms",
+          "text": "Should + subject + verb stem?. Should I see a doctor?",
+          "speak_text": "Should + subject + verb stem?. Should I see a doctor?"
+        },
+        {
+          "label": "Forms",
+          "text": "question word + should + subject + verb stem?. What should Asma take for a bad cough?",
+          "speak_text": "question word + should + subject + verb stem?. What should Asma take for a bad cough?"
+        },
+        {
+          "label": "Notes",
+          "text": "Should has the same form with all subjects.",
+          "speak_text": "Should has the same form with all subjects."
+        },
+        {
+          "label": "Notes",
+          "text": "The verb after should or shouldn't stays in the base form.",
+          "speak_text": "The verb after should or shouldn't stays in the base form."
+        },
+        {
+          "label": "Notes",
+          "text": "Should expresses advice, not a present-simple third-person form.",
+          "speak_text": "Should expresses advice, not a present-simple third-person form."
+        }
+      ],
+      "subtitle": "Core language"
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "You should eat healthy food.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "They shouldn't drink too much coffee.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Should I see a doctor?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "What should Asma take for a bad cough?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "He should practise a sport.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "You're ill. You should see a doctor.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "You have a bad cough. You ___ see a doctor.",
+          "options": [
+            "should",
+            "shouldn't"
+          ],
+          "answer": "should"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Correct the mistake: She should takes an aspirin.",
+          "answer": "She should take an aspirin.",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "2MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq3",
+      "lesson_id": "2AM_SEQ3_L03"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "2MS",
+      "lesson_id": "2AM_SEQ3_L03"
+    }
+  }
+}

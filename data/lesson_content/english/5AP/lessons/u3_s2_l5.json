@@ -1,0 +1,203 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term3",
+      "number": 3,
+      "title_ar": "الفصل الثالث",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u3",
+      "order": 3,
+      "title_ar": "العطل والسفر",
+      "title_en": "Holidays and Travelling"
+    },
+    "section": {
+      "id": "u3_s2",
+      "order": 2,
+      "title_ar": "السفر",
+      "title_en": "Travelling"
+    },
+    "lesson": {
+      "id": "u3_s2_l5",
+      "number": 13,
+      "number_in_section": 5,
+      "title": "I Learn and Enjoy",
+      "title_ar": "أتعلم وأستمتع",
+      "canonical_title": "I Learn and Enjoy"
+    }
+  },
+  "objectives": [
+    "يصنف التلميذ وسائل النقل إلى جوية وبرية ومائية.",
+    "يتعرف بصريًا ولفظيًا على plane, boat, car, train, bike, bus.",
+    "يثبت مفردات السفر من خلال ألعاب كلمات وتقاطع كلمات.",
+    "يرتب كلمات مبعثرة لتكوين جمل صحيحة عن تفضيلات السفر.",
+    "يستعمل love / like / enjoy / prefer مع travelling by + وسيلة نقل."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: I Learn and Enjoy."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "plane",
+          "meaning_ar": "طائرة",
+          "speakable": true
+        },
+        {
+          "word": "boat",
+          "meaning_ar": "قارب",
+          "speakable": true
+        },
+        {
+          "word": "car",
+          "meaning_ar": "سيارة",
+          "speakable": true
+        },
+        {
+          "word": "train",
+          "meaning_ar": "يتدرّب",
+          "speakable": true
+        },
+        {
+          "word": "bike",
+          "meaning_ar": "دراجة",
+          "speakable": true
+        },
+        {
+          "word": "bus",
+          "meaning_ar": "حافلة",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "I love travelling by car.",
+          "meaning_ar": "أحب السفر بالسيارة.",
+          "speakable": true
+        },
+        {
+          "text_en": "I enjoy travelling by boat.",
+          "meaning_ar": "أستمتع بالسفر بالقارب.",
+          "speakable": true
+        },
+        {
+          "text_en": "I prefer travelling by plane.",
+          "meaning_ar": "أفضل السفر بالطائرة.",
+          "speakable": true
+        },
+        {
+          "text_en": "I like travelling by bus.",
+          "meaning_ar": "أحب السفر بالحافلة.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "plane",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "boat",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "car",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "train",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "bike",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "bus",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "plane",
+            "plne",
+            "plaane"
+          ],
+          "answer": "plane"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع 6 كلمات/عبارات أساسية من هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term3",
+      "unit_id": "u3",
+      "lesson_id": "u3_s2_l5"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u3_s2_l5"
+    }
+  }
+}

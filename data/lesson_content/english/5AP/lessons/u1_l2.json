@@ -1,0 +1,254 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u1",
+      "order": 1,
+      "title_ar": "المهن والوظائف والهوايات",
+      "title_en": "Jobs, Occupations and Hobbies"
+    },
+    "section": {
+      "id": "u1_s1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Section One"
+    },
+    "lesson": {
+      "id": "u1_l2",
+      "number": 2,
+      "number_in_section": 2,
+      "title": "I Interact",
+      "title_ar": "أتفاعل",
+      "canonical_title": "I Interact"
+    }
+  },
+  "objectives": [
+    "يتعرف التلميذ على مجموعة من المهن والوظائف المرتبطة بصور الكتاب.",
+    "يربط كل مهنة بمكان العمل المناسب.",
+    "يسأل عن مهنة شخص ومكان عمله ويجيب باستعمال تراكيب صحيحة.",
+    "يستعمل What للسؤال عن المهنة وWhere للسؤال عن مكان العمل.",
+    "يفهم محادثات قصيرة عن الوظائف وأماكن العمل."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: I Interact."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "surgeon",
+          "meaning_ar": "جرّاح",
+          "speakable": true
+        },
+        {
+          "word": "barber",
+          "meaning_ar": "حلاق",
+          "speakable": true
+        },
+        {
+          "word": "builder",
+          "meaning_ar": "بنّاء",
+          "speakable": true
+        },
+        {
+          "word": "teacher",
+          "meaning_ar": "معلم",
+          "speakable": true
+        },
+        {
+          "word": "gardener",
+          "meaning_ar": "بستاني",
+          "speakable": true
+        },
+        {
+          "word": "doctor",
+          "meaning_ar": "طبيب",
+          "speakable": true
+        },
+        {
+          "word": "mechanic",
+          "meaning_ar": "ميكانيكي",
+          "speakable": true
+        },
+        {
+          "word": "engineer",
+          "meaning_ar": "مهندس",
+          "speakable": true
+        },
+        {
+          "word": "baker",
+          "meaning_ar": "خباز",
+          "speakable": true
+        },
+        {
+          "word": "painter",
+          "meaning_ar": "دهّان / رسام",
+          "speakable": true
+        },
+        {
+          "word": "potter",
+          "meaning_ar": "خزّاف",
+          "speakable": true
+        },
+        {
+          "word": "dentist",
+          "meaning_ar": "طبيب أسنان",
+          "speakable": true
+        },
+        {
+          "word": "journalist",
+          "meaning_ar": "صحفي",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "What's your father's job?",
+          "meaning_ar": "ما مهنة والدك؟",
+          "speakable": true
+        },
+        {
+          "text_en": "He is a doctor.",
+          "meaning_ar": "هو طبيب.",
+          "speakable": true
+        },
+        {
+          "text_en": "Where does he work?",
+          "meaning_ar": "أين يعمل؟",
+          "speakable": true
+        },
+        {
+          "text_en": "He works at the hospital.",
+          "meaning_ar": "هو يعمل في المستشفى.",
+          "speakable": true
+        },
+        {
+          "text_en": "What's your uncle's job?",
+          "meaning_ar": "ما مهنة عمك / خالك؟",
+          "speakable": true
+        },
+        {
+          "text_en": "He / She is a ...",
+          "meaning_ar": "هو / هي ...",
+          "speakable": true
+        },
+        {
+          "text_en": "He / She works at / in ...",
+          "meaning_ar": "هو / هي يعمل / تعمل في ...",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "surgeon",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "barber",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "builder",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "teacher",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "gardener",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "doctor",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "ما معنى surgeon؟",
+          "options": [
+            "جرّاح",
+            "حلاق",
+            "بنّاء",
+            "معلم"
+          ],
+          "answer": "جرّاح"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u1",
+      "lesson_id": "u1_l2"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u1_l2"
+    }
+  }
+}

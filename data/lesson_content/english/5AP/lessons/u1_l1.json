@@ -1,0 +1,248 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u1",
+      "order": 1,
+      "title_ar": "المهن والوظائف والهوايات",
+      "title_en": "Jobs, Occupations and Hobbies"
+    },
+    "section": {
+      "id": "u1_s1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Section One"
+    },
+    "lesson": {
+      "id": "u1_l1",
+      "number": 1,
+      "number_in_section": 1,
+      "title": "I Get Ready",
+      "title_ar": "أستعد",
+      "canonical_title": "I Get Ready"
+    }
+  },
+  "objectives": [
+    "يفهم التلميذ نصًا قصيرًا يعرّف بأب دجاميلة ومهنته ومكان عمله وهواياته.",
+    "يستخرج معلومات شخصية ومهنية بسيطة من نص قصير: الاسم، المهنة، مكان العمل، الهوايات.",
+    "يميّز بين job و hobbies داخل السياق.",
+    "يستعمل تراكيب بسيطة للتعريف بشخص ومهنته ومكان عمله وهواياته."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: I Get Ready."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "father",
+          "meaning_ar": "أب",
+          "speakable": true
+        },
+        {
+          "word": "surgeon",
+          "meaning_ar": "جرّاح",
+          "speakable": true
+        },
+        {
+          "word": "hospital",
+          "meaning_ar": "مستشفى",
+          "speakable": true
+        },
+        {
+          "word": "hobby",
+          "meaning_ar": "هواية",
+          "speakable": true
+        },
+        {
+          "word": "hobbies",
+          "meaning_ar": "هوايات",
+          "speakable": true
+        },
+        {
+          "word": "sport",
+          "meaning_ar": "رياضة",
+          "speakable": true
+        },
+        {
+          "word": "pottery",
+          "meaning_ar": "صناعة الفخار",
+          "speakable": true
+        },
+        {
+          "word": "manager",
+          "meaning_ar": "مسير / مدير",
+          "speakable": true
+        },
+        {
+          "word": "sports club",
+          "meaning_ar": "نادٍ رياضي",
+          "speakable": true
+        },
+        {
+          "word": "swimming",
+          "meaning_ar": "السباحة",
+          "speakable": true
+        },
+        {
+          "word": "reading stories",
+          "meaning_ar": "قراءة القصص",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "This is my father, Djaouad.",
+          "meaning_ar": "هذا أبي، دجاواد.",
+          "speakable": true
+        },
+        {
+          "text_en": "He is a surgeon at the hospital.",
+          "meaning_ar": "هو جرّاح في المستشفى.",
+          "speakable": true
+        },
+        {
+          "text_en": "His favourite hobbies are doing sport and making pottery.",
+          "meaning_ar": "هواياته المفضلة ممارسة الرياضة وصناعة الفخار.",
+          "speakable": true
+        },
+        {
+          "text_en": "He is a manager at a sports club.",
+          "meaning_ar": "هو مدير في نادٍ رياضي.",
+          "speakable": true
+        },
+        {
+          "text_en": "He likes swimming and reading stories.",
+          "meaning_ar": "يحب السباحة وقراءة القصص.",
+          "speakable": true
+        },
+        {
+          "text_en": "He loves his job so much.",
+          "meaning_ar": "هو يحب عمله كثيرًا.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "This is my father, Djaouad. He is a surgeon at the hospital. His favourite hobbies are doing sport and making pottery.",
+      "speakable": true
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "father",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "surgeon",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "hospital",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "hobby",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "hobbies",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "sport",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "ما معنى father؟",
+          "options": [
+            "أب",
+            "جرّاح",
+            "مستشفى",
+            "هواية"
+          ],
+          "answer": "أب"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u1",
+      "lesson_id": "u1_l1"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u1_l1"
+    }
+  }
+}

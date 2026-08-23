@@ -1,0 +1,138 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u1",
+      "order": 1,
+      "title_ar": "المهن والوظائف والهوايات",
+      "title_en": "Jobs, Occupations and Hobbies"
+    },
+    "section": {
+      "id": "u1_s2",
+      "order": 2,
+      "title_ar": "الهوايات",
+      "title_en": "Hobbies"
+    },
+    "lesson": {
+      "id": "u1_s2_l6",
+      "number": 14,
+      "number_in_section": 6,
+      "title": "I Learn to Write",
+      "title_ar": "أتعلم الكتابة",
+      "canonical_title": "I Learn to Write"
+    }
+  },
+  "objectives": [
+    "يكوّن التلميذ جملاً صحيحة عن الهوايات باستعمال عناصر معطاة.",
+    "يختار الفعل المناسب مع الفاعل: love/loves, like/likes, enjoy/enjoys, prefer/prefers.",
+    "يستعمل in و at و on في السياقات المحددة في الدرس.",
+    "يربط الهواية باليوم أو الوقت المناسب.",
+    "يراعي المطابقة بين الفاعل والفعل في المضارع البسيط."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "راجع النموذج والتراكيب، ثم اتبع خطوات الكتابة تدريجيًا قبل أن تنجز تدريبك القصير.",
+      "text_en": "Today you will study: I Learn to Write."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "on + day(s)",
+          "meaning_ar": "نستعمل on مع أيام الأسبوع.",
+          "speakable": true
+        },
+        {
+          "text_en": "at + night",
+          "meaning_ar": "نستعمل at مع night.",
+          "speakable": true
+        },
+        {
+          "text_en": "in + my free time",
+          "meaning_ar": "نستعمل in مع my free time.",
+          "speakable": true
+        },
+        {
+          "text_en": "subjects",
+          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس.",
+          "speakable": true
+        },
+        {
+          "text_en": "verbs",
+          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس.",
+          "speakable": true
+        },
+        {
+          "text_en": "hobbies",
+          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس.",
+          "speakable": true
+        },
+        {
+          "text_en": "prepositions",
+          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس.",
+          "speakable": true
+        },
+        {
+          "text_en": "time expressions",
+          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس.",
+          "speakable": true
+        },
+        {
+          "text_en": "model example",
+          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "كوّن جملًا عن الهوايات باستعمال الفعل المناسب مع الفاعل. أضف on مع أيام الأسبوع، at night أو in my free time عندما يناسب المعنى.",
+      "prompt_en": "He/She likes ... on .... / I enjoy ... in my free time."
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u1",
+      "lesson_id": "u1_s2_l6"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u1_s2_l6"
+    }
+  }
+}

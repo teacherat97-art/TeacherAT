@@ -1,0 +1,198 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4MS",
+    "level_name_ar": "السنة الرابعة متوسط",
+    "level_name_en": "4th Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq2",
+      "order": 2,
+      "title_ar": "",
+      "title_en": "Me, My Personality and Life Experiences"
+    },
+    "section": null,
+    "lesson": {
+      "id": "4AM-S2-L07",
+      "number": 7,
+      "number_in_section": 7,
+      "title": "Comparing Personalities",
+      "title_ar": "",
+      "canonical_title": "Comparing Personalities"
+    }
+  },
+  "objectives": [
+    "Compare different personalities."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
+      "text_en": "Today you will study: Comparing Personalities."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "memory",
+          "meaning_en": "something remembered",
+          "example_en": "This memory is important to me.",
+          "speakable": true
+        },
+        {
+          "word": "experience",
+          "meaning_en": "something that happens to a person",
+          "example_en": "It was a useful experience.",
+          "speakable": true
+        },
+        {
+          "word": "personality",
+          "meaning_en": "the qualities of a person",
+          "example_en": "Her personality is calm.",
+          "speakable": true
+        },
+        {
+          "word": "dream",
+          "meaning_en": "a hope for the future",
+          "example_en": "His dream is to become a writer.",
+          "speakable": true
+        },
+        {
+          "word": "confident",
+          "meaning_en": "sure of yourself",
+          "example_en": "She is confident when she speaks.",
+          "speakable": true
+        },
+        {
+          "word": "generous",
+          "meaning_en": "willing to give or help",
+          "example_en": "My friend is generous.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ar": "القاعدة / التركيز اللغوي",
+      "title_en": "Grammar / Language Focus",
+      "topic": "comparatives of adjectives",
+      "explanation_en": "Use comparative adjectives to compare two people or things. Short adjectives usually take -er + than; many longer adjectives use more/less + adjective + than. Watch irregular forms such as good → better."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "A museum is quieter than a market.",
+          "speakable": true
+        },
+        {
+          "text_en": "This building is more impressive than the old station.",
+          "speakable": true
+        },
+        {
+          "text_en": "The second route is less crowded than the first.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
+      "text_en": "A museum is quieter than a market. This building is more impressive than the old station. The second route is less crowded than the first. This memory is important to me. It was a useful experience.",
+      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "A museum is quieter than a market.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "This building is more impressive than the old station.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "The second route is less crowded than the first.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ],
+      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
+    },
+    {
+      "type": "speaking",
+      "title_ar": "التعبير الشفهي",
+      "title_en": "Speaking",
+      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
+      "prompt_en": "Talk for one minute about personality comparison."
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
+      "prompt_en": "Write a coherent paragraph about personality comparison."
+    },
+    {
+      "type": "skills",
+      "title_ar": "مهارات الدرس",
+      "title_en": "Lesson Skills",
+      "items": [
+        "Reading",
+        "Listening",
+        "Speaking / Interaction",
+        "Writing"
+      ],
+      "competencies": [
+        "interact",
+        "interpret",
+        "produce"
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "I can compare different personalities."
+        },
+        {
+          "text": "I can use the key language for comparing personalities."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": false,
+      "reason": "4MS educational tool is not present in the current project."
+    },
+    "educational_games": {
+      "available": false,
+      "reason": "4MS educational games are not present in the current project."
+    }
+  }
+}

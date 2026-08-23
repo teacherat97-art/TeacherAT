@@ -1,0 +1,192 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4MS",
+    "level_name_ar": "السنة الرابعة متوسط",
+    "level_name_en": "4th Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Me, Universal Landmarks and Outstanding Figures in History, Literature and Arts"
+    },
+    "section": null,
+    "lesson": {
+      "id": "4AM-S1-L02",
+      "number": 2,
+      "number_in_section": 2,
+      "title": "Guided Tour — Adjectives and Sequencers",
+      "title_ar": "",
+      "canonical_title": "Guided Tour — Adjectives and Sequencers"
+    }
+  },
+  "objectives": [
+    "Prepare a guided tour showing famous places in a city, region or country."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
+      "text_en": "Today you will study: Guided Tour — Adjectives and Sequencers."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "ancient",
+          "meaning_en": "very old",
+          "example_en": "This is an ancient site.",
+          "speakable": true
+        },
+        {
+          "word": "magnificent",
+          "meaning_en": "very impressive",
+          "example_en": "The palace is magnificent.",
+          "speakable": true
+        },
+        {
+          "word": "square",
+          "meaning_en": "an open public area",
+          "example_en": "We meet in the main square.",
+          "speakable": true
+        },
+        {
+          "word": "guide",
+          "meaning_en": "a person who shows places",
+          "example_en": "Our guide explains the monument.",
+          "speakable": true
+        },
+        {
+          "word": "next",
+          "meaning_en": "the following step",
+          "example_en": "Next, we visit the museum.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ar": "القاعدة / التركيز اللغوي",
+      "title_en": "Grammar / Language Focus",
+      "topic": "sequencers: first, then, next, after that, finally",
+      "explanation_en": "Sequencers show the order of actions or ideas. Use first to begin, then/next/after that for middle steps, and finally for the last step."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "First, meet at the station.",
+          "speakable": true
+        },
+        {
+          "text_en": "Next, walk to the museum.",
+          "speakable": true
+        },
+        {
+          "text_en": "Finally, return to the main square.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
+      "text_en": "First, meet at the station. Next, walk to the museum. Finally, return to the main square. This is an ancient site. The palace is magnificent.",
+      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "First, meet at the station.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Next, walk to the museum.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Finally, return to the main square.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ],
+      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
+    },
+    {
+      "type": "speaking",
+      "title_ar": "التعبير الشفهي",
+      "title_en": "Speaking",
+      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
+      "prompt_en": "Act as a guide and present a four-stop tour."
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
+      "prompt_en": "Write a guided-tour paragraph using at least four sequencers."
+    },
+    {
+      "type": "skills",
+      "title_ar": "مهارات الدرس",
+      "title_en": "Lesson Skills",
+      "items": [
+        "Reading",
+        "Listening",
+        "Speaking / Interaction",
+        "Writing"
+      ],
+      "competencies": [
+        "interact",
+        "interpret",
+        "produce"
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "I can prepare a guided tour showing famous places in a city, region or country."
+        },
+        {
+          "text": "I can use the key language for guided tour — adjectives and sequencers."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": false,
+      "reason": "4MS educational tool is not present in the current project."
+    },
+    "educational_games": {
+      "available": false,
+      "reason": "4MS educational games are not present in the current project."
+    }
+  }
+}

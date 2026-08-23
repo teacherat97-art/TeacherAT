@@ -1,0 +1,393 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "1MS",
+    "level_name_ar": "السنة الأولى متوسط",
+    "level_name_en": "1st Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "العادات والتفضيلات",
+      "title_en": "Habits and Preferences"
+    },
+    "section": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "العادات والتفضيلات",
+      "title_en": "Habits and Preferences"
+    },
+    "lesson": {
+      "id": "1AM_SEQ1_L01",
+      "number": 1,
+      "number_in_section": 1,
+      "title": "My Daily and Free Time Activities",
+      "title_ar": "أنشطتي اليومية وأنشطة وقت الفراغ",
+      "canonical_title": "My Daily and Free Time Activities"
+    }
+  },
+  "objectives": [
+    "Understand and use vocabulary for common daily routine and free-time activities.",
+    "Distinguish routine activities from free-time activities.",
+    "Recognize and order the parts of the day: morning, afternoon, evening and night.",
+    "Listen to a short description of a learner's day and extract personal and routine information.",
+    "Sequence routine activities using First, Then and After that.",
+    "Ask and answer a simple question about morning routines."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: My Daily and Free Time Activities."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "get up",
+          "meaning_ar": "ينهض",
+          "speakable": true
+        },
+        {
+          "word": "wash my face",
+          "meaning_ar": "يغسل وجهه",
+          "speakable": true
+        },
+        {
+          "word": "perform the prayer",
+          "meaning_ar": "يؤدي الصلاة",
+          "speakable": true
+        },
+        {
+          "word": "have breakfast",
+          "meaning_ar": "يتناول الفطور",
+          "speakable": true
+        },
+        {
+          "word": "brush my teeth",
+          "meaning_ar": "أفرّش أسناني",
+          "speakable": true
+        },
+        {
+          "word": "get dressed",
+          "meaning_ar": "يرتدي ملابسه",
+          "speakable": true
+        },
+        {
+          "word": "go to school",
+          "meaning_ar": "يذهب إلى المدرسة",
+          "speakable": true
+        },
+        {
+          "word": "have lunch",
+          "meaning_ar": "يتناول الغداء",
+          "speakable": true
+        },
+        {
+          "word": "exercise",
+          "meaning_ar": "تمرين",
+          "speakable": true
+        },
+        {
+          "word": "do my homework",
+          "meaning_ar": "أنجز واجباتي المنزلية",
+          "speakable": true
+        },
+        {
+          "word": "surf the Net",
+          "meaning_ar": "يتصفح الإنترنت",
+          "speakable": true
+        },
+        {
+          "word": "watch TV",
+          "meaning_ar": "يشاهد التلفاز",
+          "speakable": true
+        },
+        {
+          "word": "have dinner",
+          "meaning_ar": "يتناول العشاء",
+          "speakable": true
+        },
+        {
+          "word": "read a book",
+          "meaning_ar": "يقرأ كتابًا",
+          "speakable": true
+        },
+        {
+          "word": "go to bed",
+          "meaning_ar": "يذهب إلى النوم",
+          "speakable": true
+        },
+        {
+          "word": "play football",
+          "meaning_ar": "يلعب كرة القدم",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "get up",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "wash my face",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "perform the prayer",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "have breakfast",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "brush my teeth",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "get dressed",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "go to school",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "have lunch",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "exercise",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "do my homework",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "surf the Net",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "watch TV",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "have dinner",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "read a book",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Purpose",
+          "text": "Talk about regular daily activities.",
+          "speak_text": "Talk about regular daily activities."
+        },
+        {
+          "label": "Models",
+          "text": "I get up at six thirty.",
+          "speak_text": "I get up at six thirty."
+        },
+        {
+          "label": "Models",
+          "text": "I go to school in the morning.",
+          "speak_text": "I go to school in the morning."
+        },
+        {
+          "label": "Models",
+          "text": "I do my homework in the afternoon.",
+          "speak_text": "I do my homework in the afternoon."
+        },
+        {
+          "label": "Models",
+          "text": "I have dinner in the evening.",
+          "speak_text": "I have dinner in the evening."
+        },
+        {
+          "label": "Models",
+          "text": "I read a book at night.",
+          "speak_text": "I read a book at night."
+        },
+        {
+          "label": "Items",
+          "text": "First",
+          "speak_text": "First"
+        },
+        {
+          "label": "Items",
+          "text": "Then",
+          "speak_text": "Then"
+        },
+        {
+          "label": "Items",
+          "text": "After that",
+          "speak_text": "After that"
+        },
+        {
+          "label": "Model",
+          "text": "First, I wash my face.",
+          "speak_text": "First, I wash my face."
+        },
+        {
+          "label": "Model",
+          "text": "Then, I have breakfast.",
+          "speak_text": "Then, I have breakfast."
+        },
+        {
+          "label": "Model",
+          "text": "After that, I go to school.",
+          "speak_text": "After that, I go to school."
+        },
+        {
+          "label": "",
+          "text": "What do you do every morning?",
+          "speak_text": "What do you do every morning?"
+        },
+        {
+          "label": "",
+          "text": "Every morning, I get up, wash my face and have breakfast.",
+          "speak_text": "Every morning, I get up, wash my face and have breakfast."
+        }
+      ],
+      "subtitle": "Language focus"
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "get up",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "wash my face",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "perform the prayer",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "have breakfast",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "brush my teeth",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "get dressed",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "What is the boy's name?",
+          "options": [
+            "Mohammed",
+            "Anes",
+            "Samir"
+          ],
+          "answer": "Mohammed"
+        },
+        {
+          "kind": "true_false",
+          "prompt": "Mohammed gets up at six thirty.",
+          "answer": true
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: ___, I wash my face.",
+          "answer": "First",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "1MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq1",
+      "lesson_id": "1AM_SEQ1_L01"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "1MS",
+      "lesson_id": "1AM_SEQ1_L01"
+    }
+  }
+}

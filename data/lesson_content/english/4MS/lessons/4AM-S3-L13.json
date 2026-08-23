@@ -1,0 +1,192 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4MS",
+    "level_name_ar": "السنة الرابعة متوسط",
+    "level_name_en": "4th Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq3",
+      "order": 3,
+      "title_ar": "",
+      "title_en": "Me, My Community and Citizenship"
+    },
+    "section": null,
+    "lesson": {
+      "id": "4AM-S3-L13",
+      "number": 13,
+      "number_in_section": 13,
+      "title": "Reading — Charities",
+      "title_ar": "",
+      "canonical_title": "Reading — Charities"
+    }
+  },
+  "objectives": [
+    "Read an informational text about charities and sort key information."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
+      "text_en": "Today you will study: Reading — Charities."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "charity",
+          "meaning_en": "organisation that helps others",
+          "example_en": "The charity supports families.",
+          "speakable": true
+        },
+        {
+          "word": "donate",
+          "meaning_en": "give to help",
+          "example_en": "People donate clothes.",
+          "speakable": true
+        },
+        {
+          "word": "volunteer",
+          "meaning_en": "work without pay to help",
+          "example_en": "Students volunteer locally.",
+          "speakable": true
+        },
+        {
+          "word": "support",
+          "meaning_en": "give help",
+          "example_en": "We support the campaign.",
+          "speakable": true
+        },
+        {
+          "word": "need",
+          "meaning_en": "lack something necessary",
+          "example_en": "The project helps people in need.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ar": "القاعدة / التركيز اللغوي",
+      "title_en": "Grammar / Language Focus",
+      "topic": "simple present",
+      "explanation_en": "Use the simple present for facts, routines, opinions and stable information. Add -s/-es with he, she and it in affirmative sentences; use do/does for questions and negatives."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "A good citizen respects public spaces.",
+          "speakable": true
+        },
+        {
+          "text_en": "She helps her neighbours.",
+          "speakable": true
+        },
+        {
+          "text_en": "Do you agree with this idea?",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
+      "text_en": "A good citizen respects public spaces. She helps her neighbours. Do you agree with this idea? The charity supports families. People donate clothes.",
+      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "A good citizen respects public spaces.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "She helps her neighbours.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Do you agree with this idea?",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ],
+      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
+    },
+    {
+      "type": "speaking",
+      "title_ar": "التعبير الشفهي",
+      "title_en": "Speaking",
+      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
+      "prompt_en": "Share your view about charities and support it with reasons."
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
+      "prompt_en": "Write a structured response about charities."
+    },
+    {
+      "type": "skills",
+      "title_ar": "مهارات الدرس",
+      "title_en": "Lesson Skills",
+      "items": [
+        "Reading",
+        "Listening",
+        "Speaking / Interaction",
+        "Writing"
+      ],
+      "competencies": [
+        "interact",
+        "interpret",
+        "produce"
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "I can read an informational text about charities and sort key information."
+        },
+        {
+          "text": "I can use the key language for charities."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": false,
+      "reason": "4MS educational tool is not present in the current project."
+    },
+    "educational_games": {
+      "available": false,
+      "reason": "4MS educational games are not present in the current project."
+    }
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u2",
+      "order": 2,
+      "title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+      "title_en": "Home Town – City / Village: Amenities, Directions and Signs"
+    },
+    "section": {
+      "id": "u2_s2",
+      "order": 2,
+      "title_ar": "الاتجاهات والإشارات",
+      "title_en": "Directions and Signs"
+    },
+    "lesson": {
+      "id": "u2_s2_l2",
+      "number": 12,
+      "number_in_section": 2,
+      "title": "I Read and Discover",
+      "title_ar": "أقرأ وأكتشف",
+      "canonical_title": "I Read and Discover"
+    }
+  },
+  "objectives": [
+    "يفهم التلميذ حوارًا قصيرًا حول الطريق إلى مرفق.",
+    "يستعمل go along this road و turn right في وصف طريق بسيط.",
+    "يفهم عبارة next to مع معلم واضح.",
+    "يتعرف على الصوت /y/ في بداية الكلمات.",
+    "يميز الكلمات التي تبدأ بصوت /y/ عن كلمات لا تحمل الصوت نفسه."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ النص بهدوء، ركّز على الفكرة العامة والتفاصيل، ثم راجع الكلمات والتراكيب التي تساعدك على الفهم.",
+      "text_en": "Today you will study: I Read and Discover."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "go along this road",
+          "meaning_ar": "واصل السير على هذا الطريق",
+          "speakable": true
+        },
+        {
+          "word": "turn right",
+          "meaning_ar": "انعطف يمينًا",
+          "speakable": true
+        },
+        {
+          "word": "next to",
+          "meaning_ar": "بجانب",
+          "speakable": true
+        },
+        {
+          "word": "mosque",
+          "meaning_ar": "مسجد",
+          "speakable": true
+        },
+        {
+          "word": "yellow building",
+          "meaning_ar": "مبنى أصفر",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "Read and Understand",
+      "text_en": "Go along this road and turn right. You can see a yellow building next to the mosque. The place you are looking for is beside that building."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "go along this road",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "turn right",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "next to",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "mosque",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "yellow building",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "go along this road",
+            "go along his road",
+            "go along tthis road"
+          ],
+          "answer": "go along this road"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع 5 كلمات/عبارات أساسية من هذا الدرس."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u2",
+      "lesson_id": "u2_s2_l2"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u2_s2_l2"
+    }
+  }
+}

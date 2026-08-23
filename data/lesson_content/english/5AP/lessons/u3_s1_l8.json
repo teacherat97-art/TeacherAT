@@ -1,0 +1,132 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term3",
+      "number": 3,
+      "title_ar": "الفصل الثالث",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u3",
+      "order": 3,
+      "title_ar": "العطل والسفر",
+      "title_en": "Holidays and Travelling"
+    },
+    "section": {
+      "id": "u3_s1",
+      "order": 1,
+      "title_ar": "العطل",
+      "title_en": "Holidays"
+    },
+    "lesson": {
+      "id": "u3_s1_l8",
+      "number": 8,
+      "number_in_section": 8,
+      "title": "I Write",
+      "title_ar": "أكتب",
+      "canonical_title": "I Write"
+    }
+  },
+  "objectives": [
+    "يكتب التلميذ فقرة قصيرة اعتمادًا على بيانات معطاة.",
+    "ينظم المعلومات بترتيب منطقي: season, weather, destination, activity.",
+    "يستعمل جملًا صحيحة عن العطلة دون اعتماد كامل على نموذج جاهز.",
+    "يراجع علامات الترقيم والحرف الكبير في بداية الجملة."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "راجع النموذج والتراكيب، ثم اتبع خطوات الكتابة تدريجيًا قبل أن تنجز تدريبك القصير.",
+      "text_en": "Today you will study: I Write."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "It is ___ holidays.",
+          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس.",
+          "speakable": true
+        },
+        {
+          "text_en": "The weather is ___.",
+          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس.",
+          "speakable": true
+        },
+        {
+          "text_en": "I am going to ___.",
+          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس.",
+          "speakable": true
+        },
+        {
+          "text_en": "I enjoy ___.",
+          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "title_ar": "شرح مبسط",
+      "title_en": "Quick Explanation",
+      "items": [
+        {
+          "text": "كتابة فقرة قصيرة مستقلة عن العطلة"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "Reading",
+      "text_en": "It is summer holidays. The weather is sunny. I am going to Jijel. I enjoy camping.",
+      "speakable": true
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "اكتب فقرة قصيرة عن العطلة اعتمادًا على البيانات المعطاة. رتب: الفصل، الطقس، الوجهة، النشاط، ثم راجع الحرف الكبير وعلامات الترقيم.",
+      "prompt_en": "It is ... holidays. The weather is .... I am going to .... I enjoy ...."
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term3",
+      "unit_id": "u3",
+      "lesson_id": "u3_s1_l8"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u3_s1_l8"
+    }
+  }
+}

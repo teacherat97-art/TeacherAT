@@ -1,0 +1,214 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u1",
+      "order": 1,
+      "title_ar": "العائلة والأصدقاء",
+      "title_en": "Family and Friends"
+    },
+    "section": {
+      "id": "u1_s1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Family"
+    },
+    "lesson": {
+      "id": "u1_s1_l5",
+      "number": 5,
+      "number_in_section": 5,
+      "title": "He and She",
+      "title_ar": "الضميران He و She",
+      "canonical_title": "He and She"
+    }
+  },
+  "objectives": [
+    "يميز التلميذ بين He وShe حسب الشخص المقصود.",
+    "يستعمل She للإشارة إلى امرأة أو فتاة، وHe للإشارة إلى رجل أو ولد.",
+    "يربط أفراد العائلة بالضمير الصحيح.",
+    "يستعمل He/She في جمل بسيطة عن المهن.",
+    "يكتب جملًا قصيرة مثل He is a cook. She is a nurse."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: He and She."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "He",
+          "meaning_ar": "هو",
+          "speakable": true
+        },
+        {
+          "word": "She",
+          "meaning_ar": "هي",
+          "speakable": true
+        },
+        {
+          "word": "mother",
+          "meaning_ar": "أم",
+          "speakable": true
+        },
+        {
+          "word": "father",
+          "meaning_ar": "أب",
+          "speakable": true
+        },
+        {
+          "word": "niece",
+          "meaning_ar": "بنت الأخ أو الأخت",
+          "speakable": true
+        },
+        {
+          "word": "nephew",
+          "meaning_ar": "ابن الأخ أو الأخت",
+          "speakable": true
+        },
+        {
+          "word": "aunt",
+          "meaning_ar": "عمة / خالة",
+          "speakable": true
+        },
+        {
+          "word": "uncle",
+          "meaning_ar": "عم / خال",
+          "speakable": true
+        },
+        {
+          "word": "sister",
+          "meaning_ar": "أخت",
+          "speakable": true
+        },
+        {
+          "word": "brother",
+          "meaning_ar": "أخ",
+          "speakable": true
+        },
+        {
+          "word": "cook",
+          "meaning_ar": "طباخ",
+          "speakable": true
+        },
+        {
+          "word": "nurse",
+          "meaning_ar": "ممرض/ممرضة",
+          "speakable": true
+        },
+        {
+          "word": "doctor",
+          "meaning_ar": "طبيب",
+          "speakable": true
+        },
+        {
+          "word": "dentist",
+          "meaning_ar": "طبيب أسنان",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "He",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "She",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "mother",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "father",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "niece",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "nephew",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "ما معنى He؟",
+          "options": [
+            "هو",
+            "هي",
+            "أم",
+            "أب"
+          ],
+          "answer": "هو"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u1",
+      "lesson_id": "u1_s1_l5"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u1_s1_l5"
+    }
+  }
+}

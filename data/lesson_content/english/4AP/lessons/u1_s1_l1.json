@@ -1,0 +1,224 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u1",
+      "order": 1,
+      "title_ar": "العائلة والأصدقاء",
+      "title_en": "Family and Friends"
+    },
+    "section": {
+      "id": "u1_s1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Family"
+    },
+    "lesson": {
+      "id": "u1_s1_l1",
+      "number": 1,
+      "number_in_section": 1,
+      "title": "My Family",
+      "title_ar": "عائلتي",
+      "canonical_title": "My Family"
+    }
+  },
+  "objectives": [
+    "يفهم التلميذ نصًا قصيرًا يعرّف بعائلة بسيطة.",
+    "يتعرف على أفراد الأسرة الأساسيين: father, mother, sister, brother.",
+    "يربط أسماء الأشخاص بعلاقتهم العائلية.",
+    "يستخرج العمر وعدد أفراد الأسرة من نص قصير.",
+    "يكمل مخطط عائلة اعتمادًا على نص."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: My Family."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "family",
+          "meaning_ar": "عائلة",
+          "speakable": true
+        },
+        {
+          "word": "father / dad",
+          "meaning_ar": "أب",
+          "speakable": true
+        },
+        {
+          "word": "mother / mum",
+          "meaning_ar": "أم",
+          "speakable": true
+        },
+        {
+          "word": "sister",
+          "meaning_ar": "أخت",
+          "speakable": true
+        },
+        {
+          "word": "brother",
+          "meaning_ar": "أخ",
+          "speakable": true
+        },
+        {
+          "word": "member",
+          "meaning_ar": "فرد",
+          "speakable": true
+        },
+        {
+          "word": "home",
+          "meaning_ar": "منزل",
+          "speakable": true
+        },
+        {
+          "word": "years old",
+          "meaning_ar": "سنة من العمر",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "This is my family.",
+          "meaning_ar": "جملة للتعريف بالعائلة.",
+          "speakable": true
+        },
+        {
+          "text_en": "There are five members in my family.",
+          "meaning_ar": "نموذج للتعبير عن عدد أفراد الأسرة.",
+          "speakable": true
+        },
+        {
+          "text_en": "my dad / my mum / my sister / my little brother",
+          "meaning_ar": "مفردات أساسية لوصف أفراد الأسرة.",
+          "speakable": true
+        },
+        {
+          "text_en": "I am 9 years old.",
+          "meaning_ar": "نموذج للتعبير عن العمر.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "Hello, welcome to my home! My name is Lina. I am 9 years old, and this is my lovely family. There are five members in my family: my dad Mohamed, my mum Amina, my sister Maria, my little brother Ali, and me.",
+      "speakable": true
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "family",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "father / dad",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "mother / mum",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "sister",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "brother",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "member",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "ما معنى family؟",
+          "options": [
+            "عائلة",
+            "أب",
+            "أم",
+            "أخت"
+          ],
+          "answer": "عائلة"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع 8 كلمات/عبارات أساسية من هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u1",
+      "lesson_id": "u1_s1_l1"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u1_s1_l1"
+    }
+  }
+}

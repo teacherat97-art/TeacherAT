@@ -1,0 +1,252 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u3",
+      "order": 3,
+      "title_ar": "أنشطة وقت الفراغ والألعاب",
+      "title_en": "Fun Time Activities and Games"
+    },
+    "section": {
+      "id": "u3_s2",
+      "order": 2,
+      "title_ar": "",
+      "title_en": "Games and Favourite Sports"
+    },
+    "lesson": {
+      "id": "u3_s2_l1",
+      "number": 6,
+      "number_in_section": 1,
+      "title": "My Favourite Sports",
+      "title_ar": "رياضاتي المفضلة",
+      "canonical_title": "My Favourite Sports"
+    }
+  },
+  "objectives": [
+    "Read and understand a short dialogue about favourite sports.",
+    "Identify when and with whom someone plays a sport.",
+    "Recognize simple preference language with like, love and prefer.",
+    "Talk about a favourite sport using a short model."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: My Favourite Sports."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "favourite sport",
+          "meaning_ar": "الرياضة المفضلة",
+          "speakable": true
+        },
+        {
+          "word": "football",
+          "meaning_ar": "كرة القدم",
+          "speakable": true
+        },
+        {
+          "word": "handball",
+          "meaning_ar": "كرة اليد",
+          "speakable": true
+        },
+        {
+          "word": "gym",
+          "meaning_ar": "قاعة الرياضة",
+          "speakable": true
+        },
+        {
+          "word": "train",
+          "meaning_ar": "يتدرّب",
+          "speakable": true
+        },
+        {
+          "word": "team",
+          "meaning_ar": "فريق",
+          "speakable": true
+        },
+        {
+          "word": "weekend",
+          "meaning_ar": "عطلة نهاية الأسبوع",
+          "speakable": true
+        },
+        {
+          "word": "after school",
+          "meaning_ar": "بعد المدرسة",
+          "speakable": true
+        },
+        {
+          "word": "with friends",
+          "meaning_ar": "مع الأصدقاء",
+          "speakable": true
+        },
+        {
+          "word": "with family",
+          "meaning_ar": "مع العائلة",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "What is your favourite sport at weekends?",
+          "meaning_ar": "ما رياضتك المفضلة في عطلة نهاية الأسبوع؟",
+          "speakable": true
+        },
+        {
+          "text_en": "I play football with my team.",
+          "meaning_ar": "ألعب كرة القدم مع فريقي.",
+          "speakable": true
+        },
+        {
+          "text_en": "Do you like to play football?",
+          "meaning_ar": "هل تحب لعب كرة القدم؟",
+          "speakable": true
+        },
+        {
+          "text_en": "No, I prefer to go to the gym and train with my friends.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «رياضاتي المفضلة».",
+          "speakable": true
+        },
+        {
+          "text_en": "What is your favourite sport?",
+          "meaning_ar": "ما رياضتك المفضلة؟",
+          "speakable": true
+        },
+        {
+          "text_en": "Do you like to play ...?",
+          "meaning_ar": "هل تحب أن تلعب ...؟",
+          "speakable": true
+        },
+        {
+          "text_en": "I like to play ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «رياضاتي المفضلة».",
+          "speakable": true
+        },
+        {
+          "text_en": "I love to play ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «رياضاتي المفضلة».",
+          "speakable": true
+        },
+        {
+          "text_en": "I prefer to ...",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «رياضاتي المفضلة».",
+          "speakable": true
+        },
+        {
+          "text_en": "at weekends / after school / with friends",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «رياضاتي المفضلة».",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "favourite sport",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "football",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "handball",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "gym",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "train",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "team",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "favourite sport",
+            "favourie sport",
+            "favouritte sport"
+          ],
+          "answer": "favourite sport"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u3",
+      "lesson_id": "u3_s2_l1"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u3_s2_l1"
+    }
+  }
+}

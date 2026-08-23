@@ -1,0 +1,192 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4MS",
+    "level_name_ar": "السنة الرابعة متوسط",
+    "level_name_en": "4th Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Me, Universal Landmarks and Outstanding Figures in History, Literature and Arts"
+    },
+    "section": null,
+    "lesson": {
+      "id": "4AM-S1-L04",
+      "number": 4,
+      "number_in_section": 4,
+      "title": "Past Passive — Describing Monuments",
+      "title_ar": "",
+      "canonical_title": "Past Passive — Describing Monuments"
+    }
+  },
+  "objectives": [
+    "Describe a famous monument using the passive voice in the past."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
+      "text_en": "Today you will study: Past Passive — Describing Monuments."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "design",
+          "meaning_en": "make a plan for a building",
+          "example_en": "The building was designed by an architect.",
+          "speakable": true
+        },
+        {
+          "word": "construct",
+          "meaning_en": "build",
+          "example_en": "It was constructed in stone.",
+          "speakable": true
+        },
+        {
+          "word": "complete",
+          "meaning_en": "finish",
+          "example_en": "It was completed in 1930.",
+          "speakable": true
+        },
+        {
+          "word": "decorate",
+          "meaning_en": "add attractive details",
+          "example_en": "The hall was decorated with patterns.",
+          "speakable": true
+        },
+        {
+          "word": "restore",
+          "meaning_en": "repair an old building",
+          "example_en": "It was restored recently.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ar": "القاعدة / التركيز اللغوي",
+      "title_en": "Grammar / Language Focus",
+      "topic": "past passive: was/were + past participle",
+      "explanation_en": "Use the past passive to focus on an action or result in the past rather than the person who did it. Form: subject + was/were + past participle."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "The bridge was built in 1890.",
+          "speakable": true
+        },
+        {
+          "text_en": "The towers were restored last year.",
+          "speakable": true
+        },
+        {
+          "text_en": "Was the monument built in the nineteenth century?",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
+      "text_en": "The bridge was built in 1890. The towers were restored last year. Was the monument built in the nineteenth century? The building was designed by an architect. It was constructed in stone.",
+      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "The bridge was built in 1890.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "The towers were restored last year.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Was the monument built in the nineteenth century?",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ],
+      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
+    },
+    {
+      "type": "speaking",
+      "title_ar": "التعبير الشفهي",
+      "title_en": "Speaking",
+      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
+      "prompt_en": "Describe how a landmark was created using three passive sentences."
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
+      "prompt_en": "Write 5 sentences about a monument using was/were + past participle."
+    },
+    {
+      "type": "skills",
+      "title_ar": "مهارات الدرس",
+      "title_en": "Lesson Skills",
+      "items": [
+        "Reading",
+        "Listening",
+        "Speaking / Interaction",
+        "Writing"
+      ],
+      "competencies": [
+        "interact",
+        "interpret",
+        "produce"
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "I can describe a famous monument using the passive voice in the past."
+        },
+        {
+          "text": "I can use the key language for past passive — describing monuments."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": false,
+      "reason": "4MS educational tool is not present in the current project."
+    },
+    "educational_games": {
+      "available": false,
+      "reason": "4MS educational games are not present in the current project."
+    }
+  }
+}

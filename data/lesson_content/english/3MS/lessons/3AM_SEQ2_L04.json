@@ -1,0 +1,386 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "3MS",
+    "level_name_ar": "السنة الثالثة متوسط",
+    "level_name_en": "3rd Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq2",
+      "order": 2,
+      "title_ar": "أنا وأنماط الحياة",
+      "title_en": "Me and Lifestyles"
+    },
+    "section": {
+      "id": "seq2",
+      "order": 2,
+      "title_ar": "أنا وأنماط الحياة",
+      "title_en": "Me and Lifestyles"
+    },
+    "lesson": {
+      "id": "3AM_SEQ2_L04",
+      "number": 4,
+      "number_in_section": 4,
+      "title": "It is made of / made in / made with",
+      "title_ar": "Made of و Made in و Made with",
+      "canonical_title": "It is made of / made in / made with"
+    }
+  },
+  "objectives": [
+    "Distinguish between 'made of', 'made in', and 'made with'.",
+    "Describe the material an object is made of.",
+    "State the place where a product is made.",
+    "Describe ingredients used to make food."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: It is made of / made in / made with."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "wood",
+          "meaning_ar": "خشب",
+          "speakable": true
+        },
+        {
+          "word": "silk",
+          "meaning_ar": "حرير",
+          "speakable": true
+        },
+        {
+          "word": "wool",
+          "meaning_ar": "صوف",
+          "speakable": true
+        },
+        {
+          "word": "plastic",
+          "meaning_ar": "بلاستيك",
+          "speakable": true
+        },
+        {
+          "word": "cardboard",
+          "meaning_ar": "ورق مقوى",
+          "speakable": true
+        },
+        {
+          "word": "vegetables",
+          "meaning_ar": "خضروات",
+          "speakable": true
+        },
+        {
+          "word": "semolina",
+          "meaning_ar": "سميد",
+          "speakable": true
+        },
+        {
+          "word": "eggs",
+          "meaning_ar": "بيض",
+          "speakable": true
+        },
+        {
+          "word": "flour",
+          "meaning_ar": "دقيق",
+          "speakable": true
+        },
+        {
+          "word": "oil",
+          "meaning_ar": "زيت",
+          "speakable": true
+        },
+        {
+          "word": "sugar",
+          "meaning_ar": "سكر",
+          "speakable": true
+        },
+        {
+          "word": "chocolate chips",
+          "meaning_ar": "رقائق الشوكولاتة",
+          "speakable": true
+        },
+        {
+          "word": "Oran",
+          "meaning_ar": "وهران",
+          "speakable": true
+        },
+        {
+          "word": "Ghardaia",
+          "meaning_ar": "غرداية",
+          "speakable": true
+        },
+        {
+          "word": "Laghouat",
+          "meaning_ar": "الأغواط",
+          "speakable": true
+        },
+        {
+          "word": "Algeria",
+          "meaning_ar": "الجزائر",
+          "speakable": true
+        },
+        {
+          "word": "Europe",
+          "meaning_ar": "أوروبا",
+          "speakable": true
+        },
+        {
+          "word": "dress",
+          "meaning_ar": "فستان",
+          "speakable": true
+        },
+        {
+          "word": "table",
+          "meaning_ar": "طاولة",
+          "speakable": true
+        },
+        {
+          "word": "chair",
+          "meaning_ar": "كرسي",
+          "speakable": true
+        },
+        {
+          "word": "kachabia",
+          "meaning_ar": "قشابية",
+          "speakable": true
+        },
+        {
+          "word": "car",
+          "meaning_ar": "سيارة",
+          "speakable": true
+        },
+        {
+          "word": "cake",
+          "meaning_ar": "كعكة",
+          "speakable": true
+        },
+        {
+          "word": "toy",
+          "meaning_ar": "لعبة",
+          "speakable": true
+        },
+        {
+          "word": "stool",
+          "meaning_ar": "مقعد صغير",
+          "speakable": true
+        },
+        {
+          "word": "tractor",
+          "meaning_ar": "جرار",
+          "speakable": true
+        },
+        {
+          "word": "cookies",
+          "meaning_ar": "بسكويت",
+          "speakable": true
+        },
+        {
+          "word": "box",
+          "meaning_ar": "صندوق",
+          "speakable": true
+        },
+        {
+          "word": "cupboard",
+          "meaning_ar": "خزانة",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "material",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Subject + to be + made of + material.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "The dress is made of silk.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "The tables are made of wood.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "This toy is made of plastic.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "place",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Subject + to be + made in + place.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "The dress is made in Oran.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "The carpets are made in Ghardaia.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "ingredient",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Subject + to be + made with + ingredient(s).",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "The soup is made with vegetables.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "The bread is made with semolina.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "toy / plastic",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Task",
+          "text": "Write four sentences describing objects or food products using 'made of', 'made in', and 'made with'.",
+          "speak_text": "Write four sentences describing objects or food products using 'made of', 'made in', and 'made with'."
+        }
+      ],
+      "subtitle": "Writing"
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "chairs / wood",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "kachabia / wool / Laghouat",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "dish / vegetables",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "cake / eggs, flour, oil and sugar",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "What is the table made of?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "What are the biscuits made with?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "The chairs are made ___ wood.",
+          "options": [
+            "of",
+            "in",
+            "with"
+          ],
+          "answer": "of"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: The dress is made ___ silk.",
+          "answer": "of",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "3MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq2",
+      "lesson_id": "3AM_SEQ2_L04"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "3MS",
+      "lesson_id": "3AM_SEQ2_L04"
+    }
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u1",
+      "order": 1,
+      "title_ar": "العائلة والأصدقاء",
+      "title_en": "Family and Friends"
+    },
+    "section": {
+      "id": "u1_s2",
+      "order": 2,
+      "title_ar": "",
+      "title_en": "Friends"
+    },
+    "lesson": {
+      "id": "u1_s2_l6",
+      "number": 18,
+      "number_in_section": 6,
+      "title": "I Read and Do – A Friend's Profile",
+      "title_ar": "أقرأ وأنجز – بطاقة صديق",
+      "canonical_title": "I Read and Do – A Friend's Profile"
+    }
+  },
+  "objectives": [
+    "Read a short profile about a friend and extract personal information.",
+    "Identify country, nationality, language, age and family/job information.",
+    "Answer true/false and multiple-choice comprehension questions.",
+    "Complete an information table and form simple questions from prompts."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ النص بهدوء، ركّز على الفكرة العامة والتفاصيل، ثم راجع الكلمات والتراكيب التي تساعدك على الفهم.",
+      "text_en": "Today you will study: I Read and Do – A Friend's Profile."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "friend",
+          "meaning_ar": "صديق",
+          "speakable": true
+        },
+        {
+          "word": "Roberto",
+          "meaning_ar": "روبرتو",
+          "speakable": true
+        },
+        {
+          "word": "Brazil",
+          "meaning_ar": "البرازيل",
+          "speakable": true
+        },
+        {
+          "word": "Brazilian",
+          "meaning_ar": "برازيلي",
+          "speakable": true
+        },
+        {
+          "word": "Portuguese",
+          "meaning_ar": "اللغة البرتغالية",
+          "speakable": true
+        },
+        {
+          "word": "father",
+          "meaning_ar": "أب",
+          "speakable": true
+        },
+        {
+          "word": "mother",
+          "meaning_ar": "أم",
+          "speakable": true
+        },
+        {
+          "word": "painter",
+          "meaning_ar": "دهّان / رسّام",
+          "speakable": true
+        },
+        {
+          "word": "housewife",
+          "meaning_ar": "ربة بيت",
+          "speakable": true
+        },
+        {
+          "word": "cousin",
+          "meaning_ar": "ابن / بنت العم أو الخال",
+          "speakable": true
+        },
+        {
+          "word": "country",
+          "meaning_ar": "البلد",
+          "speakable": true
+        },
+        {
+          "word": "nationality",
+          "meaning_ar": "الجنسية",
+          "speakable": true
+        },
+        {
+          "word": "language",
+          "meaning_ar": "اللغة",
+          "speakable": true
+        },
+        {
+          "word": "age",
+          "meaning_ar": "العمر",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "This is my friend Roberto.",
+          "meaning_ar": "هذا صديقي روبرتو.",
+          "speakable": true
+        },
+        {
+          "text_en": "He is 11 years old.",
+          "meaning_ar": "عمره 11 سنة.",
+          "speakable": true
+        },
+        {
+          "text_en": "He is from Brazil.",
+          "meaning_ar": "هو من البرازيل.",
+          "speakable": true
+        },
+        {
+          "text_en": "He is Brazilian.",
+          "meaning_ar": "هو برازيلي.",
+          "speakable": true
+        },
+        {
+          "text_en": "He speaks Portuguese.",
+          "meaning_ar": "هو يتكلم البرتغالية.",
+          "speakable": true
+        },
+        {
+          "text_en": "His father is a painter.",
+          "meaning_ar": "أبوه دهّان / رسام.",
+          "speakable": true
+        },
+        {
+          "text_en": "His mother is a housewife.",
+          "meaning_ar": "أمه ربة بيت.",
+          "speakable": true
+        },
+        {
+          "text_en": "Where are you from?",
+          "meaning_ar": "من أين أنت؟",
+          "speakable": true
+        },
+        {
+          "text_en": "How old are you?",
+          "meaning_ar": "كم عمرك؟",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "Read and Understand",
+      "text_en": "This is my friend Roberto. He is eleven years old and he is from Brazil. He is Brazilian and he speaks Portuguese. His father is a painter and his mother is a housewife."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "friend",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Roberto",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Brazil",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Brazilian",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Portuguese",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "father",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "friend",
+            "frind",
+            "frieend"
+          ],
+          "answer": "friend"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u1",
+      "lesson_id": "u1_s2_l6"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u1_s2_l6"
+    }
+  }
+}

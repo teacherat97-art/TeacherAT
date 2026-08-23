@@ -1,0 +1,271 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "2MS",
+    "level_name_ar": "السنة الثانية متوسط",
+    "level_name_en": "2nd Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq3",
+      "order": 3,
+      "title_ar": "أنا وصحتي",
+      "title_en": "Me and My Health"
+    },
+    "section": {
+      "id": "seq3",
+      "order": 3,
+      "title_ar": "أنا وصحتي",
+      "title_en": "Me and My Health"
+    },
+    "lesson": {
+      "id": "2AM_SEQ3_L02",
+      "number": 2,
+      "number_in_section": 2,
+      "title": "Don't Have to / Doesn't Have to",
+      "title_ar": "Don’t Have to و Doesn’t Have to",
+      "canonical_title": "Don't Have to / Doesn't Have to"
+    }
+  },
+  "objectives": [
+    "Understand that don't have to and doesn't have to express absence of obligation.",
+    "Use don't have to with I, you, we and they.",
+    "Use doesn't have to with he, she and it.",
+    "Distinguish no obligation from obligation according to context.",
+    "Complete and match sentences using have to structures accurately."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Don't Have to / Doesn't Have to."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "don't have to / doesn't have to",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "no obligation",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "The action is not necessary or required.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "you",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "we",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "they",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "subject + don't have to + verb stem",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "he",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "she",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "it",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "subject + doesn't have to + verb stem",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "You have to come early.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "It is necessary.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "You don't have to come early.",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Subjects",
+          "text": "I",
+          "speak_text": "I"
+        },
+        {
+          "label": "Contrast",
+          "text": "You have to come early.. It is necessary.",
+          "speak_text": "You have to come early.. It is necessary."
+        },
+        {
+          "label": "Contrast",
+          "text": "You don't have to come early.. It is not necessary.",
+          "speak_text": "You don't have to come early.. It is not necessary."
+        },
+        {
+          "label": "Contrast",
+          "text": "She has to wear a coat.. It is necessary.",
+          "speak_text": "She has to wear a coat.. It is necessary."
+        },
+        {
+          "label": "Contrast",
+          "text": "She doesn't have to wear a coat.. It is not necessary.",
+          "speak_text": "She doesn't have to wear a coat.. It is not necessary."
+        },
+        {
+          "label": "Examples",
+          "text": "We're on holiday. We don't have to get up early.",
+          "speak_text": "We're on holiday. We don't have to get up early."
+        },
+        {
+          "label": "Examples",
+          "text": "Jane doesn't have to come today.",
+          "speak_text": "Jane doesn't have to come today."
+        },
+        {
+          "label": "Examples",
+          "text": "You don't have to hurry. We're not late.",
+          "speak_text": "You don't have to hurry. We're not late."
+        },
+        {
+          "label": "Examples",
+          "text": "She doesn't have to wear a raincoat. It's sunny.",
+          "speak_text": "She doesn't have to wear a raincoat. It's sunny."
+        }
+      ],
+      "subtitle": "Grammar"
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "You have to come early.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "You don't have to come early.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "She has to wear a coat.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "She doesn't have to wear a coat.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "We're on holiday. We don't have to get up early.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Jane doesn't have to come today.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "We ___ have to work today.",
+          "options": [
+            "don't",
+            "doesn't"
+          ],
+          "answer": "don't"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Correct the mistake: She don't have to go.",
+          "answer": "She doesn't have to go.",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "2MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq3",
+      "lesson_id": "2AM_SEQ3_L02"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "2MS",
+      "lesson_id": "2AM_SEQ3_L02"
+    }
+  }
+}

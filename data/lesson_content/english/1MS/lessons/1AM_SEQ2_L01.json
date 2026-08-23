@@ -1,0 +1,400 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "1MS",
+    "level_name_ar": "السنة الأولى متوسط",
+    "level_name_en": "1st Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq2",
+      "order": 2,
+      "title_ar": "الحياة المدرسية",
+      "title_en": "School Life"
+    },
+    "section": {
+      "id": "seq2",
+      "order": 2,
+      "title_ar": "الحياة المدرسية",
+      "title_en": "School Life"
+    },
+    "lesson": {
+      "id": "1AM_SEQ2_L01",
+      "number": 1,
+      "number_in_section": 1,
+      "title": "My New School",
+      "title_ar": "مدرستي الجديدة",
+      "canonical_title": "My New School"
+    }
+  },
+  "objectives": [
+    "Classify vocabulary into school facilities, school supplies and school subjects.",
+    "Recognize and use common school-subject vocabulary.",
+    "Recognize and use names of common school facilities.",
+    "Recognize and use common school supplies.",
+    "Understand a spoken school profile and extract specific information.",
+    "Describe a school using a simple profile and a short paragraph."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: My New School."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "Arabic",
+          "meaning_ar": "اللغة العربية",
+          "speakable": true
+        },
+        {
+          "word": "Islamic education",
+          "meaning_ar": "التربية الإسلامية",
+          "speakable": true
+        },
+        {
+          "word": "Tamazight",
+          "meaning_ar": "اللغة الأمازيغية",
+          "speakable": true
+        },
+        {
+          "word": "English",
+          "meaning_ar": "اللغة الإنجليزية",
+          "speakable": true
+        },
+        {
+          "word": "maths",
+          "meaning_ar": "الرياضيات",
+          "speakable": true
+        },
+        {
+          "word": "science",
+          "meaning_ar": "العلوم",
+          "speakable": true
+        },
+        {
+          "word": "physics",
+          "meaning_ar": "الفيزياء",
+          "speakable": true
+        },
+        {
+          "word": "geography",
+          "meaning_ar": "الجغرافيا",
+          "speakable": true
+        },
+        {
+          "word": "French",
+          "meaning_ar": "اللغة الفرنسية",
+          "speakable": true
+        },
+        {
+          "word": "art",
+          "meaning_ar": "الفن",
+          "speakable": true
+        },
+        {
+          "word": "physical education",
+          "meaning_ar": "التربية البدنية",
+          "speakable": true
+        },
+        {
+          "word": "civics",
+          "meaning_ar": "التربية المدنية",
+          "speakable": true
+        },
+        {
+          "word": "music",
+          "meaning_ar": "الموسيقى",
+          "speakable": true
+        },
+        {
+          "word": "computer science",
+          "meaning_ar": "الإعلام الآلي",
+          "speakable": true
+        },
+        {
+          "word": "classroom",
+          "meaning_ar": "القسم",
+          "speakable": true
+        },
+        {
+          "word": "physics lab",
+          "meaning_ar": "مخبر الفيزياء",
+          "speakable": true
+        },
+        {
+          "word": "library",
+          "meaning_ar": "مكتبة",
+          "speakable": true
+        },
+        {
+          "word": "canteen",
+          "meaning_ar": "مطعم المدرسة",
+          "speakable": true
+        },
+        {
+          "word": "school yard",
+          "meaning_ar": "ساحة المدرسة",
+          "speakable": true
+        },
+        {
+          "word": "sports ground",
+          "meaning_ar": "الملعب الرياضي",
+          "speakable": true
+        },
+        {
+          "word": "science lab",
+          "meaning_ar": "مخبر العلوم",
+          "speakable": true
+        },
+        {
+          "word": "staffroom",
+          "meaning_ar": "قاعة الأساتذة",
+          "speakable": true
+        },
+        {
+          "word": "computer room",
+          "meaning_ar": "قاعة الإعلام الآلي",
+          "speakable": true
+        },
+        {
+          "word": "book",
+          "meaning_ar": "كتاب",
+          "speakable": true
+        },
+        {
+          "word": "compass",
+          "meaning_ar": "فرجار",
+          "speakable": true
+        },
+        {
+          "word": "pen",
+          "meaning_ar": "قلم",
+          "speakable": true
+        },
+        {
+          "word": "papers",
+          "meaning_ar": "أوراق",
+          "speakable": true
+        },
+        {
+          "word": "school bag",
+          "meaning_ar": "محفظة مدرسية",
+          "speakable": true
+        },
+        {
+          "word": "glue",
+          "meaning_ar": "غراء",
+          "speakable": true
+        },
+        {
+          "word": "copybook",
+          "meaning_ar": "كراس",
+          "speakable": true
+        },
+        {
+          "word": "calculator",
+          "meaning_ar": "آلة حاسبة",
+          "speakable": true
+        },
+        {
+          "word": "rubber / eraser",
+          "meaning_ar": "ممحاة",
+          "speakable": true
+        },
+        {
+          "word": "pencil",
+          "meaning_ar": "قلم رصاص",
+          "speakable": true
+        },
+        {
+          "word": "coloured pencils",
+          "meaning_ar": "أقلام تلوين",
+          "speakable": true
+        },
+        {
+          "word": "scotch tape",
+          "meaning_ar": "شريط لاصق",
+          "speakable": true
+        },
+        {
+          "word": "scissors",
+          "meaning_ar": "مقص",
+          "speakable": true
+        },
+        {
+          "word": "pencil case",
+          "meaning_ar": "مقلمة",
+          "speakable": true
+        },
+        {
+          "word": "ruler",
+          "meaning_ar": "مسطرة",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "staffroom",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "science",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "football",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "book",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "ruler",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "library",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "classroom",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "My favourite school subject is English.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "My school is nice and large. It has many classrooms and teachers. There is a library and a school yard. I study different subjects. My favourite subject is English.",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "staffroom",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "science",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "football",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "book",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "ruler",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "library",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Which subject studies numbers and calculations?",
+          "options": [
+            "maths",
+            "music",
+            "French"
+          ],
+          "answer": "maths"
+        },
+        {
+          "kind": "true_false",
+          "prompt": "Harry's school is large.",
+          "answer": true
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: Greenwood School is nice and ___.",
+          "answer": "large",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "1MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq2",
+      "lesson_id": "1AM_SEQ2_L01"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "1MS",
+      "lesson_id": "1AM_SEQ2_L01"
+    }
+  }
+}

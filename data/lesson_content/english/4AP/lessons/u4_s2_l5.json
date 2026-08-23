@@ -1,0 +1,239 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u4",
+      "order": 4,
+      "title_ar": "الغذاء والصحة",
+      "title_en": "Food and Health"
+    },
+    "section": {
+      "id": "u4_s2",
+      "order": 2,
+      "title_ar": "",
+      "title_en": "Health"
+    },
+    "lesson": {
+      "id": "u4_s2_l5",
+      "number": 10,
+      "number_in_section": 5,
+      "title": "I Read and Do – At the Doctor",
+      "title_ar": "أقرأ وأنجز – عند الطبيب",
+      "canonical_title": "I Read and Do – At the Doctor"
+    }
+  },
+  "objectives": [
+    "Understand a short doctor-patient conversation.",
+    "Identify the health problem and the suggested treatment from a dialogue.",
+    "Decide whether statements about the conversation are true or false.",
+    "Complete a health problem/treatment table.",
+    "Build simple sentences such as 'I have a headache' and 'Ali has a fever'."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ النص بهدوء، ركّز على الفكرة العامة والتفاصيل، ثم راجع الكلمات والتراكيب التي تساعدك على الفهم.",
+      "text_en": "Today you will study: I Read and Do – At the Doctor."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "doctor",
+          "meaning_ar": "طبيب",
+          "speakable": true
+        },
+        {
+          "word": "patient",
+          "meaning_ar": "مريض",
+          "speakable": true
+        },
+        {
+          "word": "feel",
+          "meaning_ar": "يشعر",
+          "speakable": true
+        },
+        {
+          "word": "stomachache",
+          "meaning_ar": "ألم في المعدة",
+          "speakable": true
+        },
+        {
+          "word": "headache",
+          "meaning_ar": "صداع",
+          "speakable": true
+        },
+        {
+          "word": "fever",
+          "meaning_ar": "حمّى",
+          "speakable": true
+        },
+        {
+          "word": "medicine",
+          "meaning_ar": "دواء",
+          "speakable": true
+        },
+        {
+          "word": "bed",
+          "meaning_ar": "سرير",
+          "speakable": true
+        },
+        {
+          "word": "treatment",
+          "meaning_ar": "علاج",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "How do you feel today?",
+          "meaning_ar": "كيف تشعر اليوم؟",
+          "speakable": true
+        },
+        {
+          "text_en": "I don't feel well.",
+          "meaning_ar": "لا أشعر أنني بخير.",
+          "speakable": true
+        },
+        {
+          "text_en": "I have a stomachache.",
+          "meaning_ar": "لدي ألم في المعدة.",
+          "speakable": true
+        },
+        {
+          "text_en": "Take medicine and stay in bed.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – عند الطبيب».",
+          "speakable": true
+        },
+        {
+          "text_en": "I have a headache.",
+          "meaning_ar": "لدي صداع.",
+          "speakable": true
+        },
+        {
+          "text_en": "Ali has a fever.",
+          "meaning_ar": "علي لديه حمّى.",
+          "speakable": true
+        },
+        {
+          "text_en": "What's up?",
+          "meaning_ar": "ما المشكلة؟",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "Read and Understand",
+      "text_en": "Doctor: How do you feel today? Patient: I don't feel well. I have a stomachache and a headache. Doctor: Take your medicine, drink water and stay in bed. Patient: Thank you, doctor."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "doctor",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "patient",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "feel",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "stomachache",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "headache",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "fever",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "doctor",
+            "docor",
+            "docttor"
+          ],
+          "answer": "doctor"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u4",
+      "lesson_id": "u4_s2_l5"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u4_s2_l5"
+    }
+  }
+}

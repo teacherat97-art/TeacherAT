@@ -1,0 +1,412 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "1MS",
+    "level_name_ar": "السنة الأولى متوسط",
+    "level_name_en": "1st Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "العادات والتفضيلات",
+      "title_en": "Habits and Preferences"
+    },
+    "section": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "العادات والتفضيلات",
+      "title_en": "Habits and Preferences"
+    },
+    "lesson": {
+      "id": "1AM_SEQ1_L02",
+      "number": 2,
+      "number_in_section": 2,
+      "title": "Habits and Preferences",
+      "title_ar": "العادات والتفضيلات",
+      "canonical_title": "Habits and Preferences"
+    }
+  },
+  "objectives": [
+    "Recognize examples of good and bad habits.",
+    "Understand vocabulary for weekend and leisure activities.",
+    "Express likes and preferences using like, love, enjoy, adore and prefer.",
+    "Use the -ing form after preference verbs in the patterns presented in the lesson.",
+    "Understand a short conversation about weekend habits and family preferences.",
+    "Ask and answer questions about preferred weekend activities."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Habits and Preferences."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "get up early",
+          "meaning_ar": "ينهض مبكرًا",
+          "speakable": true
+        },
+        {
+          "word": "drink milk in the morning",
+          "meaning_ar": "يشرب الحليب صباحًا",
+          "speakable": true
+        },
+        {
+          "word": "go to bed late",
+          "meaning_ar": "ينام متأخرًا",
+          "speakable": true
+        },
+        {
+          "word": "help my mom",
+          "meaning_ar": "يساعد أمه",
+          "speakable": true
+        },
+        {
+          "word": "listen to loud music",
+          "meaning_ar": "يستمع إلى موسيقى صاخبة",
+          "speakable": true
+        },
+        {
+          "word": "read the Quran",
+          "meaning_ar": "يقرأ القرآن",
+          "speakable": true
+        },
+        {
+          "word": "knitting",
+          "meaning_ar": "الحياكة",
+          "speakable": true
+        },
+        {
+          "word": "reading the newspaper",
+          "meaning_ar": "قراءة الجريدة",
+          "speakable": true
+        },
+        {
+          "word": "sewing",
+          "meaning_ar": "الخياطة",
+          "speakable": true
+        },
+        {
+          "word": "gardening",
+          "meaning_ar": "البستنة",
+          "speakable": true
+        },
+        {
+          "word": "go fishing",
+          "meaning_ar": "يذهب للصيد",
+          "speakable": true
+        },
+        {
+          "word": "making cookies",
+          "meaning_ar": "صنع البسكويت",
+          "speakable": true
+        },
+        {
+          "word": "playing basketball",
+          "meaning_ar": "لعب كرة السلة",
+          "speakable": true
+        },
+        {
+          "word": "playing video games",
+          "meaning_ar": "لعب ألعاب الفيديو",
+          "speakable": true
+        },
+        {
+          "word": "reading books",
+          "meaning_ar": "قراءة الكتب",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "get up early",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "drink milk in the morning",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "go to bed late",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "help my mom",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "listen to loud music",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "read the Quran",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "knitting",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "reading the newspaper",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "sewing",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "gardening",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "go fishing",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "making cookies",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "playing basketball",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "playing video games",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Preference verbs",
+          "text": "like",
+          "speak_text": "like"
+        },
+        {
+          "label": "Preference verbs",
+          "text": "love",
+          "speak_text": "love"
+        },
+        {
+          "label": "Preference verbs",
+          "text": "enjoy",
+          "speak_text": "enjoy"
+        },
+        {
+          "label": "Preference verbs",
+          "text": "adore",
+          "speak_text": "adore"
+        },
+        {
+          "label": "Preference verbs",
+          "text": "prefer",
+          "speak_text": "prefer"
+        },
+        {
+          "label": "Rule",
+          "text": "In the patterns practised in this lesson, use like, love, enjoy, adore or prefer with an activity in the -ing form.",
+          "speak_text": "In the patterns practised in this lesson, use like, love, enjoy, adore or prefer with an activity in the -ing form."
+        },
+        {
+          "label": "Models",
+          "text": "I love listening to music.",
+          "speak_text": "I love listening to music."
+        },
+        {
+          "label": "Models",
+          "text": "My mother likes making cookies.",
+          "speak_text": "My mother likes making cookies."
+        },
+        {
+          "label": "Models",
+          "text": "My father enjoys gardening.",
+          "speak_text": "My father enjoys gardening."
+        },
+        {
+          "label": "Models",
+          "text": "My grandma adores knitting.",
+          "speak_text": "My grandma adores knitting."
+        },
+        {
+          "label": "Models",
+          "text": "I prefer playing football.",
+          "speak_text": "I prefer playing football."
+        },
+        {
+          "label": "Note",
+          "text": "With he, she, mother, father or grandma, the preference verb takes -s in the examples used here.",
+          "speak_text": "With he, she, mother, father or grandma, the preference verb takes -s in the examples used here."
+        },
+        {
+          "label": "Models",
+          "text": "My father prefers reading the newspaper.",
+          "speak_text": "My father prefers reading the newspaper."
+        },
+        {
+          "label": "Models",
+          "text": "My mother likes making cookies.",
+          "speak_text": "My mother likes making cookies."
+        },
+        {
+          "label": "Models",
+          "text": "My father enjoys gardening.",
+          "speak_text": "My father enjoys gardening."
+        },
+        {
+          "label": "Models",
+          "text": "She adores knitting.",
+          "speak_text": "She adores knitting."
+        },
+        {
+          "label": "",
+          "text": "What do you like doing at weekends?",
+          "speak_text": "What do you like doing at weekends?"
+        },
+        {
+          "label": "",
+          "text": "Do you love football or basketball?",
+          "speak_text": "Do you love football or basketball?"
+        },
+        {
+          "label": "",
+          "text": "What do your parents like doing?",
+          "speak_text": "What do your parents like doing?"
+        }
+      ],
+      "subtitle": "Language focus"
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "get up early",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "drink milk in the morning",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "go to bed late",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "help my mom",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "listen to loud music",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "read the Quran",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Does Lina get up early at weekends?",
+          "options": [
+            "Yes, she does.",
+            "No, she doesn't."
+          ],
+          "answer": "No, she doesn't."
+        },
+        {
+          "kind": "true_false",
+          "prompt": "Lina helps her mom at weekends.",
+          "answer": true
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: My mother ___ making cookies.",
+          "answer": "likes",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "1MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq1",
+      "lesson_id": "1AM_SEQ1_L02"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "1MS",
+      "lesson_id": "1AM_SEQ1_L02"
+    }
+  }
+}

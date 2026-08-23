@@ -1,0 +1,239 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u1",
+      "order": 1,
+      "title_ar": "العائلة والأصدقاء",
+      "title_en": "Family and Friends"
+    },
+    "section": {
+      "id": "u1_s1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Family"
+    },
+    "lesson": {
+      "id": "u1_s1_l2",
+      "number": 2,
+      "number_in_section": 2,
+      "title": "My Family Tree",
+      "title_ar": "شجرة عائلتي",
+      "canonical_title": "My Family Tree"
+    }
+  },
+  "objectives": [
+    "يوسع التلميذ مفردات القرابة لتشمل أفراد العائلة الممتدة.",
+    "يفهم العلاقات بين uncle, aunt, cousin, nephew, niece, grandfather, grandmother.",
+    "يقرأ فقرة قصيرة ويستخرج أعمار بعض أفراد العائلة.",
+    "يميز بين cousin وnephew وniece حسب العلاقة العائلية.",
+    "يكمل شجرة عائلة ويطابق الأشخاص بعلاقاتهم."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: My Family Tree."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "uncle",
+          "meaning_ar": "عم / خال",
+          "speakable": true
+        },
+        {
+          "word": "aunt",
+          "meaning_ar": "عمة / خالة",
+          "speakable": true
+        },
+        {
+          "word": "cousin",
+          "meaning_ar": "ابن/بنت العم أو الخال",
+          "speakable": true
+        },
+        {
+          "word": "nephew",
+          "meaning_ar": "ابن الأخ أو الأخت",
+          "speakable": true
+        },
+        {
+          "word": "niece",
+          "meaning_ar": "بنت الأخ أو الأخت",
+          "speakable": true
+        },
+        {
+          "word": "grandfather",
+          "meaning_ar": "جد",
+          "speakable": true
+        },
+        {
+          "word": "grandmother",
+          "meaning_ar": "جدة",
+          "speakable": true
+        },
+        {
+          "word": "wife",
+          "meaning_ar": "زوجة",
+          "speakable": true
+        },
+        {
+          "word": "son",
+          "meaning_ar": "ابن",
+          "speakable": true
+        },
+        {
+          "word": "daughter",
+          "meaning_ar": "ابنة",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "uncle / aunt",
+          "meaning_ar": "العم أو الخال / العمة أو الخالة بحسب السياق.",
+          "speakable": true
+        },
+        {
+          "text_en": "cousin",
+          "meaning_ar": "ابن أو بنت العم/الخال/العمة/الخالة.",
+          "speakable": true
+        },
+        {
+          "text_en": "nephew / niece",
+          "meaning_ar": "ابن الأخ أو الأخت / بنت الأخ أو الأخت.",
+          "speakable": true
+        },
+        {
+          "text_en": "grandfather / grandmother",
+          "meaning_ar": "الجد / الجدة.",
+          "speakable": true
+        },
+        {
+          "text_en": "He is my uncle. She is my niece.",
+          "meaning_ar": "نماذج للتعبير عن صلة القرابة.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "Hi, this is my uncle. My twin brother is Ahmed and this is his wife, Lina. His son, Ryadh, is 15, and his daughter, Marwa, is 12. They are my cousins. This is my aunt, Khadidja, my mum's sister. This is my father's brother, uncle Kamel. Nadhir is his son. He is 19, and Selma is his daughter. She is 14. Lina is my father's nephew's wife. Marwa and Selma are his nieces.",
+      "speakable": true
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "uncle",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "aunt",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "cousin",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "nephew",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "niece",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "grandfather",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "ما معنى uncle؟",
+          "options": [
+            "عم / خال",
+            "عمة / خالة",
+            "ابن/بنت العم أو الخال",
+            "ابن الأخ أو الأخت"
+          ],
+          "answer": "عم / خال"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u1",
+      "lesson_id": "u1_s1_l2"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u1_s1_l2"
+    }
+  }
+}

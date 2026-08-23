@@ -1,0 +1,311 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u2",
+      "order": 2,
+      "title_ar": "المدرسة",
+      "title_en": "School"
+    },
+    "section": {
+      "id": "u2_s1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Section One"
+    },
+    "lesson": {
+      "id": "u2_s1_l2",
+      "number": 2,
+      "number_in_section": 2,
+      "title": "Phonics – Long /uː/ and Short /ʊ/",
+      "title_ar": "الصوتيات – /uː/ الطويل و/ʊ/ القصير",
+      "canonical_title": "Phonics – Long /uː/ and Short /ʊ/"
+    }
+  },
+  "objectives": [
+    "Hear and distinguish the long /uː/ sound and the short /ʊ/ sound.",
+    "Recognize familiar words containing the same vowel sound as school or good.",
+    "Sort words by sound rather than by spelling.",
+    "Read familiar target words accurately."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "استمع إلى الأمثلة، ركز على الصوت أو النبرة المستهدفة، ثم قارن الكلمات والجمل قبل التدريب القصير.",
+      "text_en": "Today you will study: Phonics – Long /uː/ and Short /ʊ/."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "school",
+          "meaning_ar": "مدرسة",
+          "speakable": true
+        },
+        {
+          "word": "classroom",
+          "meaning_ar": "قسم / قاعة الدراسة",
+          "speakable": true
+        },
+        {
+          "word": "computer room",
+          "meaning_ar": "قاعة الإعلام الآلي",
+          "speakable": true
+        },
+        {
+          "word": "library",
+          "meaning_ar": "مكتبة",
+          "speakable": true
+        },
+        {
+          "word": "ruler",
+          "meaning_ar": "مسطرة",
+          "speakable": true
+        },
+        {
+          "word": "swimming pool",
+          "meaning_ar": "مسبح",
+          "speakable": true
+        },
+        {
+          "word": "glue",
+          "meaning_ar": "غراء",
+          "speakable": true
+        },
+        {
+          "word": "book",
+          "meaning_ar": "كتاب",
+          "speakable": true
+        },
+        {
+          "word": "look",
+          "meaning_ar": "انظر",
+          "speakable": true
+        },
+        {
+          "word": "foot",
+          "meaning_ar": "قدم",
+          "speakable": true
+        },
+        {
+          "word": "bus",
+          "meaning_ar": "حافلة",
+          "speakable": true
+        },
+        {
+          "word": "scissors",
+          "meaning_ar": "مقص",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "school → long /uː/",
+          "meaning_ar": "الصوت الطويل /uː/.",
+          "speakable": true
+        },
+        {
+          "text_en": "ruler → long /uː/",
+          "meaning_ar": "الصوت الطويل /uː/.",
+          "speakable": true
+        },
+        {
+          "text_en": "swimming pool → long /uː/",
+          "meaning_ar": "الصوت الطويل /uː/.",
+          "speakable": true
+        },
+        {
+          "text_en": "glue → long /uː/",
+          "meaning_ar": "الصوت الطويل /uː/.",
+          "speakable": true
+        },
+        {
+          "text_en": "good → short /ʊ/",
+          "meaning_ar": "الصوت القصير /ʊ/.",
+          "speakable": true
+        },
+        {
+          "text_en": "book → short /ʊ/",
+          "meaning_ar": "الصوت القصير /ʊ/.",
+          "speakable": true
+        },
+        {
+          "text_en": "look → short /ʊ/",
+          "meaning_ar": "الصوت القصير /ʊ/.",
+          "speakable": true
+        },
+        {
+          "text_en": "foot → short /ʊ/",
+          "meaning_ar": "الصوت القصير /ʊ/.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "phonics",
+      "title_ar": "الصوتيات",
+      "title_en": "Phonics",
+      "text_en": "Long /uː/ and short /ʊ/",
+      "speakable": false,
+      "items": [
+        {
+          "text_en": "school",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "classroom",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "computer room",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "library",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "ruler",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "swimming pool",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "glue",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "book",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "school",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "classroom",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "computer room",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "library",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "ruler",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "swimming pool",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Which word has the short /ʊ/ sound?",
+          "options": [
+            "book",
+            "school",
+            "ruler"
+          ],
+          "answer": "book"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Which word has the long /uː/ sound?",
+          "options": [
+            "school",
+            "book",
+            "foot"
+          ],
+          "answer": "school"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u2",
+      "lesson_id": "u2_s1_l2"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u2_s1_l2"
+    }
+  }
+}

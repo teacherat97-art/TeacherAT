@@ -1,0 +1,395 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "1MS",
+    "level_name_ar": "السنة الأولى متوسط",
+    "level_name_en": "1st Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq3",
+      "order": 3,
+      "title_ar": "العطل والرحلات الماضية",
+      "title_en": "Past Holidays and Trips"
+    },
+    "section": {
+      "id": "seq3",
+      "order": 3,
+      "title_ar": "العطل والرحلات الماضية",
+      "title_en": "Past Holidays and Trips"
+    },
+    "lesson": {
+      "id": "1AM-S3-L05",
+      "number": 5,
+      "number_in_section": 5,
+      "title": "Reading Comprehension – Dylan's Trip to the Maldives",
+      "title_ar": "قراءة: رحلة ديلان إلى جزر المالديف",
+      "canonical_title": "Reading Comprehension – Dylan's Trip to the Maldives"
+    }
+  },
+  "objectives": [
+    "Understand a short text about a past holiday.",
+    "Identify destination, transport, accommodation, weather, food, activities and companions.",
+    "Retrieve explicit information from a travel narrative.",
+    "Answer comprehension questions using the past simple.",
+    "Identify synonyms and opposites from context.",
+    "Write a short guided paragraph about a past holiday."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Reading: Dylan's Trip to the Maldives."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "trip",
+          "meaning_ar": "رحلة",
+          "speakable": true
+        },
+        {
+          "word": "holiday",
+          "meaning_ar": "عطلة",
+          "speakable": true
+        },
+        {
+          "word": "destination",
+          "meaning_ar": "وجهة",
+          "speakable": true
+        },
+        {
+          "word": "plane",
+          "meaning_ar": "طائرة",
+          "speakable": true
+        },
+        {
+          "word": "boat",
+          "meaning_ar": "قارب",
+          "speakable": true
+        },
+        {
+          "word": "water villa",
+          "meaning_ar": "فيلا فوق الماء",
+          "speakable": true
+        },
+        {
+          "word": "capital city",
+          "meaning_ar": "العاصمة",
+          "speakable": true
+        },
+        {
+          "word": "sunny",
+          "meaning_ar": "مشمس",
+          "speakable": true
+        },
+        {
+          "word": "warm",
+          "meaning_ar": "دافئ",
+          "speakable": true
+        },
+        {
+          "word": "swim",
+          "meaning_ar": "يسبح",
+          "speakable": true
+        },
+        {
+          "word": "relax",
+          "meaning_ar": "يسترخي",
+          "speakable": true
+        },
+        {
+          "word": "build sandcastles",
+          "meaning_ar": "يبني قلاعًا رملية",
+          "speakable": true
+        },
+        {
+          "word": "take pictures",
+          "meaning_ar": "يلتقط الصور",
+          "speakable": true
+        },
+        {
+          "word": "visit",
+          "meaning_ar": "يزور",
+          "speakable": true
+        },
+        {
+          "word": "vacation",
+          "meaning_ar": "عطلة",
+          "speakable": true
+        },
+        {
+          "word": "good",
+          "meaning_ar": "جيد",
+          "speakable": true
+        },
+        {
+          "word": "rainy",
+          "meaning_ar": "ممطر",
+          "speakable": true
+        },
+        {
+          "word": "cold",
+          "meaning_ar": "بارد",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "What was the weather like in the Maldives?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "What food did Dylan try?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "What did he do on the beach?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Did he enjoy his holiday?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Did Dylan take a boat?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Was the weather sometimes sunny?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Did he visit Malé?",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "reading comprehension",
+          "speak_text": "reading comprehension"
+        },
+        {
+          "label": "",
+          "text": "past holiday narration",
+          "speak_text": "past holiday narration"
+        },
+        {
+          "label": "",
+          "text": "travel vocabulary",
+          "speak_text": "travel vocabulary"
+        },
+        {
+          "label": "",
+          "text": "weather vocabulary",
+          "speak_text": "weather vocabulary"
+        }
+      ],
+      "subtitle": "Focus"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "Dylan's Trip to the Maldives",
+          "speak_text": "Dylan's Trip to the Maldives"
+        },
+        {
+          "label": "Destination",
+          "text": "the Maldives",
+          "speak_text": "the Maldives"
+        },
+        {
+          "label": "Companions",
+          "text": "his family",
+          "speak_text": "his family"
+        },
+        {
+          "label": "Transport",
+          "text": "plane",
+          "speak_text": "plane"
+        },
+        {
+          "label": "Transport",
+          "text": "boat",
+          "speak_text": "boat"
+        },
+        {
+          "label": "Accommodation",
+          "text": "an island water villa",
+          "speak_text": "an island water villa"
+        },
+        {
+          "label": "Weather",
+          "text": "mostly sunny and warm",
+          "speak_text": "mostly sunny and warm"
+        },
+        {
+          "label": "Activities",
+          "text": "swam in the sea",
+          "speak_text": "swam in the sea"
+        },
+        {
+          "label": "Activities",
+          "text": "relaxed on the beach",
+          "speak_text": "relaxed on the beach"
+        },
+        {
+          "label": "Activities",
+          "text": "built sandcastles",
+          "speak_text": "built sandcastles"
+        },
+        {
+          "label": "Activities",
+          "text": "took pictures",
+          "speak_text": "took pictures"
+        },
+        {
+          "label": "Activities",
+          "text": "visited Malé",
+          "speak_text": "visited Malé"
+        },
+        {
+          "label": "Food",
+          "text": "a local fish dish",
+          "speak_text": "a local fish dish"
+        }
+      ],
+      "subtitle": "Reading"
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "Dylan's Trip to the Maldives",
+      "text_en": "Last holiday, Dylan travelled with his family to the Maldives. They flew there and then used a boat to reach their island accommodation. The days were mostly sunny and warm. Dylan swam in the clear sea, relaxed on the beach, built sandcastles and took many pictures. He tasted a famous local fish dish. Before returning home, the family visited Malé, the capital city. Dylan enjoyed the holiday very much.",
+      "speakable": true
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Look at holiday pictures and predict the destination.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "vacation",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "good",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "rainy",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "cold",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "What was the weather like in the Maldives?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Who did Dylan travel with?",
+          "options": [
+            "his family",
+            "his classmates",
+            "his teacher"
+          ],
+          "answer": "his family"
+        },
+        {
+          "kind": "true_false",
+          "prompt": "Dylan travelled to the Maldives.",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "1MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq3",
+      "lesson_id": "1AM-S3-L05"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "1MS",
+      "lesson_id": "1AM-S3-L05"
+    }
+  }
+}

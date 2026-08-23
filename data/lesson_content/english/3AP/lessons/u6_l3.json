@@ -1,0 +1,252 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "3AP",
+    "level_name_ar": "السنة الثالثة ابتدائي",
+    "level_name_en": "3rd Primary",
+    "term": {
+      "id": "term3",
+      "number": 3,
+      "title_ar": "الفصل الثالث",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u6",
+      "order": 6,
+      "title_ar": "عيد ميلادي المميز",
+      "title_en": "My Fancy Birthday"
+    },
+    "section": null,
+    "lesson": {
+      "id": "u6_l3",
+      "number": 3,
+      "number_in_section": 3,
+      "title": "My Phonics",
+      "title_ar": "الصوتيات",
+      "canonical_title": "My Phonics"
+    }
+  },
+  "objectives": [
+    "يقرأ وينطق كلمات الدرس نطقًا صحيحًا.",
+    "يميز صوت حرف a القصير /æ/ وصوت حرف e القصير /e/ داخل الكلمات.",
+    "يربط الكلمة المكتوبة بالصورة المناسبة.",
+    "يصنف كلمات الدرس حسب الصوت.",
+    "يتدرّب على تهجئة الكلمات القصيرة."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "استمع إلى الأمثلة، ركز على الصوت أو النبرة المستهدفة، ثم قارن الكلمات والجمل قبل التدريب القصير.",
+      "text_en": "Today you will study: My Phonics."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "red",
+          "meaning_ar": "أحمر",
+          "speakable": true
+        },
+        {
+          "word": "pen",
+          "meaning_ar": "قلم",
+          "speakable": true
+        },
+        {
+          "word": "bag",
+          "meaning_ar": "حقيبة",
+          "speakable": true
+        },
+        {
+          "word": "ten",
+          "meaning_ar": "عشرة",
+          "speakable": true
+        },
+        {
+          "word": "hat",
+          "meaning_ar": "قبعة",
+          "speakable": true
+        },
+        {
+          "word": "cat",
+          "meaning_ar": "قطة",
+          "speakable": true
+        },
+        {
+          "word": "bed",
+          "meaning_ar": "سرير",
+          "speakable": true
+        },
+        {
+          "word": "pan",
+          "meaning_ar": "مقلاة",
+          "speakable": true
+        },
+        {
+          "word": "fat",
+          "meaning_ar": "سمين",
+          "speakable": true
+        },
+        {
+          "word": "yet",
+          "meaning_ar": "بعد / حتى الآن",
+          "speakable": true
+        },
+        {
+          "word": "ant",
+          "meaning_ar": "نملة",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "phonics",
+      "title_ar": "الصوتيات",
+      "title_en": "Phonics",
+      "text_en": "Short /æ/ and short /e/ sounds",
+      "speakable": false,
+      "items": [
+        {
+          "text_en": "red",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "pen",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "bag",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "ten",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "hat",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "cat",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "bed",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "pan",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "red",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "pen",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "bag",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "ten",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "hat",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "cat",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Which word has the short /æ/ sound?",
+          "options": [
+            "cat",
+            "red",
+            "pen"
+          ],
+          "answer": "cat"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Which word has the short /e/ sound?",
+          "options": [
+            "red",
+            "hat",
+            "bag"
+          ],
+          "answer": "red"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade3",
+      "subject_id": "english",
+      "term_id": "term3",
+      "unit_id": "u6",
+      "lesson_id": "u6_l3"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "3AP",
+      "lesson_id": "u6_l3"
+    }
+  }
+}

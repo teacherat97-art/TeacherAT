@@ -1,0 +1,213 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "preliminary",
+      "order": 0,
+      "title_ar": "دروس تمهيدية",
+      "title_en": "Preliminary Lessons"
+    },
+    "section": null,
+    "lesson": {
+      "id": "pre_l2",
+      "number": 2,
+      "number_in_section": 2,
+      "title": "Ordinal Numbers",
+      "title_ar": "الأعداد الترتيبية",
+      "canonical_title": "Ordinal Numbers"
+    }
+  },
+  "objectives": [
+    "يتعرف التلميذ على الأعداد الترتيبية من الأول إلى العاشر.",
+    "يربط First–Tenth بالرموز 1st–10th.",
+    "يرتب الأشخاص أو الأشياء باستعمال الأعداد الترتيبية.",
+    "يكمل الكلمات الناقصة في أسماء الأعداد الترتيبية."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Ordinal Numbers."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "first",
+          "meaning_ar": "الأول",
+          "speakable": true
+        },
+        {
+          "word": "second",
+          "meaning_ar": "الثاني",
+          "speakable": true
+        },
+        {
+          "word": "third",
+          "meaning_ar": "الثالث",
+          "speakable": true
+        },
+        {
+          "word": "fourth",
+          "meaning_ar": "الرابع",
+          "speakable": true
+        },
+        {
+          "word": "fifth",
+          "meaning_ar": "الخامس",
+          "speakable": true
+        },
+        {
+          "word": "sixth",
+          "meaning_ar": "السادس",
+          "speakable": true
+        },
+        {
+          "word": "seventh",
+          "meaning_ar": "السابع",
+          "speakable": true
+        },
+        {
+          "word": "eighth",
+          "meaning_ar": "الثامن",
+          "speakable": true
+        },
+        {
+          "word": "ninth",
+          "meaning_ar": "التاسع",
+          "speakable": true
+        },
+        {
+          "word": "tenth",
+          "meaning_ar": "العاشر",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "1st = first, 2nd = second, 3rd = third",
+          "meaning_ar": "للأول والثاني والثالث صيغ خاصة.",
+          "speakable": true
+        },
+        {
+          "text_en": "4th–10th",
+          "meaning_ar": "تستعمل الأعداد الترتيبية لتحديد ترتيب شخص أو شيء في صف أو سباق.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "first",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "second",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "third",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "fourth",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "fifth",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "sixth",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Which is 1st?",
+          "options": [
+            "first",
+            "second",
+            "third"
+          ],
+          "answer": "first"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: Fir___",
+          "answer": "st",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "preliminary",
+      "lesson_id": "pre_l2"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "pre_l2"
+    }
+  }
+}

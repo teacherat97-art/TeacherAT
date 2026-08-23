@@ -1,0 +1,306 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u1",
+      "order": 1,
+      "title_ar": "العائلة والأصدقاء",
+      "title_en": "Family and Friends"
+    },
+    "section": {
+      "id": "u1_s2",
+      "order": 2,
+      "title_ar": "",
+      "title_en": "Friends"
+    },
+    "lesson": {
+      "id": "u1_s2_l4",
+      "number": 16,
+      "number_in_section": 4,
+      "title": "Phonics – /ʃ/ and /tʃ/",
+      "title_ar": "الصوتيات – /ʃ/ و/tʃ/",
+      "canonical_title": "Phonics – /ʃ/ and /tʃ/"
+    }
+  },
+  "objectives": [
+    "Recognize /ʃ/ commonly represented by sh.",
+    "Recognize /tʃ/ commonly represented by ch.",
+    "Distinguish words with /ʃ/ and /tʃ/.",
+    "Read familiar unit words containing the target sounds."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "استمع إلى الأمثلة، ركز على الصوت أو النبرة المستهدفة، ثم قارن الكلمات والجمل قبل التدريب القصير.",
+      "text_en": "Today you will study: Phonics – /ʃ/ and /tʃ/."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "English",
+          "meaning_ar": "اللغة الإنجليزية",
+          "speakable": true
+        },
+        {
+          "word": "she",
+          "meaning_ar": "هي",
+          "speakable": true
+        },
+        {
+          "word": "British",
+          "meaning_ar": "بريطاني",
+          "speakable": true
+        },
+        {
+          "word": "shape",
+          "meaning_ar": "شكل",
+          "speakable": true
+        },
+        {
+          "word": "French",
+          "meaning_ar": "فرنسي",
+          "speakable": true
+        },
+        {
+          "word": "chair",
+          "meaning_ar": "كرسي",
+          "speakable": true
+        },
+        {
+          "word": "China",
+          "meaning_ar": "الصين",
+          "speakable": true
+        },
+        {
+          "word": "change",
+          "meaning_ar": "يغيّر",
+          "speakable": true
+        },
+        {
+          "word": "fish",
+          "meaning_ar": "سمك",
+          "speakable": true
+        },
+        {
+          "word": "dish",
+          "meaning_ar": "طبق",
+          "speakable": true
+        },
+        {
+          "word": "shark",
+          "meaning_ar": "قرش",
+          "speakable": true
+        },
+        {
+          "word": "cheese",
+          "meaning_ar": "جبن",
+          "speakable": true
+        },
+        {
+          "word": "chicken",
+          "meaning_ar": "دجاج",
+          "speakable": true
+        },
+        {
+          "word": "child",
+          "meaning_ar": "طفل",
+          "speakable": true
+        },
+        {
+          "word": "Chinese",
+          "meaning_ar": "صيني",
+          "speakable": true
+        },
+        {
+          "word": "school",
+          "meaning_ar": "مدرسة",
+          "speakable": true
+        },
+        {
+          "word": "brother",
+          "meaning_ar": "أخ",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "/ʃ/: English, she, British, shape, fish, dish, shark",
+          "meaning_ar": "كلمات تحتوي على الصوت /ʃ/.",
+          "speakable": true
+        },
+        {
+          "text_en": "/tʃ/: French, chair, China, change, cheese, chicken, child, Chinese",
+          "meaning_ar": "كلمات تحتوي على الصوت /tʃ/.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "phonics",
+      "title_ar": "الصوتيات",
+      "title_en": "Phonics",
+      "text_en": "/ʃ/ and /tʃ/",
+      "speakable": false,
+      "items": [
+        {
+          "text_en": "English",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "she",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "British",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "shape",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "French",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "chair",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "China",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "change",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "English",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "she",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "British",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "shape",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "French",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "chair",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Which word has the /tʃ/ sound?",
+          "options": [
+            "chair",
+            "she",
+            "fish"
+          ],
+          "answer": "chair"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Which word has the /ʃ/ sound?",
+          "options": [
+            "she",
+            "China",
+            "chair"
+          ],
+          "answer": "she"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u1",
+      "lesson_id": "u1_s2_l4"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u1_s2_l4"
+    }
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "3MS",
+    "level_name_ar": "السنة الثالثة متوسط",
+    "level_name_en": "3rd Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq4",
+      "order": 4,
+      "title_ar": "أنا وبيئتي",
+      "title_en": "Me and My Environment"
+    },
+    "section": {
+      "id": "seq4",
+      "order": 4,
+      "title_ar": "أنا وبيئتي",
+      "title_en": "Me and My Environment"
+    },
+    "lesson": {
+      "id": "3AM_SEQ4_L04",
+      "number": 4,
+      "number_in_section": 4,
+      "title": "The Comparative of Superiority (Short and Long Adjectives)",
+      "title_ar": "صيغة المقارنة للتفوق: الصفات القصيرة والطويلة",
+      "canonical_title": "The Comparative of Superiority (Short and Long Adjectives)"
+    }
+  },
+  "objectives": [
+    "Understand that the comparative of superiority is used to compare two people, things, places or situations.",
+    "Form comparatives with short one-syllable adjectives using -er + than.",
+    "Apply spelling changes for adjectives ending in -y, -e and consonant-vowel-consonant patterns.",
+    "Form comparatives of longer adjectives using more + adjective + than.",
+    "Recognize and use common irregular comparative forms."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: The Comparative of Superiority (Short and Long Adjectives)."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "subject + be + short adjective-er + than + comparison",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "subject + be + more + long adjective + than + comparison",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "A train is faster than a bicycle.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "This park is more beautiful than that street.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Most one-syllable adjectives: add -er.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Adjectives ending in -y: change y to i and add -er.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Adjectives ending in -e: add -r.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Some short adjectives double the final consonant before -er.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Other common short comparative forms.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "good",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "better than",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "bad",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "worse than",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "far",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "Moscow is colder than Paris.",
+          "speak_text": "Moscow is colder than Paris."
+        },
+        {
+          "label": "",
+          "text": "Reading books is more interesting than watching movies.",
+          "speak_text": "Reading books is more interesting than watching movies."
+        },
+        {
+          "label": "",
+          "text": "Eating healthy food is better than eating junk food.",
+          "speak_text": "Eating healthy food is better than eating junk food."
+        },
+        {
+          "label": "",
+          "text": "Actions are more powerful than words.",
+          "speak_text": "Actions are more powerful than words."
+        }
+      ],
+      "subtitle": "Listening and pronunciation"
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "big",
+          "options": [
+            "biger than",
+            "bigger than",
+            "more big than"
+          ],
+          "answer": "bigger than"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: A car is ___ (fast) than a bicycle.",
+          "answer": "faster",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "3MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq4",
+      "lesson_id": "3AM_SEQ4_L04"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "3MS",
+      "lesson_id": "3AM_SEQ4_L04"
+    }
+  }
+}

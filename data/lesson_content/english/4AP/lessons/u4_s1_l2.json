@@ -1,0 +1,262 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u4",
+      "order": 4,
+      "title_ar": "الغذاء والصحة",
+      "title_en": "Food and Health"
+    },
+    "section": {
+      "id": "u4_s1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Healthy Food"
+    },
+    "lesson": {
+      "id": "u4_s1_l2",
+      "number": 2,
+      "number_in_section": 2,
+      "title": "Healthy and Unhealthy Food",
+      "title_ar": "الطعام الصحي وغير الصحي",
+      "canonical_title": "Healthy and Unhealthy Food"
+    }
+  },
+  "objectives": [
+    "Distinguish between healthy and unhealthy food.",
+    "Classify familiar food and drinks into healthy and unhealthy groups.",
+    "Use simple language to say whether a food is healthy or unhealthy.",
+    "Reinforce key food vocabulary through categorization."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Healthy and Unhealthy Food."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "tomatoes",
+          "meaning_ar": "طماطم",
+          "speakable": true
+        },
+        {
+          "word": "pizza",
+          "meaning_ar": "بيتزا",
+          "speakable": true
+        },
+        {
+          "word": "fries",
+          "meaning_ar": "بطاطا مقلية",
+          "speakable": true
+        },
+        {
+          "word": "cheese",
+          "meaning_ar": "جبن",
+          "speakable": true
+        },
+        {
+          "word": "soda",
+          "meaning_ar": "مشروب غازي",
+          "speakable": true
+        },
+        {
+          "word": "water",
+          "meaning_ar": "ماء",
+          "speakable": true
+        },
+        {
+          "word": "yogurt",
+          "meaning_ar": "لبن / ياغورت",
+          "speakable": true
+        },
+        {
+          "word": "fruit",
+          "meaning_ar": "فواكه",
+          "speakable": true
+        },
+        {
+          "word": "milk",
+          "meaning_ar": "حليب",
+          "speakable": true
+        },
+        {
+          "word": "candy",
+          "meaning_ar": "حلوى",
+          "speakable": true
+        },
+        {
+          "word": "hamburger",
+          "meaning_ar": "هامبرغر",
+          "speakable": true
+        },
+        {
+          "word": "healthy food",
+          "meaning_ar": "طعام صحي",
+          "speakable": true
+        },
+        {
+          "word": "unhealthy food",
+          "meaning_ar": "طعام غير صحي",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Water is healthy.",
+          "meaning_ar": "الماء صحي.",
+          "speakable": true
+        },
+        {
+          "text_en": "Fruit is healthy.",
+          "meaning_ar": "الفواكه صحية.",
+          "speakable": true
+        },
+        {
+          "text_en": "Soda is unhealthy.",
+          "meaning_ar": "المشروب الغازي غير صحي.",
+          "speakable": true
+        },
+        {
+          "text_en": "Candy is unhealthy.",
+          "meaning_ar": "الحلوى غير صحية.",
+          "speakable": true
+        },
+        {
+          "text_en": "healthy / unhealthy",
+          "meaning_ar": "صحي / غير صحي.",
+          "speakable": true
+        },
+        {
+          "text_en": "It is healthy.",
+          "meaning_ar": "إنه صحي.",
+          "speakable": true
+        },
+        {
+          "text_en": "It is unhealthy.",
+          "meaning_ar": "إنه غير صحي.",
+          "speakable": true
+        },
+        {
+          "text_en": "These are healthy foods.",
+          "meaning_ar": "هذه أطعمة صحية.",
+          "speakable": true
+        },
+        {
+          "text_en": "These are unhealthy foods.",
+          "meaning_ar": "هذه أطعمة غير صحية.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "tomatoes",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "pizza",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "fries",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "cheese",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "soda",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "water",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "tomatoes",
+            "tomaoes",
+            "tomattoes"
+          ],
+          "answer": "tomatoes"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u4",
+      "lesson_id": "u4_s1_l2"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u4_s1_l2"
+    }
+  }
+}

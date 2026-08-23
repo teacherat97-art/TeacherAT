@@ -1,0 +1,271 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u2",
+      "order": 2,
+      "title_ar": "المدرسة",
+      "title_en": "School"
+    },
+    "section": {
+      "id": "u2_s2",
+      "order": 2,
+      "title_ar": "",
+      "title_en": "Mapping"
+    },
+    "lesson": {
+      "id": "u2_s2_l5",
+      "number": 12,
+      "number_in_section": 5,
+      "title": "My Handwriting – School and Location Words",
+      "title_ar": "خطي – كلمات المدرسة والمكان",
+      "canonical_title": "My Handwriting – School and Location Words"
+    }
+  },
+  "objectives": [
+    "Copy familiar school and location words accurately.",
+    "Practise correct letter formation, spacing and word boundaries.",
+    "Reinforce spelling of vocabulary learned in Section Two.",
+    "Copy a short school sentence with correct capitalization and punctuation."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "لاحظ شكل الكلمات أو الحروف المستهدفة، ثم ركز على الترتيب والمسافات والحرف الكبير قبل التدريب اليدوي.",
+      "text_en": "Today you will study: My Handwriting – School and Location Words."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "Small",
+          "meaning_ar": "صغير",
+          "speakable": true
+        },
+        {
+          "word": "Nice",
+          "meaning_ar": "جميل / لطيف",
+          "speakable": true
+        },
+        {
+          "word": "Next to",
+          "meaning_ar": "بجانب",
+          "speakable": true
+        },
+        {
+          "word": "Opposite",
+          "meaning_ar": "مقابل",
+          "speakable": true
+        },
+        {
+          "word": "On the left",
+          "meaning_ar": "على اليسار",
+          "speakable": true
+        },
+        {
+          "word": "On the right",
+          "meaning_ar": "على اليمين",
+          "speakable": true
+        },
+        {
+          "word": "Behind",
+          "meaning_ar": "خلف",
+          "speakable": true
+        },
+        {
+          "word": "In front of",
+          "meaning_ar": "أمام",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "My school is big.",
+          "meaning_ar": "مدرستي كبيرة.",
+          "speakable": true
+        },
+        {
+          "text_en": "My classroom is next to the staffroom.",
+          "meaning_ar": "قسمي بجانب قاعة الأساتذة.",
+          "speakable": true
+        },
+        {
+          "text_en": "Next to",
+          "meaning_ar": "بجانب",
+          "speakable": true
+        },
+        {
+          "text_en": "On the left",
+          "meaning_ar": "على اليسار",
+          "speakable": true
+        },
+        {
+          "text_en": "On the right",
+          "meaning_ar": "على اليمين",
+          "speakable": true
+        },
+        {
+          "text_en": "In front of",
+          "meaning_ar": "أمام",
+          "speakable": true
+        },
+        {
+          "text_en": "accurate copying",
+          "meaning_ar": "النسخ بدقة مع احترام المسافات والحروف الكبيرة وعلامات الترقيم.",
+          "speakable": true
+        },
+        {
+          "text_en": "capital letters",
+          "meaning_ar": "استعمال الحروف الكبيرة في مواضعها الصحيحة.",
+          "speakable": true
+        },
+        {
+          "text_en": "full stop",
+          "meaning_ar": "وضع النقطة في نهاية الجملة.",
+          "speakable": true
+        },
+        {
+          "text_en": "spelling of multiword location expressions",
+          "meaning_ar": "التهجئة المستهدفة في هذا الدرس.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Small",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Nice",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Next to",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Opposite",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "On the left",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "On the right",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "handwriting",
+      "title_ar": "الكتابة بخط اليد",
+      "title_en": "Handwriting",
+      "text_en": null,
+      "speakable": false,
+      "items": [
+        {
+          "text_en": "Small",
+          "meaning_ar": "انسخ الكلمات والجمل بدقة، حافظ على المسافات بين الكلمات، وانتبه للحرف الكبير وعلامة الترقيم والتهجئة.",
+          "speakable": false
+        },
+        {
+          "text_en": "Nice",
+          "meaning_ar": "انسخ الكلمات والجمل بدقة، حافظ على المسافات بين الكلمات، وانتبه للحرف الكبير وعلامة الترقيم والتهجئة.",
+          "speakable": false
+        },
+        {
+          "text_en": "Next to",
+          "meaning_ar": "انسخ الكلمات والجمل بدقة، حافظ على المسافات بين الكلمات، وانتبه للحرف الكبير وعلامة الترقيم والتهجئة.",
+          "speakable": false
+        },
+        {
+          "text_en": "My school is big.",
+          "meaning_ar": "انسخ الكلمات والجمل بدقة، حافظ على المسافات بين الكلمات، وانتبه للحرف الكبير وعلامة الترقيم والتهجئة.",
+          "speakable": false
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "Small",
+            "Smll",
+            "Smaall"
+          ],
+          "answer": "Small"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع 8 كلمات/عبارات أساسية من هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u2",
+      "lesson_id": "u2_s2_l5"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u2_s2_l5"
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4MS",
+    "level_name_ar": "السنة الرابعة متوسط",
+    "level_name_en": "4th Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Me, Universal Landmarks and Outstanding Figures in History, Literature and Arts"
+    },
+    "section": null,
+    "lesson": {
+      "id": "4AM-S1-L12",
+      "number": 12,
+      "number_in_section": 12,
+      "title": "Questions and ID Cards about Outstanding Figures",
+      "title_ar": "",
+      "canonical_title": "Questions and ID Cards about Outstanding Figures"
+    }
+  },
+  "objectives": [
+    "Ask and answer questions about an outstanding figure and transform an ID card into a paragraph."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
+      "text_en": "Today you will study: Questions and ID Cards about Outstanding Figures."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "full name",
+          "meaning_en": "complete name",
+          "example_en": "What was her full name?",
+          "speakable": true
+        },
+        {
+          "word": "birthplace",
+          "meaning_en": "place where someone was born",
+          "example_en": "Her birthplace was Oran.",
+          "speakable": true
+        },
+        {
+          "word": "occupation",
+          "meaning_en": "job or profession",
+          "example_en": "His occupation was writer.",
+          "speakable": true
+        },
+        {
+          "word": "work",
+          "meaning_en": "creative or professional production",
+          "example_en": "Name one of her works.",
+          "speakable": true
+        },
+        {
+          "word": "award",
+          "meaning_en": "prize for achievement",
+          "example_en": "He received an award.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ar": "القاعدة / التركيز اللغوي",
+      "title_en": "Grammar / Language Focus",
+      "topic": "Wh- and yes/no questions + simple past",
+      "explanation_en": "For yes/no questions in the simple past, use Did + subject + base verb. Answer with Yes, subject + did or No, subject + didn't."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Did they visit the museum? — Yes, they did.",
+          "speakable": true
+        },
+        {
+          "text_en": "Did she write the article? — No, she didn't.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
+      "text_en": "Did they visit the museum? — Yes, they did. Did she write the article? — No, she didn't. What was her full name? Her birthplace was Oran. His occupation was writer.",
+      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Did they visit the museum? — Yes, they did.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Did she write the article? — No, she didn't.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ],
+      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
+    },
+    {
+      "type": "speaking",
+      "title_ar": "التعبير الشفهي",
+      "title_en": "Speaking",
+      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
+      "prompt_en": "Interview a classmate using an ID card."
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
+      "prompt_en": "Convert an ID card into a 6-sentence biography."
+    },
+    {
+      "type": "skills",
+      "title_ar": "مهارات الدرس",
+      "title_en": "Lesson Skills",
+      "items": [
+        "Reading",
+        "Listening",
+        "Speaking / Interaction",
+        "Writing"
+      ],
+      "competencies": [
+        "interact",
+        "interpret",
+        "produce"
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "I can ask and answer questions about an outstanding figure and transform an ID card into a paragraph."
+        },
+        {
+          "text": "I can use the key language for questions and id cards about outstanding figures."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": false,
+      "reason": "4MS educational tool is not present in the current project."
+    },
+    "educational_games": {
+      "available": false,
+      "reason": "4MS educational games are not present in the current project."
+    }
+  }
+}

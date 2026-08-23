@@ -1,0 +1,363 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "1MS",
+    "level_name_ar": "السنة الأولى متوسط",
+    "level_name_en": "1st Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq2",
+      "order": 2,
+      "title_ar": "الحياة المدرسية",
+      "title_en": "School Life"
+    },
+    "section": {
+      "id": "seq2",
+      "order": 2,
+      "title_ar": "الحياة المدرسية",
+      "title_en": "School Life"
+    },
+    "lesson": {
+      "id": "1AM_SEQ2_L02",
+      "number": 2,
+      "number_in_section": 2,
+      "title": "School Activities",
+      "title_ar": "الأنشطة المدرسية",
+      "canonical_title": "School Activities"
+    }
+  },
+  "objectives": [
+    "Recognize and use vocabulary for common school activities.",
+    "Recognize common school clubs and associate them with typical activities.",
+    "Understand a short conversation about activities happening now.",
+    "Identify who belongs to which club and what each pupil is doing.",
+    "Ask and answer questions about actions happening now using the present continuous.",
+    "Talk about favourite school clubs and current club activities."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: School Activities."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "study",
+          "meaning_ar": "يدرس",
+          "speakable": true
+        },
+        {
+          "word": "read books in the library",
+          "meaning_ar": "يقرأ الكتب في المكتبة",
+          "speakable": true
+        },
+        {
+          "word": "do experiments in the lab",
+          "meaning_ar": "يجري تجارب في المخبر",
+          "speakable": true
+        },
+        {
+          "word": "play sports",
+          "meaning_ar": "يمارس الرياضة",
+          "speakable": true
+        },
+        {
+          "word": "join school clubs",
+          "meaning_ar": "ينضم إلى النوادي المدرسية",
+          "speakable": true
+        },
+        {
+          "word": "plant flowers",
+          "meaning_ar": "يزرع الأزهار",
+          "speakable": true
+        },
+        {
+          "word": "eat in the canteen",
+          "meaning_ar": "يتناول الطعام في مطعم المدرسة",
+          "speakable": true
+        },
+        {
+          "word": "clean the classroom",
+          "meaning_ar": "ينظف القسم",
+          "speakable": true
+        },
+        {
+          "word": "go on school trips",
+          "meaning_ar": "يذهب في رحلات مدرسية",
+          "speakable": true
+        },
+        {
+          "word": "have art lessons",
+          "meaning_ar": "يدرس مادة الفن",
+          "speakable": true
+        },
+        {
+          "word": "have music lessons",
+          "meaning_ar": "يدرس مادة الموسيقى",
+          "speakable": true
+        },
+        {
+          "word": "learn about computers",
+          "meaning_ar": "يتعلم عن الحاسوب",
+          "speakable": true
+        },
+        {
+          "word": "Sports Club",
+          "meaning_ar": "النادي الرياضي",
+          "speakable": true
+        },
+        {
+          "word": "Science Club",
+          "meaning_ar": "نادي العلوم",
+          "speakable": true
+        },
+        {
+          "word": "Robotics Club",
+          "meaning_ar": "نادي الروبوتيك",
+          "speakable": true
+        },
+        {
+          "word": "Green Club",
+          "meaning_ar": "النادي الأخضر",
+          "speakable": true
+        },
+        {
+          "word": "Spelling Bee Club",
+          "meaning_ar": "نادي مسابقة التهجئة",
+          "speakable": true
+        },
+        {
+          "word": "Art Club",
+          "meaning_ar": "نادي الفنون",
+          "speakable": true
+        },
+        {
+          "word": "Music Club",
+          "meaning_ar": "نادي الموسيقى",
+          "speakable": true
+        },
+        {
+          "word": "study in the library",
+          "meaning_ar": "يدرس في المكتبة",
+          "speakable": true
+        },
+        {
+          "word": "prepare a project",
+          "meaning_ar": "يحضّر مشروعًا",
+          "speakable": true
+        },
+        {
+          "word": "plant flowers in the school garden",
+          "meaning_ar": "يزرع الأزهار في حديقة المدرسة",
+          "speakable": true
+        },
+        {
+          "word": "practise new songs for the school celebration",
+          "meaning_ar": "يتدرّب على أغانٍ جديدة للحفل المدرسي",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Talking about school activities",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Talking about school clubs",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Asking what someone is doing now",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Answering with an action in progress",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "What are you doing today?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I am studying in the library.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "What are you doing in your club today?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I am preparing a project.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "We are planting flowers.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "We are practising songs.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Present continuous for actions happening now",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I am + verb-ing",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "We are + verb-ing",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "What are you doing ...?",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Note",
+          "text": "Grammar is practised through the school-activity context without expanding beyond this lesson.",
+          "speak_text": "Grammar is practised through the school-activity context without expanding beyond this lesson."
+        }
+      ],
+      "subtitle": "Language focus"
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Hi, Sara! What are you doing today?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Hello, Ali. I'm studying in the library. We are preparing our projects for the Science Club.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "That sounds fun! I'm helping in the Green Club now. We are planting flowers in the school garden.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Great! I'm joining the Music Club today. We are practising new songs for the school celebration.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Yes, we are all having fun in our school clubs.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "What's your favourite school club?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "I do experiments and prepare science projects.",
+          "options": [
+            "Science Club",
+            "Sports Club",
+            "Art Club"
+          ],
+          "answer": "Science Club"
+        },
+        {
+          "kind": "true_false",
+          "prompt": "Sara is preparing projects for the Science Club.",
+          "answer": true
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: Sara ___ studying in the library.",
+          "answer": "is",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "1MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq2",
+      "lesson_id": "1AM_SEQ2_L02"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "1MS",
+      "lesson_id": "1AM_SEQ2_L02"
+    }
+  }
+}

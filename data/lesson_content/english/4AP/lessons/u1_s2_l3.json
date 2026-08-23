@@ -1,0 +1,237 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u1",
+      "order": 1,
+      "title_ar": "العائلة والأصدقاء",
+      "title_en": "Family and Friends"
+    },
+    "section": {
+      "id": "u1_s2",
+      "order": 2,
+      "title_ar": "",
+      "title_en": "Friends"
+    },
+    "lesson": {
+      "id": "u1_s2_l3",
+      "number": 15,
+      "number_in_section": 3,
+      "title": "Languages",
+      "title_ar": "اللغات",
+      "canonical_title": "Languages"
+    }
+  },
+  "objectives": [
+    "Ask and answer about country, nationality and language.",
+    "Use speak/speaks with languages.",
+    "Read short descriptions and judge information.",
+    "Match people with languages."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Languages."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "English",
+          "meaning_ar": "اللغة الإنجليزية",
+          "speakable": true
+        },
+        {
+          "word": "Arabic",
+          "meaning_ar": "اللغة العربية",
+          "speakable": true
+        },
+        {
+          "word": "French",
+          "meaning_ar": "فرنسي",
+          "speakable": true
+        },
+        {
+          "word": "Chinese",
+          "meaning_ar": "صيني",
+          "speakable": true
+        },
+        {
+          "word": "American",
+          "meaning_ar": "أمريكي",
+          "speakable": true
+        },
+        {
+          "word": "British",
+          "meaning_ar": "بريطاني",
+          "speakable": true
+        },
+        {
+          "word": "Algerian",
+          "meaning_ar": "جزائري",
+          "speakable": true
+        },
+        {
+          "word": "speak",
+          "meaning_ar": "أتحدث / يتحدث بحسب الفاعل",
+          "speakable": true
+        },
+        {
+          "word": "speaks",
+          "meaning_ar": "يتكلم مع he / she",
+          "speakable": true
+        },
+        {
+          "word": "language",
+          "meaning_ar": "اللغة",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Where are you from?",
+          "meaning_ar": "من أين أنت؟",
+          "speakable": true
+        },
+        {
+          "text_en": "What nationality are you?",
+          "meaning_ar": "ما جنسيتك؟",
+          "speakable": true
+        },
+        {
+          "text_en": "What language do you speak?",
+          "meaning_ar": "ما اللغة التي تتكلمها؟",
+          "speakable": true
+        },
+        {
+          "text_en": "I speak Arabic.",
+          "meaning_ar": "أتكلم العربية.",
+          "speakable": true
+        },
+        {
+          "text_en": "He speaks English.",
+          "meaning_ar": "هو يتكلم الإنجليزية.",
+          "speakable": true
+        },
+        {
+          "text_en": "She speaks French.",
+          "meaning_ar": "هي تتكلم الفرنسية.",
+          "speakable": true
+        },
+        {
+          "text_en": "She speaks Chinese.",
+          "meaning_ar": "هي تتكلم الصينية.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "English",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Arabic",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "French",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Chinese",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "American",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "British",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "English",
+            "Engish",
+            "Engllish"
+          ],
+          "answer": "English"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u1",
+      "lesson_id": "u1_s2_l3"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u1_s2_l3"
+    }
+  }
+}

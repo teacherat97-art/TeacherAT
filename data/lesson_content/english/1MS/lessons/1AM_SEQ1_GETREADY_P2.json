@@ -1,0 +1,418 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "1MS",
+    "level_name_ar": "السنة الأولى متوسط",
+    "level_name_en": "1st Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "العادات والتفضيلات",
+      "title_en": "Habits and Preferences"
+    },
+    "section": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "العادات والتفضيلات",
+      "title_en": "Habits and Preferences"
+    },
+    "lesson": {
+      "id": "1AM_SEQ1_GETREADY_P2",
+      "number": 2,
+      "number_in_section": 2,
+      "title": "Get Ready – Part Two: Reading Comprehension",
+      "title_ar": "استعد – الجزء الثاني: فهم المقروء",
+      "canonical_title": "Get Ready – Part Two: Reading Comprehension"
+    }
+  },
+  "objectives": [
+    "Understand a short personal text about daily habits and preferences.",
+    "Identify personal information such as name, age, nationality and job.",
+    "Extract specific details from a reading text.",
+    "Distinguish a hobby, a habit and a preference in context.",
+    "Recognize and use simple expressions with love and prefer followed by an -ing form."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Get Ready – Part Two: Reading Comprehension."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "secretary",
+          "meaning_ar": "سكرتير/سكرتيرة",
+          "speakable": true
+        },
+        {
+          "word": "bank",
+          "meaning_ar": "بنك",
+          "speakable": true
+        },
+        {
+          "word": "toast",
+          "meaning_ar": "خبز محمص",
+          "speakable": true
+        },
+        {
+          "word": "restaurant",
+          "meaning_ar": "مطعم",
+          "speakable": true
+        },
+        {
+          "word": "tidy my house",
+          "meaning_ar": "يرتب منزله",
+          "speakable": true
+        },
+        {
+          "word": "cook dinner",
+          "meaning_ar": "يحضّر العشاء",
+          "speakable": true
+        },
+        {
+          "word": "gardening",
+          "meaning_ar": "البستنة",
+          "speakable": true
+        },
+        {
+          "word": "reading books",
+          "meaning_ar": "قراءة الكتب",
+          "speakable": true
+        },
+        {
+          "word": "playing basketball",
+          "meaning_ar": "لعب كرة السلة",
+          "speakable": true
+        },
+        {
+          "word": "at weekends",
+          "meaning_ar": "في عطلة نهاية الأسبوع",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "secretary",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "bank",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "toast",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "restaurant",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "tidy my house",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "cook dinner",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "gardening",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "reading books",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "playing basketball",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "at weekends",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I get up at six o'clock every morning.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I have breakfast every morning.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I love gardening.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I love reading books.",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "Emily's Day",
+          "speak_text": "Emily's Day"
+        },
+        {
+          "label": "Tasks",
+          "text": "The text is about Emily's daily habits and preferences.",
+          "speak_text": "The text is about Emily's daily habits and preferences."
+        },
+        {
+          "label": "Tasks",
+          "text": "Complete Emily's profile.",
+          "speak_text": "Complete Emily's profile."
+        },
+        {
+          "label": "Label",
+          "text": "Name",
+          "speak_text": "Name"
+        },
+        {
+          "label": "Label",
+          "text": "Age",
+          "speak_text": "Age"
+        },
+        {
+          "label": "Label",
+          "text": "Nationality",
+          "speak_text": "Nationality"
+        },
+        {
+          "label": "Label",
+          "text": "Job",
+          "speak_text": "Job"
+        },
+        {
+          "label": "Tasks",
+          "text": "Find one example of each category in the text.",
+          "speak_text": "Find one example of each category in the text."
+        },
+        {
+          "label": "Label",
+          "text": "Hobby",
+          "speak_text": "Hobby"
+        },
+        {
+          "label": "Label",
+          "text": "Habit",
+          "speak_text": "Habit"
+        },
+        {
+          "label": "Label",
+          "text": "Preference",
+          "speak_text": "Preference"
+        }
+      ],
+      "subtitle": "Reading"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Preference models",
+          "text": "I prefer eating at a restaurant.",
+          "speak_text": "I prefer eating at a restaurant."
+        },
+        {
+          "label": "Preference models",
+          "text": "I prefer playing basketball.",
+          "speak_text": "I prefer playing basketball."
+        },
+        {
+          "label": "Pattern note",
+          "text": "In this lesson, love and prefer can be followed by a verb ending in -ing.",
+          "speak_text": "In this lesson, love and prefer can be followed by a verb ending in -ing."
+        }
+      ],
+      "subtitle": "Language focus"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "Read once to identify who the text is about and its general topic.",
+          "speak_text": "Read once to identify who the text is about and its general topic."
+        },
+        {
+          "label": "Step",
+          "text": "1",
+          "speak_text": ""
+        },
+        {
+          "label": "",
+          "text": "Read again and look for exact details such as age, nationality, job, routines and preferences.",
+          "speak_text": "Read again and look for exact details such as age, nationality, job, routines and preferences."
+        },
+        {
+          "label": "Step",
+          "text": "2",
+          "speak_text": ""
+        },
+        {
+          "label": "",
+          "text": "Use words such as every morning, at weekends, love and prefer to help classify information.",
+          "speak_text": "Use words such as every morning, at weekends, love and prefer to help classify information."
+        },
+        {
+          "label": "Step",
+          "text": "3",
+          "speak_text": ""
+        }
+      ],
+      "subtitle": "Reading strategy"
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "Emily's Day",
+      "text_en": "Hello! I am Emily and I am 24. I am English and I work as a secretary in a bank. Every morning, I get up at six o'clock and have breakfast. I usually have toast and a cup of coffee. After work, I go home, tidy my house and cook dinner. At weekends, I love gardening. For lunch, I prefer eating at a restaurant near the bank.",
+      "speakable": true
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "secretary",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "bank",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "toast",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "restaurant",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "tidy my house",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "cook dinner",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "How old is Emily?",
+          "options": [
+            "14",
+            "24",
+            "34"
+          ],
+          "answer": "24"
+        },
+        {
+          "kind": "true_false",
+          "prompt": "Emily works in a bank.",
+          "answer": true
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: I ___ read a book for 30 minutes.",
+          "answer": "always",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "1MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq1",
+      "lesson_id": "1AM_SEQ1_GETREADY_P2"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "1MS",
+      "lesson_id": "1AM_SEQ1_GETREADY_P2"
+    }
+  }
+}

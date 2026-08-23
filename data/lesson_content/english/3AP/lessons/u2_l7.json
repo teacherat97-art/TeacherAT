@@ -1,0 +1,194 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "3AP",
+    "level_name_ar": "السنة الثالثة ابتدائي",
+    "level_name_en": "3rd Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u2",
+      "order": 2,
+      "title_ar": "مدرستي",
+      "title_en": "My School"
+    },
+    "section": null,
+    "lesson": {
+      "id": "u2_l7",
+      "number": 7,
+      "number_in_section": 7,
+      "title": "School Subjects",
+      "title_ar": "المواد الدراسية",
+      "canonical_title": "School Subjects"
+    }
+  },
+  "objectives": [
+    "يتعرف التلميذ على أسماء المواد الدراسية الواردة في الدرس.",
+    "يسأل عن يوم دراسة مادة باستعمال: When do you have ...?",
+    "يجيب باستعمال: I have ... on ... .",
+    "يميز استعمال on مع أيام الأسبوع وin مع المدن.",
+    "يراجع التراكيب I am / I have / I live.",
+    "يقرأ جدولا مدرسيا بسيطا ويستخرج منه المادة واليوم."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: School Subjects."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "Arabic",
+          "meaning_ar": "العربية",
+          "speakable": true
+        },
+        {
+          "word": "maths",
+          "meaning_ar": "الرياضيات",
+          "speakable": true
+        },
+        {
+          "word": "science and technology",
+          "meaning_ar": "العلوم والتكنولوجيا",
+          "speakable": true
+        },
+        {
+          "word": "French",
+          "meaning_ar": "الفرنسية",
+          "speakable": true
+        },
+        {
+          "word": "English",
+          "meaning_ar": "الإنجليزية",
+          "speakable": true
+        },
+        {
+          "word": "Islamic education",
+          "meaning_ar": "التربية الإسلامية",
+          "speakable": true
+        },
+        {
+          "word": "civics",
+          "meaning_ar": "التربية المدنية",
+          "speakable": true
+        },
+        {
+          "word": "arts",
+          "meaning_ar": "الفنون",
+          "speakable": true
+        },
+        {
+          "word": "physical education",
+          "meaning_ar": "التربية البدنية",
+          "speakable": true
+        },
+        {
+          "word": "history and geography",
+          "meaning_ar": "التاريخ والجغرافيا",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Arabic",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "maths",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "science and technology",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "French",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "English",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Islamic education",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Maria lives ___ Bejaia.",
+          "options": [
+            "in",
+            "on"
+          ],
+          "answer": "in"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: Maria lives ___ Bejaia.",
+          "answer": "in",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade3",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u2",
+      "lesson_id": "u2_l7"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "3AP",
+      "lesson_id": "u2_l7"
+    }
+  }
+}

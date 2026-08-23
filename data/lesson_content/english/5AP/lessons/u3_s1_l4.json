@@ -1,0 +1,199 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term3",
+      "number": 3,
+      "title_ar": "الفصل الثالث",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u3",
+      "order": 3,
+      "title_ar": "العطل والسفر",
+      "title_en": "Holidays and Travelling"
+    },
+    "section": {
+      "id": "u3_s1",
+      "order": 1,
+      "title_ar": "العطل",
+      "title_en": "Holidays"
+    },
+    "lesson": {
+      "id": "u3_s1_l4",
+      "number": 4,
+      "number_in_section": 4,
+      "title": "I Read and Understand",
+      "title_ar": "أقرأ وأفهم",
+      "canonical_title": "I Read and Understand"
+    }
+  },
+  "objectives": [
+    "يقرأ التلميذ نصًا قصيرًا عن عطلة صيفية ويفهم معناه العام.",
+    "يحدد الفصل والطقس والوجهة والأنشطة من النص.",
+    "يجيب بـ Yes أو No عن معلومات صريحة في النص.",
+    "يكمل جدول فهم مقروء اعتمادًا على النص.",
+    "يراجع مفردات الصيف والبحر والأنشطة السياحية."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ النص بهدوء، ركّز على الفكرة العامة والتفاصيل، ثم راجع الكلمات والتراكيب التي تساعدك على الفهم.",
+      "text_en": "Today you will study: I Read and Understand."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "summer",
+          "meaning_ar": "الصيف",
+          "speakable": true
+        },
+        {
+          "word": "holidays",
+          "meaning_ar": "العطلة",
+          "speakable": true
+        },
+        {
+          "word": "vacation",
+          "meaning_ar": "عطلة",
+          "speakable": true
+        },
+        {
+          "word": "hot",
+          "meaning_ar": "حار",
+          "speakable": true
+        },
+        {
+          "word": "sunny",
+          "meaning_ar": "مشمس",
+          "speakable": true
+        },
+        {
+          "word": "Tipaza",
+          "meaning_ar": "تيبازة",
+          "speakable": true
+        },
+        {
+          "word": "seaside city",
+          "meaning_ar": "مدينة ساحلية",
+          "speakable": true
+        },
+        {
+          "word": "swimming",
+          "meaning_ar": "السباحة",
+          "speakable": true
+        },
+        {
+          "word": "building sandcastles",
+          "meaning_ar": "بناء قلاع رملية",
+          "speakable": true
+        },
+        {
+          "word": "beach",
+          "meaning_ar": "الشاطئ",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "Read and Understand",
+      "text_en": "It is summer and the weather is hot and sunny. My family is going to Tipaza for the holidays. We are staying near the beach. I enjoy swimming and building sandcastles with my brother."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "summer",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "holidays",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "vacation",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "hot",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "sunny",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Tipaza",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "summer",
+            "sumer",
+            "summmer"
+          ],
+          "answer": "summer"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term3",
+      "unit_id": "u3",
+      "lesson_id": "u3_s1_l4"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u3_s1_l4"
+    }
+  }
+}

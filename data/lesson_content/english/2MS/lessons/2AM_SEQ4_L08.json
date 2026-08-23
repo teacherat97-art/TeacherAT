@@ -1,0 +1,411 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "2MS",
+    "level_name_ar": "السنة الثانية متوسط",
+    "level_name_en": "2nd Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq4",
+      "order": 4,
+      "title_ar": "أنا ورحلاتي",
+      "title_en": "Me and My Travels"
+    },
+    "section": {
+      "id": "seq4",
+      "order": 4,
+      "title_ar": "أنا ورحلاتي",
+      "title_en": "Me and My Travels"
+    },
+    "lesson": {
+      "id": "2AM_SEQ4_L08",
+      "number": 8,
+      "number_in_section": 8,
+      "title": "Pronunciation of th: /θ/ and /ð/",
+      "title_ar": "نطق th: الصوتان /θ/ و /ð/",
+      "canonical_title": "Pronunciation of th: /θ/ and /ð/"
+    }
+  },
+  "objectives": [
+    "Distinguish the voiceless consonant sound /θ/ from the voiced consonant sound /ð/.",
+    "Recognise /θ/ and /ð/ in familiar English words.",
+    "Classify words according to their 'th' pronunciation.",
+    "Pronounce words containing /θ/ and /ð/ accurately in short sentences."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "استمع إلى الأمثلة، ركز على الصوت أو النبرة المستهدفة، ثم قارن الكلمات والجمل قبل التدريب القصير.",
+      "text_en": "Today you will study: Pronunciation of th: /θ/ and /ð/."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "This house belongs to my grandfather.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "The north and the south are cardinal points.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "There is something in that box.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "These girls are tall and thin. They are sisters.",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Sound",
+          "text": "/θ/",
+          "speak_text": ""
+        },
+        {
+          "label": "Description",
+          "text": "voiceless 'th'",
+          "speak_text": "voiceless 'th'"
+        },
+        {
+          "label": "Examples",
+          "text": "thing",
+          "speak_text": "thing"
+        },
+        {
+          "label": "Examples",
+          "text": "think",
+          "speak_text": "think"
+        },
+        {
+          "label": "Examples",
+          "text": "thanks",
+          "speak_text": "thanks"
+        },
+        {
+          "label": "Examples",
+          "text": "thumb",
+          "speak_text": "thumb"
+        },
+        {
+          "label": "Examples",
+          "text": "thin",
+          "speak_text": "thin"
+        },
+        {
+          "label": "Examples",
+          "text": "mouth",
+          "speak_text": "mouth"
+        },
+        {
+          "label": "Examples",
+          "text": "south",
+          "speak_text": "south"
+        },
+        {
+          "label": "Examples",
+          "text": "north",
+          "speak_text": "north"
+        },
+        {
+          "label": "Examples",
+          "text": "thank",
+          "speak_text": "thank"
+        },
+        {
+          "label": "Examples",
+          "text": "three",
+          "speak_text": "three"
+        },
+        {
+          "label": "Examples",
+          "text": "something",
+          "speak_text": "something"
+        },
+        {
+          "label": "Sound",
+          "text": "/ð/",
+          "speak_text": ""
+        },
+        {
+          "label": "Description",
+          "text": "voiced 'th'",
+          "speak_text": "voiced 'th'"
+        },
+        {
+          "label": "Examples",
+          "text": "the",
+          "speak_text": "the"
+        },
+        {
+          "label": "Examples",
+          "text": "this",
+          "speak_text": "this"
+        },
+        {
+          "label": "Examples",
+          "text": "that",
+          "speak_text": "that"
+        },
+        {
+          "label": "Examples",
+          "text": "these",
+          "speak_text": "these"
+        },
+        {
+          "label": "Examples",
+          "text": "those",
+          "speak_text": "those"
+        },
+        {
+          "label": "Examples",
+          "text": "brother",
+          "speak_text": "brother"
+        },
+        {
+          "label": "Examples",
+          "text": "father",
+          "speak_text": "father"
+        },
+        {
+          "label": "Examples",
+          "text": "mother",
+          "speak_text": "mother"
+        },
+        {
+          "label": "Examples",
+          "text": "other",
+          "speak_text": "other"
+        },
+        {
+          "label": "Examples",
+          "text": "their",
+          "speak_text": "their"
+        },
+        {
+          "label": "Examples",
+          "text": "there",
+          "speak_text": "there"
+        },
+        {
+          "label": "Examples",
+          "text": "they",
+          "speak_text": "they"
+        },
+        {
+          "label": "Examples",
+          "text": "grandfather",
+          "speak_text": "grandfather"
+        },
+        {
+          "label": "Articulation tip",
+          "text": "For both sounds, place the tongue lightly between the teeth. /θ/ is produced without vocal-cord vibration; /ð/ is produced with vibration.",
+          "speak_text": "For both sounds, place the tongue lightly between the teeth. /θ/ is produced without vocal-cord vibration; /ð/ is produced with vibration."
+        }
+      ],
+      "subtitle": "Pronunciation"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Words",
+          "text": "think",
+          "speak_text": "think"
+        },
+        {
+          "label": "Words",
+          "text": "thumb",
+          "speak_text": "thumb"
+        },
+        {
+          "label": "Words",
+          "text": "south",
+          "speak_text": "south"
+        },
+        {
+          "label": "Words",
+          "text": "north",
+          "speak_text": "north"
+        },
+        {
+          "label": "Words",
+          "text": "this",
+          "speak_text": "this"
+        },
+        {
+          "label": "Words",
+          "text": "those",
+          "speak_text": "those"
+        },
+        {
+          "label": "Words",
+          "text": "brother",
+          "speak_text": "brother"
+        },
+        {
+          "label": "Words",
+          "text": "mother",
+          "speak_text": "mother"
+        },
+        {
+          "label": "Sentences",
+          "text": "This is my brother.",
+          "speak_text": "This is my brother."
+        },
+        {
+          "label": "Sentences",
+          "text": "Think about these three things.",
+          "speak_text": "Think about these three things."
+        }
+      ],
+      "subtitle": "Listening and pronunciation"
+    },
+    {
+      "type": "pronunciation",
+      "title_ar": "النطق",
+      "title_en": "Pronunciation",
+      "text_en": "Pronunciation of th: /θ/ and /ð/",
+      "speakable": false,
+      "items": [
+        {
+          "text_en": "this",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "brother",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "north",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "their",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "thank",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        },
+        {
+          "text_en": "three",
+          "meaning_ar": "استمع وكرر ثم ركز على الصوت المستهدف.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "this",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "brother",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "north",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "their",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "thank",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "three",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "What is the 'th' sound in 'thin'?",
+          "options": [
+            "/θ/",
+            "/ð/"
+          ],
+          "answer": "/θ/"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "2MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq4",
+      "lesson_id": "2AM_SEQ4_L08"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "2MS",
+      "lesson_id": "2AM_SEQ4_L08"
+    }
+  }
+}

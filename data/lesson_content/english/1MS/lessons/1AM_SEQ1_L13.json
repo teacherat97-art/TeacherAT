@@ -1,0 +1,393 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "1MS",
+    "level_name_ar": "السنة الأولى متوسط",
+    "level_name_en": "1st Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "العادات والتفضيلات",
+      "title_en": "Habits and Preferences"
+    },
+    "section": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "العادات والتفضيلات",
+      "title_en": "Habits and Preferences"
+    },
+    "lesson": {
+      "id": "1AM_SEQ1_L13",
+      "number": 13,
+      "number_in_section": 13,
+      "title": "Writing",
+      "title_ar": "الكتابة",
+      "canonical_title": "Writing"
+    }
+  },
+  "objectives": [
+    "Understand the purpose of a short personal message.",
+    "Identify what information the sender requests.",
+    "Plan and write a coherent reply about another person's daily routine and preferences.",
+    "Use the present simple accurately with the third person singular.",
+    "Reuse time expressions, adverbs of frequency and preference structures learned earlier in the sequence.",
+    "Organize a short message with greeting, body and closing."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "راجع النموذج والتراكيب، ثم اتبع خطوات الكتابة تدريجيًا قبل أن تنجز تدريبك القصير.",
+      "text_en": "Today you will study: Writing."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "greeting",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Hi Margaret,",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Hello Margaret,",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "opening",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "I hope you are fine.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Thanks for your message.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "daily routine",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "What time does your mother get up?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "What does she do in the morning?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "What does she do in the afternoon?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "What does she do in the evening?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "preferences",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "What does she like doing?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "What does she prefer doing?",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Part",
+          "text": "closing",
+          "speak_text": "closing"
+        },
+        {
+          "label": "Examples",
+          "text": "Regards,",
+          "speak_text": "Regards,"
+        },
+        {
+          "label": "Examples",
+          "text": "Best wishes,",
+          "speak_text": "Best wishes,"
+        },
+        {
+          "label": "Sequence markers",
+          "text": "Every day",
+          "speak_text": "Every day"
+        },
+        {
+          "label": "Sequence markers",
+          "text": "First",
+          "speak_text": "First"
+        },
+        {
+          "label": "Sequence markers",
+          "text": "Then",
+          "speak_text": "Then"
+        },
+        {
+          "label": "Sequence markers",
+          "text": "After that",
+          "speak_text": "After that"
+        },
+        {
+          "label": "Sequence markers",
+          "text": "In the afternoon",
+          "speak_text": "In the afternoon"
+        },
+        {
+          "label": "Sequence markers",
+          "text": "In the evening",
+          "speak_text": "In the evening"
+        },
+        {
+          "label": "Frequency",
+          "text": "always",
+          "speak_text": "always"
+        },
+        {
+          "label": "Frequency",
+          "text": "sometimes",
+          "speak_text": "sometimes"
+        },
+        {
+          "label": "Frequency",
+          "text": "never",
+          "speak_text": "never"
+        },
+        {
+          "label": "Third person models",
+          "text": "She gets up early.",
+          "speak_text": "She gets up early."
+        },
+        {
+          "label": "Third person models",
+          "text": "She has breakfast.",
+          "speak_text": "She has breakfast."
+        },
+        {
+          "label": "Third person models",
+          "text": "She watches TV.",
+          "speak_text": "She watches TV."
+        },
+        {
+          "label": "Third person models",
+          "text": "She goes to work.",
+          "speak_text": "She goes to work."
+        },
+        {
+          "label": "Preferences",
+          "text": "She likes reading.",
+          "speak_text": "She likes reading."
+        },
+        {
+          "label": "Preferences",
+          "text": "She enjoys cooking.",
+          "speak_text": "She enjoys cooking."
+        },
+        {
+          "label": "Preferences",
+          "text": "She loves walking.",
+          "speak_text": "She loves walking."
+        },
+        {
+          "label": "Preferences",
+          "text": "She prefers watching films.",
+          "speak_text": "She prefers watching films."
+        },
+        {
+          "label": "Grammar reminders",
+          "text": "Use the present simple for routines and habits.",
+          "speak_text": "Use the present simple for routines and habits."
+        },
+        {
+          "label": "Grammar reminders",
+          "text": "With he/she/it, most lexical verbs take -s or -es; some verbs change form, such as have → has.",
+          "speak_text": "With he/she/it, most lexical verbs take -s or -es; some verbs change form, such as have → has."
+        },
+        {
+          "label": "Grammar reminders",
+          "text": "Use likes/loves/enjoys/prefers + noun or verb-ing for preferences.",
+          "speak_text": "Use likes/loves/enjoys/prefers + noun or verb-ing for preferences."
+        }
+      ],
+      "subtitle": "Writing support"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Instruction",
+          "text": "Write your own reply to Margaret. Describe your mother's daily habits and preferences.",
+          "speak_text": "Write your own reply to Margaret. Describe your mother's daily habits and preferences."
+        },
+        {
+          "label": "Checklist",
+          "text": "I included a greeting and a closing.",
+          "speak_text": "I included a greeting and a closing."
+        },
+        {
+          "label": "Checklist",
+          "text": "I described daily habits.",
+          "speak_text": "I described daily habits."
+        },
+        {
+          "label": "Checklist",
+          "text": "I mentioned at least one preference.",
+          "speak_text": "I mentioned at least one preference."
+        },
+        {
+          "label": "Checklist",
+          "text": "I used she + correct present simple verb forms.",
+          "speak_text": "I used she + correct present simple verb forms."
+        },
+        {
+          "label": "Checklist",
+          "text": "I used clear time or sequence expressions.",
+          "speak_text": "I used clear time or sequence expressions."
+        },
+        {
+          "label": "Checklist",
+          "text": "I checked spelling and punctuation.",
+          "speak_text": "I checked spelling and punctuation."
+        }
+      ],
+      "subtitle": "Writing task"
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "She gets up at ...",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "In the morning, she ...",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "In the afternoon, she ...",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "In the evening, she ...",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "She likes/enjoys/loves ...",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "She prefers ...",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "instruction_ar": "اكتب ردًا قصيرًا منظمًا: تحية، ثم روتين الشخص في الصباح/بعد الظهر/المساء، ثم تفضيلاته، ثم خاتمة. انتبه إلى -s مع he/she في المضارع البسيط.",
+      "prompt_en": "Hi Margaret, My mother gets up at .... In the morning, she .... She likes .... Best wishes, ..."
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Who sends the message?",
+          "options": [
+            "Margaret",
+            "Ridha",
+            "Karim"
+          ],
+          "answer": "Margaret"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: Every day, my mother ___ up early. (get)",
+          "answer": "gets",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "1MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq1",
+      "lesson_id": "1AM_SEQ1_L13"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "1MS",
+      "lesson_id": "1AM_SEQ1_L13"
+    }
+  }
+}

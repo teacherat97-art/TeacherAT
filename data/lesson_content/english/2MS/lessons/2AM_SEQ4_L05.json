@@ -1,0 +1,469 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "2MS",
+    "level_name_ar": "السنة الثانية متوسط",
+    "level_name_en": "2nd Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq4",
+      "order": 4,
+      "title_ar": "أنا ورحلاتي",
+      "title_en": "Me and My Travels"
+    },
+    "section": {
+      "id": "seq4",
+      "order": 4,
+      "title_ar": "أنا ورحلاتي",
+      "title_en": "Me and My Travels"
+    },
+    "lesson": {
+      "id": "2AM_SEQ4_L05",
+      "number": 5,
+      "number_in_section": 5,
+      "title": "Noun Formation: -ion / -tion / -ation / -ition",
+      "title_ar": "اشتقاق الأسماء بالنهايات -ion و -tion و -ation و -ition",
+      "canonical_title": "Noun Formation: -ion / -tion / -ation / -ition"
+    }
+  },
+  "objectives": [
+    "Recognise nouns formed from verbs with -ion, -tion, -ation and -ition.",
+    "Transform common verbs into their corresponding nouns.",
+    "Recover the base verb from a derived noun.",
+    "Notice spelling changes that may occur during noun formation."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Noun Formation: -ion / -tion / -ation / -ition."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Word formation",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Many nouns can be formed from verbs by using endings such as -ion, -tion, -ation and -ition.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "The transformation is not always a simple mechanical addition. Learners should notice the spelling of each verb–noun pair.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "locate",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "location",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "communicate",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "communication",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "complete",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "completion",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "dictate",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "dictation",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "educate",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "education",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "situate",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Noun",
+          "text": "situation",
+          "speak_text": "situation"
+        },
+        {
+          "label": "Verb",
+          "text": "introduce",
+          "speak_text": "introduce"
+        },
+        {
+          "label": "Noun",
+          "text": "introduction",
+          "speak_text": "introduction"
+        },
+        {
+          "label": "Verb",
+          "text": "produce",
+          "speak_text": "produce"
+        },
+        {
+          "label": "Noun",
+          "text": "production",
+          "speak_text": "production"
+        },
+        {
+          "label": "Verb",
+          "text": "inform",
+          "speak_text": "inform"
+        },
+        {
+          "label": "Noun",
+          "text": "information",
+          "speak_text": "information"
+        },
+        {
+          "label": "Verb",
+          "text": "organise",
+          "speak_text": "organise"
+        },
+        {
+          "label": "Noun",
+          "text": "organisation",
+          "speak_text": "organisation"
+        },
+        {
+          "label": "Verb",
+          "text": "prepare",
+          "speak_text": "prepare"
+        },
+        {
+          "label": "Noun",
+          "text": "preparation",
+          "speak_text": "preparation"
+        },
+        {
+          "label": "Verb",
+          "text": "imagine",
+          "speak_text": "imagine"
+        },
+        {
+          "label": "Noun",
+          "text": "imagination",
+          "speak_text": "imagination"
+        },
+        {
+          "label": "Verb",
+          "text": "pronounce",
+          "speak_text": "pronounce"
+        },
+        {
+          "label": "Noun",
+          "text": "pronunciation",
+          "speak_text": "pronunciation"
+        },
+        {
+          "label": "Verb",
+          "text": "admire",
+          "speak_text": "admire"
+        },
+        {
+          "label": "Noun",
+          "text": "admiration",
+          "speak_text": "admiration"
+        },
+        {
+          "label": "Verb",
+          "text": "add",
+          "speak_text": "add"
+        },
+        {
+          "label": "Noun",
+          "text": "addition",
+          "speak_text": "addition"
+        },
+        {
+          "label": "Verb",
+          "text": "propose",
+          "speak_text": "propose"
+        },
+        {
+          "label": "Noun",
+          "text": "proposition",
+          "speak_text": "proposition"
+        },
+        {
+          "label": "Verb",
+          "text": "compose",
+          "speak_text": "compose"
+        },
+        {
+          "label": "Noun",
+          "text": "composition",
+          "speak_text": "composition"
+        },
+        {
+          "label": "Verb",
+          "text": "revise",
+          "speak_text": "revise"
+        },
+        {
+          "label": "Noun",
+          "text": "revision",
+          "speak_text": "revision"
+        },
+        {
+          "label": "Verb",
+          "text": "pollute",
+          "speak_text": "pollute"
+        },
+        {
+          "label": "Noun",
+          "text": "pollution",
+          "speak_text": "pollution"
+        },
+        {
+          "label": "Verb",
+          "text": "direct",
+          "speak_text": "direct"
+        },
+        {
+          "label": "Noun",
+          "text": "direction",
+          "speak_text": "direction"
+        },
+        {
+          "label": "Verb",
+          "text": "declare",
+          "speak_text": "declare"
+        },
+        {
+          "label": "Noun",
+          "text": "declaration",
+          "speak_text": "declaration"
+        },
+        {
+          "label": "Verb",
+          "text": "rotate",
+          "speak_text": "rotate"
+        },
+        {
+          "label": "Noun",
+          "text": "rotation",
+          "speak_text": "rotation"
+        },
+        {
+          "label": "Verb",
+          "text": "suggest",
+          "speak_text": "suggest"
+        },
+        {
+          "label": "Noun",
+          "text": "suggestion",
+          "speak_text": "suggestion"
+        },
+        {
+          "label": "Verb",
+          "text": "define",
+          "speak_text": "define"
+        },
+        {
+          "label": "Noun",
+          "text": "definition",
+          "speak_text": "definition"
+        }
+      ],
+      "subtitle": "Language focus"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Sentences",
+          "text": "Locate. Location.",
+          "speak_text": "Locate. Location."
+        },
+        {
+          "label": "Sentences",
+          "text": "Communicate. Communication.",
+          "speak_text": "Communicate. Communication."
+        },
+        {
+          "label": "Sentences",
+          "text": "Educate. Education.",
+          "speak_text": "Educate. Education."
+        },
+        {
+          "label": "Sentences",
+          "text": "Introduce. Introduction.",
+          "speak_text": "Introduce. Introduction."
+        },
+        {
+          "label": "Sentences",
+          "text": "Inform. Information.",
+          "speak_text": "Inform. Information."
+        },
+        {
+          "label": "Sentences",
+          "text": "Organise. Organisation.",
+          "speak_text": "Organise. Organisation."
+        },
+        {
+          "label": "Sentences",
+          "text": "Prepare. Preparation.",
+          "speak_text": "Prepare. Preparation."
+        },
+        {
+          "label": "Sentences",
+          "text": "Imagine. Imagination.",
+          "speak_text": "Imagine. Imagination."
+        },
+        {
+          "label": "Sentences",
+          "text": "Pronounce. Pronunciation.",
+          "speak_text": "Pronounce. Pronunciation."
+        },
+        {
+          "label": "Sentences",
+          "text": "Compose. Composition.",
+          "speak_text": "Compose. Composition."
+        }
+      ],
+      "subtitle": "Listening and pronunciation"
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "revise",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "pollute",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "organise",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "direct",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "declare",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "educate",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "revise → ?",
+          "options": [
+            "revision",
+            "revisation",
+            "revition"
+          ],
+          "answer": "revision"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: rotation → ___",
+          "answer": "rotate",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "2MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq4",
+      "lesson_id": "2AM_SEQ4_L05"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "2MS",
+      "lesson_id": "2AM_SEQ4_L05"
+    }
+  }
+}

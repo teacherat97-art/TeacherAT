@@ -1,0 +1,220 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "3MS",
+    "level_name_ar": "السنة الثالثة متوسط",
+    "level_name_en": "3rd Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "title_en": "Me, My Abilities, My Interests and My Personality"
+    },
+    "section": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "title_en": "Me, My Abilities, My Interests and My Personality"
+    },
+    "lesson": {
+      "id": "3AM_SEQ1_L04",
+      "number": 4,
+      "number_in_section": 4,
+      "title": "Asking Questions",
+      "title_ar": "طرح الأسئلة",
+      "canonical_title": "Asking Questions"
+    }
+  },
+  "objectives": [
+    "Recognize common Wh-question words and their functions.",
+    "Build Wh-questions with correct auxiliary-subject-verb word order.",
+    "Build Yes/No questions with do, does, is, are and can.",
+    "Choose a suitable Wh-word according to the information requested.",
+    "Give appropriate short answers to Yes/No questions.",
+    "Ask questions about people, places, time, activities, frequency and ability."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Asking Questions."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Who is Adam?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "What are you doing?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "When do they play football?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Where is Zineb working?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Which language can you speak?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Why are you studying?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "How are you?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "How often do you read books?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Wh-word + do/does + subject + base verb + ...?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "What does she like reading?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "When do you start school?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Wh-word + am/is/are + subject + ...?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Where is Brahim?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "What are they doing?",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Who",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Who is Adam?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "What",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "What are you doing?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "When",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "When do they play football?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "___ is the little girl reading? — A book.",
+          "options": [
+            "What",
+            "Who",
+            "Where"
+          ],
+          "answer": "What"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Correct: Where Brahim does buy carpets?",
+          "answer": "Where does Brahim buy carpets?",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "3MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq1",
+      "lesson_id": "3AM_SEQ1_L04"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "3MS",
+      "lesson_id": "3AM_SEQ1_L04"
+    }
+  }
+}

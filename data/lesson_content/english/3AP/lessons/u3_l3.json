@@ -1,0 +1,189 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "3AP",
+    "level_name_ar": "السنة الثالثة ابتدائي",
+    "level_name_en": "3rd Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u3",
+      "order": 3,
+      "title_ar": "منزلي",
+      "title_en": "My Home"
+    },
+    "section": null,
+    "lesson": {
+      "id": "u3_l3",
+      "number": 3,
+      "number_in_section": 3,
+      "title": "I Read and Do – My House",
+      "title_ar": "أقرأ وأنجز – منزلي",
+      "canonical_title": "I Read and Do – My House"
+    }
+  },
+  "objectives": [
+    "يقرأ التلميذ نصاً قصيراً عن المنزل ويفهم معلوماته الأساسية.",
+    "يحدد مكان السكن ونوع المسكن من النص.",
+    "يستخرج عدد الغرف وأسماءها.",
+    "يفهم ويستعمل next to و opposite في سياق المنزل.",
+    "يجيب عن أسئلة الفهم باختيار الإجابة الصحيحة وYes/No.",
+    "يكمل مخطط منزل Adam اعتماداً على النص."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: I Read and Do – My House."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "house",
+          "meaning_ar": "منزل",
+          "speakable": true
+        },
+        {
+          "word": "bedroom",
+          "meaning_ar": "غرفة نوم",
+          "speakable": true
+        },
+        {
+          "word": "living room",
+          "meaning_ar": "غرفة الجلوس",
+          "speakable": true
+        },
+        {
+          "word": "dining room",
+          "meaning_ar": "غرفة الطعام",
+          "speakable": true
+        },
+        {
+          "word": "kitchen",
+          "meaning_ar": "مطبخ",
+          "speakable": true
+        },
+        {
+          "word": "bathroom",
+          "meaning_ar": "حمام",
+          "speakable": true
+        },
+        {
+          "word": "next to",
+          "meaning_ar": "بجانب",
+          "speakable": true
+        },
+        {
+          "word": "opposite",
+          "meaning_ar": "مقابل",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "Hi! My name is Adam. I live in London, in a white house. In my house, there are three bedrooms, a living room, a dining room, a kitchen and a bathroom. My bedroom is next to the kitchen. My sister's bedroom is opposite the living room and my parents' bedroom is next to the bathroom.",
+      "speakable": true
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "house",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "bedroom",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "living room",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "dining room",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "kitchen",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "bathroom",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "Adam lives in:",
+          "options": [
+            "Algiers",
+            "London",
+            "Paris"
+          ],
+          "answer": "London"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع 8 كلمات/عبارات أساسية من هذا الدرس."
+        },
+        {
+          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade3",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u3",
+      "lesson_id": "u3_l3"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "3AP",
+      "lesson_id": "u3_l3"
+    }
+  }
+}

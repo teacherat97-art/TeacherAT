@@ -1,0 +1,251 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u4",
+      "order": 4,
+      "title_ar": "الغذاء والصحة",
+      "title_en": "Food and Health"
+    },
+    "section": {
+      "id": "u4_s2",
+      "order": 2,
+      "title_ar": "",
+      "title_en": "Health"
+    },
+    "lesson": {
+      "id": "u4_s2_l4",
+      "number": 9,
+      "number_in_section": 4,
+      "title": "Medical Treatment",
+      "title_ar": "العلاج الطبي",
+      "canonical_title": "Medical Treatment"
+    }
+  },
+  "objectives": [
+    "Match common health problems with simple textbook treatment/advice.",
+    "Understand short advice sentences related to health problems.",
+    "Use elementary problem-treatment pairs in controlled practice."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Medical Treatment."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "toothache",
+          "meaning_ar": "ألم الأسنان",
+          "speakable": true
+        },
+        {
+          "word": "stomachache",
+          "meaning_ar": "ألم في المعدة",
+          "speakable": true
+        },
+        {
+          "word": "headache",
+          "meaning_ar": "صداع",
+          "speakable": true
+        },
+        {
+          "word": "sore throat",
+          "meaning_ar": "ألم الحلق",
+          "speakable": true
+        },
+        {
+          "word": "healthy food",
+          "meaning_ar": "طعام صحي",
+          "speakable": true
+        },
+        {
+          "word": "soda",
+          "meaning_ar": "مشروب غازي",
+          "speakable": true
+        },
+        {
+          "word": "aspirin",
+          "meaning_ar": "أسبرين",
+          "speakable": true
+        },
+        {
+          "word": "medicine",
+          "meaning_ar": "دواء",
+          "speakable": true
+        },
+        {
+          "word": "water",
+          "meaning_ar": "ماء",
+          "speakable": true
+        },
+        {
+          "word": "sweets",
+          "meaning_ar": "حلويات",
+          "speakable": true
+        },
+        {
+          "word": "brush your teeth",
+          "meaning_ar": "نظّف أسنانك",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "I have a toothache. Don't eat sweets. Brush your teeth after each meal.",
+          "meaning_ar": "لدي ألم في الأسنان. لا تأكل الحلويات ونظّف أسنانك بعد كل وجبة.",
+          "speakable": true
+        },
+        {
+          "text_en": "I have a stomachache. Take medicine and drink water.",
+          "meaning_ar": "لدي ألم في المعدة. تناول الدواء واشرب الماء.",
+          "speakable": true
+        },
+        {
+          "text_en": "I have a headache. Take an aspirin and stay in bed.",
+          "meaning_ar": "لدي صداع. تناول الأسبرين وابق في السرير.",
+          "speakable": true
+        },
+        {
+          "text_en": "I have a sore throat. Drink water.",
+          "meaning_ar": "لدي ألم في الحلق. اشرب الماء.",
+          "speakable": true
+        },
+        {
+          "text_en": "I have a ...",
+          "meaning_ar": "لدي ...",
+          "speakable": true
+        },
+        {
+          "text_en": "Take ...",
+          "meaning_ar": "تناول ...",
+          "speakable": true
+        },
+        {
+          "text_en": "Drink ...",
+          "meaning_ar": "اشرب ...",
+          "speakable": true
+        },
+        {
+          "text_en": "Don't ...",
+          "meaning_ar": "لا ...",
+          "speakable": true
+        },
+        {
+          "text_en": "Brush your teeth after each meal.",
+          "meaning_ar": "نظّف أسنانك بعد كل وجبة.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "toothache",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "stomachache",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "headache",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "sore throat",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "healthy food",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "soda",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "toothache",
+            "tootache",
+            "toothhache"
+          ],
+          "answer": "toothache"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u4",
+      "lesson_id": "u4_s2_l4"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u4_s2_l4"
+    }
+  }
+}

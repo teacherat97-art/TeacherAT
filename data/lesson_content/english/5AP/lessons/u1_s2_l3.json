@@ -1,0 +1,202 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u1",
+      "order": 1,
+      "title_ar": "المهن والوظائف والهوايات",
+      "title_en": "Jobs, Occupations and Hobbies"
+    },
+    "section": {
+      "id": "u1_s2",
+      "order": 2,
+      "title_ar": "الهوايات",
+      "title_en": "Hobbies"
+    },
+    "lesson": {
+      "id": "u1_s2_l3",
+      "number": 11,
+      "number_in_section": 3,
+      "title": "I Read and Understand",
+      "title_ar": "أقرأ وأفهم",
+      "canonical_title": "I Read and Understand"
+    }
+  },
+  "objectives": [
+    "يقرأ التلميذ نصًا قصيرًا عن هوايات أفراد الأسرة ويفهمه.",
+    "يستخرج هواية كل فرد من أفراد الأسرة.",
+    "يربط الفعل أو النشاط بالمكمل المناسب مثل watching TV و reading books.",
+    "يربط like / love / enjoy / prefer بهوايات وردت في النص."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: I Read and Understand."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "making cakes",
+          "meaning_ar": "صنع الكعك",
+          "speakable": true
+        },
+        {
+          "word": "watching TV",
+          "meaning_ar": "مشاهدة التلفاز",
+          "speakable": true
+        },
+        {
+          "word": "listening to the radio",
+          "meaning_ar": "الاستماع إلى المذياع",
+          "speakable": true
+        },
+        {
+          "word": "reading books",
+          "meaning_ar": "قراءة الكتب",
+          "speakable": true
+        },
+        {
+          "word": "riding his bike",
+          "meaning_ar": "ركوب دراجته",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "My mother likes making cakes.",
+          "meaning_ar": "أمي تحب صنع الكعك.",
+          "speakable": true
+        },
+        {
+          "text_en": "My father loves listening to the radio.",
+          "meaning_ar": "أبي يحب الاستماع إلى المذياع.",
+          "speakable": true
+        },
+        {
+          "text_en": "My sister enjoys reading books.",
+          "meaning_ar": "أختي تستمتع بقراءة الكتب.",
+          "speakable": true
+        },
+        {
+          "text_en": "My brother prefers riding his bike.",
+          "meaning_ar": "أخي يفضل ركوب دراجته.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "On weekends, my mother likes making cakes and watching TV. My father loves listening to the radio. My sister enjoys reading books, and my brother prefers riding his bike.",
+      "speakable": true
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "making cakes",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "watching TV",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "listening to the radio",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "reading books",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "riding his bike",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "making cakes",
+            "makingcakes",
+            "makeing cakes"
+          ],
+          "answer": "making cakes"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع 5 كلمات/عبارات أساسية من هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u1",
+      "lesson_id": "u1_s2_l3"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u1_s2_l3"
+    }
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "3AP",
+    "level_name_ar": "السنة الثالثة ابتدائي",
+    "level_name_en": "3rd Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u1",
+      "order": 1,
+      "title_ar": "أنا، عائلتي وأصدقائي",
+      "title_en": "Me, My Family and My Friends"
+    },
+    "section": null,
+    "lesson": {
+      "id": "u1_l8",
+      "number": 8,
+      "number_in_section": 8,
+      "title": "My Friend and I",
+      "title_ar": "صديقي وأنا",
+      "canonical_title": "My Friend and I"
+    }
+  },
+  "objectives": [
+    "يقدّم التلميذ نفسه بمعلومات بسيطة: الاسم، العمر، مكان السكن واللغات التي يتحدثها.",
+    "يقدّم صديقًا باستعمال: This is my friend, ...",
+    "يستعمل I live / You live مع I و you.",
+    "يستعمل He lives / She lives مع he و she.",
+    "يستعمل I speak و He speaks في جمل بسيطة.",
+    "يميّز بين friend و friends.",
+    "يفهم نموذجي الكتاب الخاصين بـ Walid و Peter."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: My Friend and I."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "friend",
+          "meaning_ar": "صديق",
+          "speakable": true
+        },
+        {
+          "word": "friends",
+          "meaning_ar": "أصدقاء",
+          "speakable": true
+        },
+        {
+          "word": "live",
+          "meaning_ar": "يعيش / أسكن",
+          "speakable": true
+        },
+        {
+          "word": "lives",
+          "meaning_ar": "يعيش / يسكن",
+          "speakable": true
+        },
+        {
+          "word": "speak",
+          "meaning_ar": "أتحدث / يتحدث بصيغة I",
+          "speakable": true
+        },
+        {
+          "word": "speaks",
+          "meaning_ar": "يتحدث بصيغة he/she",
+          "speakable": true
+        },
+        {
+          "word": "Algiers",
+          "meaning_ar": "الجزائر العاصمة",
+          "speakable": true
+        },
+        {
+          "word": "London",
+          "meaning_ar": "لندن",
+          "speakable": true
+        },
+        {
+          "word": "Arabic",
+          "meaning_ar": "العربية",
+          "speakable": true
+        },
+        {
+          "word": "English",
+          "meaning_ar": "الإنجليزية",
+          "speakable": true
+        },
+        {
+          "word": "French",
+          "meaning_ar": "الفرنسية",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "Hi, I'm Walid. I'm ten. I live in Algiers. I speak Arabic, English and French. This is my friend, Peter. He lives in London. He speaks English.",
+      "speakable": true
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Hi, I'm Walid.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "I'm ten.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "I live in Algiers.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "I speak Arabic, English and French.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "This is my friend, Peter.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "He lives in London.",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "ما اسم الطفل في النص؟",
+          "options": [
+            "Walid",
+            "Amine",
+            "Peter"
+          ],
+          "answer": "Walid"
+        },
+        {
+          "kind": "true_false",
+          "prompt": "Walid lives in Algiers.",
+          "answer": true
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: I ___ in Algiers.",
+          "answer": "live",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade3",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u1",
+      "lesson_id": "u1_l8"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "3AP",
+      "lesson_id": "u1_l8"
+    }
+  }
+}

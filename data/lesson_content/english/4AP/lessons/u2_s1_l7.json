@@ -1,0 +1,236 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u2",
+      "order": 2,
+      "title_ar": "المدرسة",
+      "title_en": "School"
+    },
+    "section": {
+      "id": "u2_s1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Section One"
+    },
+    "lesson": {
+      "id": "u2_s1_l7",
+      "number": 7,
+      "number_in_section": 7,
+      "title": "My Handwriting – School Places",
+      "title_ar": "خطي – أماكن المدرسة",
+      "canonical_title": "My Handwriting – School Places"
+    }
+  },
+  "objectives": [
+    "Copy familiar school-related words and a short sentence accurately.",
+    "Practise correct letter formation, spacing and word boundaries in handwriting.",
+    "Reinforce spelling of the school-place vocabulary already learned in this section.",
+    "Write capital letters correctly at the beginning of a sentence and in multiword place names where appropriate."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "لاحظ شكل الكلمات أو الحروف المستهدفة، ثم ركز على الترتيب والمسافات والحرف الكبير قبل التدريب اليدوي.",
+      "text_en": "Today you will study: My Handwriting – School Places."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "Classroom",
+          "meaning_ar": "قسم / قاعة الدراسة",
+          "speakable": true
+        },
+        {
+          "word": "Staffroom",
+          "meaning_ar": "قاعة الأساتذة",
+          "speakable": true
+        },
+        {
+          "word": "Library",
+          "meaning_ar": "مكتبة",
+          "speakable": true
+        },
+        {
+          "word": "Canteen",
+          "meaning_ar": "مطعم المدرسة",
+          "speakable": true
+        },
+        {
+          "word": "Schoolyard",
+          "meaning_ar": "ساحة المدرسة",
+          "speakable": true
+        },
+        {
+          "word": "Computer Room",
+          "meaning_ar": "قاعة الإعلام الآلي",
+          "speakable": true
+        },
+        {
+          "word": "Headmaster's Office",
+          "meaning_ar": "مكتب المدير",
+          "speakable": true
+        },
+        {
+          "word": "Toilets",
+          "meaning_ar": "مراحيض",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "I love my school.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «خطي – أماكن المدرسة».",
+          "speakable": true
+        },
+        {
+          "text_en": "Computer Room",
+          "meaning_ar": "قاعة الإعلام الآلي",
+          "speakable": true
+        },
+        {
+          "text_en": "Headmaster's Office",
+          "meaning_ar": "مكتب المدير",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Classroom",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Staffroom",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Library",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Canteen",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Schoolyard",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Computer Room",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "handwriting",
+      "title_ar": "الكتابة بخط اليد",
+      "title_en": "Handwriting",
+      "text_en": null,
+      "speakable": false,
+      "items": [
+        {
+          "text_en": "Classroom",
+          "meaning_ar": "انسخ الكلمات والجمل بدقة، حافظ على المسافات بين الكلمات، وانتبه للحرف الكبير وعلامة الترقيم والتهجئة.",
+          "speakable": false
+        },
+        {
+          "text_en": "Staffroom",
+          "meaning_ar": "انسخ الكلمات والجمل بدقة، حافظ على المسافات بين الكلمات، وانتبه للحرف الكبير وعلامة الترقيم والتهجئة.",
+          "speakable": false
+        },
+        {
+          "text_en": "Library",
+          "meaning_ar": "انسخ الكلمات والجمل بدقة، حافظ على المسافات بين الكلمات، وانتبه للحرف الكبير وعلامة الترقيم والتهجئة.",
+          "speakable": false
+        },
+        {
+          "text_en": "I love my school.",
+          "meaning_ar": "انسخ الكلمات والجمل بدقة، حافظ على المسافات بين الكلمات، وانتبه للحرف الكبير وعلامة الترقيم والتهجئة.",
+          "speakable": false
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "Classroom",
+            "Clasroom",
+            "Classsroom"
+          ],
+          "answer": "Classroom"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع 8 كلمات/عبارات أساسية من هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u2",
+      "lesson_id": "u2_s1_l7"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u2_s1_l7"
+    }
+  }
+}

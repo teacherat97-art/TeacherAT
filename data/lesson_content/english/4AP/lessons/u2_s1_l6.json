@@ -1,0 +1,274 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u2",
+      "order": 2,
+      "title_ar": "المدرسة",
+      "title_en": "School"
+    },
+    "section": {
+      "id": "u2_s1",
+      "order": 1,
+      "title_ar": "",
+      "title_en": "Section One"
+    },
+    "lesson": {
+      "id": "u2_s1_l6",
+      "number": 6,
+      "number_in_section": 6,
+      "title": "I Read and Do – My School",
+      "title_ar": "أقرأ وأنجز – مدرستي",
+      "canonical_title": "I Read and Do – My School"
+    }
+  },
+  "objectives": [
+    "Read and understand a short paragraph describing a pupil and a school.",
+    "Retrieve explicit information about name, age, city and school facilities.",
+    "Answer simple comprehension questions using information from a short text.",
+    "Recognize the meaning relationships large = big and a lot of = many.",
+    "Identify familiar school places such as classroom, schoolyard, canteen and computer room."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ النص بهدوء، ركّز على الفكرة العامة والتفاصيل، ثم راجع الكلمات والتراكيب التي تساعدك على الفهم.",
+      "text_en": "Today you will study: I Read and Do – My School."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "school",
+          "meaning_ar": "مدرسة",
+          "speakable": true
+        },
+        {
+          "word": "big",
+          "meaning_ar": "كبير",
+          "speakable": true
+        },
+        {
+          "word": "nice",
+          "meaning_ar": "جميل / لطيف",
+          "speakable": true
+        },
+        {
+          "word": "classroom",
+          "meaning_ar": "قسم / قاعة الدراسة",
+          "speakable": true
+        },
+        {
+          "word": "schoolyard",
+          "meaning_ar": "ساحة المدرسة",
+          "speakable": true
+        },
+        {
+          "word": "canteen",
+          "meaning_ar": "مطعم المدرسة",
+          "speakable": true
+        },
+        {
+          "word": "computer room",
+          "meaning_ar": "قاعة الإعلام الآلي",
+          "speakable": true
+        },
+        {
+          "word": "flowers",
+          "meaning_ar": "أزهار",
+          "speakable": true
+        },
+        {
+          "word": "library",
+          "meaning_ar": "مكتبة",
+          "speakable": true
+        },
+        {
+          "word": "large",
+          "meaning_ar": "كبير / واسع",
+          "speakable": true
+        },
+        {
+          "word": "many",
+          "meaning_ar": "كثير",
+          "speakable": true
+        },
+        {
+          "word": "a lot of",
+          "meaning_ar": "الكثير من",
+          "speakable": true
+        },
+        {
+          "word": "live",
+          "meaning_ar": "يسكن",
+          "speakable": true
+        },
+        {
+          "word": "years old",
+          "meaning_ar": "سنة من العمر",
+          "speakable": true
+        },
+        {
+          "word": "city",
+          "meaning_ar": "مدينة",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Hello, I am Eline.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – مدرستي».",
+          "speakable": true
+        },
+        {
+          "text_en": "I am 10 years old.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – مدرستي».",
+          "speakable": true
+        },
+        {
+          "text_en": "I live in Bejaia.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – مدرستي».",
+          "speakable": true
+        },
+        {
+          "text_en": "My school is big and nice.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – مدرستي».",
+          "speakable": true
+        },
+        {
+          "text_en": "There are 13 classrooms, a schoolyard, a canteen and a computer room.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – مدرستي».",
+          "speakable": true
+        },
+        {
+          "text_en": "There are a lot of flowers in the schoolyard.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – مدرستي».",
+          "speakable": true
+        },
+        {
+          "text_en": "large = big",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – مدرستي».",
+          "speakable": true
+        },
+        {
+          "text_en": "a lot of = many",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أقرأ وأنجز – مدرستي».",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "Read and Understand",
+      "text_en": "Hello, I am Lina and I am ten years old. My school is big and nice. There are twelve classrooms, a schoolyard, a canteen and a computer room. There are many flowers in the schoolyard, and I like our library."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "school",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "big",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "nice",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "classroom",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "schoolyard",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "canteen",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "school",
+            "schol",
+            "schoool"
+          ],
+          "answer": "school"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u2",
+      "lesson_id": "u2_s1_l6"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "u2_s1_l6"
+    }
+  }
+}

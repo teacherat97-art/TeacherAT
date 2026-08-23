@@ -1,0 +1,229 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "4AP",
+    "level_name_ar": "السنة الرابعة ابتدائي",
+    "level_name_en": "4th Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل الأول",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "preliminary",
+      "order": 0,
+      "title_ar": "دروس تمهيدية",
+      "title_en": "Preliminary Lessons"
+    },
+    "section": null,
+    "lesson": {
+      "id": "pre_l2",
+      "number": 2,
+      "number_in_section": 2,
+      "title": "Greetings and Introductions",
+      "title_ar": "التحيات والتعارف",
+      "canonical_title": "Greetings and Introductions"
+    }
+  },
+  "objectives": [
+    "يحيّي التلميذ الآخرين باستعمال Hello وHi.",
+    "يختار التحية المناسبة حسب وقت اليوم: Good morning, Good afternoon, Good evening.",
+    "يستعمل Good night وGoodbye وBye عند الوداع حسب السياق.",
+    "يسأل عن الاسم باستعمال What’s your name? ويجيب My name is …",
+    "يستعمل Nice to meet you / Nice to meet you, too في التعارف."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Greetings and Introductions."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "Hello!",
+          "meaning_ar": "مرحبًا!",
+          "speakable": true
+        },
+        {
+          "word": "Hi!",
+          "meaning_ar": "مرحبًا!",
+          "speakable": true
+        },
+        {
+          "word": "Good morning",
+          "meaning_ar": "صباح الخير",
+          "speakable": true
+        },
+        {
+          "word": "Good afternoon",
+          "meaning_ar": "تحية بعد الظهر",
+          "speakable": true
+        },
+        {
+          "word": "Good evening",
+          "meaning_ar": "مساء الخير",
+          "speakable": true
+        },
+        {
+          "word": "Good night",
+          "meaning_ar": "تصبح على خير",
+          "speakable": true
+        },
+        {
+          "word": "Goodbye",
+          "meaning_ar": "إلى اللقاء",
+          "speakable": true
+        },
+        {
+          "word": "Bye",
+          "meaning_ar": "إلى اللقاء",
+          "speakable": true
+        },
+        {
+          "word": "Nice to meet you",
+          "meaning_ar": "سعيد بلقائك",
+          "speakable": true
+        },
+        {
+          "word": "Nice to meet you, too",
+          "meaning_ar": "وأنا سعيد بلقائك أيضًا",
+          "speakable": true
+        },
+        {
+          "word": "My name is …",
+          "meaning_ar": "اسمي هو...",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Hi! What’s your name?",
+          "meaning_ar": "مرحبًا! ما اسمك؟",
+          "speakable": true
+        },
+        {
+          "text_en": "My name is Amir.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «التحيات والتعارف».",
+          "speakable": true
+        },
+        {
+          "text_en": "Nice to meet you.",
+          "meaning_ar": "سعيد بلقائك.",
+          "speakable": true
+        },
+        {
+          "text_en": "Nice to meet you, too.",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «التحيات والتعارف».",
+          "speakable": true
+        },
+        {
+          "text_en": "Good morning!",
+          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «التحيات والتعارف».",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Hello!",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Hi!",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Good morning",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Good afternoon",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Good evening",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Good night",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "ما معنى Hello!؟",
+          "options": [
+            "مرحبًا!",
+            "صباح الخير",
+            "تحية بعد الظهر",
+            "مساء الخير"
+          ],
+          "answer": "مرحبًا!"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade4",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "preliminary",
+      "lesson_id": "pre_l2"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "4AP",
+      "lesson_id": "pre_l2"
+    }
+  }
+}

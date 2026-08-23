@@ -1,0 +1,214 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "5AP",
+    "level_name_ar": "السنة الخامسة ابتدائي",
+    "level_name_en": "5th Primary",
+    "term": {
+      "id": "term2",
+      "number": 2,
+      "title_ar": "الفصل الثاني",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u2",
+      "order": 2,
+      "title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+      "title_en": "Home Town – City / Village: Amenities, Directions and Signs"
+    },
+    "section": {
+      "id": "u2_s2",
+      "order": 2,
+      "title_ar": "الاتجاهات والإشارات",
+      "title_en": "Directions and Signs"
+    },
+    "lesson": {
+      "id": "u2_s2_l1",
+      "number": 11,
+      "number_in_section": 1,
+      "title": "I Read and Interact",
+      "title_ar": "أقرأ وأتفاعل",
+      "canonical_title": "I Read and Interact"
+    }
+  },
+  "objectives": [
+    "يفهم التلميذ سؤال طلب الطريق إلى مرفق في المدينة.",
+    "يستعمل عبارات الاتجاه الأساسية في حوار قصير.",
+    "يربط بين الاتجاه اللفظي والتمثيل البصري للطريق.",
+    "يوظف أسماء بعض المرافق ضمن مواقف تواصلية.",
+    "يميز بين go straight ahead و turn right و turn left."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "اقرأ النص بهدوء، ركّز على الفكرة العامة والتفاصيل، ثم راجع الكلمات والتراكيب التي تساعدك على الفهم.",
+      "text_en": "Today you will study: I Read and Interact."
+    },
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "library",
+          "meaning_ar": "مكتبة",
+          "speakable": true
+        },
+        {
+          "word": "town hall",
+          "meaning_ar": "البلدية",
+          "speakable": true
+        },
+        {
+          "word": "mosque",
+          "meaning_ar": "مسجد",
+          "speakable": true
+        },
+        {
+          "word": "supermarket",
+          "meaning_ar": "سوبرماركت",
+          "speakable": true
+        },
+        {
+          "word": "go straight ahead",
+          "meaning_ar": "اذهب مستقيمًا",
+          "speakable": true
+        },
+        {
+          "word": "turn right",
+          "meaning_ar": "انعطف يمينًا",
+          "speakable": true
+        },
+        {
+          "word": "turn left",
+          "meaning_ar": "انعطف يسارًا",
+          "speakable": true
+        },
+        {
+          "word": "first turn",
+          "meaning_ar": "أول منعطف",
+          "speakable": true
+        },
+        {
+          "word": "next to",
+          "meaning_ar": "بجانب",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Excuse me. Can you show me the way to the library, please?",
+          "meaning_ar": "عذرًا، هل يمكنك أن تريني الطريق إلى المكتبة من فضلك؟",
+          "speakable": true
+        },
+        {
+          "text_en": "Can you show me the way to the ...?",
+          "meaning_ar": "هل يمكنك أن تريني الطريق إلى ...؟",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "Read and Understand",
+      "text_en": "Visitor: Excuse me. Can you show me the way to the library, please? Pupil: Go straight ahead, then take the first turn on the right. The library is next to the town hall. Visitor: Thank you!"
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "library",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "town hall",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "mosque",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "supermarket",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "go straight ahead",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "turn right",
+          "instruction": "استمع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "أي خيار مكتوب بشكل صحيح؟",
+          "options": [
+            "library",
+            "libary",
+            "librrary"
+          ],
+          "answer": "library"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
+        },
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "grade5",
+      "subject_id": "english",
+      "term_id": "term2",
+      "unit_id": "u2",
+      "lesson_id": "u2_s2_l1"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "5AP",
+      "lesson_id": "u2_s2_l1"
+    }
+  }
+}

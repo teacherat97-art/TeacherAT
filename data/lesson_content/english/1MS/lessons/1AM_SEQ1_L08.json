@@ -1,0 +1,364 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "1MS",
+    "level_name_ar": "السنة الأولى متوسط",
+    "level_name_en": "1st Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "العادات والتفضيلات",
+      "title_en": "Habits and Preferences"
+    },
+    "section": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "العادات والتفضيلات",
+      "title_en": "Habits and Preferences"
+    },
+    "lesson": {
+      "id": "1AM_SEQ1_L08",
+      "number": 8,
+      "number_in_section": 8,
+      "title": "Prepositions of Time: in, on, at",
+      "title_ar": "حروف الجر للزمن: in و on و at",
+      "canonical_title": "Prepositions of Time: in, on, at"
+    }
+  },
+  "objectives": [
+    "Choose at, on or in with common time expressions.",
+    "Use at with exact clock times and specific expressions such as at night and at the weekend.",
+    "Use on with days of the week and dates.",
+    "Use in with months, years, seasons, weeks and parts of the day.",
+    "Understand time information in a short routine text.",
+    "Ask and answer simple questions about when activities happen."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Prepositions of Time: in, on, at."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "Katrina wakes up at 7 o'clock every morning. She goes to school on weekdays, but she stays at home on Sundays. She likes reading books in the afternoon. Katrina always goes to bed early at night.",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "What time does Katrina wake up?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "When does she stay at home?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "When does she like reading books?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "at",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "exact clock times",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "specific time expressions",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "at 7 o'clock",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "at noon",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "at night",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "at the weekend",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "at weekends",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "on",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "days of the week",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "Using in, on and at to talk about time",
+          "speak_text": "Using in, on and at to talk about time"
+        }
+      ],
+      "subtitle": "Focus"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "Katrina's Routine",
+          "speak_text": "Katrina's Routine"
+        }
+      ],
+      "subtitle": "Reading"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Uses",
+          "text": "dates",
+          "speak_text": "dates"
+        },
+        {
+          "label": "Examples",
+          "text": "on Sunday",
+          "speak_text": "on Sunday"
+        },
+        {
+          "label": "Examples",
+          "text": "on weekdays",
+          "speak_text": "on weekdays"
+        },
+        {
+          "label": "Examples",
+          "text": "on Saturdays",
+          "speak_text": "on Saturdays"
+        },
+        {
+          "label": "Examples",
+          "text": "on May 1st",
+          "speak_text": "on May 1st"
+        },
+        {
+          "label": "Preposition",
+          "text": "in",
+          "speak_text": "in"
+        },
+        {
+          "label": "Uses",
+          "text": "years",
+          "speak_text": "years"
+        },
+        {
+          "label": "Uses",
+          "text": "months",
+          "speak_text": "months"
+        },
+        {
+          "label": "Uses",
+          "text": "weeks",
+          "speak_text": "weeks"
+        },
+        {
+          "label": "Uses",
+          "text": "seasons",
+          "speak_text": "seasons"
+        },
+        {
+          "label": "Uses",
+          "text": "parts of the day",
+          "speak_text": "parts of the day"
+        },
+        {
+          "label": "Examples",
+          "text": "in 2018",
+          "speak_text": "in 2018"
+        },
+        {
+          "label": "Examples",
+          "text": "in December",
+          "speak_text": "in December"
+        },
+        {
+          "label": "Examples",
+          "text": "in the first week of May",
+          "speak_text": "in the first week of May"
+        },
+        {
+          "label": "Examples",
+          "text": "in summer",
+          "speak_text": "in summer"
+        },
+        {
+          "label": "Examples",
+          "text": "in the morning",
+          "speak_text": "in the morning"
+        },
+        {
+          "label": "Examples",
+          "text": "in the afternoon",
+          "speak_text": "in the afternoon"
+        },
+        {
+          "label": "Examples",
+          "text": "in the evening",
+          "speak_text": "in the evening"
+        },
+        {
+          "label": "Contrast note",
+          "text": "Use 'at' for a precise point in time, 'on' for days and dates, and 'in' for longer periods and parts of the day.",
+          "speak_text": "Use 'at' for a precise point in time, 'on' for days and dates, and 'in' for longer periods and parts of the day."
+        }
+      ],
+      "subtitle": "Grammar"
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "Katrina's Routine",
+      "text_en": "Katrina wakes up at 7 o'clock every morning. She goes to school on weekdays, but she stays at home on Sundays. She likes reading books in the afternoon. Katrina always goes to bed early at night.",
+      "speakable": true
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Katrina wakes up at 7 o'clock every morning. She goes to school on weekdays, but she stays at home on Sundays. She likes reading books in the afternoon. Katrina always goes to bed early at night.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "What time does Katrina wake up?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "When does she stay at home?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "When does she like reading books?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Katrina wakes up ___ 7 o'clock every day.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "She goes to school ___ weekdays.",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "___ 9 o'clock",
+          "options": [
+            "in",
+            "on",
+            "at"
+          ],
+          "answer": "at"
+        },
+        {
+          "kind": "true_false",
+          "prompt": "We use 'on' with days.",
+          "answer": true
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: Katrina wakes up ___ 7 o'clock.",
+          "answer": "at",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "1MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq1",
+      "lesson_id": "1AM_SEQ1_L08"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "1MS",
+      "lesson_id": "1AM_SEQ1_L08"
+    }
+  }
+}

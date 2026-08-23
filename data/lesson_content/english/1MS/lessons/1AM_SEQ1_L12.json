@@ -1,0 +1,397 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "level": "1MS",
+    "level_name_ar": "السنة الأولى متوسط",
+    "level_name_en": "1st Middle",
+    "term": {
+      "id": "curriculum",
+      "number": 1,
+      "title_ar": "المنهج الكامل",
+      "title_en": "Complete Curriculum"
+    },
+    "sequence_or_unit": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "العادات والتفضيلات",
+      "title_en": "Habits and Preferences"
+    },
+    "section": {
+      "id": "seq1",
+      "order": 1,
+      "title_ar": "العادات والتفضيلات",
+      "title_en": "Habits and Preferences"
+    },
+    "lesson": {
+      "id": "1AM_SEQ1_L12",
+      "number": 12,
+      "number_in_section": 12,
+      "title": "Reading Comprehension",
+      "title_ar": "فهم المقروء",
+      "canonical_title": "Reading Comprehension"
+    }
+  },
+  "objectives": [
+    "Predict the topic of a text from visual clues.",
+    "Read and understand a paragraph about habits and preferences.",
+    "Identify explicit information about occupation, routines, frequency and preferences.",
+    "Classify activities according to time of day.",
+    "Recognize simple synonyms and opposites from context.",
+    "Reuse information from a text to complete an oral-style interview."
+  ],
+  "content_blocks": [
+    {
+      "type": "introduction",
+      "title_ar": "ابدأ الدرس",
+      "title_en": "Start Here",
+      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
+      "text_en": "Today you will study: Reading Comprehension."
+    },
+    {
+      "type": "structures",
+      "title_ar": "التراكيب والنماذج",
+      "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "What type of text is it?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "What is Ridha's occupation?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "Does Ridha get up early?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "How often does he watch movies?",
+          "meaning_ar": "",
+          "speakable": true
+        },
+        {
+          "text_en": "What does he prefer doing at weekends?",
+          "meaning_ar": "",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Instruction",
+          "text": "Look at the clues and predict the topic.",
+          "speak_text": "Look at the clues and predict the topic."
+        },
+        {
+          "label": "Focus",
+          "text": "a farmer",
+          "speak_text": "a farmer"
+        },
+        {
+          "label": "Focus",
+          "text": "farm work",
+          "speak_text": "farm work"
+        },
+        {
+          "label": "Focus",
+          "text": "daily habits",
+          "speak_text": "daily habits"
+        },
+        {
+          "label": "Focus",
+          "text": "free-time activities",
+          "speak_text": "free-time activities"
+        },
+        {
+          "label": "Focus",
+          "text": "preferences",
+          "speak_text": "preferences"
+        }
+      ],
+      "subtitle": "Before reading"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "",
+          "text": "Ridha's Habits and Preferences",
+          "speak_text": "Ridha's Habits and Preferences"
+        },
+        {
+          "label": "Occupation",
+          "text": "farmer",
+          "speak_text": "farmer"
+        },
+        {
+          "label": "Wake up time",
+          "text": "5 o'clock",
+          "speak_text": "5 o'clock"
+        },
+        {
+          "label": "Farm work",
+          "text": "cleans the barn",
+          "speak_text": "cleans the barn"
+        },
+        {
+          "label": "Farm work",
+          "text": "feeds the animals",
+          "speak_text": "feeds the animals"
+        },
+        {
+          "label": "Farm work",
+          "text": "milks the cows",
+          "speak_text": "milks the cows"
+        },
+        {
+          "label": "Afternoon",
+          "text": "meets his friend Malik",
+          "speak_text": "meets his friend Malik"
+        },
+        {
+          "label": "Afternoon",
+          "text": "has coffee with his friend",
+          "speak_text": "has coffee with his friend"
+        },
+        {
+          "label": "Evening",
+          "text": "sometimes watches movies",
+          "speak_text": "sometimes watches movies"
+        },
+        {
+          "label": "Evening",
+          "text": "goes to bed early",
+          "speak_text": "goes to bed early"
+        },
+        {
+          "label": "Weekend like",
+          "text": "shopping",
+          "speak_text": "shopping"
+        },
+        {
+          "label": "Weekend preference",
+          "text": "going to the cinema",
+          "speak_text": "going to the cinema"
+        }
+      ],
+      "subtitle": "Reading"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Journalist",
+          "text": "What's your occupation?",
+          "speak_text": "What's your occupation?"
+        },
+        {
+          "label": "Ridha",
+          "text": "I'm a farmer.",
+          "speak_text": "I'm a farmer."
+        },
+        {
+          "label": "Journalist",
+          "text": "What do you do on your farm?",
+          "speak_text": "What do you do on your farm?"
+        },
+        {
+          "label": "Ridha",
+          "text": "I clean the barn, feed the animals and milk the cows.",
+          "speak_text": "I clean the barn, feed the animals and milk the cows."
+        },
+        {
+          "label": "Journalist",
+          "text": "How often do you watch movies?",
+          "speak_text": "How often do you watch movies?"
+        },
+        {
+          "label": "Ridha",
+          "text": "I sometimes watch movies.",
+          "speak_text": "I sometimes watch movies."
+        },
+        {
+          "label": "Journalist",
+          "text": "What do you prefer doing at the weekend?",
+          "speak_text": "What do you prefer doing at the weekend?"
+        },
+        {
+          "label": "Ridha",
+          "text": "I prefer going to the cinema.",
+          "speak_text": "I prefer going to the cinema."
+        }
+      ],
+      "subtitle": "After reading"
+    },
+    {
+      "type": "language_focus",
+      "title_ar": "شرح الدرس",
+      "title_en": "Language Focus",
+      "items": [
+        {
+          "label": "Present simple",
+          "text": "Ridha gets up early.",
+          "speak_text": "Ridha gets up early."
+        },
+        {
+          "label": "Present simple",
+          "text": "He feeds the animals.",
+          "speak_text": "He feeds the animals."
+        },
+        {
+          "label": "Present simple",
+          "text": "He watches the news.",
+          "speak_text": "He watches the news."
+        },
+        {
+          "label": "Frequency",
+          "text": "He sometimes watches movies.",
+          "speak_text": "He sometimes watches movies."
+        },
+        {
+          "label": "Preference",
+          "text": "He prefers going to the cinema.",
+          "speak_text": "He prefers going to the cinema."
+        },
+        {
+          "label": "Time",
+          "text": "at five o'clock",
+          "speak_text": "at five o'clock"
+        },
+        {
+          "label": "Time",
+          "text": "in the afternoon",
+          "speak_text": "in the afternoon"
+        },
+        {
+          "label": "Time",
+          "text": "in the evening",
+          "speak_text": "in the evening"
+        },
+        {
+          "label": "Time",
+          "text": "at weekends",
+          "speak_text": "at weekends"
+        }
+      ],
+      "subtitle": "Language recycling"
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة",
+      "title_en": "Ridha's Habits and Preferences",
+      "text_en": "Ridha is a farmer. Every day, he gets up at five o'clock. First, he washes his face, has breakfast, brushes his teeth and gets ready for work. Then he cleans the barn, feeds the animals and milks the cows. After that, he has lunch, watches the news and rests. In the afternoon, he likes meeting his friend Malik and having coffee together. In the evening, he sometimes watches movies. He gets tired and goes to bed early. At weekends, Ridha loves shopping, but he prefers going to the cinema.",
+      "speakable": true
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "What type of text is it?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "What is Ridha's occupation?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "Does Ridha get up early?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "How often does he watch movies?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "What does he prefer doing at weekends?",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        },
+        {
+          "text_en": "wakes up",
+          "instruction": "اضغط للاستماع ثم أعد.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "mini_practice",
+      "title_ar": "تدريب قصير",
+      "title_en": "Mini Practice",
+      "items": [
+        {
+          "kind": "choice",
+          "prompt": "The text is mainly a...",
+          "options": [
+            "dialogue",
+            "paragraph",
+            "poem"
+          ],
+          "answer": "paragraph"
+        },
+        {
+          "kind": "true_false",
+          "prompt": "Ridha gets up early.",
+          "answer": true
+        },
+        {
+          "kind": "fill",
+          "prompt": "Complete the word: Ridha is a ___.",
+          "answer": "farmer",
+          "accepted_answers": []
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title_ar": "خلاصة الدرس",
+      "title_en": "Lesson Summary",
+      "items": [
+        {
+          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
+        },
+        {
+          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
+        },
+        {
+          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+        }
+      ]
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "1MS",
+      "subject_id": "english",
+      "term_id": "curriculum",
+      "unit_id": "seq1",
+      "lesson_id": "1AM_SEQ1_L12"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "1MS",
+      "lesson_id": "1AM_SEQ1_L12"
+    }
+  }
+}
