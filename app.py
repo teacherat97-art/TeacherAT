@@ -7,6 +7,7 @@ import os
 import re
 from pathlib import Path
 from typing import Any, Dict, List, Optional
+from types import SimpleNamespace
 from datetime import datetime, timedelta
 from io import BytesIO
 import logging
@@ -239,6 +240,86 @@ def load_lesson_content(grade_id: str, lesson_id: str) -> Optional[Dict[str, Any
 
 def lesson_content_available(grade_id: str) -> bool:
     return load_lesson_content_index(grade_id) is not None
+
+
+def canonical_curriculum_terms(grade_id: str) -> List[Dict[str, Any]]:
+    """Return the canonical JSON curriculum tree for one supported English grade."""
+    index = load_lesson_content_index(grade_id)
+    if not index:
+        return []
+    terms = index.get("terms") or []
+    return [term for term in terms if isinstance(term, dict)]
+
+
+def canonical_curriculum_term(grade_id: str, term_id: str) -> Optional[Dict[str, Any]]:
+    wanted = str(term_id or "").strip()
+    return next((term for term in canonical_curriculum_terms(grade_id) if str(term.get("term_id") or "") == wanted), None)
+
+
+def canonical_term_view_rows(grade) -> List[Dict[str, Any]]:
+    """Build grade-page term cards from static JSON, enriched with optional DB term IDs."""
+    rows = []
+    db_terms = {}
+    if getattr(grade, "id", None):
+        db_terms = {str(term.term_id): term for term in _grade_direct_terms(grade)}
+    for order, term in enumerate(canonical_curriculum_terms(grade.grade_id), start=1):
+        term_id = str(term.get("term_id") or "")
+        rows.append({
+            "term_id": term_id,
+            "term_order": int(term.get("term_order") or order),
+            "title_ar": term.get("title_ar") or f"الفصل {order}",
+            "title_en": term.get("title_en") or "",
+            "unit_count": len(term.get("units") or []),
+            "lesson_count": sum(len(unit.get("lessons") or []) for unit in (term.get("units") or [])),
+            "db_term": db_terms.get(term_id),
+        })
+    return rows
+
+
+CANONICAL_GRADE_META = {
+    "3AP": {"stage_key": "primary", "name_ar": "السنة الثالثة ابتدائي", "name_en": "Third Year Primary", "grade_order": 3},
+    "4AP": {"stage_key": "primary", "name_ar": "السنة الرابعة ابتدائي", "name_en": "Fourth Year Primary", "grade_order": 4},
+    "5AP": {"stage_key": "primary", "name_ar": "السنة الخامسة ابتدائي", "name_en": "Fifth Year Primary", "grade_order": 5},
+    "1MS": {"stage_key": "middle", "name_ar": "السنة الأولى متوسط", "name_en": "First Year Middle School", "grade_order": 1},
+    "2MS": {"stage_key": "middle", "name_ar": "السنة الثانية متوسط", "name_en": "Second Year Middle School", "grade_order": 2},
+    "3MS": {"stage_key": "middle", "name_ar": "السنة الثالثة متوسط", "name_en": "Third Year Middle School", "grade_order": 3},
+    "4MS": {"stage_key": "middle", "name_ar": "السنة الرابعة متوسط", "name_en": "Fourth Year Middle School", "grade_order": 4},
+}
+
+
+def canonical_grade_view(grade_id: str):
+    grade_id = normalize_student_grade(grade_id)
+    meta = CANONICAL_GRADE_META.get(grade_id)
+    if not meta or not lesson_content_available(grade_id):
+        return None
+    db_grade = ContentGrade.query.filter_by(grade_id=grade_id).first()
+    return SimpleNamespace(
+        id=db_grade.id if db_grade else None,
+        grade_id=grade_id,
+        stage_key=meta["stage_key"],
+        name_ar=(db_grade.name_ar if db_grade else meta["name_ar"]),
+        name_en=(db_grade.name_en if db_grade and db_grade.name_en else meta["name_en"]),
+        grade_order=(db_grade.grade_order if db_grade else meta["grade_order"]),
+        db_grade=db_grade,
+        is_canonical=True,
+    )
+
+
+def canonical_grade_rows_for_stage(stage_key: str):
+    rows = []
+    seen = set()
+    for grade_id, meta in CANONICAL_GRADE_META.items():
+        if meta["stage_key"] != stage_key or not lesson_content_available(grade_id):
+            continue
+        grade = canonical_grade_view(grade_id)
+        if grade:
+            rows.append(grade); seen.add(grade_id)
+    # Preserve DB-only grades/tracks without allowing them to hide canonical grades.
+    for db_grade in ContentGrade.query.filter_by(stage_key=stage_key).order_by(ContentGrade.grade_order.asc(), ContentGrade.id.asc()).all():
+        if db_grade.grade_id in seen:
+            continue
+        rows.append(SimpleNamespace(id=db_grade.id, grade_id=db_grade.grade_id, stage_key=db_grade.stage_key, name_ar=db_grade.name_ar, name_en=db_grade.name_en, grade_order=db_grade.grade_order, db_grade=db_grade, is_canonical=False))
+    return sorted(rows, key=lambda g: (int(getattr(g, "grade_order", 999) or 999), str(g.grade_id)))
 
 
 def _norm_title(value: Any) -> str:
@@ -1310,7 +1391,7 @@ def educational_games():
 
 @app.route("/games/english/<grade_id>")
 def english_games(grade_id):
-    if grade_id not in {"3AP", "4AP", "5AP", "1MS", "2MS", "3MS"}:
+    if grade_id not in {"3AP", "4AP", "5AP", "1MS", "2MS", "3MS", "4MS"}:
         return render_template("404.html", message="هذا المستوى غير متاح في ألعاب الإنجليزية حالياً.", alpha_state="try_again"), 404
 
     if (
@@ -1337,7 +1418,7 @@ def build_english_game_catalog(game_grade_id: str) -> Dict[str, Any]:
     Adding or replacing lesson JSON automatically feeds the same game engines;
     no per-lesson game code is required.
     """
-    grade_map = {"3AP": "grade3", "4AP": "grade4", "5AP": "grade5", "1MS": "middle1", "2MS": "middle2", "3MS": "middle3"}
+    grade_map = {"3AP": "grade3", "4AP": "grade4", "5AP": "grade5", "1MS": "middle1", "2MS": "middle2", "3MS": "middle3", "4MS": "middle4"}
     catalog_grade_id = grade_map.get(normalize_student_grade(game_grade_id), game_grade_id)
 
     # Final TeacherAT game content is stored separately from the educational-tool lessons.
@@ -1442,12 +1523,14 @@ def admin_access_offers():
         ("game", "english:1MS", "1MS", "ألعاب الإنجليزية — السنة الأولى متوسط"),
         ("game", "english:2MS", "2MS", "ألعاب الإنجليزية — السنة الثانية متوسط"),
         ("game", "english:3MS", "3MS", "ألعاب الإنجليزية — السنة الثالثة متوسط"),
+        ("game", "english:4MS", "4MS", "ألعاب الإنجليزية — السنة الرابعة متوسط"),
         ("tool", "3AP", "3AP", "الأداة التعليمية — السنة الثالثة ابتدائي"),
         ("tool", "4AP", "4AP", "الأداة التعليمية — السنة الرابعة ابتدائي"),
         ("tool", "5AP", "5AP", "الأداة التعليمية — السنة الخامسة ابتدائي"),
         ("tool", "1MS", "1MS", "الأداة التعليمية — السنة الأولى متوسط"),
         ("tool", "2MS", "2MS", "الأداة التعليمية — السنة الثانية متوسط"),
         ("tool", "3MS", "3MS", "الأداة التعليمية — السنة الثالثة متوسط"),
+        ("tool", "4MS", "4MS", "الأداة التعليمية — السنة الرابعة متوسط"),
     ]
     if request.method == "POST":
         resource_type = request.form.get("resource_type", "").strip()
@@ -2865,6 +2948,7 @@ def learn_lesson(lesson_id):
             games_url=lesson_content_games_url(lesson_content),
             legacy_lesson=lesson,
             can_access_premium=can_access_premium,
+            allowed_legacy_file_ids=legacy_allowed_file_ids(lesson),
             alpha_state="lesson",
         )
 
@@ -2879,27 +2963,7 @@ def learn_lesson(lesson_id):
 def protected_lesson_file(file_id):
     lesson_file = LessonFile.query.get_or_404(file_id)
     lesson = lesson_file.lesson
-    allowed = False
-    premium_required = lesson.access_type == "premium" and lesson_file.access_type == "premium"
-
-    if not premium_required:
-        allowed = True
-    elif current_user.is_authenticated and current_user.role == "admin":
-        allowed = True
-    elif current_user.is_authenticated and current_user.role == "teacher":
-        teacher = teacher_required()
-        allowed = bool(
-            teacher
-            and lesson.teacher_id is not None
-            and lesson.teacher_id == teacher.id
-        )
-    elif current_user.is_authenticated and current_user.role == "student" and current_user.student_profile:
-        grade_id = get_lesson_grade_id(lesson)
-        if student_can_access_grade(grade_id):
-            if lesson.teacher_id:
-                allowed = has_active_content_subscription(current_user.student_profile, lesson.teacher_id) or preserved_lesson_access(current_user.student_profile, lesson)
-            else:
-                allowed = has_any_active_content_subscription(current_user.student_profile)
+    allowed = _lesson_file_access_allowed(lesson_file)
 
     if not allowed:
         return render_template(
@@ -2965,6 +3029,8 @@ def admin_teacher_cv(teacher_id):
 def content_library():
     if current_user.role == "student" and current_user.student_profile:
         student_grade_id = normalize_student_grade(current_user.student_profile.grade)
+        if lesson_content_available(student_grade_id):
+            return redirect(url_for("content_canonical_grade", grade_id=student_grade_id))
         grade = ContentGrade.query.filter_by(grade_id=student_grade_id).first()
         if grade:
             return redirect(url_for("content_grade_terms", grade_db_id=grade.id))
@@ -2980,8 +3046,35 @@ def content_stage(stage_key):
     stage = stage_info(stage_key)
     if not stage:
         return render_template("404.html", message="لم يتم العثور على المرحلة.", alpha_state="try_again"), 404
-    grades = ContentGrade.query.filter_by(stage_key=stage_key).order_by(ContentGrade.grade_order.asc(), ContentGrade.id.asc()).all()
+    grades = canonical_grade_rows_for_stage(stage_key) if stage_key in {"primary", "middle"} else ContentGrade.query.filter_by(stage_key=stage_key).order_by(ContentGrade.grade_order.asc(), ContentGrade.id.asc()).all()
     return render_template("content_stage.html", stage=stage, stage_key=stage_key, grades=grades, **content_admin_context(), alpha_state="guide")
+
+
+@app.route("/content/grade-key/<grade_id>")
+@login_required
+def content_canonical_grade(grade_id):
+    grade = canonical_grade_view(grade_id)
+    access_error = require_grade_access(grade)
+    if access_error:
+        return access_error
+    canonical_terms = canonical_term_view_rows(grade)
+    return render_template("content_grade_terms.html", grade=grade, terms=[], canonical_terms=canonical_terms, has_lesson_content=True, **content_admin_context(), alpha_state="guide")
+
+
+@app.route("/content/grade-key/<grade_id>/term/<term_id>")
+@login_required
+def content_canonical_term(grade_id, term_id):
+    grade = canonical_grade_view(grade_id)
+    access_error = require_grade_access(grade)
+    if access_error:
+        return access_error
+    term = canonical_curriculum_term(grade.grade_id, term_id)
+    if not term:
+        return render_template("404.html", message="لم يتم العثور على الفصل.", alpha_state="try_again"), 404
+    db_grade = getattr(grade, "db_grade", None)
+    db_term = ContentTerm.query.filter_by(grade_id=db_grade.id, term_id=term_id, stream_id=None).first() if db_grade else None
+    db_subjects = ContentSubject.query.filter_by(term_id=db_term.id).order_by(ContentSubject.subject_order.asc()).all() if db_term else []
+    return render_template("content_canonical_term.html", grade=grade, term=term, db_term=db_term, db_subjects=db_subjects, **content_admin_context(), alpha_state="guide")
 
 
 @app.route("/content/foundation")
@@ -3019,8 +3112,18 @@ def content_grade_terms(grade_db_id):
             streams = [stream for stream in streams if stream.stream_id == current_user.student_profile.stream_id]
         return render_template("content_grade_streams.html", grade=grade, streams=streams, **content_admin_context(), alpha_state="guide")
 
+    if lesson_content_available(grade.grade_id):
+        canonical_terms = canonical_term_view_rows(grade)
+        return render_template(
+            "content_grade_terms.html", grade=grade, terms=[], canonical_terms=canonical_terms,
+            has_lesson_content=True, **content_admin_context(), alpha_state="guide"
+        )
+
     terms = _grade_direct_terms(grade)
-    return render_template("content_grade_terms.html", grade=grade, terms=terms, has_lesson_content=lesson_content_available(grade.grade_id), **content_admin_context(), alpha_state="guide")
+    return render_template(
+        "content_grade_terms.html", grade=grade, terms=terms, canonical_terms=[],
+        has_lesson_content=False, **content_admin_context(), alpha_state="guide"
+    )
 
 
 @app.route("/content/stream/<int:stream_id>")
@@ -3116,6 +3219,21 @@ def ensure_term_exam_unit(term_db_id, subject_id):
 @login_required
 def content_grade_term_subjects(grade_db_id, term_id):
     grade = ContentGrade.query.get_or_404(grade_db_id)
+    access_error = require_grade_access(grade)
+    if access_error:
+        return access_error
+
+    canonical_term = canonical_curriculum_term(grade.grade_id, term_id)
+    if canonical_term:
+        db_term = ContentTerm.query.filter_by(grade_id=grade.id, term_id=term_id, stream_id=None).first()
+        db_subjects = []
+        if db_term:
+            db_subjects = ContentSubject.query.filter_by(term_id=db_term.id).order_by(ContentSubject.subject_order.asc()).all()
+        return render_template(
+            "content_canonical_term.html", grade=grade, term=canonical_term, db_term=db_term,
+            db_subjects=db_subjects, **content_admin_context(), alpha_state="guide"
+        )
+
     term = ContentTerm.query.filter_by(grade_id=grade.id, term_id=term_id, stream_id=None).first()
     if not term:
         return render_template("404.html", message="لم يتم العثور على الفصل.", alpha_state="try_again"), 404
@@ -3134,6 +3252,90 @@ def content_subject_units(subject_id, term_id=None):
     units = ContentUnit.query.filter_by(subject_id=subject.id).order_by(ContentUnit.unit_order.asc()).all()
     units = [unit for unit in units if not is_exam_unit(unit)]
     return render_template("content_subject_units.html", grade=grade, stream=subject.term.stream, subject=subject, term=subject.term, units=units, **content_admin_context(), alpha_state="guide")
+
+
+def _db_english_subject_for_term(db_term):
+    if not db_term:
+        return None
+    subjects = ContentSubject.query.filter_by(term_id=db_term.id).order_by(ContentSubject.subject_order.asc()).all()
+    exact = [subject for subject in subjects if str(subject.subject_id or "").strip().lower() == "english"]
+    if exact:
+        return exact[0]
+    named = [subject for subject in subjects if "english" in _norm_title(subject.name_en)]
+    return named[0] if named else None
+
+
+def find_db_lesson_for_canonical(grade_id: str, curriculum: Dict[str, Any], lesson_id: str = ""):
+    """Attach legacy DB data only when a safely scoped match exists. Never broad-search other units."""
+    try:
+        normalized_grade = normalize_student_grade(grade_id)
+        grade = ContentGrade.query.filter_by(grade_id=normalized_grade).first()
+        if not grade:
+            return None
+        term_meta = (curriculum or {}).get("term") or {}
+        unit_meta = (curriculum or {}).get("sequence_or_unit") or {}
+        lesson_meta = (curriculum or {}).get("lesson") or {}
+        db_term = ContentTerm.query.filter_by(
+            grade_id=grade.id, term_id=str(term_meta.get("id") or ""), stream_id=None
+        ).first()
+        subject = _db_english_subject_for_term(db_term)
+        if not subject:
+            return None
+        units = [unit for unit in (subject.units or []) if not is_exam_unit(unit)]
+        unit_titles = {_norm_title(unit_meta.get("title_en")), _norm_title(unit_meta.get("title_ar"))} - {""}
+        by_title = [unit for unit in units if unit_titles & {_norm_title(unit.title_en), _norm_title(unit.title_ar)}]
+        unit_order = int(unit_meta.get("order") if unit_meta.get("order") is not None else -999)
+        by_order = [unit for unit in units if int(unit.unit_order or -998) == unit_order]
+        db_unit = (by_title or by_order or [None])[0]
+        if not db_unit:
+            return None
+        lessons = [lesson for lesson in (db_unit.lessons or []) if str(lesson.publish_status or "").strip().lower() == "published"]
+        lesson_titles = {_norm_title(lesson_meta.get("title")), _norm_title(lesson_meta.get("canonical_title")), _norm_title(lesson_meta.get("title_en")), _norm_title(lesson_meta.get("title_ar"))} - {""}
+        by_title = [lesson for lesson in lessons if lesson_titles & {_norm_title(lesson.title_en), _norm_title(lesson.title_ar)}]
+        lesson_number = lesson_meta.get("number") if lesson_meta.get("number") is not None else lesson_meta.get("number_in_section")
+        lesson_order = int(lesson_number if lesson_number is not None else -999)
+        by_order = [lesson for lesson in lessons if int(lesson.lesson_order or -998) == lesson_order]
+        return (by_title or by_order or [None])[0]
+    except (AttributeError, TypeError, ValueError):
+        return None
+
+
+def _lesson_file_access_allowed(lesson_file) -> bool:
+    """Single source of truth for supporting-resource access."""
+    if not lesson_file or not lesson_file.lesson:
+        return False
+    lesson = lesson_file.lesson
+    published = str(lesson.publish_status or "").strip().lower() == "published"
+    if current_user.is_authenticated and current_user.role == "admin":
+        return True
+    if current_user.is_authenticated and current_user.role == "teacher":
+        teacher = teacher_required()
+        return bool(teacher and lesson.teacher_id is not None and lesson.teacher_id == teacher.id)
+    if not published:
+        return False
+    premium_required = (str(lesson.access_type or "").lower() == "premium" or str(lesson_file.access_type or "").lower() == "premium")
+    if not premium_required:
+        return True
+    if current_user.is_authenticated and current_user.role == "student" and current_user.student_profile:
+        grade_id = get_lesson_grade_id(lesson)
+        if not student_can_access_grade(grade_id):
+            return False
+        if lesson.teacher_id:
+            return has_active_content_subscription(current_user.student_profile, lesson.teacher_id) or preserved_lesson_access(current_user.student_profile, lesson)
+        return has_any_active_content_subscription(current_user.student_profile)
+    return False
+
+
+def legacy_lesson_resource_access(lesson) -> bool:
+    if not lesson or str(lesson.publish_status or "").strip().lower() != "published":
+        return False
+    return any(_lesson_file_access_allowed(file) for file in (lesson.files or []))
+
+
+def legacy_allowed_file_ids(lesson):
+    if not lesson:
+        return set()
+    return {file.id for file in (lesson.files or []) if _lesson_file_access_allowed(file)}
 
 
 def canonical_lesson_rows_for_db_unit(unit):
@@ -3264,10 +3466,11 @@ def lesson_content_unit(grade_id: str, term_id: str, unit_id: str):
     if active_section_id and active_section_id not in {section["id"] for section in section_rows}:
         return render_template("404.html", message="لم يتم العثور على القسم المطلوب.", alpha_state="try_again"), 404
 
+    grade_db = ContentGrade.query.filter_by(grade_id=normalize_student_grade(grade_id)).first()
     return render_template(
         "lesson_content_unit.html", index=index, term=term, unit=unit,
-        grade_id=normalize_student_grade(grade_id), sections=section_rows,
-        active_section_id=active_section_id, alpha_state="guide"
+        grade_id=normalize_student_grade(grade_id), grade_db_id=grade_db.id if grade_db else None,
+        sections=section_rows, active_section_id=active_section_id, alpha_state="guide"
     )
 
 
@@ -3284,10 +3487,14 @@ def lesson_content_page(grade_id: str, term_id: str, unit_id: str, lesson_id: st
     term = cur.get("term") or {}; unit = cur.get("sequence_or_unit") or {}
     if str(term.get("id")) != term_id or str(unit.get("id")) != unit_id:
         return render_template("404.html", message="هوية الدرس لا تطابق مسار المنهج.", alpha_state="try_again"), 404
+    legacy_lesson = find_db_lesson_for_canonical(normalize_student_grade(grade_id), cur, lesson_id)
     return render_template(
         "lesson_content.html", lesson_content=payload,
         tool_url=lesson_content_tool_url(payload), games_url=lesson_content_games_url(payload),
-        legacy_lesson=None, alpha_state="lesson"
+        legacy_lesson=legacy_lesson,
+        can_access_premium=legacy_lesson_resource_access(legacy_lesson) if legacy_lesson else False,
+        allowed_legacy_file_ids=legacy_allowed_file_ids(legacy_lesson),
+        canonical_navigation=True, alpha_state="lesson"
     )
 
 

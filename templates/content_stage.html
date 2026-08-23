@@ -18,7 +18,7 @@
   {% if grades %}
   <div class="cards">
     {% for grade in grades %}
-    <a class="card magnetic" href="{{ url_for('content_grade_terms', grade_db_id=grade.id) }}">
+    <a class="card magnetic" href="{{ url_for('content_canonical_grade', grade_id=grade.grade_id) if grade.is_canonical else url_for('content_grade_terms', grade_db_id=grade.id) }}">
       <span class="lesson-label">📘 سنة دراسية</span>
       <h3>{{ grade.name_ar }}</h3>
       {% if grade.name_en %}<p dir="ltr">{{ grade.name_en }}</p>{% endif %}

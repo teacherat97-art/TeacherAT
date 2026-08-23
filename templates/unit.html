@@ -1,9 +1,9 @@
 {% extends "base.html" %}
-{% set title = unit.unit_title_ar %}
+{% set title = unit.unit_title_ar or unit.unit_title_en %}
 {% block content %}
 <section class="page-hero">
   <div>
-    <h1>{{ unit.unit_title_ar }}</h1>
+    <h1>{{ unit.unit_title_ar or unit.unit_title_en }}</h1>
     <p dir="ltr">{{ unit.unit_title_en }}</p>
   </div>
   
@@ -44,7 +44,7 @@
         </span>
       {% endif %}
 
-      <h3>{{ lesson.lesson_title_ar }}</h3>
+      <h3>{{ lesson.lesson_title_ar or lesson.lesson_title_en }}</h3>
 
       <p dir="ltr">
         {{ lesson.lesson_title_en }}

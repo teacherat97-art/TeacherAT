@@ -8,7 +8,7 @@
 <section class="section"><div class="game-grid">
 <div class="game-subject"><h2>🇬🇧 الإنجليزية</h2><p>ألعاب خاصة بالمستوى الدراسي.</p><div class="game-levels">
 {% if student_game_grade %}
-  {% if student_game_grade in ['3AP','4AP','5AP','1MS','2MS','3MS'] %}
+  {% if student_game_grade in ['3AP','4AP','5AP','1MS','2MS','3MS','4MS'] %}
     <a class="btn primary" href="{{ url_for('english_games', grade_id=student_game_grade) }}">{{ student_game_grade }}</a>
   {% else %}
     <span class="lesson-label">قريباً لمستواك</span>
@@ -20,6 +20,7 @@
   <a class="btn primary" href="{{ url_for('english_games', grade_id='1MS') }}">1MS</a>
   <a class="btn primary" href="{{ url_for('english_games', grade_id='2MS') }}">2MS</a>
   <a class="btn primary" href="{{ url_for('english_games', grade_id='3MS') }}">3MS</a>
+  <a class="btn primary" href="{{ url_for('english_games', grade_id='4MS') }}">4MS</a>
 {% endif %}
 </div></div>
 <div class="game-subject"><h2>🇫🇷 الفرنسية</h2><p>قسم الألعاب الفرنسية قيد الإعداد.</p><span class="lesson-label">قريباً</span></div>

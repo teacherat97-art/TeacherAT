@@ -34,7 +34,7 @@
   <p>يمكن إرفاق صور أو ملفات PDF أو صوت/فيديو لدعم نفس الدرس المبرمج؛ وهي ليست درسًا ثانيًا منفصلًا.</p>
   {% if legacy_lesson.files %}
     {% for file in legacy_lesson.files %}
-      {% if file.access_type == "free" or can_access_premium %}
+      {% if file.id in (allowed_legacy_file_ids or []) %}
       <div class="question-card">
         <h3>{{ file.title }}</h3>
         {% if file.file_type == "image" %}
@@ -58,7 +58,7 @@
 </div>
 {% endif %}
 <div class="panel lc-cta"><h2>هل أنت جاهز للتدرب؟</h2><p>انتقل إلى المورد المرتبط بنفس الدرس.</p><div class="hero-actions">{% if tool_url %}<a class="btn primary" href="{{ tool_url }}">الأداة التعليمية<br><small>Educational Tool</small></a>{% else %}<span class="btn ghost lc-unavailable" aria-disabled="true">الأداة التعليمية<br><small>غير متاحة لهذا الدرس حاليًا</small></span>{% endif %}{% if games_url %}<a class="btn primary" href="{{ games_url }}">الألعاب التعليمية<br><small>Educational Games</small></a>{% else %}<span class="btn ghost lc-unavailable" aria-disabled="true">الألعاب التعليمية<br><small>غير متاحة لهذا الدرس حاليًا</small></span>{% endif %}</div></div>
-{% if legacy_lesson %}<div class="hero-actions"><a class="btn ghost" href="{{ url_for('content_unit_lessons', unit_id=legacy_lesson.unit_id) }}">العودة إلى قائمة الدروس</a></div>{% else %}<div class="hero-actions"><a class="btn ghost" href="{{ url_for('lesson_content_unit', grade_id=cur.level, term_id=cur.term.id, unit_id=cur.sequence_or_unit.id, section=cur.section.id) if cur.section else url_for('lesson_content_unit', grade_id=cur.level, term_id=cur.term.id, unit_id=cur.sequence_or_unit.id) }}">العودة إلى قائمة الدروس</a></div>{% endif %}
+{% if canonical_navigation %}<div class="hero-actions"><a class="btn ghost" href="{{ url_for('lesson_content_unit', grade_id=cur.level, term_id=cur.term.id, unit_id=cur.sequence_or_unit.id, section=cur.section.id) if cur.section else url_for('lesson_content_unit', grade_id=cur.level, term_id=cur.term.id, unit_id=cur.sequence_or_unit.id) }}">العودة إلى قائمة الدروس</a></div>{% elif legacy_lesson %}<div class="hero-actions"><a class="btn ghost" href="{{ url_for('content_unit_lessons', unit_id=legacy_lesson.unit_id) }}">العودة إلى قائمة الدروس</a></div>{% else %}<div class="hero-actions"><a class="btn ghost" href="{{ url_for('lesson_content_unit', grade_id=cur.level, term_id=cur.term.id, unit_id=cur.sequence_or_unit.id, section=cur.section.id) if cur.section else url_for('lesson_content_unit', grade_id=cur.level, term_id=cur.term.id, unit_id=cur.sequence_or_unit.id) }}">العودة إلى قائمة الدروس</a></div>{% endif %}
 </div></section>
 <script>
 (function(){
