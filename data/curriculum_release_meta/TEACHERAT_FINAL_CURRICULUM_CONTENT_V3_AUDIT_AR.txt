@@ -1,0 +1,197 @@
+TeacherAT — FINAL CURRICULUM CONTENT V3 AUDIT (MASTER-VALIDATED)
+تقرير التدقيق النهائي للمحتوى التربوي
+
+1. Executive Summary
+====================
+الحالة النهائية: PASS FOR CONTENT / READY FOR WEBSITE RE-INTEGRATION
+مع متطلبات بصرية معلنة منفصلة: NEEDS SITE/VISUAL SUPPORT.
+
+تمت إعادة الجولة من النسخة السابقة غير V3، ثم أُجريت التصحيحات مع استعمال المراجع السبعة النهائية: 3AP, 4AP, 5AP, 1AM, 2AM, 3AM, 4AM.
+لم يتم تعديل الموقع أو Flask أو PostgreSQL أو Templates أو Navigation أو Git أو Vercel.
+
+2. Final Counts
+===============
+3AP: 39 Lesson / 39 Tool / 39 Games set
+4AP: 62 / 62 / 62
+5AP: 51 / 51 / 51
+1MS: 32 / 32 / 32
+2MS: 34 / 34 / 34
+3MS: 25 / 25 / 25
+4MS: 51 / 51 / 51
+TOTAL: 294 Lesson / 294 Tool / 294 Games set / 294 complete triples.
+
+3. Master Alignment
+===================
+- 3AP: 39/39 count and ordered titles aligned.
+- 4AP: 62/62 count and ordered titles aligned.
+- 5AP: 51/51 count and ordered titles aligned.
+- 1MS: 32/32 IDs/titles aligned.
+- 4MS: 51/51 IDs/titles aligned.
+- 2MS + 3MS: 28 Master headings are generic placeholders such as "Lesson 1" in portions of the references. The existing descriptive canonical titles were preserved rather than downgraded. This is a documented Master-title ambiguity, not a runtime/content defect.
+- Canonical title mismatches against explicit Master titles: 0.
+- Identity mismatches Lesson ↔ Tool ↔ Games: 0.
+- Fake Middle-School Sections: 0.
+
+4. Confirmed Defects Fixed
+==========================
+- Missing reading context repaired: 13 cases.
+- Missing/listening context repaired: 29 cases.
+- Master-exact 1MS listening games restored: 4 games.
+- Textbook/source-dependent student strings removed or rephrased: 10 final baseline cases; final remaining = 0.
+- Broken sentence frames repaired: 45.
+- Wrong/incorrect example TTS disabled: 43 targeted operations; final validator = 0 wrong-grammar TTS.
+- Generic Tool prompts revised: 1724.
+- Meta/designer phrases revised: 802.
+- Game catalog metadata fields canonicalized: 465.
+- Writing completeness repairs: 2 confirmed lessons.
+- Lesson-specific self-check pass: 870 initial objective-based revisions + additional title-specific refinement; final self-check phrases repeated >10 times = 0.
+- Tool-panel instructional speak_text disabled: 6540 values, keeping TTS focused on actual target English rather than study guidance.
+
+5. Reference Factual Correction
+===============================
+2MS — Silent Letters in English:
+The previous content used Tuesday as an example under pronounced d. Tuesday contains no letter d, so this item was removed from the d contrast. The Master still defines the lesson target as silent/pronounced d; only the factual example was corrected.
+Affected corrections: 4 strings + 1 Tool/Lesson item + 1 Game item.
+
+6. Reading / Listening Self-Containment
+=======================================
+Final unresolved text-dependent activities: 0.
+Final unresolved listening-dependent activities: 0.
+Activities saying "according to the text" now have a usable text/context.
+Listening games that require listening contain an explicit audio/TTS source.
+Known 1MS listening activities were re-aligned to the actual Master scripts rather than replaced with unrelated generic text.
+
+7. External Textbook Dependency
+===============================
+Final student-facing textbook/source dependency: 0.
+Source-dependent wording such as "كما ورد في الكتاب" / "صور الكتاب" was rephrased without changing the educational target.
+
+8. Visual Dependency Audit
+==========================
+True visual requirements retained: 35 requirement statements across 29 lessons.
+Status: NEEDS SITE/VISUAL SUPPORT.
+These are genuine curriculum objectives requiring image recognition/matching (mainly Primary, plus one 1MS lesson).
+No fake image URL, placeholder.png, TODO_IMAGE or broken visual asset was created.
+Student-facing prompts that could safely be converted to self-contained text were converted.
+See: VISUAL_SUPPORT_REQUIREMENTS.json.
+
+9. Tool Differentiation
+=======================
+Educational Tool remains a self-study layer, not a copy of the classroom Lesson.
+Generic prompts were reduced/reframed by lesson type, and self-checks were made objective/title-specific.
+Final frequency gate: 0 self-check sentence repeats more than 10 times.
+Core grammar/vocabulary/models may legitimately remain shared across Lesson and Tool because they are canonical educational content.
+
+10. TTS QA
+==========
+Arabic in English TTS: 0.
+Metadata/developer-note TTS: 0.
+Placeholder TTS: 0.
+Malformed-frame TTS: 0.
+Known wrong-grammar TTS: 0.
+Python/JSON serialization text in TTS: 0.
+
+11. Games QA
+============
+Exact duplicate visible options: 0.
+Answers outside options: 0.
+Ambiguous exact matching pairs: 0.
+Duplicate non-empty Game IDs within lesson: 0.
+Middle-school game definitions: 1MS=231, 2MS=200, 3MS=154, 4MS=306.
+Primary Games retain their existing schema where individual game IDs are not stored in the same way.
+Case/stress distinctions such as V/v or EN-joy/en-JOY are intentionally NOT treated as duplicates because capitalization/stress is the learning target.
+
+12. Arabic QA
+=============
+English-only values in *_ar: 0.
+Unsafe empty Arabic fields detected by final validator: 0.
+Arabic contamination in TTS: 0.
+
+13. Serialization / Content QA
+==============================
+Broken frames / stringified object representations: 0.
+Student-facing developer/meta notes detected by final validator: 0.
+Student-facing textbook dependency: 0.
+Malformed JSON: 0.
+
+14. Structural Integrity
+========================
+All referenced Lesson/Tool/Games files exist.
+All content hashes in grade indexes match their final payloads.
+Source mappings are preserved.
+Sequence is not converted into fake Section.
+Primary real Sections are preserved.
+
+Hierarchy observed:
+{
+  "3AP": {
+    "preliminary": 2,
+    "u1": 10,
+    "u2": 10,
+    "u3": 5,
+    "u4": 4,
+    "u5": 4,
+    "u6": 4
+  },
+  "4AP": {
+    "preliminary": 4,
+    "u1": 19,
+    "u2": 12,
+    "u3": 10,
+    "u4": 10,
+    "u5": 7
+  },
+  "5AP": {
+    "preliminary": 4,
+    "u1": 15,
+    "u2": 17,
+    "u3": 15
+  },
+  "1MS": {
+    "seq1": 15,
+    "seq2": 9,
+    "seq3": 8
+  },
+  "2MS": {
+    "seq1": 9,
+    "seq2": 7,
+    "seq3": 8,
+    "seq4": 10
+  },
+  "3MS": {
+    "seq1": 7,
+    "seq2": 6,
+    "seq3": 5,
+    "seq4": 7
+  },
+  "4MS": {
+    "seq1": 20,
+    "seq2": 16,
+    "seq3": 15
+  }
+}
+
+15. JSON Validation
+===================
+Final JSON files parsed: 892/892 PASS.
+This includes curriculum payloads, grade indexes, manifest, MASTER_ALIGNMENT_SUMMARY.json, and VISUAL_SUPPORT_REQUIREMENTS.json.
+
+16. Human Review / Ambiguity Notes
+==================================
+Content blockers requiring human decision: 0.
+Master title ambiguity notes: 28 (generic "Lesson N" headings in 2MS/3MS reference sections). Existing canonical descriptive titles were preserved.
+Site visual-support requirements: 35 statements / 29 lessons. These are not JSON defects and must be implemented in the website/visual layer if literal visual achievement is required.
+
+17. Site-only Requirements (NOT modified here)
+==============================================
+- Re-integrate this V3 content into the website by grade_id + lesson_id.
+- Keep English visible in navigation.
+- Fix free-content policy/Homepage/ownership/subscription separately.
+- Add real visual aids for VISUAL_SUPPORT_REQUIREMENTS.json where the curriculum objective requires images.
+- Do not expose Lesson Content as a free trial; only the selected Tool + Games sets are to be free in the next website pass, per the separate business requirement.
+
+18. Final Verdict
+=================
+PASS FOR CURRICULUM CONTENT.
+READY FOR WEBSITE RE-INTEGRATION, with declared NEEDS SITE/VISUAL SUPPORT items.
+No known unresolved text/listening/TTS/identity/JSON/game-answer blocker remains in this content package.

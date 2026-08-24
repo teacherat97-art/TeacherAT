@@ -1,0 +1,179 @@
+{
+  "workspace_schema_version": "teacherat_curriculum_release_v3_master_validated",
+  "workspace_name": "TeacherAT_FINAL_CURRICULUM_CONTENT_RELEASE_V3",
+  "extraction_source": "TeacherAT_FINAL_RELEASE_CANDIDATE(1).zip",
+  "extraction_date_utc": "2026-08-24T05:06:09+00:00",
+  "grades": [
+    {
+      "grade_id": "3AP",
+      "lesson_count": 39,
+      "tool_count": 39,
+      "games_set_count": 39,
+      "expected_lesson_count": 39
+    },
+    {
+      "grade_id": "4AP",
+      "lesson_count": 62,
+      "tool_count": 62,
+      "games_set_count": 62,
+      "expected_lesson_count": 62
+    },
+    {
+      "grade_id": "5AP",
+      "lesson_count": 51,
+      "tool_count": 51,
+      "games_set_count": 51,
+      "expected_lesson_count": 51
+    },
+    {
+      "grade_id": "1MS",
+      "lesson_count": 32,
+      "tool_count": 32,
+      "games_set_count": 32,
+      "expected_lesson_count": 32
+    },
+    {
+      "grade_id": "2MS",
+      "lesson_count": 34,
+      "tool_count": 34,
+      "games_set_count": 34,
+      "expected_lesson_count": 34
+    },
+    {
+      "grade_id": "3MS",
+      "lesson_count": 25,
+      "tool_count": 25,
+      "games_set_count": 25,
+      "expected_lesson_count": 25
+    },
+    {
+      "grade_id": "4MS",
+      "lesson_count": 51,
+      "tool_count": 51,
+      "games_set_count": 51,
+      "expected_lesson_count": 51
+    }
+  ],
+  "totals": {
+    "lessons": 294,
+    "tools": 294,
+    "games_sets": 294,
+    "game_definitions_with_ids": 891
+  },
+  "schema_notes": [
+    "Source paths and SHA-256 content fingerprints are metadata in grade indexes, not educational content.",
+    "Supporting uploads, database records, users, subscriptions, secrets, and runtime code are intentionally excluded.",
+    "Final refinement preserves curriculum identity while differentiating Lesson, Tool and Games pedagogical roles.",
+    "Arabic support is selective: all middle-school reading texts are translated; all 4MS structure/model items are translated; selected high-confidence support is added in 1MS–3MS."
+  ],
+  "identity_scope": "grade_id + lesson_id; game scope = grade_id + lesson_id + game_id",
+  "refinement_date_utc": "2026-08-24T05:30:00+00:00",
+  "refinement_policy": {
+    "lesson": "core_classroom_lesson",
+    "tool": "guided_independent_self_study",
+    "games": "reinforcement_and_mastery",
+    "identity_key": "grade_id + lesson_id",
+    "website_modified": false
+  },
+  "future_site_integration_requirement": "Show English explicitly in navigation: Grade → Term → English → Unit/Sequence → real Section if any → Lesson.",
+  "defect_correction_date_utc": "2026-08-24T06:01:09.224462+00:00",
+  "defect_correction_policy": "targeted_correction_preserve_curriculum_identity",
+  "content_status": "FINAL_CONTENT_MASTER_VALIDATED_READY_FOR_SITE_REINTEGRATION_WITH_VISUAL_REQUIREMENTS",
+  "release_hardening": {
+    "date": "2026-08-24",
+    "scope": "curriculum_content_only",
+    "identity_key": "grade_id + lesson_id",
+    "notes": [
+      "Student-facing developer/generation notes removed where detected.",
+      "Pronunciation serialization defects normalized into structured educational content.",
+      "Arabic UI fields normalized to avoid English-only or unsafe empty values.",
+      "4MS pronunciation lessons refocused on their phonological targets while preserving Master identity and scope.",
+      "Validation results are recorded in TEACHERAT_FINAL_RELEASE_CONTENT_AUDIT_AR.txt."
+    ]
+  },
+  "final_validation": {
+    "status": "PASS_FOR_CONTENT_WITH_DECLARED_SITE_VISUAL_REQUIREMENTS",
+    "lesson_count": 294,
+    "tool_count": 294,
+    "games_set_count": 294,
+    "complete_triples": 294,
+    "json_parse_failures": 0,
+    "identity_mismatches": 0,
+    "canonical_title_mismatches": 0,
+    "textbook_dependencies": 0,
+    "broken_frames_or_repr": 0,
+    "arabic_tts": 0,
+    "metadata_tts": 0,
+    "placeholder_tts": 0,
+    "wrong_grammar_tts": 0,
+    "exact_duplicate_game_options": 0,
+    "answers_outside_options": 0,
+    "ambiguous_matching": 0,
+    "unresolved_text_dependencies": 0,
+    "unresolved_listening_dependencies": 0,
+    "unsafe_empty_ar": 0,
+    "english_only_ar": 0,
+    "self_check_repetition_over_10": 0,
+    "master_title_placeholders_preserved": 28,
+    "visual_support_requirements": 35
+  },
+  "validation_note": "V3 performs structural validation and targeted content-dependency/TTS/metadata hardening. Master-level semantic claims are not marked PASS unless directly verifiable from supplied workspace evidence.",
+  "v3_metrics": {
+    "generic_tool_prompts_revised": 1724,
+    "meta_designer_phrases_revised": 802,
+    "generic_tool_lines_revised": 342,
+    "generic_self_checks_revised": 769,
+    "meta_tts_disabled": 427,
+    "textbook_dependent_strings_fixed": 7,
+    "game_catalog_metadata_fields_fixed": 465,
+    "missing_listening_context_fixed": 29,
+    "known_listening_games_rebuilt": 4,
+    "malformed_frame_tts_disabled": 228,
+    "missing_text_context_fixed": 13,
+    "malformed_frames_fixed": 45,
+    "wrong_grammar_tts_disabled": 43,
+    "writing_completeness_defects_fixed": 2
+  },
+  "v3_human_review_count": 0,
+  "v3_visual_support_items": 35,
+  "master_references_used": [
+    "3AP",
+    "4AP",
+    "5AP",
+    "1AM",
+    "2AM",
+    "3AM",
+    "4AM"
+  ],
+  "master_specific_metrics": {
+    "master_listening_games_restored": 4,
+    "reference_factual_tuesday_d_strings_fixed": 4,
+    "reference_factual_tuesday_d_items_removed": 1,
+    "reference_factual_tuesday_d_game_items_removed": 1,
+    "lesson_specific_self_checks_revised": 870,
+    "tool_panel_instruction_tts_disabled": 6540
+  },
+  "master_validation": {
+    "references": [
+      "3AP",
+      "4AP",
+      "5AP",
+      "1AM",
+      "2AM",
+      "3AM",
+      "4AM"
+    ],
+    "lesson_counts_match": true,
+    "canonical_title_mismatches": 0,
+    "master_title_placeholder_notes": 28,
+    "identity_mismatches": 0,
+    "fake_middle_school_sections": 0,
+    "visual_support_requirements": 35,
+    "visual_support_lessons": 29,
+    "reference_factual_corrections": [
+      "2MS Silent Letters: removed Tuesday as an example of pronounced d because Tuesday contains no letter d."
+    ]
+  },
+  "final_report": "TEACHERAT_FINAL_CURRICULUM_CONTENT_V3_AUDIT_AR.txt",
+  "supersedes_report": "TEACHERAT_FINAL_RELEASE_CONTENT_AUDIT_AR.txt"
+}

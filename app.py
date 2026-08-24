@@ -402,14 +402,22 @@ def _canonical_trial_rows(grade_id: str) -> List[Dict[str, Any]]:
     meaningful = [r for r in rows if str(r.get("unit_id") or "").lower() not in {"preliminary", "intro"} and "get ready" not in str(r.get("title_en") or "").lower()]
     return meaningful if len(meaningful) >= 6 else rows
 
-def free_trial_lesson_ids(grade_id: str, kind: str) -> List[str]:
+def free_trial_lesson_ids(grade_id: str, kind: str = "tool") -> List[str]:
+    """Return the same two stable daily lesson identities for Tool and Games.
+
+    Curriculum Lesson Content is deliberately excluded from the free-trial product.
+    """
     grade_id = normalize_student_grade(grade_id)
+    if kind not in {"tool", "game"}:
+        return []
     rows = _canonical_trial_rows(grade_id)
     day = datetime.utcnow().date().isoformat()
-    ranked = sorted((r for r in rows if r.get("lesson_id")), key=lambda r: hashlib.sha256(f"TeacherAT|{day}|{grade_id}|{kind}|{r.get('lesson_id')}".encode("utf-8")).hexdigest())
+    ranked = sorted((r for r in rows if r.get("lesson_id")), key=lambda r: hashlib.sha256(f"TeacherAT|{day}|{grade_id}|{r.get('lesson_id')}".encode("utf-8")).hexdigest())
     return [str(r.get("lesson_id")) for r in ranked[:2]]
 
 def is_free_trial_item(kind: str, grade_id: str, lesson_id: str) -> bool:
+    if kind not in {"tool", "game"}:
+        return False
     return str(lesson_id or "") in free_trial_lesson_ids(grade_id, kind)
 
 def _trial_card(grade_id: str, lesson_id: str, kind: str) -> Optional[Dict[str, Any]]:
@@ -417,8 +425,9 @@ def _trial_card(grade_id: str, lesson_id: str, kind: str) -> Optional[Dict[str, 
     if not payload:
         return None
     cur = payload.get("curriculum") or {}; term = cur.get("term") or {}; unit = cur.get("sequence_or_unit") or {}
-    title = payload.get("title_en") or payload.get("lesson_title_en") or lesson_id
-    title_ar = payload.get("title_ar") or payload.get("lesson_title_ar") or ""
+    lesson_meta = cur.get("lesson") or {}
+    title = lesson_meta.get("canonical_title") or lesson_meta.get("title") or lesson_id
+    title_ar = lesson_meta.get("title_ar") or ""
     if kind == "lesson":
         href = url_for("lesson_content_page", grade_id=grade_id, term_id=str(term.get("id")), unit_id=str(unit.get("id")), lesson_id=lesson_id)
     elif kind == "tool":
@@ -431,11 +440,13 @@ def homepage_free_trials() -> List[Dict[str, Any]]:
     names = {"3AP":"السنة الثالثة ابتدائي","4AP":"السنة الرابعة ابتدائي","5AP":"السنة الخامسة ابتدائي","1MS":"السنة الأولى متوسط","2MS":"السنة الثانية متوسط","3MS":"السنة الثالثة متوسط","4MS":"السنة الرابعة متوسط"}
     result=[]
     for grade_id in FREE_TRIAL_GRADES:
-        group={"grade_id":grade_id,"name_ar":names[grade_id],"lessons":[],"tools":[],"games":[]}
-        for kind,key in (("lesson","lessons"),("tool","tools"),("game","games")):
-            for lesson_id in free_trial_lesson_ids(grade_id,kind):
-                card=_trial_card(grade_id,lesson_id,kind)
-                if card: group[key].append(card)
+        group={"grade_id":grade_id,"name_ar":names[grade_id],"tools":[],"games":[]}
+        # Tool and Games are coupled to the exact same two lesson identities.
+        for lesson_id in free_trial_lesson_ids(grade_id, "tool"):
+            tool_card=_trial_card(grade_id,lesson_id,"tool")
+            game_card=_trial_card(grade_id,lesson_id,"game")
+            if tool_card: group["tools"].append(tool_card)
+            if game_card: group["games"].append(game_card)
         result.append(group)
     return result
 
@@ -1449,30 +1460,17 @@ def google_site_verification():
 
 @app.route("/")
 def home():
-    # Existing teacher-authored free lessons are preserved, while canonical
-    # TeacherAT trials rotate deterministically every day for all seven grades.
-    free_lessons = (
-        ContentLesson.query
-        .filter_by(access_type="free", publish_status="published")
-        .order_by(ContentLesson.created_at.desc())
-        .limit(3)
-        .all()
-    )
+    # Public trials contain Educational Tools + Games only; Lesson Content remains private.
     return render_template(
-        "home.html", free_lessons=free_lessons, free_trial_groups=homepage_free_trials(),
+        "home.html", free_trial_groups=homepage_free_trials(),
         educational_price=CONTENT_SUBSCRIPTION_PRICE_DZD, alpha_state="welcome"
     )
 
 
 @app.route("/free-lessons")
 def free_lessons():
-    lessons = (
-        ContentLesson.query
-        .filter_by(access_type="free", publish_status="published")
-        .order_by(ContentLesson.created_at.desc())
-        .all()
-    )
-    return render_template("free_lessons.html", lessons=lessons, alpha_state="lesson")
+    # Backward-compatible URL: trials are Tools/Games, never Lesson Content.
+    return redirect(url_for("home", _anchor="free-trials"), code=302)
 
 
 @app.route("/tool")
@@ -2972,92 +2970,42 @@ def admin_view_lesson(lesson_id):
 
 @app.route("/learn/lesson/<int:lesson_id>")
 def learn_lesson(lesson_id):
-
+    """Private Lesson/Course content: owner/admin or a preserved explicit legacy entitlement only."""
     lesson = ContentLesson.query.get_or_404(lesson_id)
-
     lesson_grade_id = get_lesson_grade_id(lesson)
 
-    if current_user.is_authenticated and current_user.role == "student" and not student_can_access_grade(lesson_grade_id):
-        return render_template(
-            "404.html",
-            message="هذا الدرس لا ينتمي إلى مستواك الدراسي.",
-            alpha_state="locked"
-        ), 403
-
     can_access_premium = False
-
-    if lesson.access_type == "free":
-        can_access_premium = True
-
-    elif current_user.is_authenticated:
-
+    if current_user.is_authenticated:
         if current_user.role == "admin":
             can_access_premium = True
-
         elif current_user.role == "teacher":
             teacher = teacher_required()
+            can_access_premium = bool(teacher and lesson.teacher_id is not None and lesson.teacher_id == teacher.id)
+        elif current_user.role == "student":
+            profile = current_user.student_profile
             can_access_premium = bool(
-                teacher
-                and lesson.teacher_id is not None
-                and lesson.teacher_id == teacher.id
+                profile
+                and student_can_access_grade(lesson_grade_id)
+                and preserved_lesson_access(profile, lesson)
             )
 
-        elif current_user.role == "student":
-
-            profile = current_user.student_profile
-
-            if profile and student_can_access_grade(lesson_grade_id):
-                if lesson.teacher_id:
-                    can_access_premium = has_active_content_subscription(profile, lesson.teacher_id) or preserved_lesson_access(profile, lesson)
-                else:
-                    # Premium content owned by TeacherAT itself (no teacher_id)
-                    # is available once the student has any active teacher
-                    # content subscription.
-                    can_access_premium = has_any_active_content_subscription(profile)
-
-    if lesson.access_type == "premium" and not can_access_premium:
-        if not current_user.is_authenticated:
-            return render_template(
-                "page.html",
-                title="هذا الدرس خاص بالمشتركين",
-                content="سجّل الدخول أو أنشئ حساب تلميذ للاشتراك وفتح المحتوى الكامل.",
-                action_url=url_for("login"),
-                action_label="تسجيل الدخول",
-                alpha_state="locked",
-            ), 403
-
-        if current_user.role == "student" and lesson.teacher_id:
-            return render_template(
-                "page.html", title="هذا الدرس خاص بصاحب المحتوى",
-                content="اشتراك الأدوات والألعاب لا يفتح الدروس الخاصة بالأستاذ. جرّب الدروس المجانية المتاحة من الصفحة الرئيسية.",
-                action_url=url_for("home"), action_label="الدروس المجانية", alpha_state="locked"
-            ), 403
-
+    if not can_access_premium:
         return render_template(
-            "404.html",
-            message="هذا الدرس متاح للمشتركين فقط.",
+            "page.html", title="هذا الدرس خاص بصاحب المحتوى",
+            content="الدروس والدورات ليست ضمن اشتراك الأدوات والألعاب ولا ضمن التجربة المجانية.",
+            action_url=url_for("home") + "#free-trials", action_label="جرّب الأدوات والألعاب المجانية",
             alpha_state="locked"
         ), 403
 
     lesson_content = resolve_lesson_content_for_db_lesson(lesson)
     if lesson_content:
         return render_template(
-            "lesson_content.html",
-            lesson_content=lesson_content,
-            tool_url=lesson_content_tool_url(lesson_content),
-            games_url=lesson_content_games_url(lesson_content),
-            legacy_lesson=lesson,
-            can_access_premium=can_access_premium,
-            allowed_legacy_file_ids=legacy_allowed_file_ids(lesson),
-            alpha_state="lesson",
+            "lesson_content.html", lesson_content=lesson_content,
+            tool_url=lesson_content_tool_url(lesson_content), games_url=lesson_content_games_url(lesson_content),
+            legacy_lesson=lesson, can_access_premium=True,
+            allowed_legacy_file_ids=legacy_allowed_file_ids(lesson), alpha_state="lesson",
         )
-
-    return render_template(
-        "learn_lesson.html",
-        lesson=lesson,
-        can_access_premium=can_access_premium,
-        alpha_state="lesson"
-    )
+    return render_template("learn_lesson.html", lesson=lesson, can_access_premium=True, alpha_state="lesson")
 
 @app.route("/lesson-file/<int:file_id>")
 def protected_lesson_file(file_id):
@@ -3130,7 +3078,7 @@ def content_library():
     if current_user.role == "student":
         return render_template(
             "page.html", title="الدروس والدورات منفصلة عن الاشتراك",
-            content="اشتراك 1000 دج يخص الأدوات التعليمية والألعاب فقط. جرّب الدروس المجانية من الصفحة الرئيسية.",
+            content="اشتراك 1000 دج يخص الأدوات التعليمية والألعاب فقط. جرّب الأدوات والألعاب المجانية من الصفحة الرئيسية.",
             action_url=url_for("home"), action_label="العودة إلى الرئيسية", alpha_state="locked"
         ), 403
     return render_template("content.html", **content_admin_context(), alpha_state="guide")
@@ -3416,28 +3364,18 @@ def find_db_lesson_for_canonical(grade_id: str, curriculum: Dict[str, Any], less
 
 
 def _lesson_file_access_allowed(lesson_file) -> bool:
-    """Single source of truth for supporting-resource access."""
+    """Supporting files inherit private Lesson/Course authorization; no free/public bypass."""
     if not lesson_file or not lesson_file.lesson:
         return False
     lesson = lesson_file.lesson
-    published = str(lesson.publish_status or "").strip().lower() == "published"
     if current_user.is_authenticated and current_user.role == "admin":
         return True
     if current_user.is_authenticated and current_user.role == "teacher":
         teacher = teacher_required()
         return bool(teacher and lesson.teacher_id is not None and lesson.teacher_id == teacher.id)
-    if not published:
-        return False
-    premium_required = (str(lesson.access_type or "").lower() == "premium" or str(lesson_file.access_type or "").lower() == "premium")
-    if not premium_required:
-        return True
     if current_user.is_authenticated and current_user.role == "student" and current_user.student_profile:
         grade_id = get_lesson_grade_id(lesson)
-        if not student_can_access_grade(grade_id):
-            return False
-        if lesson.teacher_id:
-            return has_active_content_subscription(current_user.student_profile, lesson.teacher_id) or preserved_lesson_access(current_user.student_profile, lesson)
-        return has_any_active_content_subscription(current_user.student_profile)
+        return bool(student_can_access_grade(grade_id) and preserved_lesson_access(current_user.student_profile, lesson))
     return False
 
 
@@ -3535,8 +3473,6 @@ def _lesson_content_access_denied(grade_id: str):
 
 def can_access_canonical_lesson(grade_id: str, lesson_id: str, legacy_lesson=None):
     grade_id = normalize_student_grade(grade_id)
-    if is_free_trial_item("lesson", grade_id, lesson_id):
-        return True, "free_trial"
     if current_user.is_authenticated and current_user.role == "admin":
         return True, "admin"
     if current_user.is_authenticated and current_user.role == "teacher":
@@ -3611,8 +3547,8 @@ def lesson_content_page(grade_id: str, term_id: str, unit_id: str, lesson_id: st
     if not allowed:
         return render_template(
             "page.html", title="هذا الدرس خاص بصاحب المحتوى",
-            content="الدروس والدورات ليست ضمن اشتراك الأدوات والألعاب. يمكنك تجربة الدروس المجانية من الصفحة الرئيسية.",
-            action_url=url_for("home"), action_label="العودة إلى التجارب المجانية", alpha_state="locked"
+            content="الدروس والدورات خاصة بصاحب المحتوى وليست ضمن اشتراك الأدوات والألعاب. يمكنك تجربة أدوات وألعاب مجانية من الصفحة الرئيسية.",
+            action_url=url_for("home") + "#free-trials", action_label="العودة إلى التجارب المجانية", alpha_state="locked"
         ), 403
     return render_template(
         "lesson_content.html", lesson_content=payload,

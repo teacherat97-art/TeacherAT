@@ -1,9 +1,9 @@
 {
-  "schema_version": "teacherat_middle_games_v1",
+  "schema_version": "teacherat_games_catalog_v4_master_validated",
   "grade_id": "3MS",
   "lessons": [
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Me, My Abilities, My Interests and My Personality",
       "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
@@ -86,7 +86,7 @@
                 "answer": "can't"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which question is correctly formed with can?",
                 "options": [
                   "Can Ali sing?",
                   "Ali can sing?",
@@ -304,7 +304,7 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Me, My Abilities, My Interests and My Personality",
       "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
@@ -656,7 +656,7 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Me, My Abilities, My Interests and My Personality",
       "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
@@ -822,7 +822,7 @@
                 "answer": "am travelling"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which sentence uses the present continuous correctly?",
                 "options": [
                   "She is washing the clothes.",
                   "She are washing the clothes.",
@@ -891,8 +891,8 @@
           "id": "g4",
           "type": "fill_in_the_blank",
           "title": "Complete the Action",
-          "instruction": "Complete each item with the correct answer.",
-          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
+          "instruction": "Read this short script, then complete the challenge: “put out the fire work on a school project”",
+          "instruction_ar": "اقرأ النص القصير المعروض، ثم أنجز التحدي اعتمادًا على معلوماته.",
           "engine": "fill",
           "play_data": {
             "rounds": [
@@ -931,8 +931,8 @@
           "id": "g5",
           "type": "error_recognition",
           "title": "Fix the Continuous",
-          "instruction": "Find the mistake and write the correct form.",
-          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
+          "instruction": "Read this short script, then complete the challenge: “put out the fire work on a school project”",
+          "instruction_ar": "اقرأ النص القصير المعروض، ثم أنجز التحدي اعتمادًا على معلوماته.",
           "engine": "fill",
           "play_data": {
             "rounds": [
@@ -1061,7 +1061,7 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Me, My Abilities, My Interests and My Personality",
       "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
@@ -1402,7 +1402,7 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Me, My Abilities, My Interests and My Personality",
       "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
@@ -1735,7 +1735,7 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Me, My Abilities, My Interests and My Personality",
       "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
@@ -2062,7 +2062,7 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Me, My Abilities, My Interests and My Personality",
       "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
@@ -2142,8 +2142,8 @@
           "id": "g2",
           "type": "multiple_choice",
           "title": "Find It in the Text",
-          "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
+          "instruction": "Read this text before you answer: “Maya Carter is a well-known American television presenter. Millions of viewers follow her weekly programme. She lives in Los Angeles and often travels for her work. Maya was born in a small town in 1962. Her family had little money, and she spent much of her childhood with her grandmother. She was a clever child and learned to read at an early age. As a teenager, Maya worked hard at school. At eighteen, she received financial help to continue her studies at university. She studied communication and also worked at a local radio station. These early experiences helped her begin a successful career in the media.”",
+          "instruction_ar": "اقرأ النص المعروض أولًا، ثم أجب عن الأسئلة اعتمادًا عليه.",
           "engine": "choice",
           "play_data": {
             "rounds": [
@@ -2364,7 +2364,7 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq2",
       "unit_title_en": "Me and Lifestyles",
       "unit_title_ar": "أنا وأنماط الحياة",
@@ -2775,7 +2775,7 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq2",
       "unit_title_en": "Me and Lifestyles",
       "unit_title_ar": "أنا وأنماط الحياة",
@@ -3150,7 +3150,7 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq2",
       "unit_title_en": "Me and Lifestyles",
       "unit_title_ar": "أنا وأنماط الحياة",
@@ -3485,7 +3485,7 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq2",
       "unit_title_en": "Me and Lifestyles",
       "unit_title_ar": "أنا وأنماط الحياة",
@@ -3970,7 +3970,7 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq2",
       "unit_title_en": "Me and Lifestyles",
       "unit_title_ar": "أنا وأنماط الحياة",
@@ -4387,7 +4387,7 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq2",
       "unit_title_en": "Me and Lifestyles",
       "unit_title_ar": "أنا وأنماط الحياة",
@@ -4483,8 +4483,8 @@
           "id": "g3",
           "type": "multiple_choice",
           "title": "Reading Detective",
-          "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
+          "instruction": "Read this text before you answer: “A long time ago, everyday life was very different from life today. Many people travelled on foot or in horse-drawn coaches, while modern travellers commonly use cars, trains and planes. Families often washed clothes by hand or near a water source, whereas washing machines now make this task easier. People also grew much of their own food and usually ate simple, natural meals. Today, technology saves time and provides comfort, although modern lifestyles can include more processed food and less traditional ways of living. Progress has made many daily tasks easier, but memories of simpler family life can still be valuable.”",
+          "instruction_ar": "اقرأ النص المعروض أولًا، ثم أجب عن الأسئلة اعتمادًا عليه.",
           "engine": "choice",
           "play_data": {
             "rounds": [
@@ -4498,7 +4498,7 @@
                 "answer": "They farmed their land."
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Choose the answer supported by the text.",
                 "options": [
                   "coach",
                   "plane",
@@ -4677,7 +4677,7 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term2",
       "unit_id": "seq3",
       "unit_title_en": "Me and the Scientific World",
       "unit_title_ar": "أنا والعالم العلمي",
@@ -4698,8 +4698,8 @@
           "id": "was_or_were",
           "type": "multiple_choice",
           "title": "Was or Were?",
-          "instruction": "Choose the correct auxiliary.",
-          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
+          "instruction": "Read this short script, then complete the challenge: “Yesterday at 4 p.m., Amine ___ his science lesson. The pupils ___ in the laboratory. While Lina ___ physics, her friends were studying maths. ___ you watching a documentary when the electricity went off? He repaired the device. They read science magazines.”",
+          "instruction_ar": "اقرأ النص القصير المعروض، ثم أنجز التحدي اعتمادًا على معلوماته.",
           "engine": "choice",
           "play_data": {
             "rounds": [
@@ -4802,8 +4802,8 @@
           "id": "ing_match",
           "type": "matching",
           "title": "Verb-ing Match",
-          "instruction": "Match each verb with its -ing form.",
-          "instruction_ar": "طابق كل عنصر بما يناسبه اعتمادًا على محتوى الدرس.",
+          "instruction": "Read this short script, then complete the challenge: “Yesterday at 4 p.m., Amine ___ his science lesson. The pupils ___ in the laboratory. While Lina ___ physics, her friends were studying maths. ___ you watching a documentary when the electricity went off? He repaired the device. They read science magazines.”",
+          "instruction_ar": "اقرأ النص القصير المعروض، ثم أنجز التحدي اعتمادًا على معلوماته.",
           "engine": "matching",
           "play_data": {
             "pairs": [
@@ -4838,8 +4838,8 @@
           "id": "past_continuous_detective",
           "type": "true_false",
           "title": "Past Continuous Detective",
-          "instruction": "Decide whether each sentence is correctly formed. Complete it as a game challenge.",
-          "instruction_ar": "حدد إن كانت العبارة صحيحة أم خاطئة اعتمادًا على الدرس.",
+          "instruction": "Read this short script, then complete the challenge: “Yesterday at 4 p.m., Amine ___ his science lesson. The pupils ___ in the laboratory. While Lina ___ physics, her friends were studying maths. ___ you watching a documentary when the electricity went off? He repaired the device. They read science magazines.”",
+          "instruction_ar": "اقرأ النص القصير المعروض، ثم أنجز التحدي اعتمادًا على معلوماته.",
           "engine": "true_false",
           "play_data": {
             "rounds": [
@@ -4870,8 +4870,8 @@
           "id": "time_machine",
           "type": "fill_in_the_blank",
           "title": "What Were They Doing?",
-          "instruction": "Complete each sentence in the past continuous.",
-          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
+          "instruction": "Read this short script, then complete the challenge: “Yesterday at 4 p.m., Amine ___ his science lesson. The pupils ___ in the laboratory. While Lina ___ physics, her friends were studying maths. ___ you watching a documentary when the electricity went off? He repaired the device. They read science magazines.”",
+          "instruction_ar": "اقرأ النص القصير المعروض، ثم أنجز التحدي اعتمادًا على معلوماته.",
           "engine": "fill",
           "play_data": {
             "rounds": [
@@ -4918,7 +4918,7 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term2",
       "unit_id": "seq3",
       "unit_title_en": "Me and the Scientific World",
       "unit_title_ar": "أنا والعالم العلمي",
@@ -5149,7 +5149,7 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term2",
       "unit_id": "seq3",
       "unit_title_en": "Me and the Scientific World",
       "unit_title_ar": "أنا والعالم العلمي",
@@ -5397,7 +5397,7 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term2",
       "unit_id": "seq3",
       "unit_title_en": "Me and the Scientific World",
       "unit_title_ar": "أنا والعالم العلمي",
@@ -5658,7 +5658,7 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term2",
       "unit_id": "seq3",
       "unit_title_en": "Me and the Scientific World",
       "unit_title_ar": "أنا والعالم العلمي",
@@ -5680,8 +5680,8 @@
           "id": "G01",
           "type": "multiple_choice",
           "title": "Inventor File",
-          "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
+          "instruction": "Read this text before you answer: “Mary Anderson was an American inventor and businesswoman. During a winter visit to a large city, she noticed that drivers had to stop and clear rain or snow from their windscreens by hand. She imagined a device that could clean the glass while the driver remained inside the vehicle. Her idea was initially doubted by other people, but she continued developing it. In 1903, her windshield-cleaning device was patented. Her work later contributed to the windshield wipers used on cars today.”",
+          "instruction_ar": "اقرأ النص المعروض أولًا، ثم أجب عن الأسئلة اعتمادًا عليه.",
           "engine": "choice",
           "play_data": {
             "rounds": [
@@ -5704,7 +5704,7 @@
                 "answer": "Windshield wiper"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Choose the answer supported by the text.",
                 "options": [
                   "1783",
                   "1903",
@@ -5874,7 +5874,7 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term3",
       "unit_id": "seq4",
       "unit_title_en": "Me and My Environment",
       "unit_title_ar": "أنا وبيئتي",
@@ -6120,7 +6120,7 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term3",
       "unit_id": "seq4",
       "unit_title_en": "Me and My Environment",
       "unit_title_ar": "أنا وبيئتي",
@@ -6361,7 +6361,7 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term3",
       "unit_id": "seq4",
       "unit_title_en": "Me and My Environment",
       "unit_title_ar": "أنا وبيئتي",
@@ -6610,7 +6610,7 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term3",
       "unit_id": "seq4",
       "unit_title_en": "Me and My Environment",
       "unit_title_ar": "أنا وبيئتي",
@@ -6855,7 +6855,7 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term3",
       "unit_id": "seq4",
       "unit_title_en": "Me and My Environment",
       "unit_title_ar": "أنا وبيئتي",
@@ -7071,7 +7071,7 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term3",
       "unit_id": "seq4",
       "unit_title_en": "Me and My Environment",
       "unit_title_ar": "أنا وبيئتي",
@@ -7137,7 +7137,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which letter is silent in 'know'?",
                 "options": [
                   "k",
                   "n",
@@ -7146,7 +7146,7 @@
                 "answer": "k"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which letter is silent in 'listen'?",
                 "options": [
                   "l",
                   "t",
@@ -7155,7 +7155,7 @@
                 "answer": "t"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which letter is silent in 'write'?",
                 "options": [
                   "w",
                   "r",
@@ -7164,7 +7164,7 @@
                 "answer": "w"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which letter is silent in 'honest'?",
                 "options": [
                   "h",
                   "o",
@@ -7173,7 +7173,7 @@
                 "answer": "h"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which letter is silent in 'knee'?",
                 "options": [
                   "k",
                   "n",
@@ -7234,7 +7234,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which word has a different pronunciation pattern?",
                 "options": [
                   "jump",
                   "vision",
@@ -7243,7 +7243,7 @@
                 "answer": "vision"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which word has a different pronunciation pattern?",
                 "options": [
                   "pleasure",
                   "leisure",
@@ -7252,7 +7252,7 @@
                 "answer": "June"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which word has a different pronunciation pattern?",
                 "options": [
                   "knee",
                   "king",
@@ -7277,7 +7277,7 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term3",
       "unit_id": "seq4",
       "unit_title_en": "Me and My Environment",
       "unit_title_ar": "أنا وبيئتي",
@@ -7298,8 +7298,8 @@
           "id": "zoo_comprehension",
           "type": "multiple_choice",
           "title": "Dublin Zoo Challenge",
-          "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
+          "instruction": "Read this text before you answer: “Dublin Zoo is a famous zoo in Ireland. It is located in Phoenix Park in Dublin and opened in 1831. The zoo is home to many rare and exotic animals. Visitors can see animals such as tigers, hippos, gorillas and red pandas. The zoo also cooperates with other zoos to help conserve animals that are in danger.”",
+          "instruction_ar": "اقرأ النص المعروض أولًا، ثم أجب عن الأسئلة اعتمادًا عليه.",
           "engine": "choice",
           "play_data": {
             "rounds": [
@@ -7322,7 +7322,7 @@
                 "answer": "1831"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Choose the answer supported by the text.",
                 "options": [
                   "Red panda",
                   "Polar bear",

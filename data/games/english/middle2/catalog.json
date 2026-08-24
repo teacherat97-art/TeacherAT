@@ -1,12 +1,12 @@
 {
-  "schema_version": "teacherat_middle_games_v1",
+  "schema_version": "teacherat_games_catalog_v4_master_validated",
   "grade_id": "2MS",
   "lessons": [
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Me, My Friends and My Family",
-      "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "unit_title_ar": "أنا وأصدقائي وعائلتي",
       "lesson_id": "2AM_SEQ1_L01",
       "lesson_order": 1,
       "title_ar": "زمن المضارع البسيط",
@@ -325,10 +325,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Me, My Friends and My Family",
-      "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "unit_title_ar": "أنا وأصدقائي وعائلتي",
       "lesson_id": "2AM_SEQ1_L02",
       "lesson_order": 2,
       "title_ar": "الضمائر الشخصية والملكية",
@@ -677,10 +677,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Me, My Friends and My Family",
-      "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "unit_title_ar": "أنا وأصدقائي وعائلتي",
       "lesson_id": "2AM_SEQ1_L03",
       "lesson_order": 3,
       "title_ar": "محددات المكان: حروف الجر وظروف المكان",
@@ -962,7 +962,7 @@
                 "answer": "right"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which phrase means 'on the left-hand side of'?",
                 "options": [
                   "on the left of",
                   "on the right of"
@@ -1013,10 +1013,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Me, My Friends and My Family",
-      "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "unit_title_ar": "أنا وأصدقائي وعائلتي",
       "lesson_id": "2AM_SEQ1_L04",
       "lesson_order": 4,
       "title_ar": "Can للقدرة و Can’t لعدم القدرة",
@@ -1363,10 +1363,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Me, My Friends and My Family",
-      "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "unit_title_ar": "أنا وأصدقائي وعائلتي",
       "lesson_id": "2AM_SEQ1_L05",
       "lesson_order": 5,
       "title_ar": "نطق s النهائية: /s/ و /z/ و /ɪz/",
@@ -1683,10 +1683,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Me, My Friends and My Family",
-      "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "unit_title_ar": "أنا وأصدقائي وعائلتي",
       "lesson_id": "2AM_SEQ1_L06",
       "lesson_order": 6,
       "title_ar": "نطق Can و Can’t",
@@ -1971,10 +1971,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Me, My Friends and My Family",
-      "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "unit_title_ar": "أنا وأصدقائي وعائلتي",
       "lesson_id": "2AM_SEQ1_L07",
       "lesson_order": 7,
       "title_ar": "الحروف الصامتة في الإنجليزية",
@@ -2058,10 +2058,6 @@
               {
                 "text": "handkerchief",
                 "category": "Pronounced d"
-              },
-              {
-                "text": "Tuesday",
-                "category": "Pronounced d"
               }
             ]
           }
@@ -2120,7 +2116,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which letter is silent in 'knife'?",
                 "options": [
                   "k",
                   "n",
@@ -2129,7 +2125,7 @@
                 "answer": "k"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which letter is silent in 'write'?",
                 "options": [
                   "w",
                   "r",
@@ -2138,7 +2134,7 @@
                 "answer": "w"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which letter is silent in 'night'?",
                 "options": [
                   "gh",
                   "n",
@@ -2147,7 +2143,7 @@
                 "answer": "gh"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which letter is silent in 'walk'?",
                 "options": [
                   "w",
                   "l",
@@ -2156,7 +2152,7 @@
                 "answer": "l"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which letter is silent in 'listen'?",
                 "options": [
                   "l",
                   "t",
@@ -2313,10 +2309,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Me, My Friends and My Family",
-      "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "unit_title_ar": "أنا وأصدقائي وعائلتي",
       "lesson_id": "2AM_SEQ1_L08",
       "lesson_order": 8,
       "title_ar": "قراءة: صديقي المفضل",
@@ -2370,8 +2366,8 @@
           "id": "g1",
           "type": "multiple_choice",
           "title": "Read and find",
-          "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
+          "instruction": "Read this text before you answer: “My name is Yacine. My good friend is Sami. He is in my class, and we often walk to school together. Sami is twelve years old. He is short and slim. He has green eyes and light brown hair. He is friendly, clever and hardworking. I enjoy spending time with him because he is a very good friend.”",
+          "instruction_ar": "اقرأ النص المعروض أولًا، ثم أجب عن الأسئلة اعتمادًا عليه.",
           "engine": "choice",
           "play_data": {
             "rounds": [
@@ -2403,7 +2399,7 @@
                 "answer": "green"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Choose the answer supported by the text.",
                 "options": [
                   "friendly, clever and hardworking",
                   "tall, slim and young",
@@ -2694,10 +2690,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Me, My Friends and My Family",
-      "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "unit_title_ar": "أنا وأصدقائي وعائلتي",
       "lesson_id": "2AM_SEQ1_L09",
       "lesson_order": 9,
       "title_ar": "قراءة: الروتين اليومي والأشخاص في العمل",
@@ -3124,10 +3120,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq2",
       "unit_title_en": "Me and My Shopping",
-      "unit_title_ar": "أنا وأنماط الحياة",
+      "unit_title_ar": "أنا والتسوق",
       "lesson_id": "2AM_SEQ2_L01",
       "lesson_order": 1,
       "title_ar": "الأسماء المعدودة وغير المعدودة",
@@ -3256,7 +3252,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which quantity expression is correct with bread?",
                 "options": [
                   "a slice of bread",
                   "a slice of water",
@@ -3265,7 +3261,7 @@
                 "answer": "a slice of bread"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which quantity expression is correct with juice?",
                 "options": [
                   "a glass of juice",
                   "a glass of bread",
@@ -3274,7 +3270,7 @@
                 "answer": "a glass of juice"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which quantity expression is correct with oil?",
                 "options": [
                   "two bottles of oil",
                   "two bottles of advice",
@@ -3283,7 +3279,7 @@
                 "answer": "two bottles of oil"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which item is a countable food noun?",
                 "options": [
                   "milk",
                   "egg",
@@ -3292,7 +3288,7 @@
                 "answer": "egg"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which item is an uncountable food noun?",
                 "options": [
                   "girl",
                   "computer",
@@ -3439,10 +3435,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq2",
       "unit_title_en": "Me and My Shopping",
-      "unit_title_ar": "أنا وأنماط الحياة",
+      "unit_title_ar": "أنا والتسوق",
       "lesson_id": "2AM_SEQ2_L02",
       "lesson_order": 2,
       "title_ar": "استعمال Some و Any و A Lot of و Many و Much",
@@ -3733,10 +3729,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq2",
       "unit_title_en": "Me and My Shopping",
-      "unit_title_ar": "أنا وأنماط الحياة",
+      "unit_title_ar": "أنا والتسوق",
       "lesson_id": "2AM_SEQ2_L03",
       "lesson_order": 3,
       "title_ar": "How Many و How Much وأسئلة القياس",
@@ -4076,10 +4072,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq2",
       "unit_title_en": "Me and My Shopping",
-      "unit_title_ar": "أنا وأنماط الحياة",
+      "unit_title_ar": "أنا والتسوق",
       "lesson_id": "2AM_SEQ2_L04",
       "lesson_order": 4,
       "title_ar": "النطق: L الواضحة وL المفخمة",
@@ -4362,10 +4358,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq2",
       "unit_title_en": "Me and My Shopping",
-      "unit_title_ar": "أنا وأنماط الحياة",
+      "unit_title_ar": "أنا والتسوق",
       "lesson_id": "2AM_SEQ2_L05",
       "lesson_order": 5,
       "title_ar": "نطق حرف R: المنطوق والصامت والرابط",
@@ -4633,10 +4629,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq2",
       "unit_title_en": "Me and My Shopping",
-      "unit_title_ar": "أنا وأنماط الحياة",
+      "unit_title_ar": "أنا والتسوق",
       "lesson_id": "2AM_SEQ2_L06",
       "lesson_order": 6,
       "title_ar": "قراءة: في مركز التسوق",
@@ -4656,8 +4652,8 @@
           "id": "2AM_SEQ2_L06_G01",
           "type": "multiple_choice",
           "title": "Shopping Detective",
-          "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
+          "instruction": "Read this text before you answer: “Mrs Benslim and her daughter are at a shopping centre. Mrs Benslim is shopping for her family. She chooses a dress and a pair of shoes for her daughter, slippers and trousers for her husband, and a purple blouse for herself. Later, she goes to the supermarket and buys carrots, potatoes, oranges, bread and eggs.”",
+          "instruction_ar": "اقرأ النص المعروض أولًا، ثم أجب عن الأسئلة اعتمادًا عليه.",
           "engine": "choice",
           "play_data": {
             "rounds": [
@@ -4689,7 +4685,7 @@
                 "answer": "Purple"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Choose the answer supported by the text.",
                 "options": [
                   "Carrots",
                   "Oranges",
@@ -4955,10 +4951,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq2",
       "unit_title_en": "Me and My Shopping",
-      "unit_title_ar": "أنا وأنماط الحياة",
+      "unit_title_ar": "أنا والتسوق",
       "lesson_id": "2AM_SEQ2_L07",
       "lesson_order": 7,
       "title_ar": "قراءة: هذه مدينتي",
@@ -5325,10 +5321,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term2",
       "unit_id": "seq3",
       "unit_title_en": "Me and My Health",
-      "unit_title_ar": "أنا والعالم العلمي",
+      "unit_title_ar": "أنا وصحتي",
       "lesson_id": "2AM_SEQ3_L01",
       "lesson_order": 1,
       "title_ar": "Must و Mustn’t و Have to و Has to",
@@ -5576,10 +5572,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term2",
       "unit_id": "seq3",
       "unit_title_en": "Me and My Health",
-      "unit_title_ar": "أنا والعالم العلمي",
+      "unit_title_ar": "أنا وصحتي",
       "lesson_id": "2AM_SEQ3_L02",
       "lesson_order": 2,
       "title_ar": "Don’t Have to و Doesn’t Have to",
@@ -5810,10 +5806,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term2",
       "unit_id": "seq3",
       "unit_title_en": "Me and My Health",
-      "unit_title_ar": "أنا والعالم العلمي",
+      "unit_title_ar": "أنا وصحتي",
       "lesson_id": "2AM_SEQ3_L03",
       "lesson_order": 3,
       "title_ar": "Should و Shouldn’t لتقديم النصيحة",
@@ -6036,10 +6032,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term2",
       "unit_id": "seq3",
       "unit_title_en": "Me and My Health",
-      "unit_title_ar": "أنا والعالم العلمي",
+      "unit_title_ar": "أنا وصحتي",
       "lesson_id": "2AM_SEQ3_L04",
       "lesson_order": 4,
       "title_ar": "صيغة الأمر",
@@ -6165,8 +6161,8 @@
           "id": "G03",
           "type": "classification",
           "title": "Positive or Negative?",
-          "instruction": "Put each item in the correct category.",
-          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
+          "instruction": "Read this short script, then complete the challenge: “Eat fruits and vegetables every day. Don't cheat on exams. Take your medicines twice a day. Don't eat all the cookies! Wash your hands before eating.”",
+          "instruction_ar": "اقرأ النص القصير المعروض، ثم أنجز التحدي اعتمادًا على معلوماته.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -6229,8 +6225,8 @@
           "id": "G05",
           "type": "error_recognition",
           "title": "Fix the Command",
-          "instruction": "Find the mistake and write the correct form.",
-          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
+          "instruction": "Read this short script, then complete the challenge: “Eat fruits and vegetables every day. Don't cheat on exams. Take your medicines twice a day. Don't eat all the cookies! Wash your hands before eating.”",
+          "instruction_ar": "اقرأ النص القصير المعروض، ثم أنجز التحدي اعتمادًا على معلوماته.",
           "engine": "fill",
           "play_data": {
             "rounds": [
@@ -6270,10 +6266,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term2",
       "unit_id": "seq3",
       "unit_title_en": "Me and My Health",
-      "unit_title_ar": "أنا والعالم العلمي",
+      "unit_title_ar": "أنا وصحتي",
       "lesson_id": "2AM_SEQ3_L05",
       "lesson_order": 5,
       "title_ar": "نطق Must و Mustn’t",
@@ -6495,10 +6491,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term2",
       "unit_id": "seq3",
       "unit_title_en": "Me and My Health",
-      "unit_title_ar": "أنا والعالم العلمي",
+      "unit_title_ar": "أنا وصحتي",
       "lesson_id": "2AM_SEQ3_L06",
       "lesson_order": 6,
       "title_ar": "نطق Should و Shouldn’t والصوتين /ʃ/ و /tʃ/",
@@ -6724,10 +6720,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term2",
       "unit_id": "seq3",
       "unit_title_en": "Me and My Health",
-      "unit_title_ar": "أنا والعالم العلمي",
+      "unit_title_ar": "أنا وصحتي",
       "lesson_id": "2AM_SEQ3_L07",
       "lesson_order": 7,
       "title_ar": "قراءة: الغذاء الصحي والصحة",
@@ -6950,10 +6946,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term2",
       "unit_id": "seq3",
       "unit_title_en": "Me and My Health",
-      "unit_title_ar": "أنا والعالم العلمي",
+      "unit_title_ar": "أنا وصحتي",
       "lesson_id": "2AM_SEQ3_L08",
       "lesson_order": 8,
       "title_ar": "مجموعات الغذاء والأكل الصحي وكتابة وصفة",
@@ -7165,8 +7161,8 @@
           "id": "2AM_SEQ3_L08_G06",
           "type": "multiple_choice",
           "title": "Reading Mastery",
-          "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
+          "instruction": "Read this text before you answer: “A healthy diet contains different kinds of nutrients. Carbohydrates give us energy and can be found in foods such as cereals, potatoes and lentils. Proteins occur in foods such as eggs, fish, meat and milk. Fats, also called lipids, can be found in foods such as cheese, dark chocolate and olive oil. Fruit and green vegetables provide important vitamins and minerals. Eating foods from different groups helps us build a varied diet.”",
+          "instruction_ar": "اقرأ النص المعروض أولًا، ثم أجب عن الأسئلة اعتمادًا عليه.",
           "engine": "choice",
           "play_data": {
             "rounds": [
@@ -7189,7 +7185,7 @@
                 "answer": "lipids"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Choose the answer supported by the text.",
                 "options": [
                   "four",
                   "lipids",
@@ -7205,10 +7201,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term3",
       "unit_id": "seq4",
       "unit_title_en": "Me and My Travels",
-      "unit_title_ar": "أنا وبيئتي",
+      "unit_title_ar": "أنا ورحلاتي",
       "lesson_id": "2AM_SEQ4_L01",
       "lesson_order": 1,
       "title_ar": "زمن المستقبل البسيط",
@@ -7365,7 +7361,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which sentence uses will + base verb correctly?",
                 "options": [
                   "He will goes tomorrow.",
                   "He will go tomorrow.",
@@ -7392,7 +7388,7 @@
                 "answer": "Will she travel next year?"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which time expression refers to the future?",
                 "options": [
                   "yesterday",
                   "last week",
@@ -7408,10 +7404,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term3",
       "unit_id": "seq4",
       "unit_title_en": "Me and My Travels",
-      "unit_title_ar": "أنا وبيئتي",
+      "unit_title_ar": "أنا ورحلاتي",
       "lesson_id": "2AM_SEQ4_L02",
       "lesson_order": 2,
       "title_ar": "صيغة Be Going To",
@@ -7631,10 +7627,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term3",
       "unit_id": "seq4",
       "unit_title_en": "Me and My Travels",
-      "unit_title_ar": "أنا وبيئتي",
+      "unit_title_ar": "أنا ورحلاتي",
       "lesson_id": "2AM_SEQ4_L03",
       "lesson_order": 3,
       "title_ar": "زمن الماضي البسيط: الأفعال المنتظمة وغير المنتظمة",
@@ -7990,10 +7986,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term3",
       "unit_id": "seq4",
       "unit_title_en": "Me and My Travels",
-      "unit_title_ar": "أنا وبيئتي",
+      "unit_title_ar": "أنا ورحلاتي",
       "lesson_id": "2AM_SEQ4_L04",
       "lesson_order": 4,
       "title_ar": "أسماء الإشارة: This و That و These و Those",
@@ -8254,10 +8250,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term3",
       "unit_id": "seq4",
       "unit_title_en": "Me and My Travels",
-      "unit_title_ar": "أنا وبيئتي",
+      "unit_title_ar": "أنا ورحلاتي",
       "lesson_id": "2AM_SEQ4_L05",
       "lesson_order": 5,
       "title_ar": "اشتقاق الأسماء بالنهايات -ion و -tion و -ation و -ition",
@@ -8519,10 +8515,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term3",
       "unit_id": "seq4",
       "unit_title_en": "Me and My Travels",
-      "unit_title_ar": "أنا وبيئتي",
+      "unit_title_ar": "أنا ورحلاتي",
       "lesson_id": "2AM_SEQ4_L06",
       "lesson_order": 6,
       "title_ar": "اشتقاق الصفات بالنهايات -y و -ful و -less",
@@ -8774,10 +8770,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term3",
       "unit_id": "seq4",
       "unit_title_en": "Me and My Travels",
-      "unit_title_ar": "أنا وبيئتي",
+      "unit_title_ar": "أنا ورحلاتي",
       "lesson_id": "2AM_SEQ4_L07",
       "lesson_order": 7,
       "title_ar": "نطق النهاية -ed",
@@ -8961,7 +8957,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which word has a different pronunciation pattern?",
                 "options": [
                   "looked",
                   "worked",
@@ -8970,7 +8966,7 @@
                 "answer": "called"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which word has a different pronunciation pattern?",
                 "options": [
                   "started",
                   "visited",
@@ -8979,7 +8975,7 @@
                 "answer": "played"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which word has a different pronunciation pattern?",
                 "options": [
                   "answered",
                   "snowed",
@@ -9034,10 +9030,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term3",
       "unit_id": "seq4",
       "unit_title_en": "Me and My Travels",
-      "unit_title_ar": "أنا وبيئتي",
+      "unit_title_ar": "أنا ورحلاتي",
       "lesson_id": "2AM_SEQ4_L08",
       "lesson_order": 8,
       "title_ar": "نطق th: الصوتان /θ/ و /ð/",
@@ -9287,10 +9283,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term3",
       "unit_id": "seq4",
       "unit_title_en": "Me and My Travels",
-      "unit_title_ar": "أنا وبيئتي",
+      "unit_title_ar": "أنا ورحلاتي",
       "lesson_id": "2AM_SEQ4_L09",
       "lesson_order": 9,
       "title_ar": "قراءة: زيارة إلى القاهرة وخطط العطلة المستقبلية",
@@ -9309,8 +9305,8 @@
           "id": "reading_quiz",
           "type": "multiple_choice",
           "title": "Tahar's Trip",
-          "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
+          "instruction": "Read this text before you answer: “Tahar is visiting Cairo, the capital of Egypt. His stay will be short, but he has several plans. He intends to visit a museum and see an ancient Egyptian collection. Because he enjoys photography, he also plans to go up a famous tower and take pictures of the city. He may eat at a restaurant there. If time allows, he will take a boat trip on the Nile. Tahar hopes to return to Egypt next year to discover more places.”",
+          "instruction_ar": "اقرأ النص المعروض أولًا، ثم أجب عن الأسئلة اعتمادًا عليه.",
           "engine": "choice",
           "play_data": {
             "rounds": [
@@ -9333,7 +9329,7 @@
                 "answer": "Taking photos"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Choose the answer supported by the text.",
                 "options": [
                   "Nile",
                   "Amazon",
@@ -9529,10 +9525,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term3",
       "unit_id": "seq4",
       "unit_title_en": "Me and My Travels",
-      "unit_title_ar": "أنا وبيئتي",
+      "unit_title_ar": "أنا ورحلاتي",
       "lesson_id": "2AM_SEQ4_L10",
       "lesson_order": 10,
       "title_ar": "قراءة: رحلة بول إلى باريس",

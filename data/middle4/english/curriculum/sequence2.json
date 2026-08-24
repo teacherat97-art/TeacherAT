@@ -118,7 +118,7 @@
           {
             "id": "mid_q_6",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the word or expression that best fits the context.",
             "question_en": "What does “memory” mean in this lesson?",
             "options": [
               "something remembered",
@@ -133,7 +133,7 @@
           {
             "id": "mid_q_7",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the word or expression that best fits the context.",
             "question_en": "What does “experience” mean in this lesson?",
             "options": [
               "something that happens to a person",
@@ -148,7 +148,7 @@
           {
             "id": "mid_q_8",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the word or expression that best fits the context.",
             "question_en": "What does “personality” mean in this lesson?",
             "options": [
               "the qualities of a person",
@@ -163,7 +163,7 @@
           {
             "id": "mid_q_9",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the word or expression that best fits the context.",
             "question_en": "What does “dream” mean in this lesson?",
             "options": [
               "a hope for the future",
@@ -180,7 +180,7 @@
           {
             "id": "mid_q_1",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each word or expression with its meaning or context.",
             "left_en": "memory",
             "right_en": "something remembered",
             "points": 1,
@@ -190,7 +190,7 @@
           {
             "id": "mid_q_2",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each word or expression with its meaning or context.",
             "left_en": "experience",
             "right_en": "something that happens to a person",
             "points": 1,
@@ -200,7 +200,7 @@
           {
             "id": "mid_q_3",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each word or expression with its meaning or context.",
             "left_en": "personality",
             "right_en": "the qualities of a person",
             "points": 1,
@@ -210,7 +210,7 @@
           {
             "id": "mid_q_4",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each word or expression with its meaning or context.",
             "left_en": "dream",
             "right_en": "a hope for the future",
             "points": 1,
@@ -220,7 +220,7 @@
           {
             "id": "mid_q_5",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each word or expression with its meaning or context.",
             "left_en": "confident",
             "right_en": "sure of yourself",
             "points": 1,
@@ -342,7 +342,7 @@
             {
               "label": "Goal",
               "text": "Identify the themes of personality, memories, dreams and life experiences.",
-              "speak_text": "Identify the themes of personality, memories, dreams and life experiences."
+              "speak_text": ""
             },
             {
               "label": "Arabic support",
@@ -360,19 +360,19 @@
             {
               "label": "Meaning",
               "text": "Recall the meaning of each target word before looking at the answer.",
-              "speak_text": "Recall the meaning of each target word before looking at the answer.",
+              "speak_text": "",
               "text_ar": "استرجع معنى كل كلمة مستهدفة قبل الاطلاع على الإجابة."
             },
             {
               "label": "Context",
               "text": "Use the word in the type of sentence or situation shown in this lesson.",
-              "speak_text": "Use the word in the type of sentence or situation shown in this lesson.",
+              "speak_text": "",
               "text_ar": "استعمل الكلمة في نوع الجملة أو الموقف الموجود في هذا الدرس."
             },
             {
               "label": "Retrieve",
               "text": "Hide the model and try to produce the word again from its meaning or context.",
-              "speak_text": "Hide the model and try to produce the word again from its meaning or context.",
+              "speak_text": "",
               "text_ar": "أخفِ النموذج وحاول استرجاع الكلمة من معناها أو سياقها."
             }
           ]
@@ -384,21 +384,21 @@
           "lines": [
             {
               "label": "Check 1",
-              "text": "Can I recognise the target words without a model?",
-              "speak_text": "Can I recognise the target words without a model?",
-              "text_ar": "هل أستطيع التعرف على الكلمات المستهدفة دون نموذج؟"
+              "text": "Can I identify the themes of personality, memories, dreams and life experiences?",
+              "speak_text": "",
+              "text_ar": "هل أتذكر معاني الكلمات والعبارات الأساسية؟"
             },
             {
               "label": "Check 2",
-              "text": "Can I choose the correct word for a new lesson context?",
-              "speak_text": "Can I choose the correct word for a new lesson context?",
-              "text_ar": "هل أستطيع اختيار الكلمة الصحيحة في سياق جديد من الدرس؟"
+              "text": "Can I choose the correct form, sound or information for “Initial Situation — Personality and Life Experiences” in a new example?",
+              "speak_text": "",
+              "text_ar": "هل أختار العبارة الصحيحة في سياق جديد؟"
             },
             {
               "label": "Check 3",
-              "text": "Can I use several target words in short correct sentences?",
-              "speak_text": "Can I use several target words in short correct sentences?",
-              "text_ar": "هل أستطيع استعمال عدة كلمات مستهدفة في جمل قصيرة صحيحة؟"
+              "text": "Can I use the key language or skill from “Initial Situation — Personality and Life Experiences” independently?",
+              "speak_text": "",
+              "text_ar": "هل أستعمل المفردات الأساسية في جملة قصيرة؟"
             }
           ]
         },
@@ -410,7 +410,7 @@
             {
               "label": "",
               "text": "Identify the themes of personality, memories, dreams and life experiences.",
-              "speak_text": "Identify the themes of personality, memories, dreams and life experiences."
+              "speak_text": ""
             }
           ]
         },
@@ -422,30 +422,30 @@
             {
               "label": "Focus",
               "text": "simple present and simple past",
-              "speak_text": "simple present and simple past",
+              "speak_text": "",
               "text_ar": "اربط الكلمات والتراكيب بالسياق، ثم استعملها في مثال جديد يحقق هدف الدرس."
             },
             {
               "label": "Explanation",
               "text": "Use the simple past for completed actions and events at a finished time in the past. Regular verbs usually end in -ed; irregular verbs have special past forms. Use did not + base verb for negatives and Did + subject + base verb for questions.",
-              "speak_text": "Use the simple past for completed actions and events at a finished time in the past. Regular verbs usually end in -ed; irregular verbs have special past forms. Use did not + base verb for negatives and Did + subject + base verb for questions."
+              "speak_text": ""
             },
             {
               "label": "Model",
               "text": "I am curious and determined.",
-              "speak_text": "I am curious and determined.",
+              "speak_text": "",
               "text_ar": "أنا فضولي ومصمم."
             },
             {
               "label": "Model",
               "text": "Last year, I joined a school club.",
-              "speak_text": "Last year, I joined a school club.",
+              "speak_text": "",
               "text_ar": "في السنة الماضية، انضممت إلى نادٍ مدرسي."
             },
             {
               "label": "Model",
               "text": "That experience helped me become more confident.",
-              "speak_text": "That experience helped me become more confident.",
+              "speak_text": "",
               "text_ar": "ساعدتني تلك التجربة على أن أصبح أكثر ثقة."
             }
           ]
@@ -458,22 +458,22 @@
             {
               "label": "Discover",
               "text": "Personality and experiences can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly.",
-              "speak_text": "Personality and experiences can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly."
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Which topic best matches the reading in Initial Situation — Personality and Life Experiences?",
-              "speak_text": "Which topic best matches the reading in Initial Situation — Personality and Life Experiences?"
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Write one complete fact stated in the Initial Situation — Personality and Life Experiences reading.",
-              "speak_text": "Write one complete fact stated in the Initial Situation — Personality and Life Experiences reading."
+              "speak_text": ""
             },
             {
               "label": "Notice",
               "text": "Use the simple past for completed actions and events at a finished time in the past. Regular verbs usually end in -ed; irregular verbs have special past forms. Use did not + base verb for negatives and Did + subject + base verb for questions.",
-              "speak_text": "Use the simple past for completed actions and events at a finished time in the past. Regular verbs usually end in -ed; irregular verbs have special past forms. Use did not + base verb for negatives and Did + subject + base verb for questions."
+              "speak_text": ""
             }
           ]
         },
@@ -485,12 +485,12 @@
             {
               "label": "Speaking",
               "text": "Talk for one minute about personality and experiences.",
-              "speak_text": "Talk for one minute about personality and experiences."
+              "speak_text": ""
             },
             {
               "label": "Writing",
               "text": "Write a coherent paragraph about personality and experiences.",
-              "speak_text": "Write a coherent paragraph about personality and experiences."
+              "speak_text": ""
             }
           ]
         },
@@ -502,12 +502,12 @@
             {
               "label": "",
               "text": "I can identify the themes of personality, memories, dreams and life experiences.",
-              "speak_text": "I can identify the themes of personality, memories, dreams and life experiences."
+              "speak_text": ""
             },
             {
               "label": "",
               "text": "I can use the key language for personality and life experiences.",
-              "speak_text": "I can use the key language for personality and life experiences."
+              "speak_text": ""
             }
           ]
         }
@@ -621,7 +621,7 @@
           {
             "id": "mid_q_6",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the expression that best fits the situation.",
             "question_en": "What does “memory” mean in this lesson?",
             "options": [
               "something remembered",
@@ -636,7 +636,7 @@
           {
             "id": "mid_q_7",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the expression that best fits the situation.",
             "question_en": "What does “experience” mean in this lesson?",
             "options": [
               "something that happens to a person",
@@ -651,7 +651,7 @@
           {
             "id": "mid_q_8",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the expression that best fits the situation.",
             "question_en": "What does “personality” mean in this lesson?",
             "options": [
               "the qualities of a person",
@@ -666,7 +666,7 @@
           {
             "id": "mid_q_9",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the expression that best fits the situation.",
             "question_en": "What does “dream” mean in this lesson?",
             "options": [
               "a hope for the future",
@@ -683,7 +683,7 @@
           {
             "id": "mid_q_1",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each expression with the situation where it is appropriate.",
             "left_en": "memory",
             "right_en": "something remembered",
             "points": 1,
@@ -693,7 +693,7 @@
           {
             "id": "mid_q_2",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each expression with the situation where it is appropriate.",
             "left_en": "experience",
             "right_en": "something that happens to a person",
             "points": 1,
@@ -703,7 +703,7 @@
           {
             "id": "mid_q_3",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each expression with the situation where it is appropriate.",
             "left_en": "personality",
             "right_en": "the qualities of a person",
             "points": 1,
@@ -713,7 +713,7 @@
           {
             "id": "mid_q_4",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each expression with the situation where it is appropriate.",
             "left_en": "dream",
             "right_en": "a hope for the future",
             "points": 1,
@@ -723,7 +723,7 @@
           {
             "id": "mid_q_5",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each expression with the situation where it is appropriate.",
             "left_en": "confident",
             "right_en": "sure of yourself",
             "points": 1,
@@ -845,7 +845,7 @@
             {
               "label": "Goal",
               "text": "Narrate significant childhood and school events.",
-              "speak_text": "Narrate significant childhood and school events."
+              "speak_text": ""
             },
             {
               "label": "Arabic support",
@@ -862,14 +862,14 @@
           "lines": [
             {
               "label": "Understand",
-              "text": "Connect the key language to the meaning or function required in this lesson.",
-              "speak_text": "Connect the key language to the meaning or function required in this lesson.",
+              "text": "Connect each expression with the situation and meaning it communicates.",
+              "speak_text": "",
               "text_ar": "اربط لغة الدرس بالمعنى أو الوظيفة المطلوبة."
             },
             {
               "label": "Practise",
-              "text": "Answer a controlled task without looking at the model first.",
-              "speak_text": "Answer a controlled task without looking at the model first.",
+              "text": "Choose or produce the expression that best fits a new situation.",
+              "speak_text": "",
               "text_ar": "أنجز تدريبًا مضبوطًا دون الرجوع إلى النموذج أولًا."
             }
           ]
@@ -881,21 +881,21 @@
           "lines": [
             {
               "label": "Check 1",
-              "text": "Can I recognise when to use the target language?",
-              "speak_text": "Can I recognise when to use the target language?",
-              "text_ar": "هل أستطيع معرفة متى أستعمل لغة الدرس؟"
+              "text": "Can I narrate significant childhood and school events?",
+              "speak_text": "",
+              "text_ar": "هل أختار العبارة المناسبة لموقف جديد؟"
             },
             {
               "label": "Check 2",
-              "text": "Can I complete a new example accurately?",
-              "speak_text": "Can I complete a new example accurately?",
-              "text_ar": "هل أستطيع إكمال مثال جديد بدقة؟"
+              "text": "Can I choose the correct form, sound or information for “Childhood and School Memories” in a new example?",
+              "speak_text": "",
+              "text_ar": "هل أكمل مثالًا جديدًا بدقة؟"
             },
             {
               "label": "Check 3",
-              "text": "Can I use the target language independently in a short response?",
-              "speak_text": "Can I use the target language independently in a short response?",
-              "text_ar": "هل أستطيع استعمال لغة الدرس باستقلالية في إجابة قصيرة؟"
+              "text": "Can I use the key language or skill from “Childhood and School Memories” independently?",
+              "speak_text": "",
+              "text_ar": "هل أستعمل العبارات الأساسية باستقلالية في إجابة قصيرة؟"
             }
           ]
         },
@@ -907,7 +907,7 @@
             {
               "label": "",
               "text": "Narrate significant childhood and school events.",
-              "speak_text": "Narrate significant childhood and school events."
+              "speak_text": ""
             }
           ]
         },
@@ -919,30 +919,30 @@
             {
               "label": "Focus",
               "text": "simple past",
-              "speak_text": "simple past",
+              "speak_text": "",
               "text_ar": "اربط الكلمات والتراكيب بالسياق، ثم استعملها في مثال جديد يحقق هدف الدرس."
             },
             {
               "label": "Explanation",
               "text": "Use the simple past for completed actions and events at a finished time in the past. Regular verbs usually end in -ed; irregular verbs have special past forms. Use did not + base verb for negatives and Did + subject + base verb for questions.",
-              "speak_text": "Use the simple past for completed actions and events at a finished time in the past. Regular verbs usually end in -ed; irregular verbs have special past forms. Use did not + base verb for negatives and Did + subject + base verb for questions."
+              "speak_text": ""
             },
             {
               "label": "Model",
               "text": "I started primary school when I was six.",
-              "speak_text": "I started primary school when I was six.",
+              "speak_text": "",
               "text_ar": "بدأت المدرسة الابتدائية عندما كان عمري ست سنوات."
             },
             {
               "label": "Model",
               "text": "My favourite teacher encouraged me to read.",
-              "speak_text": "My favourite teacher encouraged me to read.",
+              "speak_text": "",
               "text_ar": "شجعني أستاذي المفضل على القراءة."
             },
             {
               "label": "Model",
               "text": "We played together during the school break.",
-              "speak_text": "We played together during the school break.",
+              "speak_text": "",
               "text_ar": "لعبنا معًا أثناء الاستراحة المدرسية."
             }
           ]
@@ -955,22 +955,22 @@
             {
               "label": "Discover",
               "text": "Childhood memories can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly.",
-              "speak_text": "Childhood memories can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly."
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Which topic best matches the reading in Childhood and School Memories?",
-              "speak_text": "Which topic best matches the reading in Childhood and School Memories?"
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Write one complete fact stated in the Childhood and School Memories reading.",
-              "speak_text": "Write one complete fact stated in the Childhood and School Memories reading."
+              "speak_text": ""
             },
             {
               "label": "Notice",
               "text": "Use the simple past for completed actions and events at a finished time in the past. Regular verbs usually end in -ed; irregular verbs have special past forms. Use did not + base verb for negatives and Did + subject + base verb for questions.",
-              "speak_text": "Use the simple past for completed actions and events at a finished time in the past. Regular verbs usually end in -ed; irregular verbs have special past forms. Use did not + base verb for negatives and Did + subject + base verb for questions."
+              "speak_text": ""
             }
           ]
         },
@@ -982,12 +982,12 @@
             {
               "label": "Speaking",
               "text": "Talk for one minute about childhood memories.",
-              "speak_text": "Talk for one minute about childhood memories."
+              "speak_text": ""
             },
             {
               "label": "Writing",
               "text": "Write a coherent paragraph about childhood memories.",
-              "speak_text": "Write a coherent paragraph about childhood memories."
+              "speak_text": ""
             }
           ]
         },
@@ -999,12 +999,12 @@
             {
               "label": "",
               "text": "I can narrate significant childhood and school events.",
-              "speak_text": "I can narrate significant childhood and school events."
+              "speak_text": ""
             },
             {
               "label": "",
               "text": "I can use the key language for childhood and school memories.",
-              "speak_text": "I can use the key language for childhood and school memories."
+              "speak_text": ""
             }
           ]
         }
@@ -1342,7 +1342,7 @@
             {
               "label": "Goal",
               "text": "Write about experiences using the present perfect.",
-              "speak_text": "Write about experiences using the present perfect."
+              "speak_text": ""
             },
             {
               "label": "Arabic support",
@@ -1360,19 +1360,19 @@
             {
               "label": "Focus",
               "text": "Identify the target form and what it means before answering any exercise.",
-              "speak_text": "Identify the target form and what it means before answering any exercise.",
+              "speak_text": "",
               "text_ar": "حدّد الصيغة المستهدفة ومعناها قبل البدء في التمارين."
             },
             {
               "label": "Apply",
               "text": "Use the rule in one new controlled example, then compare your form with the lesson pattern.",
-              "speak_text": "Use the rule in one new controlled example, then compare your form with the lesson pattern.",
+              "speak_text": "",
               "text_ar": "طبّق القاعدة في مثال جديد مضبوط، ثم قارن الصيغة بالنمط الموجود في الدرس."
             },
             {
               "label": "Repair",
               "text": "When an answer is wrong, locate the exact form that breaks the rule and correct only that part.",
-              "speak_text": "When an answer is wrong, locate the exact form that breaks the rule and correct only that part.",
+              "speak_text": "",
               "text_ar": "عند الخطأ، حدّد الجزء الذي يخالف القاعدة وصححه تحديدًا."
             }
           ]
@@ -1384,21 +1384,21 @@
           "lines": [
             {
               "label": "Check 1",
-              "text": "Can I choose the correct target form in a new sentence?",
-              "speak_text": "Can I choose the correct target form in a new sentence?",
-              "text_ar": "هل أستطيع اختيار الصيغة الصحيحة في جملة جديدة؟"
+              "text": "Can I write about experiences using the present perfect?",
+              "speak_text": "",
+              "text_ar": "هل أتعرف على الصيغة الصحيحة في جملة جديدة؟"
             },
             {
               "label": "Check 2",
-              "text": "Can I explain why a wrong form does not fit the rule?",
-              "speak_text": "Can I explain why a wrong form does not fit the rule?",
-              "text_ar": "هل أستطيع توضيح سبب عدم موافقة الصيغة الخاطئة للقاعدة؟"
+              "text": "Can I choose the correct form, sound or information for “Present Perfect — Experiences” in a new example?",
+              "speak_text": "",
+              "text_ar": "هل أستطيع تصحيح جملة تخالف القاعدة؟"
             },
             {
               "label": "Check 3",
-              "text": "Can I produce one correct sentence without copying a model?",
-              "speak_text": "Can I produce one correct sentence without copying a model?",
-              "text_ar": "هل أستطيع إنتاج جملة صحيحة دون نسخ النموذج؟"
+              "text": "Can I use the key language or skill from “Present Perfect — Experiences” independently?",
+              "speak_text": "",
+              "text_ar": "هل أستعمل القاعدة بدقة في مثال قصير من إنشائي؟"
             }
           ]
         },
@@ -1410,7 +1410,7 @@
             {
               "label": "",
               "text": "Write about experiences using the present perfect.",
-              "speak_text": "Write about experiences using the present perfect."
+              "speak_text": ""
             }
           ]
         },
@@ -1422,30 +1422,30 @@
             {
               "label": "Focus",
               "text": "present perfect: have/has + past participle",
-              "speak_text": "present perfect: have/has + past participle",
+              "speak_text": "",
               "text_ar": "يُستعمل المضارع التام للحديث عن خبرة أو فعل له صلة بالحاضر: have / has + past participle."
             },
             {
               "label": "Explanation",
               "text": "Use the present perfect for life experiences when the exact past time is not stated. Form: subject + have/has + past participle. Use have with I/you/we/they and has with he/she/it.",
-              "speak_text": "Use the present perfect for life experiences when the exact past time is not stated. Form: subject + have/has + past participle. Use have with I/you/we/they and has with he/she/it."
+              "speak_text": ""
             },
             {
               "label": "Model",
               "text": "I have visited Tlemcen twice.",
-              "speak_text": "I have visited Tlemcen twice.",
+              "speak_text": "",
               "text_ar": "لقد زرت تلمسان مرتين."
             },
             {
               "label": "Model",
               "text": "She has never travelled abroad.",
-              "speak_text": "She has never travelled abroad.",
+              "speak_text": "",
               "text_ar": "لم تسافر إلى الخارج قط."
             },
             {
               "label": "Model",
               "text": "Have you ever met a famous writer?",
-              "speak_text": "Have you ever met a famous writer?",
+              "speak_text": "",
               "text_ar": "هل سبق أن قابلت كاتبًا مشهورًا؟"
             }
           ]
@@ -1458,22 +1458,22 @@
             {
               "label": "Discover",
               "text": "Life experiences can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly.",
-              "speak_text": "Life experiences can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly."
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Which topic best matches the reading in Present Perfect — Experiences?",
-              "speak_text": "Which topic best matches the reading in Present Perfect — Experiences?"
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Write one complete fact stated in the Present Perfect — Experiences reading.",
-              "speak_text": "Write one complete fact stated in the Present Perfect — Experiences reading."
+              "speak_text": ""
             },
             {
               "label": "Notice",
               "text": "Use the present perfect for life experiences when the exact past time is not stated. Form: subject + have/has + past participle. Use have with I/you/we/they and has with he/she/it.",
-              "speak_text": "Use the present perfect for life experiences when the exact past time is not stated. Form: subject + have/has + past participle. Use have with I/you/we/they and has with he/she/it."
+              "speak_text": ""
             }
           ]
         },
@@ -1485,12 +1485,12 @@
             {
               "label": "Speaking",
               "text": "Talk for one minute about life experiences.",
-              "speak_text": "Talk for one minute about life experiences."
+              "speak_text": ""
             },
             {
               "label": "Writing",
               "text": "Write a coherent paragraph about life experiences.",
-              "speak_text": "Write a coherent paragraph about life experiences."
+              "speak_text": ""
             }
           ]
         },
@@ -1502,12 +1502,12 @@
             {
               "label": "",
               "text": "I can write about experiences using the present perfect.",
-              "speak_text": "I can write about experiences using the present perfect."
+              "speak_text": ""
             },
             {
               "label": "",
               "text": "I can use the key language for present perfect — experiences.",
-              "speak_text": "I can use the key language for present perfect — experiences."
+              "speak_text": ""
             }
           ]
         }
@@ -1621,7 +1621,7 @@
           {
             "id": "mid_q_6",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the option that best improves the sentence or paragraph.",
             "question_en": "What does “memory” mean in this lesson?",
             "options": [
               "something remembered",
@@ -1636,7 +1636,7 @@
           {
             "id": "mid_q_7",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the option that best improves the sentence or paragraph.",
             "question_en": "What does “experience” mean in this lesson?",
             "options": [
               "something that happens to a person",
@@ -1651,7 +1651,7 @@
           {
             "id": "mid_q_8",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the option that best improves the sentence or paragraph.",
             "question_en": "What does “personality” mean in this lesson?",
             "options": [
               "the qualities of a person",
@@ -1666,7 +1666,7 @@
           {
             "id": "mid_q_9",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the option that best improves the sentence or paragraph.",
             "question_en": "What does “dream” mean in this lesson?",
             "options": [
               "a hope for the future",
@@ -1683,7 +1683,7 @@
           {
             "id": "mid_q_1",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each sentence or connector with its role in the written model.",
             "left_en": "memory",
             "right_en": "something remembered",
             "points": 1,
@@ -1693,7 +1693,7 @@
           {
             "id": "mid_q_2",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each sentence or connector with its role in the written model.",
             "left_en": "experience",
             "right_en": "something that happens to a person",
             "points": 1,
@@ -1703,7 +1703,7 @@
           {
             "id": "mid_q_3",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each sentence or connector with its role in the written model.",
             "left_en": "personality",
             "right_en": "the qualities of a person",
             "points": 1,
@@ -1713,7 +1713,7 @@
           {
             "id": "mid_q_4",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each sentence or connector with its role in the written model.",
             "left_en": "dream",
             "right_en": "a hope for the future",
             "points": 1,
@@ -1723,7 +1723,7 @@
           {
             "id": "mid_q_5",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each sentence or connector with its role in the written model.",
             "left_en": "confident",
             "right_en": "sure of yourself",
             "points": 1,
@@ -1845,7 +1845,7 @@
             {
               "label": "Goal",
               "text": "Give a short oral presentation about a personal profile.",
-              "speak_text": "Give a short oral presentation about a personal profile."
+              "speak_text": ""
             },
             {
               "label": "Arabic support",
@@ -1863,19 +1863,19 @@
             {
               "label": "Model",
               "text": "Identify how the model is organised and which target expressions make it clear.",
-              "speak_text": "Identify how the model is organised and which target expressions make it clear.",
+              "speak_text": "",
               "text_ar": "حدّد تنظيم النموذج والتعابير المستهدفة التي تجعله واضحًا."
             },
             {
               "label": "Plan",
               "text": "Put the ideas in a logical order before writing complete sentences.",
-              "speak_text": "Put the ideas in a logical order before writing complete sentences.",
+              "speak_text": "",
               "text_ar": "رتّب الأفكار ترتيبًا منطقيًا قبل كتابة الجمل الكاملة."
             },
             {
               "label": "Review",
-              "text": "Check target language, sentence order, capitals and punctuation before finishing.",
-              "speak_text": "Check target language, sentence order, capitals and punctuation before finishing.",
+              "text": "Check key words and structures, sentence order, capitals and punctuation before finishing.",
+              "speak_text": "",
               "text_ar": "راجع لغة الدرس وترتيب الجمل والحروف الكبيرة وعلامات الترقيم قبل إنهاء النص."
             }
           ]
@@ -1887,21 +1887,21 @@
           "lines": [
             {
               "label": "Check 1",
-              "text": "Can I organise the required ideas before I write?",
-              "speak_text": "Can I organise the required ideas before I write?",
-              "text_ar": "هل أستطيع تنظيم الأفكار المطلوبة قبل الكتابة؟"
+              "text": "Can I give a short oral presentation about a personal profile?",
+              "speak_text": "",
+              "text_ar": "هل أنظم أفكاري بترتيب واضح؟"
             },
             {
               "label": "Check 2",
-              "text": "Can I use the target language without copying the model sentence by sentence?",
-              "speak_text": "Can I use the target language without copying the model sentence by sentence?",
-              "text_ar": "هل أستطيع استعمال لغة الدرس دون نسخ النموذج جملةً جملة؟"
+              "text": "Can I choose the correct form, sound or information for “Personal Profile” in a new example?",
+              "speak_text": "",
+              "text_ar": "هل أستعمل بنية النموذج دون نسخه جملة بجملة؟"
             },
             {
               "label": "Check 3",
-              "text": "Can I revise my text for clarity and basic accuracy?",
-              "speak_text": "Can I revise my text for clarity and basic accuracy?",
-              "text_ar": "هل أستطيع مراجعة نصي من حيث الوضوح والصحة الأساسية؟"
+              "text": "Can I use the key language or skill from “Personal Profile” independently?",
+              "speak_text": "",
+              "text_ar": "هل أراجع الإملاء والحروف الكبيرة وعلامات الترقيم قبل الانتهاء؟"
             }
           ]
         },
@@ -1913,7 +1913,7 @@
             {
               "label": "",
               "text": "Give a short oral presentation about a personal profile.",
-              "speak_text": "Give a short oral presentation about a personal profile."
+              "speak_text": ""
             }
           ]
         },
@@ -1925,30 +1925,30 @@
             {
               "label": "Focus",
               "text": "simple present for profile information",
-              "speak_text": "simple present for profile information",
+              "speak_text": "",
               "text_ar": "ابدأ بتنظيم الأفكار، ثم استعمل لغة الدرس لبناء جمل مترابطة، وراجع الترتيب والوضوح وعلامات الترقيم قبل إنهاء النص."
             },
             {
               "label": "Explanation",
               "text": "Use the simple present for facts, routines, opinions and stable information. Add -s/-es with he, she and it in affirmative sentences; use do/does for questions and negatives.",
-              "speak_text": "Use the simple present for facts, routines, opinions and stable information. Add -s/-es with he, she and it in affirmative sentences; use do/does for questions and negatives."
+              "speak_text": ""
             },
             {
               "label": "Model",
               "text": "My name is Amine and I am fourteen years old.",
-              "speak_text": "My name is Amine and I am fourteen years old.",
+              "speak_text": "",
               "text_ar": "اسمي أمين وعمري أربعة عشر عامًا."
             },
             {
               "label": "Model",
               "text": "I am confident and friendly.",
-              "speak_text": "I am confident and friendly.",
+              "speak_text": "",
               "text_ar": "أنا واثق وودود."
             },
             {
               "label": "Model",
               "text": "My dream is to become a teacher.",
-              "speak_text": "My dream is to become a teacher.",
+              "speak_text": "",
               "text_ar": "حلمي أن أصبح أستاذًا."
             }
           ]
@@ -1961,22 +1961,22 @@
             {
               "label": "Discover",
               "text": "A personal profile can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly.",
-              "speak_text": "A personal profile can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly."
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Which topic best matches the reading in Personal Profile?",
-              "speak_text": "Which topic best matches the reading in Personal Profile?"
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Write one complete fact stated in the Personal Profile reading.",
-              "speak_text": "Write one complete fact stated in the Personal Profile reading."
+              "speak_text": ""
             },
             {
               "label": "Notice",
               "text": "Use the simple present for facts, routines, opinions and stable information. Add -s/-es with he, she and it in affirmative sentences; use do/does for questions and negatives.",
-              "speak_text": "Use the simple present for facts, routines, opinions and stable information. Add -s/-es with he, she and it in affirmative sentences; use do/does for questions and negatives."
+              "speak_text": ""
             }
           ]
         },
@@ -1988,12 +1988,12 @@
             {
               "label": "Speaking",
               "text": "Talk for one minute about a personal profile.",
-              "speak_text": "Talk for one minute about a personal profile."
+              "speak_text": ""
             },
             {
               "label": "Writing",
               "text": "Write a short personal profile with basic information, personality and one dream.",
-              "speak_text": "Write a short personal profile with basic information, personality and one dream."
+              "speak_text": ""
             }
           ]
         },
@@ -2005,12 +2005,12 @@
             {
               "label": "",
               "text": "I can give a short oral presentation about a personal profile.",
-              "speak_text": "I can give a short oral presentation about a personal profile."
+              "speak_text": ""
             },
             {
               "label": "",
               "text": "I can use the key language for personal profile.",
-              "speak_text": "I can use the key language for personal profile."
+              "speak_text": ""
             }
           ]
         }
@@ -2124,7 +2124,7 @@
           {
             "id": "mid_q_6",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the word or expression that best fits the context.",
             "question_en": "What does “memory” mean in this lesson?",
             "options": [
               "something remembered",
@@ -2139,7 +2139,7 @@
           {
             "id": "mid_q_7",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the word or expression that best fits the context.",
             "question_en": "What does “experience” mean in this lesson?",
             "options": [
               "something that happens to a person",
@@ -2154,7 +2154,7 @@
           {
             "id": "mid_q_8",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the word or expression that best fits the context.",
             "question_en": "What does “personality” mean in this lesson?",
             "options": [
               "the qualities of a person",
@@ -2169,7 +2169,7 @@
           {
             "id": "mid_q_9",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the word or expression that best fits the context.",
             "question_en": "What does “dream” mean in this lesson?",
             "options": [
               "a hope for the future",
@@ -2186,7 +2186,7 @@
           {
             "id": "mid_q_1",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each word or expression with its meaning or context.",
             "left_en": "memory",
             "right_en": "something remembered",
             "points": 1,
@@ -2196,7 +2196,7 @@
           {
             "id": "mid_q_2",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each word or expression with its meaning or context.",
             "left_en": "experience",
             "right_en": "something that happens to a person",
             "points": 1,
@@ -2206,7 +2206,7 @@
           {
             "id": "mid_q_3",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each word or expression with its meaning or context.",
             "left_en": "personality",
             "right_en": "the qualities of a person",
             "points": 1,
@@ -2216,7 +2216,7 @@
           {
             "id": "mid_q_4",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each word or expression with its meaning or context.",
             "left_en": "dream",
             "right_en": "a hope for the future",
             "points": 1,
@@ -2226,7 +2226,7 @@
           {
             "id": "mid_q_5",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each word or expression with its meaning or context.",
             "left_en": "confident",
             "right_en": "sure of yourself",
             "points": 1,
@@ -2348,7 +2348,7 @@
             {
               "label": "Goal",
               "text": "Ask and answer questions about people's personalities.",
-              "speak_text": "Ask and answer questions about people's personalities."
+              "speak_text": ""
             },
             {
               "label": "Arabic support",
@@ -2366,19 +2366,19 @@
             {
               "label": "Meaning",
               "text": "Recall the meaning of each target word before looking at the answer.",
-              "speak_text": "Recall the meaning of each target word before looking at the answer.",
+              "speak_text": "",
               "text_ar": "استرجع معنى كل كلمة مستهدفة قبل الاطلاع على الإجابة."
             },
             {
               "label": "Context",
               "text": "Use the word in the type of sentence or situation shown in this lesson.",
-              "speak_text": "Use the word in the type of sentence or situation shown in this lesson.",
+              "speak_text": "",
               "text_ar": "استعمل الكلمة في نوع الجملة أو الموقف الموجود في هذا الدرس."
             },
             {
               "label": "Retrieve",
               "text": "Hide the model and try to produce the word again from its meaning or context.",
-              "speak_text": "Hide the model and try to produce the word again from its meaning or context.",
+              "speak_text": "",
               "text_ar": "أخفِ النموذج وحاول استرجاع الكلمة من معناها أو سياقها."
             }
           ]
@@ -2390,21 +2390,21 @@
           "lines": [
             {
               "label": "Check 1",
-              "text": "Can I recognise the target words without a model?",
-              "speak_text": "Can I recognise the target words without a model?",
-              "text_ar": "هل أستطيع التعرف على الكلمات المستهدفة دون نموذج؟"
+              "text": "Can I ask and answer questions about people's personalities?",
+              "speak_text": "",
+              "text_ar": "هل أتذكر معاني الكلمات والعبارات الأساسية؟"
             },
             {
               "label": "Check 2",
-              "text": "Can I choose the correct word for a new lesson context?",
-              "speak_text": "Can I choose the correct word for a new lesson context?",
-              "text_ar": "هل أستطيع اختيار الكلمة الصحيحة في سياق جديد من الدرس؟"
+              "text": "Can I choose the correct form, sound or information for “Personality Adjectives” in a new example?",
+              "speak_text": "",
+              "text_ar": "هل أختار العبارة الصحيحة في سياق جديد؟"
             },
             {
               "label": "Check 3",
-              "text": "Can I use several target words in short correct sentences?",
-              "speak_text": "Can I use several target words in short correct sentences?",
-              "text_ar": "هل أستطيع استعمال عدة كلمات مستهدفة في جمل قصيرة صحيحة؟"
+              "text": "Can I use the key language or skill from “Personality Adjectives” independently?",
+              "speak_text": "",
+              "text_ar": "هل أستعمل المفردات الأساسية في جملة قصيرة؟"
             }
           ]
         },
@@ -2416,7 +2416,7 @@
             {
               "label": "",
               "text": "Ask and answer questions about people's personalities.",
-              "speak_text": "Ask and answer questions about people's personalities."
+              "speak_text": ""
             }
           ]
         },
@@ -2428,30 +2428,30 @@
             {
               "label": "Focus",
               "text": "adjectives of personality",
-              "speak_text": "adjectives of personality",
+              "speak_text": "",
               "text_ar": "اربط الكلمات والتراكيب بالسياق، ثم استعملها في مثال جديد يحقق هدف الدرس."
             },
             {
               "label": "Explanation",
               "text": "Adjectives describe nouns and usually come before a noun or after a linking verb such as be. Choose precise adjectives that match the information you want to communicate.",
-              "speak_text": "Adjectives describe nouns and usually come before a noun or after a linking verb such as be. Choose precise adjectives that match the information you want to communicate."
+              "speak_text": ""
             },
             {
               "label": "Model",
               "text": "She is confident when she speaks.",
-              "speak_text": "She is confident when she speaks.",
+              "speak_text": "",
               "text_ar": "هي واثقة عندما تتحدث."
             },
             {
               "label": "Model",
               "text": "My friend is generous and helpful.",
-              "speak_text": "My friend is generous and helpful.",
+              "speak_text": "",
               "text_ar": "صديقي كريم ومتعاون."
             },
             {
               "label": "Model",
               "text": "What is your best friend like?",
-              "speak_text": "What is your best friend like?",
+              "speak_text": "",
               "text_ar": "كيف هي شخصية أفضل صديق لك؟"
             }
           ]
@@ -2464,22 +2464,22 @@
             {
               "label": "Discover",
               "text": "Personality can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly.",
-              "speak_text": "Personality can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly."
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Which topic best matches the reading in Personality Adjectives?",
-              "speak_text": "Which topic best matches the reading in Personality Adjectives?"
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Write one complete fact stated in the Personality Adjectives reading.",
-              "speak_text": "Write one complete fact stated in the Personality Adjectives reading."
+              "speak_text": ""
             },
             {
               "label": "Notice",
               "text": "Adjectives describe nouns and usually come before a noun or after a linking verb such as be. Choose precise adjectives that match the information you want to communicate.",
-              "speak_text": "Adjectives describe nouns and usually come before a noun or after a linking verb such as be. Choose precise adjectives that match the information you want to communicate."
+              "speak_text": ""
             }
           ]
         },
@@ -2491,12 +2491,12 @@
             {
               "label": "Speaking",
               "text": "Talk for one minute about personality.",
-              "speak_text": "Talk for one minute about personality."
+              "speak_text": ""
             },
             {
               "label": "Writing",
               "text": "Write three sentences describing a person with personality adjectives.",
-              "speak_text": "Write three sentences describing a person with personality adjectives."
+              "speak_text": ""
             }
           ]
         },
@@ -2508,12 +2508,12 @@
             {
               "label": "",
               "text": "I can ask and answer questions about people's personalities.",
-              "speak_text": "I can ask and answer questions about people's personalities."
+              "speak_text": ""
             },
             {
               "label": "",
               "text": "I can use the key language for personality adjectives.",
-              "speak_text": "I can use the key language for personality adjectives."
+              "speak_text": ""
             }
           ]
         }
@@ -2627,7 +2627,7 @@
           {
             "id": "mid_q_6",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the expression that best fits the situation.",
             "question_en": "What does “memory” mean in this lesson?",
             "options": [
               "something remembered",
@@ -2642,7 +2642,7 @@
           {
             "id": "mid_q_7",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the expression that best fits the situation.",
             "question_en": "What does “experience” mean in this lesson?",
             "options": [
               "something that happens to a person",
@@ -2657,7 +2657,7 @@
           {
             "id": "mid_q_8",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the expression that best fits the situation.",
             "question_en": "What does “personality” mean in this lesson?",
             "options": [
               "the qualities of a person",
@@ -2672,7 +2672,7 @@
           {
             "id": "mid_q_9",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the expression that best fits the situation.",
             "question_en": "What does “dream” mean in this lesson?",
             "options": [
               "a hope for the future",
@@ -2689,7 +2689,7 @@
           {
             "id": "mid_q_1",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each expression with the situation where it is appropriate.",
             "left_en": "memory",
             "right_en": "something remembered",
             "points": 1,
@@ -2699,7 +2699,7 @@
           {
             "id": "mid_q_2",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each expression with the situation where it is appropriate.",
             "left_en": "experience",
             "right_en": "something that happens to a person",
             "points": 1,
@@ -2709,7 +2709,7 @@
           {
             "id": "mid_q_3",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each expression with the situation where it is appropriate.",
             "left_en": "personality",
             "right_en": "the qualities of a person",
             "points": 1,
@@ -2719,7 +2719,7 @@
           {
             "id": "mid_q_4",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each expression with the situation where it is appropriate.",
             "left_en": "dream",
             "right_en": "a hope for the future",
             "points": 1,
@@ -2729,7 +2729,7 @@
           {
             "id": "mid_q_5",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each expression with the situation where it is appropriate.",
             "left_en": "confident",
             "right_en": "sure of yourself",
             "points": 1,
@@ -2851,7 +2851,7 @@
             {
               "label": "Goal",
               "text": "Describe an ideal teacher or friend and justify choices.",
-              "speak_text": "Describe an ideal teacher or friend and justify choices."
+              "speak_text": ""
             },
             {
               "label": "Arabic support",
@@ -2868,14 +2868,14 @@
           "lines": [
             {
               "label": "Understand",
-              "text": "Connect the key language to the meaning or function required in this lesson.",
-              "speak_text": "Connect the key language to the meaning or function required in this lesson.",
+              "text": "Connect each expression with the situation and meaning it communicates.",
+              "speak_text": "",
               "text_ar": "اربط لغة الدرس بالمعنى أو الوظيفة المطلوبة."
             },
             {
               "label": "Practise",
-              "text": "Answer a controlled task without looking at the model first.",
-              "speak_text": "Answer a controlled task without looking at the model first.",
+              "text": "Choose or produce the expression that best fits a new situation.",
+              "speak_text": "",
               "text_ar": "أنجز تدريبًا مضبوطًا دون الرجوع إلى النموذج أولًا."
             }
           ]
@@ -2887,21 +2887,21 @@
           "lines": [
             {
               "label": "Check 1",
-              "text": "Can I recognise when to use the target language?",
-              "speak_text": "Can I recognise when to use the target language?",
-              "text_ar": "هل أستطيع معرفة متى أستعمل لغة الدرس؟"
+              "text": "Can I describe an ideal teacher or friend and justify choices?",
+              "speak_text": "",
+              "text_ar": "هل أختار العبارة المناسبة لموقف جديد؟"
             },
             {
               "label": "Check 2",
-              "text": "Can I complete a new example accurately?",
-              "speak_text": "Can I complete a new example accurately?",
-              "text_ar": "هل أستطيع إكمال مثال جديد بدقة؟"
+              "text": "Can I choose the correct form, sound or information for “Ideal Teacher or Friend” in a new example?",
+              "speak_text": "",
+              "text_ar": "هل أكمل مثالًا جديدًا بدقة؟"
             },
             {
               "label": "Check 3",
-              "text": "Can I use the target language independently in a short response?",
-              "speak_text": "Can I use the target language independently in a short response?",
-              "text_ar": "هل أستطيع استعمال لغة الدرس باستقلالية في إجابة قصيرة؟"
+              "text": "Can I use the key language or skill from “Ideal Teacher or Friend” independently?",
+              "speak_text": "",
+              "text_ar": "هل أستعمل العبارات الأساسية باستقلالية في إجابة قصيرة؟"
             }
           ]
         },
@@ -2913,7 +2913,7 @@
             {
               "label": "",
               "text": "Describe an ideal teacher or friend and justify choices.",
-              "speak_text": "Describe an ideal teacher or friend and justify choices."
+              "speak_text": ""
             }
           ]
         },
@@ -2925,30 +2925,30 @@
             {
               "label": "Focus",
               "text": "simple past/simple present with descriptive language",
-              "speak_text": "simple past/simple present with descriptive language",
+              "speak_text": "",
               "text_ar": "اربط الكلمات والتراكيب بالسياق، ثم استعملها في مثال جديد يحقق هدف الدرس."
             },
             {
               "label": "Explanation",
               "text": "Use the simple past for completed actions and events at a finished time in the past. Regular verbs usually end in -ed; irregular verbs have special past forms. Use did not + base verb for negatives and Did + subject + base verb for questions.",
-              "speak_text": "Use the simple past for completed actions and events at a finished time in the past. Regular verbs usually end in -ed; irregular verbs have special past forms. Use did not + base verb for negatives and Did + subject + base verb for questions."
+              "speak_text": ""
             },
             {
               "label": "Model",
               "text": "An ideal friend is honest and generous.",
-              "speak_text": "An ideal friend is honest and generous.",
+              "speak_text": "",
               "text_ar": "الصديق المثالي صادق وكريم."
             },
             {
               "label": "Model",
               "text": "A good teacher is patient and helpful.",
-              "speak_text": "A good teacher is patient and helpful.",
+              "speak_text": "",
               "text_ar": "الأستاذ الجيد صبور ومتعاون."
             },
             {
               "label": "Model",
               "text": "I choose these qualities because they make people trustworthy.",
-              "speak_text": "I choose these qualities because they make people trustworthy.",
+              "speak_text": "",
               "text_ar": "أختار هذه الصفات لأنها تجعل الناس جديرين بالثقة."
             }
           ]
@@ -2961,22 +2961,22 @@
             {
               "label": "Discover",
               "text": "Ideal people can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly.",
-              "speak_text": "Ideal people can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly."
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Which topic best matches the reading in Ideal Teacher or Friend?",
-              "speak_text": "Which topic best matches the reading in Ideal Teacher or Friend?"
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Write one complete fact stated in the Ideal Teacher or Friend reading.",
-              "speak_text": "Write one complete fact stated in the Ideal Teacher or Friend reading."
+              "speak_text": ""
             },
             {
               "label": "Notice",
               "text": "Use the simple past for completed actions and events at a finished time in the past. Regular verbs usually end in -ed; irregular verbs have special past forms. Use did not + base verb for negatives and Did + subject + base verb for questions.",
-              "speak_text": "Use the simple past for completed actions and events at a finished time in the past. Regular verbs usually end in -ed; irregular verbs have special past forms. Use did not + base verb for negatives and Did + subject + base verb for questions."
+              "speak_text": ""
             }
           ]
         },
@@ -2988,12 +2988,12 @@
             {
               "label": "Speaking",
               "text": "Talk for one minute about ideal people.",
-              "speak_text": "Talk for one minute about ideal people."
+              "speak_text": ""
             },
             {
               "label": "Writing",
               "text": "Write a short paragraph describing an ideal teacher or friend and justify two qualities.",
-              "speak_text": "Write a short paragraph describing an ideal teacher or friend and justify two qualities."
+              "speak_text": ""
             }
           ]
         },
@@ -3005,12 +3005,12 @@
             {
               "label": "",
               "text": "I can describe an ideal teacher or friend and justify choices.",
-              "speak_text": "I can describe an ideal teacher or friend and justify choices."
+              "speak_text": ""
             },
             {
               "label": "",
               "text": "I can use the key language for ideal teacher or friend.",
-              "speak_text": "I can use the key language for ideal teacher or friend."
+              "speak_text": ""
             }
           ]
         }
@@ -3124,7 +3124,7 @@
           {
             "id": "mid_q_6",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the expression that best fits the situation.",
             "question_en": "What does “memory” mean in this lesson?",
             "options": [
               "something remembered",
@@ -3139,7 +3139,7 @@
           {
             "id": "mid_q_7",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the expression that best fits the situation.",
             "question_en": "What does “experience” mean in this lesson?",
             "options": [
               "something that happens to a person",
@@ -3154,7 +3154,7 @@
           {
             "id": "mid_q_8",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the expression that best fits the situation.",
             "question_en": "What does “personality” mean in this lesson?",
             "options": [
               "the qualities of a person",
@@ -3169,7 +3169,7 @@
           {
             "id": "mid_q_9",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the expression that best fits the situation.",
             "question_en": "What does “dream” mean in this lesson?",
             "options": [
               "a hope for the future",
@@ -3186,7 +3186,7 @@
           {
             "id": "mid_q_1",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each expression with the situation where it is appropriate.",
             "left_en": "memory",
             "right_en": "something remembered",
             "points": 1,
@@ -3196,7 +3196,7 @@
           {
             "id": "mid_q_2",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each expression with the situation where it is appropriate.",
             "left_en": "experience",
             "right_en": "something that happens to a person",
             "points": 1,
@@ -3206,7 +3206,7 @@
           {
             "id": "mid_q_3",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each expression with the situation where it is appropriate.",
             "left_en": "personality",
             "right_en": "the qualities of a person",
             "points": 1,
@@ -3216,7 +3216,7 @@
           {
             "id": "mid_q_4",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each expression with the situation where it is appropriate.",
             "left_en": "dream",
             "right_en": "a hope for the future",
             "points": 1,
@@ -3226,7 +3226,7 @@
           {
             "id": "mid_q_5",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each expression with the situation where it is appropriate.",
             "left_en": "confident",
             "right_en": "sure of yourself",
             "points": 1,
@@ -3348,7 +3348,7 @@
             {
               "label": "Goal",
               "text": "Compare different personalities.",
-              "speak_text": "Compare different personalities."
+              "speak_text": ""
             },
             {
               "label": "Arabic support",
@@ -3365,14 +3365,14 @@
           "lines": [
             {
               "label": "Understand",
-              "text": "Connect the key language to the meaning or function required in this lesson.",
-              "speak_text": "Connect the key language to the meaning or function required in this lesson.",
+              "text": "Connect each expression with the situation and meaning it communicates.",
+              "speak_text": "",
               "text_ar": "اربط لغة الدرس بالمعنى أو الوظيفة المطلوبة."
             },
             {
               "label": "Practise",
-              "text": "Answer a controlled task without looking at the model first.",
-              "speak_text": "Answer a controlled task without looking at the model first.",
+              "text": "Choose or produce the expression that best fits a new situation.",
+              "speak_text": "",
               "text_ar": "أنجز تدريبًا مضبوطًا دون الرجوع إلى النموذج أولًا."
             }
           ]
@@ -3384,21 +3384,21 @@
           "lines": [
             {
               "label": "Check 1",
-              "text": "Can I recognise when to use the target language?",
-              "speak_text": "Can I recognise when to use the target language?",
-              "text_ar": "هل أستطيع معرفة متى أستعمل لغة الدرس؟"
+              "text": "Can I compare different personalities?",
+              "speak_text": "",
+              "text_ar": "هل أختار العبارة المناسبة لموقف جديد؟"
             },
             {
               "label": "Check 2",
-              "text": "Can I complete a new example accurately?",
-              "speak_text": "Can I complete a new example accurately?",
-              "text_ar": "هل أستطيع إكمال مثال جديد بدقة؟"
+              "text": "Can I choose the correct form, sound or information for “Comparing Personalities” in a new example?",
+              "speak_text": "",
+              "text_ar": "هل أكمل مثالًا جديدًا بدقة؟"
             },
             {
               "label": "Check 3",
-              "text": "Can I use the target language independently in a short response?",
-              "speak_text": "Can I use the target language independently in a short response?",
-              "text_ar": "هل أستطيع استعمال لغة الدرس باستقلالية في إجابة قصيرة؟"
+              "text": "Can I use the key language or skill from “Comparing Personalities” independently?",
+              "speak_text": "",
+              "text_ar": "هل أستعمل العبارات الأساسية باستقلالية في إجابة قصيرة؟"
             }
           ]
         },
@@ -3410,7 +3410,7 @@
             {
               "label": "",
               "text": "Compare different personalities.",
-              "speak_text": "Compare different personalities."
+              "speak_text": ""
             }
           ]
         },
@@ -3422,30 +3422,30 @@
             {
               "label": "Focus",
               "text": "comparatives of adjectives",
-              "speak_text": "comparatives of adjectives",
+              "speak_text": "",
               "text_ar": "اربط الكلمات والتراكيب بالسياق، ثم استعملها في مثال جديد يحقق هدف الدرس."
             },
             {
               "label": "Explanation",
               "text": "Use comparative adjectives to compare two people or things. Short adjectives usually take -er + than; many longer adjectives use more/less + adjective + than. Watch irregular forms such as good → better.",
-              "speak_text": "Use comparative adjectives to compare two people or things. Short adjectives usually take -er + than; many longer adjectives use more/less + adjective + than. Watch irregular forms such as good → better."
+              "speak_text": ""
             },
             {
               "label": "Model",
               "text": "Sara is more confident than Lina.",
-              "speak_text": "Sara is more confident than Lina.",
+              "speak_text": "",
               "text_ar": "سارة أكثر ثقة من لينا."
             },
             {
               "label": "Model",
               "text": "Amine is less patient than his friend.",
-              "speak_text": "Amine is less patient than his friend.",
+              "speak_text": "",
               "text_ar": "أمين أقل صبرًا من صديقه."
             },
             {
               "label": "Model",
               "text": "Both pupils are generous, but one is more outgoing.",
-              "speak_text": "Both pupils are generous, but one is more outgoing.",
+              "speak_text": "",
               "text_ar": "كلا التلميذين كريم، لكن أحدهما أكثر انفتاحًا اجتماعيًا."
             }
           ]
@@ -3458,22 +3458,22 @@
             {
               "label": "Discover",
               "text": "Personality comparison can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly.",
-              "speak_text": "Personality comparison can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly."
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Which topic best matches the reading in Comparing Personalities?",
-              "speak_text": "Which topic best matches the reading in Comparing Personalities?"
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Write one complete fact stated in the Comparing Personalities reading.",
-              "speak_text": "Write one complete fact stated in the Comparing Personalities reading."
+              "speak_text": ""
             },
             {
               "label": "Notice",
               "text": "Use comparative adjectives to compare two people or things. Short adjectives usually take -er + than; many longer adjectives use more/less + adjective + than. Watch irregular forms such as good → better.",
-              "speak_text": "Use comparative adjectives to compare two people or things. Short adjectives usually take -er + than; many longer adjectives use more/less + adjective + than. Watch irregular forms such as good → better."
+              "speak_text": ""
             }
           ]
         },
@@ -3485,12 +3485,12 @@
             {
               "label": "Speaking",
               "text": "Talk for one minute about personality comparison.",
-              "speak_text": "Talk for one minute about personality comparison."
+              "speak_text": ""
             },
             {
               "label": "Writing",
               "text": "Write three comparisons between two personalities.",
-              "speak_text": "Write three comparisons between two personalities."
+              "speak_text": ""
             }
           ]
         },
@@ -3502,12 +3502,12 @@
             {
               "label": "",
               "text": "I can compare different personalities.",
-              "speak_text": "I can compare different personalities."
+              "speak_text": ""
             },
             {
               "label": "",
               "text": "I can use the key language for comparing personalities.",
-              "speak_text": "I can use the key language for comparing personalities."
+              "speak_text": ""
             }
           ]
         }
@@ -3621,7 +3621,7 @@
           {
             "id": "mid_q_6",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the form that makes the sentence grammatically correct.",
             "question_en": "What does “memory” mean in this lesson?",
             "options": [
               "something remembered",
@@ -3636,7 +3636,7 @@
           {
             "id": "mid_q_7",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the form that makes the sentence grammatically correct.",
             "question_en": "What does “experience” mean in this lesson?",
             "options": [
               "something that happens to a person",
@@ -3651,7 +3651,7 @@
           {
             "id": "mid_q_8",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the form that makes the sentence grammatically correct.",
             "question_en": "What does “personality” mean in this lesson?",
             "options": [
               "the qualities of a person",
@@ -3666,7 +3666,7 @@
           {
             "id": "mid_q_9",
             "instruction_ar": "اختر أفضل إجابة، ثم تحقق من اختيارك بعد المحاولة.",
-            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "instruction_en": "Choose the form that makes the sentence grammatically correct.",
             "question_en": "What does “dream” mean in this lesson?",
             "options": [
               "a hope for the future",
@@ -3683,7 +3683,7 @@
           {
             "id": "mid_q_1",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each form with its correct use or meaning.",
             "left_en": "memory",
             "right_en": "something remembered",
             "points": 1,
@@ -3693,7 +3693,7 @@
           {
             "id": "mid_q_2",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each form with its correct use or meaning.",
             "left_en": "experience",
             "right_en": "something that happens to a person",
             "points": 1,
@@ -3703,7 +3703,7 @@
           {
             "id": "mid_q_3",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each form with its correct use or meaning.",
             "left_en": "personality",
             "right_en": "the qualities of a person",
             "points": 1,
@@ -3713,7 +3713,7 @@
           {
             "id": "mid_q_4",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each form with its correct use or meaning.",
             "left_en": "dream",
             "right_en": "a hope for the future",
             "points": 1,
@@ -3723,7 +3723,7 @@
           {
             "id": "mid_q_5",
             "instruction_ar": "طابق العناصر من ذاكرتك أولًا، ثم تحقق من كل زوج.",
-            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "instruction_en": "Match each form with its correct use or meaning.",
             "left_en": "confident",
             "right_en": "sure of yourself",
             "points": 1,
@@ -3845,7 +3845,7 @@
             {
               "label": "Goal",
               "text": "Report significant events using background and main actions.",
-              "speak_text": "Report significant events using background and main actions."
+              "speak_text": ""
             },
             {
               "label": "Arabic support",
@@ -3863,19 +3863,19 @@
             {
               "label": "Focus",
               "text": "Identify the target form and what it means before answering any exercise.",
-              "speak_text": "Identify the target form and what it means before answering any exercise.",
+              "speak_text": "",
               "text_ar": "حدّد الصيغة المستهدفة ومعناها قبل البدء في التمارين."
             },
             {
               "label": "Apply",
               "text": "Use the rule in one new controlled example, then compare your form with the lesson pattern.",
-              "speak_text": "Use the rule in one new controlled example, then compare your form with the lesson pattern.",
+              "speak_text": "",
               "text_ar": "طبّق القاعدة في مثال جديد مضبوط، ثم قارن الصيغة بالنمط الموجود في الدرس."
             },
             {
               "label": "Repair",
               "text": "When an answer is wrong, locate the exact form that breaks the rule and correct only that part.",
-              "speak_text": "When an answer is wrong, locate the exact form that breaks the rule and correct only that part.",
+              "speak_text": "",
               "text_ar": "عند الخطأ، حدّد الجزء الذي يخالف القاعدة وصححه تحديدًا."
             }
           ]
@@ -3887,21 +3887,21 @@
           "lines": [
             {
               "label": "Check 1",
-              "text": "Can I choose the correct target form in a new sentence?",
-              "speak_text": "Can I choose the correct target form in a new sentence?",
-              "text_ar": "هل أستطيع اختيار الصيغة الصحيحة في جملة جديدة؟"
+              "text": "Can I report significant events using background and main actions?",
+              "speak_text": "",
+              "text_ar": "هل أتعرف على الصيغة الصحيحة في جملة جديدة؟"
             },
             {
               "label": "Check 2",
-              "text": "Can I explain why a wrong form does not fit the rule?",
-              "speak_text": "Can I explain why a wrong form does not fit the rule?",
-              "text_ar": "هل أستطيع توضيح سبب عدم موافقة الصيغة الخاطئة للقاعدة؟"
+              "text": "Can I choose the correct form, sound or information for “Past Continuous and Simple Past” in a new example?",
+              "speak_text": "",
+              "text_ar": "هل أستطيع تصحيح جملة تخالف القاعدة؟"
             },
             {
               "label": "Check 3",
-              "text": "Can I produce one correct sentence without copying a model?",
-              "speak_text": "Can I produce one correct sentence without copying a model?",
-              "text_ar": "هل أستطيع إنتاج جملة صحيحة دون نسخ النموذج؟"
+              "text": "Can I use the key language or skill from “Past Continuous and Simple Past” independently?",
+              "speak_text": "",
+              "text_ar": "هل أستعمل القاعدة بدقة في مثال قصير من إنشائي؟"
             }
           ]
         },
@@ -3913,7 +3913,7 @@
             {
               "label": "",
               "text": "Report significant events using background and main actions.",
-              "speak_text": "Report significant events using background and main actions."
+              "speak_text": ""
             }
           ]
         },
@@ -3925,30 +3925,30 @@
             {
               "label": "Focus",
               "text": "past continuous + simple past",
-              "speak_text": "past continuous + simple past",
+              "speak_text": "",
               "text_ar": "يُستعمل الماضي المستمر لوصف فعل كان مستمرًا في وقت معين في الماضي: was / were + verb-ing."
             },
             {
               "label": "Explanation",
               "text": "Use the past continuous for an action that was in progress at a particular moment in the past: subject + was/were + verb-ing. Use the simple past for a shorter completed event that interrupts or follows it.",
-              "speak_text": "Use the past continuous for an action that was in progress at a particular moment in the past: subject + was/were + verb-ing. Use the simple past for a shorter completed event that interrupts or follows it."
+              "speak_text": ""
             },
             {
               "label": "Model",
               "text": "I was reading when my friend called.",
-              "speak_text": "I was reading when my friend called.",
+              "speak_text": "",
               "text_ar": "كنت أقرأ عندما اتصل صديقي."
             },
             {
               "label": "Model",
               "text": "They were walking home when it started to rain.",
-              "speak_text": "They were walking home when it started to rain.",
+              "speak_text": "",
               "text_ar": "كانوا يمشون إلى البيت عندما بدأ المطر."
             },
             {
               "label": "Model",
               "text": "While she was studying, her brother was watching TV.",
-              "speak_text": "While she was studying, her brother was watching TV.",
+              "speak_text": "",
               "text_ar": "بينما كانت تدرس، كان أخوها يشاهد التلفاز."
             }
           ]
@@ -3961,22 +3961,22 @@
             {
               "label": "Discover",
               "text": "Past events can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly.",
-              "speak_text": "Past events can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly."
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Which topic best matches the reading in Past Continuous and Simple Past?",
-              "speak_text": "Which topic best matches the reading in Past Continuous and Simple Past?"
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Write one complete fact stated in the Past Continuous and Simple Past reading.",
-              "speak_text": "Write one complete fact stated in the Past Continuous and Simple Past reading."
+              "speak_text": ""
             },
             {
               "label": "Notice",
               "text": "Use the past continuous for an action that was in progress at a particular moment in the past: subject + was/were + verb-ing. Use the simple past for a shorter completed event that interrupts or follows it.",
-              "speak_text": "Use the past continuous for an action that was in progress at a particular moment in the past: subject + was/were + verb-ing. Use the simple past for a shorter completed event that interrupts or follows it."
+              "speak_text": ""
             }
           ]
         },
@@ -3988,12 +3988,12 @@
             {
               "label": "Speaking",
               "text": "Talk for one minute about past events.",
-              "speak_text": "Talk for one minute about past events."
+              "speak_text": ""
             },
             {
               "label": "Writing",
               "text": "Write a coherent paragraph about past events.",
-              "speak_text": "Write a coherent paragraph about past events."
+              "speak_text": ""
             }
           ]
         },
@@ -4005,12 +4005,12 @@
             {
               "label": "",
               "text": "I can report significant events using background and main actions.",
-              "speak_text": "I can report significant events using background and main actions."
+              "speak_text": ""
             },
             {
               "label": "",
               "text": "I can use the key language for past continuous and simple past.",
-              "speak_text": "I can use the key language for past continuous and simple past."
+              "speak_text": ""
             }
           ]
         }
@@ -4179,7 +4179,7 @@
           "title_en": "Self-check",
           "items": [
             {
-              "text_en": "I can recognise and pronounce past and participle forms in the lesson examples."
+              "text_en": "Can I recognise and pronounce forms used in past and experience language?"
             }
           ]
         }
@@ -4528,7 +4528,7 @@
             {
               "label": "Goal",
               "text": "Form and use opposite personality adjectives.",
-              "speak_text": "Form and use opposite personality adjectives."
+              "speak_text": ""
             },
             {
               "label": "Arabic support",
@@ -4545,14 +4545,14 @@
           "lines": [
             {
               "label": "Understand",
-              "text": "Connect the key language to the meaning or function required in this lesson.",
-              "speak_text": "Connect the key language to the meaning or function required in this lesson.",
+              "text": "Connect each expression with the situation and meaning it communicates.",
+              "speak_text": "",
               "text_ar": "اربط لغة الدرس بالمعنى أو الوظيفة المطلوبة."
             },
             {
               "label": "Practise",
-              "text": "Answer a controlled task without looking at the model first.",
-              "speak_text": "Answer a controlled task without looking at the model first.",
+              "text": "Choose or produce the expression that best fits a new situation.",
+              "speak_text": "",
               "text_ar": "أنجز تدريبًا مضبوطًا دون الرجوع إلى النموذج أولًا."
             }
           ]
@@ -4564,21 +4564,21 @@
           "lines": [
             {
               "label": "Check 1",
-              "text": "Can I recognise when to use the target language?",
-              "speak_text": "Can I recognise when to use the target language?",
-              "text_ar": "هل أستطيع معرفة متى أستعمل لغة الدرس؟"
+              "text": "Can I form and use opposite personality adjectives?",
+              "speak_text": "",
+              "text_ar": "هل أختار العبارة المناسبة لموقف جديد؟"
             },
             {
               "label": "Check 2",
-              "text": "Can I complete a new example accurately?",
-              "speak_text": "Can I complete a new example accurately?",
-              "text_ar": "هل أستطيع إكمال مثال جديد بدقة؟"
+              "text": "Can I choose the correct form, sound or information for “Prefixes of Opposites” in a new example?",
+              "speak_text": "",
+              "text_ar": "هل أكمل مثالًا جديدًا بدقة؟"
             },
             {
               "label": "Check 3",
-              "text": "Can I use the target language independently in a short response?",
-              "speak_text": "Can I use the target language independently in a short response?",
-              "text_ar": "هل أستطيع استعمال لغة الدرس باستقلالية في إجابة قصيرة؟"
+              "text": "Can I use the key language or skill from “Prefixes of Opposites” independently?",
+              "speak_text": "",
+              "text_ar": "هل أستعمل العبارات الأساسية باستقلالية في إجابة قصيرة؟"
             }
           ]
         },
@@ -4590,7 +4590,7 @@
             {
               "label": "",
               "text": "Form and use opposite personality adjectives.",
-              "speak_text": "Form and use opposite personality adjectives."
+              "speak_text": ""
             }
           ]
         },
@@ -4602,30 +4602,30 @@
             {
               "label": "Focus",
               "text": "negative prefixes: un-, im-, in-, dis-",
-              "speak_text": "negative prefixes: un-, im-, in-, dis-",
+              "speak_text": "",
               "text_ar": "اربط الكلمات والتراكيب بالسياق، ثم استعملها في مثال جديد يحقق هدف الدرس."
             },
             {
               "label": "Explanation",
               "text": "Some adjectives form opposites with prefixes such as un-, im-, in- and dis-. The correct prefix depends on the word, so learn common combinations as vocabulary rather than applying one prefix to every adjective.",
-              "speak_text": "Some adjectives form opposites with prefixes such as un-, im-, in- and dis-. The correct prefix depends on the word, so learn common combinations as vocabulary rather than applying one prefix to every adjective."
+              "speak_text": ""
             },
             {
               "label": "Model",
               "text": "patient → impatient",
-              "speak_text": "patient → impatient",
+              "speak_text": "",
               "text_ar": "patient → impatient: صبور ← غير صبور"
             },
             {
               "label": "Model",
               "text": "honest → dishonest",
-              "speak_text": "honest → dishonest",
+              "speak_text": "",
               "text_ar": "honest → dishonest: صادق ← غير صادق"
             },
             {
               "label": "Model",
               "text": "active → inactive",
-              "speak_text": "active → inactive",
+              "speak_text": "",
               "text_ar": "active → inactive: نشيط ← غير نشيط"
             }
           ]
@@ -4638,22 +4638,22 @@
             {
               "label": "Discover",
               "text": "Opposite traits can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly.",
-              "speak_text": "Opposite traits can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly."
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Which topic best matches the reading in Prefixes of Opposites?",
-              "speak_text": "Which topic best matches the reading in Prefixes of Opposites?"
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Write one complete fact stated in the Prefixes of Opposites reading.",
-              "speak_text": "Write one complete fact stated in the Prefixes of Opposites reading."
+              "speak_text": ""
             },
             {
               "label": "Notice",
               "text": "Some adjectives form opposites with prefixes such as un-, im-, in- and dis-. The correct prefix depends on the word, so learn common combinations as vocabulary rather than applying one prefix to every adjective.",
-              "speak_text": "Some adjectives form opposites with prefixes such as un-, im-, in- and dis-. The correct prefix depends on the word, so learn common combinations as vocabulary rather than applying one prefix to every adjective."
+              "speak_text": ""
             }
           ]
         },
@@ -4665,12 +4665,12 @@
             {
               "label": "Speaking",
               "text": "Talk for one minute about opposite traits.",
-              "speak_text": "Talk for one minute about opposite traits."
+              "speak_text": ""
             },
             {
               "label": "Writing",
               "text": "Write a coherent paragraph about opposite traits.",
-              "speak_text": "Write a coherent paragraph about opposite traits."
+              "speak_text": ""
             }
           ]
         },
@@ -4682,12 +4682,12 @@
             {
               "label": "",
               "text": "I can form and use opposite personality adjectives.",
-              "speak_text": "I can form and use opposite personality adjectives."
+              "speak_text": ""
             },
             {
               "label": "",
               "text": "I can use the key language for prefixes of opposites.",
-              "speak_text": "I can use the key language for prefixes of opposites."
+              "speak_text": ""
             }
           ]
         }
@@ -5025,7 +5025,7 @@
             {
               "label": "Goal",
               "text": "Write a short narrative paragraph about an outstanding Algerian figure.",
-              "speak_text": "Write a short narrative paragraph about an outstanding Algerian figure."
+              "speak_text": ""
             },
             {
               "label": "Arabic support",
@@ -5043,19 +5043,19 @@
             {
               "label": "Model",
               "text": "Identify how the model is organised and which target expressions make it clear.",
-              "speak_text": "Identify how the model is organised and which target expressions make it clear.",
+              "speak_text": "",
               "text_ar": "حدّد تنظيم النموذج والتعابير المستهدفة التي تجعله واضحًا."
             },
             {
               "label": "Plan",
               "text": "Put the ideas in a logical order before writing complete sentences.",
-              "speak_text": "Put the ideas in a logical order before writing complete sentences.",
+              "speak_text": "",
               "text_ar": "رتّب الأفكار ترتيبًا منطقيًا قبل كتابة الجمل الكاملة."
             },
             {
               "label": "Review",
-              "text": "Check target language, sentence order, capitals and punctuation before finishing.",
-              "speak_text": "Check target language, sentence order, capitals and punctuation before finishing.",
+              "text": "Check key words and structures, sentence order, capitals and punctuation before finishing.",
+              "speak_text": "",
               "text_ar": "راجع لغة الدرس وترتيب الجمل والحروف الكبيرة وعلامات الترقيم قبل إنهاء النص."
             }
           ]
@@ -5067,21 +5067,21 @@
           "lines": [
             {
               "label": "Check 1",
-              "text": "Can I organise the required ideas before I write?",
-              "speak_text": "Can I organise the required ideas before I write?",
-              "text_ar": "هل أستطيع تنظيم الأفكار المطلوبة قبل الكتابة؟"
+              "text": "Can I write a short narrative paragraph about an outstanding Algerian figure?",
+              "speak_text": "",
+              "text_ar": "هل أنظم أفكاري بترتيب واضح؟"
             },
             {
               "label": "Check 2",
-              "text": "Can I use the target language without copying the model sentence by sentence?",
-              "speak_text": "Can I use the target language without copying the model sentence by sentence?",
-              "text_ar": "هل أستطيع استعمال لغة الدرس دون نسخ النموذج جملةً جملة؟"
+              "text": "Can I choose the correct form, sound or information for “Narrative — Kateb Yacine” in a new example?",
+              "speak_text": "",
+              "text_ar": "هل أستعمل بنية النموذج دون نسخه جملة بجملة؟"
             },
             {
               "label": "Check 3",
-              "text": "Can I revise my text for clarity and basic accuracy?",
-              "speak_text": "Can I revise my text for clarity and basic accuracy?",
-              "text_ar": "هل أستطيع مراجعة نصي من حيث الوضوح والصحة الأساسية؟"
+              "text": "Can I use the key language or skill from “Narrative — Kateb Yacine” independently?",
+              "speak_text": "",
+              "text_ar": "هل أراجع الإملاء والحروف الكبيرة وعلامات الترقيم قبل الانتهاء؟"
             }
           ]
         },
@@ -5093,7 +5093,7 @@
             {
               "label": "",
               "text": "Write a short narrative paragraph about an outstanding Algerian figure.",
-              "speak_text": "Write a short narrative paragraph about an outstanding Algerian figure."
+              "speak_text": ""
             }
           ]
         },
@@ -5105,30 +5105,30 @@
             {
               "label": "Focus",
               "text": "simple past + past continuous",
-              "speak_text": "simple past + past continuous",
+              "speak_text": "",
               "text_ar": "ابدأ بتنظيم الأفكار، ثم استعمل لغة الدرس لبناء جمل مترابطة، وراجع الترتيب والوضوح وعلامات الترقيم قبل إنهاء النص."
             },
             {
               "label": "Explanation",
               "text": "Use the past continuous for an action that was in progress at a particular moment in the past: subject + was/were + verb-ing. Use the simple past for a shorter completed event that interrupts or follows it.",
-              "speak_text": "Use the past continuous for an action that was in progress at a particular moment in the past: subject + was/were + verb-ing. Use the simple past for a shorter completed event that interrupts or follows it."
+              "speak_text": ""
             },
             {
               "label": "Model",
               "text": "Kateb Yacine was born in 1929.",
-              "speak_text": "Kateb Yacine was born in 1929.",
+              "speak_text": "",
               "text_ar": "وُلد كاتب ياسين سنة 1929."
             },
             {
               "label": "Model",
               "text": "He wrote novels and plays.",
-              "speak_text": "He wrote novels and plays.",
+              "speak_text": "",
               "text_ar": "كتب روايات ومسرحيات."
             },
             {
               "label": "Model",
               "text": "While he was travelling, he continued to develop his ideas as a writer.",
-              "speak_text": "While he was travelling, he continued to develop his ideas as a writer.",
+              "speak_text": "",
               "text_ar": "بينما كان يسافر، واصل تطوير أفكاره ككاتب."
             }
           ]
@@ -5141,22 +5141,22 @@
             {
               "label": "Discover",
               "text": "Kateb yacine can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly.",
-              "speak_text": "Kateb yacine can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly."
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Which topic best matches the reading in Narrative — Kateb Yacine?",
-              "speak_text": "Which topic best matches the reading in Narrative — Kateb Yacine?"
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Write one complete fact stated in the Narrative — Kateb Yacine reading.",
-              "speak_text": "Write one complete fact stated in the Narrative — Kateb Yacine reading."
+              "speak_text": ""
             },
             {
               "label": "Notice",
               "text": "Use the past continuous for an action that was in progress at a particular moment in the past: subject + was/were + verb-ing. Use the simple past for a shorter completed event that interrupts or follows it.",
-              "speak_text": "Use the past continuous for an action that was in progress at a particular moment in the past: subject + was/were + verb-ing. Use the simple past for a shorter completed event that interrupts or follows it."
+              "speak_text": ""
             }
           ]
         },
@@ -5168,12 +5168,12 @@
             {
               "label": "Speaking",
               "text": "Talk for one minute about Kateb Yacine.",
-              "speak_text": "Talk for one minute about Kateb Yacine."
+              "speak_text": ""
             },
             {
               "label": "Writing",
               "text": "Write a coherent paragraph about Kateb Yacine.",
-              "speak_text": "Write a coherent paragraph about Kateb Yacine."
+              "speak_text": ""
             }
           ]
         },
@@ -5185,12 +5185,12 @@
             {
               "label": "",
               "text": "I can write a short narrative paragraph about an outstanding Algerian figure.",
-              "speak_text": "I can write a short narrative paragraph about an outstanding Algerian figure."
+              "speak_text": ""
             },
             {
               "label": "",
               "text": "I can use the key language for narrative — kateb yacine.",
-              "speak_text": "I can use the key language for narrative — kateb yacine."
+              "speak_text": ""
             }
           ]
         }
@@ -5359,7 +5359,7 @@
           "title_en": "Self-check",
           "items": [
             {
-              "text_en": "I can recognise and pronounce -ed endings in the lesson examples."
+              "text_en": "Can I discriminate and pronounce the three -ed endings correctly?"
             }
           ]
         }
@@ -5710,7 +5710,7 @@
             {
               "label": "Goal",
               "text": "Read for information about feelings, emotions and experiences.",
-              "speak_text": "Read for information about feelings, emotions and experiences."
+              "speak_text": ""
             },
             {
               "label": "Arabic support",
@@ -5728,19 +5728,19 @@
             {
               "label": "Preview",
               "text": "Use the title and key words to predict the topic before reading closely.",
-              "speak_text": "Use the title and key words to predict the topic before reading closely.",
+              "speak_text": "",
               "text_ar": "استعمل العنوان والكلمات المفتاحية لتوقع موضوع النص قبل القراءة الدقيقة."
             },
             {
               "label": "First read",
               "text": "Read once for the main idea; do not stop at every unfamiliar word.",
-              "speak_text": "Read once for the main idea; do not stop at every unfamiliar word.",
+              "speak_text": "",
               "text_ar": "اقرأ مرة أولى للفكرة العامة دون التوقف عند كل كلمة غير مألوفة."
             },
             {
               "label": "Second read",
               "text": "Return to the text to locate the exact details needed by the comprehension tasks.",
-              "speak_text": "Return to the text to locate the exact details needed by the comprehension tasks.",
+              "speak_text": "",
               "text_ar": "ارجع إلى النص لاستخراج التفاصيل الدقيقة المطلوبة في أسئلة الفهم."
             }
           ]
@@ -5752,21 +5752,21 @@
           "lines": [
             {
               "label": "Check 1",
-              "text": "Can I state the main idea in one short sentence?",
-              "speak_text": "Can I state the main idea in one short sentence?",
-              "text_ar": "هل أستطيع تحديد الفكرة العامة في جملة قصيرة؟"
+              "text": "Can I read for information about feelings, emotions and experiences?",
+              "speak_text": "",
+              "text_ar": "هل أحدد الفكرة العامة للنص؟"
             },
             {
               "label": "Check 2",
-              "text": "Can I find evidence in the text for my answer?",
-              "speak_text": "Can I find evidence in the text for my answer?",
-              "text_ar": "هل أستطيع العثور على دليل من النص لإجابتي؟"
+              "text": "Can I choose the correct form, sound or information for “Reading Feelings and Emotions” in a new example?",
+              "speak_text": "",
+              "text_ar": "هل أجد الدليل في النص لتفصيل معين؟"
             },
             {
               "label": "Check 3",
-              "text": "Can I distinguish a stated detail from an unsupported idea?",
-              "speak_text": "Can I distinguish a stated detail from an unsupported idea?",
-              "text_ar": "هل أستطيع التمييز بين معلومة موجودة في النص وفكرة غير مدعومة؟"
+              "text": "Can I use the key language or skill from “Reading Feelings and Emotions” independently?",
+              "speak_text": "",
+              "text_ar": "هل أجيب عن سؤال فهم جديد اعتمادًا على النص؟"
             }
           ]
         },
@@ -5778,7 +5778,7 @@
             {
               "label": "",
               "text": "Read for information about feelings, emotions and experiences.",
-              "speak_text": "Read for information about feelings, emotions and experiences."
+              "speak_text": ""
             }
           ]
         },
@@ -5790,30 +5790,30 @@
             {
               "label": "Focus",
               "text": "simple past",
-              "speak_text": "simple past",
+              "speak_text": "",
               "text_ar": "اقرأ النص أولًا لفهم الفكرة العامة، ثم ارجع إليه لاستخراج التفاصيل المطلوبة والاستدلال من السياق عند الحاجة."
             },
             {
               "label": "Explanation",
               "text": "Use the simple past for completed actions and events at a finished time in the past. Regular verbs usually end in -ed; irregular verbs have special past forms. Use did not + base verb for negatives and Did + subject + base verb for questions.",
-              "speak_text": "Use the simple past for completed actions and events at a finished time in the past. Regular verbs usually end in -ed; irregular verbs have special past forms. Use did not + base verb for negatives and Did + subject + base verb for questions."
+              "speak_text": ""
             },
             {
               "label": "Model",
               "text": "I felt nervous before the presentation.",
-              "speak_text": "I felt nervous before the presentation.",
+              "speak_text": "",
               "text_ar": "شعرت بالتوتر قبل العرض."
             },
             {
               "label": "Model",
               "text": "She was relieved after the exam.",
-              "speak_text": "She was relieved after the exam.",
+              "speak_text": "",
               "text_ar": "شعرت بالارتياح بعد الامتحان."
             },
             {
               "label": "Model",
               "text": "They enjoyed the trip and felt excited.",
-              "speak_text": "They enjoyed the trip and felt excited.",
+              "speak_text": "",
               "text_ar": "استمتعوا بالرحلة وشعروا بالحماس."
             }
           ]
@@ -5826,22 +5826,22 @@
             {
               "label": "Discover",
               "text": "Feelings and emotions can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly.",
-              "speak_text": "Feelings and emotions can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly."
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Which topic best matches the reading in Reading Feelings and Emotions?",
-              "speak_text": "Which topic best matches the reading in Reading Feelings and Emotions?"
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Write one complete fact stated in the Reading Feelings and Emotions reading.",
-              "speak_text": "Write one complete fact stated in the Reading Feelings and Emotions reading."
+              "speak_text": ""
             },
             {
               "label": "Notice",
               "text": "Use the simple past for completed actions and events at a finished time in the past. Regular verbs usually end in -ed; irregular verbs have special past forms. Use did not + base verb for negatives and Did + subject + base verb for questions.",
-              "speak_text": "Use the simple past for completed actions and events at a finished time in the past. Regular verbs usually end in -ed; irregular verbs have special past forms. Use did not + base verb for negatives and Did + subject + base verb for questions."
+              "speak_text": ""
             }
           ]
         },
@@ -5853,12 +5853,12 @@
             {
               "label": "Speaking",
               "text": "Talk for one minute about feelings and emotions.",
-              "speak_text": "Talk for one minute about feelings and emotions."
+              "speak_text": ""
             },
             {
               "label": "Writing",
               "text": "Write a coherent paragraph about feelings and emotions.",
-              "speak_text": "Write a coherent paragraph about feelings and emotions."
+              "speak_text": ""
             }
           ]
         },
@@ -5870,12 +5870,12 @@
             {
               "label": "",
               "text": "I can read for information about feelings, emotions and experiences.",
-              "speak_text": "I can read for information about feelings, emotions and experiences."
+              "speak_text": ""
             },
             {
               "label": "",
               "text": "I can use the key language for reading feelings and emotions.",
-              "speak_text": "I can use the key language for reading feelings and emotions."
+              "speak_text": ""
             }
           ]
         }
@@ -6213,7 +6213,7 @@
             {
               "label": "Goal",
               "text": "Read and sort information about memories and experiences.",
-              "speak_text": "Read and sort information about memories and experiences."
+              "speak_text": ""
             },
             {
               "label": "Arabic support",
@@ -6231,19 +6231,19 @@
             {
               "label": "Preview",
               "text": "Use the title and key words to predict the topic before reading closely.",
-              "speak_text": "Use the title and key words to predict the topic before reading closely.",
+              "speak_text": "",
               "text_ar": "استعمل العنوان والكلمات المفتاحية لتوقع موضوع النص قبل القراءة الدقيقة."
             },
             {
               "label": "First read",
               "text": "Read once for the main idea; do not stop at every unfamiliar word.",
-              "speak_text": "Read once for the main idea; do not stop at every unfamiliar word.",
+              "speak_text": "",
               "text_ar": "اقرأ مرة أولى للفكرة العامة دون التوقف عند كل كلمة غير مألوفة."
             },
             {
               "label": "Second read",
               "text": "Return to the text to locate the exact details needed by the comprehension tasks.",
-              "speak_text": "Return to the text to locate the exact details needed by the comprehension tasks.",
+              "speak_text": "",
               "text_ar": "ارجع إلى النص لاستخراج التفاصيل الدقيقة المطلوبة في أسئلة الفهم."
             }
           ]
@@ -6255,21 +6255,21 @@
           "lines": [
             {
               "label": "Check 1",
-              "text": "Can I state the main idea in one short sentence?",
-              "speak_text": "Can I state the main idea in one short sentence?",
-              "text_ar": "هل أستطيع تحديد الفكرة العامة في جملة قصيرة؟"
+              "text": "Can I read and sort information about memories and experiences?",
+              "speak_text": "",
+              "text_ar": "هل أحدد الفكرة العامة للنص؟"
             },
             {
               "label": "Check 2",
-              "text": "Can I find evidence in the text for my answer?",
-              "speak_text": "Can I find evidence in the text for my answer?",
-              "text_ar": "هل أستطيع العثور على دليل من النص لإجابتي؟"
+              "text": "Can I choose the correct form, sound or information for “Reading Memories — Zohra Drif” in a new example?",
+              "speak_text": "",
+              "text_ar": "هل أجد الدليل في النص لتفصيل معين؟"
             },
             {
               "label": "Check 3",
-              "text": "Can I distinguish a stated detail from an unsupported idea?",
-              "speak_text": "Can I distinguish a stated detail from an unsupported idea?",
-              "text_ar": "هل أستطيع التمييز بين معلومة موجودة في النص وفكرة غير مدعومة؟"
+              "text": "Can I use the key language or skill from “Reading Memories — Zohra Drif” independently?",
+              "speak_text": "",
+              "text_ar": "هل أجيب عن سؤال فهم جديد اعتمادًا على النص؟"
             }
           ]
         },
@@ -6281,7 +6281,7 @@
             {
               "label": "",
               "text": "Read and sort information about memories and experiences.",
-              "speak_text": "Read and sort information about memories and experiences."
+              "speak_text": ""
             }
           ]
         },
@@ -6293,30 +6293,30 @@
             {
               "label": "Focus",
               "text": "simple past",
-              "speak_text": "simple past",
+              "speak_text": "",
               "text_ar": "اقرأ النص أولًا لفهم الفكرة العامة، ثم ارجع إليه لاستخراج التفاصيل المطلوبة والاستدلال من السياق عند الحاجة."
             },
             {
               "label": "Explanation",
               "text": "Use the simple past for completed actions and events at a finished time in the past. Regular verbs usually end in -ed; irregular verbs have special past forms. Use did not + base verb for negatives and Did + subject + base verb for questions.",
-              "speak_text": "Use the simple past for completed actions and events at a finished time in the past. Regular verbs usually end in -ed; irregular verbs have special past forms. Use did not + base verb for negatives and Did + subject + base verb for questions."
+              "speak_text": ""
             },
             {
               "label": "Model",
               "text": "She remembered an important event from her youth.",
-              "speak_text": "She remembered an important event from her youth.",
+              "speak_text": "",
               "text_ar": "تذكرت حدثًا مهمًا من شبابها."
             },
             {
               "label": "Model",
               "text": "She described what happened and how she felt.",
-              "speak_text": "She described what happened and how she felt.",
+              "speak_text": "",
               "text_ar": "وصفت ما حدث وكيف شعرت."
             },
             {
               "label": "Model",
               "text": "The memory remained important to her.",
-              "speak_text": "The memory remained important to her.",
+              "speak_text": "",
               "text_ar": "ظلت الذكرى مهمة بالنسبة إليها."
             }
           ]
@@ -6329,22 +6329,22 @@
             {
               "label": "Discover",
               "text": "Memories of zohra drif can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly.",
-              "speak_text": "Memories of zohra drif can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly."
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Which topic best matches the reading in Reading Memories — Zohra Drif?",
-              "speak_text": "Which topic best matches the reading in Reading Memories — Zohra Drif?"
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Write one complete fact stated in the Reading Memories — Zohra Drif reading.",
-              "speak_text": "Write one complete fact stated in the Reading Memories — Zohra Drif reading."
+              "speak_text": ""
             },
             {
               "label": "Notice",
               "text": "Use the simple past for completed actions and events at a finished time in the past. Regular verbs usually end in -ed; irregular verbs have special past forms. Use did not + base verb for negatives and Did + subject + base verb for questions.",
-              "speak_text": "Use the simple past for completed actions and events at a finished time in the past. Regular verbs usually end in -ed; irregular verbs have special past forms. Use did not + base verb for negatives and Did + subject + base verb for questions."
+              "speak_text": ""
             }
           ]
         },
@@ -6356,12 +6356,12 @@
             {
               "label": "Speaking",
               "text": "Talk for one minute about memories of Zohra Drif.",
-              "speak_text": "Talk for one minute about memories of Zohra Drif."
+              "speak_text": ""
             },
             {
               "label": "Writing",
               "text": "Write a coherent paragraph about memories of Zohra Drif.",
-              "speak_text": "Write a coherent paragraph about memories of Zohra Drif."
+              "speak_text": ""
             }
           ]
         },
@@ -6373,12 +6373,12 @@
             {
               "label": "",
               "text": "I can read and sort information about memories and experiences.",
-              "speak_text": "I can read and sort information about memories and experiences."
+              "speak_text": ""
             },
             {
               "label": "",
               "text": "I can use the key language for reading memories — zohra drif.",
-              "speak_text": "I can use the key language for reading memories — zohra drif."
+              "speak_text": ""
             }
           ]
         }
@@ -6716,7 +6716,7 @@
             {
               "label": "Goal",
               "text": "Integrate sequence language to write a web article about personality and experiences.",
-              "speak_text": "Integrate sequence language to write a web article about personality and experiences."
+              "speak_text": ""
             },
             {
               "label": "Arabic support",
@@ -6734,19 +6734,19 @@
             {
               "label": "Model",
               "text": "Identify how the model is organised and which target expressions make it clear.",
-              "speak_text": "Identify how the model is organised and which target expressions make it clear.",
+              "speak_text": "",
               "text_ar": "حدّد تنظيم النموذج والتعابير المستهدفة التي تجعله واضحًا."
             },
             {
               "label": "Plan",
               "text": "Put the ideas in a logical order before writing complete sentences.",
-              "speak_text": "Put the ideas in a logical order before writing complete sentences.",
+              "speak_text": "",
               "text_ar": "رتّب الأفكار ترتيبًا منطقيًا قبل كتابة الجمل الكاملة."
             },
             {
               "label": "Review",
-              "text": "Check target language, sentence order, capitals and punctuation before finishing.",
-              "speak_text": "Check target language, sentence order, capitals and punctuation before finishing.",
+              "text": "Check key words and structures, sentence order, capitals and punctuation before finishing.",
+              "speak_text": "",
               "text_ar": "راجع لغة الدرس وترتيب الجمل والحروف الكبيرة وعلامات الترقيم قبل إنهاء النص."
             }
           ]
@@ -6758,21 +6758,21 @@
           "lines": [
             {
               "label": "Check 1",
-              "text": "Can I organise the required ideas before I write?",
-              "speak_text": "Can I organise the required ideas before I write?",
-              "text_ar": "هل أستطيع تنظيم الأفكار المطلوبة قبل الكتابة؟"
+              "text": "Can I integrate sequence language to write a web article about personality and experiences?",
+              "speak_text": "",
+              "text_ar": "هل أنظم أفكاري بترتيب واضح؟"
             },
             {
               "label": "Check 2",
-              "text": "Can I use the target language without copying the model sentence by sentence?",
-              "speak_text": "Can I use the target language without copying the model sentence by sentence?",
-              "text_ar": "هل أستطيع استعمال لغة الدرس دون نسخ النموذج جملةً جملة؟"
+              "text": "Can I choose the correct form, sound or information for “Learn to Integrate — Web Article” in a new example?",
+              "speak_text": "",
+              "text_ar": "هل أستعمل بنية النموذج دون نسخه جملة بجملة؟"
             },
             {
               "label": "Check 3",
-              "text": "Can I revise my text for clarity and basic accuracy?",
-              "speak_text": "Can I revise my text for clarity and basic accuracy?",
-              "text_ar": "هل أستطيع مراجعة نصي من حيث الوضوح والصحة الأساسية؟"
+              "text": "Can I use the key language or skill from “Learn to Integrate — Web Article” independently?",
+              "speak_text": "",
+              "text_ar": "هل أراجع الإملاء والحروف الكبيرة وعلامات الترقيم قبل الانتهاء؟"
             }
           ]
         },
@@ -6784,7 +6784,7 @@
             {
               "label": "",
               "text": "Integrate sequence language to write a web article about personality and experiences.",
-              "speak_text": "Integrate sequence language to write a web article about personality and experiences."
+              "speak_text": ""
             }
           ]
         },
@@ -6796,30 +6796,30 @@
             {
               "label": "Focus",
               "text": "simple past + present perfect + personality adjectives",
-              "speak_text": "simple past + present perfect + personality adjectives",
+              "speak_text": "",
               "text_ar": "ابدأ بتنظيم الأفكار، ثم استعمل لغة الدرس لبناء جمل مترابطة، وراجع الترتيب والوضوح وعلامات الترقيم قبل إنهاء النص."
             },
             {
               "label": "Explanation",
               "text": "Use the present perfect for life experiences when the exact past time is not stated. Form: subject + have/has + past participle. Use have with I/you/we/they and has with he/she/it.",
-              "speak_text": "Use the present perfect for life experiences when the exact past time is not stated. Form: subject + have/has + past participle. Use have with I/you/we/they and has with he/she/it."
+              "speak_text": ""
             },
             {
               "label": "Model",
               "text": "I have learned a lot from this experience.",
-              "speak_text": "I have learned a lot from this experience.",
+              "speak_text": "",
               "text_ar": "لقد تعلمت الكثير من هذه التجربة."
             },
             {
               "label": "Model",
               "text": "Last year, I joined a new club.",
-              "speak_text": "Last year, I joined a new club.",
+              "speak_text": "",
               "text_ar": "في السنة الماضية، انضممت إلى نادٍ جديد."
             },
             {
               "label": "Model",
               "text": "The experience made me more confident.",
-              "speak_text": "The experience made me more confident.",
+              "speak_text": "",
               "text_ar": "جعلتني التجربة أكثر ثقة."
             }
           ]
@@ -6832,22 +6832,22 @@
             {
               "label": "Discover",
               "text": "A web article can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly.",
-              "speak_text": "A web article can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly."
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Which topic best matches the reading in Learn to Integrate — Web Article?",
-              "speak_text": "Which topic best matches the reading in Learn to Integrate — Web Article?"
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Write one complete fact stated in the Learn to Integrate — Web Article reading.",
-              "speak_text": "Write one complete fact stated in the Learn to Integrate — Web Article reading."
+              "speak_text": ""
             },
             {
               "label": "Notice",
               "text": "Use the present perfect for life experiences when the exact past time is not stated. Form: subject + have/has + past participle. Use have with I/you/we/they and has with he/she/it.",
-              "speak_text": "Use the present perfect for life experiences when the exact past time is not stated. Form: subject + have/has + past participle. Use have with I/you/we/they and has with he/she/it."
+              "speak_text": ""
             }
           ]
         },
@@ -6859,12 +6859,12 @@
             {
               "label": "Speaking",
               "text": "Talk for one minute about a web article.",
-              "speak_text": "Talk for one minute about a web article."
+              "speak_text": ""
             },
             {
               "label": "Writing",
               "text": "Write a coherent paragraph about a web article.",
-              "speak_text": "Write a coherent paragraph about a web article."
+              "speak_text": ""
             }
           ]
         },
@@ -6876,12 +6876,12 @@
             {
               "label": "",
               "text": "I can integrate sequence language to write a web article about personality and experiences.",
-              "speak_text": "I can integrate sequence language to write a web article about personality and experiences."
+              "speak_text": ""
             },
             {
               "label": "",
               "text": "I can use the key language for learn to integrate — web article.",
-              "speak_text": "I can use the key language for learn to integrate — web article."
+              "speak_text": ""
             }
           ]
         }
@@ -7219,7 +7219,7 @@
             {
               "label": "Goal",
               "text": "Write a formal letter asking about memories and produce a personal profile.",
-              "speak_text": "Write a formal letter asking about memories and produce a personal profile."
+              "speak_text": ""
             },
             {
               "label": "Arabic support",
@@ -7237,19 +7237,19 @@
             {
               "label": "Model",
               "text": "Identify how the model is organised and which target expressions make it clear.",
-              "speak_text": "Identify how the model is organised and which target expressions make it clear.",
+              "speak_text": "",
               "text_ar": "حدّد تنظيم النموذج والتعابير المستهدفة التي تجعله واضحًا."
             },
             {
               "label": "Plan",
               "text": "Put the ideas in a logical order before writing complete sentences.",
-              "speak_text": "Put the ideas in a logical order before writing complete sentences.",
+              "speak_text": "",
               "text_ar": "رتّب الأفكار ترتيبًا منطقيًا قبل كتابة الجمل الكاملة."
             },
             {
               "label": "Review",
-              "text": "Check target language, sentence order, capitals and punctuation before finishing.",
-              "speak_text": "Check target language, sentence order, capitals and punctuation before finishing.",
+              "text": "Check key words and structures, sentence order, capitals and punctuation before finishing.",
+              "speak_text": "",
               "text_ar": "راجع لغة الدرس وترتيب الجمل والحروف الكبيرة وعلامات الترقيم قبل إنهاء النص."
             }
           ]
@@ -7261,21 +7261,21 @@
           "lines": [
             {
               "label": "Check 1",
-              "text": "Can I organise the required ideas before I write?",
-              "speak_text": "Can I organise the required ideas before I write?",
-              "text_ar": "هل أستطيع تنظيم الأفكار المطلوبة قبل الكتابة؟"
+              "text": "Can I write a formal letter asking about memories and produce a personal profile?",
+              "speak_text": "",
+              "text_ar": "هل أنظم أفكاري بترتيب واضح؟"
             },
             {
               "label": "Check 2",
-              "text": "Can I use the target language without copying the model sentence by sentence?",
-              "speak_text": "Can I use the target language without copying the model sentence by sentence?",
-              "text_ar": "هل أستطيع استعمال لغة الدرس دون نسخ النموذج جملةً جملة؟"
+              "text": "Can I choose the correct form, sound or information for “Think and Write — Formal Letter and Profile” in a new example?",
+              "speak_text": "",
+              "text_ar": "هل أستعمل بنية النموذج دون نسخه جملة بجملة؟"
             },
             {
               "label": "Check 3",
-              "text": "Can I revise my text for clarity and basic accuracy?",
-              "speak_text": "Can I revise my text for clarity and basic accuracy?",
-              "text_ar": "هل أستطيع مراجعة نصي من حيث الوضوح والصحة الأساسية؟"
+              "text": "Can I use the key language or skill from “Think and Write — Formal Letter and Profile” independently?",
+              "speak_text": "",
+              "text_ar": "هل أراجع الإملاء والحروف الكبيرة وعلامات الترقيم قبل الانتهاء؟"
             }
           ]
         },
@@ -7287,7 +7287,7 @@
             {
               "label": "",
               "text": "Write a formal letter asking about memories and produce a personal profile.",
-              "speak_text": "Write a formal letter asking about memories and produce a personal profile."
+              "speak_text": ""
             }
           ]
         },
@@ -7299,30 +7299,30 @@
             {
               "label": "Focus",
               "text": "simple past + past continuous + present perfect",
-              "speak_text": "simple past + past continuous + present perfect",
+              "speak_text": "",
               "text_ar": "ابدأ بتنظيم الأفكار، ثم استعمل لغة الدرس لبناء جمل مترابطة، وراجع الترتيب والوضوح وعلامات الترقيم قبل إنهاء النص."
             },
             {
               "label": "Explanation",
               "text": "Use the present perfect for life experiences when the exact past time is not stated. Form: subject + have/has + past participle. Use have with I/you/we/they and has with he/she/it.",
-              "speak_text": "Use the present perfect for life experiences when the exact past time is not stated. Form: subject + have/has + past participle. Use have with I/you/we/they and has with he/she/it."
+              "speak_text": ""
             },
             {
               "label": "Model",
               "text": "Dear Sir or Madam,",
-              "speak_text": "Dear Sir or Madam,",
+              "speak_text": "",
               "text_ar": "السيد المحترم / السيدة المحترمة،"
             },
             {
               "label": "Model",
               "text": "I am writing to ask about your school memories.",
-              "speak_text": "I am writing to ask about your school memories.",
+              "speak_text": "",
               "text_ar": "أكتب إليكم لأسأل عن ذكرياتكم المدرسية."
             },
             {
               "label": "Model",
               "text": "Yours faithfully,",
-              "speak_text": "Yours faithfully,",
+              "speak_text": "",
               "text_ar": "وتفضلوا بقبول فائق الاحترام،"
             }
           ]
@@ -7335,22 +7335,22 @@
             {
               "label": "Discover",
               "text": "Formal writing and profile can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly.",
-              "speak_text": "Formal writing and profile can shape a person's identity. A learner can describe important events, qualities and ambitions by selecting relevant details and organising them clearly."
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Which topic best matches the reading in Think and Write — Formal Letter and Profile?",
-              "speak_text": "Which topic best matches the reading in Think and Write — Formal Letter and Profile?"
+              "speak_text": ""
             },
             {
               "label": "Task",
               "text": "Write one complete fact stated in the Think and Write — Formal Letter and Profile reading.",
-              "speak_text": "Write one complete fact stated in the Think and Write — Formal Letter and Profile reading."
+              "speak_text": ""
             },
             {
               "label": "Notice",
               "text": "Use the present perfect for life experiences when the exact past time is not stated. Form: subject + have/has + past participle. Use have with I/you/we/they and has with he/she/it.",
-              "speak_text": "Use the present perfect for life experiences when the exact past time is not stated. Form: subject + have/has + past participle. Use have with I/you/we/they and has with he/she/it."
+              "speak_text": ""
             }
           ]
         },
@@ -7362,12 +7362,12 @@
             {
               "label": "Speaking",
               "text": "Talk for one minute about formal writing and profile.",
-              "speak_text": "Talk for one minute about formal writing and profile."
+              "speak_text": ""
             },
             {
               "label": "Writing",
               "text": "Write a coherent paragraph about formal writing and profile.",
-              "speak_text": "Write a coherent paragraph about formal writing and profile."
+              "speak_text": ""
             }
           ]
         },
@@ -7379,12 +7379,12 @@
             {
               "label": "",
               "text": "I can write a formal letter asking about memories and produce a personal profile.",
-              "speak_text": "I can write a formal letter asking about memories and produce a personal profile."
+              "speak_text": ""
             },
             {
               "label": "",
               "text": "I can use the key language for think and write — formal letter and profile.",
-              "speak_text": "I can use the key language for think and write — formal letter and profile."
+              "speak_text": ""
             }
           ]
         }

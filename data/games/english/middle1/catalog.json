@@ -1,12 +1,12 @@
 {
-  "schema_version": "teacherat_middle_games_v1",
+  "schema_version": "teacherat_games_catalog_v4_master_validated",
   "grade_id": "1MS",
   "lessons": [
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Habits and Preferences",
-      "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "unit_title_ar": "العادات والتفضيلات",
       "lesson_id": "1AM_SEQ1_GETREADY_P1",
       "lesson_order": 1,
       "title_ar": "استعد – الجزء الأول: التفاعل الشفهي",
@@ -204,24 +204,48 @@
         },
         {
           "id": "G05",
-          "type": "true_false",
+          "type": "listening_multiple_choice",
           "title": "Listen Carefully",
-          "instruction": "Read each statement and decide whether it is true or false. Complete it as a game challenge.",
-          "instruction_ar": "حدد إن كانت العبارة صحيحة أم خاطئة اعتمادًا على الدرس.",
-          "engine": "true_false",
+          "instruction": "Listen carefully, then choose the correct answer.",
+          "instruction_ar": "استمع إلى الحوار ثم اختر صحيح أو خطأ اعتمادًا على ما سمعت.",
+          "engine": "listening",
           "play_data": {
             "rounds": [
               {
-                "statement": "The speaker loves walking.",
-                "answer": true
+                "prompt": "Does Maria start her day at six thirty?",
+                "audio": "Hi, Maria. What do you do every morning before school? Hi, Yasmine. My day always starts at six thirty. I get ready for school and have breakfast. I like having cereals. After that, I go to school on foot. Me too. I love walking, but sometimes I prefer riding my bike.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": "True"
               },
               {
-                "statement": "The speaker always rides a bike.",
-                "answer": false
+                "prompt": "Does Maria like having cereals?",
+                "audio": "Hi, Maria. What do you do every morning before school? Hi, Yasmine. My day always starts at six thirty. I get ready for school and have breakfast. I like having cereals. After that, I go to school on foot. Me too. I love walking, but sometimes I prefer riding my bike.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": "True"
               },
               {
-                "statement": "The speaker sometimes prefers riding a bike.",
-                "answer": true
+                "prompt": "Does Yasmine always ride a bike?",
+                "audio": "Hi, Maria. What do you do every morning before school? Hi, Yasmine. My day always starts at six thirty. I get ready for school and have breakfast. I like having cereals. After that, I go to school on foot. Me too. I love walking, but sometimes I prefer riding my bike.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": "False"
+              },
+              {
+                "prompt": "Does Yasmine sometimes prefer riding her bike?",
+                "audio": "Hi, Maria. What do you do every morning before school? Hi, Yasmine. My day always starts at six thirty. I get ready for school and have breakfast. I like having cereals. After that, I go to school on foot. Me too. I love walking, but sometimes I prefer riding my bike.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": "True"
               }
             ]
           }
@@ -271,10 +295,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Habits and Preferences",
-      "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "unit_title_ar": "العادات والتفضيلات",
       "lesson_id": "1AM_SEQ1_GETREADY_P2",
       "lesson_order": 2,
       "title_ar": "استعد – الجزء الثاني: فهم المقروء",
@@ -559,10 +583,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Habits and Preferences",
-      "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "unit_title_ar": "العادات والتفضيلات",
       "lesson_id": "1AM_SEQ1_L01",
       "lesson_order": 1,
       "title_ar": "أنشطتي اليومية وأنشطة وقت الفراغ",
@@ -964,10 +988,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Habits and Preferences",
-      "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "unit_title_ar": "العادات والتفضيلات",
       "lesson_id": "1AM_SEQ1_L02",
       "lesson_order": 2,
       "title_ar": "العادات والتفضيلات",
@@ -1049,8 +1073,8 @@
           "id": "G01",
           "type": "classification",
           "title": "Good or Bad Habit?",
-          "instruction": "Put each item in the correct category.",
-          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
+          "instruction": "Read this short script, then complete the challenge: “At weekends, Lina does not get up early. She helps her mom and loves listening to loud music. Her mother likes making cookies, her father enjoys gardening, and her grandma adores knitting.”",
+          "instruction_ar": "اقرأ النص القصير المعروض، ثم أنجز التحدي اعتمادًا على معلوماته.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -1311,7 +1335,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which sentence correctly describes the mother's preference?",
                 "options": [
                   "She likes making cookies.",
                   "She enjoys gardening.",
@@ -1320,7 +1344,7 @@
                 "answer": "She likes making cookies."
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which sentence correctly describes the father's preference?",
                 "options": [
                   "He enjoys gardening.",
                   "He likes sewing.",
@@ -1329,7 +1353,7 @@
                 "answer": "He enjoys gardening."
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which sentence correctly describes the grandmother's preference?",
                 "options": [
                   "She adores knitting.",
                   "She loves basketball.",
@@ -1385,10 +1409,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Habits and Preferences",
-      "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "unit_title_ar": "العادات والتفضيلات",
       "lesson_id": "1AM_SEQ1_L03",
       "lesson_order": 3,
       "title_ar": "نطق حرف s في نهاية الكلمات",
@@ -1772,10 +1796,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Habits and Preferences",
-      "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "unit_title_ar": "العادات والتفضيلات",
       "lesson_id": "1AM_SEQ1_L04",
       "lesson_order": 4,
       "title_ar": "الأصوات الثنائية",
@@ -1977,7 +2001,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which diphthong do 'boy' and 'joy' share?",
                 "options": [
                   "/ɔɪ/",
                   "/aɪ/",
@@ -1986,7 +2010,7 @@
                 "answer": "/ɔɪ/"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which diphthong do 'town' and 'brown' share?",
                 "options": [
                   "/aʊ/",
                   "/əʊ/",
@@ -2176,10 +2200,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Habits and Preferences",
-      "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "unit_title_ar": "العادات والتفضيلات",
       "lesson_id": "1AM_SEQ1_L05",
       "lesson_order": 5,
       "title_ar": "التنغيم الصاعد والهابط",
@@ -2525,10 +2549,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Habits and Preferences",
-      "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "unit_title_ar": "العادات والتفضيلات",
       "lesson_id": "1AM_SEQ1_L06",
       "lesson_order": 6,
       "title_ar": "النبر",
@@ -2865,10 +2889,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Habits and Preferences",
-      "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "unit_title_ar": "العادات والتفضيلات",
       "lesson_id": "1AM_SEQ1_L07",
       "lesson_order": 7,
       "title_ar": "صوت /ŋ/",
@@ -2888,8 +2912,8 @@
           "id": "G01",
           "type": "classification",
           "title": "Hear /ŋ/ or Not?",
-          "instruction": "Put each item in the correct category.",
-          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
+          "instruction": "Read this short script, then complete the challenge: “What do you like doing in your free time? I adore reading, gardening and collecting coins. In the target words of this lesson, the ending letters 'ng' represent the sound /ŋ/.”",
+          "instruction_ar": "اقرأ النص القصير المعروض، ثم أنجز التحدي اعتمادًا على معلوماته.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -2936,8 +2960,8 @@
           "id": "G02",
           "type": "matching",
           "title": "Build the -ing Word",
-          "instruction": "Match each item with its correct partner.",
-          "instruction_ar": "طابق كل عنصر بما يناسبه اعتمادًا على محتوى الدرس.",
+          "instruction": "Read this short script, then complete the challenge: “What do you like doing in your free time? I adore reading, gardening and collecting coins. In the target words of this lesson, the ending letters 'ng' represent the sound /ŋ/.”",
+          "instruction_ar": "اقرأ النص القصير المعروض، ثم أنجز التحدي اعتمادًا على معلوماته.",
           "engine": "matching",
           "play_data": {
             "pairs": [
@@ -2972,8 +2996,8 @@
           "id": "G03",
           "type": "multiple_choice",
           "title": "Choose the Correct Form",
-          "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
+          "instruction": "Read this short script, then complete the challenge: “What do you like doing in your free time? I adore reading, gardening and collecting coins. In the target words of this lesson, the ending letters 'ng' represent the sound /ŋ/.”",
+          "instruction_ar": "اقرأ النص القصير المعروض، ثم أنجز التحدي اعتمادًا على معلوماته.",
           "engine": "choice",
           "play_data": {
             "rounds": [
@@ -3070,8 +3094,8 @@
           "id": "G05",
           "type": "fill_in_the_blank",
           "title": "Complete the Activity",
-          "instruction": "Complete each item with the correct answer.",
-          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
+          "instruction": "Read this short script, then complete the challenge: “What do you like doing in your free time? I adore reading, gardening and collecting coins. In the target words of this lesson, the ending letters 'ng' represent the sound /ŋ/.”",
+          "instruction_ar": "اقرأ النص القصير المعروض، ثم أنجز التحدي اعتمادًا على معلوماته.",
           "engine": "fill",
           "play_data": {
             "rounds": [
@@ -3150,8 +3174,8 @@
           "id": "G07",
           "type": "multiple_choice",
           "title": "NG Sprint",
-          "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
+          "instruction": "Read this short script, then complete the challenge: “What do you like doing in your free time? I adore reading, gardening and collecting coins. In the target words of this lesson, the ending letters 'ng' represent the sound /ŋ/.”",
+          "instruction_ar": "اقرأ النص القصير المعروض، ثم أنجز التحدي اعتمادًا على معلوماته.",
           "engine": "choice",
           "play_data": {
             "rounds": [
@@ -3203,10 +3227,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Habits and Preferences",
-      "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "unit_title_ar": "العادات والتفضيلات",
       "lesson_id": "1AM_SEQ1_L08",
       "lesson_order": 8,
       "title_ar": "حروف الجر للزمن: in و on و at",
@@ -3564,10 +3588,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Habits and Preferences",
-      "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "unit_title_ar": "العادات والتفضيلات",
       "lesson_id": "1AM_SEQ1_L09",
       "lesson_order": 9,
       "title_ar": "ظروف التكرار",
@@ -3941,10 +3965,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Habits and Preferences",
-      "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "unit_title_ar": "العادات والتفضيلات",
       "lesson_id": "1AM_SEQ1_L10",
       "lesson_order": 10,
       "title_ar": "التفضيلات",
@@ -4282,13 +4306,13 @@
           "id": "G08",
           "type": "multiple_choice",
           "title": "Like or Prefer?",
-          "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
+          "instruction": "Read this text before you answer: “Lina likes pizza, but she prefers pasta. She likes wearing jeans, but she prefers dresses. She likes playing computer games, but she prefers board games. She likes playing handball, but she prefers basketball.”",
+          "instruction_ar": "اقرأ النص المعروض أولًا، ثم أجب عن الأسئلة اعتمادًا عليه.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Choose the answer supported by the text.",
                 "options": [
                   "prefer",
                   "enjoy",
@@ -4340,10 +4364,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Habits and Preferences",
-      "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "unit_title_ar": "العادات والتفضيلات",
       "lesson_id": "1AM_SEQ1_L11",
       "lesson_order": 11,
       "title_ar": "زمن المضارع البسيط",
@@ -4707,10 +4731,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Habits and Preferences",
-      "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "unit_title_ar": "العادات والتفضيلات",
       "lesson_id": "1AM_SEQ1_L12",
       "lesson_order": 12,
       "title_ar": "فهم المقروء",
@@ -4903,8 +4927,8 @@
           "id": "G06",
           "type": "fill_in_the_blank",
           "title": "Answer from the Text",
-          "instruction": "Complete each item with the correct answer.",
-          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
+          "instruction": "Read this text before you answer: “Ridha is a farmer. Every day, he gets up at five o'clock. First, he washes his face, has breakfast, brushes his teeth and gets ready for work. Then he cleans the barn, feeds the animals and milks the cows. After that, he has lunch, watches the news and rests. In the afternoon, he likes meeting his friend Malik and having coffee together. In the evening, he sometimes watches movies. He gets tired and goes to bed early. At weekends, Ridha loves shopping, but he prefers going to the cinema.”",
+          "instruction_ar": "اقرأ النص المعروض أولًا، ثم أجب عن الأسئلة اعتمادًا عليه.",
           "engine": "fill",
           "play_data": {
             "rounds": [
@@ -4978,13 +5002,13 @@
           "id": "G08",
           "type": "multiple_choice",
           "title": "Find the Evidence",
-          "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
+          "instruction": "Read this text before you answer: “Ridha is a farmer. Every day, he gets up at five o'clock. First, he washes his face, has breakfast, brushes his teeth and gets ready for work. Then he cleans the barn, feeds the animals and milks the cows. After that, he has lunch, watches the news and rests. In the afternoon, he likes meeting his friend Malik and having coffee together. In the evening, he sometimes watches movies. He gets tired and goes to bed early. At weekends, Ridha loves shopping, but he prefers going to the cinema.”",
+          "instruction_ar": "اقرأ النص المعروض أولًا، ثم أجب عن الأسئلة اعتمادًا عليه.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Choose the answer supported by the text.",
                 "options": [
                   "He sometimes watches movies.",
                   "He is a farmer.",
@@ -4993,7 +5017,7 @@
                 "answer": "He sometimes watches movies."
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Choose the answer supported by the text.",
                 "options": [
                   "He prefers going to the cinema.",
                   "He feeds the animals.",
@@ -5002,7 +5026,7 @@
                 "answer": "He prefers going to the cinema."
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Choose the answer supported by the text.",
                 "options": [
                   "in the afternoon",
                   "at five o'clock",
@@ -5018,10 +5042,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term1",
       "unit_id": "seq1",
       "unit_title_en": "Habits and Preferences",
-      "unit_title_ar": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "unit_title_ar": "العادات والتفضيلات",
       "lesson_id": "1AM_SEQ1_L13",
       "lesson_order": 13,
       "title_ar": "الكتابة",
@@ -5334,10 +5358,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term2",
       "unit_id": "seq2",
       "unit_title_en": "School Life",
-      "unit_title_ar": "أنا وأنماط الحياة",
+      "unit_title_ar": "الحياة المدرسية",
       "lesson_id": "1AM_SEQ2_GETREADY_P1",
       "lesson_order": 1,
       "title_ar": "استعد – الجزء الأول: التفاعل الشفهي",
@@ -5592,24 +5616,48 @@
         },
         {
           "id": "G06",
-          "type": "true_false",
+          "type": "listening_multiple_choice",
           "title": "School Life Check",
-          "instruction": "Read each statement and decide whether it is true or false. Complete it as a game challenge.",
-          "instruction_ar": "حدد إن كانت العبارة صحيحة أم خاطئة اعتمادًا على الدرس.",
-          "engine": "true_false",
+          "instruction": "Listen carefully, then choose the correct answer.",
+          "instruction_ar": "استمع إلى الحوار عن الحياة المدرسية ثم اختر صحيح أو خطأ.",
+          "engine": "listening",
           "play_data": {
             "rounds": [
               {
-                "statement": "The speaker is doing maths homework.",
-                "answer": true
+                "prompt": "Is Samir doing his maths homework?",
+                "audio": "Hi, Samir. What are you doing now? Hi, Lina. I am doing my maths homework. What about you? I am reading a story for my English lesson. What are your friends doing in the lab today? They are learning about plants. They are growing seeds in pots. Great! Look! The boys are playing football in P.E. School life is busy and fun!",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": "True"
               },
               {
-                "statement": "The friends are growing seeds.",
-                "answer": true
+                "prompt": "Is Lina writing a letter?",
+                "audio": "Hi, Samir. What are you doing now? Hi, Lina. I am doing my maths homework. What about you? I am reading a story for my English lesson. What are your friends doing in the lab today? They are learning about plants. They are growing seeds in pots. Great! Look! The boys are playing football in P.E. School life is busy and fun!",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": "False"
               },
               {
-                "statement": "The boys are reading a story.",
-                "answer": false
+                "prompt": "Are Lina's friends growing seeds in pots?",
+                "audio": "Hi, Samir. What are you doing now? Hi, Lina. I am doing my maths homework. What about you? I am reading a story for my English lesson. What are your friends doing in the lab today? They are learning about plants. They are growing seeds in pots. Great! Look! The boys are playing football in P.E. School life is busy and fun!",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": "True"
+              },
+              {
+                "prompt": "Are the boys playing football?",
+                "audio": "Hi, Samir. What are you doing now? Hi, Lina. I am doing my maths homework. What about you? I am reading a story for my English lesson. What are your friends doing in the lab today? They are learning about plants. They are growing seeds in pots. Great! Look! The boys are playing football in P.E. School life is busy and fun!",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": "True"
               }
             ]
           }
@@ -5619,10 +5667,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term2",
       "unit_id": "seq2",
       "unit_title_en": "School Life",
-      "unit_title_ar": "أنا وأنماط الحياة",
+      "unit_title_ar": "الحياة المدرسية",
       "lesson_id": "1AM_SEQ2_GETREADY_P2",
       "lesson_order": 2,
       "title_ar": "استعد – الجزء الثاني: الفهم الكتابي والإنتاج الكتابي",
@@ -5927,10 +5975,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term2",
       "unit_id": "seq2",
       "unit_title_en": "School Life",
-      "unit_title_ar": "أنا وأنماط الحياة",
+      "unit_title_ar": "الحياة المدرسية",
       "lesson_id": "1AM_SEQ2_L01",
       "lesson_order": 1,
       "title_ar": "مدرستي الجديدة",
@@ -6200,7 +6248,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which school subject uses numbers and calculations?",
                 "options": [
                   "maths",
                   "music",
@@ -6209,7 +6257,7 @@
                 "answer": "maths"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which school subject studies the natural world through observation and experiments?",
                 "options": [
                   "science",
                   "art",
@@ -6218,7 +6266,7 @@
                 "answer": "science"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which school subject studies places, maps and the Earth?",
                 "options": [
                   "geography",
                   "physics",
@@ -6227,7 +6275,7 @@
                 "answer": "geography"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which school subject focuses on computers and digital technology?",
                 "options": [
                   "computer science",
                   "physical education",
@@ -6469,10 +6517,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term2",
       "unit_id": "seq2",
       "unit_title_en": "School Life",
-      "unit_title_ar": "أنا وأنماط الحياة",
+      "unit_title_ar": "الحياة المدرسية",
       "lesson_id": "1AM_SEQ2_L02",
       "lesson_order": 2,
       "title_ar": "الأنشطة المدرسية",
@@ -6676,12 +6724,12 @@
           "type": "listening_multiple_choice",
           "title": "Who Is Doing What?",
           "instruction": "Listen carefully, then choose the correct answer.",
-          "instruction_ar": "استمع جيدًا ثم أجب اعتمادًا على ما سمعت.",
+          "instruction_ar": "استمع إلى الحوار ثم اختر الإجابة الصحيحة.",
           "engine": "listening",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Identify the person that matches the lesson information.",
+                "prompt": "Who is studying in the library?",
                 "audio": "Hi, Sara! What are you doing today? Hello, Ali. I'm studying in the library. We are preparing our projects for the Science Club. That sounds fun! I'm helping in the Green Club now. We are planting flowers in the school garden. Great! I'm joining the Music Club today. We are practising new songs for the school celebration. Yes, we are all having fun in our school clubs.",
                 "options": [
                   "Sara",
@@ -6691,22 +6739,22 @@
                 "answer": "Sara"
               },
               {
-                "prompt": "Identify the person that matches the lesson information.",
+                "prompt": "Who is helping in the Green Club?",
                 "audio": "Hi, Sara! What are you doing today? Hello, Ali. I'm studying in the library. We are preparing our projects for the Science Club. That sounds fun! I'm helping in the Green Club now. We are planting flowers in the school garden. Great! I'm joining the Music Club today. We are practising new songs for the school celebration. Yes, we are all having fun in our school clubs.",
                 "options": [
-                  "Ali",
+                  "Sara",
                   "Yasmine",
-                  "Sara"
+                  "Ali"
                 ],
                 "answer": "Yasmine"
               },
               {
-                "prompt": "Identify the person that matches the lesson information.",
+                "prompt": "Who is joining the Music Club?",
                 "audio": "Hi, Sara! What are you doing today? Hello, Ali. I'm studying in the library. We are preparing our projects for the Science Club. That sounds fun! I'm helping in the Green Club now. We are planting flowers in the school garden. Great! I'm joining the Music Club today. We are practising new songs for the school celebration. Yes, we are all having fun in our school clubs.",
                 "options": [
                   "Sara",
-                  "Ali",
-                  "Yasmine"
+                  "Yasmine",
+                  "Ali"
                 ],
                 "answer": "Ali"
               },
@@ -6715,8 +6763,8 @@
                 "audio": "Hi, Sara! What are you doing today? Hello, Ali. I'm studying in the library. We are preparing our projects for the Science Club. That sounds fun! I'm helping in the Green Club now. We are planting flowers in the school garden. Great! I'm joining the Music Club today. We are practising new songs for the school celebration. Yes, we are all having fun in our school clubs.",
                 "options": [
                   "planting flowers",
-                  "reading books",
-                  "playing football"
+                  "preparing a Science project",
+                  "practising songs"
                 ],
                 "answer": "planting flowers"
               }
@@ -6850,28 +6898,48 @@
         },
         {
           "id": "G07",
-          "type": "true_false",
+          "type": "listening_multiple_choice",
           "title": "Listening Detective",
-          "instruction": "Read each statement and decide whether it is true or false. Complete it as a game challenge.",
-          "instruction_ar": "حدد إن كانت العبارة صحيحة أم خاطئة اعتمادًا على الدرس.",
-          "engine": "true_false",
+          "instruction": "Listen carefully, then choose the correct answer.",
+          "instruction_ar": "استمع إلى الحوار ثم اختر صحيح أو خطأ.",
+          "engine": "listening",
           "play_data": {
             "rounds": [
               {
-                "statement": "Sara is preparing projects for the Science Club.",
-                "answer": true
+                "prompt": "Is Sara preparing a Science Club project?",
+                "audio": "Hi, Sara! What are you doing today? Hello, Ali. I'm studying in the library. We are preparing our projects for the Science Club. That sounds fun! I'm helping in the Green Club now. We are planting flowers in the school garden. Great! I'm joining the Music Club today. We are practising new songs for the school celebration. Yes, we are all having fun in our school clubs.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": "True"
               },
               {
-                "statement": "Yasmine is playing football.",
-                "answer": false
+                "prompt": "Is Yasmine planting flowers in the school garden?",
+                "audio": "Hi, Sara! What are you doing today? Hello, Ali. I'm studying in the library. We are preparing our projects for the Science Club. That sounds fun! I'm helping in the Green Club now. We are planting flowers in the school garden. Great! I'm joining the Music Club today. We are practising new songs for the school celebration. Yes, we are all having fun in our school clubs.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": "True"
               },
               {
-                "statement": "Ali is joining the Music Club.",
-                "answer": true
+                "prompt": "Is Ali practising new songs?",
+                "audio": "Hi, Sara! What are you doing today? Hello, Ali. I'm studying in the library. We are preparing our projects for the Science Club. That sounds fun! I'm helping in the Green Club now. We are planting flowers in the school garden. Great! I'm joining the Music Club today. We are practising new songs for the school celebration. Yes, we are all having fun in our school clubs.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": "True"
               },
               {
-                "statement": "The pupils are talking about school clubs.",
-                "answer": true
+                "prompt": "Are the pupils talking about school clubs and activities?",
+                "audio": "Hi, Sara! What are you doing today? Hello, Ali. I'm studying in the library. We are preparing our projects for the Science Club. That sounds fun! I'm helping in the Green Club now. We are planting flowers in the school garden. Great! I'm joining the Music Club today. We are practising new songs for the school celebration. Yes, we are all having fun in our school clubs.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": "True"
               }
             ]
           }
@@ -6893,10 +6961,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term2",
       "unit_id": "seq2",
       "unit_title_en": "School Life",
-      "unit_title_ar": "أنا وأنماط الحياة",
+      "unit_title_ar": "الحياة المدرسية",
       "lesson_id": "1AM_SEQ2_L03",
       "lesson_order": 3,
       "title_ar": "أتدرّب على النطق",
@@ -7063,7 +7131,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which word has a different pronunciation pattern?",
                 "options": [
                   "cow",
                   "house",
@@ -7073,7 +7141,7 @@
                 "answer": "toy"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which word has a different pronunciation pattern?",
                 "options": [
                   "dear",
                   "near",
@@ -7083,7 +7151,7 @@
                 "answer": "hair"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which word has a different pronunciation pattern?",
                 "options": [
                   "reading",
                   "writing",
@@ -7190,7 +7258,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Choose the correct answer for this challenge.",
                 "options": [
                   "boat",
                   "mouth",
@@ -7245,10 +7313,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term2",
       "unit_id": "seq2",
       "unit_title_en": "School Life",
-      "unit_title_ar": "أنا وأنماط الحياة",
+      "unit_title_ar": "الحياة المدرسية",
       "lesson_id": "1AM_SEQ2_L04",
       "lesson_order": 4,
       "title_ar": "زمن المضارع المستمر",
@@ -7599,10 +7667,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term2",
       "unit_id": "seq2",
       "unit_title_en": "School Life",
-      "unit_title_ar": "أنا وأنماط الحياة",
+      "unit_title_ar": "الحياة المدرسية",
       "lesson_id": "1AM_SEQ2_L05",
       "lesson_order": 5,
       "title_ar": "أدوات الاستفهام",
@@ -7898,7 +7966,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which question word asks about a person?",
                 "options": [
                   "Who",
                   "Where",
@@ -7910,7 +7978,7 @@
                 "answer": "Who"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which question word asks about a place?",
                 "options": [
                   "Who",
                   "Where",
@@ -7977,10 +8045,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term2",
       "unit_id": "seq2",
       "unit_title_en": "School Life",
-      "unit_title_ar": "أنا وأنماط الحياة",
+      "unit_title_ar": "الحياة المدرسية",
       "lesson_id": "1AM_SEQ2_L06",
       "lesson_order": 6,
       "title_ar": "فهم المقروء",
@@ -8265,10 +8333,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term2",
       "unit_id": "seq2",
       "unit_title_en": "School Life",
-      "unit_title_ar": "أنا وأنماط الحياة",
+      "unit_title_ar": "الحياة المدرسية",
       "lesson_id": "1AM_SEQ2_L07",
       "lesson_order": 7,
       "title_ar": "الكتابة",
@@ -8572,10 +8640,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term3",
       "unit_id": "seq3",
       "unit_title_en": "Past Holidays and Trips",
-      "unit_title_ar": "أنا والعالم العلمي",
+      "unit_title_ar": "العطل والرحلات الماضية",
       "lesson_id": "1AM_SEQ3_GETREADY_P1",
       "lesson_order": 1,
       "title_ar": "استعد – الجزء الأول: التفاعل الشفهي",
@@ -8853,10 +8921,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term3",
       "unit_id": "seq3",
       "unit_title_en": "Past Holidays and Trips",
-      "unit_title_ar": "أنا والعالم العلمي",
+      "unit_title_ar": "العطل والرحلات الماضية",
       "lesson_id": "1AM_SEQ3_GETREADY_P2",
       "lesson_order": 2,
       "title_ar": "استعد – الجزء الثاني: الفهم الكتابي والإنتاج الكتابي",
@@ -8904,8 +8972,8 @@
           "id": "G01",
           "type": "multiple_choice",
           "title": "Read and Choose",
-          "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
+          "instruction": "Read this text before you answer: “Last summer, Daniel spent his holiday in Córdoba, Argentina. He stayed in a small hotel near the city centre. The weather was warm and sunny, so he enjoyed walking outside. He visited historic places and explored local markets. One evening, he watched a traditional dance show. He also tried local dishes and met friendly people. Daniel had a wonderful holiday.”",
+          "instruction_ar": "اقرأ النص المعروض أولًا، ثم أجب عن الأسئلة اعتمادًا عليه.",
           "engine": "choice",
           "play_data": {
             "rounds": [
@@ -8919,7 +8987,7 @@
                 "answer": "past holiday"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Choose the answer supported by the text.",
                 "options": [
                   "warm and sunny",
                   "small hotel",
@@ -8928,7 +8996,7 @@
                 "answer": "warm and sunny"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Choose the answer supported by the text.",
                 "options": [
                   "watching a traditional show",
                   "doing homework",
@@ -9119,10 +9187,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term3",
       "unit_id": "seq3",
       "unit_title_en": "Past Holidays and Trips",
-      "unit_title_ar": "أنا والعالم العلمي",
+      "unit_title_ar": "العطل والرحلات الماضية",
       "lesson_id": "1AM_SEQ3_L01",
       "lesson_order": 1,
       "title_ar": "الدرس الأول – عطلتي الماضية",
@@ -9267,7 +9335,7 @@
                 "answer": "By plane"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Which option is correct?",
                 "audio": "I went to London by plane. I stayed in a hotel. The weather was sometimes sunny and sometimes rainy. I saw Big Ben, went shopping and ate seafood.",
                 "options": [
                   "Big Ben",
@@ -9454,10 +9522,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term3",
       "unit_id": "seq3",
       "unit_title_en": "Past Holidays and Trips",
-      "unit_title_ar": "أنا والعالم العلمي",
+      "unit_title_ar": "العطل والرحلات الماضية",
       "lesson_id": "1AM_SEQ3_L02",
       "lesson_order": 2,
       "title_ar": "الدرس الثاني – النطق",
@@ -9745,10 +9813,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term3",
       "unit_id": "seq3",
       "unit_title_en": "Past Holidays and Trips",
-      "unit_title_ar": "أنا والعالم العلمي",
+      "unit_title_ar": "العطل والرحلات الماضية",
       "lesson_id": "1AM_SEQ3_L03",
       "lesson_order": 3,
       "title_ar": "الدرس الثالث – الطقس",
@@ -10084,10 +10152,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term3",
       "unit_id": "seq3",
       "unit_title_en": "Past Holidays and Trips",
-      "unit_title_ar": "أنا والعالم العلمي",
+      "unit_title_ar": "العطل والرحلات الماضية",
       "lesson_id": "1AM-S3-L04",
       "lesson_order": 4,
       "title_ar": "زمن الماضي البسيط – رحلة عائلية ماضية",
@@ -10517,10 +10585,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term3",
       "unit_id": "seq3",
       "unit_title_en": "Past Holidays and Trips",
-      "unit_title_ar": "أنا والعالم العلمي",
+      "unit_title_ar": "العطل والرحلات الماضية",
       "lesson_id": "1AM-S3-L05",
       "lesson_order": 5,
       "title_ar": "قراءة: رحلة ديلان إلى جزر المالديف",
@@ -10613,8 +10681,8 @@
           "id": "L05-G01",
           "type": "multiple_choice",
           "title": "Holiday Facts",
-          "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
+          "instruction": "Read this text before you answer: “Last holiday, Dylan travelled with his family to the Maldives. They flew there and then used a boat to reach their island accommodation. The days were mostly sunny and warm. Dylan swam in the clear sea, relaxed on the beach, built sandcastles and took many pictures. He tasted a famous local fish dish. Before returning home, the family visited Malé, the capital city. Dylan enjoyed the holiday very much.”",
+          "instruction_ar": "اقرأ النص المعروض أولًا، ثم أجب عن الأسئلة اعتمادًا عليه.",
           "engine": "choice",
           "play_data": {
             "rounds": [
@@ -10637,7 +10705,7 @@
                 "answer": "by plane"
               },
               {
-                "prompt": "Select the option that best matches the lesson evidence.",
+                "prompt": "Choose the answer supported by the text.",
                 "options": [
                   "Malé",
                   "London",
@@ -10836,10 +10904,10 @@
       "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
-      "term_id": "curriculum",
+      "term_id": "term3",
       "unit_id": "seq3",
       "unit_title_en": "Past Holidays and Trips",
-      "unit_title_ar": "أنا والعالم العلمي",
+      "unit_title_ar": "العطل والرحلات الماضية",
       "lesson_id": "1AM_SEQ3_ENTRY_08",
       "lesson_order": 8,
       "title_ar": "الكتابة – عطلتي الأخيرة",
