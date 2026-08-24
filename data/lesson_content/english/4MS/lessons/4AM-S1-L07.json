@@ -17,7 +17,6 @@
     "sequence_or_unit": {
       "id": "seq1",
       "order": 1,
-      "title_ar": "",
       "title_en": "Me, Universal Landmarks and Outstanding Figures in History, Literature and Arts"
     },
     "section": null,
@@ -26,7 +25,6 @@
       "number": 7,
       "number_in_section": 7,
       "title": "Strong Adjectives",
-      "title_ar": "",
       "canonical_title": "Strong Adjectives"
     }
   },
@@ -34,13 +32,6 @@
     "Use strong adjectives to describe landmarks and outstanding figures vividly."
   ],
   "content_blocks": [
-    {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
-      "text_en": "Today you will study: Strong Adjectives."
-    },
     {
       "type": "vocabulary",
       "title_ar": "المفردات",
@@ -98,6 +89,35 @@
       "items": [
         {
           "text_en": "The view is beautiful, but the palace is absolutely magnificent.",
+          "speakable": true,
+          "meaning_ar": "المنظر جميل، لكن القصر رائع للغاية."
+        },
+        {
+          "text_en": "The journey was exhausting.",
+          "speakable": true,
+          "meaning_ar": "كانت الرحلة متعبة."
+        },
+        {
+          "text_en": "The old quarter is enormous.",
+          "speakable": true,
+          "meaning_ar": "الحي القديم ضخم."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "The view is beautiful, but the palace is absolutely magnificent. The journey was exhausting. The old quarter is enormous. The building is big. The fortress is huge.",
+      "text_ar": "المنظر جميل، لكن القصر رائع للغاية. كانت الرحلة متعبة. الحي القديم ضخم. المبنى كبير. القلعة ضخمة."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "The view is beautiful, but the palace is absolutely magnificent.",
           "speakable": true
         },
         {
@@ -111,48 +131,15 @@
       ]
     },
     {
-      "type": "reading",
-      "title_ar": "القراءة والفهم",
-      "title_en": "Reading",
-      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
-      "text_en": "The view is beautiful, but the palace is absolutely magnificent. The journey was exhausting. The old quarter is enormous. The building is big. The fortress is huge.",
-      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
-    },
-    {
-      "type": "listening",
-      "title_ar": "الاستماع",
-      "title_en": "Listening",
-      "items": [
-        {
-          "text_en": "The view is beautiful, but the palace is absolutely magnificent.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "The journey was exhausting.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "The old quarter is enormous.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        }
-      ],
-      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
-    },
-    {
       "type": "speaking",
       "title_ar": "التعبير الشفهي",
       "title_en": "Speaking",
-      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
       "prompt_en": "Replace weak descriptions with stronger adjectives."
     },
     {
       "type": "writing",
       "title_ar": "الكتابة",
       "title_en": "Writing",
-      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
       "prompt_en": "Write four vivid descriptions of landmarks or famous people."
     },
     {
@@ -169,19 +156,6 @@
         "interact",
         "interpret",
         "produce"
-      ]
-    },
-    {
-      "type": "summary",
-      "title_ar": "خلاصة الدرس",
-      "title_en": "Lesson Summary",
-      "items": [
-        {
-          "text": "I can use strong adjectives to describe landmarks and outstanding figures vividly."
-        },
-        {
-          "text": "I can use the key language for strong adjectives."
-        }
       ]
     }
   ],

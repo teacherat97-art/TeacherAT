@@ -17,7 +17,6 @@
     "sequence_or_unit": {
       "id": "seq3",
       "order": 3,
-      "title_ar": "",
       "title_en": "Me, My Community and Citizenship"
     },
     "section": null,
@@ -26,7 +25,6 @@
       "number": 15,
       "number_in_section": 15,
       "title": "Think and Write — Globalisation and True Citizenship",
-      "title_ar": "",
       "canonical_title": "Think and Write — Globalisation and True Citizenship"
     }
   },
@@ -36,10 +34,10 @@
   "content_blocks": [
     {
       "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
-      "text_en": "Today you will study: Think and Write — Globalisation and True Citizenship."
+      "title_ar": "مدخل الدرس",
+      "title_en": "Lesson Overview",
+      "text_ar": "درس إنتاج كتابي حول «Think and Write — Globalisation and True Citizenship»، يقدّم النموذج والتنظيم واللغة الضرورية لبناء إنتاج مناسب لمستوى التلميذ.",
+      "text_en": "This lesson develops writing through a clear model, useful language, and the organisation required for Think and Write — Globalisation and True Citizenship."
     },
     {
       "type": "vocabulary",
@@ -98,6 +96,35 @@
       "items": [
         {
           "text_en": "If we recycle more, we will reduce waste.",
+          "speakable": true,
+          "meaning_ar": "إذا أعدنا التدوير أكثر، فسنقلل النفايات."
+        },
+        {
+          "text_en": "We will help the community if we volunteer.",
+          "speakable": true,
+          "meaning_ar": "سنساعد المجتمع إذا تطوعنا."
+        },
+        {
+          "text_en": "If you respect the rules, everyone will benefit.",
+          "speakable": true,
+          "meaning_ar": "إذا احترمت القواعد، فسيستفيد الجميع."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "If we recycle more, we will reduce waste. We will help the community if we volunteer. If you respect the rules, everyone will benefit. Globalisation connects markets and cultures. Access to information is an advantage.",
+      "text_ar": "إذا أعدنا التدوير أكثر، فسنقلل النفايات. سنساعد المجتمع إذا تطوعنا. إذا احترمت القواعد، فسيستفيد الجميع. تربط العولمة بين الأسواق والثقافات. الوصول إلى المعلومات ميزة."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "If we recycle more, we will reduce waste.",
           "speakable": true
         },
         {
@@ -111,48 +138,15 @@
       ]
     },
     {
-      "type": "reading",
-      "title_ar": "القراءة والفهم",
-      "title_en": "Reading",
-      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
-      "text_en": "If we recycle more, we will reduce waste. We will help the community if we volunteer. If you respect the rules, everyone will benefit. Globalisation connects markets and cultures. Access to information is an advantage.",
-      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
-    },
-    {
-      "type": "listening",
-      "title_ar": "الاستماع",
-      "title_en": "Listening",
-      "items": [
-        {
-          "text_en": "If we recycle more, we will reduce waste.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "We will help the community if we volunteer.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "If you respect the rules, everyone will benefit.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        }
-      ],
-      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
-    },
-    {
       "type": "speaking",
       "title_ar": "التعبير الشفهي",
       "title_en": "Speaking",
-      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
       "prompt_en": "Share your view about citizenship and globalisation and support it with reasons."
     },
     {
       "type": "writing",
       "title_ar": "الكتابة",
       "title_en": "Writing",
-      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
       "prompt_en": "Write a structured response about citizenship and globalisation."
     },
     {
@@ -177,10 +171,7 @@
       "title_en": "Lesson Summary",
       "items": [
         {
-          "text": "I can write an open letter or persuasive post expressing a reasoned point of view."
-        },
-        {
-          "text": "I can use the key language for think and write — globalisation and true citizenship."
+          "text": "الخلاصة: يركز الدرس على تنظيم الأفكار واستعمال اللغة المناسبة لإنتاج «Think and Write — Globalisation and True Citizenship» بصورة واضحة."
         }
       ]
     }

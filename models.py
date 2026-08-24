@@ -386,6 +386,39 @@ class SubscriptionRequest(db.Model):
         return self.status == "active"
 
 
+class EducationalAccessRequest(db.Model):
+    """Grade-scoped TeacherAT Tools + Games entitlement request.
+
+    Kept separate from legacy teacher-content/live subscriptions so ownership
+    of teacher lessons is never conflated with platform educational access.
+    """
+    __tablename__ = "educational_access_request"
+
+    id = db.Column(db.Integer, primary_key=True)
+    user_id = db.Column(db.Integer, db.ForeignKey("user.id"), nullable=False, index=True)
+    grade_id = db.Column(db.String(50), nullable=False, index=True)
+    status = db.Column(db.String(30), default="pending", nullable=False, index=True)
+    price_dzd = db.Column(db.Integer, default=1000, nullable=False)
+    payment_note = db.Column(db.Text, nullable=True)
+    payment_proof_path = db.Column(db.String(500), nullable=True)
+    payment_proof_original_name = db.Column(db.String(255), nullable=True)
+    payment_method = db.Column(db.String(50), default="rip", nullable=False)
+    payment_reference = db.Column(db.String(120), nullable=True)
+    starts_at = db.Column(db.DateTime, nullable=True)
+    expires_at = db.Column(db.DateTime, nullable=True)
+    admin_note = db.Column(db.Text, nullable=True)
+    created_at = db.Column(db.DateTime, default=datetime.utcnow, nullable=False)
+
+    user = db.relationship("User", backref="educational_access_requests")
+
+    __table_args__ = (
+        db.Index("ix_edu_access_user_grade_status", "user_id", "grade_id", "status"),
+    )
+
+    def is_active(self):
+        return self.status == "active"
+
+
 
 
 # ============================================================

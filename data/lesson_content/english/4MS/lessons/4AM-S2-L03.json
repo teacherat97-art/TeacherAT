@@ -17,7 +17,6 @@
     "sequence_or_unit": {
       "id": "seq2",
       "order": 2,
-      "title_ar": "",
       "title_en": "Me, My Personality and Life Experiences"
     },
     "section": null,
@@ -26,7 +25,6 @@
       "number": 3,
       "number_in_section": 3,
       "title": "Present Perfect — Experiences",
-      "title_ar": "",
       "canonical_title": "Present Perfect — Experiences"
     }
   },
@@ -34,13 +32,6 @@
     "Write about experiences using the present perfect."
   ],
   "content_blocks": [
-    {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
-      "text_en": "Today you will study: Present Perfect — Experiences."
-    },
     {
       "type": "vocabulary",
       "title_ar": "المفردات",
@@ -98,6 +89,35 @@
       "items": [
         {
           "text_en": "I have visited Tlemcen twice.",
+          "speakable": true,
+          "meaning_ar": "لقد زرت تلمسان مرتين."
+        },
+        {
+          "text_en": "She has never travelled abroad.",
+          "speakable": true,
+          "meaning_ar": "لم تسافر إلى الخارج قط."
+        },
+        {
+          "text_en": "Have you ever met a famous writer?",
+          "speakable": true,
+          "meaning_ar": "هل سبق أن قابلت كاتبًا مشهورًا؟"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "I have visited Tlemcen twice. She has never travelled abroad. Have you ever met a famous writer? This memory is important to me. It was a useful experience.",
+      "text_ar": "لقد زرت تلمسان مرتين. لم تسافر إلى الخارج قط. هل سبق أن قابلت كاتبًا مشهورًا؟ هذه الذكرى مهمة بالنسبة إليّ. كانت تجربة مفيدة."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "I have visited Tlemcen twice.",
           "speakable": true
         },
         {
@@ -111,48 +131,15 @@
       ]
     },
     {
-      "type": "reading",
-      "title_ar": "القراءة والفهم",
-      "title_en": "Reading",
-      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
-      "text_en": "I have visited Tlemcen twice. She has never travelled abroad. Have you ever met a famous writer? This memory is important to me. It was a useful experience.",
-      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
-    },
-    {
-      "type": "listening",
-      "title_ar": "الاستماع",
-      "title_en": "Listening",
-      "items": [
-        {
-          "text_en": "I have visited Tlemcen twice.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "She has never travelled abroad.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "Have you ever met a famous writer?",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        }
-      ],
-      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
-    },
-    {
       "type": "speaking",
       "title_ar": "التعبير الشفهي",
       "title_en": "Speaking",
-      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
       "prompt_en": "Talk for one minute about life experiences."
     },
     {
       "type": "writing",
       "title_ar": "الكتابة",
       "title_en": "Writing",
-      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
       "prompt_en": "Write a coherent paragraph about life experiences."
     },
     {
@@ -177,10 +164,7 @@
       "title_en": "Lesson Summary",
       "items": [
         {
-          "text": "I can write about experiences using the present perfect."
-        },
-        {
-          "text": "I can use the key language for present perfect — experiences."
+          "text": "الخلاصة: يثبت الدرس القاعدة والتراكيب الأساسية في «Present Perfect — Experiences» مع استعمالها في أمثلة صحيحة."
         }
       ]
     }

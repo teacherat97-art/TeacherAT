@@ -17,7 +17,6 @@
     "sequence_or_unit": {
       "id": "seq1",
       "order": 1,
-      "title_ar": "",
       "title_en": "Me, Universal Landmarks and Outstanding Figures in History, Literature and Arts"
     },
     "section": null,
@@ -26,7 +25,6 @@
       "number": 17,
       "number_in_section": 17,
       "title": "Pronunciation — Diphthongs",
-      "title_ar": "",
       "canonical_title": "Pronunciation — Diphthongs"
     }
   },
@@ -35,16 +33,9 @@
   ],
   "content_blocks": [
     {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
-      "text_en": "Today you will study: Pronunciation — Diphthongs."
-    },
-    {
       "type": "vocabulary",
-      "title_ar": "المفردات",
-      "title_en": "Vocabulary",
+      "title_ar": "مفردات داعمة للنطق",
+      "title_en": "Vocabulary for Pronunciation",
       "items": [
         {
           "word": "diphthong",
@@ -76,85 +67,8 @@
           "example_en": "Hear the contrast between eye and ear.",
           "speakable": true
         }
-      ]
-    },
-    {
-      "type": "grammar",
-      "title_ar": "القاعدة / التركيز اللغوي",
-      "title_en": "Grammar / Language Focus",
-      "topic": "diphthongs in common words",
-      "explanation_en": "Use the target language to express the lesson meaning accurately. Notice the model sentences, identify the pattern, and reuse it in a new context."
-    },
-    {
-      "type": "structures",
-      "title_ar": "التراكيب والنماذج",
-      "title_en": "Structures & Models",
-      "items": [
-        {
-          "text_en": "Read the model carefully.",
-          "speakable": true
-        },
-        {
-          "text_en": "Notice how form and meaning work together.",
-          "speakable": true
-        },
-        {
-          "text_en": "Use the same pattern with your own information.",
-          "speakable": true
-        }
-      ]
-    },
-    {
-      "type": "reading",
-      "title_ar": "القراءة والفهم",
-      "title_en": "Reading",
-      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
-      "text_en": "Read the model carefully. Notice how form and meaning work together. Use the same pattern with your own information. The word eye contains a diphthong. Listen to the vowel sound.",
-      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
-    },
-    {
-      "type": "listening",
-      "title_ar": "الاستماع",
-      "title_en": "Listening",
-      "items": [
-        {
-          "text_en": "Read the model carefully.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "Notice how form and meaning work together.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "Use the same pattern with your own information.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        }
       ],
-      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
-    },
-    {
-      "type": "speaking",
-      "title_ar": "التعبير الشفهي",
-      "title_en": "Speaking",
-      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
-      "prompt_en": "Say the seven model words, then add one word you know for two of the diphthongs."
-    },
-    {
-      "type": "writing",
-      "title_ar": "الكتابة",
-      "title_en": "Writing",
-      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
-      "prompt_en": "Write the model words in groups according to their diphthong."
-    },
-    {
-      "type": "pronunciation",
-      "title_ar": "النطق",
-      "title_en": "Pronunciation",
-      "text_en": "{'focus': 'diphthongs in common words', 'examples': ['hair /eə/', 'eye /aɪ/', 'mouth /aʊ/', 'ear /ɪə/', 'nose /əʊ/', 'name /eɪ/', 'boy /ɔɪ/']}",
-      "speakable": true
+      "role": "lesson_support"
     },
     {
       "type": "skills",
@@ -178,12 +92,69 @@
       "title_en": "Lesson Summary",
       "items": [
         {
-          "text": "I can recognise and pronounce common English diphthongs accurately."
-        },
-        {
-          "text": "I can use the key language for diphthongs."
+          "text": "الخلاصة: يثبت الدرس النمط الصوتي المستهدف في «Pronunciation — Diphthongs» من خلال أمثلة مرتبطة مباشرة بالدرس."
         }
       ]
+    },
+    {
+      "type": "pronunciation",
+      "title_ar": "النطق",
+      "title_en": "Pronunciation Focus",
+      "focus_en": "diphthongs",
+      "explanation_en": "A diphthong is a vowel sound that moves from one vowel quality to another within one syllable.",
+      "examples": [
+        {
+          "text_en": "hair: /eə/",
+          "speakable": true
+        },
+        {
+          "text_en": "eye: /aɪ/",
+          "speakable": true
+        },
+        {
+          "text_en": "mouth: /aʊ/",
+          "speakable": true
+        },
+        {
+          "text_en": "ear: /ɪə/",
+          "speakable": true
+        },
+        {
+          "text_en": "nose: /əʊ/",
+          "speakable": true
+        },
+        {
+          "text_en": "name: /eɪ/",
+          "speakable": true
+        },
+        {
+          "text_en": "boy: /ɔɪ/",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع والنطق",
+      "title_en": "Listen and Pronounce",
+      "items": [
+        {
+          "text_en": "Say each model word and focus on the vowel movement: hair, eye, mouth, ear, nose, name, boy.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title_ar": "تدريب شفهي",
+      "title_en": "Oral Practice",
+      "prompt_en": "Pronounce the target examples clearly, then identify or describe the sound pattern in each one."
+    },
+    {
+      "type": "writing",
+      "title_ar": "تثبيت كتابي",
+      "title_en": "Written Reinforcement",
+      "prompt_en": "Write the target examples in groups according to the pronunciation pattern, then use selected words in short sentences when appropriate."
     }
   ],
   "lesson_links": {

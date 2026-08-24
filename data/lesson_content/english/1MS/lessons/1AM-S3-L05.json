@@ -40,13 +40,6 @@
   ],
   "content_blocks": [
     {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
-      "text_en": "Today you will study: Reading: Dylan's Trip to the Maldives."
-    },
-    {
       "type": "vocabulary",
       "title_ar": "المفردات",
       "title_en": "Vocabulary",
@@ -150,37 +143,30 @@
       "items": [
         {
           "text_en": "What was the weather like in the Maldives?",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "What food did Dylan try?",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "What did he do on the beach?",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "Did he enjoy his holiday?",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "Did Dylan take a boat?",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "Was the weather sometimes sunny?",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "Did he visit Malé?",
-          "meaning_ar": "",
           "speakable": true
         }
       ]
@@ -236,12 +222,14 @@
         {
           "label": "Transport",
           "text": "plane",
-          "speak_text": "plane"
+          "speak_text": "plane",
+          "translation_ar": "طائرة"
         },
         {
           "label": "Transport",
           "text": "boat",
-          "speak_text": "boat"
+          "speak_text": "boat",
+          "translation_ar": "قارب"
         },
         {
           "label": "Accommodation",
@@ -291,7 +279,8 @@
       "title_ar": "القراءة",
       "title_en": "Dylan's Trip to the Maldives",
       "text_en": "Last holiday, Dylan travelled with his family to the Maldives. They flew there and then used a boat to reach their island accommodation. The days were mostly sunny and warm. Dylan swam in the clear sea, relaxed on the beach, built sandcastles and took many pictures. He tasted a famous local fish dish. Before returning home, the family visited Malé, the capital city. Dylan enjoyed the holiday very much.",
-      "speakable": true
+      "speakable": true,
+      "text_ar": "في العطلة الماضية، سافر ديلان مع عائلته إلى جزر المالديف. سافروا بالطائرة ثم استعملوا قاربًا للوصول إلى مكان إقامتهم في الجزيرة. كانت الأيام في الغالب مشمسة ودافئة. سبح ديلان في البحر الصافي، واسترخى على الشاطئ، وبنى قلاعًا من الرمل والتقط صورًا كثيرة. وتذوق طبق سمك محليًا مشهورًا. وقبل العودة إلى البيت زارت العائلة مالي، العاصمة. استمتع ديلان بالعطلة كثيرًا."
     },
     {
       "type": "listening",
@@ -300,32 +289,26 @@
       "items": [
         {
           "text_en": "Look at holiday pictures and predict the destination.",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "vacation",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "good",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "rainy",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "cold",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "What was the weather like in the Maldives?",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         }
       ]
@@ -358,16 +341,7 @@
       "title_en": "Lesson Summary",
       "items": [
         {
-          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
-        },
-        {
-          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
-        },
-        {
-          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
-        },
-        {
-          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+          "text": "الخلاصة: يركز الدرس على فهم نص «قراءة: رحلة ديلان إلى جزر المالديف» واستخراج فكرته ومعلوماته الأساسية."
         }
       ]
     }

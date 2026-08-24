@@ -17,7 +17,6 @@
     "sequence_or_unit": {
       "id": "seq3",
       "order": 3,
-      "title_ar": "",
       "title_en": "Me, My Community and Citizenship"
     },
     "section": null,
@@ -26,7 +25,6 @@
       "number": 5,
       "number_in_section": 5,
       "title": "Conditional Type 1",
-      "title_ar": "",
       "canonical_title": "Conditional Type 1"
     }
   },
@@ -34,13 +32,6 @@
     "Express likely conditions and consequences."
   ],
   "content_blocks": [
-    {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
-      "text_en": "Today you will study: Conditional Type 1."
-    },
     {
       "type": "vocabulary",
       "title_ar": "المفردات",
@@ -98,6 +89,35 @@
       "items": [
         {
           "text_en": "Read the model carefully.",
+          "speakable": true,
+          "meaning_ar": "اقرأ النموذج بعناية."
+        },
+        {
+          "text_en": "Notice how form and meaning work together.",
+          "speakable": true,
+          "meaning_ar": "لاحظ كيف يعمل الشكل والمعنى معًا."
+        },
+        {
+          "text_en": "Use the same pattern with your own information.",
+          "speakable": true,
+          "meaning_ar": "استعمل النمط نفسه مع معلوماتك الخاصة."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "Read the model carefully. Notice how form and meaning work together. Use the same pattern with your own information. A good citizen respects others. Our community can solve problems together.",
+      "text_ar": "اقرأ النموذج بعناية. لاحظ كيف يعمل الشكل والمعنى معًا. استعمل النمط نفسه مع معلوماتك الخاصة. المواطن الصالح يحترم الآخرين. يمكن لمجتمعنا أن يحل المشكلات معًا."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Read the model carefully.",
           "speakable": true
         },
         {
@@ -111,48 +131,15 @@
       ]
     },
     {
-      "type": "reading",
-      "title_ar": "القراءة والفهم",
-      "title_en": "Reading",
-      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
-      "text_en": "Read the model carefully. Notice how form and meaning work together. Use the same pattern with your own information. A good citizen respects others. Our community can solve problems together.",
-      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
-    },
-    {
-      "type": "listening",
-      "title_ar": "الاستماع",
-      "title_en": "Listening",
-      "items": [
-        {
-          "text_en": "Read the model carefully.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "Notice how form and meaning work together.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "Use the same pattern with your own information.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        }
-      ],
-      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
-    },
-    {
       "type": "speaking",
       "title_ar": "التعبير الشفهي",
       "title_en": "Speaking",
-      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
       "prompt_en": "Share your view about consequences and support it with reasons."
     },
     {
       "type": "writing",
       "title_ar": "الكتابة",
       "title_en": "Writing",
-      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
       "prompt_en": "Write a structured response about consequences."
     },
     {
@@ -177,10 +164,7 @@
       "title_en": "Lesson Summary",
       "items": [
         {
-          "text": "I can express likely conditions and consequences."
-        },
-        {
-          "text": "I can use the key language for conditional type 1."
+          "text": "الخلاصة: يثبت الدرس القاعدة والتراكيب الأساسية في «Conditional Type 1» مع استعمالها في أمثلة صحيحة."
         }
       ]
     }

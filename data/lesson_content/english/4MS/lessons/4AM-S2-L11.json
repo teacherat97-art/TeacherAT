@@ -17,7 +17,6 @@
     "sequence_or_unit": {
       "id": "seq2",
       "order": 2,
-      "title_ar": "",
       "title_en": "Me, My Personality and Life Experiences"
     },
     "section": null,
@@ -26,7 +25,6 @@
       "number": 11,
       "number_in_section": 11,
       "title": "Narrative — Kateb Yacine",
-      "title_ar": "",
       "canonical_title": "Narrative — Kateb Yacine"
     }
   },
@@ -36,10 +34,10 @@
   "content_blocks": [
     {
       "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
-      "text_en": "Today you will study: Narrative — Kateb Yacine."
+      "title_ar": "مدخل الدرس",
+      "title_en": "Lesson Overview",
+      "text_ar": "درس إنتاج كتابي حول «Narrative — Kateb Yacine»، يقدّم النموذج والتنظيم واللغة الضرورية لبناء إنتاج مناسب لمستوى التلميذ.",
+      "text_en": "This lesson develops writing through a clear model, useful language, and the organisation required for Narrative — Kateb Yacine."
     },
     {
       "type": "vocabulary",
@@ -98,6 +96,35 @@
       "items": [
         {
           "text_en": "I was reading when my friend called.",
+          "speakable": true,
+          "meaning_ar": "كنت أقرأ عندما اتصل صديقي."
+        },
+        {
+          "text_en": "They were walking home when it started to rain.",
+          "speakable": true,
+          "meaning_ar": "كانوا يمشون إلى البيت عندما بدأ المطر."
+        },
+        {
+          "text_en": "While she was studying, her brother was watching TV.",
+          "speakable": true,
+          "meaning_ar": "بينما كانت تدرس، كان أخوها يشاهد التلفاز."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "I was reading when my friend called. They were walking home when it started to rain. While she was studying, her brother was watching TV. This memory is important to me. It was a useful experience.",
+      "text_ar": "كنت أقرأ عندما اتصل صديقي. كانوا يمشون إلى البيت عندما بدأ المطر. بينما كانت تدرس، كان أخوها يشاهد التلفاز. هذه الذكرى مهمة بالنسبة إليّ. كانت تجربة مفيدة."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "I was reading when my friend called.",
           "speakable": true
         },
         {
@@ -111,48 +138,15 @@
       ]
     },
     {
-      "type": "reading",
-      "title_ar": "القراءة والفهم",
-      "title_en": "Reading",
-      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
-      "text_en": "I was reading when my friend called. They were walking home when it started to rain. While she was studying, her brother was watching TV. This memory is important to me. It was a useful experience.",
-      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
-    },
-    {
-      "type": "listening",
-      "title_ar": "الاستماع",
-      "title_en": "Listening",
-      "items": [
-        {
-          "text_en": "I was reading when my friend called.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "They were walking home when it started to rain.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "While she was studying, her brother was watching TV.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        }
-      ],
-      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
-    },
-    {
       "type": "speaking",
       "title_ar": "التعبير الشفهي",
       "title_en": "Speaking",
-      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
       "prompt_en": "Talk for one minute about Kateb Yacine."
     },
     {
       "type": "writing",
       "title_ar": "الكتابة",
       "title_en": "Writing",
-      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
       "prompt_en": "Write a coherent paragraph about Kateb Yacine."
     },
     {
@@ -177,10 +171,7 @@
       "title_en": "Lesson Summary",
       "items": [
         {
-          "text": "I can write a short narrative paragraph about an outstanding Algerian figure."
-        },
-        {
-          "text": "I can use the key language for narrative — kateb yacine."
+          "text": "الخلاصة: يركز الدرس على تنظيم الأفكار واستعمال اللغة المناسبة لإنتاج «Narrative — Kateb Yacine» بصورة واضحة."
         }
       ]
     }

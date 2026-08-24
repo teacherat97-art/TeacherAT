@@ -47,10 +47,10 @@
   "content_blocks": [
     {
       "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "راجع النموذج والتراكيب، ثم اتبع خطوات الكتابة تدريجيًا قبل أن تنجز تدريبك القصير.",
-      "text_en": "Today you will study: I Write."
+      "title_ar": "مدخل الدرس",
+      "title_en": "Lesson Overview",
+      "text_ar": "درس إنتاج كتابي حول «أكتب»، يقدّم النموذج والتنظيم واللغة الضرورية لبناء إنتاج مناسب لمستوى التلميذ.",
+      "text_en": "This lesson develops writing through a clear model, useful language, and the organisation required for I Write."
     },
     {
       "type": "structures",
@@ -59,22 +59,18 @@
       "items": [
         {
           "text_en": "[Name] is my [family relation].",
-          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس.",
-          "speakable": true
+          "speakable": false
         },
         {
           "text_en": "He/She lives in [hometown].",
-          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس.",
           "speakable": true
         },
         {
           "text_en": "There is a/an [singular amenity].",
-          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس.",
           "speakable": true
         },
         {
           "text_en": "There are [plural amenities].",
-          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس.",
           "speakable": true
         }
       ]
@@ -101,7 +97,7 @@
       "title_ar": "الكتابة",
       "title_en": "Writing",
       "instruction_ar": "اكتب فقرة قصيرة من جدول المعلومات: الاسم وصلة القرابة، مسقط الرأس، ثم المرافق الموجودة فيه. اربط الجمل ولا تكتب قائمة منفصلة.",
-      "prompt_en": "[Name] is my .... He/She lives in .... There is .... There are ...."
+      "prompt_en": "[Name] is my . He/She lives in . There is . There are ."
     },
     {
       "type": "summary",
@@ -109,10 +105,7 @@
       "title_en": "Lesson Summary",
       "items": [
         {
-          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
-        },
-        {
-          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
+          "text": "الخلاصة: يركز الدرس على تنظيم الأفكار واستعمال اللغة المناسبة لإنتاج «أكتب» بصورة واضحة."
         }
       ]
     }

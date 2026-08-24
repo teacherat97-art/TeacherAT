@@ -40,13 +40,6 @@
   ],
   "content_blocks": [
     {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
-      "text_en": "Today you will study: My Birthday Party."
-    },
-    {
       "type": "vocabulary",
       "title_ar": "المفردات",
       "title_en": "Vocabulary",
@@ -130,17 +123,14 @@
       "items": [
         {
           "text_en": "I'm happy. My birthday party is on Saturday.",
-          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «حفلة عيد ميلادي».",
           "speakable": true
         },
         {
           "text_en": "Happy birthday, Rassim!",
-          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «حفلة عيد ميلادي».",
           "speakable": true
         },
         {
           "text_en": "Thanks, Aissem.",
-          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «حفلة عيد ميلادي».",
           "speakable": true
         },
         {
@@ -150,17 +140,14 @@
         },
         {
           "text_en": "It's at three.",
-          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «حفلة عيد ميلادي».",
           "speakable": true
         },
         {
           "text_en": "Have a sweet, please!",
-          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «حفلة عيد ميلادي».",
           "speakable": true
         },
         {
           "text_en": "Thanks.",
-          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «حفلة عيد ميلادي».",
           "speakable": true
         }
       ]
@@ -172,32 +159,26 @@
       "items": [
         {
           "text_en": "mouth",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "eye",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "nose",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "ear",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "cheek",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "lip",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         }
       ]
@@ -209,28 +190,12 @@
       "items": [
         {
           "kind": "choice",
-          "prompt": "Rassim's birthday is on ...",
+          "prompt": "Rassim's birthday is on .",
           "options": [
             "Monday",
             "Saturday"
           ],
           "answer": "Saturday"
-        }
-      ]
-    },
-    {
-      "type": "summary",
-      "title_ar": "خلاصة الدرس",
-      "title_en": "Lesson Summary",
-      "items": [
-        {
-          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
-        },
-        {
-          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
-        },
-        {
-          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
         }
       ]
     }

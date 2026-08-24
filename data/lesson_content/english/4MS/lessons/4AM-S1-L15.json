@@ -17,7 +17,6 @@
     "sequence_or_unit": {
       "id": "seq1",
       "order": 1,
-      "title_ar": "",
       "title_en": "Me, Universal Landmarks and Outstanding Figures in History, Literature and Arts"
     },
     "section": null,
@@ -26,7 +25,6 @@
       "number": 15,
       "number_in_section": 15,
       "title": "Cause and Effect",
-      "title_ar": "",
       "canonical_title": "Cause and Effect"
     }
   },
@@ -34,13 +32,6 @@
     "Identify and express causes and effects using discourse markers."
   ],
   "content_blocks": [
-    {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
-      "text_en": "Today you will study: Cause and Effect."
-    },
     {
       "type": "vocabulary",
       "title_ar": "المفردات",
@@ -92,6 +83,35 @@
       "items": [
         {
           "text_en": "Read the model carefully.",
+          "speakable": true,
+          "meaning_ar": "اقرأ النموذج بعناية."
+        },
+        {
+          "text_en": "Notice how form and meaning work together.",
+          "speakable": true,
+          "meaning_ar": "لاحظ كيف يعمل الشكل والمعنى معًا."
+        },
+        {
+          "text_en": "Use the same pattern with your own information.",
+          "speakable": true,
+          "meaning_ar": "استعمل النمط نفسه مع معلوماتك الخاصة."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "Read the model carefully. Notice how form and meaning work together. Use the same pattern with your own information. Rain was the cause of the delay. The effect was a late arrival.",
+      "text_ar": "اقرأ النموذج بعناية. لاحظ كيف يعمل الشكل والمعنى معًا. استعمل النمط نفسه مع معلوماتك الخاصة. كان المطر سبب التأخر. كانت النتيجة وصولًا متأخرًا."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Read the model carefully.",
           "speakable": true
         },
         {
@@ -105,48 +125,15 @@
       ]
     },
     {
-      "type": "reading",
-      "title_ar": "القراءة والفهم",
-      "title_en": "Reading",
-      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
-      "text_en": "Read the model carefully. Notice how form and meaning work together. Use the same pattern with your own information. Rain was the cause of the delay. The effect was a late arrival.",
-      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
-    },
-    {
-      "type": "listening",
-      "title_ar": "الاستماع",
-      "title_en": "Listening",
-      "items": [
-        {
-          "text_en": "Read the model carefully.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "Notice how form and meaning work together.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "Use the same pattern with your own information.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        }
-      ],
-      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
-    },
-    {
       "type": "speaking",
       "title_ar": "التعبير الشفهي",
       "title_en": "Speaking",
-      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
       "prompt_en": "Explain one cause and one effect related to a trip or landmark."
     },
     {
       "type": "writing",
       "title_ar": "الكتابة",
       "title_en": "Writing",
-      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
       "prompt_en": "Join sentence pairs with suitable cause/effect markers."
     },
     {
@@ -163,19 +150,6 @@
         "interact",
         "interpret",
         "produce"
-      ]
-    },
-    {
-      "type": "summary",
-      "title_ar": "خلاصة الدرس",
-      "title_en": "Lesson Summary",
-      "items": [
-        {
-          "text": "I can identify and express causes and effects using discourse markers."
-        },
-        {
-          "text": "I can use the key language for cause and effect."
-        }
       ]
     }
   ],

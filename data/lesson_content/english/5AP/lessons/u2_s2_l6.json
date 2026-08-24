@@ -45,13 +45,6 @@
   ],
   "content_blocks": [
     {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "راجع النموذج والتراكيب، ثم اتبع خطوات الكتابة تدريجيًا قبل أن تنجز تدريبك القصير.",
-      "text_en": "Today you will study: I Learn to Write."
-    },
-    {
       "type": "vocabulary",
       "title_ar": "المفردات",
       "title_en": "Vocabulary",
@@ -85,7 +78,6 @@
       "items": [
         {
           "text_en": "To go to the mosque, go straight ahead.",
-          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أتعلم الكتابة».",
           "speakable": true
         },
         {
@@ -95,12 +87,10 @@
         },
         {
           "text_en": "The mosque is next to the library.",
-          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أتعلم الكتابة».",
           "speakable": true
         },
         {
           "text_en": "To go to the bookshop, go along this street.",
-          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أتعلم الكتابة».",
           "speakable": true
         },
         {
@@ -110,7 +100,6 @@
         },
         {
           "text_en": "The bookshop is between the library and the town hall.",
-          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أتعلم الكتابة».",
           "speakable": true
         }
       ]
@@ -122,22 +111,18 @@
       "items": [
         {
           "text_en": "library",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "town hall",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "bookshop",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "mosque",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         }
       ]
@@ -147,7 +132,7 @@
       "title_ar": "الكتابة",
       "title_en": "Writing",
       "instruction_ar": "ابدأ بالوجهة، ثم اكتب خطوات الطريق بترتيب واضح. استعمل go straight ahead / go along this street / turn left / turn right، ثم حدد المكان بـ next to أو between.",
-      "prompt_en": "To go to ..., go straight ahead. Turn .... It is next to/between ...."
+      "prompt_en": "To go to ., go straight ahead. Turn . It is next to/between ."
     },
     {
       "type": "mini_practice",
@@ -163,22 +148,6 @@
             "librrary"
           ],
           "answer": "library"
-        }
-      ]
-    },
-    {
-      "type": "summary",
-      "title_ar": "خلاصة الدرس",
-      "title_en": "Lesson Summary",
-      "items": [
-        {
-          "text": "راجع 4 كلمات/عبارات أساسية من هذا الدرس."
-        },
-        {
-          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
-        },
-        {
-          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
         }
       ]
     }

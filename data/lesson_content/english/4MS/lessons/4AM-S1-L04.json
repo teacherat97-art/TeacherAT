@@ -17,7 +17,6 @@
     "sequence_or_unit": {
       "id": "seq1",
       "order": 1,
-      "title_ar": "",
       "title_en": "Me, Universal Landmarks and Outstanding Figures in History, Literature and Arts"
     },
     "section": null,
@@ -26,7 +25,6 @@
       "number": 4,
       "number_in_section": 4,
       "title": "Past Passive — Describing Monuments",
-      "title_ar": "",
       "canonical_title": "Past Passive — Describing Monuments"
     }
   },
@@ -34,13 +32,6 @@
     "Describe a famous monument using the passive voice in the past."
   ],
   "content_blocks": [
-    {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
-      "text_en": "Today you will study: Past Passive — Describing Monuments."
-    },
     {
       "type": "vocabulary",
       "title_ar": "المفردات",
@@ -92,6 +83,35 @@
       "items": [
         {
           "text_en": "The bridge was built in 1890.",
+          "speakable": true,
+          "meaning_ar": "بُني الجسر سنة 1890."
+        },
+        {
+          "text_en": "The towers were restored last year.",
+          "speakable": true,
+          "meaning_ar": "رُممت الأبراج السنة الماضية."
+        },
+        {
+          "text_en": "Was the monument built in the nineteenth century?",
+          "speakable": true,
+          "meaning_ar": "هل بُني المعلم في القرن التاسع عشر؟"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "The bridge was built in 1890. The towers were restored last year. Was the monument built in the nineteenth century? The building was designed by an architect. It was constructed in stone.",
+      "text_ar": "بُني الجسر سنة 1890. رُممت الأبراج السنة الماضية. هل بُني المعلم في القرن التاسع عشر؟ صُمم المبنى على يد مهندس معماري. شُيّد بالحجر."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "The bridge was built in 1890.",
           "speakable": true
         },
         {
@@ -105,48 +125,15 @@
       ]
     },
     {
-      "type": "reading",
-      "title_ar": "القراءة والفهم",
-      "title_en": "Reading",
-      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
-      "text_en": "The bridge was built in 1890. The towers were restored last year. Was the monument built in the nineteenth century? The building was designed by an architect. It was constructed in stone.",
-      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
-    },
-    {
-      "type": "listening",
-      "title_ar": "الاستماع",
-      "title_en": "Listening",
-      "items": [
-        {
-          "text_en": "The bridge was built in 1890.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "The towers were restored last year.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "Was the monument built in the nineteenth century?",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        }
-      ],
-      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
-    },
-    {
       "type": "speaking",
       "title_ar": "التعبير الشفهي",
       "title_en": "Speaking",
-      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
       "prompt_en": "Describe how a landmark was created using three passive sentences."
     },
     {
       "type": "writing",
       "title_ar": "الكتابة",
       "title_en": "Writing",
-      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
       "prompt_en": "Write 5 sentences about a monument using was/were + past participle."
     },
     {
@@ -171,10 +158,7 @@
       "title_en": "Lesson Summary",
       "items": [
         {
-          "text": "I can describe a famous monument using the passive voice in the past."
-        },
-        {
-          "text": "I can use the key language for past passive — describing monuments."
+          "text": "الخلاصة: يثبت الدرس القاعدة والتراكيب الأساسية في «Past Passive — Describing Monuments» مع استعمالها في أمثلة صحيحة."
         }
       ]
     }

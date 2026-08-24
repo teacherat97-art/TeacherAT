@@ -40,40 +40,28 @@
   ],
   "content_blocks": [
     {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
-      "text_en": "Today you will study: Reading Comprehension."
-    },
-    {
       "type": "structures",
       "title_ar": "التراكيب والنماذج",
       "title_en": "Structures & Models",
       "items": [
         {
           "text_en": "What type of text is it?",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "What is Ridha's occupation?",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "Does Ridha get up early?",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "How often does he watch movies?",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "What does he prefer doing at weekends?",
-          "meaning_ar": "",
           "speakable": true
         }
       ]
@@ -290,7 +278,8 @@
       "title_ar": "القراءة",
       "title_en": "Ridha's Habits and Preferences",
       "text_en": "Ridha is a farmer. Every day, he gets up at five o'clock. First, he washes his face, has breakfast, brushes his teeth and gets ready for work. Then he cleans the barn, feeds the animals and milks the cows. After that, he has lunch, watches the news and rests. In the afternoon, he likes meeting his friend Malik and having coffee together. In the evening, he sometimes watches movies. He gets tired and goes to bed early. At weekends, Ridha loves shopping, but he prefers going to the cinema.",
-      "speakable": true
+      "speakable": true,
+      "text_ar": "رضا فلاح. يستيقظ كل يوم في الخامسة. أولًا، يغسل وجهه ويتناول الفطور ويفرش أسنانه ويستعد للعمل. ثم ينظف الإسطبل ويطعم الحيوانات ويحلب الأبقار. بعد ذلك يتناول الغداء ويشاهد الأخبار ويرتاح. بعد الظهر يحب لقاء صديقه مالك وشرب القهوة معه. وفي المساء يشاهد الأفلام أحيانًا. يتعب ويذهب إلى النوم مبكرًا. وفي عطلة نهاية الأسبوع يحب رضا التسوق، لكنه يفضل الذهاب إلى السينما."
     },
     {
       "type": "listening",
@@ -299,32 +288,26 @@
       "items": [
         {
           "text_en": "What type of text is it?",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "What is Ridha's occupation?",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "Does Ridha get up early?",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "How often does he watch movies?",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "What does he prefer doing at weekends?",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "wakes up",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         }
       ]
@@ -336,7 +319,7 @@
       "items": [
         {
           "kind": "choice",
-          "prompt": "The text is mainly a...",
+          "prompt": "The text is mainly a.",
           "options": [
             "dialogue",
             "paragraph",
@@ -363,13 +346,7 @@
       "title_en": "Lesson Summary",
       "items": [
         {
-          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
-        },
-        {
-          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
-        },
-        {
-          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+          "text": "الخلاصة: يركز الدرس على فهم نص «فهم المقروء» واستخراج فكرته ومعلوماته الأساسية."
         }
       ]
     }

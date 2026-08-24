@@ -17,7 +17,6 @@
     "sequence_or_unit": {
       "id": "seq3",
       "order": 3,
-      "title_ar": "",
       "title_en": "Me, My Community and Citizenship"
     },
     "section": null,
@@ -26,7 +25,6 @@
       "number": 8,
       "number_in_section": 8,
       "title": "Giving Instructions",
-      "title_ar": "",
       "canonical_title": "Giving Instructions"
     }
   },
@@ -34,13 +32,6 @@
     "Give clear instructions in a logical order."
   ],
   "content_blocks": [
-    {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
-      "text_en": "Today you will study: Giving Instructions."
-    },
     {
       "type": "vocabulary",
       "title_ar": "المفردات",
@@ -98,15 +89,18 @@
       "items": [
         {
           "text_en": "First, meet at the station.",
-          "speakable": true
+          "speakable": true,
+          "meaning_ar": "أولًا، التقِ عند المحطة."
         },
         {
           "text_en": "Next, walk to the museum.",
-          "speakable": true
+          "speakable": true,
+          "meaning_ar": "بعد ذلك، امشِ إلى المتحف."
         },
         {
           "text_en": "Finally, return to the main square.",
-          "speakable": true
+          "speakable": true,
+          "meaning_ar": "أخيرًا، عُد إلى الساحة الرئيسية."
         }
       ]
     },
@@ -116,7 +110,7 @@
       "title_en": "Reading",
       "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
       "text_en": "First, meet at the station. Next, walk to the museum. Finally, return to the main square. A good citizen respects others. Our community can solve problems together.",
-      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
+      "text_ar": "أولًا، التقِ عند المحطة. بعد ذلك، امشِ إلى المتحف. أخيرًا، عُد إلى الساحة الرئيسية. المواطن الصالح يحترم الآخرين. يمكن لمجتمعنا أن يحل المشكلات معًا."
     },
     {
       "type": "listening",
@@ -138,8 +132,7 @@
           "instruction": "استمع ثم أعد.",
           "speakable": true
         }
-      ],
-      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
+      ]
     },
     {
       "type": "speaking",
@@ -169,19 +162,6 @@
         "interact",
         "interpret",
         "produce"
-      ]
-    },
-    {
-      "type": "summary",
-      "title_ar": "خلاصة الدرس",
-      "title_en": "Lesson Summary",
-      "items": [
-        {
-          "text": "I can give clear instructions in a logical order."
-        },
-        {
-          "text": "I can use the key language for giving instructions."
-        }
       ]
     }
   ],

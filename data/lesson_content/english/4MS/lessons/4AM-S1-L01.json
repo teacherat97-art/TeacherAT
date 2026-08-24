@@ -17,7 +17,6 @@
     "sequence_or_unit": {
       "id": "seq1",
       "order": 1,
-      "title_ar": "",
       "title_en": "Me, Universal Landmarks and Outstanding Figures in History, Literature and Arts"
     },
     "section": null,
@@ -26,7 +25,6 @@
       "number": 1,
       "number_in_section": 1,
       "title": "Initial Situation — Discovering Landmarks and Outstanding Figures",
-      "title_ar": "",
       "canonical_title": "Initial Situation — Discovering Landmarks and Outstanding Figures"
     }
   },
@@ -34,13 +32,6 @@
     "Identify the themes of the sequence and activate vocabulary for travel, landmarks, history and arts."
   ],
   "content_blocks": [
-    {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
-      "text_en": "Today you will study: Initial Situation — Discovering Landmarks and Outstanding Figures."
-    },
     {
       "type": "vocabulary",
       "title_ar": "المفردات",
@@ -92,6 +83,35 @@
       "items": [
         {
           "text_en": "It is an ancient monument.",
+          "speakable": true,
+          "meaning_ar": "إنه معلم أثري قديم."
+        },
+        {
+          "text_en": "The square is crowded.",
+          "speakable": true,
+          "meaning_ar": "الساحة مزدحمة."
+        },
+        {
+          "text_en": "She was an outstanding artist.",
+          "speakable": true,
+          "meaning_ar": "كانت فنانة بارزة."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "It is an ancient monument. The square is crowded. She was an outstanding artist. The monument is a national landmark. We went sightseeing in the old city.",
+      "text_ar": "إنه معلم أثري قديم. الساحة مزدحمة. كانت فنانة بارزة. المعلم معلم وطني بارز. ذهبنا لمشاهدة المعالم في المدينة القديمة."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "It is an ancient monument.",
           "speakable": true
         },
         {
@@ -105,48 +125,15 @@
       ]
     },
     {
-      "type": "reading",
-      "title_ar": "القراءة والفهم",
-      "title_en": "Reading",
-      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
-      "text_en": "It is an ancient monument. The square is crowded. She was an outstanding artist. The monument is a national landmark. We went sightseeing in the old city.",
-      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
-    },
-    {
-      "type": "listening",
-      "title_ar": "الاستماع",
-      "title_en": "Listening",
-      "items": [
-        {
-          "text_en": "It is an ancient monument.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "The square is crowded.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "She was an outstanding artist.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        }
-      ],
-      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
-    },
-    {
       "type": "speaking",
       "title_ar": "التعبير الشفهي",
       "title_en": "Speaking",
-      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
       "prompt_en": "Name a landmark or famous figure you know and give two facts."
     },
     {
       "type": "writing",
       "title_ar": "الكتابة",
       "title_en": "Writing",
-      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
       "prompt_en": "Write a short introduction to the themes of this sequence."
     },
     {
@@ -163,19 +150,6 @@
         "interact",
         "interpret",
         "produce"
-      ]
-    },
-    {
-      "type": "summary",
-      "title_ar": "خلاصة الدرس",
-      "title_en": "Lesson Summary",
-      "items": [
-        {
-          "text": "I can identify the themes of the sequence and activate vocabulary for travel, landmarks, history and arts."
-        },
-        {
-          "text": "I can use the key language for discovering landmarks and outstanding figures."
-        }
       ]
     }
   ],

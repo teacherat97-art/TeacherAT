@@ -17,7 +17,6 @@
     "sequence_or_unit": {
       "id": "seq3",
       "order": 3,
-      "title_ar": "",
       "title_en": "Me, My Community and Citizenship"
     },
     "section": null,
@@ -26,7 +25,6 @@
       "number": 1,
       "number_in_section": 1,
       "title": "Initial Situation — Community and Citizenship",
-      "title_ar": "",
       "canonical_title": "Initial Situation — Community and Citizenship"
     }
   },
@@ -34,13 +32,6 @@
     "Identify the themes of community, citizenship, opinions, advice and responsibility."
   ],
   "content_blocks": [
-    {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
-      "text_en": "Today you will study: Initial Situation — Community and Citizenship."
-    },
     {
       "type": "vocabulary",
       "title_ar": "المفردات",
@@ -98,6 +89,35 @@
       "items": [
         {
           "text_en": "A good citizen respects public spaces.",
+          "speakable": true,
+          "meaning_ar": "المواطن الصالح يحترم الأماكن العامة."
+        },
+        {
+          "text_en": "She helps her neighbours.",
+          "speakable": true,
+          "meaning_ar": "هي تساعد جيرانها."
+        },
+        {
+          "text_en": "Do you agree with this idea?",
+          "speakable": true,
+          "meaning_ar": "هل توافق على هذه الفكرة؟"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "A good citizen respects public spaces. She helps her neighbours. Do you agree with this idea? A good citizen respects others. Our community can solve problems together.",
+      "text_ar": "المواطن الصالح يحترم الأماكن العامة. هي تساعد جيرانها. هل توافق على هذه الفكرة؟ المواطن الصالح يحترم الآخرين. يمكن لمجتمعنا أن يحل المشكلات معًا."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "A good citizen respects public spaces.",
           "speakable": true
         },
         {
@@ -111,48 +131,15 @@
       ]
     },
     {
-      "type": "reading",
-      "title_ar": "القراءة والفهم",
-      "title_en": "Reading",
-      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
-      "text_en": "A good citizen respects public spaces. She helps her neighbours. Do you agree with this idea? A good citizen respects others. Our community can solve problems together.",
-      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
-    },
-    {
-      "type": "listening",
-      "title_ar": "الاستماع",
-      "title_en": "Listening",
-      "items": [
-        {
-          "text_en": "A good citizen respects public spaces.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "She helps her neighbours.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "Do you agree with this idea?",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        }
-      ],
-      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
-    },
-    {
       "type": "speaking",
       "title_ar": "التعبير الشفهي",
       "title_en": "Speaking",
-      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
       "prompt_en": "Share your view about community and citizenship and support it with reasons."
     },
     {
       "type": "writing",
       "title_ar": "الكتابة",
       "title_en": "Writing",
-      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
       "prompt_en": "Write a structured response about community and citizenship."
     },
     {
@@ -169,19 +156,6 @@
         "interact",
         "interpret",
         "produce"
-      ]
-    },
-    {
-      "type": "summary",
-      "title_ar": "خلاصة الدرس",
-      "title_en": "Lesson Summary",
-      "items": [
-        {
-          "text": "I can identify the themes of community, citizenship, opinions, advice and responsibility."
-        },
-        {
-          "text": "I can use the key language for community and citizenship."
-        }
       ]
     }
   ],

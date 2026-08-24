@@ -17,7 +17,6 @@
     "sequence_or_unit": {
       "id": "seq1",
       "order": 1,
-      "title_ar": "",
       "title_en": "Me, Universal Landmarks and Outstanding Figures in History, Literature and Arts"
     },
     "section": null,
@@ -26,7 +25,6 @@
       "number": 16,
       "number_in_section": 16,
       "title": "Pronunciation — Consonant Clusters",
-      "title_ar": "",
       "canonical_title": "Pronunciation — Consonant Clusters"
     }
   },
@@ -35,16 +33,9 @@
   ],
   "content_blocks": [
     {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
-      "text_en": "Today you will study: Pronunciation — Consonant Clusters."
-    },
-    {
       "type": "vocabulary",
-      "title_ar": "المفردات",
-      "title_en": "Vocabulary",
+      "title_ar": "مفردات داعمة للنطق",
+      "title_en": "Vocabulary for Pronunciation",
       "items": [
         {
           "word": "cluster",
@@ -76,85 +67,8 @@
           "example_en": "It is a grand building.",
           "speakable": true
         }
-      ]
-    },
-    {
-      "type": "grammar",
-      "title_ar": "القاعدة / التركيز اللغوي",
-      "title_en": "Grammar / Language Focus",
-      "topic": "consonant clusters in words",
-      "explanation_en": "Use the target language to express the lesson meaning accurately. Notice the model sentences, identify the pattern, and reuse it in a new context."
-    },
-    {
-      "type": "structures",
-      "title_ar": "التراكيب والنماذج",
-      "title_en": "Structures & Models",
-      "items": [
-        {
-          "text_en": "Read the model carefully.",
-          "speakable": true
-        },
-        {
-          "text_en": "Notice how form and meaning work together.",
-          "speakable": true
-        },
-        {
-          "text_en": "Use the same pattern with your own information.",
-          "speakable": true
-        }
-      ]
-    },
-    {
-      "type": "reading",
-      "title_ar": "القراءة والفهم",
-      "title_en": "Reading",
-      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
-      "text_en": "Read the model carefully. Notice how form and meaning work together. Use the same pattern with your own information. The word 'street' begins with a cluster. The street is busy.",
-      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
-    },
-    {
-      "type": "listening",
-      "title_ar": "الاستماع",
-      "title_en": "Listening",
-      "items": [
-        {
-          "text_en": "Read the model carefully.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "Notice how form and meaning work together.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "Use the same pattern with your own information.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        }
       ],
-      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
-    },
-    {
-      "type": "speaking",
-      "title_ar": "التعبير الشفهي",
-      "title_en": "Speaking",
-      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
-      "prompt_en": "Say the target words slowly, then in full sentences."
-    },
-    {
-      "type": "writing",
-      "title_ar": "الكتابة",
-      "title_en": "Writing",
-      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
-      "prompt_en": "Write five landmark words containing consonant clusters."
-    },
-    {
-      "type": "pronunciation",
-      "title_ar": "النطق",
-      "title_en": "Pronunciation",
-      "text_en": "{'focus': 'consonant clusters', 'explanation': 'A consonant cluster contains two or more consonant sounds together without an intervening vowel. Pronounce each sound clearly without adding an extra vowel.', 'examples': ['stone /st/', 'place /pl/', 'travel /tr/']}",
-      "speakable": true
+      "role": "lesson_support"
     },
     {
       "type": "skills",
@@ -178,12 +92,53 @@
       "title_en": "Lesson Summary",
       "items": [
         {
-          "text": "I can recognise and pronounce consonant clusters in initial and final positions."
-        },
-        {
-          "text": "I can use the key language for consonant clusters."
+          "text": "الخلاصة: يثبت الدرس النمط الصوتي المستهدف في «Pronunciation — Consonant Clusters» من خلال أمثلة مرتبطة مباشرة بالدرس."
         }
       ]
+    },
+    {
+      "type": "pronunciation",
+      "title_ar": "النطق",
+      "title_en": "Pronunciation Focus",
+      "focus_en": "consonant clusters",
+      "explanation_en": "A consonant cluster has two or more consonant sounds together. Pronounce every consonant clearly without adding an extra vowel.",
+      "examples": [
+        {
+          "text_en": "stone: /st/",
+          "speakable": true
+        },
+        {
+          "text_en": "place: /pl/",
+          "speakable": true
+        },
+        {
+          "text_en": "travel: /tr/",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع والنطق",
+      "title_en": "Listen and Pronounce",
+      "items": [
+        {
+          "text_en": "Say stone, place and travel clearly. Keep the consonant sounds together without adding an extra vowel.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title_ar": "تدريب شفهي",
+      "title_en": "Oral Practice",
+      "prompt_en": "Pronounce the target examples clearly, then identify or describe the sound pattern in each one."
+    },
+    {
+      "type": "writing",
+      "title_ar": "تثبيت كتابي",
+      "title_en": "Written Reinforcement",
+      "prompt_en": "Write the target examples in groups according to the pronunciation pattern, then use selected words in short sentences when appropriate."
     }
   ],
   "lesson_links": {

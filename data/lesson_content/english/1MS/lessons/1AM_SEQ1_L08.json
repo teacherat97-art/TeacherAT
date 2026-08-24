@@ -40,85 +40,64 @@
   ],
   "content_blocks": [
     {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
-      "text_en": "Today you will study: Prepositions of Time: in, on, at."
-    },
-    {
       "type": "structures",
       "title_ar": "التراكيب والنماذج",
       "title_en": "Structures & Models",
       "items": [
         {
           "text_en": "Katrina wakes up at 7 o'clock every morning. She goes to school on weekdays, but she stays at home on Sundays. She likes reading books in the afternoon. Katrina always goes to bed early at night.",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "What time does Katrina wake up?",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "When does she stay at home?",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "When does she like reading books?",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "at",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "exact clock times",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "specific time expressions",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "at 7 o'clock",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "at noon",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "at night",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "at the weekend",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "at weekends",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "on",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "days of the week",
-          "meaning_ar": "",
           "speakable": true
         }
       ]
@@ -257,7 +236,8 @@
       "title_ar": "القراءة",
       "title_en": "Katrina's Routine",
       "text_en": "Katrina wakes up at 7 o'clock every morning. She goes to school on weekdays, but she stays at home on Sundays. She likes reading books in the afternoon. Katrina always goes to bed early at night.",
-      "speakable": true
+      "speakable": true,
+      "text_ar": "تستيقظ كاترينا في السابعة كل صباح. تذهب إلى المدرسة خلال أيام الأسبوع، لكنها تبقى في البيت يوم الأحد. تحب قراءة الكتب بعد الظهر. وتذهب كاترينا دائمًا إلى النوم مبكرًا ليلًا."
     },
     {
       "type": "listening",
@@ -266,32 +246,26 @@
       "items": [
         {
           "text_en": "Katrina wakes up at 7 o'clock every morning. She goes to school on weekdays, but she stays at home on Sundays. She likes reading books in the afternoon. Katrina always goes to bed early at night.",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "What time does Katrina wake up?",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "When does she stay at home?",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "When does she like reading books?",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "Katrina wakes up ___ 7 o'clock every day.",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "She goes to school ___ weekdays.",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         }
       ]
@@ -321,22 +295,6 @@
           "prompt": "Complete the word: Katrina wakes up ___ 7 o'clock.",
           "answer": "at",
           "accepted_answers": []
-        }
-      ]
-    },
-    {
-      "type": "summary",
-      "title_ar": "خلاصة الدرس",
-      "title_en": "Lesson Summary",
-      "items": [
-        {
-          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
-        },
-        {
-          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
-        },
-        {
-          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
         }
       ]
     }

@@ -44,10 +44,10 @@
   "content_blocks": [
     {
       "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "راجع النموذج والتراكيب، ثم اتبع خطوات الكتابة تدريجيًا قبل أن تنجز تدريبك القصير.",
-      "text_en": "Today you will study: I Write."
+      "title_ar": "مدخل الدرس",
+      "title_en": "Lesson Overview",
+      "text_ar": "درس إنتاج كتابي حول «أكتب»، يقدّم النموذج والتنظيم واللغة الضرورية لبناء إنتاج مناسب لمستوى التلميذ.",
+      "text_en": "This lesson develops writing through a clear model, useful language, and the organisation required for I Write."
     },
     {
       "type": "structures",
@@ -56,22 +56,18 @@
       "items": [
         {
           "text_en": "It is ___ holidays.",
-          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس.",
           "speakable": true
         },
         {
           "text_en": "The weather is ___.",
-          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس.",
           "speakable": true
         },
         {
           "text_en": "I am going to ___.",
-          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس.",
           "speakable": true
         },
         {
           "text_en": "I enjoy ___.",
-          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس.",
           "speakable": true
         }
       ]
@@ -98,7 +94,7 @@
       "title_ar": "الكتابة",
       "title_en": "Writing",
       "instruction_ar": "اكتب فقرة قصيرة عن العطلة اعتمادًا على البيانات المعطاة. رتب: الفصل، الطقس، الوجهة، النشاط، ثم راجع الحرف الكبير وعلامات الترقيم.",
-      "prompt_en": "It is ... holidays. The weather is .... I am going to .... I enjoy ...."
+      "prompt_en": "It is . holidays. The weather is . I am going to . I enjoy ."
     },
     {
       "type": "summary",
@@ -106,10 +102,7 @@
       "title_en": "Lesson Summary",
       "items": [
         {
-          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
-        },
-        {
-          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
+          "text": "الخلاصة: يركز الدرس على تنظيم الأفكار واستعمال اللغة المناسبة لإنتاج «أكتب» بصورة واضحة."
         }
       ]
     }

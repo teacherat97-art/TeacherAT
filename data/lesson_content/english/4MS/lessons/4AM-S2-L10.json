@@ -17,7 +17,6 @@
     "sequence_or_unit": {
       "id": "seq2",
       "order": 2,
-      "title_ar": "",
       "title_en": "Me, My Personality and Life Experiences"
     },
     "section": null,
@@ -26,7 +25,6 @@
       "number": 10,
       "number_in_section": 10,
       "title": "Prefixes of Opposites",
-      "title_ar": "",
       "canonical_title": "Prefixes of Opposites"
     }
   },
@@ -34,13 +32,6 @@
     "Form and use opposite personality adjectives."
   ],
   "content_blocks": [
-    {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
-      "text_en": "Today you will study: Prefixes of Opposites."
-    },
     {
       "type": "vocabulary",
       "title_ar": "المفردات",
@@ -98,6 +89,35 @@
       "items": [
         {
           "text_en": "patient → impatient",
+          "speakable": true,
+          "meaning_ar": "patient → impatient: صبور ← غير صبور"
+        },
+        {
+          "text_en": "honest → dishonest",
+          "speakable": true,
+          "meaning_ar": "honest → dishonest: صادق ← غير صادق"
+        },
+        {
+          "text_en": "active → inactive",
+          "speakable": true,
+          "meaning_ar": "active → inactive: نشيط ← غير نشيط"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "patient → impatient honest → dishonest active → inactive He is patient. He is sometimes impatient.",
+      "text_ar": "patient → impatient: صبور ← غير صبور؛ honest → dishonest: صادق ← غير صادق؛ active → inactive: نشيط ← غير نشيط. هو صبور. هو أحيانًا غير صبور."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "patient → impatient",
           "speakable": true
         },
         {
@@ -111,48 +131,15 @@
       ]
     },
     {
-      "type": "reading",
-      "title_ar": "القراءة والفهم",
-      "title_en": "Reading",
-      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
-      "text_en": "patient → impatient honest → dishonest active → inactive He is patient. He is sometimes impatient.",
-      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
-    },
-    {
-      "type": "listening",
-      "title_ar": "الاستماع",
-      "title_en": "Listening",
-      "items": [
-        {
-          "text_en": "patient → impatient",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "honest → dishonest",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "active → inactive",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        }
-      ],
-      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
-    },
-    {
       "type": "speaking",
       "title_ar": "التعبير الشفهي",
       "title_en": "Speaking",
-      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
       "prompt_en": "Talk for one minute about opposite traits."
     },
     {
       "type": "writing",
       "title_ar": "الكتابة",
       "title_en": "Writing",
-      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
       "prompt_en": "Write a coherent paragraph about opposite traits."
     },
     {
@@ -169,19 +156,6 @@
         "interact",
         "interpret",
         "produce"
-      ]
-    },
-    {
-      "type": "summary",
-      "title_ar": "خلاصة الدرس",
-      "title_en": "Lesson Summary",
-      "items": [
-        {
-          "text": "I can form and use opposite personality adjectives."
-        },
-        {
-          "text": "I can use the key language for prefixes of opposites."
-        }
       ]
     }
   ],

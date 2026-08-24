@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import difflib
+import hashlib
 import json
 import unicodedata
 import os
@@ -21,7 +22,7 @@ from itsdangerous import URLSafeTimedSerializer, BadSignature, SignatureExpired
 from flask import Flask, render_template, request, redirect, url_for, send_file, abort, session
 from flask_login import LoginManager, current_user, login_required, login_user, logout_user
 
-from models import db, User, StudentProfile, TeacherProfile, Course, Enrollment, ZoomMeeting, SubscriptionRequest, ContentGrade, ContentStream, ContentSubject, ContentTerm, ContentUnit, ContentLesson, LessonFile, ContentDeletionRequest, PasswordResetRequest, BoardItem, AccessRule, AccessUsage, PreservedLessonEntitlement
+from models import db, User, StudentProfile, TeacherProfile, Course, Enrollment, ZoomMeeting, SubscriptionRequest, ContentGrade, ContentStream, ContentSubject, ContentTerm, ContentUnit, ContentLesson, LessonFile, ContentDeletionRequest, PasswordResetRequest, BoardItem, AccessRule, AccessUsage, PreservedLessonEntitlement, EducationalAccessRequest
 from db_config import database_uri
 from security_utils import configure_security
 from storage_service import save_private_upload, read_private_reference, delete_private_reference, StorageError, storage_status
@@ -384,6 +385,61 @@ def lesson_content_games_url(payload: Dict[str, Any]) -> Optional[str]:
         return None
 
 
+FREE_TRIAL_GRADES = ("3AP", "4AP", "5AP", "1MS", "2MS", "3MS", "4MS")
+
+def _canonical_trial_rows(grade_id: str) -> List[Dict[str, Any]]:
+    grade_id = normalize_student_grade(grade_id)
+    index = load_lesson_content_index(grade_id) or {}
+    rows = []
+    for term in index.get("terms") or []:
+        for unit in term.get("units") or []:
+            unit_id = str(unit.get("unit_id") or "")
+            for row in unit.get("lessons") or []:
+                item = dict(row)
+                item["term_id"] = str(term.get("term_id") or "")
+                item["unit_id"] = unit_id
+                rows.append(item)
+    meaningful = [r for r in rows if str(r.get("unit_id") or "").lower() not in {"preliminary", "intro"} and "get ready" not in str(r.get("title_en") or "").lower()]
+    return meaningful if len(meaningful) >= 6 else rows
+
+def free_trial_lesson_ids(grade_id: str, kind: str) -> List[str]:
+    grade_id = normalize_student_grade(grade_id)
+    rows = _canonical_trial_rows(grade_id)
+    day = datetime.utcnow().date().isoformat()
+    ranked = sorted((r for r in rows if r.get("lesson_id")), key=lambda r: hashlib.sha256(f"TeacherAT|{day}|{grade_id}|{kind}|{r.get('lesson_id')}".encode("utf-8")).hexdigest())
+    return [str(r.get("lesson_id")) for r in ranked[:2]]
+
+def is_free_trial_item(kind: str, grade_id: str, lesson_id: str) -> bool:
+    return str(lesson_id or "") in free_trial_lesson_ids(grade_id, kind)
+
+def _trial_card(grade_id: str, lesson_id: str, kind: str) -> Optional[Dict[str, Any]]:
+    payload = load_lesson_content(grade_id, lesson_id)
+    if not payload:
+        return None
+    cur = payload.get("curriculum") or {}; term = cur.get("term") or {}; unit = cur.get("sequence_or_unit") or {}
+    title = payload.get("title_en") or payload.get("lesson_title_en") or lesson_id
+    title_ar = payload.get("title_ar") or payload.get("lesson_title_ar") or ""
+    if kind == "lesson":
+        href = url_for("lesson_content_page", grade_id=grade_id, term_id=str(term.get("id")), unit_id=str(unit.get("id")), lesson_id=lesson_id)
+    elif kind == "tool":
+        href = lesson_content_tool_url(payload)
+    else:
+        href = url_for("english_games", grade_id=grade_id, lesson_id=lesson_id)
+    return {"grade_id": grade_id, "lesson_id": lesson_id, "kind": kind, "title_en": title, "title_ar": title_ar, "href": href} if href else None
+
+def homepage_free_trials() -> List[Dict[str, Any]]:
+    names = {"3AP":"السنة الثالثة ابتدائي","4AP":"السنة الرابعة ابتدائي","5AP":"السنة الخامسة ابتدائي","1MS":"السنة الأولى متوسط","2MS":"السنة الثانية متوسط","3MS":"السنة الثالثة متوسط","4MS":"السنة الرابعة متوسط"}
+    result=[]
+    for grade_id in FREE_TRIAL_GRADES:
+        group={"grade_id":grade_id,"name_ar":names[grade_id],"lessons":[],"tools":[],"games":[]}
+        for kind,key in (("lesson","lessons"),("tool","tools"),("game","games")):
+            for lesson_id in free_trial_lesson_ids(grade_id,kind):
+                card=_trial_card(grade_id,lesson_id,kind)
+                if card: group[key].append(card)
+        result.append(group)
+    return result
+
+
 def load_settings() -> Dict[str, Any]:
     if not SETTINGS_FILE.exists():
         return {
@@ -515,11 +571,17 @@ def student_can_access_grade(grade_id):
 def require_grade_access(grade):
     if not grade:
         return render_template("404.html", message="لم يتم العثور على المستوى.", alpha_state="try_again"), 404
-
-    if not student_can_access_grade(grade.grade_id):
-        return render_template("404.html", message="هذا المحتوى غير متاح لمستواك الدراسي.", alpha_state="locked"), 403
-
-    return None
+    if not current_user.is_authenticated:
+        return render_template("404.html", message="هذه الصفحة خاصة بصاحب المحتوى.", alpha_state="locked"), 403
+    if current_user.role == "admin":
+        return None
+    if current_user.role == "teacher":
+        teacher = current_user.teacher_profile
+        grade_id = normalize_student_grade(getattr(grade, "grade_id", ""))
+        allowed = {normalize_student_grade(x) for x in teacher_grade_list(teacher)} if teacher else set()
+        if grade_id in allowed or is_foundation_grade(grade_id):
+            return None
+    return render_template("404.html", message="الدروس والدورات خاصة بالأستاذ صاحب المحتوى وليست ضمن اشتراك الأدوات والألعاب.", alpha_state="locked"), 403
 
 
 def teacher_subject_list(teacher):
@@ -575,6 +637,22 @@ def unique_subjects_for_dropdown(grade_id=None):
 # ============================================================
 # Subscription helpers
 # ============================================================
+
+_EDUCATIONAL_ACCESS_SCHEMA_READY = False
+
+@app.before_request
+def ensure_educational_access_schema():
+    """Create only the new entitlement table when absent; never alter legacy tables."""
+    global _EDUCATIONAL_ACCESS_SCHEMA_READY
+    if _EDUCATIONAL_ACCESS_SCHEMA_READY:
+        return None
+    try:
+        EducationalAccessRequest.__table__.create(bind=db.engine, checkfirst=True)
+        _EDUCATIONAL_ACCESS_SCHEMA_READY = True
+    except Exception:
+        logger.exception("Could not ensure educational_access_request table")
+    return None
+
 
 def expire_due_subscriptions():
     """Mark elapsed subscriptions as expired without disabling the student account."""
@@ -675,6 +753,53 @@ def subscription_days_remaining(subscription):
     return max(1, remaining.days + (1 if remaining.seconds else 0))
 
 
+def expire_due_educational_access():
+    now = datetime.utcnow()
+    changed = EducationalAccessRequest.query.filter(
+        EducationalAccessRequest.status == "active",
+        EducationalAccessRequest.expires_at.isnot(None),
+        EducationalAccessRequest.expires_at < now,
+    ).update({EducationalAccessRequest.status: "expired"}, synchronize_session=False)
+    if changed:
+        db.session.commit()
+
+def active_educational_access(user, grade_id):
+    if not user or not getattr(user, "is_authenticated", False):
+        return None
+    expire_due_educational_access()
+    grade_id = normalize_student_grade(grade_id)
+    now = datetime.utcnow()
+    req = (EducationalAccessRequest.query
+           .filter_by(user_id=user.id, grade_id=grade_id, status="active")
+           .filter((EducationalAccessRequest.expires_at == None) | (EducationalAccessRequest.expires_at >= now))
+           .order_by(EducationalAccessRequest.expires_at.desc())
+           .first())
+    if req:
+        return req
+    # Backward compatibility only: an already-active legacy student content
+    # subscription keeps Tools/Games access for that student's own grade until expiry.
+    if user.role == "student" and user.student_profile:
+        student = user.student_profile
+        if normalize_student_grade(student.grade) == grade_id and has_any_active_content_subscription(student):
+            return SimpleNamespace(status="active", grade_id=grade_id, legacy=True, expires_at=None)
+    return None
+
+def pending_educational_access(user, grade_id):
+    if not user or not getattr(user, "is_authenticated", False):
+        return None
+    return EducationalAccessRequest.query.filter_by(
+        user_id=user.id, grade_id=normalize_student_grade(grade_id), status="pending"
+    ).order_by(EducationalAccessRequest.created_at.desc()).first()
+
+def user_can_subscribe_grade(user, grade_id):
+    grade_id = normalize_student_grade(grade_id)
+    if grade_id not in FREE_TRIAL_GRADES or not user or not getattr(user, "is_authenticated", False):
+        return False
+    if user.role == "student":
+        return bool(user.student_profile and normalize_student_grade(user.student_profile.grade) == grade_id)
+    return user.role == "teacher"
+
+
 def foundation_grade_ids():
     return [
         "english_foundation_a0",
@@ -729,11 +854,9 @@ def tool_levels_for_view():
 
 
 def tool_grade_access_denied(grade_id):
-    if not current_user.is_authenticated or getattr(current_user, "role", None) != "student":
-        return False
-    if not current_user.student_profile:
-        return True
-    return normalize_student_grade(current_user.student_profile.grade) != normalize_student_grade(grade_id)
+    # Browsing the curriculum structure is public; premium enforcement happens
+    # on the actual Tool lesson/quiz route, where free sample IDs are known.
+    return False
 
 
 
@@ -753,68 +876,40 @@ def _rule_is_free_now(rule):
 
 
 def student_has_level_bundle(student, grade_id):
-    """A 1000 DZD content subscription unlocks the tool and games for the student's own grade."""
-    if not student or normalize_student_grade(student.grade) != normalize_student_grade(grade_id):
+    """Compatibility helper for legacy templates; new entitlement is user-based."""
+    if not student or not getattr(student, "user", None):
         return False
-    return has_any_active_content_subscription(student)
+    return active_educational_access(student.user, grade_id) is not None
 
 
-def resource_access(resource_type, resource_key, grade_id, *, consume_trial=False):
-    """Return (allowed, reason). Paid access is account-backed; guest trials are browser-session based."""
-    if current_user.is_authenticated and current_user.role in {"admin", "teacher"}:
-        return True, "staff"
-
-    rule = _resource_rule(resource_type, resource_key)
-    if _rule_is_free_now(rule):
-        return True, "free"
-
-    now = datetime.utcnow()
-    if current_user.is_authenticated and current_user.role == "student" and current_user.student_profile:
-        student = current_user.student_profile
-        if student_has_level_bundle(student, grade_id):
+def resource_access(resource_type, resource_key, grade_id, *, lesson_id=None, consume_trial=False):
+    """Server-side Tools/Games access. Teacher role alone never unlocks premium content."""
+    grade_id = normalize_student_grade(grade_id)
+    kind = "game" if resource_type == "game" else "tool"
+    if lesson_id and is_free_trial_item(kind, grade_id, lesson_id):
+        return True, "free_trial"
+    if current_user.is_authenticated and current_user.role == "admin":
+        return True, "admin"
+    if current_user.is_authenticated and current_user.role in {"student", "teacher"}:
+        if active_educational_access(current_user, grade_id):
             return True, "subscription"
-        limit = max(0, int(rule.student_plays or 0)) if rule else 0
-        minutes = max(0, int(rule.session_minutes or 0)) if rule else 0
-        usage = AccessUsage.query.filter_by(user_id=current_user.id, resource_type=resource_type, resource_key=resource_key).first()
-        if usage and minutes and now <= usage.first_used_at + timedelta(minutes=minutes):
-            return True, "trial"
-        count = usage.play_count if usage else 0
-        if limit and count < limit:
-            if consume_trial:
-                if not usage:
-                    usage = AccessUsage(user_id=current_user.id, resource_type=resource_type, resource_key=resource_key, play_count=0, first_used_at=now)
-                    db.session.add(usage)
-                usage.play_count += 1
-                usage.last_used_at = now
-                db.session.commit()
-            return True, "trial"
         return False, "subscribe"
-
-    limit = max(0, int(rule.guest_plays or 0)) if rule else 0
-    minutes = max(0, int(rule.session_minutes or 0)) if rule else 0
-    key = f"trial:{resource_type}:{resource_key}"
-    time_key = f"trial-start:{resource_type}:{resource_key}"
-    started_raw = session.get(time_key)
-    if started_raw and minutes:
-        try:
-            started = datetime.fromisoformat(started_raw)
-            if now <= started + timedelta(minutes=minutes):
-                return True, "trial"
-        except (TypeError, ValueError):
-            pass
-    count = int(session.get(key, 0) or 0)
-    if limit and count < limit:
-        if consume_trial:
-            session[key] = count + 1
-            session.setdefault(time_key, now.isoformat())
-        return True, "trial"
     return False, "register"
 
 
 def resource_locked_page(reason, grade_id):
+    grade_id = normalize_student_grade(grade_id)
     if reason == "register":
-        return render_template("page.html", title="أنشئ حساب تلميذ للمتابعة", content="سجّل كتلميذ للوصول إلى التجارب المتاحة، ثم اشترك لفتح الأداة التعليمية والألعاب ودروس الأستاذ المختار طوال مدة الاشتراك.", action_url=url_for("register_student"), action_label="إنشاء حساب تلميذ", alpha_state="locked"), 403
-    return render_template("page.html", title="أكمل التعلّم باشتراكك", content="اشتراك المحتوى بقيمة 1000 دج لمدة 31 يوماً يفتح دروس الأستاذ الذي تختاره، والأداة التعليمية، والألعاب الخاصة بمستواك الدراسي.", action_url=url_for("student_dashboard"), action_label="عرض الأساتذة والاشتراك", alpha_state="locked"), 403
+        return render_template(
+            "page.html", title="جرّب مجانًا أو أنشئ حسابًا",
+            content="يمكنك تجربة العينات المجانية من الصفحة الرئيسية. لفتح جميع الأدوات التعليمية والألعاب لهذه السنة، سجّل الدخول ثم اشترك بـ1000 دج.",
+            action_url=url_for("login"), action_label="تسجيل الدخول", alpha_state="locked"
+        ), 403
+    return render_template(
+        "page.html", title="هذا المحتوى يحتاج اشتراك السنة",
+        content=f"اشتراك TeacherAT بقيمة 1000 دج لمدة 31 يومًا يفتح الأدوات التعليمية والألعاب فقط لمستوى {grade_id}.",
+        action_url=url_for("educational_access_payment", grade_id=grade_id), action_label="الاشتراك بـ1000 دج", alpha_state="locked"
+    ), 403
 
 
 def preserved_lesson_access(student, lesson):
@@ -1315,6 +1410,9 @@ def inject_global_context():
         "LIVE_PRICE_LABEL": LIVE_PRICE_LABEL,
         "CONTENT_SUBSCRIPTION_PRICE_DZD": CONTENT_SUBSCRIPTION_PRICE_DZD,
         "LIVE_SUBSCRIPTION_PRICE_DZD": LIVE_SUBSCRIPTION_PRICE_DZD,
+        "is_free_trial_item": is_free_trial_item,
+        "active_educational_access": active_educational_access,
+        "pending_educational_access": pending_educational_access,
         "TEACHERAT_BENEFICIARY": TEACHERAT_BENEFICIARY,
         "TEACHERAT_RIP": TEACHERAT_RIP,
         "TEACHERAT_WHATSAPP": TEACHERAT_WHATSAPP,
@@ -1351,14 +1449,19 @@ def google_site_verification():
 
 @app.route("/")
 def home():
+    # Existing teacher-authored free lessons are preserved, while canonical
+    # TeacherAT trials rotate deterministically every day for all seven grades.
     free_lessons = (
         ContentLesson.query
         .filter_by(access_type="free", publish_status="published")
         .order_by(ContentLesson.created_at.desc())
-        .limit(6)
+        .limit(3)
         .all()
     )
-    return render_template("home.html", free_lessons=free_lessons, alpha_state="welcome")
+    return render_template(
+        "home.html", free_lessons=free_lessons, free_trial_groups=homepage_free_trials(),
+        educational_price=CONTENT_SUBSCRIPTION_PRICE_DZD, alpha_state="welcome"
+    )
 
 
 @app.route("/free-lessons")
@@ -1391,25 +1494,25 @@ def educational_games():
 
 @app.route("/games/english/<grade_id>")
 def english_games(grade_id):
-    if grade_id not in {"3AP", "4AP", "5AP", "1MS", "2MS", "3MS", "4MS"}:
+    grade_id = normalize_student_grade(grade_id)
+    if grade_id not in FREE_TRIAL_GRADES:
         return render_template("404.html", message="هذا المستوى غير متاح في ألعاب الإنجليزية حالياً.", alpha_state="try_again"), 404
 
-    if (
-        current_user.is_authenticated
-        and current_user.role == "student"
-        and current_user.student_profile
-        and normalize_student_grade(current_user.student_profile.grade) != normalize_student_grade(grade_id)
-    ):
-        return render_template(
-            "404.html",
-            message="الألعاب المتاحة لحسابك هي ألعاب مستواك الدراسي فقط.",
-            alpha_state="locked",
-        ), 403
-
-    allowed, reason = resource_access("game", f"english:{grade_id}", grade_id, consume_trial=True)
-    if not allowed:
-        return resource_locked_page(reason, grade_id)
-    return render_template("games/english.html", grade_id=grade_id, access_reason=reason, game_catalog=build_english_game_catalog(grade_id), requested_lesson_id=request.args.get("lesson_id", ""), alpha_state="quiz")
+    requested_lesson_id = str(request.args.get("lesson_id", "") or "").strip()
+    full_access = bool(current_user.is_authenticated and (current_user.role == "admin" or active_educational_access(current_user, grade_id)))
+    if requested_lesson_id:
+        allowed, reason = resource_access("game", f"english:{grade_id}", grade_id, lesson_id=requested_lesson_id)
+        if not allowed:
+            return resource_locked_page(reason, grade_id)
+    catalog = build_english_game_catalog(grade_id)
+    if not full_access:
+        free_ids = set(free_trial_lesson_ids(grade_id, "game"))
+        catalog = dict(catalog)
+        catalog["lessons"] = [row for row in (catalog.get("lessons") or []) if str(row.get("lesson_id")) in free_ids]
+    return render_template(
+        "games/english.html", grade_id=grade_id, access_reason="subscription" if full_access else "free_trial",
+        game_catalog=catalog, requested_lesson_id=requested_lesson_id, alpha_state="quiz"
+    )
 
 
 def build_english_game_catalog(game_grade_id: str) -> Dict[str, Any]:
@@ -1882,8 +1985,8 @@ def admin_dashboard():
         "teachers": TeacherProfile.query.count(),
         "pending_teachers": TeacherProfile.query.filter_by(approval_status="pending").count(),
         "lessons": ContentLesson.query.count(),
-        "pending_subscriptions": SubscriptionRequest.query.filter_by(status="pending").count(),
-        "active_subscriptions": SubscriptionRequest.query.filter_by(status="active").count(),
+        "pending_subscriptions": SubscriptionRequest.query.filter_by(status="pending").count() + EducationalAccessRequest.query.filter_by(status="pending").count(),
+        "active_subscriptions": SubscriptionRequest.query.filter_by(status="active").count() + EducationalAccessRequest.query.filter_by(status="active").count(),
         "pending_password_resets": PasswordResetRequest.query.filter_by(status="pending").count(),
         "pending_deletion_requests": ContentDeletionRequest.query.filter_by(status="pending").count(),
     }
@@ -2925,12 +3028,9 @@ def learn_lesson(lesson_id):
 
         if current_user.role == "student" and lesson.teacher_id:
             return render_template(
-                "page.html",
-                title="هذا الدرس خاص بالمشتركين",
-                content="للوصول إلى هذا الدرس، اشترك في محتوى الأستاذ صاحب الدرس. الاشتراك عند هذا الأستاذ يفتح محتواه، كما يمنحك الأداة التعليمية والألعاب الخاصة بمستواك الدراسي طوال مدة الاشتراك.",
-                action_url=url_for("student_teacher_content_payment", teacher_id=lesson.teacher_id),
-                action_label="الاشتراك في محتوى هذا الأستاذ",
-                alpha_state="locked",
+                "page.html", title="هذا الدرس خاص بصاحب المحتوى",
+                content="اشتراك الأدوات والألعاب لا يفتح الدروس الخاصة بالأستاذ. جرّب الدروس المجانية المتاحة من الصفحة الرئيسية.",
+                action_url=url_for("home"), action_label="الدروس المجانية", alpha_state="locked"
             ), 403
 
         return render_template(
@@ -3027,14 +3127,12 @@ def admin_teacher_cv(teacher_id):
 @app.route("/content")
 @login_required
 def content_library():
-    if current_user.role == "student" and current_user.student_profile:
-        student_grade_id = normalize_student_grade(current_user.student_profile.grade)
-        if lesson_content_available(student_grade_id):
-            return redirect(url_for("content_canonical_grade", grade_id=student_grade_id))
-        grade = ContentGrade.query.filter_by(grade_id=student_grade_id).first()
-        if grade:
-            return redirect(url_for("content_grade_terms", grade_db_id=grade.id))
-        return render_template("404.html", message="لم يتم العثور على المستوى الدراسي المرتبط بحسابك.", alpha_state="try_again"), 404
+    if current_user.role == "student":
+        return render_template(
+            "page.html", title="الدروس والدورات منفصلة عن الاشتراك",
+            content="اشتراك 1000 دج يخص الأدوات التعليمية والألعاب فقط. جرّب الدروس المجانية من الصفحة الرئيسية.",
+            action_url=url_for("home"), action_label="العودة إلى الرئيسية", alpha_state="locked"
+        ), 403
     return render_template("content.html", **content_admin_context(), alpha_state="guide")
 
 
@@ -3054,7 +3152,7 @@ def content_stage(stage_key):
 @login_required
 def content_canonical_grade(grade_id):
     grade = canonical_grade_view(grade_id)
-    access_error = require_grade_access(grade)
+    access_error = _lesson_content_access_denied(grade_id)
     if access_error:
         return access_error
     canonical_terms = canonical_term_view_rows(grade)
@@ -3065,7 +3163,7 @@ def content_canonical_grade(grade_id):
 @login_required
 def content_canonical_term(grade_id, term_id):
     grade = canonical_grade_view(grade_id)
-    access_error = require_grade_access(grade)
+    access_error = _lesson_content_access_denied(grade_id)
     if access_error:
         return access_error
     term = canonical_curriculum_term(grade.grade_id, term_id)
@@ -3075,6 +3173,23 @@ def content_canonical_term(grade_id, term_id):
     db_term = ContentTerm.query.filter_by(grade_id=db_grade.id, term_id=term_id, stream_id=None).first() if db_grade else None
     db_subjects = ContentSubject.query.filter_by(term_id=db_term.id).order_by(ContentSubject.subject_order.asc()).all() if db_term else []
     return render_template("content_canonical_term.html", grade=grade, term=term, db_term=db_term, db_subjects=db_subjects, **content_admin_context(), alpha_state="guide")
+
+
+@app.route("/content/grade-key/<grade_id>/term/<term_id>/subject/<subject_id>")
+@login_required
+def content_canonical_subject(grade_id, term_id, subject_id):
+    if subject_id != "english":
+        return render_template("404.html", message="لم يتم العثور على المادة.", alpha_state="try_again"), 404
+    grade = canonical_grade_view(grade_id)
+    access_error = _lesson_content_access_denied(grade_id)
+    if access_error:
+        return access_error
+    term = canonical_curriculum_term(grade.grade_id, term_id)
+    if not term:
+        return render_template("404.html", message="لم يتم العثور على الفصل.", alpha_state="try_again"), 404
+    db_grade = getattr(grade, "db_grade", None)
+    db_term = ContentTerm.query.filter_by(grade_id=db_grade.id, term_id=term_id, stream_id=None).first() if db_grade else None
+    return render_template("content_canonical_subject.html", grade=grade, term=term, db_term=db_term, db_subjects=[], **content_admin_context(), alpha_state="guide")
 
 
 @app.route("/content/foundation")
@@ -3414,13 +3529,21 @@ def _lesson_content_access_denied(grade_id: str):
     grade_id = normalize_student_grade(grade_id)
     if grade_id not in LESSON_CONTENT_GRADES or not lesson_content_available(grade_id):
         return render_template("404.html", message="محتوى الدروس غير متاح لهذا المستوى حالياً.", alpha_state="try_again"), 404
-    if current_user.is_authenticated and current_user.role == "student" and not student_can_access_grade(grade_id):
-        return render_template("404.html", message="هذا المحتوى غير متاح لمستواك الدراسي.", alpha_state="locked"), 403
-    # Keep the existing TeacherAT subscription/access policy; do not create a new entitlement path.
-    allowed, reason = resource_access("tool", grade_id, grade_id, consume_trial=False)
-    if not allowed:
-        return resource_locked_page(reason, grade_id)
+    if not current_user.is_authenticated or current_user.role not in {"admin", "teacher"}:
+        return render_template("404.html", message="صفحة الدروس والدورات خاصة بالأساتذة أصحاب المحتوى.", alpha_state="locked"), 403
     return None
+
+def can_access_canonical_lesson(grade_id: str, lesson_id: str, legacy_lesson=None):
+    grade_id = normalize_student_grade(grade_id)
+    if is_free_trial_item("lesson", grade_id, lesson_id):
+        return True, "free_trial"
+    if current_user.is_authenticated and current_user.role == "admin":
+        return True, "admin"
+    if current_user.is_authenticated and current_user.role == "teacher":
+        teacher = current_user.teacher_profile
+        if teacher and legacy_lesson and legacy_lesson.teacher_id == teacher.id:
+            return True, "owner"
+    return False, "private"
 
 
 @app.route("/lesson-content/<grade_id>")
@@ -3475,11 +3598,7 @@ def lesson_content_unit(grade_id: str, term_id: str, unit_id: str):
 
 
 @app.route("/lesson-content/<grade_id>/<term_id>/<unit_id>/<lesson_id>")
-@login_required
 def lesson_content_page(grade_id: str, term_id: str, unit_id: str, lesson_id: str):
-    denied = _lesson_content_access_denied(grade_id)
-    if denied:
-        return denied
     payload = load_lesson_content(grade_id, lesson_id)
     if not payload:
         return render_template("404.html", message="لم يتم العثور على محتوى هذا الدرس.", alpha_state="try_again"), 404
@@ -3488,6 +3607,13 @@ def lesson_content_page(grade_id: str, term_id: str, unit_id: str, lesson_id: st
     if str(term.get("id")) != term_id or str(unit.get("id")) != unit_id:
         return render_template("404.html", message="هوية الدرس لا تطابق مسار المنهج.", alpha_state="try_again"), 404
     legacy_lesson = find_db_lesson_for_canonical(normalize_student_grade(grade_id), cur, lesson_id)
+    allowed, access_reason = can_access_canonical_lesson(grade_id, lesson_id, legacy_lesson)
+    if not allowed:
+        return render_template(
+            "page.html", title="هذا الدرس خاص بصاحب المحتوى",
+            content="الدروس والدورات ليست ضمن اشتراك الأدوات والألعاب. يمكنك تجربة الدروس المجانية من الصفحة الرئيسية.",
+            action_url=url_for("home"), action_label="العودة إلى التجارب المجانية", alpha_state="locked"
+        ), 403
     return render_template(
         "lesson_content.html", lesson_content=payload,
         tool_url=lesson_content_tool_url(payload), games_url=lesson_content_games_url(payload),
@@ -3500,12 +3626,6 @@ def lesson_content_page(grade_id: str, term_id: str, unit_id: str, lesson_id: st
 
 @app.route("/<grade_id>")
 def grade_page(grade_id: str):
-    if tool_grade_access_denied(grade_id):
-        return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
-    allowed, reason = resource_access("tool", normalize_student_grade(grade_id), normalize_student_grade(grade_id), consume_trial=True)
-    if not allowed:
-        return resource_locked_page(reason, normalize_student_grade(grade_id))
-
     grade = get_grade(grade_id)
 
     if not grade:
@@ -3524,12 +3644,6 @@ def grade_page(grade_id: str):
 
 @app.route("/<grade_id>/<subject_id>")
 def subject_page(grade_id: str, subject_id: str):
-    if tool_grade_access_denied(grade_id):
-        return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
-    allowed, reason = resource_access("tool", normalize_student_grade(grade_id), normalize_student_grade(grade_id), consume_trial=False)
-    if not allowed:
-        return resource_locked_page(reason, normalize_student_grade(grade_id))
-
     grade = get_grade(grade_id)
     subject = get_subject(grade_id, subject_id)
     terms = get_terms(grade_id, subject_id)
@@ -3551,12 +3665,6 @@ def subject_page(grade_id: str, subject_id: str):
 
 @app.route("/<grade_id>/<subject_id>/<term_id>")
 def term_page(grade_id: str, subject_id: str, term_id: str):
-    if tool_grade_access_denied(grade_id):
-        return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
-    allowed, reason = resource_access("tool", normalize_student_grade(grade_id), normalize_student_grade(grade_id), consume_trial=False)
-    if not allowed:
-        return resource_locked_page(reason, normalize_student_grade(grade_id))
-
     grade = get_grade(grade_id)
     subject = get_subject(grade_id, subject_id)
     term = get_term(grade_id, subject_id, term_id)
@@ -3581,12 +3689,6 @@ def term_page(grade_id: str, subject_id: str, term_id: str):
 
 @app.route("/<grade_id>/<subject_id>/<term_id>/<unit_id>")
 def unit_page(grade_id: str, subject_id: str, term_id: str, unit_id: str):
-    if tool_grade_access_denied(grade_id):
-        return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
-    allowed, reason = resource_access("tool", normalize_student_grade(grade_id), normalize_student_grade(grade_id), consume_trial=False)
-    if not allowed:
-        return resource_locked_page(reason, normalize_student_grade(grade_id))
-
     grade = get_grade(grade_id)
     subject = get_subject(grade_id, subject_id)
     term = get_term(grade_id, subject_id, term_id)
@@ -3611,12 +3713,10 @@ def unit_page(grade_id: str, subject_id: str, term_id: str, unit_id: str):
 
 @app.route("/<grade_id>/<subject_id>/<term_id>/<unit_id>/<lesson_id>")
 def lesson_page(grade_id: str, subject_id: str, term_id: str, unit_id: str, lesson_id: str):
-    if tool_grade_access_denied(grade_id):
-        return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
-    allowed, reason = resource_access("tool", normalize_student_grade(grade_id), normalize_student_grade(grade_id), consume_trial=False)
+    grade_access_id = normalize_student_grade(grade_id)
+    allowed, reason = resource_access("tool", grade_access_id, grade_access_id, lesson_id=lesson_id)
     if not allowed:
-        return resource_locked_page(reason, normalize_student_grade(grade_id))
-
+        return resource_locked_page(reason, grade_access_id)
     grade = get_grade(grade_id)
     subject = get_subject(grade_id, subject_id)
     term = get_term(grade_id, subject_id, term_id)
@@ -3644,12 +3744,10 @@ def lesson_page(grade_id: str, subject_id: str, term_id: str, unit_id: str, less
     )
 @app.route("/quiz/<grade_id>/<subject_id>/<term_id>/<unit_id>/<lesson_id>", methods=["GET", "POST"])
 def quiz_page(grade_id: str, subject_id: str, term_id: str, unit_id: str, lesson_id: str):
-    if tool_grade_access_denied(grade_id):
-        return render_template("404.html", message="الأداة التعليمية المتاحة لحسابك هي أداة مستواك الدراسي فقط.", alpha_state="locked"), 403
-    allowed, reason = resource_access("tool", normalize_student_grade(grade_id), normalize_student_grade(grade_id), consume_trial=False)
+    grade_access_id = normalize_student_grade(grade_id)
+    allowed, reason = resource_access("tool", grade_access_id, grade_access_id, lesson_id=lesson_id)
     if not allowed:
-        return resource_locked_page(reason, normalize_student_grade(grade_id))
-
+        return resource_locked_page(reason, grade_access_id)
     grade = get_grade(grade_id)
     subject = get_subject(grade_id, subject_id)
     term = get_term(grade_id, subject_id, term_id)
@@ -4440,27 +4538,7 @@ def teacher_create_zoom_meeting(course_id):
 def student_tool_subscription():
     if current_user.role != "student" or not current_user.student_profile:
         return render_template("404.html", message="هذه الصفحة خاصة بالتلاميذ.", alpha_state="try_again"), 403
-
-    student = current_user.student_profile
-
-    if has_any_active_content_subscription(student):
-        return render_template(
-            "page.html",
-            title="اشتراكك مفعل",
-            content="لديك اشتراك محتوى نشط مع أحد أساتذة TeacherAT، ولذلك الأداة التعليمية المشتركة مفتوحة لك.",
-            action_url=url_for("tool"),
-            action_label="فتح الأداة التعليمية",
-            alpha_state="success",
-        )
-
-    return render_template(
-        "page.html",
-        title="اشترك عند أحد الأساتذة",
-        content="الأداة التعليمية TeacherAT واحدة ومشتركة. اشترك في محتوى أحد الأساتذة المناسبين لمستواك؛ اشتراكك يفتح محتوى ذلك الأستاذ فقط ويمنحك أيضاً الأداة التعليمية المشتركة.",
-        action_url=url_for("student_dashboard"),
-        action_label="اختيار أستاذ",
-        alpha_state="guide",
-    )
+    return redirect(url_for("educational_access_payment", grade_id=normalize_student_grade(current_user.student_profile.grade)))
 
 
 @app.route("/student/dashboard")
@@ -4525,6 +4603,8 @@ def student_dashboard():
         pending_subscription=pending_subscription,
         grade_display_name=grade_display_name,
         subject_display_name=subject_display_name,
+        educational_access=active_educational_access(current_user, normalize_student_grade(student.grade)) if student else None,
+        educational_pending=pending_educational_access(current_user, normalize_student_grade(student.grade)) if student else None,
         alpha_state="guide"
     )
 
@@ -4534,114 +4614,18 @@ def student_dashboard():
 @app.route("/student/teacher/<int:teacher_id>/content-subscription", methods=["GET", "POST"])
 @login_required
 def student_teacher_content_payment(teacher_id):
-    """Direct content subscription flow from a locked teacher-owned lesson."""
-    if current_user.role != "student" or not current_user.student_profile:
-        return render_template("404.html", message="هذه الصفحة خاصة بالتلاميذ.", alpha_state="try_again"), 403
-
-    student = current_user.student_profile
-    teacher = TeacherProfile.query.get_or_404(teacher_id)
-
-    if teacher.approval_status != "active" or not teacher.is_approved:
-        return render_template("404.html", message="هذا الأستاذ غير متاح للاشتراك حالياً.", alpha_state="locked"), 403
-
-    existing_active = active_subscription(student.id, "content", teacher_id=teacher.id)
-    existing_pending = pending_subscription(student.id, "content", teacher_id=teacher.id)
-
-    if existing_active:
-        return render_template(
-            "page.html",
-            title="اشتراكك مفعل",
-            content=f"اشتراكك في محتوى الأستاذ {teacher.full_name} مفعل بالفعل.",
-            action_url=url_for("content_library"),
-            action_label="العودة إلى الدروس",
-            alpha_state="success",
-        )
-
-    if existing_pending and request.method == "GET":
-        return render_template("payments/already_pending.html", request_item=existing_pending, alpha_state="guide")
-
-    price = CONTENT_SUBSCRIPTION_PRICE_DZD
-    price_label = CONTENT_PRICE_LABEL
-
-    if request.method == "POST":
-        payment_note = request.form.get("payment_note", "").strip()
-        payment_reference = request.form.get("payment_reference", "").strip()
-        proof_file = request.files.get("payment_proof")
-
-        if not validate_payment_upload(proof_file):
-            return render_template(
-                "payments/teacher_content_payment.html",
-                teacher=teacher,
-                price=price,
-                price_label=price_label,
-                error="يرجى رفع وصل دفع حقيقي بصيغة JPG أو PNG أو PDF فقط.",
-                alpha_state="try_again",
-            )
-
-        original_name = secure_filename(proof_file.filename) or "payment-proof"
-        try:
-            proof_reference = save_private_upload(
-                proof_file,
-                "payment_proofs",
-                content_type=trusted_payment_content_type(original_name),
-            )
-        except StorageError:
-            logger.exception("Teacher content payment proof upload failed")
-            return render_template(
-                "payments/teacher_content_payment.html",
-                teacher=teacher,
-                price=price,
-                price_label=price_label,
-                error="تعذر حفظ وصل الدفع. تحقق من إعداد التخزين ثم أعد المحاولة.",
-                alpha_state="try_again",
-            ), 503
-
-        if existing_pending:
-            request_item = existing_pending
-            request_item.payment_note = payment_note
-            request_item.payment_reference = payment_reference
-            request_item.payment_proof_path = proof_reference
-            request_item.payment_proof_original_name = original_name
-            request_item.price_dzd = price
-            request_item.status = "pending"
-        else:
-            request_item = SubscriptionRequest(
-                student_id=student.id,
-                teacher_id=teacher.id,
-                course_id=None,
-                subscription_type="content",
-                status="pending",
-                price_dzd=price,
-                payment_note=payment_note,
-                payment_reference=payment_reference,
-                payment_proof_path=proof_reference,
-                payment_proof_original_name=original_name,
-                payment_method="rip",
-            )
-            db.session.add(request_item)
-
-        db.session.commit()
-        return render_template(
-            "page.html",
-            title="تم إرسال طلب الاشتراك",
-            content=f"تم إرسال طلب الاشتراك في محتوى الأستاذ {teacher.full_name}. ستراجع الإدارة وصل الدفع، وبعد الموافقة سيفتح محتوى هذا الأستاذ والأداة التعليمية المشتركة.",
-            action_url=url_for("student_dashboard"),
-            action_label="العودة إلى لوحة التلميذ",
-            alpha_state="success",
-        )
-
     return render_template(
-        "payments/teacher_content_payment.html",
-        teacher=teacher,
-        price=price,
-        price_label=price_label,
-        alpha_state="guide",
-    )
+        "page.html", title="اشتراك الدروس منفصل",
+        content="لم تعد صفحة الدروس والدورات جزءًا من اشتراك 1000 دج. هذا الاشتراك مخصص فقط للأدوات التعليمية والألعاب حسب المستوى.",
+        action_url=url_for("home"), action_label="العودة إلى الرئيسية", alpha_state="locked"
+    ), 403
 
 
 @app.route("/student/course/<int:course_id>/payment/<subscription_type>", methods=["GET", "POST"])
 @login_required
 def student_course_payment(course_id, subscription_type):
+    if subscription_type == "content":
+        return render_template("page.html", title="اشتراك الدروس منفصل", content="اشتراك 1000 دج مخصص للأدوات التعليمية والألعاب فقط، وليس لدروس الأستاذ.", action_url=url_for("home"), action_label="العودة إلى الرئيسية", alpha_state="locked"), 403
     if current_user.role != "student" or not current_user.student_profile:
         return render_template("404.html", message="هذه الصفحة خاصة بالتلاميذ.", alpha_state="try_again"), 403
 
@@ -4747,6 +4731,97 @@ def student_course_payment(course_id, subscription_type):
     )
 
 
+@app.route("/educational-access/<grade_id>", methods=["GET", "POST"])
+@login_required
+def educational_access_payment(grade_id):
+    grade_id = normalize_student_grade(grade_id)
+    if grade_id not in FREE_TRIAL_GRADES:
+        return render_template("404.html", message="هذا المستوى غير متاح للاشتراك.", alpha_state="try_again"), 404
+    if current_user.role == "admin":
+        return redirect(url_for("tool"))
+    if not user_can_subscribe_grade(current_user, grade_id):
+        return render_template("404.html", message="يمكن للتلميذ الاشتراك في مستواه الدراسي فقط.", alpha_state="locked"), 403
+    existing_active = active_educational_access(current_user, grade_id)
+    if existing_active:
+        return render_template("page.html", title="اشتراكك مفعل", content=f"الأدوات التعليمية والألعاب لمستوى {grade_id} مفتوحة في حسابك.", action_url=url_for("tool"), action_label="فتح الأداة التعليمية", alpha_state="success")
+    existing_pending = pending_educational_access(current_user, grade_id)
+    if request.method == "POST":
+        payment_note = request.form.get("payment_note", "").strip()
+        payment_reference = request.form.get("payment_reference", "").strip()
+        proof_file = request.files.get("payment_proof")
+        if not validate_payment_upload(proof_file):
+            return render_template("payments/educational_access_payment.html", grade_id=grade_id, price=CONTENT_SUBSCRIPTION_PRICE_DZD, error="يرجى رفع وصل دفع حقيقي بصيغة JPG أو PNG أو PDF فقط.", alpha_state="try_again")
+        original_name = secure_filename(proof_file.filename) or "payment-proof"
+        try:
+            proof_reference = save_private_upload(proof_file, "payment_proofs", content_type=trusted_payment_content_type(original_name))
+        except StorageError:
+            logger.exception("Educational access payment proof upload failed")
+            return render_template("payments/educational_access_payment.html", grade_id=grade_id, price=CONTENT_SUBSCRIPTION_PRICE_DZD, error="تعذر حفظ وصل الدفع. تحقق من إعداد التخزين ثم أعد المحاولة.", alpha_state="try_again"), 503
+        req = existing_pending or EducationalAccessRequest(user_id=current_user.id, grade_id=grade_id)
+        req.status = "pending"; req.price_dzd = CONTENT_SUBSCRIPTION_PRICE_DZD
+        req.payment_note = payment_note; req.payment_reference = payment_reference
+        req.payment_proof_path = proof_reference; req.payment_proof_original_name = original_name; req.payment_method = "rip"
+        if not existing_pending:
+            db.session.add(req)
+        db.session.commit()
+        return render_template("page.html", title="تم إرسال طلب الاشتراك", content=f"ستراجع الإدارة وصل الدفع. بعد الموافقة تُفتح الأدوات التعليمية والألعاب لمستوى {grade_id} لمدة 31 يومًا.", action_url=url_for("home"), action_label="العودة إلى الرئيسية", alpha_state="success")
+    return render_template("payments/educational_access_payment.html", grade_id=grade_id, price=CONTENT_SUBSCRIPTION_PRICE_DZD, pending=existing_pending, alpha_state="guide")
+
+
+@app.route("/admin/educational-payment-proof/<int:request_id>")
+@login_required
+def admin_educational_payment_proof(request_id):
+    if not admin_required():
+        return render_template("404.html", message="ليست لديك صلاحية لفتح هذا الملف.", alpha_state="try_again"), 403
+    req = EducationalAccessRequest.query.get_or_404(request_id)
+    if not req.payment_proof_path:
+        return render_template("404.html", message="لا يوجد وصل دفع لهذا الطلب.", alpha_state="try_again"), 404
+    try:
+        body, content_type, filename = read_private_reference(req.payment_proof_path)
+    except FileNotFoundError:
+        return render_template("404.html", message="لم يتم العثور على ملف الوصل.", alpha_state="try_again"), 404
+    except StorageError:
+        logger.exception("Educational payment proof read failed")
+        return render_template("404.html", message="تعذر قراءة ملف الوصل من التخزين.", alpha_state="try_again"), 503
+    safe_name = req.payment_proof_original_name or filename
+    response = send_file(BytesIO(body), mimetype=trusted_payment_content_type(safe_name), download_name=safe_name, as_attachment=True, max_age=0)
+    response.headers["Cache-Control"] = "private, no-store, max-age=0"
+    return response
+
+
+@app.route("/admin/educational-subscription/<int:request_id>/approve", methods=["POST"])
+@login_required
+def approve_educational_access(request_id):
+    if not admin_required():
+        return render_template("404.html", message="ليست لديك صلاحية.", alpha_state="try_again"), 403
+    req = EducationalAccessRequest.query.get_or_404(request_id)
+    if req.status == "pending":
+        req.status = "active"; req.starts_at = datetime.utcnow(); req.expires_at = req.starts_at + timedelta(days=SUBSCRIPTION_DURATION_DAYS); db.session.commit()
+    return redirect(url_for("admin_subscriptions"))
+
+
+@app.route("/admin/educational-subscription/<int:request_id>/reject", methods=["POST"])
+@login_required
+def reject_educational_access(request_id):
+    if not admin_required():
+        return render_template("404.html", message="ليست لديك صلاحية.", alpha_state="try_again"), 403
+    req = EducationalAccessRequest.query.get_or_404(request_id)
+    if req.status == "pending":
+        req.status = "rejected"; db.session.commit()
+    return redirect(url_for("admin_subscriptions"))
+
+
+@app.route("/admin/educational-subscription/<int:request_id>/cancel", methods=["POST"])
+@login_required
+def cancel_educational_access(request_id):
+    if not admin_required():
+        return render_template("404.html", message="ليست لديك صلاحية.", alpha_state="try_again"), 403
+    req = EducationalAccessRequest.query.get_or_404(request_id)
+    if req.status == "active":
+        req.status = "cancelled"; req.expires_at = datetime.utcnow(); db.session.commit()
+    return redirect(url_for("admin_subscriptions"))
+
+
 @app.route("/admin/payment-proof/<int:request_id>")
 @login_required
 def admin_payment_proof(request_id):
@@ -4788,12 +4863,11 @@ def admin_subscriptions():
 
     expire_due_subscriptions()
     requests = SubscriptionRequest.query.order_by(SubscriptionRequest.created_at.desc()).all()
+    educational_requests = EducationalAccessRequest.query.order_by(EducationalAccessRequest.created_at.desc()).all()
 
     return render_template(
-        "admin/subscriptions.html",
-        requests=requests,
-        subscription_days_remaining=subscription_days_remaining,
-        alpha_state="guide"
+        "admin/subscriptions.html", requests=requests, educational_requests=educational_requests,
+        subscription_days_remaining=subscription_days_remaining, alpha_state="guide"
     )
 
 
@@ -4879,29 +4953,17 @@ def english_placement_test():
 def admin_payments():
     if not admin_required():
         return render_template("404.html", message="ليست لديك صلاحية لفتح هذه الصفحة.", alpha_state="try_again"), 403
-
-    expire_due_subscriptions()
-    requests = SubscriptionRequest.query.order_by(SubscriptionRequest.created_at.desc()).all()
-    active_requests = [req for req in requests if req.status == "active"]
-    pending_requests = [req for req in requests if req.status == "pending"]
-    rejected_requests = [req for req in requests if req.status == "rejected"]
-    expired_requests = [req for req in requests if req.status == "expired"]
-    cancelled_requests = [req for req in requests if req.status == "cancelled"]
-    # Revenue is based on approved payments, including subscriptions that later expire or are cancelled.
-    paid_requests = [req for req in requests if req.status in {"active", "expired", "cancelled"}]
-    total_revenue = sum(req.price_dzd or 0 for req in paid_requests)
-
-    return render_template(
-        "admin/payments.html",
-        requests=requests,
-        active_count=len(active_requests),
-        pending_count=len(pending_requests),
-        rejected_count=len(rejected_requests),
-        expired_count=len(expired_requests),
-        cancelled_count=len(cancelled_requests),
-        total_revenue=total_revenue,
-        alpha_state="guide"
-    )
+    expire_due_subscriptions(); expire_due_educational_access()
+    legacy = SubscriptionRequest.query.order_by(SubscriptionRequest.created_at.desc()).all()
+    educational = EducationalAccessRequest.query.order_by(EducationalAccessRequest.created_at.desc()).all()
+    all_rows = list(legacy) + list(educational)
+    active_count = sum(1 for r in all_rows if r.status == "active")
+    pending_count = sum(1 for r in all_rows if r.status == "pending")
+    rejected_count = sum(1 for r in all_rows if r.status == "rejected")
+    expired_count = sum(1 for r in all_rows if r.status == "expired")
+    cancelled_count = sum(1 for r in all_rows if r.status == "cancelled")
+    total_revenue = sum((r.price_dzd or 0) for r in all_rows if r.status in {"active", "expired", "cancelled"})
+    return render_template("admin/payments.html", requests=legacy, educational_requests=educational, active_count=active_count, pending_count=pending_count, rejected_count=rejected_count, expired_count=expired_count, cancelled_count=cancelled_count, total_revenue=total_revenue, alpha_state="guide")
 
 
 @app.route("/privacy-policy")

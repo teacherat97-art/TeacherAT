@@ -21,7 +21,6 @@
       "section_id": null,
       "section_order": null,
       "section_title_en": null,
-      "section_title_ar": null,
       "lesson_title_en": "Parts of the House",
       "lesson_title_ar": "أجزاء المنزل",
       "objectives_ar": [
@@ -140,7 +139,10 @@
               "garage"
             ],
             "answer": "bedroom",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “bedroom”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «bedroom». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "gen_mcq002",
@@ -152,7 +154,10 @@
               "hallway"
             ],
             "answer": "kitchen",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “kitchen”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «kitchen». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "gen_mcq003",
@@ -164,7 +169,10 @@
               "study room"
             ],
             "answer": "living room",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “living room”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «living room». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "gen_mcq004",
@@ -176,99 +184,126 @@
               "garage"
             ],
             "answer": "study room",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “study room”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «study room». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "gen_mcq005",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "I eat food in the _____.",
+            "question_ar": "أنا آكل الطعام في _____.",
             "options": [
               "dining room",
               "garage",
               "bedroom"
             ],
             "answer": "dining room",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "Use “dining room” in the missing part, then read the whole sentence again to check the target form and meaning.",
+            "self_check_feedback_ar": "استعمل «dining room» في الجزء الناقص، ثم اقرأ الجملة كاملة وتحقق من الصيغة والمعنى المستهدفين."
           },
           {
             "id": "gen_mcq007",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "I do my homework in the _____.",
+            "question_ar": "أنا أنجز واجبي المنزلي في _____.",
             "options": [
               "study room",
               "bathroom",
               "garden"
             ],
             "answer": "study room",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "Use “study room” in the missing part, then read the whole sentence again to check the target form and meaning.",
+            "self_check_feedback_ar": "استعمل «study room» في الجزء الناقص، ثم اقرأ الجملة كاملة وتحقق من الصيغة والمعنى المستهدفين."
           },
           {
             "id": "gen_mcq009",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "I wash my face in the _____.",
+            "question_ar": "أنا أغسل وجهي في _____.",
             "options": [
               "bathroom",
               "garage",
               "living room"
             ],
             "answer": "bathroom",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "Use “bathroom” in the missing part, then read the whole sentence again to check the target form and meaning.",
+            "self_check_feedback_ar": "استعمل «bathroom» في الجزء الناقص، ثم اقرأ الجملة كاملة وتحقق من الصيغة والمعنى المستهدفين."
           },
           {
             "id": "gen_mcq011",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "I cook dinner in the _____.",
+            "question_ar": "أنا أطبخ العشاء في _____.",
             "options": [
               "kitchen",
               "hallway",
               "bedroom"
             ],
             "answer": "kitchen",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "Use “kitchen” in the missing part, then read the whole sentence again to check the target form and meaning.",
+            "self_check_feedback_ar": "استعمل «kitchen» في الجزء الناقص، ثم اقرأ الجملة كاملة وتحقق من الصيغة والمعنى المستهدفين."
           },
           {
             "id": "gen_mcq013",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "_____ one kitchen.",
+            "question_ar": "_____ مطبخ واحد.",
             "options": [
               "There is",
               "There are"
             ],
             "answer": "There is",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "Use “There is” in the missing part, then read the whole sentence again to check the target form and meaning.",
+            "self_check_feedback_ar": "استعمل «There is» في الجزء الناقص، ثم اقرأ الجملة كاملة وتحقق من الصيغة والمعنى المستهدفين."
           },
           {
             "id": "gen_mcq015",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "_____ two bedrooms.",
+            "question_ar": "_____ غرفتا نوم.",
             "options": [
               "There is",
               "There are"
             ],
             "answer": "There are",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "Use “There are” in the missing part, then read the whole sentence again to check the target form and meaning.",
+            "self_check_feedback_ar": "استعمل «There are» في الجزء الناقص، ثم اقرأ الجملة كاملة وتحقق من الصيغة والمعنى المستهدفين."
           },
           {
             "id": "gen_mcq017",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "_____ one living room.",
+            "question_ar": "_____ غرفة جلوس واحدة.",
             "options": [
               "There is",
               "There are"
             ],
             "answer": "There is",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "Use “There is” in the missing part, then read the whole sentence again to check the target form and meaning.",
+            "self_check_feedback_ar": "استعمل «There is» في الجزء الناقص، ثم اقرأ الجملة كاملة وتحقق من الصيغة والمعنى المستهدفين."
           },
           {
             "id": "gen_mcq019",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "_____ two garages.",
+            "question_ar": "_____ مرآبان.",
             "options": [
               "There is",
               "There are"
             ],
             "answer": "There are",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "Use “There are” in the missing part, then read the whole sentence again to check the target form and meaning.",
+            "self_check_feedback_ar": "استعمل «There are» في الجزء الناقص، ثم اقرأ الجملة كاملة وتحقق من الصيغة والمعنى المستهدفين."
           },
           {
             "id": "auto_vocab_mcq_01",
@@ -281,7 +316,10 @@
               "مطبخ"
             ],
             "answer": "منزل",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “منزل”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «منزل». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_en_01",
@@ -294,7 +332,10 @@
               "kitchen"
             ],
             "answer": "house",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “house”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «house». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_mcq_02",
@@ -307,7 +348,10 @@
               "مطبخ"
             ],
             "answer": "غرفة النوم",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “غرفة النوم”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «غرفة النوم». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_en_02",
@@ -320,7 +364,10 @@
               "kitchen"
             ],
             "answer": "bedroom",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “bedroom”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «bedroom». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_mcq_03",
@@ -333,7 +380,10 @@
               "مطبخ"
             ],
             "answer": "غرفة الجلوس",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “غرفة الجلوس”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «غرفة الجلوس». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_en_03",
@@ -346,7 +396,10 @@
               "kitchen"
             ],
             "answer": "living room",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “living room”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «living room». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_mcq_04",
@@ -359,7 +412,10 @@
               "غرفة الجلوس"
             ],
             "answer": "مطبخ",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “مطبخ”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «مطبخ». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_en_04",
@@ -372,7 +428,10 @@
               "living room"
             ],
             "answer": "kitchen",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “kitchen”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «kitchen». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_mcq_05",
@@ -385,7 +444,10 @@
               "غرفة الجلوس"
             ],
             "answer": "حمّام",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “حمّام”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «حمّام». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_en_05",
@@ -398,7 +460,10 @@
               "living room"
             ],
             "answer": "bathroom",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “bathroom”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «bathroom». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_mcq_06",
@@ -411,7 +476,10 @@
               "غرفة الجلوس"
             ],
             "answer": "غرفة الطعام",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “غرفة الطعام”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «غرفة الطعام». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_en_06",
@@ -424,7 +492,10 @@
               "living room"
             ],
             "answer": "dining room",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “dining room”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «dining room». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_mcq_07",
@@ -437,7 +508,10 @@
               "غرفة الجلوس"
             ],
             "answer": "مرأب",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “مرأب”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «مرأب». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_en_07",
@@ -450,7 +524,10 @@
               "living room"
             ],
             "answer": "garage",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “garage”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «garage». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_mcq_08",
@@ -463,7 +540,10 @@
               "غرفة الجلوس"
             ],
             "answer": "حديقة",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “حديقة”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «حديقة». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_en_08",
@@ -476,7 +556,10 @@
               "living room"
             ],
             "answer": "garden",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “garden”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «garden». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           }
         ],
         "matching": [
@@ -485,70 +568,100 @@
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "house",
             "right_ar": "منزل",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “house” with “منزل”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «house» مع «منزل». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_02",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "bedroom",
             "right_ar": "غرفة النوم",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “bedroom” with “غرفة النوم”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «bedroom» مع «غرفة النوم». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_03",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "living room",
             "right_ar": "غرفة الجلوس",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “living room” with “غرفة الجلوس”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «living room» مع «غرفة الجلوس». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_04",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "kitchen",
             "right_ar": "مطبخ",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “kitchen” with “مطبخ”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «kitchen» مع «مطبخ». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_05",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "bathroom",
             "right_ar": "حمّام",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “bathroom” with “حمّام”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «bathroom» مع «حمّام». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_06",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "dining room",
             "right_ar": "غرفة الطعام",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “dining room” with “غرفة الطعام”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «dining room» مع «غرفة الطعام». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_07",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "garage",
             "right_ar": "مرأب",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “garage” with “مرأب”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «garage» مع «مرأب». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_08",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "garden",
             "right_ar": "حديقة",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “garden” with “حديقة”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «garden» مع «حديقة». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_09",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "hallway",
             "right_ar": "رواق",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “hallway” with “رواق”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «hallway» مع «رواق». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_10",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "stairs",
             "right_ar": "سلالم",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “stairs” with “سلالم”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «stairs» مع «سلالم». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           }
         ],
         "true_false": [],
@@ -558,63 +671,90 @@
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "I eat food in the _____.",
             "answer": "dining room",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “dining room”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «dining room». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill008",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "I do my homework in the _____.",
             "answer": "study room",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “study room”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «study room». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill010",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "I wash my face in the _____.",
             "answer": "bathroom",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “bathroom”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «bathroom». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill012",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "I cook dinner in the _____.",
             "answer": "kitchen",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “kitchen”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «kitchen». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill014",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "_____ one kitchen.",
             "answer": "There is",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “There is”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «There is». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill016",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "_____ two bedrooms.",
             "answer": "There are",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “There are”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «There are». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill018",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "_____ one living room.",
             "answer": "There is",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “There is”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «There is». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill020",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "_____ two garages.",
             "answer": "There are",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “There are”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «There are». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill022",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "_____ three toilets.",
             "answer": "There are",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “There are”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «There are». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           }
         ],
         "writing": []
@@ -624,8 +764,65 @@
         "title_ar": "اختبار قصير",
         "total_points": 145
       },
-      "source_tool_file": "educational_tool/Unit_03/3AP_Unit3_Lesson1_Parts_of_the_House_TOOL.json",
-      "schema_version": "teacherat_platform_lesson_v3"
+      "schema_version": "teacherat_platform_lesson_v3",
+      "tool_panels": [
+        {
+          "key": "self_study_start",
+          "title_ar": "مسار التعلّم الذاتي",
+          "title_en": "Self-study path",
+          "lines": [
+            {
+              "label": "Goal",
+              "text": "Use the key language from Parts of the House accurately.",
+              "speak_text": "Use the key language from Parts of the House accurately."
+            },
+            {
+              "label": "Focus",
+              "text": "Work through the lesson in small steps and check each answer after you try it.",
+              "speak_text": "Work through the lesson in small steps and check each answer after you try it."
+            }
+          ]
+        },
+        {
+          "key": "guided_discovery",
+          "title_ar": "تعلّم وطبّق",
+          "title_en": "Learn and apply",
+          "lines": [
+            {
+              "label": "Understand",
+              "text": "Connect the key language to the meaning or function required in this lesson.",
+              "speak_text": "Connect the key language to the meaning or function required in this lesson."
+            },
+            {
+              "label": "Practise",
+              "text": "Answer a controlled task without looking at the model first.",
+              "speak_text": "Answer a controlled task without looking at the model first."
+            }
+          ]
+        },
+        {
+          "key": "self_check",
+          "title_ar": "تحقق من إتقانك",
+          "title_en": "Self-check",
+          "lines": [
+            {
+              "label": "Check 1",
+              "text": "Can I recognise when to use the target language?",
+              "speak_text": "Can I recognise when to use the target language?"
+            },
+            {
+              "label": "Check 2",
+              "text": "Can I complete a new example accurately?",
+              "speak_text": "Can I complete a new example accurately?"
+            },
+            {
+              "label": "Check 3",
+              "text": "Can I use the target language independently in a short response?",
+              "speak_text": "Can I use the target language independently in a short response?"
+            }
+          ]
+        }
+      ]
     },
     {
       "lesson_id": "u3_l2",
@@ -634,7 +831,6 @@
       "section_id": null,
       "section_order": null,
       "section_title_en": null,
-      "section_title_ar": null,
       "lesson_title_en": "My House",
       "lesson_title_ar": "منزلي",
       "objectives_ar": [
@@ -747,7 +943,10 @@
               "داخل"
             ],
             "answer": "بجانب",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “بجانب”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «بجانب». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "gen_mcq002",
@@ -759,43 +958,55 @@
               "تحت"
             ],
             "answer": "مقابل",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “مقابل”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «مقابل». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "gen_mcq007",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "Where's she?",
+            "question_ar": "أين هي؟",
             "options": [
               "She's in the bedroom.",
               "She's in the living room.",
               "She's in the kitchen."
             ],
             "answer": "She's in the bedroom.",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “She's in the bedroom.”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «She's in the bedroom.». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "gen_mcq008",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "Where's he?",
+            "question_ar": "أين هو؟",
             "options": [
               "He's in the dining room.",
               "He's in the bathroom.",
               "He's in the bedroom."
             ],
             "answer": "He's in the bathroom.",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “He's in the bathroom.”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «He's in the bathroom.». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "gen_mcq009",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "Where's she?",
+            "question_ar": "أين هي؟",
             "options": [
               "She's in the living room.",
               "She's in the bedroom.",
               "She's in the kitchen."
             ],
             "answer": "She's in the kitchen.",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “She's in the kitchen.”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «She's in the kitchen.». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_mcq_01",
@@ -808,7 +1019,10 @@
               "غرفة الطعام"
             ],
             "answer": "غرفة النوم",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “غرفة النوم”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «غرفة النوم». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_en_01",
@@ -821,7 +1035,10 @@
               "dining room"
             ],
             "answer": "bedroom",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “bedroom”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «bedroom». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_mcq_02",
@@ -834,7 +1051,10 @@
               "غرفة الطعام"
             ],
             "answer": "حمّام",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “حمّام”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «حمّام». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           }
         ],
         "matching": [
@@ -843,42 +1063,60 @@
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "bedroom",
             "right_ar": "غرفة النوم",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “bedroom” with “غرفة النوم”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «bedroom» مع «غرفة النوم». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_02",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "bathroom",
             "right_ar": "حمّام",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “bathroom” with “حمّام”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «bathroom» مع «حمّام». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_03",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "living room",
             "right_ar": "غرفة الجلوس",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “living room” with “غرفة الجلوس”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «living room» مع «غرفة الجلوس». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_04",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "dining room",
             "right_ar": "غرفة الطعام",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “dining room” with “غرفة الطعام”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «dining room» مع «غرفة الطعام». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_05",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "next to",
             "right_ar": "بجانب",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “next to” with “بجانب”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «next to» مع «بجانب». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_06",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "opposite",
             "right_ar": "مقابل",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “opposite” with “مقابل”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «opposite» مع «مقابل». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           }
         ],
         "true_false": [],
@@ -888,14 +1126,20 @@
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "Mohamed is ___ his friend.",
             "answer": "opposite",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “opposite”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «opposite». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill006",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "Nabil is ___ his friend.",
             "answer": "next to",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “next to”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «next to». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           }
         ],
         "writing": []
@@ -905,8 +1149,65 @@
         "title_ar": "اختبار قصير",
         "total_points": 80
       },
-      "source_tool_file": "educational_tool/Unit_03/3AP_Unit3_Lesson02_My_House_TOOL.json",
-      "schema_version": "teacherat_platform_lesson_v3"
+      "schema_version": "teacherat_platform_lesson_v3",
+      "tool_panels": [
+        {
+          "key": "self_study_start",
+          "title_ar": "مسار التعلّم الذاتي",
+          "title_en": "Self-study path",
+          "lines": [
+            {
+              "label": "Goal",
+              "text": "Use the key language from My House accurately.",
+              "speak_text": "Use the key language from My House accurately."
+            },
+            {
+              "label": "Focus",
+              "text": "Work through the lesson in small steps and check each answer after you try it.",
+              "speak_text": "Work through the lesson in small steps and check each answer after you try it."
+            }
+          ]
+        },
+        {
+          "key": "guided_discovery",
+          "title_ar": "تعلّم وطبّق",
+          "title_en": "Learn and apply",
+          "lines": [
+            {
+              "label": "Understand",
+              "text": "Connect the key language to the meaning or function required in this lesson.",
+              "speak_text": "Connect the key language to the meaning or function required in this lesson."
+            },
+            {
+              "label": "Practise",
+              "text": "Answer a controlled task without looking at the model first.",
+              "speak_text": "Answer a controlled task without looking at the model first."
+            }
+          ]
+        },
+        {
+          "key": "self_check",
+          "title_ar": "تحقق من إتقانك",
+          "title_en": "Self-check",
+          "lines": [
+            {
+              "label": "Check 1",
+              "text": "Can I recognise when to use the target language?",
+              "speak_text": "Can I recognise when to use the target language?"
+            },
+            {
+              "label": "Check 2",
+              "text": "Can I complete a new example accurately?",
+              "speak_text": "Can I complete a new example accurately?"
+            },
+            {
+              "label": "Check 3",
+              "text": "Can I use the target language independently in a short response?",
+              "speak_text": "Can I use the target language independently in a short response?"
+            }
+          ]
+        }
+      ]
     },
     {
       "lesson_id": "u3_l3",
@@ -915,7 +1216,6 @@
       "section_id": null,
       "section_order": null,
       "section_title_en": null,
-      "section_title_ar": null,
       "lesson_title_en": "I Read and Do – My House",
       "lesson_title_ar": "أقرأ وأنجز – منزلي",
       "objectives_ar": [
@@ -1012,25 +1312,31 @@
           {
             "id": "gen_mcq003",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "Adam lives in:",
+            "question_ar": "يعيش آدم في:",
             "options": [
               "Algiers",
               "London",
               "Paris"
             ],
             "answer": "London",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the answer supported by the reading text, then locate the evidence.",
+            "self_check_feedback_en": "The correct choice is “London”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «London». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "gen_mcq004",
             "instruction_ar": "اختر الإجابة الصحيحة.",
-            "question_ar": "He lives in:",
+            "question_ar": "هو يعيش في:",
             "options": [
               "a house",
               "a flat"
             ],
             "answer": "a house",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the answer supported by the reading text, then locate the evidence.",
+            "self_check_feedback_en": "The correct choice is “a house”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «a house». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "gen_mcq005",
@@ -1042,7 +1348,10 @@
               "Algiers"
             ],
             "answer": "London",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the answer supported by the reading text, then locate the evidence.",
+            "self_check_feedback_en": "The correct choice is “London”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «London». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_mcq_01",
@@ -1055,7 +1364,10 @@
               "غرفة الطعام"
             ],
             "answer": "منزل",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the answer supported by the reading text, then locate the evidence.",
+            "self_check_feedback_en": "The correct choice is “منزل”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «منزل». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_en_01",
@@ -1068,7 +1380,10 @@
               "dining room"
             ],
             "answer": "house",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the answer supported by the reading text, then locate the evidence.",
+            "self_check_feedback_en": "The correct choice is “house”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «house». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_mcq_02",
@@ -1081,7 +1396,10 @@
               "غرفة الطعام"
             ],
             "answer": "غرفة نوم",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the answer supported by the reading text, then locate the evidence.",
+            "self_check_feedback_en": "The correct choice is “غرفة نوم”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «غرفة نوم». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_en_02",
@@ -1094,7 +1412,10 @@
               "dining room"
             ],
             "answer": "bedroom",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the answer supported by the reading text, then locate the evidence.",
+            "self_check_feedback_en": "The correct choice is “bedroom”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «bedroom». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_mcq_03",
@@ -1107,7 +1428,10 @@
               "غرفة الطعام"
             ],
             "answer": "غرفة الجلوس",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the answer supported by the reading text, then locate the evidence.",
+            "self_check_feedback_en": "The correct choice is “غرفة الجلوس”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «غرفة الجلوس». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           }
         ],
         "matching": [
@@ -1116,56 +1440,80 @@
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "house",
             "right_ar": "منزل",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each detail with the information given in the text, then verify it.",
+            "self_check_feedback_en": "Match “house” with “منزل”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «house» مع «منزل». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_02",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "bedroom",
             "right_ar": "غرفة نوم",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each detail with the information given in the text, then verify it.",
+            "self_check_feedback_en": "Match “bedroom” with “غرفة نوم”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «bedroom» مع «غرفة نوم». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_03",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "living room",
             "right_ar": "غرفة الجلوس",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each detail with the information given in the text, then verify it.",
+            "self_check_feedback_en": "Match “living room” with “غرفة الجلوس”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «living room» مع «غرفة الجلوس». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_04",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "dining room",
             "right_ar": "غرفة الطعام",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each detail with the information given in the text, then verify it.",
+            "self_check_feedback_en": "Match “dining room” with “غرفة الطعام”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «dining room» مع «غرفة الطعام». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_05",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "kitchen",
             "right_ar": "مطبخ",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each detail with the information given in the text, then verify it.",
+            "self_check_feedback_en": "Match “kitchen” with “مطبخ”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «kitchen» مع «مطبخ». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_06",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "bathroom",
             "right_ar": "حمام",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each detail with the information given in the text, then verify it.",
+            "self_check_feedback_en": "Match “bathroom” with “حمام”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «bathroom» مع «حمام». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_07",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "next to",
             "right_ar": "بجانب",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each detail with the information given in the text, then verify it.",
+            "self_check_feedback_en": "Match “next to” with “بجانب”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «next to» مع «بجانب». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_08",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "opposite",
             "right_ar": "مقابل",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each detail with the information given in the text, then verify it.",
+            "self_check_feedback_en": "Match “opposite” with “مقابل”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «opposite» مع «مقابل». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           }
         ],
         "true_false": [],
@@ -1177,8 +1525,70 @@
         "title_ar": "اختبار قصير",
         "total_points": 80
       },
-      "source_tool_file": "educational_tool/Unit_03/3AP_Unit3_Lesson03_My_House_Reading_TOOL.json",
-      "schema_version": "teacherat_platform_lesson_v3"
+      "schema_version": "teacherat_platform_lesson_v3",
+      "tool_panels": [
+        {
+          "key": "self_study_start",
+          "title_ar": "مسار التعلّم الذاتي",
+          "title_en": "Self-study path",
+          "lines": [
+            {
+              "label": "Goal",
+              "text": "Use the key language from I Read and Do – My House accurately.",
+              "speak_text": "Use the key language from I Read and Do – My House accurately."
+            },
+            {
+              "label": "Focus",
+              "text": "Work through the lesson in small steps and check each answer after you try it.",
+              "speak_text": "Work through the lesson in small steps and check each answer after you try it."
+            }
+          ]
+        },
+        {
+          "key": "guided_discovery",
+          "title_ar": "تعلّم وطبّق",
+          "title_en": "Learn and apply",
+          "lines": [
+            {
+              "label": "Preview",
+              "text": "Use the title and key words to predict the topic before reading closely.",
+              "speak_text": "Use the title and key words to predict the topic before reading closely."
+            },
+            {
+              "label": "First read",
+              "text": "Read once for the main idea; do not stop at every unfamiliar word.",
+              "speak_text": "Read once for the main idea; do not stop at every unfamiliar word."
+            },
+            {
+              "label": "Second read",
+              "text": "Return to the text to locate the exact details needed by the comprehension tasks.",
+              "speak_text": "Return to the text to locate the exact details needed by the comprehension tasks."
+            }
+          ]
+        },
+        {
+          "key": "self_check",
+          "title_ar": "تحقق من إتقانك",
+          "title_en": "Self-check",
+          "lines": [
+            {
+              "label": "Check 1",
+              "text": "Can I state the main idea in one short sentence?",
+              "speak_text": "Can I state the main idea in one short sentence?"
+            },
+            {
+              "label": "Check 2",
+              "text": "Can I find evidence in the text for my answer?",
+              "speak_text": "Can I find evidence in the text for my answer?"
+            },
+            {
+              "label": "Check 3",
+              "text": "Can I distinguish a stated detail from an unsupported idea?",
+              "speak_text": "Can I distinguish a stated detail from an unsupported idea?"
+            }
+          ]
+        }
+      ]
     },
     {
       "lesson_id": "u3_l4",
@@ -1187,7 +1597,6 @@
       "section_id": null,
       "section_order": null,
       "section_title_en": null,
-      "section_title_ar": null,
       "lesson_title_en": "My Phonics",
       "lesson_title_ar": "الصوتيات",
       "objectives_ar": [
@@ -1291,7 +1700,10 @@
               "قلم"
             ],
             "answer": "سلة مهملات",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the sound or spelling pattern that matches the pronunciation target.",
+            "self_check_feedback_en": "The correct choice is “سلة مهملات”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «سلة مهملات». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_en_01",
@@ -1304,7 +1716,10 @@
               "pen"
             ],
             "answer": "bin",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the sound or spelling pattern that matches the pronunciation target.",
+            "self_check_feedback_en": "The correct choice is “bin”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «bin». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_mcq_02",
@@ -1317,7 +1732,10 @@
               "قلم"
             ],
             "answer": "سرير",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the sound or spelling pattern that matches the pronunciation target.",
+            "self_check_feedback_en": "The correct choice is “سرير”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «سرير». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_en_02",
@@ -1330,7 +1748,10 @@
               "pen"
             ],
             "answer": "bed",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the sound or spelling pattern that matches the pronunciation target.",
+            "self_check_feedback_en": "The correct choice is “bed”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «bed». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_mcq_03",
@@ -1343,7 +1764,10 @@
               "قلم"
             ],
             "answer": "فطيرة",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the sound or spelling pattern that matches the pronunciation target.",
+            "self_check_feedback_en": "The correct choice is “فطيرة”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «فطيرة». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_en_03",
@@ -1356,7 +1780,10 @@
               "pen"
             ],
             "answer": "pie",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the sound or spelling pattern that matches the pronunciation target.",
+            "self_check_feedback_en": "The correct choice is “pie”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «pie». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_mcq_04",
@@ -1369,7 +1796,10 @@
               "فطيرة"
             ],
             "answer": "قلم",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the sound or spelling pattern that matches the pronunciation target.",
+            "self_check_feedback_en": "The correct choice is “قلم”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «قلم». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_en_04",
@@ -1382,7 +1812,10 @@
               "pie"
             ],
             "answer": "pen",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the sound or spelling pattern that matches the pronunciation target.",
+            "self_check_feedback_en": "The correct choice is “pen”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «pen». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           }
         ],
         "matching": [
@@ -1391,56 +1824,80 @@
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "bin",
             "right_ar": "سلة مهملات",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each word with its target sound or pronunciation pattern.",
+            "self_check_feedback_en": "Match “bin” with “سلة مهملات”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «bin» مع «سلة مهملات». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_02",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "bed",
             "right_ar": "سرير",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each word with its target sound or pronunciation pattern.",
+            "self_check_feedback_en": "Match “bed” with “سرير”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «bed» مع «سرير». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_03",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "pie",
             "right_ar": "فطيرة",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each word with its target sound or pronunciation pattern.",
+            "self_check_feedback_en": "Match “pie” with “فطيرة”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «pie» مع «فطيرة». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_04",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "pen",
             "right_ar": "قلم",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each word with its target sound or pronunciation pattern.",
+            "self_check_feedback_en": "Match “pen” with “قلم”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «pen» مع «قلم». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_05",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "bull",
             "right_ar": "ثور",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each word with its target sound or pronunciation pattern.",
+            "self_check_feedback_en": "Match “bull” with “ثور”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «bull» مع «ثور». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_06",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "bear",
             "right_ar": "دب",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each word with its target sound or pronunciation pattern.",
+            "self_check_feedback_en": "Match “bear” with “دب”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «bear» مع «دب». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_07",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "pear",
             "right_ar": "إجاص",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each word with its target sound or pronunciation pattern.",
+            "self_check_feedback_en": "Match “pear” with “إجاص”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «pear» مع «إجاص». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_08",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "bee",
             "right_ar": "نحلة",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each word with its target sound or pronunciation pattern.",
+            "self_check_feedback_en": "Match “bee” with “نحلة”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «bee» مع «نحلة». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           }
         ],
         "true_false": [],
@@ -1450,35 +1907,50 @@
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "b_n",
             "answer": "i",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the pronunciation model using the target sound or spelling pattern.",
+            "self_check_feedback_en": "Expected answer: “i”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «i». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill011",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "b_d",
             "answer": "e",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the pronunciation model using the target sound or spelling pattern.",
+            "self_check_feedback_en": "Expected answer: “e”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «e». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill012",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "p_n",
             "answer": "e",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the pronunciation model using the target sound or spelling pattern.",
+            "self_check_feedback_en": "Expected answer: “e”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «e». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill013",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "r_d",
             "answer": "e",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the pronunciation model using the target sound or spelling pattern.",
+            "self_check_feedback_en": "Expected answer: “e”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «e». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill014",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "b_e",
             "answer": "e",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the pronunciation model using the target sound or spelling pattern.",
+            "self_check_feedback_en": "Expected answer: “e”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «e». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           }
         ],
         "writing": []
@@ -1488,8 +1960,70 @@
         "title_ar": "اختبار قصير",
         "total_points": 105
       },
-      "source_tool_file": "educational_tool/Unit_03/3AP_Unit3_Lesson04_My_Phonics_TOOL.json",
-      "schema_version": "teacherat_platform_lesson_v3"
+      "schema_version": "teacherat_platform_lesson_v3",
+      "tool_panels": [
+        {
+          "key": "self_study_start",
+          "title_ar": "مسار التعلّم الذاتي",
+          "title_en": "Self-study path",
+          "lines": [
+            {
+              "label": "Goal",
+              "text": "Use the key language from My Phonics accurately.",
+              "speak_text": "Use the key language from My Phonics accurately."
+            },
+            {
+              "label": "Focus",
+              "text": "Work through the lesson in small steps and check each answer after you try it.",
+              "speak_text": "Work through the lesson in small steps and check each answer after you try it."
+            }
+          ]
+        },
+        {
+          "key": "guided_discovery",
+          "title_ar": "تعلّم وطبّق",
+          "title_en": "Learn and apply",
+          "lines": [
+            {
+              "label": "Hear",
+              "text": "Listen to the target sound or pattern in several lesson examples.",
+              "speak_text": "Listen to the target sound or pattern in several lesson examples."
+            },
+            {
+              "label": "Compare",
+              "text": "Compare the examples and identify what changes in the pronunciation.",
+              "speak_text": "Compare the examples and identify what changes in the pronunciation."
+            },
+            {
+              "label": "Classify",
+              "text": "Sort new lesson words by the sound or pronunciation pattern, then say them aloud.",
+              "speak_text": "Sort new lesson words by the sound or pronunciation pattern, then say them aloud."
+            }
+          ]
+        },
+        {
+          "key": "self_check",
+          "title_ar": "تحقق من إتقانك",
+          "title_en": "Self-check",
+          "lines": [
+            {
+              "label": "Check 1",
+              "text": "Can I recognise the target sound or pattern when I hear it?",
+              "speak_text": "Can I recognise the target sound or pattern when I hear it?"
+            },
+            {
+              "label": "Check 2",
+              "text": "Can I classify a new word using the pronunciation rule?",
+              "speak_text": "Can I classify a new word using the pronunciation rule?"
+            },
+            {
+              "label": "Check 3",
+              "text": "Can I pronounce the lesson examples clearly and consistently?",
+              "speak_text": "Can I pronounce the lesson examples clearly and consistently?"
+            }
+          ]
+        }
+      ]
     },
     {
       "lesson_id": "u3_l5",
@@ -1498,7 +2032,6 @@
       "section_id": null,
       "section_order": null,
       "section_title_en": null,
-      "section_title_ar": null,
       "lesson_title_en": "My Handwriting – n, p, r",
       "lesson_title_ar": "الكتابة – الحروف n, p, r",
       "objectives_ar": [
@@ -1525,7 +2058,6 @@
         "title_ar": "اختبار قصير",
         "total_points": 0
       },
-      "source_tool_file": "educational_tool/Unit_03/3AP_Unit3_Lesson05_My_Handwriting_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",
       "lesson_extension": {
         "title_ar": "تثبيت الدرس",
@@ -1560,7 +2092,70 @@
             "instruction_ar": "اختر كلمة أو جملة من الدرس واقرأها بصوت واضح."
           }
         ]
-      }
+      },
+      "tool_panels": [
+        {
+          "key": "self_study_start",
+          "title_ar": "مسار التعلّم الذاتي",
+          "title_en": "Self-study path",
+          "lines": [
+            {
+              "label": "Goal",
+              "text": "Use the key language from My Handwriting – n, p, r accurately.",
+              "speak_text": "Use the key language from My Handwriting – n, p, r accurately."
+            },
+            {
+              "label": "Focus",
+              "text": "Work through the lesson in small steps and check each answer after you try it.",
+              "speak_text": "Work through the lesson in small steps and check each answer after you try it."
+            }
+          ]
+        },
+        {
+          "key": "guided_discovery",
+          "title_ar": "تعلّم وطبّق",
+          "title_en": "Learn and apply",
+          "lines": [
+            {
+              "label": "Model",
+              "text": "Identify how the model is organised and which target expressions make it clear.",
+              "speak_text": "Identify how the model is organised and which target expressions make it clear."
+            },
+            {
+              "label": "Plan",
+              "text": "Put the ideas in a logical order before writing complete sentences.",
+              "speak_text": "Put the ideas in a logical order before writing complete sentences."
+            },
+            {
+              "label": "Review",
+              "text": "Check target language, sentence order, capitals and punctuation before finishing.",
+              "speak_text": "Check target language, sentence order, capitals and punctuation before finishing."
+            }
+          ]
+        },
+        {
+          "key": "self_check",
+          "title_ar": "تحقق من إتقانك",
+          "title_en": "Self-check",
+          "lines": [
+            {
+              "label": "Check 1",
+              "text": "Can I organise the required ideas before I write?",
+              "speak_text": "Can I organise the required ideas before I write?"
+            },
+            {
+              "label": "Check 2",
+              "text": "Can I use the target language without copying the model sentence by sentence?",
+              "speak_text": "Can I use the target language without copying the model sentence by sentence?"
+            },
+            {
+              "label": "Check 3",
+              "text": "Can I revise my text for clarity and basic accuracy?",
+              "speak_text": "Can I revise my text for clarity and basic accuracy?"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

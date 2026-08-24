@@ -17,7 +17,6 @@
     "sequence_or_unit": {
       "id": "seq2",
       "order": 2,
-      "title_ar": "",
       "title_en": "Me, My Personality and Life Experiences"
     },
     "section": null,
@@ -26,7 +25,6 @@
       "number": 5,
       "number_in_section": 5,
       "title": "Personality Adjectives",
-      "title_ar": "",
       "canonical_title": "Personality Adjectives"
     }
   },
@@ -34,13 +32,6 @@
     "Ask and answer questions about people's personalities."
   ],
   "content_blocks": [
-    {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
-      "text_en": "Today you will study: Personality Adjectives."
-    },
     {
       "type": "vocabulary",
       "title_ar": "المفردات",
@@ -98,6 +89,35 @@
       "items": [
         {
           "text_en": "It is an ancient monument.",
+          "speakable": true,
+          "meaning_ar": "إنه معلم أثري قديم."
+        },
+        {
+          "text_en": "The square is crowded.",
+          "speakable": true,
+          "meaning_ar": "الساحة مزدحمة."
+        },
+        {
+          "text_en": "She was an outstanding artist.",
+          "speakable": true,
+          "meaning_ar": "كانت فنانة بارزة."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "It is an ancient monument. The square is crowded. She was an outstanding artist. This memory is important to me. It was a useful experience.",
+      "text_ar": "إنه معلم أثري قديم. الساحة مزدحمة. كانت فنانة بارزة. هذه الذكرى مهمة بالنسبة إليّ. كانت تجربة مفيدة."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "It is an ancient monument.",
           "speakable": true
         },
         {
@@ -111,48 +131,15 @@
       ]
     },
     {
-      "type": "reading",
-      "title_ar": "القراءة والفهم",
-      "title_en": "Reading",
-      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
-      "text_en": "It is an ancient monument. The square is crowded. She was an outstanding artist. This memory is important to me. It was a useful experience.",
-      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
-    },
-    {
-      "type": "listening",
-      "title_ar": "الاستماع",
-      "title_en": "Listening",
-      "items": [
-        {
-          "text_en": "It is an ancient monument.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "The square is crowded.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "She was an outstanding artist.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        }
-      ],
-      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
-    },
-    {
       "type": "speaking",
       "title_ar": "التعبير الشفهي",
       "title_en": "Speaking",
-      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
       "prompt_en": "Talk for one minute about personality."
     },
     {
       "type": "writing",
       "title_ar": "الكتابة",
       "title_en": "Writing",
-      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
       "prompt_en": "Write a coherent paragraph about personality."
     },
     {
@@ -169,19 +156,6 @@
         "interact",
         "interpret",
         "produce"
-      ]
-    },
-    {
-      "type": "summary",
-      "title_ar": "خلاصة الدرس",
-      "title_en": "Lesson Summary",
-      "items": [
-        {
-          "text": "I can ask and answer questions about people's personalities."
-        },
-        {
-          "text": "I can use the key language for personality adjectives."
-        }
       ]
     }
   ],

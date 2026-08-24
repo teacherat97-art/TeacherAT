@@ -17,7 +17,6 @@
     "sequence_or_unit": {
       "id": "seq2",
       "order": 2,
-      "title_ar": "",
       "title_en": "Me, My Personality and Life Experiences"
     },
     "section": null,
@@ -26,7 +25,6 @@
       "number": 13,
       "number_in_section": 13,
       "title": "Reading Feelings and Emotions",
-      "title_ar": "",
       "canonical_title": "Reading Feelings and Emotions"
     }
   },
@@ -34,13 +32,6 @@
     "Read for information about feelings, emotions and experiences."
   ],
   "content_blocks": [
-    {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
-      "text_en": "Today you will study: Reading Feelings and Emotions."
-    },
     {
       "type": "vocabulary",
       "title_ar": "المفردات",
@@ -98,6 +89,35 @@
       "items": [
         {
           "text_en": "We visited the old town yesterday.",
+          "speakable": true,
+          "meaning_ar": "زرنا المدينة القديمة أمس."
+        },
+        {
+          "text_en": "She wrote a short biography last week.",
+          "speakable": true,
+          "meaning_ar": "كتبت سيرة ذاتية قصيرة الأسبوع الماضي."
+        },
+        {
+          "text_en": "Did they travel by train?",
+          "speakable": true,
+          "meaning_ar": "هل سافروا بالقطار؟"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "We visited the old town yesterday. She wrote a short biography last week. Did they travel by train? This memory is important to me. It was a useful experience.",
+      "text_ar": "زرنا المدينة القديمة أمس. كتبت سيرة ذاتية قصيرة الأسبوع الماضي. هل سافروا بالقطار؟ هذه الذكرى مهمة بالنسبة إليّ. كانت تجربة مفيدة."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "We visited the old town yesterday.",
           "speakable": true
         },
         {
@@ -111,48 +131,15 @@
       ]
     },
     {
-      "type": "reading",
-      "title_ar": "القراءة والفهم",
-      "title_en": "Reading",
-      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
-      "text_en": "We visited the old town yesterday. She wrote a short biography last week. Did they travel by train? This memory is important to me. It was a useful experience.",
-      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
-    },
-    {
-      "type": "listening",
-      "title_ar": "الاستماع",
-      "title_en": "Listening",
-      "items": [
-        {
-          "text_en": "We visited the old town yesterday.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "She wrote a short biography last week.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "Did they travel by train?",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        }
-      ],
-      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
-    },
-    {
       "type": "speaking",
       "title_ar": "التعبير الشفهي",
       "title_en": "Speaking",
-      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
       "prompt_en": "Talk for one minute about feelings and emotions."
     },
     {
       "type": "writing",
       "title_ar": "الكتابة",
       "title_en": "Writing",
-      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
       "prompt_en": "Write a coherent paragraph about feelings and emotions."
     },
     {
@@ -177,10 +164,7 @@
       "title_en": "Lesson Summary",
       "items": [
         {
-          "text": "I can read for information about feelings, emotions and experiences."
-        },
-        {
-          "text": "I can use the key language for reading feelings and emotions."
+          "text": "الخلاصة: يركز الدرس على فهم نص «Reading Feelings and Emotions» واستخراج فكرته ومعلوماته الأساسية."
         }
       ]
     }

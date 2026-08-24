@@ -35,9 +35,9 @@
 
     <div class="panel">
         <h2>نظام الاشتراك</h2>
-        <p><strong>محتوى الأستاذ:</strong> {{ CONTENT_PRICE_LABEL }} (100 ألف).</p>
-        <p><strong>الحصص المباشرة:</strong> {{ LIVE_PRICE_LABEL }} (200 ألف) — حصتان أسبوعياً.</p>
-        <p>كل المدفوعات تتم في حساب TeacherAT، والإدارة تتولى قبول الاشتراكات ودفع مستحقات الأساتذة لاحقاً.</p>
+        <p><strong>الأدوات التعليمية + الألعاب:</strong> 1000 دج / 31 يومًا لكل مستوى. حساب الأستاذ لا يفتحها تلقائيًا.</p>
+        <div class="hero-actions">{% for grade_id in teacher_grade_ids %}<a class="btn ghost" href="{{ url_for('educational_access_payment', grade_id=grade_id) }}">اشتراك {{ grade_display_name(grade_id) }}</a>{% endfor %}</div>
+        <p><strong>الحصص المباشرة:</strong> {{ LIVE_PRICE_LABEL }} — مستقلة عن اشتراك الأدوات والألعاب.</p>
     </div>
 
     <div class="panel">

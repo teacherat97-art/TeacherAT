@@ -1,21 +1,8 @@
 {% extends "base.html" %}
 {% set title = term.title_ar or term.title_en %}
 {% block content %}
-<section class="page-hero"><div><h1>{{ grade.name_ar }} — {{ term.title_ar or term.title_en }}</h1><p>اختر {{ 'الـSequence' if grade.grade_id.endswith('MS') else 'الوحدة' }}.</p></div></section>
-<section class="section">
-<div class="cards">
-{% for unit in term.get('units', []) %}
-<a class="card magnetic" href="{{ url_for('lesson_content_unit', grade_id=grade.grade_id, term_id=term.term_id, unit_id=unit.unit_id) }}">
-  <span class="lesson-label">{{ 'Sequence' if grade.grade_id.endswith('MS') else ('تمهيدي' if unit.unit_id == 'preliminary' else 'Unit') }}{% if unit.unit_id != 'preliminary' %} {{ unit.unit_order }}{% endif %}</span>
-  <h3>{{ unit.title_ar or unit.title_en }}</h3>
-  {% if unit.title_en and unit.title_ar %}<p dir="ltr">{{ unit.title_en }}</p>{% endif %}
-  <small>{{ unit.get('lessons', [])|length }} درس</small>
-</a>
-{% endfor %}
-{% if db_term %}<a class="card magnetic exam-entry-card" href="{{ url_for('content_term_exams', term_db_id=db_term.id) }}"><span class="lesson-label">📝 Exams</span><h3>الامتحانات والمقترحات</h3><p>اختبارات ومقترحات هذا الفصل من قاعدة البيانات الحالية.</p></a>{% endif %}
-</div>
-{% if db_subjects %}
-{% set other_subjects = db_subjects | rejectattr('subject_id', 'equalto', 'english') | list %}
-{% if other_subjects %}<div class="panel" style="margin-top:22px"><h2>مواد أخرى مضافة في الموقع</h2><div class="cards">{% for subject in other_subjects %}<a class="card magnetic" href="{{ url_for('content_subject_units', subject_id=subject.id) }}"><span class="lesson-label">📖 مادة دراسية</span><h3>{{ subject.name_ar }}</h3>{% if subject.name_en %}<p dir="ltr">{{ subject.name_en }}</p>{% endif %}</a>{% endfor %}</div></div>{% endif %}
-{% endif %}
-</section>{% endblock %}
+<section class="page-hero"><div><h1>{{ grade.name_ar }} — {{ term.title_ar or term.title_en }}</h1><p>اختر المادة.</p></div></section>
+<section class="section"><div class="cards">
+<a class="card magnetic" href="{{ url_for('content_canonical_subject', grade_id=grade.grade_id, term_id=term.term_id, subject_id='english') }}"><span class="lesson-label">📘 مادة دراسية</span><h3>اللغة الإنجليزية</h3><p dir="ltr">English</p></a>
+{% if db_subjects %}{% for subject in db_subjects if subject.subject_id != 'english' %}<a class="card magnetic" href="{{ url_for('content_subject_units', subject_id=subject.id) }}"><span class="lesson-label">📖 مادة دراسية</span><h3>{{ subject.name_ar }}</h3>{% if subject.name_en %}<p dir="ltr">{{ subject.name_en }}</p>{% endif %}</a>{% endfor %}{% endif %}
+</div></section>{% endblock %}

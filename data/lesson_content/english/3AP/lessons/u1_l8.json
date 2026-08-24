@@ -41,13 +41,6 @@
   ],
   "content_blocks": [
     {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
-      "text_en": "Today you will study: My Friend and I."
-    },
-    {
       "type": "vocabulary",
       "title_ar": "المفردات",
       "title_en": "Vocabulary",
@@ -123,32 +116,26 @@
       "items": [
         {
           "text_en": "Hi, I'm Walid.",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "I'm ten.",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "I live in Algiers.",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "I speak Arabic, English and French.",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "This is my friend, Peter.",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "He lives in London.",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         }
       ]
@@ -178,22 +165,6 @@
           "prompt": "Complete the word: I ___ in Algiers.",
           "answer": "live",
           "accepted_answers": []
-        }
-      ]
-    },
-    {
-      "type": "summary",
-      "title_ar": "خلاصة الدرس",
-      "title_en": "Lesson Summary",
-      "items": [
-        {
-          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
-        },
-        {
-          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
-        },
-        {
-          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
         }
       ]
     }

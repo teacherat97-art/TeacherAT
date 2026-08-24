@@ -40,13 +40,6 @@
   ],
   "content_blocks": [
     {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
-      "text_en": "Today you will study: Get Ready – Part Two: Written Comprehension and Written Production."
-    },
-    {
       "type": "vocabulary",
       "title_ar": "المفردات",
       "title_en": "Vocabulary",
@@ -95,72 +88,65 @@
       "items": [
         {
           "text_en": "spent my summer holiday",
-          "meaning_ar": "",
+          "meaning_ar": "قضيت عطلتي الصيفية",
           "speakable": true
         },
         {
           "text_en": "hotel",
-          "meaning_ar": "",
+          "meaning_ar": "فندق",
           "speakable": true
         },
         {
           "text_en": "landmarks",
-          "meaning_ar": "",
+          "meaning_ar": "معالم بارزة",
           "speakable": true
         },
         {
           "text_en": "market",
-          "meaning_ar": "",
+          "meaning_ar": "سوق",
           "speakable": true
         },
         {
           "text_en": "food tour",
-          "meaning_ar": "",
+          "meaning_ar": "جولة لتذوق الطعام",
           "speakable": true
         },
         {
           "text_en": "crowded",
-          "meaning_ar": "",
+          "meaning_ar": "مزدحم",
           "speakable": true
         },
         {
           "text_en": "friendly",
-          "meaning_ar": "",
+          "meaning_ar": "ودود",
           "speakable": true
         },
         {
           "text_en": "Past forms describe completed actions and situations in a finished holiday.",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "He stayed in a hotel.",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "He visited historic places.",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "He watched a dance show.",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "He went to Argentina.",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "He had a wonderful holiday.",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "Daniel visits Córdoba last summer.",
-          "meaning_ar": "",
           "speakable": true
         }
       ]
@@ -293,28 +279,28 @@
         },
         {
           "label": "Useful frames",
-          "text": "Last summer, I went to...",
-          "speak_text": "Last summer, I went to..."
+          "text": "Last summer, I went to.",
+          "speak_text": "Last summer, I went to."
         },
         {
           "label": "Useful frames",
-          "text": "The weather was...",
-          "speak_text": "The weather was..."
+          "text": "The weather was.",
+          "speak_text": "The weather was."
         },
         {
           "label": "Useful frames",
-          "text": "I stayed in...",
-          "speak_text": "I stayed in..."
+          "text": "I stayed in.",
+          "speak_text": "I stayed in."
         },
         {
           "label": "Useful frames",
-          "text": "I visited...",
-          "speak_text": "I visited..."
+          "text": "I visited.",
+          "speak_text": "I visited."
         },
         {
           "label": "Useful frames",
-          "text": "I also...",
-          "speak_text": "I also..."
+          "text": "I also.",
+          "speak_text": "I also."
         },
         {
           "label": "Useful frames",
@@ -334,7 +320,8 @@
       "title_ar": "القراءة",
       "title_en": "A Holiday in Córdoba",
       "text_en": "Last summer, Daniel spent his holiday in Córdoba, Argentina. He stayed in a small hotel near the city centre. The weather was warm and sunny, so he enjoyed walking outside. He visited historic places and explored local markets. One evening, he watched a traditional dance show. He also tried local dishes and met friendly people. Daniel had a wonderful holiday.",
-      "speakable": true
+      "speakable": true,
+      "text_ar": "قضى دانيال عطلته الصيف الماضي في قرطبة بالأرجنتين. أقام في فندق صغير قرب وسط المدينة. كان الطقس دافئًا ومشمسًا، لذلك استمتع بالمشي في الخارج. زار أماكن تاريخية واستكشف الأسواق المحلية. وفي إحدى الأمسيات شاهد عرضًا لرقصة تقليدية. كما جرّب أطباقًا محلية والتقى أشخاصًا ودودين. كانت عطلة دانيال رائعة."
     },
     {
       "type": "listening",
@@ -343,32 +330,26 @@
       "items": [
         {
           "text_en": "spent my summer holiday",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "hotel",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "landmarks",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "market",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "food tour",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "crowded",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         }
       ]
@@ -380,7 +361,7 @@
       "items": [
         {
           "kind": "choice",
-          "prompt": "The travel text describes a ...",
+          "prompt": "The travel text describes a .",
           "options": [
             "past holiday",
             "future holiday",
@@ -407,16 +388,7 @@
       "title_en": "Lesson Summary",
       "items": [
         {
-          "text": "راجع 7 كلمات/عبارات أساسية من هذا الدرس."
-        },
-        {
-          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
-        },
-        {
-          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
-        },
-        {
-          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+          "text": "الخلاصة: يركز الدرس على فهم نص «استعد – الجزء الثاني: الفهم الكتابي والإنتاج الكتابي» واستخراج فكرته ومعلوماته الأساسية."
         }
       ]
     }

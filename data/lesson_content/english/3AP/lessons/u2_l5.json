@@ -39,45 +39,32 @@
   ],
   "content_blocks": [
     {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
-      "text_en": "Today you will study: Days of the Week."
-    },
-    {
       "type": "listening",
       "title_ar": "الاستماع",
       "title_en": "Listening",
       "items": [
         {
           "text_en": "Sunday",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "Monday",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "Tuesday",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "Wednesday",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "Thursday",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "Friday",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         }
       ]
@@ -102,16 +89,6 @@
           "prompt": "Complete the word: Sun___",
           "answer": "Sunday",
           "accepted_answers": []
-        }
-      ]
-    },
-    {
-      "type": "summary",
-      "title_ar": "خلاصة الدرس",
-      "title_en": "Lesson Summary",
-      "items": [
-        {
-          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
         }
       ]
     }

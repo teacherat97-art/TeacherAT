@@ -62,14 +62,13 @@
           "id": "g1",
           "type": "multiple_choice",
           "title": "Choose the Correct Form",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Meriem is a good swimmer. She ___ swim very well.",
+                "prompt": "Choose the option that correctly completes this sentence: Meriem is a good swimmer. She ___ swim very well.",
                 "options": [
                   "can",
                   "can't",
@@ -78,7 +77,7 @@
                 "answer": "can"
               },
               {
-                "prompt": "A baby is too young to drive a car. A baby ___ drive a car.",
+                "prompt": "Choose the option that correctly completes this sentence: A baby is too young to drive a car. A baby ___ drive a car.",
                 "options": [
                   "can",
                   "can't",
@@ -87,7 +86,7 @@
                 "answer": "can't"
               },
               {
-                "prompt": "Which question is correct?",
+                "prompt": "Select the option that best matches the lesson evidence.",
                 "options": [
                   "Can Ali sing?",
                   "Ali can sing?",
@@ -96,7 +95,7 @@
                 "answer": "Can Ali sing?"
               },
               {
-                "prompt": "Choose the correct sentence.",
+                "prompt": "Game challenge — Choose the correct sentence.",
                 "options": [
                   "He can help people.",
                   "He can helps people.",
@@ -111,9 +110,8 @@
           "id": "g2",
           "type": "classification",
           "title": "Can or Can't?",
-          "title_ar": "",
           "instruction": "Put each sentence in the correct category.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -152,9 +150,8 @@
           "id": "g3",
           "type": "sentence_ordering",
           "title": "Build the Question",
-          "title_ar": "",
           "instruction": "Put the parts in the correct order.",
-          "instruction_ar": "",
+          "instruction_ar": "رتّب العناصر للحصول على الجملة أو التسلسل الصحيح.",
           "engine": "order",
           "play_data": {
             "rounds": [
@@ -198,35 +195,34 @@
           "id": "g4",
           "type": "error_recognition",
           "title": "Grammar Repair",
-          "title_ar": "",
           "instruction": "Find the mistake and write the correct form.",
-          "instruction_ar": "",
+          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
           "engine": "fill",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Correct the mistake: Amine can helps people.",
+                "prompt": "Find and repair the error in this sentence: Amine can helps people.",
                 "answer": "Amine can help people.",
                 "accepted_answers": [
                   "Amine can help people."
                 ]
               },
               {
-                "prompt": "Correct the mistake: My sister can't to ride a bike.",
+                "prompt": "Find and repair the error in this sentence: My sister can't to ride a bike.",
                 "answer": "My sister can't ride a bike.",
                 "accepted_answers": [
                   "My sister can't ride a bike."
                 ]
               },
               {
-                "prompt": "Correct the mistake: What Sofiane can do?",
+                "prompt": "Find and repair the error in this sentence: What Sofiane can do?",
                 "answer": "What can Sofiane do?",
                 "accepted_answers": [
                   "What can Sofiane do?"
                 ]
               },
               {
-                "prompt": "Correct the mistake: Can he sings?",
+                "prompt": "Find and repair the error in this sentence: Can he sings?",
                 "answer": "Can he sing?",
                 "accepted_answers": [
                   "Can he sing?"
@@ -239,14 +235,13 @@
           "id": "g5",
           "type": "fill_in_the_blank",
           "title": "Complete the Ability Sentence",
-          "title_ar": "",
           "instruction": "Complete each item with the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
           "engine": "fill",
           "play_data": {
             "rounds": [
               {
-                "prompt": "I ___ ride a bike, but I can't drive a car.",
+                "prompt": "Choose the option that correctly completes this sentence: I ___ ride a bike, but I can't drive a car.",
                 "answer": "can",
                 "accepted_answers": [
                   "can"
@@ -280,9 +275,8 @@
           "id": "g6",
           "type": "matching",
           "title": "Question and Answer Match",
-          "title_ar": "",
           "instruction": "Match each question with the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "طابق كل عنصر بما يناسبه اعتمادًا على محتوى الدرس.",
           "engine": "matching",
           "play_data": {
             "pairs": [
@@ -305,7 +299,9 @@
             ]
           }
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "curriculum",
@@ -379,14 +375,13 @@
           "id": "g1",
           "type": "multiple_choice",
           "title": "Pick the Present Simple Form",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "A baker ___ bread every morning.",
+                "prompt": "Choose the option that correctly completes this sentence: A baker ___ bread every morning.",
                 "options": [
                   "make",
                   "makes",
@@ -395,7 +390,7 @@
                 "answer": "makes"
               },
               {
-                "prompt": "I ___ to school on foot every day.",
+                "prompt": "Choose the option that correctly completes this sentence: I ___ to school on foot every day.",
                 "options": [
                   "go",
                   "goes",
@@ -404,7 +399,7 @@
                 "answer": "go"
               },
               {
-                "prompt": "Nabil ___ like video games.",
+                "prompt": "Choose the option that correctly completes this sentence: Nabil ___ like video games.",
                 "options": [
                   "doesn't",
                   "don't",
@@ -413,7 +408,7 @@
                 "answer": "doesn't"
               },
               {
-                "prompt": "___ you practice volleyball on Monday?",
+                "prompt": "Choose the option that correctly completes this sentence: ___ you practice volleyball on Monday?",
                 "options": [
                   "Do",
                   "Does",
@@ -422,7 +417,7 @@
                 "answer": "Do"
               },
               {
-                "prompt": "___ your sister like music?",
+                "prompt": "Choose the option that correctly completes this sentence: ___ your sister like music?",
                 "options": [
                   "Do",
                   "Does",
@@ -437,9 +432,8 @@
           "id": "g2",
           "type": "classification",
           "title": "Do, Does, Don't or Doesn't?",
-          "title_ar": "",
           "instruction": "Put each item under the word that correctly completes it.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -478,15 +472,13 @@
         },
         {
           "id": "g3",
-          "type": "open_response",
+          "type": "guided_text_entry",
           "title": "Change the Sentence",
-          "title_ar": "",
           "instruction": "Complete the task using the lesson language.",
-          "instruction_ar": "",
-          "engine": "open_response",
+          "instruction_ar": "قدّم إجابة قصيرة تستعمل فيها ما تعلمته في الدرس.",
+          "engine": "fill",
           "play_data": {
-            "prompt": "Complete the task using the lesson language.",
-            "items": [
+            "rounds": [
               {
                 "prompt": "Change into the negative: They play chess.",
                 "source": "They play chess.",
@@ -530,42 +522,41 @@
           "id": "g4",
           "type": "error_recognition",
           "title": "Present Simple Repair",
-          "title_ar": "",
           "instruction": "Find the mistake and write the correct form.",
-          "instruction_ar": "",
+          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
           "engine": "fill",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Correct the mistake: A mechanic repair cars.",
+                "prompt": "Find and repair the error in this sentence: A mechanic repair cars.",
                 "answer": "A mechanic repairs cars.",
                 "accepted_answers": [
                   "A mechanic repairs cars."
                 ]
               },
               {
-                "prompt": "Correct the mistake: She don't like music.",
+                "prompt": "Find and repair the error in this sentence: She don't like music.",
                 "answer": "She doesn't like music.",
                 "accepted_answers": [
                   "She doesn't like music."
                 ]
               },
               {
-                "prompt": "Correct the mistake: Does he plays volleyball?",
+                "prompt": "Find and repair the error in this sentence: Does he plays volleyball?",
                 "answer": "Does he play volleyball?",
                 "accepted_answers": [
                   "Does he play volleyball?"
                 ]
               },
               {
-                "prompt": "Correct the mistake: The pupils don't leaves school at five.",
+                "prompt": "Find and repair the error in this sentence: The pupils don't leaves school at five.",
                 "answer": "The pupils don't leave school at five.",
                 "accepted_answers": [
                   "The pupils don't leave school at five."
                 ]
               },
               {
-                "prompt": "Correct the mistake: My friend doesn't watches action films.",
+                "prompt": "Find and repair the error in this sentence: My friend doesn't watches action films.",
                 "answer": "My friend doesn't watch action films.",
                 "accepted_answers": [
                   "My friend doesn't watch action films."
@@ -578,9 +569,8 @@
           "id": "g5",
           "type": "sentence_ordering",
           "title": "Build the Question",
-          "title_ar": "",
           "instruction": "Put the parts in the correct order.",
-          "instruction_ar": "",
+          "instruction_ar": "رتّب العناصر للحصول على الجملة أو التسلسل الصحيح.",
           "engine": "order",
           "play_data": {
             "rounds": [
@@ -625,9 +615,8 @@
           "id": "g6",
           "type": "fill_in_the_blank",
           "title": "Habits and Frequency",
-          "title_ar": "",
           "instruction": "Complete each item with the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
           "engine": "fill",
           "play_data": {
             "rounds": [
@@ -662,7 +651,9 @@
             ]
           }
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "curriculum",
@@ -749,9 +740,8 @@
           "id": "g1",
           "type": "classification",
           "title": "Am, Is or Are?",
-          "title_ar": "",
           "instruction": "Put each subject under the correct form of be.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -799,14 +789,13 @@
           "id": "g2",
           "type": "multiple_choice",
           "title": "What Is Happening Now?",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "The children ___ in the garden now.",
+                "prompt": "Choose the option that correctly completes this sentence: The children ___ in the garden now.",
                 "options": [
                   "are playing",
                   "is playing",
@@ -815,7 +804,7 @@
                 "answer": "are playing"
               },
               {
-                "prompt": "The teacher ___ the lesson at the moment.",
+                "prompt": "Choose the option that correctly completes this sentence: The teacher ___ the lesson at the moment.",
                 "options": [
                   "is explaining",
                   "are explaining",
@@ -824,7 +813,7 @@
                 "answer": "is explaining"
               },
               {
-                "prompt": "I ___ to Oran right now.",
+                "prompt": "Choose the option that correctly completes this sentence: I ___ to Oran right now.",
                 "options": [
                   "am travelling",
                   "is travelling",
@@ -833,7 +822,7 @@
                 "answer": "am travelling"
               },
               {
-                "prompt": "Which sentence is correct?",
+                "prompt": "Select the option that best matches the lesson evidence.",
                 "options": [
                   "She is washing the clothes.",
                   "She are washing the clothes.",
@@ -848,9 +837,8 @@
           "id": "g3",
           "type": "sentence_ordering",
           "title": "Build the Present Continuous",
-          "title_ar": "",
           "instruction": "Put the parts in the correct order.",
-          "instruction_ar": "",
+          "instruction_ar": "رتّب العناصر للحصول على الجملة أو التسلسل الصحيح.",
           "engine": "order",
           "play_data": {
             "rounds": [
@@ -903,35 +891,34 @@
           "id": "g4",
           "type": "fill_in_the_blank",
           "title": "Complete the Action",
-          "title_ar": "",
           "instruction": "Complete each item with the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
           "engine": "fill",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Ayman ___ the computer now. (use)",
+                "prompt": "Choose the option that correctly completes this sentence: Ayman ___ the computer now. (use)",
                 "answer": "is using",
                 "accepted_answers": [
                   "is using"
                 ]
               },
               {
-                "prompt": "The boys ___ football at the moment. (play)",
+                "prompt": "Choose the option that correctly completes this sentence: The boys ___ football at the moment. (play)",
                 "answer": "are playing",
                 "accepted_answers": [
                   "are playing"
                 ]
               },
               {
-                "prompt": "I ___ to music right now. (listen)",
+                "prompt": "Choose the option that correctly completes this sentence: I ___ to music right now. (listen)",
                 "answer": "am listening",
                 "accepted_answers": [
                   "am listening"
                 ]
               },
               {
-                "prompt": "The cook ___ lunch now. (prepare)",
+                "prompt": "Choose the option that correctly completes this sentence: The cook ___ lunch now. (prepare)",
                 "answer": "is preparing",
                 "accepted_answers": [
                   "is preparing"
@@ -944,14 +931,13 @@
           "id": "g5",
           "type": "error_recognition",
           "title": "Fix the Continuous",
-          "title_ar": "",
           "instruction": "Find the mistake and write the correct form.",
-          "instruction_ar": "",
+          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
           "engine": "fill",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Correct the mistake: She are singing.",
+                "prompt": "Find and repair the error in this sentence: She are singing.",
                 "answer": "She is singing.",
                 "accepted_answers": [
                   "She is singing."
@@ -992,9 +978,8 @@
           "id": "g6",
           "type": "matching",
           "title": "Action Cue Match",
-          "title_ar": "",
           "instruction": "Match each cue with the correct present continuous sentence.",
-          "instruction_ar": "",
+          "instruction_ar": "طابق كل عنصر بما يناسبه اعتمادًا على محتوى الدرس.",
           "engine": "matching",
           "play_data": {
             "pairs": [
@@ -1023,15 +1008,13 @@
         },
         {
           "id": "g7",
-          "type": "open_response",
+          "type": "guided_text_entry",
           "title": "Positive, Negative or Question",
-          "title_ar": "",
           "instruction": "Complete the task using the lesson language.",
-          "instruction_ar": "",
-          "engine": "open_response",
+          "instruction_ar": "قدّم إجابة قصيرة تستعمل فيها ما تعلمته في الدرس.",
+          "engine": "fill",
           "play_data": {
-            "prompt": "Complete the task using the lesson language.",
-            "items": [
+            "rounds": [
               {
                 "prompt": "Change into the negative: She is washing the clothes.",
                 "source": "She is washing the clothes.",
@@ -1073,7 +1056,9 @@
             ]
           }
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "curriculum",
@@ -1099,9 +1084,8 @@
           "id": "g1",
           "type": "matching",
           "title": "Wh-Word Detective",
-          "title_ar": "",
           "instruction": "Match each Wh-word with what it asks about.",
-          "instruction_ar": "",
+          "instruction_ar": "طابق كل عنصر بما يناسبه اعتمادًا على محتوى الدرس.",
           "engine": "matching",
           "play_data": {
             "pairs": [
@@ -1136,14 +1120,13 @@
           "id": "g2",
           "type": "multiple_choice",
           "title": "Choose the Missing Wh-Word",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "___ is the little girl reading? — A book.",
+                "prompt": "Choose the option that correctly completes this sentence: ___ is the little girl reading? — A book.",
                 "options": [
                   "What",
                   "Who",
@@ -1152,7 +1135,7 @@
                 "answer": "What"
               },
               {
-                "prompt": "___ do they spend their holidays? — In Bejaia.",
+                "prompt": "Choose the option that correctly completes this sentence: ___ do they spend their holidays? — In Bejaia.",
                 "options": [
                   "Where",
                   "When",
@@ -1161,7 +1144,7 @@
                 "answer": "Where"
               },
               {
-                "prompt": "___ is absent today? — My friend Anis.",
+                "prompt": "Choose the option that correctly completes this sentence: ___ is absent today? — My friend Anis.",
                 "options": [
                   "Who",
                   "What",
@@ -1170,7 +1153,7 @@
                 "answer": "Who"
               },
               {
-                "prompt": "___ are you leaving? — On Tuesday.",
+                "prompt": "Choose the option that correctly completes this sentence: ___ are you leaving? — On Tuesday.",
                 "options": [
                   "When",
                   "Where",
@@ -1179,7 +1162,7 @@
                 "answer": "When"
               },
               {
-                "prompt": "___ old is Meyssane? — 10 years old.",
+                "prompt": "Choose the option that correctly completes this sentence: ___ old is Meyssane? — 10 years old.",
                 "options": [
                   "How",
                   "What",
@@ -1194,9 +1177,8 @@
           "id": "g3",
           "type": "sentence_ordering",
           "title": "Question Builder",
-          "title_ar": "",
           "instruction": "Put the parts in the correct order.",
-          "instruction_ar": "",
+          "instruction_ar": "رتّب العناصر للحصول على الجملة أو التسلسل الصحيح.",
           "engine": "order",
           "play_data": {
             "rounds": [
@@ -1257,9 +1239,8 @@
           "id": "g4",
           "type": "classification",
           "title": "Choose the Auxiliary",
-          "title_ar": "",
           "instruction": "Classify each question according to the auxiliary it needs.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -1300,14 +1281,13 @@
           "id": "g5",
           "type": "multiple_choice",
           "title": "Short Answer Challenge",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Does Nesrine study at university? Give the positive short answer.",
+                "prompt": "Game challenge — Does Nesrine study at university? Give the positive short answer.",
                 "options": [
                   "Yes, she does.",
                   "No, they can't.",
@@ -1317,7 +1297,7 @@
                 "answer": "Yes, she does."
               },
               {
-                "prompt": "Can they use a computer? Give the negative short answer.",
+                "prompt": "Game challenge — Can they use a computer? Give the negative short answer.",
                 "options": [
                   "Yes, she does.",
                   "No, they can't.",
@@ -1327,7 +1307,7 @@
                 "answer": "No, they can't."
               },
               {
-                "prompt": "Are you middle school pupils? Give the positive short answer.",
+                "prompt": "Game challenge — Are you middle school pupils? Give the positive short answer.",
                 "options": [
                   "Yes, she does.",
                   "No, they can't.",
@@ -1353,9 +1333,8 @@
           "id": "g6",
           "type": "matching",
           "title": "Find the Right Question",
-          "title_ar": "",
           "instruction": "Match each question with its logical answer.",
-          "instruction_ar": "",
+          "instruction_ar": "طابق كل عنصر بما يناسبه اعتمادًا على محتوى الدرس.",
           "engine": "matching",
           "play_data": {
             "pairs": [
@@ -1382,35 +1361,34 @@
           "id": "g7",
           "type": "error_recognition",
           "title": "Repair the Question",
-          "title_ar": "",
           "instruction": "Find the mistake and write the correct form.",
-          "instruction_ar": "",
+          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
           "engine": "fill",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Correct: Where Brahim does buy carpets?",
+                "prompt": "Game challenge — Correct: Where Brahim does buy carpets?",
                 "answer": "Where does Brahim buy carpets?",
                 "accepted_answers": [
                   "Where does Brahim buy carpets?"
                 ]
               },
               {
-                "prompt": "Correct: Does Sonia goes to school?",
+                "prompt": "Game challenge — Correct: Does Sonia goes to school?",
                 "answer": "Does Sonia go to school?",
                 "accepted_answers": [
                   "Does Sonia go to school?"
                 ]
               },
               {
-                "prompt": "Correct: What they are doing?",
+                "prompt": "Game challenge — Correct: What they are doing?",
                 "answer": "What are they doing?",
                 "accepted_answers": [
                   "What are they doing?"
                 ]
               },
               {
-                "prompt": "Correct: Which language you can speak?",
+                "prompt": "Game challenge — Correct: Which language you can speak?",
                 "answer": "Which language can you speak?",
                 "accepted_answers": [
                   "Which language can you speak?"
@@ -1419,7 +1397,9 @@
             ]
           }
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "curriculum",
@@ -1445,9 +1425,8 @@
           "id": "g1",
           "type": "matching",
           "title": "Build the Adjective",
-          "title_ar": "",
           "instruction": "Match each base word with its adjective.",
-          "instruction_ar": "",
+          "instruction_ar": "طابق كل عنصر بما يناسبه اعتمادًا على محتوى الدرس.",
           "engine": "matching",
           "play_data": {
             "pairs": [
@@ -1482,9 +1461,8 @@
           "id": "g2",
           "type": "classification",
           "title": "Which Negative Prefix?",
-          "title_ar": "",
           "instruction": "Classify each opposite under the prefix used to form it.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -1539,14 +1517,13 @@
           "id": "g3",
           "type": "multiple_choice",
           "title": "Adjective in Context",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Rosa doesn't show any nervousness. She is ___.",
+                "prompt": "Choose the option that correctly completes this sentence: Rosa doesn't show any nervousness. She is ___.",
                 "options": [
                   "calm",
                   "nervous",
@@ -1555,7 +1532,7 @@
                 "answer": "calm"
               },
               {
-                "prompt": "Brahem always arrives at the right time. He is ___.",
+                "prompt": "Choose the option that correctly completes this sentence: Brahem always arrives at the right time. He is ___.",
                 "options": [
                   "punctual",
                   "curious",
@@ -1564,7 +1541,7 @@
                 "answer": "punctual"
               },
               {
-                "prompt": "My friend enjoys meeting and talking to other people. He is ___.",
+                "prompt": "Choose the option that correctly completes this sentence: My friend enjoys meeting and talking to other people. He is ___.",
                 "options": [
                   "sociable",
                   "shy",
@@ -1573,7 +1550,7 @@
                 "answer": "sociable"
               },
               {
-                "prompt": "Lisa's room has clothes and books everywhere. It is ___.",
+                "prompt": "Choose the option that correctly completes this sentence: Lisa's room has clothes and books everywhere. It is ___.",
                 "options": [
                   "messy",
                   "tidy",
@@ -1588,9 +1565,8 @@
           "id": "g4",
           "type": "matching",
           "title": "Find the Opposite",
-          "title_ar": "",
           "instruction": "Match each adjective with its correct opposite.",
-          "instruction_ar": "",
+          "instruction_ar": "طابق كل عنصر بما يناسبه اعتمادًا على محتوى الدرس.",
           "engine": "matching",
           "play_data": {
             "pairs": [
@@ -1625,42 +1601,41 @@
           "id": "g5",
           "type": "fill_in_the_blank",
           "title": "Complete with an Adjective",
-          "title_ar": "",
           "instruction": "Complete each item with the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
           "engine": "fill",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Sami is always ___ to people. (kind)",
+                "prompt": "Choose the option that correctly completes this sentence: Sami is always ___ to people. (kind)",
                 "answer": "kind",
                 "accepted_answers": [
                   "kind"
                 ]
               },
               {
-                "prompt": "___ is the opposite of careful.",
+                "prompt": "Choose the option that correctly completes this sentence: ___ is the opposite of careful.",
                 "answer": "careless",
                 "accepted_answers": [
                   "careless"
                 ]
               },
               {
-                "prompt": "Jane respects all the people. She is ___.",
+                "prompt": "Choose the option that correctly completes this sentence: Jane respects all the people. She is ___.",
                 "answer": "respectful",
                 "accepted_answers": [
                   "respectful"
                 ]
               },
               {
-                "prompt": "Soumia always keeps her room ___.",
+                "prompt": "Choose the option that correctly completes this sentence: Soumia always keeps her room ___.",
                 "answer": "tidy",
                 "accepted_answers": [
                   "tidy"
                 ]
               },
               {
-                "prompt": "A person who wants to know and learn new things is ___.",
+                "prompt": "Choose the option that correctly completes this sentence: A person who wants to know and learn new things is ___.",
                 "answer": "curious",
                 "accepted_answers": [
                   "curious"
@@ -1673,9 +1648,8 @@
           "id": "g6",
           "type": "spelling",
           "title": "Word Factory",
-          "title_ar": "",
           "instruction": "Write the correct word or form.",
-          "instruction_ar": "",
+          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
           "engine": "fill",
           "play_data": {
             "rounds": [
@@ -1728,9 +1702,8 @@
           "id": "g7",
           "type": "true_false",
           "title": "Adjective Rules",
-          "title_ar": "",
-          "instruction": "Read each statement and decide whether it is true or false.",
-          "instruction_ar": "",
+          "instruction": "Read each statement and decide whether it is true or false. Complete it as a game challenge.",
+          "instruction_ar": "حدد إن كانت العبارة صحيحة أم خاطئة اعتمادًا على الدرس.",
           "engine": "true_false",
           "play_data": {
             "rounds": [
@@ -1757,7 +1730,9 @@
             ]
           }
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "curriculum",
@@ -1782,14 +1757,13 @@
           "id": "g1",
           "type": "multiple_choice",
           "title": "Can or Can't Sound?",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "In the question “Can Lina play tennis?”, how is “can” normally pronounced?",
+                "prompt": "Game challenge — In the question “Can Lina play tennis?”, how is “can” normally pronounced?",
                 "options": [
                   "/kən/",
                   "/kæn/",
@@ -1798,7 +1772,7 @@
                 "answer": "/kən/"
               },
               {
-                "prompt": "In “Yes, Lina can.”, how is “can” pronounced?",
+                "prompt": "Game challenge — In “Yes, Lina can.”, how is “can” pronounced?",
                 "options": [
                   "/kən/",
                   "/kæn/",
@@ -1807,7 +1781,7 @@
                 "answer": "/kæn/"
               },
               {
-                "prompt": "In “Lina can play tennis.”, how is “can” normally pronounced?",
+                "prompt": "Game challenge — In “Lina can play tennis.”, how is “can” normally pronounced?",
                 "options": [
                   "/kən/",
                   "/kæn/",
@@ -1816,7 +1790,7 @@
                 "answer": "/kən/"
               },
               {
-                "prompt": "In “No, Lina can't.”, which pronunciation is correct?",
+                "prompt": "Game challenge — In “No, Lina can't.”, which pronunciation is correct?",
                 "options": [
                   "/kən/",
                   "/kæn/",
@@ -1831,9 +1805,8 @@
           "id": "g2",
           "type": "classification",
           "title": "Short or Long Vowel?",
-          "title_ar": "",
           "instruction": "Put each word under its target vowel sound.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -1885,9 +1858,8 @@
           "id": "g3",
           "type": "matching",
           "title": "Vowel Sound Match",
-          "title_ar": "",
           "instruction": "Match each word with its vowel sound.",
-          "instruction_ar": "",
+          "instruction_ar": "طابق كل عنصر بما يناسبه اعتمادًا على محتوى الدرس.",
           "engine": "matching",
           "play_data": {
             "pairs": [
@@ -1926,9 +1898,8 @@
           "id": "g4",
           "type": "classification",
           "title": "Final -s Sound Sort",
-          "title_ar": "",
           "instruction": "Classify each word according to the pronunciation of final -s.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -1992,14 +1963,13 @@
           "id": "g5",
           "type": "multiple_choice",
           "title": "Hear the Final -s",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "What is the final -s sound in “books”?",
+                "prompt": "Choose the answer supported by the target text or language in this round.",
                 "options": [
                   "/s/",
                   "/z/",
@@ -2008,7 +1978,7 @@
                 "answer": "/s/"
               },
               {
-                "prompt": "What is the final -s sound in “plays”?",
+                "prompt": "Choose the answer supported by the target text or language in this round.",
                 "options": [
                   "/s/",
                   "/z/",
@@ -2017,7 +1987,7 @@
                 "answer": "/z/"
               },
               {
-                "prompt": "What is the final -s sound in “prices”?",
+                "prompt": "Choose the answer supported by the target text or language in this round.",
                 "options": [
                   "/s/",
                   "/z/",
@@ -2026,7 +1996,7 @@
                 "answer": "/ɪz/"
               },
               {
-                "prompt": "What is the final -s sound in “reads”?",
+                "prompt": "Choose the answer supported by the target text or language in this round.",
                 "options": [
                   "/s/",
                   "/z/",
@@ -2059,9 +2029,8 @@
           "id": "g6",
           "type": "true_false",
           "title": "Pronunciation Rules",
-          "title_ar": "",
-          "instruction": "Read each statement and decide whether it is true or false.",
-          "instruction_ar": "",
+          "instruction": "Read each statement and decide whether it is true or false. Complete it as a game challenge.",
+          "instruction_ar": "حدد إن كانت العبارة صحيحة أم خاطئة اعتمادًا على الدرس.",
           "engine": "true_false",
           "play_data": {
             "rounds": [
@@ -2088,7 +2057,9 @@
             ]
           }
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "curriculum",
@@ -2114,14 +2085,13 @@
           "id": "g1",
           "type": "multiple_choice",
           "title": "Read the Evidence",
-          "title_ar": "",
           "instruction": "Read the shared text and classify each statement as True, False or Not mentioned.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Maya is an American television presenter.",
+                "prompt": "Game challenge — Maya is an American television presenter.",
                 "options": [
                   "True",
                   "False",
@@ -2130,7 +2100,7 @@
                 "answer": "True"
               },
               {
-                "prompt": "Millions of viewers follow her programme.",
+                "prompt": "Game challenge — Millions of viewers follow her programme.",
                 "options": [
                   "True",
                   "False",
@@ -2139,7 +2109,7 @@
                 "answer": "True"
               },
               {
-                "prompt": "Maya came from a wealthy family.",
+                "prompt": "Game challenge — Maya came from a wealthy family.",
                 "options": [
                   "True",
                   "False",
@@ -2148,7 +2118,7 @@
                 "answer": "False"
               },
               {
-                "prompt": "Maya learned to ride a bicycle at the age of ten.",
+                "prompt": "Game challenge — Maya learned to ride a bicycle at the age of ten.",
                 "options": [
                   "True",
                   "False",
@@ -2157,7 +2127,7 @@
                 "answer": "Not mentioned"
               },
               {
-                "prompt": "She studied communication at university.",
+                "prompt": "Game challenge — She studied communication at university.",
                 "options": [
                   "True",
                   "False",
@@ -2172,14 +2142,13 @@
           "id": "g2",
           "type": "multiple_choice",
           "title": "Find It in the Text",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Where does Maya live?",
+                "prompt": "Choose the place that matches the lesson information.",
                 "options": [
                   "Los Angeles",
                   "Chicago",
@@ -2188,7 +2157,7 @@
                 "answer": "Los Angeles"
               },
               {
-                "prompt": "Who did Maya spend much of her childhood with?",
+                "prompt": "Identify the person that matches the lesson information.",
                 "options": [
                   "Her grandmother",
                   "Her teacher",
@@ -2197,7 +2166,7 @@
                 "answer": "Her grandmother"
               },
               {
-                "prompt": "What did she receive at eighteen?",
+                "prompt": "Choose the answer supported by the target text or language in this round.",
                 "options": [
                   "Financial help for university",
                   "A new bicycle",
@@ -2206,7 +2175,7 @@
                 "answer": "Financial help for university"
               },
               {
-                "prompt": "What did she study?",
+                "prompt": "Choose the answer supported by the target text or language in this round.",
                 "options": [
                   "Communication",
                   "Medicine",
@@ -2230,9 +2199,8 @@
           "id": "g3",
           "type": "matching",
           "title": "Lexis in Context",
-          "title_ar": "",
           "instruction": "Match each word with its closest meaning or opposite as requested.",
-          "instruction_ar": "",
+          "instruction_ar": "طابق كل عنصر بما يناسبه اعتمادًا على محتوى الدرس.",
           "engine": "matching",
           "play_data": {
             "pairs": [
@@ -2259,35 +2227,34 @@
           "id": "g4",
           "type": "error_recognition",
           "title": "Repair the Sentence",
-          "title_ar": "",
           "instruction": "Find the mistake and write the correct form.",
-          "instruction_ar": "",
+          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
           "engine": "fill",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Correct the mistake: Maya work in the media.",
+                "prompt": "Find and repair the error in this sentence: Maya work in the media.",
                 "answer": "Maya works in the media.",
                 "accepted_answers": [
                   "Maya works in the media."
                 ]
               },
               {
-                "prompt": "Correct the mistake: She are a clever person.",
+                "prompt": "Find and repair the error in this sentence: She are a clever person.",
                 "answer": "She is a clever person.",
                 "accepted_answers": [
                   "She is a clever person."
                 ]
               },
               {
-                "prompt": "Correct the mistake: She study communication.",
+                "prompt": "Find and repair the error in this sentence: She study communication.",
                 "answer": "She studies communication.",
                 "accepted_answers": [
                   "She studies communication."
                 ]
               },
               {
-                "prompt": "Correct the mistake: Maya can reads well.",
+                "prompt": "Find and repair the error in this sentence: Maya can reads well.",
                 "answer": "Maya can read well.",
                 "accepted_answers": [
                   "Maya can read well."
@@ -2300,9 +2267,8 @@
           "id": "g5",
           "type": "classification",
           "title": "Vowel Sound Review",
-          "title_ar": "",
           "instruction": "Classify each word according to the target vowel sound.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -2338,9 +2304,8 @@
           "id": "g6",
           "type": "open_response",
           "title": "Build Your Profile",
-          "title_ar": "",
           "instruction": "Choose one item from each category, then use the sentence frames to build a short self-description.",
-          "instruction_ar": "",
+          "instruction_ar": "قدّم إجابة قصيرة تستعمل فيها ما تعلمته في الدرس.",
           "engine": "open_response",
           "play_data": {
             "prompt": "Choose one item from each category, then use the sentence frames to build a short self-description.",
@@ -2351,9 +2316,8 @@
           "id": "g7",
           "type": "sentence_ordering",
           "title": "Profile Sentence Builder",
-          "title_ar": "",
           "instruction": "Put the parts in the correct order.",
-          "instruction_ar": "",
+          "instruction_ar": "رتّب العناصر للحصول على الجملة أو التسلسل الصحيح.",
           "engine": "order",
           "play_data": {
             "rounds": [
@@ -2395,7 +2359,9 @@
             ]
           }
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "curriculum",
@@ -2422,9 +2388,8 @@
           "id": "g1",
           "type": "matching",
           "title": "Regular Past Builder",
-          "title_ar": "",
           "instruction": "Match each base verb with its past form.",
-          "instruction_ar": "",
+          "instruction_ar": "طابق كل عنصر بما يناسبه اعتمادًا على محتوى الدرس.",
           "engine": "matching",
           "play_data": {
             "pairs": [
@@ -2463,9 +2428,8 @@
           "id": "g2",
           "type": "classification",
           "title": "Regular or Irregular?",
-          "title_ar": "",
           "instruction": "Put each item in the correct category.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -2512,14 +2476,13 @@
           "id": "g3",
           "type": "multiple_choice",
           "title": "Choose the Past Form",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Yesterday, Sara ___ a cake.",
+                "prompt": "Choose the option that correctly completes this sentence: Yesterday, Sara ___ a cake.",
                 "options": [
                   "make",
                   "made",
@@ -2528,7 +2491,7 @@
                 "answer": "made"
               },
               {
-                "prompt": "We ___ football last weekend.",
+                "prompt": "Choose the option that correctly completes this sentence: We ___ football last weekend.",
                 "options": [
                   "played",
                   "play",
@@ -2537,7 +2500,7 @@
                 "answer": "played"
               },
               {
-                "prompt": "My father ___ to work early yesterday.",
+                "prompt": "Choose the option that correctly completes this sentence: My father ___ to work early yesterday.",
                 "options": [
                   "drove",
                   "drived",
@@ -2546,7 +2509,7 @@
                 "answer": "drove"
               },
               {
-                "prompt": "They ___ some fruit two hours ago.",
+                "prompt": "Choose the option that correctly completes this sentence: They ___ some fruit two hours ago.",
                 "options": [
                   "bought",
                   "buyed",
@@ -2555,7 +2518,7 @@
                 "answer": "bought"
               },
               {
-                "prompt": "He ___ at home last night.",
+                "prompt": "Choose the option that correctly completes this sentence: He ___ at home last night.",
                 "options": [
                   "stayed",
                   "stay",
@@ -2570,42 +2533,41 @@
           "id": "g4",
           "type": "fill_in_the_blank",
           "title": "Didn't Do It",
-          "title_ar": "",
           "instruction": "Complete with didn't and the correct base verb.",
-          "instruction_ar": "",
+          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
           "engine": "fill",
           "play_data": {
             "rounds": [
               {
-                "prompt": "I ___ (cook) yesterday.",
+                "prompt": "Choose the option that correctly completes this sentence: I ___ (cook) yesterday.",
                 "answer": "didn't cook",
                 "accepted_answers": [
                   "didn't cook"
                 ]
               },
               {
-                "prompt": "She ___ (wear) the blue dress.",
+                "prompt": "Choose the option that correctly completes this sentence: She ___ (wear) the blue dress.",
                 "answer": "didn't wear",
                 "accepted_answers": [
                   "didn't wear"
                 ]
               },
               {
-                "prompt": "They ___ (go) to school yesterday.",
+                "prompt": "Choose the option that correctly completes this sentence: They ___ (go) to school yesterday.",
                 "answer": "didn't go",
                 "accepted_answers": [
                   "didn't go"
                 ]
               },
               {
-                "prompt": "We ___ (eat) at the restaurant.",
+                "prompt": "Choose the option that correctly completes this sentence: We ___ (eat) at the restaurant.",
                 "answer": "didn't eat",
                 "accepted_answers": [
                   "didn't eat"
                 ]
               },
               {
-                "prompt": "He ___ (buy) a new phone.",
+                "prompt": "Choose the option that correctly completes this sentence: He ___ (buy) a new phone.",
                 "answer": "didn't buy",
                 "accepted_answers": [
                   "didn't buy"
@@ -2618,9 +2580,8 @@
           "id": "g5",
           "type": "sentence_ordering",
           "title": "Build a Past Question",
-          "title_ar": "",
           "instruction": "Put the parts in the correct order.",
-          "instruction_ar": "",
+          "instruction_ar": "رتّب العناصر للحصول على الجملة أو التسلسل الصحيح.",
           "engine": "order",
           "play_data": {
             "rounds": [
@@ -2678,15 +2639,13 @@
         },
         {
           "id": "g6",
-          "type": "open_response",
+          "type": "guided_text_entry",
           "title": "Yesterday!",
-          "title_ar": "",
           "instruction": "Change each sentence to the past simple.",
-          "instruction_ar": "",
-          "engine": "open_response",
+          "instruction_ar": "قدّم إجابة قصيرة تستعمل فيها ما تعلمته في الدرس.",
+          "engine": "fill",
           "play_data": {
-            "prompt": "Change each sentence to the past simple.",
-            "items": [
+            "rounds": [
               {
                 "prompt": "I stay at home.",
                 "answer": "I stayed at home.",
@@ -2695,28 +2654,28 @@
                 ]
               },
               {
-                "prompt": "They play chess.",
+                "prompt": "Game challenge — They play chess.",
                 "answer": "They played chess.",
                 "accepted_answers": [
                   "They played chess."
                 ]
               },
               {
-                "prompt": "My mother has a red car.",
+                "prompt": "Game challenge — My mother has a red car.",
                 "answer": "My mother had a red car.",
                 "accepted_answers": [
                   "My mother had a red car."
                 ]
               },
               {
-                "prompt": "The father drives his son to school.",
+                "prompt": "Game challenge — The father drives his son to school.",
                 "answer": "The father drove his son to school.",
                 "accepted_answers": [
                   "The father drove his son to school."
                 ]
               },
               {
-                "prompt": "The children make a cake.",
+                "prompt": "Game challenge — The children make a cake.",
                 "answer": "The children made a cake.",
                 "accepted_answers": [
                   "The children made a cake."
@@ -2729,14 +2688,13 @@
           "id": "g7",
           "type": "multiple_choice",
           "title": "Past-Time Detective",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Choose a marker that clearly refers to the past.",
+                "prompt": "Game challenge — Choose a marker that clearly refers to the past.",
                 "options": [
                   "yesterday",
                   "tomorrow",
@@ -2745,7 +2703,7 @@
                 "answer": "yesterday"
               },
               {
-                "prompt": "Choose a past-time expression.",
+                "prompt": "Game challenge — Choose a past-time expression.",
                 "options": [
                   "last year",
                   "next year",
@@ -2754,7 +2712,7 @@
                 "answer": "last year"
               },
               {
-                "prompt": "Choose a past-time expression.",
+                "prompt": "Game challenge — Choose a past-time expression.",
                 "options": [
                   "two weeks ago",
                   "next week",
@@ -2769,9 +2727,8 @@
           "id": "g8",
           "type": "error_recognition",
           "title": "Fix the Past",
-          "title_ar": "",
           "instruction": "Find the mistake and write the correct form.",
-          "instruction_ar": "",
+          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
           "engine": "fill",
           "play_data": {
             "rounds": [
@@ -2813,7 +2770,9 @@
             ]
           }
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "curriculum",
@@ -2869,9 +2828,8 @@
           "id": "g1",
           "type": "matching",
           "title": "Complete the Sentence",
-          "title_ar": "",
           "instruction": "Match each item with its correct partner.",
-          "instruction_ar": "",
+          "instruction_ar": "طابق كل عنصر بما يناسبه اعتمادًا على محتوى الدرس.",
           "engine": "matching",
           "play_data": {
             "pairs": [
@@ -2898,14 +2856,13 @@
           "id": "g2",
           "type": "multiple_choice",
           "title": "Used To or Use To?",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "My father ___ walk to school when he was young.",
+                "prompt": "Choose the option that correctly completes this sentence: My father ___ walk to school when he was young.",
                 "options": [
                   "used to",
                   "use to",
@@ -2914,7 +2871,7 @@
                 "answer": "used to"
               },
               {
-                "prompt": "She didn't ___ wear glasses.",
+                "prompt": "Choose the option that correctly completes this sentence: She didn't ___ wear glasses.",
                 "options": [
                   "used to",
                   "use to",
@@ -2923,7 +2880,7 @@
                 "answer": "use to"
               },
               {
-                "prompt": "Did they ___ live on a farm?",
+                "prompt": "Choose the option that correctly completes this sentence: Did they ___ live on a farm?",
                 "options": [
                   "used to",
                   "use to",
@@ -2938,42 +2895,41 @@
           "id": "g3",
           "type": "fill_in_the_blank",
           "title": "Past Habits",
-          "title_ar": "",
           "instruction": "Complete each item with the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
           "engine": "fill",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Karim used to ___ unhealthy food.",
+                "prompt": "Choose the option that correctly completes this sentence: Karim used to ___ unhealthy food.",
                 "answer": "eat",
                 "accepted_answers": [
                   "eat"
                 ]
               },
               {
-                "prompt": "They used to ___ traditional clothes.",
+                "prompt": "Choose the option that correctly completes this sentence: They used to ___ traditional clothes.",
                 "answer": "wear",
                 "accepted_answers": [
                   "wear"
                 ]
               },
               {
-                "prompt": "Many people used to ___ in the countryside.",
+                "prompt": "Choose the option that correctly completes this sentence: Many people used to ___ in the countryside.",
                 "answer": "live",
                 "accepted_answers": [
                   "live"
                 ]
               },
               {
-                "prompt": "Cherif and Nacer used to ___ fishing.",
+                "prompt": "Choose the option that correctly completes this sentence: Cherif and Nacer used to ___ fishing.",
                 "answer": "go",
                 "accepted_answers": [
                   "go"
                 ]
               },
               {
-                "prompt": "Families used to ___ fewer modern devices.",
+                "prompt": "Choose the option that correctly completes this sentence: Families used to ___ fewer modern devices.",
                 "answer": "have",
                 "accepted_answers": [
                   "have"
@@ -2984,15 +2940,13 @@
         },
         {
           "id": "g4",
-          "type": "open_response",
+          "type": "guided_text_entry",
           "title": "Make It Negative",
-          "title_ar": "",
           "instruction": "Complete the task using the lesson language.",
-          "instruction_ar": "",
-          "engine": "open_response",
+          "instruction_ar": "قدّم إجابة قصيرة تستعمل فيها ما تعلمته في الدرس.",
+          "engine": "fill",
           "play_data": {
-            "prompt": "Complete the task using the lesson language.",
-            "items": [
+            "rounds": [
               {
                 "prompt": "Asma used to work hard.",
                 "answer": "Asma didn't use to work hard.",
@@ -3028,9 +2982,8 @@
           "id": "g5",
           "type": "sentence_ordering",
           "title": "Ask About the Past",
-          "title_ar": "",
           "instruction": "Put the parts in the correct order.",
-          "instruction_ar": "",
+          "instruction_ar": "رتّب العناصر للحصول على الجملة أو التسلسل الصحيح.",
           "engine": "order",
           "play_data": {
             "rounds": [
@@ -3078,9 +3031,8 @@
           "id": "g6",
           "type": "error_recognition",
           "title": "Fix the Structure",
-          "title_ar": "",
           "instruction": "Find the mistake and write the correct form.",
-          "instruction_ar": "",
+          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
           "engine": "fill",
           "play_data": {
             "rounds": [
@@ -3119,9 +3071,8 @@
           "id": "g7",
           "type": "classification",
           "title": "Affirmative, Negative or Question?",
-          "title_ar": "",
           "instruction": "Put each item in the correct category.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -3157,14 +3108,13 @@
           "id": "g8",
           "type": "listening_multiple_choice",
           "title": "Grandfather's Past",
-          "title_ar": "",
           "instruction": "Listen carefully, then choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "استمع جيدًا ثم أجب اعتمادًا على ما سمعت.",
           "engine": "listening",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Where did he use to live?",
+                "prompt": "Choose the place that matches the lesson information.",
                 "audio": "When my grandfather was young, he used to live in a small village. He used to walk to school. He didn't use to watch television every day.",
                 "options": [
                   "In a small village",
@@ -3174,7 +3124,7 @@
                 "answer": "In a small village"
               },
               {
-                "prompt": "How did he use to go to school?",
+                "prompt": "Game challenge — How did he use to go to school?",
                 "audio": "When my grandfather was young, he used to live in a small village. He used to walk to school. He didn't use to watch television every day.",
                 "options": [
                   "He walked",
@@ -3184,7 +3134,7 @@
                 "answer": "He walked"
               },
               {
-                "prompt": "Did he use to watch television every day?",
+                "prompt": "Game challenge — Did he use to watch television every day?",
                 "audio": "When my grandfather was young, he used to live in a small village. He used to walk to school. He didn't use to watch television every day.",
                 "options": [
                   "Yes, he did",
@@ -3195,7 +3145,9 @@
             ]
           }
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "curriculum",
@@ -3222,9 +3174,8 @@
           "id": "g1",
           "type": "sentence_ordering",
           "title": "Frequency Ladder",
-          "title_ar": "",
           "instruction": "Put the parts in the correct order.",
-          "instruction_ar": "",
+          "instruction_ar": "رتّب العناصر للحصول على الجملة أو التسلسل الصحيح.",
           "engine": "order",
           "play_data": {
             "rounds": [
@@ -3247,14 +3198,13 @@
           "id": "g2",
           "type": "multiple_choice",
           "title": "Choose the Position",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "She ___ drinks tea. (never)",
+                "prompt": "Choose the option that correctly completes this sentence: She ___ drinks tea. (never)",
                 "options": [
                   "never drinks",
                   "drinks never"
@@ -3262,7 +3212,7 @@
                 "answer": "never drinks"
               },
               {
-                "prompt": "He ___ late. (rarely / be)",
+                "prompt": "Choose the option that correctly completes this sentence: He ___ late. (rarely / be)",
                 "options": [
                   "rarely is",
                   "is rarely"
@@ -3270,7 +3220,7 @@
                 "answer": "is rarely"
               },
               {
-                "prompt": "They ___ football after school. (often / play)",
+                "prompt": "Choose the option that correctly completes this sentence: They ___ football after school. (often / play)",
                 "options": [
                   "often play",
                   "play often always"
@@ -3284,35 +3234,34 @@
           "id": "g3",
           "type": "fill_in_the_blank",
           "title": "Complete the Routine",
-          "title_ar": "",
           "instruction": "Complete each item with the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
           "engine": "fill",
           "play_data": {
             "rounds": [
               {
-                "prompt": "100%: I ___ arrive on time.",
+                "prompt": "Choose the option that correctly completes this sentence: 100%: I ___ arrive on time.",
                 "answer": "always",
                 "accepted_answers": [
                   "always"
                 ]
               },
               {
-                "prompt": "0%: We ___ go there.",
+                "prompt": "Choose the option that correctly completes this sentence: 0%: We ___ go there.",
                 "answer": "never",
                 "accepted_answers": [
                   "never"
                 ]
               },
               {
-                "prompt": "About 50%: They ___ walk to school.",
+                "prompt": "Choose the option that correctly completes this sentence: About 50%: They ___ walk to school.",
                 "answer": "sometimes",
                 "accepted_answers": [
                   "sometimes"
                 ]
               },
               {
-                "prompt": "Very infrequently: She ___ eats sweets.",
+                "prompt": "Choose the option that correctly completes this sentence: Very infrequently: She ___ eats sweets.",
                 "answer": "rarely",
                 "accepted_answers": [
                   "rarely"
@@ -3325,9 +3274,8 @@
           "id": "g4",
           "type": "classification",
           "title": "Adverb or Expression?",
-          "title_ar": "",
           "instruction": "Put each item in the correct category.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -3366,9 +3314,8 @@
           "id": "g5",
           "type": "sentence_ordering",
           "title": "Build the Question",
-          "title_ar": "",
           "instruction": "Put the parts in the correct order.",
-          "instruction_ar": "",
+          "instruction_ar": "رتّب العناصر للحصول على الجملة أو التسلسل الصحيح.",
           "engine": "order",
           "play_data": {
             "rounds": [
@@ -3413,15 +3360,13 @@
         },
         {
           "id": "g6",
-          "type": "open_response",
+          "type": "guided_text_entry",
           "title": "Ask How Often",
-          "title_ar": "",
           "instruction": "Complete the task using the lesson language.",
-          "instruction_ar": "",
-          "engine": "open_response",
+          "instruction_ar": "قدّم إجابة قصيرة تستعمل فيها ما تعلمته في الدرس.",
+          "engine": "fill",
           "play_data": {
-            "prompt": "Complete the task using the lesson language.",
-            "items": [
+            "rounds": [
               {
                 "prompt": "They sometimes play scrabble.",
                 "answer": "How often do they play scrabble?",
@@ -3457,14 +3402,13 @@
           "id": "g7",
           "type": "error_recognition",
           "title": "Fix the Frequency Sentence",
-          "title_ar": "",
           "instruction": "Find the mistake and write the correct form.",
-          "instruction_ar": "",
+          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
           "engine": "fill",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Correct the mistake: She drinks always milk.",
+                "prompt": "Find and repair the error in this sentence: She drinks always milk.",
                 "answer": "She always drinks milk.",
                 "accepted_answers": [
                   "She always drinks milk."
@@ -3497,15 +3441,14 @@
         {
           "id": "g8",
           "type": "listening_multiple_choice",
-          "title": "How Often Does Yanis...?",
-          "title_ar": "",
+          "title": "How Often Does Yanis.?",
           "instruction": "Listen carefully, then choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "استمع جيدًا ثم أجب اعتمادًا على ما سمعت.",
           "engine": "listening",
           "play_data": {
             "rounds": [
               {
-                "prompt": "How often does Yanis visit his grandparents?",
+                "prompt": "Game challenge — How often does Yanis visit his grandparents?",
                 "audio": "Yanis usually walks to school. He often plays football after school. He visits his grandparents once a week. He rarely eats sweets.",
                 "options": [
                   "Once a week",
@@ -3515,7 +3458,7 @@
                 "answer": "Once a week"
               },
               {
-                "prompt": "What does he often do?",
+                "prompt": "Choose the answer supported by the target text or language in this round.",
                 "audio": "Yanis usually walks to school. He often plays football after school. He visits his grandparents once a week. He rarely eats sweets.",
                 "options": [
                   "Play football",
@@ -3525,7 +3468,7 @@
                 "answer": "Play football"
               },
               {
-                "prompt": "How often does he eat sweets?",
+                "prompt": "Game challenge — How often does he eat sweets?",
                 "audio": "Yanis usually walks to school. He often plays football after school. He visits his grandparents once a week. He rarely eats sweets.",
                 "options": [
                   "Rarely",
@@ -3537,7 +3480,9 @@
             ]
           }
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "curriculum",
@@ -3681,14 +3626,13 @@
           "id": "g1",
           "type": "multiple_choice",
           "title": "Of, In or With?",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "The chairs are made ___ wood.",
+                "prompt": "Choose the option that correctly completes this sentence: The chairs are made ___ wood.",
                 "options": [
                   "of",
                   "in",
@@ -3697,7 +3641,7 @@
                 "answer": "of"
               },
               {
-                "prompt": "This kachabia is made ___ Laghouat.",
+                "prompt": "Choose the option that correctly completes this sentence: This kachabia is made ___ Laghouat.",
                 "options": [
                   "of",
                   "in",
@@ -3706,7 +3650,7 @@
                 "answer": "in"
               },
               {
-                "prompt": "This cake is made ___ eggs and flour.",
+                "prompt": "Choose the option that correctly completes this sentence: This cake is made ___ eggs and flour.",
                 "options": [
                   "of",
                   "in",
@@ -3715,7 +3659,7 @@
                 "answer": "with"
               },
               {
-                "prompt": "Where is the car made ___?",
+                "prompt": "Choose the option that correctly completes this sentence: Where is the car made ___?",
                 "options": [
                   "of",
                   "in",
@@ -3730,9 +3674,8 @@
           "id": "g2",
           "type": "classification",
           "title": "Material, Place or Ingredient?",
-          "title_ar": "",
           "instruction": "Put each item in the correct category.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -3780,9 +3723,8 @@
           "id": "g3",
           "type": "matching",
           "title": "Match Product and Description",
-          "title_ar": "",
           "instruction": "Match each item with its correct partner.",
-          "instruction_ar": "",
+          "instruction_ar": "طابق كل عنصر بما يناسبه اعتمادًا على محتوى الدرس.",
           "engine": "matching",
           "play_data": {
             "pairs": [
@@ -3817,9 +3759,8 @@
           "id": "g4",
           "type": "sentence_ordering",
           "title": "Build the Sentence",
-          "title_ar": "",
           "instruction": "Put the parts in the correct order.",
-          "instruction_ar": "",
+          "instruction_ar": "رتّب العناصر للحصول على الجملة أو التسلسل الصحيح.",
           "engine": "order",
           "play_data": {
             "rounds": [
@@ -3866,42 +3807,41 @@
           "id": "g5",
           "type": "fill_in_the_blank",
           "title": "Complete the Product Facts",
-          "title_ar": "",
           "instruction": "Complete each item with the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
           "engine": "fill",
           "play_data": {
             "rounds": [
               {
-                "prompt": "The dress is made ___ silk.",
+                "prompt": "Choose the option that correctly completes this sentence: The dress is made ___ silk.",
                 "answer": "of",
                 "accepted_answers": [
                   "of"
                 ]
               },
               {
-                "prompt": "The dress is made ___ Oran.",
+                "prompt": "Choose the option that correctly completes this sentence: The dress is made ___ Oran.",
                 "answer": "in",
                 "accepted_answers": [
                   "in"
                 ]
               },
               {
-                "prompt": "The bread is made ___ semolina.",
+                "prompt": "Choose the option that correctly completes this sentence: The bread is made ___ semolina.",
                 "answer": "with",
                 "accepted_answers": [
                   "with"
                 ]
               },
               {
-                "prompt": "The box is made ___ cardboard.",
+                "prompt": "Choose the option that correctly completes this sentence: The box is made ___ cardboard.",
                 "answer": "of",
                 "accepted_answers": [
                   "of"
                 ]
               },
               {
-                "prompt": "The cupboard is made ___ Algeria.",
+                "prompt": "Choose the option that correctly completes this sentence: The cupboard is made ___ Algeria.",
                 "answer": "in",
                 "accepted_answers": [
                   "in"
@@ -3914,9 +3854,8 @@
           "id": "g6",
           "type": "error_recognition",
           "title": "Repair the Sentence",
-          "title_ar": "",
           "instruction": "Find the mistake and write the correct form.",
-          "instruction_ar": "",
+          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
           "engine": "fill",
           "play_data": {
             "rounds": [
@@ -3953,15 +3892,13 @@
         },
         {
           "id": "g7",
-          "type": "open_response",
+          "type": "guided_text_entry",
           "title": "Product Detective",
-          "title_ar": "",
           "instruction": "Complete the task using the lesson language.",
-          "instruction_ar": "",
-          "engine": "open_response",
+          "instruction_ar": "قدّم إجابة قصيرة تستعمل فيها ما تعلمته في الدرس.",
+          "engine": "fill",
           "play_data": {
-            "prompt": "Complete the task using the lesson language.",
-            "items": [
+            "rounds": [
               {
                 "question": "What is the toy made of?",
                 "answer": "It is made of plastic.",
@@ -3990,14 +3927,13 @@
           "id": "g8",
           "type": "listening_multiple_choice",
           "title": "Listen and Choose",
-          "title_ar": "",
           "instruction": "Listen carefully, then choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "استمع جيدًا ثم أجب اعتمادًا على ما سمعت.",
           "engine": "listening",
           "play_data": {
             "rounds": [
               {
-                "prompt": "What is the table made of?",
+                "prompt": "Choose the answer supported by the target text or language in this round.",
                 "audio": "This table is made of wood. These biscuits are made with flour and chocolate. This carpet is made in Ghardaia.",
                 "options": [
                   "wood",
@@ -4007,7 +3943,7 @@
                 "answer": "wood"
               },
               {
-                "prompt": "What are the biscuits made with?",
+                "prompt": "Choose the answer supported by the target text or language in this round.",
                 "audio": "This table is made of wood. These biscuits are made with flour and chocolate. This carpet is made in Ghardaia.",
                 "options": [
                   "flour and chocolate",
@@ -4017,7 +3953,7 @@
                 "answer": "flour and chocolate"
               },
               {
-                "prompt": "Where is the carpet made?",
+                "prompt": "Choose the place that matches the lesson information.",
                 "audio": "This table is made of wood. These biscuits are made with flour and chocolate. This carpet is made in Ghardaia.",
                 "options": [
                   "Ghardaia",
@@ -4029,7 +3965,9 @@
             ]
           }
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "curriculum",
@@ -4056,9 +3994,8 @@
           "id": "g1",
           "type": "classification",
           "title": "Short or Long?",
-          "title_ar": "",
           "instruction": "Put each item in the correct category.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -4097,9 +4034,8 @@
           "id": "g2",
           "type": "classification",
           "title": "Find the Vowel Sound",
-          "title_ar": "",
           "instruction": "Put each item in the correct category.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -4139,9 +4075,8 @@
           "id": "g3",
           "type": "classification",
           "title": "Schwa or Long ER?",
-          "title_ar": "",
           "instruction": "Put each item in the correct category.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -4180,9 +4115,8 @@
           "id": "g4",
           "type": "matching",
           "title": "Silent Letter Match",
-          "title_ar": "",
           "instruction": "Match each item with its correct partner.",
-          "instruction_ar": "",
+          "instruction_ar": "طابق كل عنصر بما يناسبه اعتمادًا على محتوى الدرس.",
           "engine": "matching",
           "play_data": {
             "pairs": [
@@ -4225,9 +4159,8 @@
           "id": "g5",
           "type": "multiple_choice",
           "title": "Which Letter Is Silent?",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
@@ -4283,9 +4216,8 @@
           "id": "g6",
           "type": "multiple_choice",
           "title": "Silent or Pronounced?",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
@@ -4328,9 +4260,8 @@
           "id": "g7",
           "type": "multiple_choice",
           "title": "Sound Detective",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
@@ -4369,9 +4300,8 @@
           "id": "g8",
           "type": "classification",
           "title": "Listen and Sort",
-          "title_ar": "",
           "instruction": "Listen carefully, then choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -4452,7 +4382,9 @@
             ]
           }
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "curriculum",
@@ -4479,9 +4411,8 @@
           "id": "g1",
           "type": "classification",
           "title": "Past or Present?",
-          "title_ar": "",
           "instruction": "Put each item in the correct category.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -4520,9 +4451,8 @@
           "id": "g2",
           "type": "matching",
           "title": "Lifestyle Match",
-          "title_ar": "",
           "instruction": "Match each item with its correct partner.",
-          "instruction_ar": "",
+          "instruction_ar": "طابق كل عنصر بما يناسبه اعتمادًا على محتوى الدرس.",
           "engine": "matching",
           "play_data": {
             "pairs": [
@@ -4553,14 +4483,13 @@
           "id": "g3",
           "type": "multiple_choice",
           "title": "Reading Detective",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Why did many people produce their own food?",
+                "prompt": "Choose the reason supported by the lesson information.",
                 "options": [
                   "They farmed their land.",
                   "They travelled by plane.",
@@ -4569,7 +4498,7 @@
                 "answer": "They farmed their land."
               },
               {
-                "prompt": "Which belongs mainly to modern transport in the lesson?",
+                "prompt": "Select the option that best matches the lesson evidence.",
                 "options": [
                   "coach",
                   "plane",
@@ -4578,7 +4507,7 @@
                 "answer": "plane"
               },
               {
-                "prompt": "What has made many daily tasks easier?",
+                "prompt": "Choose the answer supported by the target text or language in this round.",
                 "options": [
                   "technology",
                   "junk food",
@@ -4593,9 +4522,8 @@
           "id": "g4",
           "type": "matching",
           "title": "Opposite Hunt",
-          "title_ar": "",
           "instruction": "Match each item with its correct partner.",
-          "instruction_ar": "",
+          "instruction_ar": "طابق كل عنصر بما يناسبه اعتمادًا على محتوى الدرس.",
           "engine": "matching",
           "play_data": {
             "pairs": [
@@ -4622,28 +4550,27 @@
           "id": "g5",
           "type": "fill_in_the_blank",
           "title": "Past Simple Repair",
-          "title_ar": "",
           "instruction": "Complete each item with the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
           "engine": "fill",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Peter ___ Algeria three years ago. (visit)",
+                "prompt": "Choose the option that correctly completes this sentence: Peter ___ Algeria three years ago. (visit)",
                 "answer": "visited",
                 "accepted_answers": [
                   "visited"
                 ]
               },
               {
-                "prompt": "They ___ play baseball when they were young. (not use to)",
+                "prompt": "Choose the option that correctly completes this sentence: They ___ play baseball when they were young. (not use to)",
                 "answer": "didn't use to",
                 "accepted_answers": [
                   "didn't use to"
                 ]
               },
               {
-                "prompt": "Grandma ___ delicious cookies yesterday. (make)",
+                "prompt": "Choose the option that correctly completes this sentence: Grandma ___ delicious cookies yesterday. (make)",
                 "answer": "made",
                 "accepted_answers": [
                   "made"
@@ -4656,9 +4583,8 @@
           "id": "g6",
           "type": "classification",
           "title": "Final S Sound",
-          "title_ar": "",
           "instruction": "Put each item in the correct category.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -4690,9 +4616,8 @@
           "id": "g7",
           "type": "sentence_ordering",
           "title": "Build the Comparison",
-          "title_ar": "",
           "instruction": "Put the parts in the correct order.",
-          "instruction_ar": "",
+          "instruction_ar": "رتّب العناصر للحصول على الجملة أو التسلسل الصحيح.",
           "engine": "order",
           "play_data": {
             "rounds": [
@@ -4723,9 +4648,8 @@
           "id": "g8",
           "type": "true_false",
           "title": "Life Then and Now",
-          "title_ar": "",
-          "instruction": "Read each statement and decide whether it is true or false.",
-          "instruction_ar": "",
+          "instruction": "Read each statement and decide whether it is true or false. Complete it as a game challenge.",
+          "instruction_ar": "حدد إن كانت العبارة صحيحة أم خاطئة اعتمادًا على الدرس.",
           "engine": "true_false",
           "play_data": {
             "rounds": [
@@ -4748,7 +4672,9 @@
             ]
           }
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "curriculum",
@@ -4772,14 +4698,13 @@
           "id": "was_or_were",
           "type": "multiple_choice",
           "title": "Was or Were?",
-          "title_ar": "",
           "instruction": "Choose the correct auxiliary.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "The scientist ___ working.",
+                "prompt": "Choose the option that correctly completes this sentence: The scientist ___ working.",
                 "options": [
                   "was",
                   "were"
@@ -4787,7 +4712,7 @@
                 "answer": "was"
               },
               {
-                "prompt": "The pupils ___ listening.",
+                "prompt": "Choose the option that correctly completes this sentence: The pupils ___ listening.",
                 "options": [
                   "was",
                   "were"
@@ -4803,7 +4728,7 @@
                 "answer": "was"
               },
               {
-                "prompt": "You ___ using the computer.",
+                "prompt": "Choose the option that correctly completes this sentence: You ___ using the computer.",
                 "options": [
                   "was",
                   "were"
@@ -4811,7 +4736,7 @@
                 "answer": "were"
               },
               {
-                "prompt": "Sara and Lina ___ studying.",
+                "prompt": "Choose the option that correctly completes this sentence: Sara and Lina ___ studying.",
                 "options": [
                   "was",
                   "were"
@@ -4825,9 +4750,8 @@
           "id": "build_sentence",
           "type": "sentence_ordering",
           "title": "Sentence Builder",
-          "title_ar": "",
           "instruction": "Put the words in the correct order.",
-          "instruction_ar": "",
+          "instruction_ar": "رتّب العناصر للحصول على الجملة أو التسلسل الصحيح.",
           "engine": "order",
           "play_data": {
             "rounds": [
@@ -4878,9 +4802,8 @@
           "id": "ing_match",
           "type": "matching",
           "title": "Verb-ing Match",
-          "title_ar": "",
           "instruction": "Match each verb with its -ing form.",
-          "instruction_ar": "",
+          "instruction_ar": "طابق كل عنصر بما يناسبه اعتمادًا على محتوى الدرس.",
           "engine": "matching",
           "play_data": {
             "pairs": [
@@ -4915,9 +4838,8 @@
           "id": "past_continuous_detective",
           "type": "true_false",
           "title": "Past Continuous Detective",
-          "title_ar": "",
-          "instruction": "Decide whether each sentence is correctly formed.",
-          "instruction_ar": "",
+          "instruction": "Decide whether each sentence is correctly formed. Complete it as a game challenge.",
+          "instruction_ar": "حدد إن كانت العبارة صحيحة أم خاطئة اعتمادًا على الدرس.",
           "engine": "true_false",
           "play_data": {
             "rounds": [
@@ -4948,42 +4870,41 @@
           "id": "time_machine",
           "type": "fill_in_the_blank",
           "title": "What Were They Doing?",
-          "title_ar": "",
           "instruction": "Complete each sentence in the past continuous.",
-          "instruction_ar": "",
+          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
           "engine": "fill",
           "play_data": {
             "rounds": [
               {
-                "prompt": "At 6 yesterday, I ___ (revise).",
+                "prompt": "Choose the option that correctly completes this sentence: At 6 yesterday, I ___ (revise).",
                 "answer": "was revising",
                 "accepted_answers": [
                   "was revising"
                 ]
               },
               {
-                "prompt": "The children ___ (play) at that time.",
+                "prompt": "Choose the option that correctly completes this sentence: The children ___ (play) at that time.",
                 "answer": "were playing",
                 "accepted_answers": [
                   "were playing"
                 ]
               },
               {
-                "prompt": "My brother ___ not ___ (listen) to the radio.",
+                "prompt": "Choose the option that correctly completes this sentence: My brother ___ not ___ (listen) to the radio.",
                 "answer": "was not listening",
                 "accepted_answers": [
                   "was not listening"
                 ]
               },
               {
-                "prompt": "___ they ___ (cycle) yesterday afternoon?",
+                "prompt": "Choose the option that correctly completes this sentence: ___ they ___ (cycle) yesterday afternoon?",
                 "answer": "Were they cycling",
                 "accepted_answers": [
                   "Were they cycling"
                 ]
               },
               {
-                "prompt": "The teacher ___ (give) a lesson at ten.",
+                "prompt": "Choose the option that correctly completes this sentence: The teacher ___ (give) a lesson at ten.",
                 "answer": "was giving",
                 "accepted_answers": [
                   "was giving"
@@ -4992,7 +4913,9 @@
             ]
           }
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "curriculum",
@@ -5016,14 +4939,13 @@
           "id": "can_or_may",
           "type": "multiple_choice",
           "title": "Can or May?",
-          "title_ar": "",
           "instruction": "Choose the most suitable modal for the situation.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "You ask your close friend for help.",
+                "prompt": "Game challenge — You ask your close friend for help.",
                 "options": [
                   "Can",
                   "May"
@@ -5031,7 +4953,7 @@
                 "answer": "Can"
               },
               {
-                "prompt": "A pupil politely asks the teacher for permission to leave.",
+                "prompt": "Game challenge — A pupil politely asks the teacher for permission to leave.",
                 "options": [
                   "Can",
                   "May"
@@ -5039,7 +4961,7 @@
                 "answer": "May"
               },
               {
-                "prompt": "You ask your brother to close the door.",
+                "prompt": "Game challenge — You ask your brother to close the door.",
                 "options": [
                   "Can",
                   "May"
@@ -5047,7 +4969,7 @@
                 "answer": "Can"
               },
               {
-                "prompt": "You politely ask to speak to a teacher.",
+                "prompt": "Game challenge — You politely ask to speak to a teacher.",
                 "options": [
                   "Can",
                   "May"
@@ -5061,9 +4983,8 @@
           "id": "request_match",
           "type": "matching",
           "title": "Request Match",
-          "title_ar": "",
           "instruction": "Match each situation with the correct request.",
-          "instruction_ar": "",
+          "instruction_ar": "طابق كل عنصر بما يناسبه اعتمادًا على محتوى الدرس.",
           "engine": "matching",
           "play_data": {
             "pairs": [
@@ -5090,9 +5011,8 @@
           "id": "request_builder",
           "type": "sentence_ordering",
           "title": "Request Builder",
-          "title_ar": "",
           "instruction": "Put the words in the correct order.",
-          "instruction_ar": "",
+          "instruction_ar": "رتّب العناصر للحصول على الجملة أو التسلسل الصحيح.",
           "engine": "order",
           "play_data": {
             "rounds": [
@@ -5149,42 +5069,41 @@
           "id": "i_or_you",
           "type": "fill_in_the_blank",
           "title": "I or You?",
-          "title_ar": "",
           "instruction": "Complete each request with I or you.",
-          "instruction_ar": "",
+          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
           "engine": "fill",
           "play_data": {
             "rounds": [
               {
-                "prompt": "May ___ speak to the teacher, please?",
+                "prompt": "Choose the option that correctly completes this sentence: May ___ speak to the teacher, please?",
                 "answer": "I",
                 "accepted_answers": [
                   "I"
                 ]
               },
               {
-                "prompt": "Can ___ help me with this exercise?",
+                "prompt": "Choose the option that correctly completes this sentence: Can ___ help me with this exercise?",
                 "answer": "you",
                 "accepted_answers": [
                   "you"
                 ]
               },
               {
-                "prompt": "May ___ take a message?",
+                "prompt": "Choose the option that correctly completes this sentence: May ___ take a message?",
                 "answer": "I",
                 "accepted_answers": [
                   "I"
                 ]
               },
               {
-                "prompt": "Can ___ tell me the time?",
+                "prompt": "Choose the option that correctly completes this sentence: Can ___ tell me the time?",
                 "answer": "you",
                 "accepted_answers": [
                   "you"
                 ]
               },
               {
-                "prompt": "Can ___ use your ruler?",
+                "prompt": "Choose the option that correctly completes this sentence: Can ___ use your ruler?",
                 "answer": "I",
                 "accepted_answers": [
                   "I"
@@ -5197,9 +5116,8 @@
           "id": "request_detective",
           "type": "true_false",
           "title": "Request Detective",
-          "title_ar": "",
-          "instruction": "Decide whether the request is correctly formed.",
-          "instruction_ar": "",
+          "instruction": "Decide whether the request is correctly formed. Complete it as a game challenge.",
+          "instruction_ar": "حدد إن كانت العبارة صحيحة أم خاطئة اعتمادًا على الدرس.",
           "engine": "true_false",
           "play_data": {
             "rounds": [
@@ -5226,7 +5144,9 @@
             ]
           }
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "curriculum",
@@ -5250,14 +5170,13 @@
           "id": "who_or_which",
           "type": "multiple_choice",
           "title": "Who or Which?",
-          "title_ar": "",
           "instruction": "Choose the correct relative pronoun.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "A scientist is a person ___ does scientific research.",
+                "prompt": "Choose the option that correctly completes this sentence: A scientist is a person ___ does scientific research.",
                 "options": [
                   "who",
                   "which"
@@ -5265,7 +5184,7 @@
                 "answer": "who"
               },
               {
-                "prompt": "A microscope is an instrument ___ helps us see very small things.",
+                "prompt": "Choose the option that correctly completes this sentence: A microscope is an instrument ___ helps us see very small things.",
                 "options": [
                   "who",
                   "which"
@@ -5273,7 +5192,7 @@
                 "answer": "which"
               },
               {
-                "prompt": "The doctor ___ works here is very kind.",
+                "prompt": "Choose the option that correctly completes this sentence: The doctor ___ works here is very kind.",
                 "options": [
                   "who",
                   "which"
@@ -5281,7 +5200,7 @@
                 "answer": "who"
               },
               {
-                "prompt": "A dolphin is an animal ___ lives in water.",
+                "prompt": "Choose the option that correctly completes this sentence: A dolphin is an animal ___ lives in water.",
                 "options": [
                   "who",
                   "which"
@@ -5289,7 +5208,7 @@
                 "answer": "which"
               },
               {
-                "prompt": "The girl ___ is wearing glasses is my friend.",
+                "prompt": "Choose the option that correctly completes this sentence: The girl ___ is wearing glasses is my friend.",
                 "options": [
                   "who",
                   "which"
@@ -5303,9 +5222,8 @@
           "id": "relative_match",
           "type": "matching",
           "title": "Relative Clause Match",
-          "title_ar": "",
           "instruction": "Match each beginning with the correct ending.",
-          "instruction_ar": "",
+          "instruction_ar": "طابق كل عنصر بما يناسبه اعتمادًا على محتوى الدرس.",
           "engine": "matching",
           "play_data": {
             "pairs": [
@@ -5332,9 +5250,8 @@
           "id": "sentence_joiner",
           "type": "sentence_ordering",
           "title": "Sentence Joiner",
-          "title_ar": "",
           "instruction": "Arrange the words to form a correct sentence.",
-          "instruction_ar": "",
+          "instruction_ar": "رتّب العناصر للحصول على الجملة أو التسلسل الصحيح.",
           "engine": "order",
           "play_data": {
             "rounds": [
@@ -5400,9 +5317,8 @@
           "id": "relative_detective",
           "type": "true_false",
           "title": "Relative Pronoun Detective",
-          "title_ar": "",
-          "instruction": "Decide whether the relative pronoun is correctly used.",
-          "instruction_ar": "",
+          "instruction": "Decide whether the relative pronoun is correctly used. Complete it as a game challenge.",
+          "instruction_ar": "حدد إن كانت العبارة صحيحة أم خاطئة اعتمادًا على الدرس.",
           "engine": "true_false",
           "play_data": {
             "rounds": [
@@ -5433,42 +5349,41 @@
           "id": "complete_clause",
           "type": "fill_in_the_blank",
           "title": "Complete the Relative Clause",
-          "title_ar": "",
           "instruction": "Complete with who or which.",
-          "instruction_ar": "",
+          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
           "engine": "fill",
           "play_data": {
             "rounds": [
               {
-                "prompt": "The woman ___ is over there is a chemist.",
+                "prompt": "Choose the option that correctly completes this sentence: The woman ___ is over there is a chemist.",
                 "answer": "who",
                 "accepted_answers": [
                   "who"
                 ]
               },
               {
-                "prompt": "The roses ___ grow here are beautiful.",
+                "prompt": "Choose the option that correctly completes this sentence: The roses ___ grow here are beautiful.",
                 "answer": "which",
                 "accepted_answers": [
                   "which"
                 ]
               },
               {
-                "prompt": "The boy ___ lives next door is my friend.",
+                "prompt": "Choose the option that correctly completes this sentence: The boy ___ lives next door is my friend.",
                 "answer": "who",
                 "accepted_answers": [
                   "who"
                 ]
               },
               {
-                "prompt": "The book ___ I am reading is about science.",
+                "prompt": "Choose the option that correctly completes this sentence: The book ___ I am reading is about science.",
                 "answer": "which",
                 "accepted_answers": [
                   "which"
                 ]
               },
               {
-                "prompt": "A nurse is a person ___ helps sick people.",
+                "prompt": "Choose the option that correctly completes this sentence: A nurse is a person ___ helps sick people.",
                 "answer": "who",
                 "accepted_answers": [
                   "who"
@@ -5477,7 +5392,9 @@
             ]
           }
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "curriculum",
@@ -5501,9 +5418,8 @@
           "id": "G01",
           "type": "classification",
           "title": "/f/ or /v/?",
-          "title_ar": "",
           "instruction": "Classify each word according to its consonant sound.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -5550,14 +5466,13 @@
           "id": "G02",
           "type": "multiple_choice",
           "title": "Hear the Sound",
-          "title_ar": "",
           "instruction": "Choose the consonant sound represented in each word.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Choose the correct answer for “chair”.",
+                "prompt": "Game challenge — Choose the correct answer for “chair”.",
                 "options": [
                   "/tʃ/",
                   "/ʃ/",
@@ -5566,7 +5481,7 @@
                 "answer": "/tʃ/"
               },
               {
-                "prompt": "Choose the correct answer for “vision”.",
+                "prompt": "Game challenge — Choose the correct answer for “vision”.",
                 "options": [
                   "/ʒ/",
                   "/z/",
@@ -5575,7 +5490,7 @@
                 "answer": "/ʒ/"
               },
               {
-                "prompt": "Choose the correct answer for “thunder”.",
+                "prompt": "Game challenge — Choose the correct answer for “thunder”.",
                 "options": [
                   "/θ/",
                   "/ð/",
@@ -5584,7 +5499,7 @@
                 "answer": "/θ/"
               },
               {
-                "prompt": "Choose the correct answer for “this”.",
+                "prompt": "Game challenge — Choose the correct answer for “this”.",
                 "options": [
                   "/θ/",
                   "/ð/",
@@ -5593,7 +5508,7 @@
                 "answer": "/ð/"
               },
               {
-                "prompt": "Choose the correct answer for “yellow”.",
+                "prompt": "Game challenge — Choose the correct answer for “yellow”.",
                 "options": [
                   "/j/",
                   "/w/",
@@ -5608,9 +5523,8 @@
           "id": "G03",
           "type": "matching",
           "title": "Sound Match",
-          "title_ar": "",
           "instruction": "Match each word with its consonant sound.",
-          "instruction_ar": "",
+          "instruction_ar": "طابق كل عنصر بما يناسبه اعتمادًا على محتوى الدرس.",
           "engine": "matching",
           "play_data": {
             "pairs": [
@@ -5645,9 +5559,8 @@
           "id": "G04",
           "type": "classification",
           "title": "Consonant Families",
-          "title_ar": "",
           "instruction": "Put the words into the correct sound groups.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -5696,14 +5609,13 @@
           "id": "G05",
           "type": "multiple_choice",
           "title": "Odd Sound Out",
-          "title_ar": "",
-          "instruction": "Choose the word whose target consonant sound is different.",
-          "instruction_ar": "",
+          "instruction": "Choose the word whose target consonant sound is different. Complete it as a game challenge.",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Choose the word whose target consonant sound is different.",
+                "prompt": "Game challenge — Choose the word whose target consonant sound is different.",
                 "options": [
                   "foot",
                   "phone",
@@ -5712,7 +5624,7 @@
                 "answer": "view"
               },
               {
-                "prompt": "Choose the word whose target consonant sound is different.",
+                "prompt": "Game challenge — Choose the word whose target consonant sound is different.",
                 "options": [
                   "save",
                   "revise",
@@ -5721,7 +5633,7 @@
                 "answer": "laugh"
               },
               {
-                "prompt": "Choose the word whose target consonant sound is different.",
+                "prompt": "Game challenge — Choose the word whose target consonant sound is different.",
                 "options": [
                   "match",
                   "chair",
@@ -5730,7 +5642,7 @@
                 "answer": "wash"
               },
               {
-                "prompt": "Choose the word whose target consonant sound is different.",
+                "prompt": "Game challenge — Choose the word whose target consonant sound is different.",
                 "options": [
                   "this",
                   "that",
@@ -5741,7 +5653,9 @@
             ]
           }
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "curriculum",
@@ -5766,14 +5680,13 @@
           "id": "G01",
           "type": "multiple_choice",
           "title": "Inventor File",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Who is associated with the windshield wiper in the lesson?",
+                "prompt": "Identify the person that matches the lesson information.",
                 "options": [
                   "Mary Anderson",
                   "Louis Pasteur",
@@ -5782,7 +5695,7 @@
                 "answer": "Mary Anderson"
               },
               {
-                "prompt": "What was the invention?",
+                "prompt": "Choose the answer supported by the target text or language in this round.",
                 "options": [
                   "Windshield wiper",
                   "Telephone",
@@ -5791,7 +5704,7 @@
                 "answer": "Windshield wiper"
               },
               {
-                "prompt": "Which year is linked to the invention in the lesson?",
+                "prompt": "Select the option that best matches the lesson evidence.",
                 "options": [
                   "1783",
                   "1903",
@@ -5806,9 +5719,8 @@
           "id": "G02",
           "type": "classification",
           "title": "Cause and Result",
-          "title_ar": "",
           "instruction": "Put each item in the correct category.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -5840,35 +5752,34 @@
           "id": "G03",
           "type": "fill_in_the_blank",
           "title": "Who, Which or Where?",
-          "title_ar": "",
           "instruction": "Complete each item with the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
           "engine": "fill",
           "play_data": {
             "rounds": [
               {
-                "prompt": "An inventor is a person ___ creates new things.",
+                "prompt": "Choose the option that correctly completes this sentence: An inventor is a person ___ creates new things.",
                 "answer": "who",
                 "accepted_answers": [
                   "who"
                 ]
               },
               {
-                "prompt": "A laboratory is a place ___ scientists work.",
+                "prompt": "Choose the option that correctly completes this sentence: A laboratory is a place ___ scientists work.",
                 "answer": "where",
                 "accepted_answers": [
                   "where"
                 ]
               },
               {
-                "prompt": "A microscope is an instrument ___ magnifies small objects.",
+                "prompt": "Choose the option that correctly completes this sentence: A microscope is an instrument ___ magnifies small objects.",
                 "answer": "which",
                 "accepted_answers": [
                   "which"
                 ]
               },
               {
-                "prompt": "The engineer ___ designed the machine tested it carefully.",
+                "prompt": "Choose the option that correctly completes this sentence: The engineer ___ designed the machine tested it carefully.",
                 "answer": "who",
                 "accepted_answers": [
                   "who"
@@ -5881,9 +5792,8 @@
           "id": "G04",
           "type": "sentence_ordering",
           "title": "Invention Timeline",
-          "title_ar": "",
           "instruction": "Arrange the events from earliest to latest.",
-          "instruction_ar": "",
+          "instruction_ar": "رتّب العناصر للحصول على الجملة أو التسلسل الصحيح.",
           "engine": "order",
           "play_data": {
             "rounds": [
@@ -5903,9 +5813,8 @@
           "id": "G05",
           "type": "classification",
           "title": "Silent Letter Hunt",
-          "title_ar": "",
           "instruction": "Put each item in the correct category.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -5936,9 +5845,8 @@
           "id": "G06",
           "type": "true_false",
           "title": "Reading Detective",
-          "title_ar": "",
-          "instruction": "Read each statement and decide whether it is true or false.",
-          "instruction_ar": "",
+          "instruction": "Read each statement and decide whether it is true or false. Complete it as a game challenge.",
+          "instruction_ar": "حدد إن كانت العبارة صحيحة أم خاطئة اعتمادًا على الدرس.",
           "engine": "true_false",
           "play_data": {
             "rounds": [
@@ -5961,7 +5869,9 @@
             ]
           }
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "curriculum",
@@ -5985,9 +5895,8 @@
           "id": "modal_meaning_match",
           "type": "matching",
           "title": "Match the Modal",
-          "title_ar": "",
           "instruction": "Match each item with its correct partner.",
-          "instruction_ar": "",
+          "instruction_ar": "طابق كل عنصر بما يناسبه اعتمادًا على محتوى الدرس.",
           "engine": "matching",
           "play_data": {
             "pairs": [
@@ -6014,14 +5923,13 @@
           "id": "environment_modal_quiz",
           "type": "multiple_choice",
           "title": "Eco Modal Challenge",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "We ___ waste water.",
+                "prompt": "Choose the option that correctly completes this sentence: We ___ waste water.",
                 "options": [
                   "must",
                   "mustn't",
@@ -6030,7 +5938,7 @@
                 "answer": "mustn't"
               },
               {
-                "prompt": "We ___ plant more trees.",
+                "prompt": "Choose the option that correctly completes this sentence: We ___ plant more trees.",
                 "options": [
                   "should",
                   "mustn't",
@@ -6039,7 +5947,7 @@
                 "answer": "should"
               },
               {
-                "prompt": "People ___ obey important safety rules.",
+                "prompt": "Choose the option that correctly completes this sentence: People ___ obey important safety rules.",
                 "options": [
                   "must",
                   "shouldn't",
@@ -6048,7 +5956,7 @@
                 "answer": "must"
               },
               {
-                "prompt": "We ___ throw plastic into the sea.",
+                "prompt": "Choose the option that correctly completes this sentence: We ___ throw plastic into the sea.",
                 "options": [
                   "should",
                   "mustn't",
@@ -6057,7 +5965,7 @@
                 "answer": "mustn't"
               },
               {
-                "prompt": "You ___ use a bicycle when possible.",
+                "prompt": "Choose the option that correctly completes this sentence: You ___ use a bicycle when possible.",
                 "options": [
                   "should",
                   "mustn't",
@@ -6072,9 +5980,8 @@
           "id": "rule_builder",
           "type": "sentence_ordering",
           "title": "Build the Rule",
-          "title_ar": "",
           "instruction": "Put the parts in the correct order.",
-          "instruction_ar": "",
+          "instruction_ar": "رتّب العناصر للحصول على الجملة أو التسلسل الصحيح.",
           "engine": "order",
           "play_data": {
             "rounds": [
@@ -6129,9 +6036,8 @@
           "id": "sign_detective",
           "type": "classification",
           "title": "Sign Detective",
-          "title_ar": "",
           "instruction": "Put each item in the correct category.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -6166,42 +6072,41 @@
           "id": "eco_sentence_complete",
           "type": "fill_in_the_blank",
           "title": "Save the Environment",
-          "title_ar": "",
           "instruction": "Complete each item with the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
           "engine": "fill",
           "play_data": {
             "rounds": [
               {
-                "prompt": "We ___ keep our neighbourhood clean.",
+                "prompt": "Choose the option that correctly completes this sentence: We ___ keep our neighbourhood clean.",
                 "answer": "should",
                 "accepted_answers": [
                   "should"
                 ]
               },
               {
-                "prompt": "We ___ pollute the sea.",
+                "prompt": "Choose the option that correctly completes this sentence: We ___ pollute the sea.",
                 "answer": "mustn't",
                 "accepted_answers": [
                   "mustn't"
                 ]
               },
               {
-                "prompt": "We ___ sort household waste.",
+                "prompt": "Choose the option that correctly completes this sentence: We ___ sort household waste.",
                 "answer": "should",
                 "accepted_answers": [
                   "should"
                 ]
               },
               {
-                "prompt": "We ___ protect endangered animals.",
+                "prompt": "Choose the option that correctly completes this sentence: We ___ protect endangered animals.",
                 "answer": "should",
                 "accepted_answers": [
                   "should"
                 ]
               },
               {
-                "prompt": "We ___ throw rubbish everywhere.",
+                "prompt": "Choose the option that correctly completes this sentence: We ___ throw rubbish everywhere.",
                 "answer": "mustn't",
                 "accepted_answers": [
                   "mustn't"
@@ -6210,7 +6115,9 @@
             ]
           }
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "curriculum",
@@ -6234,9 +6141,8 @@
           "id": "imperative_form_match",
           "type": "matching",
           "title": "Imperative Match",
-          "title_ar": "",
           "instruction": "Match each purpose with the correct form.",
-          "instruction_ar": "",
+          "instruction_ar": "طابق كل عنصر بما يناسبه اعتمادًا على محتوى الدرس.",
           "engine": "matching",
           "play_data": {
             "pairs": [
@@ -6263,9 +6169,8 @@
           "id": "positive_or_negative",
           "type": "classification",
           "title": "Positive or Negative?",
-          "title_ar": "",
           "instruction": "Put each item in the correct category.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -6304,9 +6209,8 @@
           "id": "build_the_imperative",
           "type": "sentence_ordering",
           "title": "Build the Imperative",
-          "title_ar": "",
           "instruction": "Put the parts in the correct order.",
-          "instruction_ar": "",
+          "instruction_ar": "رتّب العناصر للحصول على الجملة أو التسلسل الصحيح.",
           "engine": "order",
           "play_data": {
             "rounds": [
@@ -6361,14 +6265,13 @@
           "id": "modal_to_imperative",
           "type": "multiple_choice",
           "title": "Change It!",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "You should take a rest.",
+                "prompt": "Game challenge — You should take a rest.",
                 "options": [
                   "Take a rest.",
                   "To take a rest.",
@@ -6377,7 +6280,7 @@
                 "answer": "Take a rest."
               },
               {
-                "prompt": "You shouldn't make noise.",
+                "prompt": "Game challenge — You shouldn't make noise.",
                 "options": [
                   "Make noise.",
                   "Don't make noise.",
@@ -6386,7 +6289,7 @@
                 "answer": "Don't make noise."
               },
               {
-                "prompt": "You must protect nature.",
+                "prompt": "Game challenge — You must protect nature.",
                 "options": [
                   "Protect nature.",
                   "Don't protect nature.",
@@ -6395,7 +6298,7 @@
                 "answer": "Protect nature."
               },
               {
-                "prompt": "You mustn't throw rubbish here.",
+                "prompt": "Game challenge — You mustn't throw rubbish here.",
                 "options": [
                   "Throw rubbish here.",
                   "Don't throw rubbish here.",
@@ -6410,21 +6313,20 @@
           "id": "eco_imperative_fill",
           "type": "fill_in_the_blank",
           "title": "Eco Instructions",
-          "title_ar": "",
           "instruction": "Complete each item with the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
           "engine": "fill",
           "play_data": {
             "rounds": [
               {
-                "prompt": "___ your hands before eating.",
+                "prompt": "Choose the option that correctly completes this sentence: ___ your hands before eating.",
                 "answer": "Wash",
                 "accepted_answers": [
                   "Wash"
                 ]
               },
               {
-                "prompt": "Don't ___ your environment.",
+                "prompt": "Choose the option that correctly completes this sentence: Don't ___ your environment.",
                 "answer": "pollute",
                 "accepted_answers": [
                   "pollute"
@@ -6438,14 +6340,14 @@
                 ]
               },
               {
-                "prompt": "Don't ___ rubbish on the ground.",
+                "prompt": "Choose the option that correctly completes this sentence: Don't ___ rubbish on the ground.",
                 "answer": "throw",
                 "accepted_answers": [
                   "throw"
                 ]
               },
               {
-                "prompt": "___ your school tidy.",
+                "prompt": "Choose the option that correctly completes this sentence: ___ your school tidy.",
                 "answer": "Keep",
                 "accepted_answers": [
                   "Keep"
@@ -6454,7 +6356,9 @@
             ]
           }
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "curriculum",
@@ -6478,14 +6382,13 @@
           "id": "have_or_has",
           "type": "multiple_choice",
           "title": "Have or Has?",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "She ___ visited the park.",
+                "prompt": "Choose the option that correctly completes this sentence: She ___ visited the park.",
                 "options": [
                   "have",
                   "has"
@@ -6493,7 +6396,7 @@
                 "answer": "has"
               },
               {
-                "prompt": "They ___ cleaned the area.",
+                "prompt": "Choose the option that correctly completes this sentence: They ___ cleaned the area.",
                 "options": [
                   "have",
                   "has"
@@ -6501,7 +6404,7 @@
                 "answer": "have"
               },
               {
-                "prompt": "The cat ___ drunk milk.",
+                "prompt": "Choose the option that correctly completes this sentence: The cat ___ drunk milk.",
                 "options": [
                   "have",
                   "has"
@@ -6509,7 +6412,7 @@
                 "answer": "has"
               },
               {
-                "prompt": "We ___ studied ecology.",
+                "prompt": "Choose the option that correctly completes this sentence: We ___ studied ecology.",
                 "options": [
                   "have",
                   "has"
@@ -6523,9 +6426,8 @@
           "id": "past_participle_match",
           "type": "matching",
           "title": "Past Participle Match",
-          "title_ar": "",
           "instruction": "Match each item with its correct partner.",
-          "instruction_ar": "",
+          "instruction_ar": "طابق كل عنصر بما يناسبه اعتمادًا على محتوى الدرس.",
           "engine": "matching",
           "play_data": {
             "pairs": [
@@ -6560,9 +6462,8 @@
           "id": "since_for_sort",
           "type": "classification",
           "title": "Since or For?",
-          "title_ar": "",
           "instruction": "Put each item in the correct category.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -6601,9 +6502,8 @@
           "id": "present_perfect_builder",
           "type": "sentence_ordering",
           "title": "Build the Sentence",
-          "title_ar": "",
           "instruction": "Put the parts in the correct order.",
-          "instruction_ar": "",
+          "instruction_ar": "رتّب العناصر للحصول على الجملة أو التسلسل الصحيح.",
           "engine": "order",
           "play_data": {
             "rounds": [
@@ -6661,14 +6561,13 @@
           "id": "how_long_challenge",
           "type": "multiple_choice",
           "title": "How Long?",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "How long ___ you lived here?",
+                "prompt": "Choose the option that correctly completes this sentence: How long ___ you lived here?",
                 "options": [
                   "has",
                   "have",
@@ -6677,7 +6576,7 @@
                 "answer": "have"
               },
               {
-                "prompt": "I have lived here ___ ten years.",
+                "prompt": "Choose the option that correctly completes this sentence: I have lived here ___ ten years.",
                 "options": [
                   "since",
                   "for",
@@ -6686,7 +6585,7 @@
                 "answer": "for"
               },
               {
-                "prompt": "She has worked here ___ 2020.",
+                "prompt": "Choose the option that correctly completes this sentence: She has worked here ___ 2020.",
                 "options": [
                   "for",
                   "since",
@@ -6695,7 +6594,7 @@
                 "answer": "since"
               },
               {
-                "prompt": "How long ___ he studied English?",
+                "prompt": "Choose the option that correctly completes this sentence: How long ___ he studied English?",
                 "options": [
                   "has",
                   "have",
@@ -6706,7 +6605,9 @@
             ]
           }
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "curriculum",
@@ -6730,9 +6631,8 @@
           "id": "comparative_match",
           "type": "matching",
           "title": "Match the Comparative",
-          "title_ar": "",
           "instruction": "Match each item with its correct partner.",
-          "instruction_ar": "",
+          "instruction_ar": "طابق كل عنصر بما يناسبه اعتمادًا على محتوى الدرس.",
           "engine": "matching",
           "play_data": {
             "pairs": [
@@ -6767,9 +6667,8 @@
           "id": "choose_the_form",
           "type": "multiple_choice",
           "title": "Choose the Correct Comparative",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
@@ -6816,9 +6715,8 @@
           "id": "short_long_irregular",
           "type": "classification",
           "title": "Comparative Families",
-          "title_ar": "",
           "instruction": "Put each item in the correct category.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -6858,9 +6756,8 @@
           "id": "build_comparison",
           "type": "sentence_ordering",
           "title": "Build the Comparison",
-          "title_ar": "",
           "instruction": "Put the parts in the correct order.",
-          "instruction_ar": "",
+          "instruction_ar": "رتّب العناصر للحصول على الجملة أو التسلسل الصحيح.",
           "engine": "order",
           "play_data": {
             "rounds": [
@@ -6910,42 +6807,41 @@
           "id": "comparative_quick_check",
           "type": "fill_in_the_blank",
           "title": "Comparative Quick Check",
-          "title_ar": "",
           "instruction": "Complete each item with the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "أكمل الفراغ باستعمال اللغة المستهدفة في الدرس.",
           "engine": "fill",
           "play_data": {
             "rounds": [
               {
-                "prompt": "A car is ___ (fast) than a bicycle.",
+                "prompt": "Choose the option that correctly completes this sentence: A car is ___ (fast) than a bicycle.",
                 "answer": "faster",
                 "accepted_answers": [
                   "faster"
                 ]
               },
               {
-                "prompt": "This exercise is ___ (easy) than the last one.",
+                "prompt": "Choose the option that correctly completes this sentence: This exercise is ___ (easy) than the last one.",
                 "answer": "easier",
                 "accepted_answers": [
                   "easier"
                 ]
               },
               {
-                "prompt": "A lion is ___ (dangerous) than a rabbit.",
+                "prompt": "Choose the option that correctly completes this sentence: A lion is ___ (dangerous) than a rabbit.",
                 "answer": "more dangerous",
                 "accepted_answers": [
                   "more dangerous"
                 ]
               },
               {
-                "prompt": "Healthy food is ___ (good) than junk food.",
+                "prompt": "Choose the option that correctly completes this sentence: Healthy food is ___ (good) than junk food.",
                 "answer": "better",
                 "accepted_answers": [
                   "better"
                 ]
               },
               {
-                "prompt": "This bag is ___ (expensive) than that one.",
+                "prompt": "Choose the option that correctly completes this sentence: This bag is ___ (expensive) than that one.",
                 "answer": "more expensive",
                 "accepted_answers": [
                   "more expensive"
@@ -6954,7 +6850,9 @@
             ]
           }
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "curriculum",
@@ -6978,9 +6876,8 @@
           "id": "connector_sort",
           "type": "classification",
           "title": "Cause or Result?",
-          "title_ar": "",
           "instruction": "Put each item in the correct category.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -7011,14 +6908,13 @@
           "id": "choose_connector",
           "type": "multiple_choice",
           "title": "Choose the Connector",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "The plant died ___ John forgot to water it.",
+                "prompt": "Choose the option that correctly completes this sentence: The plant died ___ John forgot to water it.",
                 "options": [
                   "because",
                   "therefore",
@@ -7027,7 +6923,7 @@
                 "answer": "because"
               },
               {
-                "prompt": "He didn't take his medicine; ___ he didn't feel better.",
+                "prompt": "Choose the option that correctly completes this sentence: He didn't take his medicine; ___ he didn't feel better.",
                 "options": [
                   "because",
                   "as",
@@ -7036,7 +6932,7 @@
                 "answer": "therefore"
               },
               {
-                "prompt": "The street was dirty, ___ we cleaned it.",
+                "prompt": "Choose the option that correctly completes this sentence: The street was dirty, ___ we cleaned it.",
                 "options": [
                   "so",
                   "because",
@@ -7045,7 +6941,7 @@
                 "answer": "so"
               },
               {
-                "prompt": "___ it was raining, we stayed inside.",
+                "prompt": "Choose the option that correctly completes this sentence: ___ it was raining, we stayed inside.",
                 "options": [
                   "As",
                   "Therefore",
@@ -7060,9 +6956,8 @@
           "id": "cause_effect_match",
           "type": "matching",
           "title": "Cause Meets Effect",
-          "title_ar": "",
           "instruction": "Match each item with its correct partner.",
-          "instruction_ar": "",
+          "instruction_ar": "طابق كل عنصر بما يناسبه اعتمادًا على محتوى الدرس.",
           "engine": "matching",
           "play_data": {
             "pairs": [
@@ -7089,9 +6984,8 @@
           "id": "sentence_order",
           "type": "sentence_ordering",
           "title": "Build the Logical Sentence",
-          "title_ar": "",
           "instruction": "Put the parts in the correct order.",
-          "instruction_ar": "",
+          "instruction_ar": "رتّب العناصر للحصول على الجملة أو التسلسل الصحيح.",
           "engine": "order",
           "play_data": {
             "rounds": [
@@ -7146,14 +7040,13 @@
           "id": "connector_rewrite",
           "type": "multiple_choice",
           "title": "Same Meaning",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "He missed the bus because he woke up late.",
+                "prompt": "Game challenge — He missed the bus because he woke up late.",
                 "options": [
                   "He woke up late, so he missed the bus.",
                   "He missed the bus, so he woke up late.",
@@ -7162,7 +7055,7 @@
                 "answer": "He woke up late, so he missed the bus."
               },
               {
-                "prompt": "As the river was polluted, volunteers cleaned it.",
+                "prompt": "Game challenge — As the river was polluted, volunteers cleaned it.",
                 "options": [
                   "The river was polluted, so volunteers cleaned it.",
                   "Volunteers cleaned it because the river was clean.",
@@ -7173,7 +7066,9 @@
             ]
           }
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "curriculum",
@@ -7196,9 +7091,8 @@
           "id": "sound_sorter",
           "type": "classification",
           "title": "Sound Sorter",
-          "title_ar": "",
           "instruction": "Put each item in the correct category.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -7237,14 +7131,13 @@
           "id": "silent_letter_hunt",
           "type": "multiple_choice",
           "title": "Silent Letter Hunt",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Which letter is silent in 'know'?",
+                "prompt": "Select the option that best matches the lesson evidence.",
                 "options": [
                   "k",
                   "n",
@@ -7253,7 +7146,7 @@
                 "answer": "k"
               },
               {
-                "prompt": "Which letter is silent in 'listen'?",
+                "prompt": "Select the option that best matches the lesson evidence.",
                 "options": [
                   "l",
                   "t",
@@ -7262,7 +7155,7 @@
                 "answer": "t"
               },
               {
-                "prompt": "Which letter is silent in 'write'?",
+                "prompt": "Select the option that best matches the lesson evidence.",
                 "options": [
                   "w",
                   "r",
@@ -7271,7 +7164,7 @@
                 "answer": "w"
               },
               {
-                "prompt": "Which letter is silent in 'honest'?",
+                "prompt": "Select the option that best matches the lesson evidence.",
                 "options": [
                   "h",
                   "o",
@@ -7280,7 +7173,7 @@
                 "answer": "h"
               },
               {
-                "prompt": "Which letter is silent in 'knife'?",
+                "prompt": "Select the option that best matches the lesson evidence.",
                 "options": [
                   "k",
                   "n",
@@ -7295,9 +7188,8 @@
           "id": "intonation_challenge",
           "type": "classification",
           "title": "Rising or Falling?",
-          "title_ar": "",
           "instruction": "Put each item in the correct category.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -7336,14 +7228,13 @@
           "id": "odd_sound",
           "type": "multiple_choice",
           "title": "Find the Different Sound",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Which word contains /ʒ/?",
+                "prompt": "Select the option that best matches the lesson evidence.",
                 "options": [
                   "jump",
                   "vision",
@@ -7352,7 +7243,7 @@
                 "answer": "vision"
               },
               {
-                "prompt": "Which word contains /dʒ/?",
+                "prompt": "Select the option that best matches the lesson evidence.",
                 "options": [
                   "pleasure",
                   "leisure",
@@ -7361,7 +7252,7 @@
                 "answer": "June"
               },
               {
-                "prompt": "Which word has a silent k?",
+                "prompt": "Select the option that best matches the lesson evidence.",
                 "options": [
                   "knee",
                   "king",
@@ -7381,7 +7272,9 @@
             ]
           }
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "curriculum",
@@ -7405,14 +7298,13 @@
           "id": "zoo_comprehension",
           "type": "multiple_choice",
           "title": "Dublin Zoo Challenge",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Where is Dublin Zoo?",
+                "prompt": "Choose the place that matches the lesson information.",
                 "options": [
                   "Ireland",
                   "France",
@@ -7421,7 +7313,7 @@
                 "answer": "Ireland"
               },
               {
-                "prompt": "When did it open?",
+                "prompt": "Choose the time detail that matches the lesson information.",
                 "options": [
                   "1731",
                   "1831",
@@ -7430,7 +7322,7 @@
                 "answer": "1831"
               },
               {
-                "prompt": "Which animal is mentioned?",
+                "prompt": "Select the option that best matches the lesson evidence.",
                 "options": [
                   "Red panda",
                   "Polar bear",
@@ -7439,7 +7331,7 @@
                 "answer": "Red panda"
               },
               {
-                "prompt": "What does conservation mean?",
+                "prompt": "Choose the answer supported by the target text or language in this round.",
                 "options": [
                   "Protection",
                   "Destruction",
@@ -7454,9 +7346,8 @@
           "id": "opposites_match",
           "type": "matching",
           "title": "Opposite Pairs",
-          "title_ar": "",
           "instruction": "Match each item with its correct partner.",
-          "instruction_ar": "",
+          "instruction_ar": "طابق كل عنصر بما يناسبه اعتمادًا على محتوى الدرس.",
           "engine": "matching",
           "play_data": {
             "pairs": [
@@ -7483,14 +7374,13 @@
           "id": "must_or_mustnt",
           "type": "multiple_choice",
           "title": "Protect the Animals",
-          "title_ar": "",
           "instruction": "Read the question and choose the correct answer.",
-          "instruction_ar": "",
+          "instruction_ar": "اختر الإجابة الصحيحة التي توافق هدف الدرس.",
           "engine": "choice",
           "play_data": {
             "rounds": [
               {
-                "prompt": "Visitors ___ respect zoo rules.",
+                "prompt": "Choose the option that correctly completes this sentence: Visitors ___ respect zoo rules.",
                 "options": [
                   "must",
                   "mustn't"
@@ -7498,7 +7388,7 @@
                 "answer": "must"
               },
               {
-                "prompt": "People ___ hunt endangered animals.",
+                "prompt": "Choose the option that correctly completes this sentence: People ___ hunt endangered animals.",
                 "options": [
                   "must",
                   "mustn't"
@@ -7506,7 +7396,7 @@
                 "answer": "mustn't"
               },
               {
-                "prompt": "We ___ protect natural habitats.",
+                "prompt": "Choose the option that correctly completes this sentence: We ___ protect natural habitats.",
                 "options": [
                   "must",
                   "mustn't"
@@ -7514,7 +7404,7 @@
                 "answer": "must"
               },
               {
-                "prompt": "Visitors ___ feed animals without permission.",
+                "prompt": "Choose the option that correctly completes this sentence: Visitors ___ feed animals without permission.",
                 "options": [
                   "must",
                   "mustn't"
@@ -7528,9 +7418,8 @@
           "id": "final_s_sort",
           "type": "classification",
           "title": "Final -S Sound Sort",
-          "title_ar": "",
           "instruction": "Put each item in the correct category.",
-          "instruction_ar": "",
+          "instruction_ar": "صنّف العناصر في الفئات الصحيحة.",
           "engine": "sorting",
           "play_data": {
             "categories": [
@@ -7570,9 +7459,8 @@
           "id": "paragraph_builder",
           "type": "sentence_ordering",
           "title": "Save Wildlife Paragraph",
-          "title_ar": "",
           "instruction": "Put the ideas in a logical paragraph order.",
-          "instruction_ar": "",
+          "instruction_ar": "رتّب العناصر للحصول على الجملة أو التسلسل الصحيح.",
           "engine": "order",
           "play_data": {
             "rounds": [
@@ -7589,7 +7477,9 @@
             ]
           }
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     }
   ]
 }

@@ -44,35 +44,24 @@
   ],
   "content_blocks": [
     {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "راجع النموذج والتراكيب، ثم اتبع خطوات الكتابة تدريجيًا قبل أن تنجز تدريبك القصير.",
-      "text_en": "Today you will study: I Learn to Write."
-    },
-    {
       "type": "structures",
       "title_ar": "التراكيب والنماذج",
       "title_en": "Structures & Models",
       "items": [
         {
-          "text_en": "It is ... holidays.",
-          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أتعلم الكتابة».",
+          "text_en": "It is . holidays.",
           "speakable": true
         },
         {
-          "text_en": "The weather is ...",
-          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أتعلم الكتابة».",
+          "text_en": "The weather is .",
           "speakable": true
         },
         {
-          "text_en": "I prefer going to ... by ...",
-          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أتعلم الكتابة».",
+          "text_en": "I prefer going to . by .",
           "speakable": true
         },
         {
-          "text_en": "I love to visit ...",
-          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أتعلم الكتابة».",
+          "text_en": "I love to visit .",
           "speakable": true
         }
       ]
@@ -92,17 +81,7 @@
       "title_ar": "الكتابة",
       "title_en": "Writing",
       "instruction_ar": "اقرأ جدول العطلة وحدد الوجهة ووسيلة النقل والفصل والطقس والنشاط. حوّلها إلى جمل، ثم اربطها في فقرة قصيرة.",
-      "prompt_en": "It is ... holidays. The weather is .... I prefer going to ... by .... I love to visit ...."
-    },
-    {
-      "type": "summary",
-      "title_ar": "خلاصة الدرس",
-      "title_en": "Lesson Summary",
-      "items": [
-        {
-          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
-        }
-      ]
+      "prompt_en": "It is . holidays. The weather is . I prefer going to . by . I love to visit ."
     }
   ],
   "lesson_links": {

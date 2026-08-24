@@ -17,7 +17,6 @@
     "sequence_or_unit": {
       "id": "seq3",
       "order": 3,
-      "title_ar": "",
       "title_en": "Me, My Community and Citizenship"
     },
     "section": null,
@@ -26,7 +25,6 @@
       "number": 11,
       "number_in_section": 11,
       "title": "Pronunciation — /ŋ/",
-      "title_ar": "",
       "canonical_title": "Pronunciation — /ŋ/"
     }
   },
@@ -35,16 +33,9 @@
   ],
   "content_blocks": [
     {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
-      "text_en": "Today you will study: Pronunciation — /ŋ/."
-    },
-    {
       "type": "vocabulary",
-      "title_ar": "المفردات",
-      "title_en": "Vocabulary",
+      "title_ar": "مفردات داعمة",
+      "title_en": "Supporting Vocabulary",
       "items": [
         {
           "word": "citizen",
@@ -82,85 +73,8 @@
           "example_en": "Give a clear argument.",
           "speakable": true
         }
-      ]
-    },
-    {
-      "type": "grammar",
-      "title_ar": "القاعدة / التركيز اللغوي",
-      "title_en": "Grammar / Language Focus",
-      "topic": "/ŋ/ in -ing forms",
-      "explanation_en": "Use the target language to express the lesson meaning accurately. Notice the model sentences, identify the pattern, and reuse it in a new context."
-    },
-    {
-      "type": "structures",
-      "title_ar": "التراكيب والنماذج",
-      "title_en": "Structures & Models",
-      "items": [
-        {
-          "text_en": "Read the model carefully.",
-          "speakable": true
-        },
-        {
-          "text_en": "Notice how form and meaning work together.",
-          "speakable": true
-        },
-        {
-          "text_en": "Use the same pattern with your own information.",
-          "speakable": true
-        }
-      ]
-    },
-    {
-      "type": "reading",
-      "title_ar": "القراءة والفهم",
-      "title_en": "Reading",
-      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
-      "text_en": "Read the model carefully. Notice how form and meaning work together. Use the same pattern with your own information. A good citizen respects others. Our community can solve problems together.",
-      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
-    },
-    {
-      "type": "listening",
-      "title_ar": "الاستماع",
-      "title_en": "Listening",
-      "items": [
-        {
-          "text_en": "Read the model carefully.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "Notice how form and meaning work together.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "Use the same pattern with your own information.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        }
       ],
-      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
-    },
-    {
-      "type": "speaking",
-      "title_ar": "التعبير الشفهي",
-      "title_en": "Speaking",
-      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
-      "prompt_en": "Share your view about -ing forms and support it with reasons."
-    },
-    {
-      "type": "writing",
-      "title_ar": "الكتابة",
-      "title_en": "Writing",
-      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
-      "prompt_en": "Write a structured response about -ing forms."
-    },
-    {
-      "type": "pronunciation",
-      "title_ar": "النطق",
-      "title_en": "Pronunciation",
-      "text_en": "{'focus': '/ŋ/', 'explanation': 'The sound /ŋ/ is the final sound in words such as sing and is common in -ing forms. The letter g is not pronounced as a separate /g/ in standard -ing endings.', 'examples': ['sing /sɪŋ/', 'reading /ˈriːdɪŋ/', 'playing /ˈpleɪɪŋ/']}",
-      "speakable": true
+      "role": "supporting_context"
     },
     {
       "type": "skills",
@@ -184,12 +98,53 @@
       "title_en": "Lesson Summary",
       "items": [
         {
-          "text": "I can pronounce -ing forms clearly while talking about hobbies."
-        },
-        {
-          "text": "I can use the key language for /ŋ/."
+          "text": "الخلاصة: يثبت الدرس النمط الصوتي المستهدف في «Pronunciation — /ŋ/» من خلال أمثلة مرتبطة مباشرة بالدرس."
         }
       ]
+    },
+    {
+      "type": "pronunciation",
+      "title_ar": "النطق",
+      "title_en": "Pronunciation Focus",
+      "focus_en": "/ŋ/ in -ing forms",
+      "explanation_en": "The sound /ŋ/ is common at the end of -ing forms. The final g is not pronounced as a separate /g/.",
+      "examples": [
+        {
+          "text_en": "sing: /sɪŋ/",
+          "speakable": true
+        },
+        {
+          "text_en": "reading: /ˈriːdɪŋ/",
+          "speakable": true
+        },
+        {
+          "text_en": "playing: /ˈpleɪɪŋ/",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع والنطق",
+      "title_en": "Listen and Pronounce",
+      "items": [
+        {
+          "text_en": "Say sing, reading and playing. Keep /ŋ/ as one final sound without adding a separate /g/.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title_ar": "تدريب شفهي",
+      "title_en": "Oral Practice",
+      "prompt_en": "Pronounce the target examples clearly, then identify or describe the sound pattern in each one."
+    },
+    {
+      "type": "writing",
+      "title_ar": "تثبيت كتابي",
+      "title_en": "Written Reinforcement",
+      "prompt_en": "Write the target examples in groups according to the pronunciation pattern, then use selected words in short sentences when appropriate."
     }
   ],
   "lesson_links": {

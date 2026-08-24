@@ -17,7 +17,6 @@
     "sequence_or_unit": {
       "id": "seq1",
       "order": 1,
-      "title_ar": "",
       "title_en": "Me, Universal Landmarks and Outstanding Figures in History, Literature and Arts"
     },
     "section": null,
@@ -26,7 +25,6 @@
       "number": 10,
       "number_in_section": 10,
       "title": "Listening for Fact Files and Comparisons",
-      "title_ar": "",
       "canonical_title": "Listening for Fact Files and Comparisons"
     }
   },
@@ -34,13 +32,6 @@
     "Listen for details and complete ID cards or fact files using past and comparison language."
   ],
   "content_blocks": [
-    {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
-      "text_en": "Today you will study: Listening for Fact Files and Comparisons."
-    },
     {
       "type": "vocabulary",
       "title_ar": "المفردات",
@@ -82,13 +73,42 @@
       "type": "grammar",
       "title_ar": "القاعدة / التركيز اللغوي",
       "title_en": "Grammar / Language Focus",
-      "topic": "simple past + as...as / not as...as",
+      "topic": "simple past + as.as / not as.as",
       "explanation_en": "Use the simple past for completed actions and events at a finished time in the past. Regular verbs usually end in -ed; irregular verbs have special past forms. Use did not + base verb for negatives and Did + subject + base verb for questions."
     },
     {
       "type": "structures",
       "title_ar": "التراكيب والنماذج",
       "title_en": "Structures & Models",
+      "items": [
+        {
+          "text_en": "We visited the old town yesterday.",
+          "speakable": true,
+          "meaning_ar": "زرنا المدينة القديمة أمس."
+        },
+        {
+          "text_en": "She wrote a short biography last week.",
+          "speakable": true,
+          "meaning_ar": "كتبت سيرة ذاتية قصيرة الأسبوع الماضي."
+        },
+        {
+          "text_en": "Did they travel by train?",
+          "speakable": true,
+          "meaning_ar": "هل سافروا بالقطار؟"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "We visited the old town yesterday. She wrote a short biography last week. Did they travel by train? Complete the fact file. Write the construction date.",
+      "text_ar": "زرنا المدينة القديمة أمس. كتبت سيرة ذاتية قصيرة الأسبوع الماضي. هل سافروا بالقطار؟ أكمل بطاقة المعلومات. اكتب تاريخ البناء."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
       "items": [
         {
           "text_en": "We visited the old town yesterday.",
@@ -105,48 +125,15 @@
       ]
     },
     {
-      "type": "reading",
-      "title_ar": "القراءة والفهم",
-      "title_en": "Reading",
-      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
-      "text_en": "We visited the old town yesterday. She wrote a short biography last week. Did they travel by train? Complete the fact file. Write the construction date.",
-      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
-    },
-    {
-      "type": "listening",
-      "title_ar": "الاستماع",
-      "title_en": "Listening",
-      "items": [
-        {
-          "text_en": "We visited the old town yesterday.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "She wrote a short biography last week.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "Did they travel by train?",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        }
-      ],
-      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
-    },
-    {
       "type": "speaking",
       "title_ar": "التعبير الشفهي",
       "title_en": "Speaking",
-      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
       "prompt_en": "Report the information you heard."
     },
     {
       "type": "writing",
       "title_ar": "الكتابة",
       "title_en": "Writing",
-      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
       "prompt_en": "Complete a fact file and add two comparison sentences."
     },
     {
@@ -163,19 +150,6 @@
         "interact",
         "interpret",
         "produce"
-      ]
-    },
-    {
-      "type": "summary",
-      "title_ar": "خلاصة الدرس",
-      "title_en": "Lesson Summary",
-      "items": [
-        {
-          "text": "I can listen for details and complete ID cards or fact files using past and comparison language."
-        },
-        {
-          "text": "I can use the key language for listening for fact files and comparisons."
-        }
       ]
     }
   ],

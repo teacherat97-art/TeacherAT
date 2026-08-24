@@ -17,7 +17,6 @@
     "sequence_or_unit": {
       "id": "seq1",
       "order": 1,
-      "title_ar": "",
       "title_en": "Me, Universal Landmarks and Outstanding Figures in History, Literature and Arts"
     },
     "section": null,
@@ -26,7 +25,6 @@
       "number": 20,
       "number_in_section": 20,
       "title": "I Learn to Integrate — Tour Report",
-      "title_ar": "",
       "canonical_title": "I Learn to Integrate — Tour Report"
     }
   },
@@ -34,13 +32,6 @@
     "Work in a small group and write a coherent report about a tour."
   ],
   "content_blocks": [
-    {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
-      "text_en": "Today you will study: I Learn to Integrate — Tour Report."
-    },
     {
       "type": "vocabulary",
       "title_ar": "المفردات",
@@ -92,6 +83,35 @@
       "items": [
         {
           "text_en": "First, meet at the station.",
+          "speakable": true,
+          "meaning_ar": "أولًا، التقِ عند المحطة."
+        },
+        {
+          "text_en": "Next, walk to the museum.",
+          "speakable": true,
+          "meaning_ar": "بعد ذلك، امشِ إلى المتحف."
+        },
+        {
+          "text_en": "Finally, return to the main square.",
+          "speakable": true,
+          "meaning_ar": "أخيرًا، عُد إلى الساحة الرئيسية."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "First, meet at the station. Next, walk to the museum. Finally, return to the main square. We wrote a report about our trip. Our route crossed three cities.",
+      "text_ar": "أولًا، التقِ عند المحطة. بعد ذلك، امشِ إلى المتحف. أخيرًا، عُد إلى الساحة الرئيسية. كتبنا تقريرًا عن رحلتنا. مرّ مسارنا عبر ثلاث مدن."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "First, meet at the station.",
           "speakable": true
         },
         {
@@ -105,48 +125,15 @@
       ]
     },
     {
-      "type": "reading",
-      "title_ar": "القراءة والفهم",
-      "title_en": "Reading",
-      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
-      "text_en": "First, meet at the station. Next, walk to the museum. Finally, return to the main square. We wrote a report about our trip. Our route crossed three cities.",
-      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
-    },
-    {
-      "type": "listening",
-      "title_ar": "الاستماع",
-      "title_en": "Listening",
-      "items": [
-        {
-          "text_en": "First, meet at the station.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "Next, walk to the museum.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "Finally, return to the main square.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        }
-      ],
-      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
-    },
-    {
       "type": "speaking",
       "title_ar": "التعبير الشفهي",
       "title_en": "Speaking",
-      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
       "prompt_en": "Present a short tour report to your group using a clear itinerary and key facts."
     },
     {
       "type": "writing",
       "title_ar": "الكتابة",
       "title_en": "Writing",
-      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
       "prompt_en": "Write a 90–120 word tour report with an introduction, ordered itinerary, landmark information and a short recommendation."
     },
     {
@@ -163,19 +150,6 @@
         "interact",
         "interpret",
         "produce"
-      ]
-    },
-    {
-      "type": "summary",
-      "title_ar": "خلاصة الدرس",
-      "title_en": "Lesson Summary",
-      "items": [
-        {
-          "text": "I can work in a small group and write a coherent report about a tour."
-        },
-        {
-          "text": "I can use the key language for i learn to integrate — tour report."
-        }
       ]
     }
   ],

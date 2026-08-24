@@ -43,35 +43,24 @@
   ],
   "content_blocks": [
     {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "راجع النموذج والتراكيب، ثم اتبع خطوات الكتابة تدريجيًا قبل أن تنجز تدريبك القصير.",
-      "text_en": "Today you will study: I Learn to Write."
-    },
-    {
       "type": "structures",
       "title_ar": "التراكيب والنماذج",
       "title_en": "Structures & Models",
       "items": [
         {
           "text_en": "It is ___ holidays.",
-          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس.",
           "speakable": true
         },
         {
           "text_en": "The weather is ___.",
-          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس.",
           "speakable": true
         },
         {
           "text_en": "I am going to ___.",
-          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس.",
           "speakable": true
         },
         {
           "text_en": "I enjoy ___ and ___.",
-          "meaning_ar": "إطار جملة يُكمله التلميذ باستعمال معلومات الدرس.",
           "speakable": true
         }
       ]
@@ -98,20 +87,7 @@
       "title_ar": "الكتابة",
       "title_en": "Writing",
       "instruction_ar": "حوّل بيانات الفصل والطقس والوجهة والأنشطة إلى جمل مترابطة. اكتب كل معلومة مرة واحدة بترتيب منطقي.",
-      "prompt_en": "It is ... holidays. The weather is .... I am going to .... I enjoy ... and ...."
-    },
-    {
-      "type": "summary",
-      "title_ar": "خلاصة الدرس",
-      "title_en": "Lesson Summary",
-      "items": [
-        {
-          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
-        },
-        {
-          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
-        }
-      ]
+      "prompt_en": "It is . holidays. The weather is . I am going to . I enjoy . and ."
     }
   ],
   "lesson_links": {

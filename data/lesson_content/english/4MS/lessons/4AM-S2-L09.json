@@ -17,7 +17,6 @@
     "sequence_or_unit": {
       "id": "seq2",
       "order": 2,
-      "title_ar": "",
       "title_en": "Me, My Personality and Life Experiences"
     },
     "section": null,
@@ -26,7 +25,6 @@
       "number": 9,
       "number_in_section": 9,
       "title": "Pronunciation 1 — Past and Participles",
-      "title_ar": "",
       "canonical_title": "Pronunciation 1 — Past and Participles"
     }
   },
@@ -35,16 +33,9 @@
   ],
   "content_blocks": [
     {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
-      "text_en": "Today you will study: Pronunciation 1 — Past and Participles."
-    },
-    {
       "type": "vocabulary",
-      "title_ar": "المفردات",
-      "title_en": "Vocabulary",
+      "title_ar": "مفردات داعمة",
+      "title_en": "Supporting Vocabulary",
       "items": [
         {
           "word": "memory",
@@ -82,85 +73,8 @@
           "example_en": "My friend is generous.",
           "speakable": true
         }
-      ]
-    },
-    {
-      "type": "grammar",
-      "title_ar": "القاعدة / التركيز اللغوي",
-      "title_en": "Grammar / Language Focus",
-      "topic": "past participles and past forms",
-      "explanation_en": "Use the target language to express the lesson meaning accurately. Notice the model sentences, identify the pattern, and reuse it in a new context."
-    },
-    {
-      "type": "structures",
-      "title_ar": "التراكيب والنماذج",
-      "title_en": "Structures & Models",
-      "items": [
-        {
-          "text_en": "Read the model carefully.",
-          "speakable": true
-        },
-        {
-          "text_en": "Notice how form and meaning work together.",
-          "speakable": true
-        },
-        {
-          "text_en": "Use the same pattern with your own information.",
-          "speakable": true
-        }
-      ]
-    },
-    {
-      "type": "reading",
-      "title_ar": "القراءة والفهم",
-      "title_en": "Reading",
-      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
-      "text_en": "Read the model carefully. Notice how form and meaning work together. Use the same pattern with your own information. This memory is important to me. It was a useful experience.",
-      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
-    },
-    {
-      "type": "listening",
-      "title_ar": "الاستماع",
-      "title_en": "Listening",
-      "items": [
-        {
-          "text_en": "Read the model carefully.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "Notice how form and meaning work together.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "Use the same pattern with your own information.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        }
       ],
-      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
-    },
-    {
-      "type": "speaking",
-      "title_ar": "التعبير الشفهي",
-      "title_en": "Speaking",
-      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
-      "prompt_en": "Talk for one minute about past experiences."
-    },
-    {
-      "type": "writing",
-      "title_ar": "الكتابة",
-      "title_en": "Writing",
-      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
-      "prompt_en": "Write a coherent paragraph about past experiences."
-    },
-    {
-      "type": "pronunciation",
-      "title_ar": "النطق",
-      "title_en": "Pronunciation",
-      "text_en": "{'focus': 'past participles and past forms', 'examples': ['memory', 'experience', 'personality']}",
-      "speakable": true
+      "role": "supporting_context"
     },
     {
       "type": "skills",
@@ -184,12 +98,53 @@
       "title_en": "Lesson Summary",
       "items": [
         {
-          "text": "I can recognise and pronounce forms used in past and experience language."
-        },
-        {
-          "text": "I can use the key language for pronunciation 1 — past and participles."
+          "text": "الخلاصة: يثبت الدرس النمط الصوتي المستهدف في «Pronunciation 1 — Past and Participles» من خلال أمثلة مرتبطة مباشرة بالدرس."
         }
       ]
+    },
+    {
+      "type": "pronunciation",
+      "title_ar": "النطق",
+      "title_en": "Pronunciation Focus",
+      "focus_en": "past and participle forms",
+      "explanation_en": "Recognise and pronounce common base, past and past-participle forms as complete word forms.",
+      "examples": [
+        {
+          "text_en": "write — wrote — written: word-family forms",
+          "speakable": true
+        },
+        {
+          "text_en": "go — went — gone: word-family forms",
+          "speakable": true
+        },
+        {
+          "text_en": "see — saw — seen: word-family forms",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع والنطق",
+      "title_en": "Listen and Pronounce",
+      "items": [
+        {
+          "text_en": "Say each set clearly: write, wrote, written; go, went, gone; see, saw, seen.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title_ar": "تدريب شفهي",
+      "title_en": "Oral Practice",
+      "prompt_en": "Pronounce the target examples clearly, then identify or describe the sound pattern in each one."
+    },
+    {
+      "type": "writing",
+      "title_ar": "تثبيت كتابي",
+      "title_en": "Written Reinforcement",
+      "prompt_en": "Write the target examples in groups according to the pronunciation pattern, then use selected words in short sentences when appropriate."
     }
   ],
   "lesson_links": {

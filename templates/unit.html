@@ -23,7 +23,7 @@
 
   {% for lesson in unit.lessons %}
 
-    {% set is_free = lesson.access == "free" or lesson.is_free == true %}
+    {% set is_free = is_free_trial_item("tool", grade.grade_id, lesson.lesson_id) %}
 
     <a class="card magnetic"
        href="{{ url_for('lesson_page',
@@ -33,7 +33,7 @@
        unit_id=unit.unit_id,
        lesson_id=lesson.lesson_id) }}">
 
-      {% set section_name = lesson.section_title_ar or lesson.section_title_en %}
+      {% set section_name = none if grade.grade_id.endswith("MS") else (lesson.section_title_ar or lesson.section_title_en) %}
       {% if is_free %}
         <span class="lesson-label">
           📖 {% if section_name %}{{ section_name }} · {% endif %}Lesson {{ lesson.lesson_order }}
@@ -52,7 +52,7 @@
 
       {% if not is_free %}
       <small>
-        محتوى خاص بالمشتركين
+        يتطلب اشتراك الأدوات والألعاب لهذا المستوى
       </small>
       {% endif %}
 

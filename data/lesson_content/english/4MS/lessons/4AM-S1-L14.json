@@ -17,7 +17,6 @@
     "sequence_or_unit": {
       "id": "seq1",
       "order": 1,
-      "title_ar": "",
       "title_en": "Me, Universal Landmarks and Outstanding Figures in History, Literature and Arts"
     },
     "section": null,
@@ -26,7 +25,6 @@
       "number": 14,
       "number_in_section": 14,
       "title": "Summarising and Locating an Itinerary",
-      "title_ar": "",
       "canonical_title": "Summarising and Locating an Itinerary"
     }
   },
@@ -34,13 +32,6 @@
     "Summarise key points of an itinerary and locate places on a map."
   ],
   "content_blocks": [
-    {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
-      "text_en": "Today you will study: Summarising and Locating an Itinerary."
-    },
     {
       "type": "vocabulary",
       "title_ar": "المفردات",
@@ -92,6 +83,35 @@
       "items": [
         {
           "text_en": "We visited the old town yesterday.",
+          "speakable": true,
+          "meaning_ar": "زرنا المدينة القديمة أمس."
+        },
+        {
+          "text_en": "She wrote a short biography last week.",
+          "speakable": true,
+          "meaning_ar": "كتبت سيرة ذاتية قصيرة الأسبوع الماضي."
+        },
+        {
+          "text_en": "Did they travel by train?",
+          "speakable": true,
+          "meaning_ar": "هل سافروا بالقطار؟"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "We visited the old town yesterday. She wrote a short biography last week. Did they travel by train? The city is in the north. They travelled south.",
+      "text_ar": "زرنا المدينة القديمة أمس. كتبت سيرة ذاتية قصيرة الأسبوع الماضي. هل سافروا بالقطار؟ تقع المدينة في الشمال. سافروا جنوبًا."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "We visited the old town yesterday.",
           "speakable": true
         },
         {
@@ -105,48 +125,15 @@
       ]
     },
     {
-      "type": "reading",
-      "title_ar": "القراءة والفهم",
-      "title_en": "Reading",
-      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
-      "text_en": "We visited the old town yesterday. She wrote a short biography last week. Did they travel by train? The city is in the north. They travelled south.",
-      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
-    },
-    {
-      "type": "listening",
-      "title_ar": "الاستماع",
-      "title_en": "Listening",
-      "items": [
-        {
-          "text_en": "We visited the old town yesterday.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "She wrote a short biography last week.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "Did they travel by train?",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        }
-      ],
-      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
-    },
-    {
       "type": "speaking",
       "title_ar": "التعبير الشفهي",
       "title_en": "Speaking",
-      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
       "prompt_en": "Trace and retell the route."
     },
     {
       "type": "writing",
       "title_ar": "الكتابة",
       "title_en": "Writing",
-      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
       "prompt_en": "Summarise the itinerary in 4–5 sentences."
     },
     {
@@ -163,19 +150,6 @@
         "interact",
         "interpret",
         "produce"
-      ]
-    },
-    {
-      "type": "summary",
-      "title_ar": "خلاصة الدرس",
-      "title_en": "Lesson Summary",
-      "items": [
-        {
-          "text": "I can summarise key points of an itinerary and locate places on a map."
-        },
-        {
-          "text": "I can use the key language for summarising and locating an itinerary."
-        }
       ]
     }
   ],

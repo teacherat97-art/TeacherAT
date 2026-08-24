@@ -40,13 +40,6 @@
   ],
   "content_blocks": [
     {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
-      "text_en": "Today you will study: Reading: This Is My Town."
-    },
-    {
       "type": "vocabulary",
       "title_ar": "المفردات",
       "title_en": "Vocabulary",
@@ -209,7 +202,8 @@
         {
           "label": "Practice",
           "text": "market",
-          "speak_text": "market"
+          "speak_text": "market",
+          "translation_ar": "سوق"
         },
         {
           "label": "Practice",
@@ -290,57 +284,68 @@
         {
           "label": "",
           "text": "museum",
-          "speak_text": "museum"
+          "speak_text": "museum",
+          "translation_ar": "متحف"
         },
         {
           "label": "",
           "text": "hotel",
-          "speak_text": "hotel"
+          "speak_text": "hotel",
+          "translation_ar": "فندق"
         },
         {
           "label": "",
           "text": "restaurant",
-          "speak_text": "restaurant"
+          "speak_text": "restaurant",
+          "translation_ar": "مطعم"
         },
         {
           "label": "",
           "text": "bookshop",
-          "speak_text": "bookshop"
+          "speak_text": "bookshop",
+          "translation_ar": "مكتبة لبيع الكتب"
         },
         {
           "label": "",
           "text": "bank",
-          "speak_text": "bank"
+          "speak_text": "bank",
+          "translation_ar": "بنك"
         },
         {
           "label": "",
           "text": "cinema",
-          "speak_text": "cinema"
+          "speak_text": "cinema",
+          "translation_ar": "سينما"
         },
         {
           "label": "",
           "text": "park",
-          "speak_text": "park"
+          "speak_text": "park",
+          "translation_ar": "حديقة"
         },
         {
           "label": "",
           "text": "toy store",
-          "speak_text": "toy store"
+          "speak_text": "toy store",
+          "translation_ar": "متجر ألعاب"
         },
         {
           "label": "",
           "text": "opposite",
-          "speak_text": "opposite"
+          "speak_text": "opposite",
+          "translation_ar": "مقابل"
         },
         {
           "label": "",
           "text": "next to",
-          "speak_text": "next to"
+          "speak_text": "next to",
+          "translation_ar": "بجانب"
         },
         {
           "label": "",
           "text": "between",
-          "speak_text": "between"
+          "speak_text": "between",
+          "translation_ar": "بين"
         },
         {
           "label": "",
@@ -370,7 +375,8 @@
       "title_ar": "القراءة",
       "title_en": "This Is My Town",
       "text_en": "Our town is old. In the centre, there is a square called Market Square because a market takes place there every morning. A museum stands at one end of the square and contains old photographs of the town. In Main Street, the hotel is opposite Market Square and next to the restaurant. The bookshop is between the bank and the cinema. On the other side, there is a park next to the toy store.",
-      "speakable": true
+      "speakable": true,
+      "text_ar": "بلدتنا قديمة. في الوسط توجد ساحة تسمى ساحة السوق لأن سوقًا يُقام فيها كل صباح. يوجد متحف في أحد أطراف الساحة ويحتوي على صور قديمة للبلدة. في الشارع الرئيسي يقع الفندق مقابل ساحة السوق وبجانب المطعم. وتقع المكتبة بين البنك والسينما. وعلى الجانب الآخر توجد حديقة بجانب متجر الألعاب."
     },
     {
       "type": "listening",
@@ -379,32 +385,26 @@
       "items": [
         {
           "text_en": "Our town is old. In the centre, there is a square called Market Square because a market takes place there every morning. A museum stands at one end of the square and contains old photographs of the town. In Main Street, the hotel is opposite Market Square and next to the restaurant. The bookshop is between the bank and the cinema. On the other side, there is a park next to the toy store.",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "old",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "called",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "each",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "next to",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "market",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         }
       ]
@@ -432,13 +432,7 @@
       "title_en": "Lesson Summary",
       "items": [
         {
-          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
-        },
-        {
-          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
-        },
-        {
-          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+          "text": "الخلاصة: يركز الدرس على فهم نص «قراءة: هذه مدينتي» واستخراج فكرته ومعلوماته الأساسية."
         }
       ]
     }

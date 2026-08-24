@@ -81,7 +81,7 @@
           "answer": "انظر"
         },
         {
-          "prompt": "كيف نقول «اقرأ»؟",
+          "prompt": "Game challenge — كيف نقول «اقرأ»؟",
           "options": [
             "Read",
             "Find",
@@ -90,7 +90,7 @@
           "answer": "Read"
         },
         {
-          "prompt": "أي تعليمة تعني «ضع دائرة حول»؟",
+          "prompt": "Game challenge — أي تعليمة تعني «ضع دائرة حول»؟",
           "options": [
             "Circle",
             "Underline",
@@ -99,7 +99,7 @@
           "answer": "Circle"
         },
         {
-          "prompt": "أي تعليمة تعني «أجب»؟",
+          "prompt": "Game challenge — أي تعليمة تعني «أجب»؟",
           "options": [
             "Ask",
             "Answer",
@@ -108,7 +108,7 @@
           "answer": "Answer"
         },
         {
-          "prompt": "أي تعليمة تعني «أشر»؟",
+          "prompt": "Game challenge — أي تعليمة تعني «أشر»؟",
           "options": [
             "Point",
             "Listen",
@@ -136,7 +136,7 @@
           "answer": "انظر"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «انظر»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «انظر».",
           "options": [
             "Look",
             "Read",
@@ -433,7 +433,7 @@
                 "answer": "انظر"
               },
               {
-                "prompt": "كيف نقول «اقرأ»؟",
+                "prompt": "Game challenge — كيف نقول «اقرأ»؟",
                 "options": [
                   "Read",
                   "Find",
@@ -442,7 +442,7 @@
                 "answer": "Read"
               },
               {
-                "prompt": "أي تعليمة تعني «ضع دائرة حول»؟",
+                "prompt": "Game challenge — أي تعليمة تعني «ضع دائرة حول»؟",
                 "options": [
                   "Circle",
                   "Underline",
@@ -451,7 +451,7 @@
                 "answer": "Circle"
               },
               {
-                "prompt": "أي تعليمة تعني «أجب»؟",
+                "prompt": "Game challenge — أي تعليمة تعني «أجب»؟",
                 "options": [
                   "Ask",
                   "Answer",
@@ -460,7 +460,7 @@
                 "answer": "Answer"
               },
               {
-                "prompt": "أي تعليمة تعني «أشر»؟",
+                "prompt": "Game challenge — أي تعليمة تعني «أشر»؟",
                 "options": [
                   "Point",
                   "Listen",
@@ -488,7 +488,7 @@
                 "answer": "انظر"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «انظر»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «انظر».",
                 "options": [
                   "Look",
                   "Read",
@@ -508,7 +508,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "_____ the picture.",
+                "prompt": "Choose the option that correctly completes this sentence: _____ the picture.",
                 "answer": "Look"
               },
               {
@@ -516,11 +516,11 @@
                 "answer": "Read"
               },
               {
-                "prompt": "_____ carefully.",
+                "prompt": "Choose the option that correctly completes this sentence: _____ carefully.",
                 "answer": "Listen"
               },
               {
-                "prompt": "_____ the question.",
+                "prompt": "Choose the option that correctly completes this sentence: _____ the question.",
                 "answer": "Answer"
               }
             ]
@@ -665,7 +665,7 @@
       "reading": "",
       "fill_blanks": [
         {
-          "prompt": "_____ the picture.",
+          "prompt": "Choose the option that correctly completes this sentence: _____ the picture.",
           "answer": "Look"
         },
         {
@@ -673,14 +673,16 @@
           "answer": "Read"
         },
         {
-          "prompt": "_____ carefully.",
+          "prompt": "Choose the option that correctly completes this sentence: _____ carefully.",
           "answer": "Listen"
         },
         {
-          "prompt": "_____ the question.",
+          "prompt": "Choose the option that correctly completes this sentence: _____ the question.",
           "answer": "Answer"
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
@@ -800,7 +802,7 @@
       "matching": [],
       "multiple_choice": [
         {
-          "prompt": "أي حرف يأتي بعد A؟",
+          "prompt": "Game challenge — أي حرف يأتي بعد A؟",
           "options": [
             "B",
             "C",
@@ -809,7 +811,7 @@
           "answer": "B"
         },
         {
-          "prompt": "أي حرف يأتي بعد B؟",
+          "prompt": "Game challenge — أي حرف يأتي بعد B؟",
           "options": [
             "C",
             "A",
@@ -818,7 +820,7 @@
           "answer": "C"
         },
         {
-          "prompt": "أي حرف يأتي بعد C؟",
+          "prompt": "Game challenge — أي حرف يأتي بعد C؟",
           "options": [
             "D",
             "A",
@@ -827,7 +829,7 @@
           "answer": "D"
         },
         {
-          "prompt": "أي حرف يأتي بعد D؟",
+          "prompt": "Game challenge — أي حرف يأتي بعد D؟",
           "options": [
             "E",
             "A",
@@ -836,7 +838,7 @@
           "answer": "E"
         },
         {
-          "prompt": "أي حرف يأتي بعد E؟",
+          "prompt": "Game challenge — أي حرف يأتي بعد E؟",
           "options": [
             "F",
             "A",
@@ -845,7 +847,7 @@
           "answer": "F"
         },
         {
-          "prompt": "أي حرف يأتي بعد F؟",
+          "prompt": "Game challenge — أي حرف يأتي بعد F؟",
           "options": [
             "G",
             "A",
@@ -854,7 +856,7 @@
           "answer": "G"
         },
         {
-          "prompt": "أي حرف يأتي بعد G؟",
+          "prompt": "Game challenge — أي حرف يأتي بعد G؟",
           "options": [
             "H",
             "A",
@@ -863,7 +865,7 @@
           "answer": "H"
         },
         {
-          "prompt": "أي حرف يأتي بعد H؟",
+          "prompt": "Game challenge — أي حرف يأتي بعد H؟",
           "options": [
             "I",
             "A",
@@ -872,7 +874,7 @@
           "answer": "I"
         },
         {
-          "prompt": "ما الحرف الصغير المطابق لـ A؟",
+          "prompt": "Game challenge — ما الحرف الصغير المطابق لـ A؟",
           "options": [
             "a",
             "b",
@@ -881,7 +883,7 @@
           "answer": "a"
         },
         {
-          "prompt": "ما الحرف الصغير المطابق لـ B؟",
+          "prompt": "Game challenge — ما الحرف الصغير المطابق لـ B؟",
           "options": [
             "b",
             "a",
@@ -1588,7 +1590,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "أي حرف يأتي بعد A؟",
+                "prompt": "Game challenge — أي حرف يأتي بعد A؟",
                 "options": [
                   "B",
                   "C",
@@ -1597,7 +1599,7 @@
                 "answer": "B"
               },
               {
-                "prompt": "أي حرف يأتي بعد B؟",
+                "prompt": "Game challenge — أي حرف يأتي بعد B؟",
                 "options": [
                   "C",
                   "D",
@@ -1606,7 +1608,7 @@
                 "answer": "C"
               },
               {
-                "prompt": "أي حرف يأتي بعد C؟",
+                "prompt": "Game challenge — أي حرف يأتي بعد C؟",
                 "options": [
                   "D",
                   "E",
@@ -1615,7 +1617,7 @@
                 "answer": "D"
               },
               {
-                "prompt": "أي حرف يأتي بعد D؟",
+                "prompt": "Game challenge — أي حرف يأتي بعد D؟",
                 "options": [
                   "E",
                   "F",
@@ -1624,7 +1626,7 @@
                 "answer": "E"
               },
               {
-                "prompt": "أي حرف يأتي بعد E؟",
+                "prompt": "Game challenge — أي حرف يأتي بعد E؟",
                 "options": [
                   "F",
                   "G",
@@ -1633,7 +1635,7 @@
                 "answer": "F"
               },
               {
-                "prompt": "أي حرف يأتي بعد F؟",
+                "prompt": "Game challenge — أي حرف يأتي بعد F؟",
                 "options": [
                   "G",
                   "H",
@@ -1642,7 +1644,7 @@
                 "answer": "G"
               },
               {
-                "prompt": "أي حرف يأتي بعد G؟",
+                "prompt": "Game challenge — أي حرف يأتي بعد G؟",
                 "options": [
                   "H",
                   "I",
@@ -1651,7 +1653,7 @@
                 "answer": "H"
               },
               {
-                "prompt": "أي حرف يأتي بعد H؟",
+                "prompt": "Game challenge — أي حرف يأتي بعد H؟",
                 "options": [
                   "I",
                   "J",
@@ -1735,13 +1737,14 @@
           "prompt": "H ___ J",
           "answer": "I"
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u1",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u1_l1",
       "lesson_order": 1,
       "title_ar": "مرحبًا!",
@@ -1755,7 +1758,7 @@
       "matching": [],
       "multiple_choice": [
         {
-          "prompt": "كيف نقول «مرحبًا» بالإنجليزية؟",
+          "prompt": "Game challenge — كيف نقول «مرحبًا» بالإنجليزية؟",
           "options": [
             "Hello",
             "Goodbye",
@@ -1764,7 +1767,7 @@
           "answer": "Hello"
         },
         {
-          "prompt": "كيف تقدم لينا نفسها؟",
+          "prompt": "Game challenge — كيف تقدم لينا نفسها؟",
           "options": [
             "Hello, I'm Lina.",
             "Hello, I'm Maria.",
@@ -1773,7 +1776,7 @@
           "answer": "Hello, I'm Lina."
         },
         {
-          "prompt": "أي جملة تقولها المعلمة في الكتاب؟",
+          "prompt": "Game challenge — أي جملة تقولها المعلمة في الكتاب؟",
           "options": [
             "I'm your teacher of English.",
             "I'm your friend.",
@@ -1915,7 +1918,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "كيف نقول «مرحبًا» بالإنجليزية؟",
+                "prompt": "Game challenge — كيف نقول «مرحبًا» بالإنجليزية؟",
                 "options": [
                   "Hello",
                   "Goodbye",
@@ -1924,7 +1927,7 @@
                 "answer": "Hello"
               },
               {
-                "prompt": "كيف تقدم لينا نفسها؟",
+                "prompt": "Game challenge — كيف تقدم لينا نفسها؟",
                 "options": [
                   "Hello, I'm Lina.",
                   "Hello, I'm Maria.",
@@ -1933,7 +1936,7 @@
                 "answer": "Hello, I'm Lina."
               },
               {
-                "prompt": "أي جملة تقولها المعلمة في الكتاب؟",
+                "prompt": "Game challenge — أي جملة تقولها المعلمة في الكتاب؟",
                 "options": [
                   "I'm your teacher of English.",
                   "I'm your friend.",
@@ -1952,11 +1955,11 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "Hello, I'm ____.",
+                "prompt": "Choose the option that correctly completes this sentence: Hello, I'm ____.",
                 "answer": "Lina"
               },
               {
-                "prompt": "Hello, I'm ____.",
+                "prompt": "Choose the option that correctly completes this sentence: Hello, I'm ____.",
                 "answer": "Maria"
               }
             ]
@@ -2056,20 +2059,21 @@
       "reading": "",
       "fill_blanks": [
         {
-          "prompt": "Hello, I'm ____.",
+          "prompt": "Choose the option that correctly completes this sentence: Hello, I'm ____.",
           "answer": "Lina"
         },
         {
-          "prompt": "Hello, I'm ____.",
+          "prompt": "Choose the option that correctly completes this sentence: Hello, I'm ____.",
           "answer": "Maria"
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u1",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u1_l2",
       "lesson_order": 2,
       "title_ar": "التحيات والوداع",
@@ -2095,7 +2099,7 @@
       "matching": [],
       "multiple_choice": [
         {
-          "prompt": "ماذا نقول في الصباح؟",
+          "prompt": "Game challenge — ماذا نقول في الصباح؟",
           "options": [
             "Good morning",
             "Good evening",
@@ -2104,7 +2108,7 @@
           "answer": "Good morning"
         },
         {
-          "prompt": "ماذا نقول بعد الظهر؟",
+          "prompt": "Game challenge — ماذا نقول بعد الظهر؟",
           "options": [
             "Good afternoon",
             "Good morning",
@@ -2113,7 +2117,7 @@
           "answer": "Good afternoon"
         },
         {
-          "prompt": "ماذا نقول في المساء؟",
+          "prompt": "Game challenge — ماذا نقول في المساء؟",
           "options": [
             "Good evening",
             "Good morning",
@@ -2122,7 +2126,7 @@
           "answer": "Good evening"
         },
         {
-          "prompt": "أي عبارة تستعمل عند الوداع؟",
+          "prompt": "Game challenge — أي عبارة تستعمل عند الوداع؟",
           "options": [
             "Goodbye",
             "Hello",
@@ -2131,7 +2135,7 @@
           "answer": "Goodbye"
         },
         {
-          "prompt": "أي عبارة تعني «أراك لاحقًا»؟",
+          "prompt": "Game challenge — أي عبارة تعني «أراك لاحقًا»؟",
           "options": [
             "See you",
             "Hi",
@@ -2140,7 +2144,7 @@
           "answer": "See you"
         },
         {
-          "prompt": "ماذا نقول عادة قبل النوم أو عند الوداع ليلًا؟",
+          "prompt": "Game challenge — ماذا نقول عادة قبل النوم أو عند الوداع ليلًا؟",
           "options": [
             "Good night",
             "Good evening",
@@ -2149,7 +2153,7 @@
           "answer": "Good night"
         },
         {
-          "prompt": "ما معنى morning؟",
+          "prompt": "Game challenge — ما معنى morning؟",
           "options": [
             "الصباح",
             "بعد الظهر",
@@ -2159,7 +2163,7 @@
           "answer": "الصباح"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «الصباح»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «الصباح».",
           "options": [
             "morning",
             "afternoon",
@@ -2513,13 +2517,14 @@
           "prompt": "See ____.",
           "answer": "you"
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u1",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u1_l3",
       "lesson_order": 3,
       "title_ar": "ما اسمك؟",
@@ -2528,7 +2533,7 @@
       "matching": [],
       "multiple_choice": [
         {
-          "prompt": "كيف نسأل شخصًا عن اسمه؟",
+          "prompt": "Game challenge — كيف نسأل شخصًا عن اسمه؟",
           "options": [
             "What's your name?",
             "How are you?",
@@ -2537,7 +2542,7 @@
           "answer": "What's your name?"
         },
         {
-          "prompt": "اختر إجابة صحيحة عن السؤال: What's your name?",
+          "prompt": "Game challenge — اختر إجابة صحيحة عن السؤال: What's your name?",
           "options": [
             "I'm Lina.",
             "I'm fine.",
@@ -2546,7 +2551,7 @@
           "answer": "I'm Lina."
         },
         {
-          "prompt": "ما الصيغة المختصرة لـ I am؟",
+          "prompt": "Game challenge — ما الصيغة المختصرة لـ I am؟",
           "options": [
             "I'm",
             "What's",
@@ -2555,7 +2560,7 @@
           "answer": "I'm"
         },
         {
-          "prompt": "ما الصيغة المختصرة لـ What is؟",
+          "prompt": "Game challenge — ما الصيغة المختصرة لـ What is؟",
           "options": [
             "What's",
             "I'm",
@@ -2564,7 +2569,7 @@
           "answer": "What's"
         },
         {
-          "prompt": "أي عبارة تناسب نهاية تعارف قصير؟",
+          "prompt": "Game challenge — أي عبارة تناسب نهاية تعارف قصير؟",
           "options": [
             "Nice to meet you.",
             "Good night.",
@@ -2730,7 +2735,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "كيف نسأل شخصًا عن اسمه؟",
+                "prompt": "Game challenge — كيف نسأل شخصًا عن اسمه؟",
                 "options": [
                   "What's your name?",
                   "How are you?",
@@ -2739,7 +2744,7 @@
                 "answer": "What's your name?"
               },
               {
-                "prompt": "اختر إجابة صحيحة عن السؤال: What's your name?",
+                "prompt": "Game challenge — اختر إجابة صحيحة عن السؤال: What's your name?",
                 "options": [
                   "I'm Lina.",
                   "I'm fine.",
@@ -2748,7 +2753,7 @@
                 "answer": "I'm Lina."
               },
               {
-                "prompt": "ما الصيغة المختصرة لـ I am؟",
+                "prompt": "Game challenge — ما الصيغة المختصرة لـ I am؟",
                 "options": [
                   "I'm",
                   "What's",
@@ -2757,7 +2762,7 @@
                 "answer": "I'm"
               },
               {
-                "prompt": "ما الصيغة المختصرة لـ What is؟",
+                "prompt": "Game challenge — ما الصيغة المختصرة لـ What is؟",
                 "options": [
                   "What's",
                   "I'm",
@@ -2766,7 +2771,7 @@
                 "answer": "What's"
               },
               {
-                "prompt": "أي عبارة تناسب نهاية تعارف قصير؟",
+                "prompt": "Game challenge — أي عبارة تناسب نهاية تعارف قصير؟",
                 "options": [
                   "Nice to meet you.",
                   "Good night.",
@@ -2785,11 +2790,11 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "What's ____ name?",
+                "prompt": "Choose the option that correctly completes this sentence: What's ____ name?",
                 "answer": "your"
               },
               {
-                "prompt": "My name ____ Lina.",
+                "prompt": "Choose the option that correctly completes this sentence: My name ____ Lina.",
                 "answer": "is"
               },
               {
@@ -2797,7 +2802,7 @@
                 "answer": "I'm"
               },
               {
-                "prompt": "Nice to meet ____.",
+                "prompt": "Choose the option that correctly completes this sentence: Nice to meet ____.",
                 "answer": "you"
               }
             ]
@@ -2966,11 +2971,11 @@
       "reading": "",
       "fill_blanks": [
         {
-          "prompt": "What's ____ name?",
+          "prompt": "Choose the option that correctly completes this sentence: What's ____ name?",
           "answer": "your"
         },
         {
-          "prompt": "My name ____ Lina.",
+          "prompt": "Choose the option that correctly completes this sentence: My name ____ Lina.",
           "answer": "is"
         },
         {
@@ -2978,16 +2983,17 @@
           "answer": "I'm"
         },
         {
-          "prompt": "Nice to meet ____.",
+          "prompt": "Choose the option that correctly completes this sentence: Nice to meet ____.",
           "answer": "you"
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u1",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u1_l4",
       "lesson_order": 4,
       "title_ar": "كيف حالك؟",
@@ -2996,7 +3002,7 @@
       "matching": [],
       "multiple_choice": [
         {
-          "prompt": "كيف نسأل شخصًا عن حاله؟",
+          "prompt": "Game challenge — كيف نسأل شخصًا عن حاله؟",
           "options": [
             "How are you?",
             "What's your name?",
@@ -3005,7 +3011,7 @@
           "answer": "How are you?"
         },
         {
-          "prompt": "اختر إجابة صحيحة عن: How are you?",
+          "prompt": "Game challenge — اختر إجابة صحيحة عن: How are you?",
           "options": [
             "I'm fine.",
             "I'm Lina.",
@@ -3014,7 +3020,7 @@
           "answer": "I'm fine."
         },
         {
-          "prompt": "أي كلمة تعني «حزين»؟",
+          "prompt": "Game challenge — أي كلمة تعني «حزين»؟",
           "options": [
             "sad",
             "good",
@@ -3023,7 +3029,7 @@
           "answer": "sad"
         },
         {
-          "prompt": "أي كلمة تعني «مريض»؟",
+          "prompt": "Game challenge — أي كلمة تعني «مريض»؟",
           "options": [
             "sick",
             "okay",
@@ -3232,7 +3238,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "كيف نسأل شخصًا عن حاله؟",
+                "prompt": "Game challenge — كيف نسأل شخصًا عن حاله؟",
                 "options": [
                   "How are you?",
                   "What's your name?",
@@ -3241,7 +3247,7 @@
                 "answer": "How are you?"
               },
               {
-                "prompt": "اختر إجابة صحيحة عن: How are you?",
+                "prompt": "Game challenge — اختر إجابة صحيحة عن: How are you?",
                 "options": [
                   "I'm fine.",
                   "I'm Lina.",
@@ -3250,7 +3256,7 @@
                 "answer": "I'm fine."
               },
               {
-                "prompt": "أي كلمة تعني «حزين»؟",
+                "prompt": "Game challenge — أي كلمة تعني «حزين»؟",
                 "options": [
                   "sad",
                   "good",
@@ -3259,7 +3265,7 @@
                 "answer": "sad"
               },
               {
-                "prompt": "أي كلمة تعني «مريض»؟",
+                "prompt": "Game challenge — أي كلمة تعني «مريض»؟",
                 "options": [
                   "sick",
                   "okay",
@@ -3282,7 +3288,7 @@
                 "answer": "are"
               },
               {
-                "prompt": "I'm ___, thank you.",
+                "prompt": "Choose the option that correctly completes this sentence: I'm ___, thank you.",
                 "answer": "fine"
               },
               {
@@ -3453,8 +3459,7 @@
       "true_false": [],
       "structures": [
         {
-          "sentence_en": "I'm + feeling",
-          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «كيف حالك؟»."
+          "sentence_en": "I'm + feeling"
         },
         {
           "sentence_en": "How are you?",
@@ -3480,7 +3485,7 @@
           "answer": "are"
         },
         {
-          "prompt": "I'm ___, thank you.",
+          "prompt": "Choose the option that correctly completes this sentence: I'm ___, thank you.",
           "answer": "fine"
         },
         {
@@ -3491,13 +3496,14 @@
           "prompt": "I'm ___.",
           "answer": "sick"
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u1",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u1_l5",
       "lesson_order": 5,
       "title_ar": "كم عمرك؟",
@@ -3506,7 +3512,7 @@
       "matching": [],
       "multiple_choice": [
         {
-          "prompt": "كيف نسأل عن العمر؟",
+          "prompt": "Game challenge — كيف نسأل عن العمر؟",
           "options": [
             "How old are you?",
             "How are you?",
@@ -3515,7 +3521,7 @@
           "answer": "How old are you?"
         },
         {
-          "prompt": "اختر جوابًا مناسبًا: How old are you?",
+          "prompt": "Game challenge — اختر جوابًا مناسبًا: How old are you?",
           "options": [
             "I'm 8.",
             "I'm fine.",
@@ -3524,7 +3530,7 @@
           "answer": "I'm 8."
         },
         {
-          "prompt": "أي جملة تتحدث عن العمر؟",
+          "prompt": "Game challenge — أي جملة تتحدث عن العمر؟",
           "options": [
             "I'm 6.",
             "I'm sad.",
@@ -3574,7 +3580,7 @@
                   "are",
                   "?"
                 ],
-                "answer": "How old are you ?"
+                "answer": "How old are you?"
               },
               {
                 "prompt": "رتّب العناصر بالترتيب الصحيح.",
@@ -3681,7 +3687,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "كيف نسأل عن العمر؟",
+                "prompt": "Game challenge — كيف نسأل عن العمر؟",
                 "options": [
                   "How old are you?",
                   "How are you?",
@@ -3690,7 +3696,7 @@
                 "answer": "How old are you?"
               },
               {
-                "prompt": "اختر جوابًا مناسبًا: How old are you?",
+                "prompt": "Game challenge — اختر جوابًا مناسبًا: How old are you?",
                 "options": [
                   "I'm 8.",
                   "I'm fine.",
@@ -3699,7 +3705,7 @@
                 "answer": "I'm 8."
               },
               {
-                "prompt": "أي جملة تتحدث عن العمر؟",
+                "prompt": "Game challenge — أي جملة تتحدث عن العمر؟",
                 "options": [
                   "I'm 6.",
                   "I'm sad.",
@@ -3718,7 +3724,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "How ___ are you?",
+                "prompt": "Choose the option that correctly completes this sentence: How ___ are you?",
                 "answer": "old"
               },
               {
@@ -3830,7 +3836,7 @@
       "reading": "",
       "fill_blanks": [
         {
-          "prompt": "How ___ are you?",
+          "prompt": "Choose the option that correctly completes this sentence: How ___ are you?",
           "answer": "old"
         },
         {
@@ -3841,13 +3847,14 @@
           "prompt": "I'm ___.",
           "answer": "6"
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u1",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u1_l6",
       "lesson_order": 6,
       "title_ar": "الأعداد من 1 إلى 10",
@@ -3897,7 +3904,7 @@
       "matching": [],
       "multiple_choice": [
         {
-          "prompt": "اختر كلمة العدد 3.",
+          "prompt": "Game challenge — اختر كلمة العدد 3.",
           "options": [
             "three",
             "five",
@@ -3906,7 +3913,7 @@
           "answer": "three"
         },
         {
-          "prompt": "اختر كلمة العدد 7.",
+          "prompt": "Game challenge — اختر كلمة العدد 7.",
           "options": [
             "six",
             "seven",
@@ -3915,7 +3922,7 @@
           "answer": "seven"
         },
         {
-          "prompt": "أي رقم يعني nine؟",
+          "prompt": "Game challenge — أي رقم يعني nine؟",
           "options": [
             "6",
             "9",
@@ -3924,7 +3931,7 @@
           "answer": "9"
         },
         {
-          "prompt": "أي رقم يعني four؟",
+          "prompt": "Game challenge — أي رقم يعني four؟",
           "options": [
             "4",
             "5",
@@ -3943,7 +3950,7 @@
           "answer": "1"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «1»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «1».",
           "options": [
             "one",
             "two",
@@ -3963,7 +3970,7 @@
           "answer": "2"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «2»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «2».",
           "options": [
             "two",
             "one",
@@ -4371,13 +4378,14 @@
           "prompt": "7 8 9 __",
           "answer": "10"
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u1",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u1_l7",
       "lesson_order": 7,
       "title_ar": "عائلتي",
@@ -4453,7 +4461,7 @@
           "answer": "الأخت"
         },
         {
-          "prompt": "أي ضمير نستعمل للرجل أو الولد؟",
+          "prompt": "Game challenge — أي ضمير نستعمل للرجل أو الولد؟",
           "options": [
             "he",
             "she",
@@ -4462,7 +4470,7 @@
           "answer": "he"
         },
         {
-          "prompt": "أي ضمير نستعمل للمرأة أو البنت؟",
+          "prompt": "Game challenge — أي ضمير نستعمل للمرأة أو البنت؟",
           "options": [
             "she",
             "he",
@@ -4471,7 +4479,7 @@
           "answer": "she"
         },
         {
-          "prompt": "اختر الإجابة المناسبة: Who is he?",
+          "prompt": "Game challenge — اختر الإجابة المناسبة: Who is he?",
           "options": [
             "He's my father.",
             "She's my mother.",
@@ -4480,7 +4488,7 @@
           "answer": "He's my father."
         },
         {
-          "prompt": "اختر الإجابة المناسبة: Who is she?",
+          "prompt": "Game challenge — اختر الإجابة المناسبة: Who is she?",
           "options": [
             "She's my mother.",
             "He's my brother.",
@@ -4489,7 +4497,7 @@
           "answer": "She's my mother."
         },
         {
-          "prompt": "ما معنى grandfather؟",
+          "prompt": "Game challenge — ما معنى grandfather؟",
           "options": [
             "الجد",
             "الجدة",
@@ -4499,7 +4507,7 @@
           "answer": "الجد"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «الجد»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «الجد».",
           "options": [
             "grandfather",
             "grandmother",
@@ -4652,7 +4660,7 @@
         },
         {
           "type": "who_is_it",
-          "title_ar": "Who is he / she?",
+          "title_ar": "من هو / من هي؟",
           "instruction_ar": "اختر الإجابة الصحيحة.",
           "engine": "choice",
           "play_data": {
@@ -4867,27 +4875,27 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "Who is he? ___'s my grandpa.",
+                "prompt": "Choose the option that correctly completes this sentence: Who is he? ___'s my grandpa.",
                 "answer": "He"
               },
               {
-                "prompt": "How old are you? ___'m 10.",
+                "prompt": "Choose the option that correctly completes this sentence: How old are you? ___'m 10.",
                 "answer": "I"
               },
               {
-                "prompt": "How old is she? ___'s 5.",
+                "prompt": "Choose the option that correctly completes this sentence: How old is she? ___'s 5.",
                 "answer": "She"
               },
               {
-                "prompt": "Who is he? ___'s my dad.",
+                "prompt": "Choose the option that correctly completes this sentence: Who is he? ___'s my dad.",
                 "answer": "He"
               },
               {
-                "prompt": "Who is she? ___'s my mum.",
+                "prompt": "Choose the option that correctly completes this sentence: Who is she? ___'s my mum.",
                 "answer": "She"
               },
               {
-                "prompt": "How old are ___? I'm 5.",
+                "prompt": "Choose the option that correctly completes this sentence: How old are ___? I'm 5.",
                 "answer": "you"
               }
             ]
@@ -4948,36 +4956,37 @@
       "reading": "",
       "fill_blanks": [
         {
-          "prompt": "Who is he? ___'s my grandpa.",
+          "prompt": "Choose the option that correctly completes this sentence: Who is he? ___'s my grandpa.",
           "answer": "He"
         },
         {
-          "prompt": "How old are you? ___'m 10.",
+          "prompt": "Choose the option that correctly completes this sentence: How old are you? ___'m 10.",
           "answer": "I"
         },
         {
-          "prompt": "How old is she? ___'s 5.",
+          "prompt": "Choose the option that correctly completes this sentence: How old is she? ___'s 5.",
           "answer": "She"
         },
         {
-          "prompt": "Who is he? ___'s my dad.",
+          "prompt": "Choose the option that correctly completes this sentence: Who is he? ___'s my dad.",
           "answer": "He"
         },
         {
-          "prompt": "Who is she? ___'s my mum.",
+          "prompt": "Choose the option that correctly completes this sentence: Who is she? ___'s my mum.",
           "answer": "She"
         },
         {
-          "prompt": "How old are ___? I'm 5.",
+          "prompt": "Choose the option that correctly completes this sentence: How old are ___? I'm 5.",
           "answer": "you"
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u1",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u1_l8",
       "lesson_order": 8,
       "title_ar": "صديقي وأنا",
@@ -5031,7 +5040,7 @@
       "matching": [],
       "multiple_choice": [
         {
-          "prompt": "ما اسم الطفل في النص؟",
+          "prompt": "Game challenge — ما اسم الطفل في النص؟",
           "options": [
             "Walid",
             "Amine",
@@ -5040,7 +5049,7 @@
           "answer": "Walid"
         },
         {
-          "prompt": "اختر الجملة الصحيحة.",
+          "prompt": "Game challenge — اختر الجملة الصحيحة.",
           "options": [
             "I live in Algiers.",
             "I lives in Algiers.",
@@ -5049,7 +5058,7 @@
           "answer": "I live in Algiers."
         },
         {
-          "prompt": "اختر الكلمة الصحيحة كما في الكتاب.",
+          "prompt": "Game challenge — اختر الكلمة الصحيحة كما في الكتاب.",
           "options": [
             "Arabic",
             "arabic",
@@ -5067,7 +5076,7 @@
           "answer": "London"
         },
         {
-          "prompt": "ماذا يتحدث Peter؟",
+          "prompt": "Game challenge — ماذا يتحدث Peter؟",
           "options": [
             "English",
             "French",
@@ -5076,7 +5085,7 @@
           "answer": "English"
         },
         {
-          "prompt": "أي صيغة صحيحة مع he؟",
+          "prompt": "Game challenge — أي صيغة صحيحة مع he؟",
           "options": [
             "He lives",
             "He live",
@@ -5095,7 +5104,7 @@
           "answer": "صديق"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «صديق»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «صديق».",
           "options": [
             "friend",
             "friends",
@@ -5487,11 +5496,11 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "I ___ in Algiers.",
+                "prompt": "Choose the option that correctly completes this sentence: I ___ in Algiers.",
                 "answer": "live"
               },
               {
-                "prompt": "He ___ in London.",
+                "prompt": "Choose the option that correctly completes this sentence: He ___ in London.",
                 "answer": "lives"
               },
               {
@@ -5532,11 +5541,11 @@
       "reading": "Hi, I'm Walid. I'm ten. I live in Algiers. I speak Arabic, English and French. This is my friend, Peter. He lives in London. He speaks English.",
       "fill_blanks": [
         {
-          "prompt": "I ___ in Algiers.",
+          "prompt": "Choose the option that correctly completes this sentence: I ___ in Algiers.",
           "answer": "live"
         },
         {
-          "prompt": "He ___ in London.",
+          "prompt": "Choose the option that correctly completes this sentence: He ___ in London.",
           "answer": "lives"
         },
         {
@@ -5551,13 +5560,14 @@
           "prompt": "This is my ___.",
           "answer": "friend"
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u1",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u1_l9",
       "lesson_order": 9,
       "title_ar": "الصوتيات – صوت i القصير",
@@ -5583,7 +5593,7 @@
       "matching": [],
       "multiple_choice": [
         {
-          "prompt": "ما الحرف الذي نتدرّب على صوته في هذا الدرس؟",
+          "prompt": "Game challenge — ما الحرف الذي نتدرّب على صوته في هذا الدرس؟",
           "options": [
             "i",
             "e",
@@ -5592,7 +5602,7 @@
           "answer": "i"
         },
         {
-          "prompt": "اختر كلمة من كلمات الدرس.",
+          "prompt": "Game challenge — اختر كلمة من كلمات الدرس.",
           "options": [
             "six",
             "sun",
@@ -5601,7 +5611,7 @@
           "answer": "six"
         },
         {
-          "prompt": "اختر الكلمة الصحيحة.",
+          "prompt": "Game challenge — اختر الكلمة الصحيحة.",
           "options": [
             "sister",
             "sester",
@@ -5610,7 +5620,7 @@
           "answer": "sister"
         },
         {
-          "prompt": "أي كلمة تبدأ بصوت /ɪ/ في هذا الدرس؟",
+          "prompt": "Game challenge — أي كلمة تبدأ بصوت /ɪ/ في هذا الدرس؟",
           "options": [
             "English",
             "six",
@@ -5629,7 +5639,7 @@
           "answer": "ستة"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «ستة»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «ستة».",
           "options": [
             "six",
             "listen",
@@ -5649,7 +5659,7 @@
           "answer": "استمع"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «استمع»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «استمع».",
           "options": [
             "listen",
             "six",
@@ -5901,7 +5911,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "ما الحرف الذي نتدرّب على صوته في هذا الدرس؟",
+                "prompt": "Game challenge — ما الحرف الذي نتدرّب على صوته في هذا الدرس؟",
                 "options": [
                   "i",
                   "e",
@@ -5910,7 +5920,7 @@
                 "answer": "i"
               },
               {
-                "prompt": "اختر كلمة من كلمات الدرس.",
+                "prompt": "Game challenge — اختر كلمة من كلمات الدرس.",
                 "options": [
                   "six",
                   "sun",
@@ -5919,7 +5929,7 @@
                 "answer": "six"
               },
               {
-                "prompt": "اختر الكلمة الصحيحة.",
+                "prompt": "Game challenge — اختر الكلمة الصحيحة.",
                 "options": [
                   "sister",
                   "sester",
@@ -5928,7 +5938,7 @@
                 "answer": "sister"
               },
               {
-                "prompt": "أي كلمة تبدأ بصوت /ɪ/ في هذا الدرس؟",
+                "prompt": "Game challenge — أي كلمة تبدأ بصوت /ɪ/ في هذا الدرس؟",
                 "options": [
                   "English",
                   "six",
@@ -5947,7 +5957,7 @@
                 "answer": "ستة"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «ستة»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «ستة».",
                 "options": [
                   "six",
                   "listen",
@@ -5967,7 +5977,7 @@
                 "answer": "استمع"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «استمع»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «استمع».",
                 "options": [
                   "listen",
                   "six",
@@ -6043,13 +6053,14 @@
           "prompt": "Engl_sh",
           "answer": "English"
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u1",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u1_l10",
       "lesson_order": 10,
       "title_ar": "الكتابة بخط اليد",
@@ -6058,7 +6069,7 @@
       "matching": [],
       "multiple_choice": [
         {
-          "prompt": "ما الحرف الصغير المقابل لـ I؟",
+          "prompt": "Game challenge — ما الحرف الصغير المقابل لـ I؟",
           "options": [
             "i",
             "j",
@@ -6067,7 +6078,7 @@
           "answer": "i"
         },
         {
-          "prompt": "ما الحرف الكبير المقابل لـ j؟",
+          "prompt": "Game challenge — ما الحرف الكبير المقابل لـ j؟",
           "options": [
             "J",
             "L",
@@ -6076,7 +6087,7 @@
           "answer": "J"
         },
         {
-          "prompt": "اختر الحرف الصغير.",
+          "prompt": "Game challenge — اختر الحرف الصغير.",
           "options": [
             "t",
             "T",
@@ -6085,7 +6096,7 @@
           "answer": "t"
         },
         {
-          "prompt": "اختر الحرف الكبير.",
+          "prompt": "Game challenge — اختر الحرف الكبير.",
           "options": [
             "u",
             "l",
@@ -6309,7 +6320,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "ما الحرف الصغير المقابل لـ I؟",
+                "prompt": "Game challenge — ما الحرف الصغير المقابل لـ I؟",
                 "options": [
                   "i",
                   "j",
@@ -6318,7 +6329,7 @@
                 "answer": "i"
               },
               {
-                "prompt": "ما الحرف الكبير المقابل لـ j؟",
+                "prompt": "Game challenge — ما الحرف الكبير المقابل لـ j؟",
                 "options": [
                   "J",
                   "L",
@@ -6327,7 +6338,7 @@
                 "answer": "J"
               },
               {
-                "prompt": "اختر الحرف الصغير.",
+                "prompt": "Game challenge — اختر الحرف الصغير.",
                 "options": [
                   "t",
                   "T",
@@ -6336,7 +6347,7 @@
                 "answer": "t"
               },
               {
-                "prompt": "اختر الحرف الكبير.",
+                "prompt": "Game challenge — اختر الحرف الكبير.",
                 "options": [
                   "u",
                   "l",
@@ -6411,13 +6422,14 @@
       "true_false": [],
       "structures": [],
       "reading": "",
-      "fill_blanks": []
+      "fill_blanks": [],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u2",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u2_l1",
       "lesson_order": 1,
       "title_ar": "أماكن في المدرسة",
@@ -6451,7 +6463,7 @@
       "matching": [],
       "multiple_choice": [
         {
-          "prompt": "ما معنى classroom؟",
+          "prompt": "Game challenge — ما معنى classroom؟",
           "options": [
             "القسم",
             "الحديقة",
@@ -6460,7 +6472,7 @@
           "answer": "القسم"
         },
         {
-          "prompt": "ما معنى playground؟",
+          "prompt": "Game challenge — ما معنى playground؟",
           "options": [
             "ساحة اللعب",
             "المقصف",
@@ -6469,7 +6481,7 @@
           "answer": "ساحة اللعب"
         },
         {
-          "prompt": "ما معنى canteen؟",
+          "prompt": "Game challenge — ما معنى canteen؟",
           "options": [
             "مقصف المدرسة",
             "القسم",
@@ -6478,7 +6490,7 @@
           "answer": "مقصف المدرسة"
         },
         {
-          "prompt": "اختر الكلمة المناسبة: حديقة",
+          "prompt": "Game challenge — اختر الكلمة المناسبة: حديقة",
           "options": [
             "garden",
             "classroom",
@@ -6497,7 +6509,7 @@
           "answer": "مدرسة"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «مدرسة»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «مدرسة».",
           "options": [
             "school",
             "classroom",
@@ -6507,7 +6519,7 @@
           "answer": "school"
         },
         {
-          "prompt": "ما معنى classroom؟",
+          "prompt": "Game challenge — ما معنى classroom؟",
           "options": [
             "قسم / حجرة الدراسة",
             "مدرسة",
@@ -6517,7 +6529,7 @@
           "answer": "قسم / حجرة الدراسة"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «قسم / حجرة الدراسة»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «قسم / حجرة الدراسة».",
           "options": [
             "classroom",
             "school",
@@ -6811,7 +6823,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "ما معنى classroom؟",
+                "prompt": "Game challenge — ما معنى classroom؟",
                 "options": [
                   "القسم",
                   "الحديقة",
@@ -6820,7 +6832,7 @@
                 "answer": "القسم"
               },
               {
-                "prompt": "ما معنى playground؟",
+                "prompt": "Game challenge — ما معنى playground؟",
                 "options": [
                   "ساحة اللعب",
                   "المقصف",
@@ -6829,7 +6841,7 @@
                 "answer": "ساحة اللعب"
               },
               {
-                "prompt": "ما معنى canteen؟",
+                "prompt": "Game challenge — ما معنى canteen؟",
                 "options": [
                   "مقصف المدرسة",
                   "القسم",
@@ -6838,7 +6850,7 @@
                 "answer": "مقصف المدرسة"
               },
               {
-                "prompt": "اختر الكلمة المناسبة: حديقة",
+                "prompt": "Game challenge — اختر الكلمة المناسبة: حديقة",
                 "options": [
                   "garden",
                   "classroom",
@@ -6857,7 +6869,7 @@
                 "answer": "مدرسة"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «مدرسة»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «مدرسة».",
                 "options": [
                   "school",
                   "classroom",
@@ -6867,7 +6879,7 @@
                 "answer": "school"
               },
               {
-                "prompt": "ما معنى classroom؟",
+                "prompt": "Game challenge — ما معنى classroom؟",
                 "options": [
                   "قسم / حجرة الدراسة",
                   "مدرسة",
@@ -6877,7 +6889,7 @@
                 "answer": "قسم / حجرة الدراسة"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «قسم / حجرة الدراسة»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «قسم / حجرة الدراسة».",
                 "options": [
                   "classroom",
                   "school",
@@ -6897,15 +6909,15 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "This is the ________.",
+                "prompt": "Choose the option that correctly completes this sentence: This is the ________.",
                 "answer": "classroom"
               },
               {
-                "prompt": "This is the ________.",
+                "prompt": "Choose the option that correctly completes this sentence: This is the ________.",
                 "answer": "garden"
               },
               {
-                "prompt": "This is the ________.",
+                "prompt": "Choose the option that correctly completes this sentence: This is the ________.",
                 "answer": "canteen"
               }
             ]
@@ -6942,24 +6954,25 @@
       "reading": "",
       "fill_blanks": [
         {
-          "prompt": "This is the ________.",
+          "prompt": "Choose the option that correctly completes this sentence: This is the ________.",
           "answer": "classroom"
         },
         {
-          "prompt": "This is the ________.",
+          "prompt": "Choose the option that correctly completes this sentence: This is the ________.",
           "answer": "garden"
         },
         {
-          "prompt": "This is the ________.",
+          "prompt": "Choose the option that correctly completes this sentence: This is the ________.",
           "answer": "canteen"
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u2",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u2_l2",
       "lesson_order": 2,
       "title_ar": "أثاث وأشياء القسم",
@@ -7034,7 +7047,7 @@
           "answer": "مكتب"
         },
         {
-          "prompt": "اختر كلمة «سبورة».",
+          "prompt": "Game challenge — اختر كلمة «سبورة».",
           "options": [
             "board",
             "door",
@@ -7052,7 +7065,7 @@
           "answer": "ممحاة"
         },
         {
-          "prompt": "اختر كلمة «نافذة».",
+          "prompt": "Game challenge — اختر كلمة «نافذة».",
           "options": [
             "window",
             "marker",
@@ -7071,7 +7084,7 @@
           "answer": "مكتب"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «مكتب»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «مكتب».",
           "options": [
             "desk",
             "chair",
@@ -7091,7 +7104,7 @@
           "answer": "كرسي"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «كرسي»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «كرسي».",
           "options": [
             "chair",
             "desk",
@@ -7492,7 +7505,7 @@
                 "answer": "مكتب"
               },
               {
-                "prompt": "اختر كلمة «سبورة».",
+                "prompt": "Game challenge — اختر كلمة «سبورة».",
                 "options": [
                   "board",
                   "door",
@@ -7510,7 +7523,7 @@
                 "answer": "ممحاة"
               },
               {
-                "prompt": "اختر كلمة «نافذة».",
+                "prompt": "Game challenge — اختر كلمة «نافذة».",
                 "options": [
                   "window",
                   "marker",
@@ -7529,7 +7542,7 @@
                 "answer": "مكتب"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «مكتب»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «مكتب».",
                 "options": [
                   "desk",
                   "chair",
@@ -7549,7 +7562,7 @@
                 "answer": "كرسي"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «كرسي»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «كرسي».",
                 "options": [
                   "chair",
                   "desk",
@@ -7611,18 +7624,18 @@
           "meaning_ar": "هذه مدرستي."
         },
         {
-          "sentence_en": "There are: a garden, a playground, a canteen, and many classrooms.",
-          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «أثاث وأشياء القسم»."
+          "sentence_en": "There are: a garden, a playground, a canteen, and many classrooms."
         }
       ],
       "reading": "",
-      "fill_blanks": []
+      "fill_blanks": [],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u2",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u2_l3",
       "lesson_order": 3,
       "title_ar": "الأدوات المدرسية",
@@ -7700,7 +7713,7 @@
       "matching": [],
       "multiple_choice": [
         {
-          "prompt": "ما معنى school bag؟",
+          "prompt": "Game challenge — ما معنى school bag؟",
           "options": [
             "حقيبة مدرسية",
             "مسطرة",
@@ -7709,7 +7722,7 @@
           "answer": "حقيبة مدرسية"
         },
         {
-          "prompt": "اختر كلمة «مبراة».",
+          "prompt": "Game challenge — اختر كلمة «مبراة».",
           "options": [
             "sharpener",
             "rubber",
@@ -7718,7 +7731,7 @@
           "answer": "sharpener"
         },
         {
-          "prompt": "اختر كلمة «مقص».",
+          "prompt": "Game challenge — اختر كلمة «مقص».",
           "options": [
             "scissors",
             "compass",
@@ -7727,7 +7740,7 @@
           "answer": "scissors"
         },
         {
-          "prompt": "ما الأداة التي تعني rubber في الكتاب؟",
+          "prompt": "Game challenge — ما الأداة التي تعني rubber في الكتاب؟",
           "options": [
             "ممحاة",
             "غراء",
@@ -7736,7 +7749,7 @@
           "answer": "ممحاة"
         },
         {
-          "prompt": "اختر الإجابة المناسبة: What's this?",
+          "prompt": "Game challenge — اختر الإجابة المناسبة: What's this?",
           "options": [
             "It's a book.",
             "I've got two books.",
@@ -7745,7 +7758,7 @@
           "answer": "It's a book."
         },
         {
-          "prompt": "ما معنى school bag؟",
+          "prompt": "Game challenge — ما معنى school bag؟",
           "options": [
             "حقيبة مدرسية",
             "كراس",
@@ -7755,7 +7768,7 @@
           "answer": "حقيبة مدرسية"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «حقيبة مدرسية»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «حقيبة مدرسية».",
           "options": [
             "school bag",
             "copybook",
@@ -7765,7 +7778,7 @@
           "answer": "school bag"
         },
         {
-          "prompt": "ما معنى copybook؟",
+          "prompt": "Game challenge — ما معنى copybook؟",
           "options": [
             "كراس",
             "حقيبة مدرسية",
@@ -7880,7 +7893,7 @@
         },
         {
           "type": "what_is_this_quiz",
-          "title_ar": "What's this?",
+          "title_ar": "ما هذا؟",
           "instruction_ar": "اختر الإجابة الصحيحة.",
           "engine": "choice",
           "play_data": {
@@ -8189,13 +8202,14 @@
           "prompt": "It's a ____.",
           "answer": "rubber"
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u2",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u2_l4",
       "lesson_order": 4,
       "title_ar": "حروف الجر للمكان",
@@ -8251,7 +8265,7 @@
           "answer": "داخل"
         },
         {
-          "prompt": "إذا كان الكتاب فوق الكرسي، نختار:",
+          "prompt": "Game challenge — إذا كان الكتاب فوق الكرسي، نختار:",
           "options": [
             "on",
             "under",
@@ -8260,7 +8274,7 @@
           "answer": "on"
         },
         {
-          "prompt": "إذا كانت الكتب داخل الحقيبة، نختار:",
+          "prompt": "Game challenge — إذا كانت الكتب داخل الحقيبة، نختار:",
           "options": [
             "in",
             "on",
@@ -8279,7 +8293,7 @@
           "answer": "قلم رصاص"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «قلم رصاص»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «قلم رصاص».",
           "options": [
             "pencil",
             "book",
@@ -8299,7 +8313,7 @@
           "answer": "كتاب"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «كتاب»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «كتاب».",
           "options": [
             "book",
             "pencil",
@@ -8634,19 +8648,19 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "The pencil is ___ the table.",
+                "prompt": "Choose the option that correctly completes this sentence: The pencil is ___ the table.",
                 "answer": "under"
               },
               {
-                "prompt": "The book is ___ the chair.",
+                "prompt": "Choose the option that correctly completes this sentence: The book is ___ the chair.",
                 "answer": "on"
               },
               {
-                "prompt": "The books are ___ the schoolbag.",
+                "prompt": "Choose the option that correctly completes this sentence: The books are ___ the schoolbag.",
                 "answer": "in"
               },
               {
-                "prompt": "The rubber is ___ the table.",
+                "prompt": "Choose the option that correctly completes this sentence: The rubber is ___ the table.",
                 "answer": "on"
               }
             ]
@@ -8754,28 +8768,29 @@
       "reading": "",
       "fill_blanks": [
         {
-          "prompt": "The pencil is ___ the table.",
+          "prompt": "Choose the option that correctly completes this sentence: The pencil is ___ the table.",
           "answer": "under"
         },
         {
-          "prompt": "The book is ___ the chair.",
+          "prompt": "Choose the option that correctly completes this sentence: The book is ___ the chair.",
           "answer": "on"
         },
         {
-          "prompt": "The books are ___ the schoolbag.",
+          "prompt": "Choose the option that correctly completes this sentence: The books are ___ the schoolbag.",
           "answer": "in"
         },
         {
-          "prompt": "The rubber is ___ the table.",
+          "prompt": "Choose the option that correctly completes this sentence: The rubber is ___ the table.",
           "answer": "on"
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u2",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u2_l5",
       "lesson_order": 5,
       "title_ar": "أيام الأسبوع",
@@ -8784,7 +8799,7 @@
       "matching": [],
       "multiple_choice": [
         {
-          "prompt": "كم عدد أيام الأسبوع؟",
+          "prompt": "Game challenge — كم عدد أيام الأسبوع؟",
           "options": [
             "7",
             "5",
@@ -8793,7 +8808,7 @@
           "answer": "7"
         },
         {
-          "prompt": "Day 1 is ...",
+          "prompt": "Day 1 is .",
           "options": [
             "Sunday",
             "Monday",
@@ -8802,7 +8817,7 @@
           "answer": "Sunday"
         },
         {
-          "prompt": "Day 5 is ...",
+          "prompt": "Day 5 is .",
           "options": [
             "Thursday",
             "Friday",
@@ -8811,7 +8826,7 @@
           "answer": "Thursday"
         },
         {
-          "prompt": "Day 7 is ...",
+          "prompt": "Day 7 is .",
           "options": [
             "Saturday",
             "Sunday",
@@ -8984,7 +8999,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "كم عدد أيام الأسبوع؟",
+                "prompt": "Game challenge — كم عدد أيام الأسبوع؟",
                 "options": [
                   "7",
                   "5",
@@ -8993,7 +9008,7 @@
                 "answer": "7"
               },
               {
-                "prompt": "Day 1 is ...",
+                "prompt": "Day 1 is .",
                 "options": [
                   "Sunday",
                   "Monday",
@@ -9002,7 +9017,7 @@
                 "answer": "Sunday"
               },
               {
-                "prompt": "Day 5 is ...",
+                "prompt": "Day 5 is .",
                 "options": [
                   "Thursday",
                   "Friday",
@@ -9011,7 +9026,7 @@
                 "answer": "Thursday"
               },
               {
-                "prompt": "Day 7 is ...",
+                "prompt": "Day 7 is .",
                 "options": [
                   "Saturday",
                   "Sunday",
@@ -9197,13 +9212,14 @@
           "prompt": "F____day",
           "answer": "Friday"
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u2",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u2_l6",
       "lesson_order": 6,
       "title_ar": "الألوان",
@@ -9267,7 +9283,7 @@
           "answer": "أحمر"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «أحمر»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «أحمر».",
           "options": [
             "red",
             "pink",
@@ -9287,7 +9303,7 @@
           "answer": "وردي"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «وردي»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «وردي».",
           "options": [
             "pink",
             "red",
@@ -9307,7 +9323,7 @@
           "answer": "أصفر"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «أصفر»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «أصفر».",
           "options": [
             "yellow",
             "red",
@@ -9327,7 +9343,7 @@
           "answer": "برتقالي"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «برتقالي»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «برتقالي».",
           "options": [
             "orange",
             "red",
@@ -10001,13 +10017,14 @@
           "prompt": "bl_e",
           "answer": "blue"
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u2",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u2_l7",
       "lesson_order": 7,
       "title_ar": "المواد الدراسية",
@@ -10057,7 +10074,7 @@
       "matching": [],
       "multiple_choice": [
         {
-          "prompt": "Maria lives ___ Bejaia.",
+          "prompt": "Choose the option that correctly completes this sentence: Maria lives ___ Bejaia.",
           "options": [
             "in",
             "on"
@@ -10065,7 +10082,7 @@
           "answer": "in"
         },
         {
-          "prompt": "I have Islamic education ___ Sunday.",
+          "prompt": "Choose the option that correctly completes this sentence: I have Islamic education ___ Sunday.",
           "options": [
             "in",
             "on"
@@ -10073,7 +10090,7 @@
           "answer": "on"
         },
         {
-          "prompt": "I ___ physical education on Thursday.",
+          "prompt": "Choose the option that correctly completes this sentence: I ___ physical education on Thursday.",
           "options": [
             "have",
             "am"
@@ -10081,7 +10098,7 @@
           "answer": "have"
         },
         {
-          "prompt": "I have ___ on Monday.",
+          "prompt": "Choose the option that correctly completes this sentence: I have ___ on Monday.",
           "options": [
             "english",
             "English"
@@ -10099,7 +10116,7 @@
           "answer": "العربية"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «العربية»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «العربية».",
           "options": [
             "Arabic",
             "maths",
@@ -10119,7 +10136,7 @@
           "answer": "الرياضيات"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «الرياضيات»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «الرياضيات».",
           "options": [
             "maths",
             "Arabic",
@@ -10299,7 +10316,7 @@
                 "answer": "on"
               },
               {
-                "prompt": "Maria lives ___ Bejaia.",
+                "prompt": "Choose the option that correctly completes this sentence: Maria lives ___ Bejaia.",
                 "options": [
                   "in",
                   "on"
@@ -10602,19 +10619,19 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "Maria lives ___ Bejaia.",
+                "prompt": "Choose the option that correctly completes this sentence: Maria lives ___ Bejaia.",
                 "answer": "in"
               },
               {
-                "prompt": "I have Islamic education ___ Sunday.",
+                "prompt": "Choose the option that correctly completes this sentence: I have Islamic education ___ Sunday.",
                 "answer": "on"
               },
               {
-                "prompt": "I ___ physical education on Thursday.",
+                "prompt": "Choose the option that correctly completes this sentence: I ___ physical education on Thursday.",
                 "answer": "have"
               },
               {
-                "prompt": "I have ___ on Monday.",
+                "prompt": "Choose the option that correctly completes this sentence: I have ___ on Monday.",
                 "answer": "English"
               }
             ]
@@ -10626,28 +10643,29 @@
       "reading": "",
       "fill_blanks": [
         {
-          "prompt": "Maria lives ___ Bejaia.",
+          "prompt": "Choose the option that correctly completes this sentence: Maria lives ___ Bejaia.",
           "answer": "in"
         },
         {
-          "prompt": "I have Islamic education ___ Sunday.",
+          "prompt": "Choose the option that correctly completes this sentence: I have Islamic education ___ Sunday.",
           "answer": "on"
         },
         {
-          "prompt": "I ___ physical education on Thursday.",
+          "prompt": "Choose the option that correctly completes this sentence: I ___ physical education on Thursday.",
           "answer": "have"
         },
         {
-          "prompt": "I have ___ on Monday.",
+          "prompt": "Choose the option that correctly completes this sentence: I have ___ on Monday.",
           "answer": "English"
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u2",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u2_l8",
       "lesson_order": 8,
       "title_ar": "لغة القسم",
@@ -10737,7 +10755,7 @@
       "matching": [],
       "multiple_choice": [
         {
-          "prompt": "ما العبارة المناسبة لطلب المساعدة؟",
+          "prompt": "Game challenge — ما العبارة المناسبة لطلب المساعدة؟",
           "options": [
             "Can you help me, please?",
             "Sit down",
@@ -10746,7 +10764,7 @@
           "answer": "Can you help me, please?"
         },
         {
-          "prompt": "ما العبارة المناسبة عند عدم الفهم؟",
+          "prompt": "Game challenge — ما العبارة المناسبة عند عدم الفهم؟",
           "options": [
             "I don't understand",
             "I'm sorry",
@@ -10755,7 +10773,7 @@
           "answer": "I don't understand"
         },
         {
-          "prompt": "اختر الأمر الذي يعني «قف».",
+          "prompt": "Game challenge — اختر الأمر الذي يعني «قف».",
           "options": [
             "Stand up",
             "Sit down",
@@ -10764,7 +10782,7 @@
           "answer": "Stand up"
         },
         {
-          "prompt": "اختر العبارة المناسبة لطلب الدخول.",
+          "prompt": "Game challenge — اختر العبارة المناسبة لطلب الدخول.",
           "options": [
             "May I come in?",
             "Can I borrow your pen?",
@@ -10773,7 +10791,7 @@
           "answer": "May I come in?"
         },
         {
-          "prompt": "ما معنى Sit down؟",
+          "prompt": "Game challenge — ما معنى Sit down؟",
           "options": [
             "اجلس",
             "قف",
@@ -10783,7 +10801,7 @@
           "answer": "اجلس"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «اجلس»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «اجلس».",
           "options": [
             "Sit down",
             "Stand up",
@@ -10793,7 +10811,7 @@
           "answer": "Sit down"
         },
         {
-          "prompt": "ما معنى Stand up؟",
+          "prompt": "Game challenge — ما معنى Stand up؟",
           "options": [
             "قف",
             "اجلس",
@@ -10803,7 +10821,7 @@
           "answer": "قف"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «قف»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «قف».",
           "options": [
             "Stand up",
             "Sit down",
@@ -11065,7 +11083,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "ما معنى Sit down؟",
+                "prompt": "Game challenge — ما معنى Sit down؟",
                 "options": [
                   "اجلس",
                   "قف",
@@ -11075,7 +11093,7 @@
                 "answer": "اجلس"
               },
               {
-                "prompt": "ما معنى Stand up؟",
+                "prompt": "Game challenge — ما معنى Stand up؟",
                 "options": [
                   "قف",
                   "اجلس",
@@ -11174,7 +11192,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "ما العبارة المناسبة لطلب المساعدة؟",
+                "prompt": "Game challenge — ما العبارة المناسبة لطلب المساعدة؟",
                 "options": [
                   "Can you help me, please?",
                   "Sit down",
@@ -11183,7 +11201,7 @@
                 "answer": "Can you help me, please?"
               },
               {
-                "prompt": "ما العبارة المناسبة عند عدم الفهم؟",
+                "prompt": "Game challenge — ما العبارة المناسبة عند عدم الفهم؟",
                 "options": [
                   "I don't understand",
                   "I'm sorry",
@@ -11192,7 +11210,7 @@
                 "answer": "I don't understand"
               },
               {
-                "prompt": "اختر الأمر الذي يعني «قف».",
+                "prompt": "Game challenge — اختر الأمر الذي يعني «قف».",
                 "options": [
                   "Stand up",
                   "Sit down",
@@ -11201,7 +11219,7 @@
                 "answer": "Stand up"
               },
               {
-                "prompt": "اختر العبارة المناسبة لطلب الدخول.",
+                "prompt": "Game challenge — اختر العبارة المناسبة لطلب الدخول.",
                 "options": [
                   "May I come in?",
                   "Can I borrow your pen?",
@@ -11210,7 +11228,7 @@
                 "answer": "May I come in?"
               },
               {
-                "prompt": "ما معنى Sit down؟",
+                "prompt": "Game challenge — ما معنى Sit down؟",
                 "options": [
                   "اجلس",
                   "قف",
@@ -11220,7 +11238,7 @@
                 "answer": "اجلس"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «اجلس»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «اجلس».",
                 "options": [
                   "Sit down",
                   "Stand up",
@@ -11230,7 +11248,7 @@
                 "answer": "Sit down"
               },
               {
-                "prompt": "ما معنى Stand up؟",
+                "prompt": "Game challenge — ما معنى Stand up؟",
                 "options": [
                   "قف",
                   "اجلس",
@@ -11240,7 +11258,7 @@
                 "answer": "قف"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «قف»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «قف».",
                 "options": [
                   "Stand up",
                   "Sit down",
@@ -11298,13 +11316,14 @@
       "true_false": [],
       "structures": [],
       "reading": "",
-      "fill_blanks": []
+      "fill_blanks": [],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u2",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u2_l9",
       "lesson_order": 9,
       "title_ar": "الصوتيات – صوت /ʌ/",
@@ -11563,13 +11582,14 @@
           "prompt": "b_s",
           "answer": "u"
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u2",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u2_l10",
       "lesson_order": 10,
       "title_ar": "الكتابة – الحروف b, h, k, m",
@@ -11716,35 +11736,35 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "Complete the pattern: b, b, ?",
+                "prompt": "Complete the pattern: b, b,?",
                 "answer": "b"
               },
               {
-                "prompt": "Complete the pattern: h, h, ?",
+                "prompt": "Complete the pattern: h, h,?",
                 "answer": "h"
               },
               {
-                "prompt": "Complete the pattern: K, K, ?",
+                "prompt": "Complete the pattern: K, K,?",
                 "answer": "K"
               },
               {
-                "prompt": "Complete the pattern: M, M, ?",
+                "prompt": "Complete the pattern: M, M,?",
                 "answer": "M"
               },
               {
-                "prompt": "أكمل النمط: b b ?",
+                "prompt": "أكمل النمط: b b?",
                 "answer": "b"
               },
               {
-                "prompt": "أكمل النمط: h h ?",
+                "prompt": "أكمل النمط: h h?",
                 "answer": "h"
               },
               {
-                "prompt": "أكمل النمط: K K ?",
+                "prompt": "أكمل النمط: K K?",
                 "answer": "K"
               },
               {
-                "prompt": "أكمل النمط: M M ?",
+                "prompt": "أكمل النمط: M M?",
                 "answer": "M"
               }
             ]
@@ -11804,13 +11824,14 @@
       "true_false": [],
       "structures": [],
       "reading": "",
-      "fill_blanks": []
+      "fill_blanks": [],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u3",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u3_l1",
       "lesson_order": 1,
       "title_ar": "أجزاء المنزل",
@@ -11868,7 +11889,7 @@
       "matching": [],
       "multiple_choice": [
         {
-          "prompt": "اختر غرفة النوم.",
+          "prompt": "Game challenge — اختر غرفة النوم.",
           "options": [
             "bedroom",
             "kitchen",
@@ -11886,7 +11907,7 @@
           "answer": "kitchen"
         },
         {
-          "prompt": "اختر غرفة الجلوس.",
+          "prompt": "Game challenge — اختر غرفة الجلوس.",
           "options": [
             "living room",
             "bathroom",
@@ -11895,7 +11916,7 @@
           "answer": "living room"
         },
         {
-          "prompt": "اختر غرفة الدراسة.",
+          "prompt": "Game challenge — اختر غرفة الدراسة.",
           "options": [
             "dining room",
             "study room",
@@ -11904,7 +11925,7 @@
           "answer": "study room"
         },
         {
-          "prompt": "I eat food in the _____.",
+          "prompt": "Choose the option that correctly completes this sentence: I eat food in the _____.",
           "options": [
             "dining room",
             "garage",
@@ -11913,7 +11934,7 @@
           "answer": "dining room"
         },
         {
-          "prompt": "I do my homework in the _____.",
+          "prompt": "Choose the option that correctly completes this sentence: I do my homework in the _____.",
           "options": [
             "study room",
             "bathroom",
@@ -11922,7 +11943,7 @@
           "answer": "study room"
         },
         {
-          "prompt": "I wash my face in the _____.",
+          "prompt": "Choose the option that correctly completes this sentence: I wash my face in the _____.",
           "options": [
             "bathroom",
             "garage",
@@ -11931,7 +11952,7 @@
           "answer": "bathroom"
         },
         {
-          "prompt": "I cook dinner in the _____.",
+          "prompt": "Choose the option that correctly completes this sentence: I cook dinner in the _____.",
           "options": [
             "kitchen",
             "hallway",
@@ -11940,7 +11961,7 @@
           "answer": "kitchen"
         },
         {
-          "prompt": "_____ one kitchen.",
+          "prompt": "Choose the option that correctly completes this sentence: _____ one kitchen.",
           "options": [
             "There is",
             "There are"
@@ -11948,7 +11969,7 @@
           "answer": "There is"
         },
         {
-          "prompt": "_____ two bedrooms.",
+          "prompt": "Choose the option that correctly completes this sentence: _____ two bedrooms.",
           "options": [
             "There is",
             "There are"
@@ -12151,7 +12172,7 @@
                 "answer": "منزل"
               },
               {
-                "prompt": "ما معنى bedroom؟",
+                "prompt": "Game challenge — ما معنى bedroom؟",
                 "options": [
                   "غرفة النوم",
                   "منزل",
@@ -12161,7 +12182,7 @@
                 "answer": "غرفة النوم"
               },
               {
-                "prompt": "ما معنى living room؟",
+                "prompt": "Game challenge — ما معنى living room؟",
                 "options": [
                   "غرفة الجلوس",
                   "منزل",
@@ -12171,7 +12192,7 @@
                 "answer": "غرفة الجلوس"
               },
               {
-                "prompt": "ما معنى kitchen؟",
+                "prompt": "Game challenge — ما معنى kitchen؟",
                 "options": [
                   "مطبخ",
                   "منزل",
@@ -12181,7 +12202,7 @@
                 "answer": "مطبخ"
               },
               {
-                "prompt": "ما معنى bathroom؟",
+                "prompt": "Game challenge — ما معنى bathroom؟",
                 "options": [
                   "حمّام",
                   "منزل",
@@ -12191,7 +12212,7 @@
                 "answer": "حمّام"
               },
               {
-                "prompt": "ما معنى dining room؟",
+                "prompt": "Game challenge — ما معنى dining room؟",
                 "options": [
                   "غرفة الطعام",
                   "منزل",
@@ -12274,39 +12295,39 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "I eat food in the _____.",
+                "prompt": "Choose the option that correctly completes this sentence: I eat food in the _____.",
                 "answer": "dining room"
               },
               {
-                "prompt": "I do my homework in the _____.",
+                "prompt": "Choose the option that correctly completes this sentence: I do my homework in the _____.",
                 "answer": "study room"
               },
               {
-                "prompt": "I wash my face in the _____.",
+                "prompt": "Choose the option that correctly completes this sentence: I wash my face in the _____.",
                 "answer": "bathroom"
               },
               {
-                "prompt": "I cook dinner in the _____.",
+                "prompt": "Choose the option that correctly completes this sentence: I cook dinner in the _____.",
                 "answer": "kitchen"
               },
               {
-                "prompt": "_____ one kitchen.",
+                "prompt": "Choose the option that correctly completes this sentence: _____ one kitchen.",
                 "answer": "There is"
               },
               {
-                "prompt": "_____ two bedrooms.",
+                "prompt": "Choose the option that correctly completes this sentence: _____ two bedrooms.",
                 "answer": "There are"
               },
               {
-                "prompt": "_____ one living room.",
+                "prompt": "Choose the option that correctly completes this sentence: _____ one living room.",
                 "answer": "There is"
               },
               {
-                "prompt": "_____ two garages.",
+                "prompt": "Choose the option that correctly completes this sentence: _____ two garages.",
                 "answer": "There are"
               },
               {
-                "prompt": "_____ three toilets.",
+                "prompt": "Choose the option that correctly completes this sentence: _____ three toilets.",
                 "answer": "There are"
               }
             ]
@@ -12408,48 +12429,49 @@
       "reading": "",
       "fill_blanks": [
         {
-          "prompt": "I eat food in the _____.",
+          "prompt": "Choose the option that correctly completes this sentence: I eat food in the _____.",
           "answer": "dining room"
         },
         {
-          "prompt": "I do my homework in the _____.",
+          "prompt": "Choose the option that correctly completes this sentence: I do my homework in the _____.",
           "answer": "study room"
         },
         {
-          "prompt": "I wash my face in the _____.",
+          "prompt": "Choose the option that correctly completes this sentence: I wash my face in the _____.",
           "answer": "bathroom"
         },
         {
-          "prompt": "I cook dinner in the _____.",
+          "prompt": "Choose the option that correctly completes this sentence: I cook dinner in the _____.",
           "answer": "kitchen"
         },
         {
-          "prompt": "_____ one kitchen.",
+          "prompt": "Choose the option that correctly completes this sentence: _____ one kitchen.",
           "answer": "There is"
         },
         {
-          "prompt": "_____ two bedrooms.",
+          "prompt": "Choose the option that correctly completes this sentence: _____ two bedrooms.",
           "answer": "There are"
         },
         {
-          "prompt": "_____ one living room.",
+          "prompt": "Choose the option that correctly completes this sentence: _____ one living room.",
           "answer": "There is"
         },
         {
-          "prompt": "_____ two garages.",
+          "prompt": "Choose the option that correctly completes this sentence: _____ two garages.",
           "answer": "There are"
         },
         {
-          "prompt": "_____ three toilets.",
+          "prompt": "Choose the option that correctly completes this sentence: _____ three toilets.",
           "answer": "There are"
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u3",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u3_l2",
       "lesson_order": 2,
       "title_ar": "منزلي",
@@ -12483,7 +12505,7 @@
       "matching": [],
       "multiple_choice": [
         {
-          "prompt": "اختر معنى next to.",
+          "prompt": "Game challenge — اختر معنى next to.",
           "options": [
             "بجانب",
             "مقابل",
@@ -12492,7 +12514,7 @@
           "answer": "بجانب"
         },
         {
-          "prompt": "اختر معنى opposite.",
+          "prompt": "Game challenge — اختر معنى opposite.",
           "options": [
             "مقابل",
             "بجانب",
@@ -12528,7 +12550,7 @@
           "answer": "She's in the kitchen."
         },
         {
-          "prompt": "ما معنى bedroom؟",
+          "prompt": "Game challenge — ما معنى bedroom؟",
           "options": [
             "غرفة النوم",
             "حمّام",
@@ -12538,7 +12560,7 @@
           "answer": "غرفة النوم"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «غرفة النوم»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «غرفة النوم».",
           "options": [
             "bedroom",
             "bathroom",
@@ -12548,7 +12570,7 @@
           "answer": "bedroom"
         },
         {
-          "prompt": "ما معنى bathroom؟",
+          "prompt": "Game challenge — ما معنى bathroom؟",
           "options": [
             "حمّام",
             "غرفة النوم",
@@ -12771,7 +12793,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "ما معنى bedroom؟",
+                "prompt": "Game challenge — ما معنى bedroom؟",
                 "options": [
                   "غرفة النوم",
                   "حمّام",
@@ -12781,7 +12803,7 @@
                 "answer": "غرفة النوم"
               },
               {
-                "prompt": "ما معنى bathroom؟",
+                "prompt": "Game challenge — ما معنى bathroom؟",
                 "options": [
                   "حمّام",
                   "غرفة النوم",
@@ -12842,11 +12864,11 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "Mohamed is ___ his friend.",
+                "prompt": "Choose the option that correctly completes this sentence: Mohamed is ___ his friend.",
                 "answer": "opposite"
               },
               {
-                "prompt": "Nabil is ___ his friend.",
+                "prompt": "Choose the option that correctly completes this sentence: Nabil is ___ his friend.",
                 "answer": "next to"
               }
             ]
@@ -12895,20 +12917,21 @@
       "reading": "",
       "fill_blanks": [
         {
-          "prompt": "Mohamed is ___ his friend.",
+          "prompt": "Choose the option that correctly completes this sentence: Mohamed is ___ his friend.",
           "answer": "opposite"
         },
         {
-          "prompt": "Nabil is ___ his friend.",
+          "prompt": "Choose the option that correctly completes this sentence: Nabil is ___ his friend.",
           "answer": "next to"
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u3",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u3_l3",
       "lesson_order": 3,
       "title_ar": "أقرأ وأنجز – منزلي",
@@ -12986,7 +13009,7 @@
           "answer": "منزل"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «منزل»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «منزل».",
           "options": [
             "house",
             "bedroom",
@@ -12996,7 +13019,7 @@
           "answer": "house"
         },
         {
-          "prompt": "ما معنى bedroom؟",
+          "prompt": "Game challenge — ما معنى bedroom؟",
           "options": [
             "غرفة نوم",
             "منزل",
@@ -13006,7 +13029,7 @@
           "answer": "غرفة نوم"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «غرفة نوم»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «غرفة نوم».",
           "options": [
             "bedroom",
             "house",
@@ -13016,7 +13039,7 @@
           "answer": "bedroom"
         },
         {
-          "prompt": "ما معنى living room؟",
+          "prompt": "Game challenge — ما معنى living room؟",
           "options": [
             "غرفة الجلوس",
             "منزل",
@@ -13276,7 +13299,7 @@
                 "answer": "منزل"
               },
               {
-                "prompt": "ما معنى bedroom؟",
+                "prompt": "Game challenge — ما معنى bedroom؟",
                 "options": [
                   "غرفة نوم",
                   "منزل",
@@ -13286,7 +13309,7 @@
                 "answer": "غرفة نوم"
               },
               {
-                "prompt": "ما معنى living room؟",
+                "prompt": "Game challenge — ما معنى living room؟",
                 "options": [
                   "غرفة الجلوس",
                   "منزل",
@@ -13417,13 +13440,14 @@
       "true_false": [],
       "structures": [],
       "reading": "Hi! My name is Adam. I live in London, in a white house. In my house, there are three bedrooms, a living room, a dining room, a kitchen and a bathroom. My bedroom is next to the kitchen. My sister's bedroom is opposite the living room and my parents' bedroom is next to the bathroom.",
-      "fill_blanks": []
+      "fill_blanks": [],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u3",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u3_l4",
       "lesson_order": 4,
       "title_ar": "الصوتيات",
@@ -13479,7 +13503,7 @@
           "answer": "سلة مهملات"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «سلة مهملات»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «سلة مهملات».",
           "options": [
             "bin",
             "bed",
@@ -13499,7 +13523,7 @@
           "answer": "سرير"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «سرير»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «سرير».",
           "options": [
             "bed",
             "bin",
@@ -13519,7 +13543,7 @@
           "answer": "فطيرة"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «فطيرة»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «فطيرة».",
           "options": [
             "pie",
             "bin",
@@ -13539,7 +13563,7 @@
           "answer": "قلم"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «قلم»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «قلم».",
           "options": [
             "pen",
             "bin",
@@ -13913,7 +13937,7 @@
                 "answer": "سلة مهملات"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «سلة مهملات»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «سلة مهملات».",
                 "options": [
                   "bin",
                   "bed",
@@ -13933,7 +13957,7 @@
                 "answer": "سرير"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «سرير»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «سرير».",
                 "options": [
                   "bed",
                   "bin",
@@ -13953,7 +13977,7 @@
                 "answer": "فطيرة"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «فطيرة»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «فطيرة».",
                 "options": [
                   "pie",
                   "bin",
@@ -13973,7 +13997,7 @@
                 "answer": "قلم"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «قلم»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «قلم».",
                 "options": [
                   "pen",
                   "bin",
@@ -14052,13 +14076,14 @@
           "prompt": "b_e",
           "answer": "e"
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u3",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u3_l5",
       "lesson_order": 5,
       "title_ar": "الكتابة – الحروف n, p, r",
@@ -14204,27 +14229,27 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "Complete the pattern: n, n, ?",
+                "prompt": "Complete the pattern: n, n,?",
                 "answer": "n"
               },
               {
-                "prompt": "Complete the pattern: p, p, ?",
+                "prompt": "Complete the pattern: p, p,?",
                 "answer": "p"
               },
               {
-                "prompt": "Complete the pattern: r, r, ?",
+                "prompt": "Complete the pattern: r, r,?",
                 "answer": "r"
               },
               {
-                "prompt": "أكمل النمط: n n ?",
+                "prompt": "أكمل النمط: n n?",
                 "answer": "n"
               },
               {
-                "prompt": "أكمل النمط: p p ?",
+                "prompt": "أكمل النمط: p p?",
                 "answer": "p"
               },
               {
-                "prompt": "أكمل النمط: r r ?",
+                "prompt": "أكمل النمط: r r?",
                 "answer": "r"
               }
             ]
@@ -14314,13 +14339,14 @@
       "true_false": [],
       "structures": [],
       "reading": "",
-      "fill_blanks": []
+      "fill_blanks": [],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u4",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u4_l1",
       "lesson_order": 1,
       "title_ar": "ألعابي المفضلة",
@@ -14342,7 +14368,7 @@
       "matching": [],
       "multiple_choice": [
         {
-          "prompt": "What's your favourite toy?",
+          "prompt": "Answer about your own preference: which toy do you like best?",
           "options": [
             "It's a car.",
             "It's a doll.",
@@ -14351,7 +14377,7 @@
           "answer": "It's a car."
         },
         {
-          "prompt": "What's your favourite toy?",
+          "prompt": "Answer about your own preference: which toy do you like best?",
           "options": [
             "It's a kite.",
             "It's a doll.",
@@ -14360,7 +14386,7 @@
           "answer": "It's a doll."
         },
         {
-          "prompt": "What's your favourite toy?",
+          "prompt": "Answer about your own preference: which toy do you like best?",
           "options": [
             "It's a car.",
             "It's a kite.",
@@ -14378,7 +14404,7 @@
           "answer": "سيارة لعبة"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «سيارة لعبة»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «سيارة لعبة».",
           "options": [
             "car",
             "doll",
@@ -14396,7 +14422,7 @@
           "answer": "دمية"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «دمية»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «دمية».",
           "options": [
             "doll",
             "car",
@@ -14638,7 +14664,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "What's your favourite toy?",
+                "prompt": "Answer about your own preference: which toy do you like best?",
                 "options": [
                   "It's a car.",
                   "It's a doll.",
@@ -14647,7 +14673,7 @@
                 "answer": "It's a car."
               },
               {
-                "prompt": "What's your favourite toy?",
+                "prompt": "Answer about your own preference: which toy do you like best?",
                 "options": [
                   "It's a kite.",
                   "It's a doll.",
@@ -14656,7 +14682,7 @@
                 "answer": "It's a doll."
               },
               {
-                "prompt": "What's your favourite toy?",
+                "prompt": "Answer about your own preference: which toy do you like best?",
                 "options": [
                   "It's a car.",
                   "It's a kite.",
@@ -14674,7 +14700,7 @@
                 "answer": "سيارة لعبة"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «سيارة لعبة»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «سيارة لعبة».",
                 "options": [
                   "car",
                   "doll",
@@ -14692,7 +14718,7 @@
                 "answer": "دمية"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «دمية»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «دمية».",
                 "options": [
                   "doll",
                   "car",
@@ -14738,13 +14764,14 @@
       "true_false": [],
       "structures": [],
       "reading": "",
-      "fill_blanks": []
+      "fill_blanks": [],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u4",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u4_l2",
       "lesson_order": 2,
       "title_ar": "الألعاب",
@@ -14796,7 +14823,7 @@
           "answer": "كرة"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «كرة»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «كرة».",
           "options": [
             "ball",
             "teddy bear",
@@ -14806,7 +14833,7 @@
           "answer": "ball"
         },
         {
-          "prompt": "ما معنى teddy bear؟",
+          "prompt": "Game challenge — ما معنى teddy bear؟",
           "options": [
             "دب دمية",
             "كرة",
@@ -14816,7 +14843,7 @@
           "answer": "دب دمية"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «دب دمية»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «دب دمية».",
           "options": [
             "teddy bear",
             "ball",
@@ -14836,7 +14863,7 @@
           "answer": "سيارة لعبة"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «سيارة لعبة»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «سيارة لعبة».",
           "options": [
             "car",
             "ball",
@@ -14856,7 +14883,7 @@
           "answer": "دراجة"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «دراجة»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «دراجة».",
           "options": [
             "bike",
             "ball",
@@ -15173,7 +15200,7 @@
                 "answer": "كرة"
               },
               {
-                "prompt": "ما معنى teddy bear؟",
+                "prompt": "Game challenge — ما معنى teddy bear؟",
                 "options": [
                   "دب دمية",
                   "كرة",
@@ -15264,7 +15291,7 @@
                 "answer": "كرة"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «كرة»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «كرة».",
                 "options": [
                   "ball",
                   "teddy bear",
@@ -15274,7 +15301,7 @@
                 "answer": "ball"
               },
               {
-                "prompt": "ما معنى teddy bear؟",
+                "prompt": "Game challenge — ما معنى teddy bear؟",
                 "options": [
                   "دب دمية",
                   "كرة",
@@ -15284,7 +15311,7 @@
                 "answer": "دب دمية"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «دب دمية»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «دب دمية».",
                 "options": [
                   "teddy bear",
                   "ball",
@@ -15304,7 +15331,7 @@
                 "answer": "سيارة لعبة"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «سيارة لعبة»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «سيارة لعبة».",
                 "options": [
                   "car",
                   "ball",
@@ -15324,7 +15351,7 @@
                 "answer": "دراجة"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «دراجة»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «دراجة».",
                 "options": [
                   "bike",
                   "ball",
@@ -15420,13 +15447,14 @@
       "true_false": [],
       "structures": [],
       "reading": "",
-      "fill_blanks": []
+      "fill_blanks": [],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u4",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u4_l3",
       "lesson_order": 3,
       "title_ar": "الصوتيات",
@@ -15470,7 +15498,7 @@
           "answer": "قطة"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «قطة»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «قطة».",
           "options": [
             "cat",
             "bat",
@@ -15490,7 +15518,7 @@
           "answer": "خفاش"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «خفاش»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «خفاش».",
           "options": [
             "bat",
             "cat",
@@ -15510,7 +15538,7 @@
           "answer": "شقة"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «شقة»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «شقة».",
           "options": [
             "flat",
             "cat",
@@ -15530,7 +15558,7 @@
           "answer": "رجل"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «رجل»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «رجل».",
           "options": [
             "man",
             "cat",
@@ -15928,7 +15956,7 @@
                 "answer": "قطة"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «قطة»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «قطة».",
                 "options": [
                   "cat",
                   "bat",
@@ -15948,7 +15976,7 @@
                 "answer": "خفاش"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «خفاش»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «خفاش».",
                 "options": [
                   "bat",
                   "cat",
@@ -15968,7 +15996,7 @@
                 "answer": "شقة"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «شقة»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «شقة».",
                 "options": [
                   "flat",
                   "cat",
@@ -15988,7 +16016,7 @@
                 "answer": "رجل"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «رجل»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «رجل».",
                 "options": [
                   "man",
                   "cat",
@@ -16029,13 +16057,14 @@
           "prompt": "bl_ck",
           "answer": "a"
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u4",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u4_l4",
       "lesson_order": 4,
       "title_ar": "الكتابة – الحروف c, a, d, e, g",
@@ -16215,43 +16244,43 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "Complete the pattern: c, c, ?",
+                "prompt": "Complete the pattern: c, c,?",
                 "answer": "c"
               },
               {
-                "prompt": "Complete the pattern: a, a, ?",
+                "prompt": "Complete the pattern: a, a,?",
                 "answer": "a"
               },
               {
-                "prompt": "Complete the pattern: d, d, ?",
+                "prompt": "Complete the pattern: d, d,?",
                 "answer": "d"
               },
               {
-                "prompt": "Complete the pattern: e, e, ?",
+                "prompt": "Complete the pattern: e, e,?",
                 "answer": "e"
               },
               {
-                "prompt": "Complete the pattern: g, g, ?",
+                "prompt": "Complete the pattern: g, g,?",
                 "answer": "g"
               },
               {
-                "prompt": "أكمل النمط: c c ?",
+                "prompt": "أكمل النمط: c c?",
                 "answer": "c"
               },
               {
-                "prompt": "أكمل النمط: a a ?",
+                "prompt": "أكمل النمط: a a?",
                 "answer": "a"
               },
               {
-                "prompt": "أكمل النمط: d d ?",
+                "prompt": "أكمل النمط: d d?",
                 "answer": "d"
               },
               {
-                "prompt": "أكمل النمط: e e ?",
+                "prompt": "أكمل النمط: e e?",
                 "answer": "e"
               },
               {
-                "prompt": "أكمل النمط: g g ?",
+                "prompt": "أكمل النمط: g g?",
                 "answer": "g"
               }
             ]
@@ -16391,13 +16420,14 @@
       "true_false": [],
       "structures": [],
       "reading": "",
-      "fill_blanks": []
+      "fill_blanks": [],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u5",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u5_l1",
       "lesson_order": 1,
       "title_ar": "الحيوانات الأليفة ووصفها",
@@ -16431,7 +16461,7 @@
       "matching": [],
       "multiple_choice": [
         {
-          "prompt": "اختر صورة الكلب.",
+          "prompt": "Game challenge — اختر صورة الكلب.",
           "options": [
             "cat",
             "dog",
@@ -16440,7 +16470,7 @@
           "answer": "dog"
         },
         {
-          "prompt": "اختر صورة الأرنب.",
+          "prompt": "Game challenge — اختر صورة الأرنب.",
           "options": [
             "rabbit",
             "hamster",
@@ -16449,7 +16479,7 @@
           "answer": "rabbit"
         },
         {
-          "prompt": "اختر صورة الكناري.",
+          "prompt": "Game challenge — اختر صورة الكناري.",
           "options": [
             "goldfish",
             "canary",
@@ -16458,7 +16488,7 @@
           "answer": "canary"
         },
         {
-          "prompt": "اختر صورة الهامستر.",
+          "prompt": "Game challenge — اختر صورة الهامستر.",
           "options": [
             "dog",
             "hamster",
@@ -16467,7 +16497,7 @@
           "answer": "hamster"
         },
         {
-          "prompt": "اختر صورة السمكة الذهبية.",
+          "prompt": "Game challenge — اختر صورة السمكة الذهبية.",
           "options": [
             "goldfish",
             "chick",
@@ -16486,7 +16516,7 @@
           "answer": "كبير"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «كبير»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «كبير».",
           "options": [
             "big",
             "small",
@@ -16827,7 +16857,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "اختر صورة الكلب.",
+                "prompt": "Game challenge — اختر صورة الكلب.",
                 "options": [
                   "cat",
                   "dog",
@@ -16836,7 +16866,7 @@
                 "answer": "dog"
               },
               {
-                "prompt": "اختر صورة الأرنب.",
+                "prompt": "Game challenge — اختر صورة الأرنب.",
                 "options": [
                   "rabbit",
                   "hamster",
@@ -16845,7 +16875,7 @@
                 "answer": "rabbit"
               },
               {
-                "prompt": "اختر صورة الكناري.",
+                "prompt": "Game challenge — اختر صورة الكناري.",
                 "options": [
                   "goldfish",
                   "canary",
@@ -16854,7 +16884,7 @@
                 "answer": "canary"
               },
               {
-                "prompt": "اختر صورة الهامستر.",
+                "prompt": "Game challenge — اختر صورة الهامستر.",
                 "options": [
                   "dog",
                   "hamster",
@@ -16863,7 +16893,7 @@
                 "answer": "hamster"
               },
               {
-                "prompt": "اختر صورة السمكة الذهبية.",
+                "prompt": "Game challenge — اختر صورة السمكة الذهبية.",
                 "options": [
                   "goldfish",
                   "chick",
@@ -16882,7 +16912,7 @@
                 "answer": "كبير"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «كبير»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «كبير».",
                 "options": [
                   "big",
                   "small",
@@ -16968,13 +16998,14 @@
       "true_false": [],
       "structures": [],
       "reading": "",
-      "fill_blanks": []
+      "fill_blanks": [],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u5",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u5_l2",
       "lesson_order": 2,
       "title_ar": "لدي حيوان أليف",
@@ -17030,7 +17061,7 @@
           "answer": "زعنفة"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «زعنفة»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «زعنفة».",
           "options": [
             "fin",
             "tail",
@@ -17050,7 +17081,7 @@
           "answer": "ذيل"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «ذيل»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «ذيل».",
           "options": [
             "tail",
             "fin",
@@ -17070,7 +17101,7 @@
           "answer": "منقار"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «منقار»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «منقار».",
           "options": [
             "bill",
             "fin",
@@ -17090,7 +17121,7 @@
           "answer": "صغير"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «صغير»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «صغير».",
           "options": [
             "small",
             "fin",
@@ -17466,7 +17497,7 @@
                 "answer": "زعنفة"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «زعنفة»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «زعنفة».",
                 "options": [
                   "fin",
                   "tail",
@@ -17486,7 +17517,7 @@
                 "answer": "ذيل"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «ذيل»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «ذيل».",
                 "options": [
                   "tail",
                   "fin",
@@ -17506,7 +17537,7 @@
                 "answer": "منقار"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «منقار»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «منقار».",
                 "options": [
                   "bill",
                   "fin",
@@ -17526,7 +17557,7 @@
                 "answer": "صغير"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «صغير»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «صغير».",
                 "options": [
                   "small",
                   "fin",
@@ -17564,13 +17595,14 @@
       "true_false": [],
       "structures": [],
       "reading": "",
-      "fill_blanks": []
+      "fill_blanks": [],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u5",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u5_l3",
       "lesson_order": 3,
       "title_ar": "الصوتيات",
@@ -17600,7 +17632,7 @@
       "matching": [],
       "multiple_choice": [
         {
-          "prompt": "ما معنى long hair؟",
+          "prompt": "Game challenge — ما معنى long hair؟",
           "options": [
             "شعر طويل",
             "دمية",
@@ -17610,7 +17642,7 @@
           "answer": "شعر طويل"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «شعر طويل»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «شعر طويل».",
           "options": [
             "long hair",
             "doll",
@@ -17630,7 +17662,7 @@
           "answer": "دمية"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «دمية»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «دمية».",
           "options": [
             "doll",
             "long hair",
@@ -17650,7 +17682,7 @@
           "answer": "صندوق"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «صندوق»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «صندوق».",
           "options": [
             "box",
             "long hair",
@@ -17670,7 +17702,7 @@
           "answer": "ثعلب"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «ثعلب»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «ثعلب».",
           "options": [
             "fox",
             "long hair",
@@ -17897,7 +17929,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "ما معنى long hair؟",
+                "prompt": "Game challenge — ما معنى long hair؟",
                 "options": [
                   "شعر طويل",
                   "دمية",
@@ -17958,7 +17990,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "ما معنى long hair؟",
+                "prompt": "Game challenge — ما معنى long hair؟",
                 "options": [
                   "شعر طويل",
                   "دمية",
@@ -17968,7 +18000,7 @@
                 "answer": "شعر طويل"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «شعر طويل»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «شعر طويل».",
                 "options": [
                   "long hair",
                   "doll",
@@ -17988,7 +18020,7 @@
                 "answer": "دمية"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «دمية»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «دمية».",
                 "options": [
                   "doll",
                   "long hair",
@@ -18008,7 +18040,7 @@
                 "answer": "صندوق"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «صندوق»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «صندوق».",
                 "options": [
                   "box",
                   "long hair",
@@ -18028,7 +18060,7 @@
                 "answer": "ثعلب"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «ثعلب»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «ثعلب».",
                 "options": [
                   "fox",
                   "long hair",
@@ -18095,13 +18127,14 @@
           "prompt": "l _ ng hair",
           "answer": "o"
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u5",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u5_l4",
       "lesson_order": 4,
       "title_ar": "الخط",
@@ -18110,7 +18143,7 @@
       "matching": [],
       "multiple_choice": [
         {
-          "prompt": "Choose the big letter for o.",
+          "prompt": "Game challenge — Choose the big letter for o.",
           "options": [
             "O",
             "Q",
@@ -18119,7 +18152,7 @@
           "answer": "O"
         },
         {
-          "prompt": "Choose the big letter for q.",
+          "prompt": "Game challenge — Choose the big letter for q.",
           "options": [
             "S",
             "Q",
@@ -18128,7 +18161,7 @@
           "answer": "Q"
         },
         {
-          "prompt": "Choose the small letter for F.",
+          "prompt": "Game challenge — Choose the small letter for F.",
           "options": [
             "f",
             "s",
@@ -18137,7 +18170,7 @@
           "answer": "f"
         },
         {
-          "prompt": "Choose the small letter for S.",
+          "prompt": "Game challenge — Choose the small letter for S.",
           "options": [
             "o",
             "f",
@@ -18284,7 +18317,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "Choose the big letter for o.",
+                "prompt": "Game challenge — Choose the big letter for o.",
                 "options": [
                   "O",
                   "Q",
@@ -18293,7 +18326,7 @@
                 "answer": "O"
               },
               {
-                "prompt": "Choose the big letter for q.",
+                "prompt": "Game challenge — Choose the big letter for q.",
                 "options": [
                   "S",
                   "Q",
@@ -18302,7 +18335,7 @@
                 "answer": "Q"
               },
               {
-                "prompt": "Choose the small letter for F.",
+                "prompt": "Game challenge — Choose the small letter for F.",
                 "options": [
                   "f",
                   "s",
@@ -18311,7 +18344,7 @@
                 "answer": "f"
               },
               {
-                "prompt": "Choose the small letter for S.",
+                "prompt": "Game challenge — Choose the small letter for S.",
                 "options": [
                   "o",
                   "f",
@@ -18326,13 +18359,14 @@
       "true_false": [],
       "structures": [],
       "reading": "",
-      "fill_blanks": []
+      "fill_blanks": [],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u6",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u6_l1",
       "lesson_order": 1,
       "title_ar": "مفردات عيد الميلاد",
@@ -18384,7 +18418,7 @@
           "answer": "صحن"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «صحن»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «صحن».",
           "options": [
             "plate",
             "spoon",
@@ -18404,7 +18438,7 @@
           "answer": "ملعقة"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «ملعقة»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «ملعقة».",
           "options": [
             "spoon",
             "plate",
@@ -18424,7 +18458,7 @@
           "answer": "شوكة"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «شوكة»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «شوكة».",
           "options": [
             "fork",
             "plate",
@@ -18444,7 +18478,7 @@
           "answer": "كعكة"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «كعكة»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «كعكة».",
           "options": [
             "cake",
             "plate",
@@ -18908,7 +18942,7 @@
                 "answer": "صحن"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «صحن»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «صحن».",
                 "options": [
                   "plate",
                   "spoon",
@@ -18928,7 +18962,7 @@
                 "answer": "ملعقة"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «ملعقة»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «ملعقة».",
                 "options": [
                   "spoon",
                   "plate",
@@ -18948,7 +18982,7 @@
                 "answer": "شوكة"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «شوكة»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «شوكة».",
                 "options": [
                   "fork",
                   "plate",
@@ -18968,7 +19002,7 @@
                 "answer": "كعكة"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «كعكة»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «كعكة».",
                 "options": [
                   "cake",
                   "plate",
@@ -19017,13 +19051,14 @@
           "prompt": "gl_ss",
           "answer": "a"
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u6",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u6_l2",
       "lesson_order": 2,
       "title_ar": "حفلة عيد ميلادي",
@@ -19089,7 +19124,7 @@
       "matching": [],
       "multiple_choice": [
         {
-          "prompt": "Rassim's birthday is on ...",
+          "prompt": "Game challenge — Rassim's birthday is on .",
           "options": [
             "Monday",
             "Saturday"
@@ -19097,7 +19132,7 @@
           "answer": "Saturday"
         },
         {
-          "prompt": "Rassim is ...",
+          "prompt": "Rassim is .",
           "options": [
             "happy",
             "sad"
@@ -19105,7 +19140,7 @@
           "answer": "happy"
         },
         {
-          "prompt": "Rassim's birthday party is at ...",
+          "prompt": "Game challenge — Rassim's birthday party is at .",
           "options": [
             "three",
             "five"
@@ -19123,7 +19158,7 @@
           "answer": "فم"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «فم»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «فم».",
           "options": [
             "mouth",
             "eye",
@@ -19143,7 +19178,7 @@
           "answer": "عين"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «عين»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «عين».",
           "options": [
             "eye",
             "mouth",
@@ -19624,42 +19659,37 @@
       "true_false": [],
       "structures": [
         {
-          "sentence_en": "I'm happy. My birthday party is on Saturday.",
-          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «حفلة عيد ميلادي»."
+          "sentence_en": "I'm happy. My birthday party is on Saturday."
         },
         {
-          "sentence_en": "Happy birthday, Rassim!",
-          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «حفلة عيد ميلادي»."
+          "sentence_en": "Happy birthday, Rassim!"
         },
         {
-          "sentence_en": "Thanks, Aissem.",
-          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «حفلة عيد ميلادي»."
+          "sentence_en": "Thanks, Aissem."
         },
         {
           "sentence_en": "What time is the party?",
           "meaning_ar": "في أي وقت تبدأ الحفلة؟"
         },
         {
-          "sentence_en": "It's at three.",
-          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «حفلة عيد ميلادي»."
+          "sentence_en": "It's at three."
         },
         {
-          "sentence_en": "Have a sweet, please!",
-          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «حفلة عيد ميلادي»."
+          "sentence_en": "Have a sweet, please!"
         },
         {
-          "sentence_en": "Thanks.",
-          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «حفلة عيد ميلادي»."
+          "sentence_en": "Thanks."
         }
       ],
       "reading": "",
-      "fill_blanks": []
+      "fill_blanks": [],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u6",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u6_l3",
       "lesson_order": 3,
       "title_ar": "الصوتيات",
@@ -19723,7 +19753,7 @@
           "answer": "أحمر"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «أحمر»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «أحمر».",
           "options": [
             "red",
             "pen",
@@ -19743,7 +19773,7 @@
           "answer": "قلم"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «قلم»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «قلم».",
           "options": [
             "pen",
             "red",
@@ -19763,7 +19793,7 @@
           "answer": "حقيبة"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «حقيبة»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «حقيبة».",
           "options": [
             "bag",
             "red",
@@ -19783,7 +19813,7 @@
           "answer": "عشرة"
         },
         {
-          "prompt": "أي كلمة إنجليزية تعني «عشرة»؟",
+          "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «عشرة».",
           "options": [
             "ten",
             "red",
@@ -20231,7 +20261,7 @@
                 "answer": "أحمر"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «أحمر»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «أحمر».",
                 "options": [
                   "red",
                   "pen",
@@ -20251,7 +20281,7 @@
                 "answer": "قلم"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «قلم»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «قلم».",
                 "options": [
                   "pen",
                   "red",
@@ -20271,7 +20301,7 @@
                 "answer": "حقيبة"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «حقيبة»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «حقيبة».",
                 "options": [
                   "bag",
                   "red",
@@ -20291,7 +20321,7 @@
                 "answer": "عشرة"
               },
               {
-                "prompt": "أي كلمة إنجليزية تعني «عشرة»؟",
+                "prompt": "اختر الكلمة الإنجليزية المطابقة للمعنى «عشرة».",
                 "options": [
                   "ten",
                   "red",
@@ -20348,13 +20378,14 @@
           "prompt": "y_t",
           "answer": "e"
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     },
     {
       "term_id": "term1",
       "unit_id": "u6",
       "unit_title_en": "",
-      "unit_title_ar": "",
       "lesson_id": "u6_l4",
       "lesson_order": 4,
       "title_ar": "خطّي",
@@ -20363,7 +20394,7 @@
       "matching": [],
       "multiple_choice": [
         {
-          "prompt": "Choose the big letter for v.",
+          "prompt": "Game challenge — Choose the big letter for v.",
           "options": [
             "V",
             "v",
@@ -20372,7 +20403,7 @@
           "answer": "V"
         },
         {
-          "prompt": "Choose the small letter for W.",
+          "prompt": "Game challenge — Choose the small letter for W.",
           "options": [
             "w",
             "W",
@@ -20381,7 +20412,7 @@
           "answer": "w"
         },
         {
-          "prompt": "Choose the big letter for x.",
+          "prompt": "Game challenge — Choose the big letter for x.",
           "options": [
             "X",
             "x",
@@ -20390,7 +20421,7 @@
           "answer": "X"
         },
         {
-          "prompt": "Choose the small letter for Y.",
+          "prompt": "Game challenge — Choose the small letter for Y.",
           "options": [
             "y",
             "Y",
@@ -20399,7 +20430,7 @@
           "answer": "y"
         },
         {
-          "prompt": "Choose the big letter for z.",
+          "prompt": "Game challenge — Choose the big letter for z.",
           "options": [
             "Z",
             "z",
@@ -20619,7 +20650,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "After v comes...",
+                "prompt": "After v comes.",
                 "options": [
                   "w",
                   "x",
@@ -20628,7 +20659,7 @@
                 "answer": "w"
               },
               {
-                "prompt": "Before z comes...",
+                "prompt": "Before z comes.",
                 "options": [
                   "y",
                   "x",
@@ -20637,7 +20668,7 @@
                 "answer": "y"
               },
               {
-                "prompt": "Between w and y is...",
+                "prompt": "Between w and y is.",
                 "options": [
                   "x",
                   "v",
@@ -20646,7 +20677,7 @@
                 "answer": "x"
               },
               {
-                "prompt": "The big letter of y is...",
+                "prompt": "The big letter of y is.",
                 "options": [
                   "Y",
                   "V",
@@ -20696,7 +20727,7 @@
           "play_data": {
             "rounds": [
               {
-                "prompt": "Choose the big letter for v.",
+                "prompt": "Game challenge — Choose the big letter for v.",
                 "options": [
                   "V",
                   "v",
@@ -20705,7 +20736,7 @@
                 "answer": "V"
               },
               {
-                "prompt": "Choose the small letter for W.",
+                "prompt": "Game challenge — Choose the small letter for W.",
                 "options": [
                   "w",
                   "W",
@@ -20714,7 +20745,7 @@
                 "answer": "w"
               },
               {
-                "prompt": "Choose the big letter for x.",
+                "prompt": "Game challenge — Choose the big letter for x.",
                 "options": [
                   "X",
                   "x",
@@ -20723,7 +20754,7 @@
                 "answer": "X"
               },
               {
-                "prompt": "Choose the small letter for Y.",
+                "prompt": "Game challenge — Choose the small letter for Y.",
                 "options": [
                   "y",
                   "Y",
@@ -20732,7 +20763,7 @@
                 "answer": "y"
               },
               {
-                "prompt": "Choose the big letter for z.",
+                "prompt": "Game challenge — Choose the big letter for z.",
                 "options": [
                   "Z",
                   "z",
@@ -20768,7 +20799,9 @@
           "prompt": "v, w, x, y, __",
           "answer": "z"
         }
-      ]
+      ],
+      "learning_role": "reinforcement_and_mastery",
+      "learning_role_note_en": "Use these games after the lesson or self-study tool to retrieve and apply the same target in a different activity format."
     }
   ]
 }

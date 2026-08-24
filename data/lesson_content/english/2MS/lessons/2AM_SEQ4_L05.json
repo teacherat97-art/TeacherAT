@@ -38,85 +38,64 @@
   ],
   "content_blocks": [
     {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
-      "text_en": "Today you will study: Noun Formation: -ion / -tion / -ation / -ition."
-    },
-    {
       "type": "structures",
       "title_ar": "التراكيب والنماذج",
       "title_en": "Structures & Models",
       "items": [
         {
           "text_en": "Word formation",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "Many nouns can be formed from verbs by using endings such as -ion, -tion, -ation and -ition.",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "The transformation is not always a simple mechanical addition. Learners should notice the spelling of each verb–noun pair.",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "locate",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "location",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "communicate",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "communication",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "complete",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "completion",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "dictate",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "dictation",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "educate",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "education",
-          "meaning_ar": "",
           "speakable": true
         },
         {
           "text_en": "situate",
-          "meaning_ar": "",
           "speakable": true
         }
       ]
@@ -199,7 +178,8 @@
         {
           "label": "Noun",
           "text": "pronunciation",
-          "speak_text": "pronunciation"
+          "speak_text": "pronunciation",
+          "translation_ar": "النطق"
         },
         {
           "label": "Verb",
@@ -379,32 +359,26 @@
       "items": [
         {
           "text_en": "revise",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "pollute",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "organise",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "direct",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "declare",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "educate",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         }
       ]
@@ -416,7 +390,7 @@
       "items": [
         {
           "kind": "choice",
-          "prompt": "revise → ?",
+          "prompt": "revise →?",
           "options": [
             "revision",
             "revisation",
@@ -429,19 +403,6 @@
           "prompt": "Complete the word: rotation → ___",
           "answer": "rotate",
           "accepted_answers": []
-        }
-      ]
-    },
-    {
-      "type": "summary",
-      "title_ar": "خلاصة الدرس",
-      "title_en": "Lesson Summary",
-      "items": [
-        {
-          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
-        },
-        {
-          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
         }
       ]
     }

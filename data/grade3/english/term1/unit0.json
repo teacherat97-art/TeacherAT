@@ -21,7 +21,6 @@
       "section_id": null,
       "section_order": null,
       "section_title_en": null,
-      "section_title_ar": null,
       "lesson_title_en": "Book Instructions",
       "lesson_title_ar": "تعليمات الكتاب",
       "objectives_ar": [
@@ -144,7 +143,10 @@
               "استمع"
             ],
             "answer": "انظر",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “انظر”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «انظر». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "mcq02",
@@ -156,7 +158,10 @@
               "Write"
             ],
             "answer": "Read",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “Read”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «Read». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "mcq03",
@@ -168,7 +173,10 @@
               "Match"
             ],
             "answer": "Circle",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “Circle”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «Circle». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "mcq04",
@@ -180,7 +188,10 @@
               "Say"
             ],
             "answer": "Answer",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “Answer”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «Answer». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "mcq05",
@@ -192,7 +203,10 @@
               "Find"
             ],
             "answer": "Point",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “Point”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «Point». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "mcq06",
@@ -204,7 +218,10 @@
               "اكتب"
             ],
             "answer": "كرّر",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “كرّر”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «كرّر». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_mcq_01",
@@ -217,7 +234,10 @@
               "اكتب"
             ],
             "answer": "انظر",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “انظر”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «انظر». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_en_01",
@@ -230,7 +250,10 @@
               "Write"
             ],
             "answer": "Look",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “Look”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «Look». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           }
         ],
         "matching": [
@@ -239,56 +262,80 @@
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "Look",
             "right_ar": "انظر",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “Look” with “انظر”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «Look» مع «انظر». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_02",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "Read",
             "right_ar": "اقرأ",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “Read” with “اقرأ”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «Read» مع «اقرأ». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_03",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "Find",
             "right_ar": "ابحث / أوجد",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “Find” with “ابحث / أوجد”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «Find» مع «ابحث / أوجد». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_04",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "Write",
             "right_ar": "اكتب",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “Write” with “اكتب”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «Write» مع «اكتب». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_05",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "Circle",
             "right_ar": "ضع دائرة حول",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “Circle” with “ضع دائرة حول”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «Circle» مع «ضع دائرة حول». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_06",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "Underline",
             "right_ar": "ضع خطًا تحت",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “Underline” with “ضع خطًا تحت”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «Underline» مع «ضع خطًا تحت». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_07",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "Match",
             "right_ar": "طابق / صِل",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “Match” with “طابق / صِل”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «Match» مع «طابق / صِل». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_08",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "Ask",
             "right_ar": "اسأل",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “Ask” with “اسأل”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «Ask» مع «اسأل». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           }
         ],
         "true_false": [
@@ -298,7 +345,10 @@
             "sentence_en": "Look means “انظر”.",
             "answer": true,
             "points": 5,
-            "question_ar": "كلمة Look تعني «انظر»."
+            "question_ar": "كلمة Look تعني «انظر».",
+            "instruction_en": "Decide using the lesson rule or text, then check your answer.",
+            "self_check_feedback_en": "Expected answer: “True”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «True». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "tf02",
@@ -306,7 +356,10 @@
             "sentence_en": "Read means “اكتب”.",
             "answer": false,
             "points": 5,
-            "question_ar": "كلمة Read تعني «اكتب»."
+            "question_ar": "كلمة Read تعني «اكتب».",
+            "instruction_en": "Decide using the lesson rule or text, then check your answer.",
+            "self_check_feedback_en": "Expected answer: “False”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «False». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "tf03",
@@ -314,7 +367,10 @@
             "sentence_en": "Listen means “استمع”.",
             "answer": true,
             "points": 5,
-            "question_ar": "كلمة Listen تعني «استمع»."
+            "question_ar": "كلمة Listen تعني «استمع».",
+            "instruction_en": "Decide using the lesson rule or text, then check your answer.",
+            "self_check_feedback_en": "Expected answer: “True”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «True». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "tf04",
@@ -322,7 +378,10 @@
             "sentence_en": "Underline means “ضع دائرة حول”.",
             "answer": false,
             "points": 5,
-            "question_ar": "كلمة Underline تعني «ضع دائرة حول»."
+            "question_ar": "كلمة Underline تعني «ضع دائرة حول».",
+            "instruction_en": "Decide using the lesson rule or text, then check your answer.",
+            "self_check_feedback_en": "Expected answer: “False”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «False». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           }
         ],
         "fill_blanks": [
@@ -331,28 +390,40 @@
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "_____ the picture.",
             "answer": "Look",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “Look”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «Look». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill019",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "_____ the word.",
             "answer": "Read",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “Read”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «Read». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill020",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "_____ carefully.",
             "answer": "Listen",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “Listen”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «Listen». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill021",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "_____ the question.",
             "answer": "Answer",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “Answer”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «Answer». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           }
         ],
         "writing": []
@@ -362,8 +433,65 @@
         "title_ar": "اختبار قصير",
         "total_points": 120
       },
-      "source_tool_file": "educational_tool/Preliminary/3AP_Preliminary_Lesson01_Book_Instructions_TOOL.json",
-      "schema_version": "teacherat_platform_lesson_v3"
+      "schema_version": "teacherat_platform_lesson_v3",
+      "tool_panels": [
+        {
+          "key": "self_study_start",
+          "title_ar": "مسار التعلّم الذاتي",
+          "title_en": "Self-study path",
+          "lines": [
+            {
+              "label": "Goal",
+              "text": "Use the key language from Book Instructions accurately.",
+              "speak_text": "Use the key language from Book Instructions accurately."
+            },
+            {
+              "label": "Focus",
+              "text": "Work through the lesson in small steps and check each answer after you try it.",
+              "speak_text": "Work through the lesson in small steps and check each answer after you try it."
+            }
+          ]
+        },
+        {
+          "key": "guided_discovery",
+          "title_ar": "تعلّم وطبّق",
+          "title_en": "Learn and apply",
+          "lines": [
+            {
+              "label": "Understand",
+              "text": "Connect the key language to the meaning or function required in this lesson.",
+              "speak_text": "Connect the key language to the meaning or function required in this lesson."
+            },
+            {
+              "label": "Practise",
+              "text": "Answer a controlled task without looking at the model first.",
+              "speak_text": "Answer a controlled task without looking at the model first."
+            }
+          ]
+        },
+        {
+          "key": "self_check",
+          "title_ar": "تحقق من إتقانك",
+          "title_en": "Self-check",
+          "lines": [
+            {
+              "label": "Check 1",
+              "text": "Can I recognise when to use the target language?",
+              "speak_text": "Can I recognise when to use the target language?"
+            },
+            {
+              "label": "Check 2",
+              "text": "Can I complete a new example accurately?",
+              "speak_text": "Can I complete a new example accurately?"
+            },
+            {
+              "label": "Check 3",
+              "text": "Can I use the target language independently in a short response?",
+              "speak_text": "Can I use the target language independently in a short response?"
+            }
+          ]
+        }
+      ]
     },
     {
       "lesson_id": "pre_l2",
@@ -372,7 +500,6 @@
       "section_id": null,
       "section_order": null,
       "section_title_en": null,
-      "section_title_ar": null,
       "lesson_title_en": "The English Alphabet",
       "lesson_title_ar": "الحروف الإنجليزية",
       "objectives_ar": [
@@ -678,7 +805,10 @@
               "D"
             ],
             "answer": "B",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “B”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «B». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "alpha_mcq_next_02",
@@ -690,7 +820,10 @@
               "D"
             ],
             "answer": "C",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “C”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «C». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "alpha_mcq_next_03",
@@ -702,7 +835,10 @@
               "B"
             ],
             "answer": "D",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “D”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «D». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "alpha_mcq_next_04",
@@ -714,7 +850,10 @@
               "B"
             ],
             "answer": "E",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “E”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «E». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "alpha_mcq_next_05",
@@ -726,7 +865,10 @@
               "B"
             ],
             "answer": "F",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “F”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «F». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "alpha_mcq_next_06",
@@ -738,7 +880,10 @@
               "B"
             ],
             "answer": "G",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “G”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «G». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "alpha_mcq_next_07",
@@ -750,7 +895,10 @@
               "B"
             ],
             "answer": "H",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “H”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «H». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "alpha_mcq_next_08",
@@ -762,7 +910,10 @@
               "B"
             ],
             "answer": "I",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “I”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «I». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "alpha_mcq_case_01",
@@ -774,7 +925,10 @@
               "c"
             ],
             "answer": "a",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “a”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «a». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "alpha_mcq_case_02",
@@ -786,7 +940,10 @@
               "c"
             ],
             "answer": "b",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “b”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «b». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "alpha_mcq_case_03",
@@ -798,7 +955,10 @@
               "b"
             ],
             "answer": "c",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “c”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «c». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "alpha_mcq_case_04",
@@ -810,7 +970,10 @@
               "b"
             ],
             "answer": "d",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “d”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «d». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           }
         ],
         "matching": [
@@ -818,71 +981,101 @@
             "id": "alpha_match_01",
             "instruction_ar": "طابق الحرف الكبير بنظيره الصغير.",
             "left_en": "A",
-            "right_ar": "a",
-            "points": 5
+            "right_ar": "الرمز a",
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “A” with “a”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «A» مع «a». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "alpha_match_02",
             "instruction_ar": "طابق الحرف الكبير بنظيره الصغير.",
             "left_en": "B",
-            "right_ar": "b",
-            "points": 5
+            "right_ar": "الرمز b",
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “B” with “b”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «B» مع «b». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "alpha_match_03",
             "instruction_ar": "طابق الحرف الكبير بنظيره الصغير.",
             "left_en": "C",
-            "right_ar": "c",
-            "points": 5
+            "right_ar": "الرمز c",
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “C” with “c”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «C» مع «c». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "alpha_match_04",
             "instruction_ar": "طابق الحرف الكبير بنظيره الصغير.",
             "left_en": "D",
-            "right_ar": "d",
-            "points": 5
+            "right_ar": "الرمز d",
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “D” with “d”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «D» مع «d». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "alpha_match_05",
             "instruction_ar": "طابق الحرف الكبير بنظيره الصغير.",
             "left_en": "E",
-            "right_ar": "e",
-            "points": 5
+            "right_ar": "الرمز e",
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “E” with “e”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «E» مع «e». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "alpha_match_06",
             "instruction_ar": "طابق الحرف الكبير بنظيره الصغير.",
             "left_en": "F",
-            "right_ar": "f",
-            "points": 5
+            "right_ar": "الرمز f",
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “F” with “f”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «F» مع «f». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "alpha_match_07",
             "instruction_ar": "طابق الحرف الكبير بنظيره الصغير.",
             "left_en": "G",
-            "right_ar": "g",
-            "points": 5
+            "right_ar": "الرمز g",
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “G” with “g”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «G» مع «g». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "alpha_match_08",
             "instruction_ar": "طابق الحرف الكبير بنظيره الصغير.",
             "left_en": "H",
-            "right_ar": "h",
-            "points": 5
+            "right_ar": "الرمز h",
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “H” with “h”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «H» مع «h». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "alpha_match_09",
             "instruction_ar": "طابق الحرف الكبير بنظيره الصغير.",
             "left_en": "I",
-            "right_ar": "i",
-            "points": 5
+            "right_ar": "الرمز i",
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “I” with “i”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «I» مع «i». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "alpha_match_10",
             "instruction_ar": "طابق الحرف الكبير بنظيره الصغير.",
             "left_en": "J",
-            "right_ar": "j",
-            "points": 5
+            "right_ar": "الرمز j",
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “J” with “j”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «J» مع «j». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           }
         ],
         "true_false": [],
@@ -892,56 +1085,80 @@
             "instruction_ar": "أكمل الحرف الناقص.",
             "sentence_en": "A ___ C",
             "answer": "B",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “B”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «B». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "alpha_fill_02",
             "instruction_ar": "أكمل الحرف الناقص.",
             "sentence_en": "B ___ D",
             "answer": "C",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “C”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «C». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "alpha_fill_03",
             "instruction_ar": "أكمل الحرف الناقص.",
             "sentence_en": "C ___ E",
             "answer": "D",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “D”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «D». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "alpha_fill_04",
             "instruction_ar": "أكمل الحرف الناقص.",
             "sentence_en": "D ___ F",
             "answer": "E",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “E”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «E». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "alpha_fill_05",
             "instruction_ar": "أكمل الحرف الناقص.",
             "sentence_en": "E ___ G",
             "answer": "F",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “F”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «F». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "alpha_fill_06",
             "instruction_ar": "أكمل الحرف الناقص.",
             "sentence_en": "F ___ H",
             "answer": "G",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “G”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «G». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "alpha_fill_07",
             "instruction_ar": "أكمل الحرف الناقص.",
             "sentence_en": "G ___ I",
             "answer": "H",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “H”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «H». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "alpha_fill_08",
             "instruction_ar": "أكمل الحرف الناقص.",
             "sentence_en": "H ___ J",
             "answer": "I",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “I”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «I». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           }
         ],
         "writing": []
@@ -951,7 +1168,6 @@
         "title_ar": "اختبار قصير",
         "total_points": 150
       },
-      "source_tool_file": "educational_tool/Preliminary/3AP_Preliminary_Lesson02_English_Alphabet_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",
       "lesson_extension": {
         "title_ar": "تثبيت الدرس",
@@ -1147,7 +1363,70 @@
           }
         ],
         "action_simulation": []
-      }
+      },
+      "tool_panels": [
+        {
+          "key": "self_study_start",
+          "title_ar": "مسار التعلّم الذاتي",
+          "title_en": "Self-study path",
+          "lines": [
+            {
+              "label": "Goal",
+              "text": "Use the key language from The English Alphabet accurately.",
+              "speak_text": "Use the key language from The English Alphabet accurately."
+            },
+            {
+              "label": "Focus",
+              "text": "Work through the lesson in small steps and check each answer after you try it.",
+              "speak_text": "Work through the lesson in small steps and check each answer after you try it."
+            }
+          ]
+        },
+        {
+          "key": "guided_discovery",
+          "title_ar": "تعلّم وطبّق",
+          "title_en": "Learn and apply",
+          "lines": [
+            {
+              "label": "Model",
+              "text": "Identify how the model is organised and which target expressions make it clear.",
+              "speak_text": "Identify how the model is organised and which target expressions make it clear."
+            },
+            {
+              "label": "Plan",
+              "text": "Put the ideas in a logical order before writing complete sentences.",
+              "speak_text": "Put the ideas in a logical order before writing complete sentences."
+            },
+            {
+              "label": "Review",
+              "text": "Check target language, sentence order, capitals and punctuation before finishing.",
+              "speak_text": "Check target language, sentence order, capitals and punctuation before finishing."
+            }
+          ]
+        },
+        {
+          "key": "self_check",
+          "title_ar": "تحقق من إتقانك",
+          "title_en": "Self-check",
+          "lines": [
+            {
+              "label": "Check 1",
+              "text": "Can I organise the required ideas before I write?",
+              "speak_text": "Can I organise the required ideas before I write?"
+            },
+            {
+              "label": "Check 2",
+              "text": "Can I use the target language without copying the model sentence by sentence?",
+              "speak_text": "Can I use the target language without copying the model sentence by sentence?"
+            },
+            {
+              "label": "Check 3",
+              "text": "Can I revise my text for clarity and basic accuracy?",
+              "speak_text": "Can I revise my text for clarity and basic accuracy?"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

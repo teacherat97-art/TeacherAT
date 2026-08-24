@@ -39,13 +39,6 @@
   ],
   "content_blocks": [
     {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
-      "text_en": "Today you will study: What's Your Name?."
-    },
-    {
       "type": "structures",
       "title_ar": "التراكيب والنماذج",
       "title_en": "Structures & Models",
@@ -84,32 +77,26 @@
       "items": [
         {
           "text_en": "What's your name?",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "What is your name?",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "I'm Lina.",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "My name is Lina.",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "Hello.",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "Hi.",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         }
       ]
@@ -134,19 +121,6 @@
           "prompt": "Complete the word: What's ____ name?",
           "answer": "your",
           "accepted_answers": []
-        }
-      ]
-    },
-    {
-      "type": "summary",
-      "title_ar": "خلاصة الدرس",
-      "title_en": "Lesson Summary",
-      "items": [
-        {
-          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
-        },
-        {
-          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
         }
       ]
     }

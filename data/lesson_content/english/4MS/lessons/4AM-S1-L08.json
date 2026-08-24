@@ -17,7 +17,6 @@
     "sequence_or_unit": {
       "id": "seq1",
       "order": 1,
-      "title_ar": "",
       "title_en": "Me, Universal Landmarks and Outstanding Figures in History, Literature and Arts"
     },
     "section": null,
@@ -26,7 +25,6 @@
       "number": 8,
       "number_in_section": 8,
       "title": "Comparisons of Equality and Inferiority",
-      "title_ar": "",
       "canonical_title": "Comparisons of Equality and Inferiority"
     }
   },
@@ -34,13 +32,6 @@
     "Compare landmarks and people using equality and inferiority."
   ],
   "content_blocks": [
-    {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
-      "text_en": "Today you will study: Comparisons of Equality and Inferiority."
-    },
     {
       "type": "vocabulary",
       "title_ar": "المفردات",
@@ -92,6 +83,35 @@
       "items": [
         {
           "text_en": "This tower is as old as that one.",
+          "speakable": true,
+          "meaning_ar": "هذا البرج قديم بقدر ذلك البرج."
+        },
+        {
+          "text_en": "The new museum is not as large as the old palace.",
+          "speakable": true,
+          "meaning_ar": "المتحف الجديد ليس كبيرًا بقدر القصر القديم."
+        },
+        {
+          "text_en": "Is this monument as famous as the other one?",
+          "speakable": true,
+          "meaning_ar": "هل هذا المعلم مشهور بقدر المعلم الآخر؟"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "This tower is as old as that one. The new museum is not as large as the old palace. Is this monument as famous as the other one? The tower is tall. The mosque is old.",
+      "text_ar": "هذا البرج قديم بقدر ذلك البرج. المتحف الجديد ليس كبيرًا بقدر القصر القديم. هل هذا المعلم مشهور بقدر المعلم الآخر؟ البرج عالٍ. المسجد قديم."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "This tower is as old as that one.",
           "speakable": true
         },
         {
@@ -105,48 +125,15 @@
       ]
     },
     {
-      "type": "reading",
-      "title_ar": "القراءة والفهم",
-      "title_en": "Reading",
-      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
-      "text_en": "This tower is as old as that one. The new museum is not as large as the old palace. Is this monument as famous as the other one? The tower is tall. The mosque is old.",
-      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
-    },
-    {
-      "type": "listening",
-      "title_ar": "الاستماع",
-      "title_en": "Listening",
-      "items": [
-        {
-          "text_en": "This tower is as old as that one.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "The new museum is not as large as the old palace.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "Is this monument as famous as the other one?",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        }
-      ],
-      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
-    },
-    {
       "type": "speaking",
       "title_ar": "التعبير الشفهي",
       "title_en": "Speaking",
-      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
       "prompt_en": "Compare two landmarks orally."
     },
     {
       "type": "writing",
       "title_ar": "الكتابة",
       "title_en": "Writing",
-      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
       "prompt_en": "Write four comparisons: two of equality and two of inferiority."
     },
     {
@@ -163,19 +150,6 @@
         "interact",
         "interpret",
         "produce"
-      ]
-    },
-    {
-      "type": "summary",
-      "title_ar": "خلاصة الدرس",
-      "title_en": "Lesson Summary",
-      "items": [
-        {
-          "text": "I can compare landmarks and people using equality and inferiority."
-        },
-        {
-          "text": "I can use the key language for comparisons of equality and inferiority."
-        }
       ]
     }
   ],

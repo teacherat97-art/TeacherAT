@@ -39,13 +39,6 @@
   ],
   "content_blocks": [
     {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
-      "text_en": "Today you will study: Get Ready – Part Two: Written Comprehension and Written Production."
-    },
-    {
       "type": "vocabulary",
       "title_ar": "المفردات",
       "title_en": "Vocabulary",
@@ -129,72 +122,72 @@
       "items": [
         {
           "text_en": "prepare for a school day",
-          "meaning_ar": "",
+          "meaning_ar": "يستعد ليوم دراسي",
           "speakable": true
         },
         {
           "text_en": "club",
-          "meaning_ar": "",
+          "meaning_ar": "نادٍ",
           "speakable": true
         },
         {
           "text_en": "green club",
-          "meaning_ar": "",
+          "meaning_ar": "النادي الأخضر",
           "speakable": true
         },
         {
           "text_en": "plant flowers",
-          "meaning_ar": "",
+          "meaning_ar": "يزرع الأزهار",
           "speakable": true
         },
         {
           "text_en": "clean the school yard",
-          "meaning_ar": "",
+          "meaning_ar": "ينظف ساحة المدرسة",
           "speakable": true
         },
         {
           "text_en": "science club",
-          "meaning_ar": "",
+          "meaning_ar": "نادي العلوم",
           "speakable": true
         },
         {
           "text_en": "project",
-          "meaning_ar": "",
+          "meaning_ar": "مشروع",
           "speakable": true
         },
         {
           "text_en": "do experiments",
-          "meaning_ar": "",
+          "meaning_ar": "يجري تجارب",
           "speakable": true
         },
         {
           "text_en": "art club",
-          "meaning_ar": "",
+          "meaning_ar": "نادي الفنون",
           "speakable": true
         },
         {
           "text_en": "draw posters",
-          "meaning_ar": "",
+          "meaning_ar": "يرسم ملصقات",
           "speakable": true
         },
         {
           "text_en": "paint pictures",
-          "meaning_ar": "",
+          "meaning_ar": "يرسم ويلون صورًا",
           "speakable": true
         },
         {
           "text_en": "school library",
-          "meaning_ar": "",
+          "meaning_ar": "مكتبة المدرسة",
           "speakable": true
         },
         {
           "text_en": "search for information",
-          "meaning_ar": "",
+          "meaning_ar": "يبحث عن معلومات",
           "speakable": true
         },
         {
           "text_en": "share ideas",
-          "meaning_ar": "",
+          "meaning_ar": "يتبادل الأفكار",
           "speakable": true
         }
       ]
@@ -357,23 +350,23 @@
         },
         {
           "label": "Useful frames",
-          "text": "I am in the... now.",
-          "speak_text": "I am in the... now."
+          "text": "I am in the. now.",
+          "speak_text": "I am in the. now."
         },
         {
           "label": "Useful frames",
-          "text": "I am...ing...",
-          "speak_text": "I am...ing..."
+          "text": "I am.ing.",
+          "speak_text": "I am.ing."
         },
         {
           "label": "Useful frames",
-          "text": "My classmates are...ing...",
-          "speak_text": "My classmates are...ing..."
+          "text": "My classmates are.ing.",
+          "speak_text": "My classmates are.ing."
         },
         {
           "label": "Useful frames",
-          "text": "We are...ing...",
-          "speak_text": "We are...ing..."
+          "text": "We are.ing.",
+          "speak_text": "We are.ing."
         },
         {
           "label": "",
@@ -388,7 +381,8 @@
       "title_ar": "القراءة",
       "title_en": "Preparing for a School Day",
       "text_en": "Today, the pupils are preparing for a special school day. At this moment, every club is busy. The green club is planting flowers and cleaning the school yard. The science club is presenting projects and doing experiments. The art club is drawing posters and painting pictures. Everyone is enjoying the preparations now.",
-      "speakable": true
+      "speakable": true,
+      "text_ar": "يستعد التلاميذ اليوم ليوم مدرسي خاص. وفي هذه اللحظة كل نادٍ مشغول. نادي البيئة يغرس الأزهار وينظف ساحة المدرسة. نادي العلوم يعرض المشاريع ويجري التجارب. نادي الفن يرسم الملصقات والصور. والجميع يستمتع بالتحضيرات الآن."
     },
     {
       "type": "listening",
@@ -397,32 +391,26 @@
       "items": [
         {
           "text_en": "prepare for a school day",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "club",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "green club",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "plant flowers",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "clean the school yard",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "science club",
-          "instruction": "اضغط للاستماع ثم أعد.",
           "speakable": true
         }
       ]
@@ -456,16 +444,7 @@
       "title_en": "Lesson Summary",
       "items": [
         {
-          "text": "راجع الكلمات والعبارات الأساسية في هذا الدرس."
-        },
-        {
-          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
-        },
-        {
-          "text": "أعد قراءة النص وحدد الفكرة والمعلومات الأساسية."
-        },
-        {
-          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
+          "text": "الخلاصة: يركز الدرس على فهم نص «استعد – الجزء الثاني: الفهم الكتابي والإنتاج الكتابي» واستخراج فكرته ومعلوماته الأساسية."
         }
       ]
     }

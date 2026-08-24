@@ -40,13 +40,6 @@
   ],
   "content_blocks": [
     {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "تعرّف على الفكرة الأساسية، ثم اقرأ الأمثلة واستمع إلى الإنجليزية المستهدفة قبل أن تجرّب التدريب القصير.",
-      "text_en": "Today you will study: Greetings and Farewells."
-    },
-    {
       "type": "vocabulary",
       "title_ar": "المفردات",
       "title_en": "Vocabulary",
@@ -137,32 +130,26 @@
       "items": [
         {
           "text_en": "Hi!",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "Hello!",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "Good morning",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "Good afternoon",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "Good evening",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         },
         {
           "text_en": "Good night",
-          "instruction": "استمع ثم أعد.",
           "speakable": true
         }
       ]
@@ -187,22 +174,6 @@
           "prompt": "Complete the word: How are you? — I am _____, thanks.",
           "answer": "fine",
           "accepted_answers": []
-        }
-      ]
-    },
-    {
-      "type": "summary",
-      "title_ar": "خلاصة الدرس",
-      "title_en": "Lesson Summary",
-      "items": [
-        {
-          "text": "راجع 8 كلمات/عبارات أساسية من هذا الدرس."
-        },
-        {
-          "text": "استعمل التراكيب النموذجية بصيغتها الصحيحة."
-        },
-        {
-          "text": "استمع مرة أخرى وكرر الجمل الإنجليزية بصوت واضح."
         }
       ]
     }

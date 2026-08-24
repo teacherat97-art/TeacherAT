@@ -21,7 +21,6 @@
       "section_id": null,
       "section_order": null,
       "section_title_en": null,
-      "section_title_ar": null,
       "lesson_title_en": "Hello!",
       "lesson_title_ar": "مرحبًا!",
       "objectives_ar": [
@@ -78,7 +77,10 @@
               "Thank you"
             ],
             "answer": "Hello",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “Hello”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «Hello». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l1_mcq_002",
@@ -90,7 +92,10 @@
               "Hello, Miss Sara."
             ],
             "answer": "Hello, I'm Lina.",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “Hello, I'm Lina.”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «Hello, I'm Lina.». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l1_mcq_003",
@@ -102,7 +107,10 @@
               "I'm eight."
             ],
             "answer": "I'm your teacher of English.",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “I'm your teacher of English.”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «I'm your teacher of English.». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           }
         ],
         "matching": [],
@@ -113,14 +121,20 @@
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "Hello, I'm ____.",
             "answer": "Lina",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “Lina”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «Lina». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill008",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "Hello, I'm ____.",
             "answer": "Maria",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “Maria”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «Maria». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           }
         ],
         "writing": []
@@ -130,7 +144,6 @@
         "title_ar": "اختبار قصير",
         "total_points": 13
       },
-      "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson01_Hello_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",
       "lesson_extension": {
         "title_ar": "تثبيت الدرس",
@@ -165,7 +178,65 @@
             "instruction_ar": "اختر كلمة أو جملة من الدرس واقرأها بصوت واضح."
           }
         ]
-      }
+      },
+      "tool_panels": [
+        {
+          "key": "self_study_start",
+          "title_ar": "مسار التعلّم الذاتي",
+          "title_en": "Self-study path",
+          "lines": [
+            {
+              "label": "Goal",
+              "text": "Use the key language from Hello accurately.",
+              "speak_text": "Use the key language from Hello accurately."
+            },
+            {
+              "label": "Focus",
+              "text": "Work through the lesson in small steps and check each answer after you try it.",
+              "speak_text": "Work through the lesson in small steps and check each answer after you try it."
+            }
+          ]
+        },
+        {
+          "key": "guided_discovery",
+          "title_ar": "تعلّم وطبّق",
+          "title_en": "Learn and apply",
+          "lines": [
+            {
+              "label": "Understand",
+              "text": "Connect the key language to the meaning or function required in this lesson.",
+              "speak_text": "Connect the key language to the meaning or function required in this lesson."
+            },
+            {
+              "label": "Practise",
+              "text": "Answer a controlled task without looking at the model first.",
+              "speak_text": "Answer a controlled task without looking at the model first."
+            }
+          ]
+        },
+        {
+          "key": "self_check",
+          "title_ar": "تحقق من إتقانك",
+          "title_en": "Self-check",
+          "lines": [
+            {
+              "label": "Check 1",
+              "text": "Can I recognise when to use the target language?",
+              "speak_text": "Can I recognise when to use the target language?"
+            },
+            {
+              "label": "Check 2",
+              "text": "Can I complete a new example accurately?",
+              "speak_text": "Can I complete a new example accurately?"
+            },
+            {
+              "label": "Check 3",
+              "text": "Can I use the target language independently in a short response?",
+              "speak_text": "Can I use the target language independently in a short response?"
+            }
+          ]
+        }
+      ]
     },
     {
       "lesson_id": "u1_l2",
@@ -174,7 +245,6 @@
       "section_id": null,
       "section_order": null,
       "section_title_en": null,
-      "section_title_ar": null,
       "lesson_title_en": "Greetings and Farewells",
       "lesson_title_ar": "التحيات والوداع",
       "objectives_ar": [
@@ -264,7 +334,10 @@
               "Good night"
             ],
             "answer": "Good morning",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “Good morning”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «Good morning». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l2_mcq_002",
@@ -276,7 +349,10 @@
               "Goodbye"
             ],
             "answer": "Good afternoon",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “Good afternoon”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «Good afternoon». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l2_mcq_003",
@@ -288,7 +364,10 @@
               "See you"
             ],
             "answer": "Good evening",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “Good evening”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «Good evening». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l2_mcq_004",
@@ -300,7 +379,10 @@
               "Good morning"
             ],
             "answer": "Goodbye",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “Goodbye”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «Goodbye». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l2_mcq_005",
@@ -312,7 +394,10 @@
               "Good afternoon"
             ],
             "answer": "See you",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “See you”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «See you». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l2_mcq_006",
@@ -324,7 +409,10 @@
               "Hello"
             ],
             "answer": "Good night",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “Good night”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «Good night». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_mcq_01",
@@ -337,7 +425,10 @@
               "الليل"
             ],
             "answer": "الصباح",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “الصباح”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «الصباح». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_en_01",
@@ -350,7 +441,10 @@
               "night"
             ],
             "answer": "morning",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “morning”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «morning». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           }
         ],
         "matching": [
@@ -359,28 +453,40 @@
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "morning",
             "right_ar": "الصباح",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “morning” with “الصباح”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «morning» مع «الصباح». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_02",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "afternoon",
             "right_ar": "بعد الظهر",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “afternoon” with “بعد الظهر”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «afternoon» مع «بعد الظهر». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_03",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "evening",
             "right_ar": "المساء",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “evening” with “المساء”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «evening» مع «المساء». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_04",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "night",
             "right_ar": "الليل",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “night” with “الليل”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «night» مع «الليل». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           }
         ],
         "true_false": [],
@@ -390,28 +496,40 @@
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "Good ________.",
             "answer": "morning",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “morning”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «morning». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill014",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "Good ________.",
             "answer": "afternoon",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “afternoon”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «afternoon». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill015",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "Good ________.",
             "answer": "evening",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “evening”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «evening». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill016",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "See ____.",
             "answer": "you",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “you”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «you». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           }
         ],
         "writing": []
@@ -421,7 +539,6 @@
         "title_ar": "اختبار قصير",
         "total_points": 56
       },
-      "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson02_Greetings_Farewells_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",
       "lesson_extension": {
         "title_ar": "تثبيت الدرس",
@@ -456,7 +573,65 @@
             "instruction_ar": "اختر كلمة أو جملة من الدرس واقرأها بصوت واضح."
           }
         ]
-      }
+      },
+      "tool_panels": [
+        {
+          "key": "self_study_start",
+          "title_ar": "مسار التعلّم الذاتي",
+          "title_en": "Self-study path",
+          "lines": [
+            {
+              "label": "Goal",
+              "text": "Use the key language from Greetings and Farewells accurately.",
+              "speak_text": "Use the key language from Greetings and Farewells accurately."
+            },
+            {
+              "label": "Focus",
+              "text": "Work through the lesson in small steps and check each answer after you try it.",
+              "speak_text": "Work through the lesson in small steps and check each answer after you try it."
+            }
+          ]
+        },
+        {
+          "key": "guided_discovery",
+          "title_ar": "تعلّم وطبّق",
+          "title_en": "Learn and apply",
+          "lines": [
+            {
+              "label": "Understand",
+              "text": "Connect the key language to the meaning or function required in this lesson.",
+              "speak_text": "Connect the key language to the meaning or function required in this lesson."
+            },
+            {
+              "label": "Practise",
+              "text": "Answer a controlled task without looking at the model first.",
+              "speak_text": "Answer a controlled task without looking at the model first."
+            }
+          ]
+        },
+        {
+          "key": "self_check",
+          "title_ar": "تحقق من إتقانك",
+          "title_en": "Self-check",
+          "lines": [
+            {
+              "label": "Check 1",
+              "text": "Can I recognise when to use the target language?",
+              "speak_text": "Can I recognise when to use the target language?"
+            },
+            {
+              "label": "Check 2",
+              "text": "Can I complete a new example accurately?",
+              "speak_text": "Can I complete a new example accurately?"
+            },
+            {
+              "label": "Check 3",
+              "text": "Can I use the target language independently in a short response?",
+              "speak_text": "Can I use the target language independently in a short response?"
+            }
+          ]
+        }
+      ]
     },
     {
       "lesson_id": "u1_l3",
@@ -465,7 +640,6 @@
       "section_id": null,
       "section_order": null,
       "section_title_en": null,
-      "section_title_ar": null,
       "lesson_title_en": "What's Your Name?",
       "lesson_title_ar": "ما اسمك؟",
       "objectives_ar": [
@@ -548,7 +722,10 @@
               "How old are you?"
             ],
             "answer": "What's your name?",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “What's your name?”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «What's your name?». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l3_mcq_002",
@@ -560,7 +737,10 @@
               "I'm eight."
             ],
             "answer": "I'm Lina.",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “I'm Lina.”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «I'm Lina.». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l3_mcq_003",
@@ -572,7 +752,10 @@
               "My"
             ],
             "answer": "I'm",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “I'm”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «I'm». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l3_mcq_004",
@@ -584,7 +767,10 @@
               "It's"
             ],
             "answer": "What's",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “What's”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «What's». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l3_mcq_005",
@@ -596,7 +782,10 @@
               "I'm sick."
             ],
             "answer": "Nice to meet you.",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “Nice to meet you.”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «Nice to meet you.». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           }
         ],
         "matching": [],
@@ -607,28 +796,40 @@
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "What's ____ name?",
             "answer": "your",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “your”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «your». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill012",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "My name ____ Lina.",
             "answer": "is",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “is”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «is». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill013",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "____ Lina.",
             "answer": "I'm",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “I'm”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «I'm». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill014",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "Nice to meet ____.",
             "answer": "you",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “you”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «you». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           }
         ],
         "writing": [
@@ -636,19 +837,25 @@
             "id": "auto_write_01",
             "instruction_ar": "اقرأ واكتب الجملة.",
             "prompt_en": "Hello.",
-            "points": 10
+            "points": 10,
+            "self_check_feedback_en": "Use this checklist: answer the task directly, include the target lesson language, organise the ideas clearly, and review basic accuracy before finishing.",
+            "self_check_feedback_ar": "استعمل قائمة التحقق هذه: أجب عن المطلوب مباشرة، وظّف لغة الدرس المستهدفة، نظّم الأفكار بوضوح، ثم راجع الصحة الأساسية قبل الإنهاء."
           },
           {
             "id": "auto_write_02",
             "instruction_ar": "اقرأ واكتب الجملة.",
             "prompt_en": "Hi.",
-            "points": 10
+            "points": 10,
+            "self_check_feedback_en": "Use this checklist: answer the task directly, include the target lesson language, organise the ideas clearly, and review basic accuracy before finishing.",
+            "self_check_feedback_ar": "استعمل قائمة التحقق هذه: أجب عن المطلوب مباشرة، وظّف لغة الدرس المستهدفة، نظّم الأفكار بوضوح، ثم راجع الصحة الأساسية قبل الإنهاء."
           },
           {
             "id": "auto_write_03",
             "instruction_ar": "اقرأ واكتب الجملة.",
             "prompt_en": "What's your name?",
-            "points": 10
+            "points": 10,
+            "self_check_feedback_en": "Use this checklist: answer the task directly, include the target lesson language, organise the ideas clearly, and review basic accuracy before finishing.",
+            "self_check_feedback_ar": "استعمل قائمة التحقق هذه: أجب عن المطلوب مباشرة، وظّف لغة الدرس المستهدفة، نظّم الأفكار بوضوح، ثم راجع الصحة الأساسية قبل الإنهاء."
           }
         ]
       },
@@ -657,8 +864,65 @@
         "title_ar": "اختبار قصير",
         "total_points": 25
       },
-      "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson03_Whats_Your_Name_TOOL.json",
-      "schema_version": "teacherat_platform_lesson_v3"
+      "schema_version": "teacherat_platform_lesson_v3",
+      "tool_panels": [
+        {
+          "key": "self_study_start",
+          "title_ar": "مسار التعلّم الذاتي",
+          "title_en": "Self-study path",
+          "lines": [
+            {
+              "label": "Goal",
+              "text": "Use the key language from What's Your Name accurately.",
+              "speak_text": "Use the key language from What's Your Name accurately."
+            },
+            {
+              "label": "Focus",
+              "text": "Work through the lesson in small steps and check each answer after you try it.",
+              "speak_text": "Work through the lesson in small steps and check each answer after you try it."
+            }
+          ]
+        },
+        {
+          "key": "guided_discovery",
+          "title_ar": "تعلّم وطبّق",
+          "title_en": "Learn and apply",
+          "lines": [
+            {
+              "label": "Understand",
+              "text": "Connect the key language to the meaning or function required in this lesson.",
+              "speak_text": "Connect the key language to the meaning or function required in this lesson."
+            },
+            {
+              "label": "Practise",
+              "text": "Answer a controlled task without looking at the model first.",
+              "speak_text": "Answer a controlled task without looking at the model first."
+            }
+          ]
+        },
+        {
+          "key": "self_check",
+          "title_ar": "تحقق من إتقانك",
+          "title_en": "Self-check",
+          "lines": [
+            {
+              "label": "Check 1",
+              "text": "Can I recognise when to use the target language?",
+              "speak_text": "Can I recognise when to use the target language?"
+            },
+            {
+              "label": "Check 2",
+              "text": "Can I complete a new example accurately?",
+              "speak_text": "Can I complete a new example accurately?"
+            },
+            {
+              "label": "Check 3",
+              "text": "Can I use the target language independently in a short response?",
+              "speak_text": "Can I use the target language independently in a short response?"
+            }
+          ]
+        }
+      ]
     },
     {
       "lesson_id": "u1_l4",
@@ -667,7 +931,6 @@
       "section_id": null,
       "section_order": null,
       "section_title_en": null,
-      "section_title_ar": null,
       "lesson_title_en": "How Are You?",
       "lesson_title_ar": "كيف حالك؟",
       "objectives_ar": [
@@ -680,8 +943,7 @@
       "vocabulary": [],
       "structures": [
         {
-          "sentence_en": "I'm + feeling",
-          "meaning_ar": "جملة / تركيب نموذجي للتدرب عليه في درس «كيف حالك؟»."
+          "sentence_en": "I'm + feeling"
         },
         {
           "sentence_en": "How are you?",
@@ -755,7 +1017,10 @@
               "How old are you?"
             ],
             "answer": "How are you?",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “How are you?”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «How are you?». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l4_mcq_002",
@@ -767,7 +1032,10 @@
               "I'm eight."
             ],
             "answer": "I'm fine.",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “I'm fine.”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «I'm fine.». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l4_mcq_003",
@@ -779,7 +1047,10 @@
               "fine"
             ],
             "answer": "sad",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “sad”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «sad». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l4_mcq_004",
@@ -791,7 +1062,10 @@
               "good"
             ],
             "answer": "sick",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “sick”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «sick». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           }
         ],
         "matching": [],
@@ -802,28 +1076,40 @@
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "How ___ you?",
             "answer": "are",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “are”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «are». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill010",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "I'm ___, thank you.",
             "answer": "fine",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “fine”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «fine». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill011",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "I'm ___.",
             "answer": "sad",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “sad”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «sad». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill012",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "I'm ___.",
             "answer": "sick",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “sick”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «sick». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           }
         ],
         "writing": [
@@ -831,19 +1117,25 @@
             "id": "auto_write_01",
             "instruction_ar": "اقرأ واكتب الجملة.",
             "prompt_en": "I'm + feeling",
-            "points": 10
+            "points": 10,
+            "self_check_feedback_en": "Use this checklist: answer the task directly, include the target lesson language, organise the ideas clearly, and review basic accuracy before finishing.",
+            "self_check_feedback_ar": "استعمل قائمة التحقق هذه: أجب عن المطلوب مباشرة، وظّف لغة الدرس المستهدفة، نظّم الأفكار بوضوح، ثم راجع الصحة الأساسية قبل الإنهاء."
           },
           {
             "id": "auto_write_02",
             "instruction_ar": "اقرأ واكتب الجملة.",
             "prompt_en": "How are you?",
-            "points": 10
+            "points": 10,
+            "self_check_feedback_en": "Use this checklist: answer the task directly, include the target lesson language, organise the ideas clearly, and review basic accuracy before finishing.",
+            "self_check_feedback_ar": "استعمل قائمة التحقق هذه: أجب عن المطلوب مباشرة، وظّف لغة الدرس المستهدفة، نظّم الأفكار بوضوح، ثم راجع الصحة الأساسية قبل الإنهاء."
           },
           {
             "id": "auto_write_03",
             "instruction_ar": "اقرأ واكتب الجملة.",
             "prompt_en": "I'm fine, thank you.",
-            "points": 10
+            "points": 10,
+            "self_check_feedback_en": "Use this checklist: answer the task directly, include the target lesson language, organise the ideas clearly, and review basic accuracy before finishing.",
+            "self_check_feedback_ar": "استعمل قائمة التحقق هذه: أجب عن المطلوب مباشرة، وظّف لغة الدرس المستهدفة، نظّم الأفكار بوضوح، ثم راجع الصحة الأساسية قبل الإنهاء."
           }
         ]
       },
@@ -852,8 +1144,65 @@
         "title_ar": "اختبار قصير",
         "total_points": 24
       },
-      "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson04_How_Are_You_TOOL.json",
-      "schema_version": "teacherat_platform_lesson_v3"
+      "schema_version": "teacherat_platform_lesson_v3",
+      "tool_panels": [
+        {
+          "key": "self_study_start",
+          "title_ar": "مسار التعلّم الذاتي",
+          "title_en": "Self-study path",
+          "lines": [
+            {
+              "label": "Goal",
+              "text": "Use the key language from How Are You accurately.",
+              "speak_text": "Use the key language from How Are You accurately."
+            },
+            {
+              "label": "Focus",
+              "text": "Work through the lesson in small steps and check each answer after you try it.",
+              "speak_text": "Work through the lesson in small steps and check each answer after you try it."
+            }
+          ]
+        },
+        {
+          "key": "guided_discovery",
+          "title_ar": "تعلّم وطبّق",
+          "title_en": "Learn and apply",
+          "lines": [
+            {
+              "label": "Understand",
+              "text": "Connect the key language to the meaning or function required in this lesson.",
+              "speak_text": "Connect the key language to the meaning or function required in this lesson."
+            },
+            {
+              "label": "Practise",
+              "text": "Answer a controlled task without looking at the model first.",
+              "speak_text": "Answer a controlled task without looking at the model first."
+            }
+          ]
+        },
+        {
+          "key": "self_check",
+          "title_ar": "تحقق من إتقانك",
+          "title_en": "Self-check",
+          "lines": [
+            {
+              "label": "Check 1",
+              "text": "Can I recognise when to use the target language?",
+              "speak_text": "Can I recognise when to use the target language?"
+            },
+            {
+              "label": "Check 2",
+              "text": "Can I complete a new example accurately?",
+              "speak_text": "Can I complete a new example accurately?"
+            },
+            {
+              "label": "Check 3",
+              "text": "Can I use the target language independently in a short response?",
+              "speak_text": "Can I use the target language independently in a short response?"
+            }
+          ]
+        }
+      ]
     },
     {
       "lesson_id": "u1_l5",
@@ -862,7 +1211,6 @@
       "section_id": null,
       "section_order": null,
       "section_title_en": null,
-      "section_title_ar": null,
       "lesson_title_en": "How Old Are You?",
       "lesson_title_ar": "كم عمرك؟",
       "objectives_ar": [
@@ -916,7 +1264,10 @@
               "What's your name?"
             ],
             "answer": "How old are you?",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “How old are you?”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «How old are you?». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l5_mcq_002",
@@ -928,7 +1279,10 @@
               "I'm Lina."
             ],
             "answer": "I'm 8.",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “I'm 8.”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «I'm 8.». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l5_mcq_003",
@@ -940,7 +1294,10 @@
               "My name is Lina."
             ],
             "answer": "I'm 6.",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “I'm 6.”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «I'm 6.». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           }
         ],
         "matching": [],
@@ -951,21 +1308,30 @@
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "How ___ are you?",
             "answer": "old",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “old”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «old». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill008",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "I'm ___.",
             "answer": "8",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “8”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «8». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill009",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "I'm ___.",
             "answer": "6",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “6”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «6». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           }
         ],
         "writing": [
@@ -973,19 +1339,25 @@
             "id": "auto_write_01",
             "instruction_ar": "اقرأ واكتب الجملة.",
             "prompt_en": "I'm 6.",
-            "points": 10
+            "points": 10,
+            "self_check_feedback_en": "Use this checklist: answer the task directly, include the target lesson language, organise the ideas clearly, and review basic accuracy before finishing.",
+            "self_check_feedback_ar": "استعمل قائمة التحقق هذه: أجب عن المطلوب مباشرة، وظّف لغة الدرس المستهدفة، نظّم الأفكار بوضوح، ثم راجع الصحة الأساسية قبل الإنهاء."
           },
           {
             "id": "auto_write_02",
             "instruction_ar": "اقرأ واكتب الجملة.",
             "prompt_en": "I'm 8.",
-            "points": 10
+            "points": 10,
+            "self_check_feedback_en": "Use this checklist: answer the task directly, include the target lesson language, organise the ideas clearly, and review basic accuracy before finishing.",
+            "self_check_feedback_ar": "استعمل قائمة التحقق هذه: أجب عن المطلوب مباشرة، وظّف لغة الدرس المستهدفة، نظّم الأفكار بوضوح، ثم راجع الصحة الأساسية قبل الإنهاء."
           },
           {
             "id": "auto_write_03",
             "instruction_ar": "اقرأ واكتب الجملة.",
             "prompt_en": "How old are you?",
-            "points": 10
+            "points": 10,
+            "self_check_feedback_en": "Use this checklist: answer the task directly, include the target lesson language, organise the ideas clearly, and review basic accuracy before finishing.",
+            "self_check_feedback_ar": "استعمل قائمة التحقق هذه: أجب عن المطلوب مباشرة، وظّف لغة الدرس المستهدفة، نظّم الأفكار بوضوح، ثم راجع الصحة الأساسية قبل الإنهاء."
           }
         ]
       },
@@ -994,7 +1366,6 @@
         "title_ar": "اختبار قصير",
         "total_points": 18
       },
-      "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson05_How_Old_Are_You_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",
       "dialogues": [
         {
@@ -1053,7 +1424,65 @@
             "instruction_ar": "اختر كلمة أو جملة من الدرس واقرأها بصوت واضح."
           }
         ]
-      }
+      },
+      "tool_panels": [
+        {
+          "key": "self_study_start",
+          "title_ar": "مسار التعلّم الذاتي",
+          "title_en": "Self-study path",
+          "lines": [
+            {
+              "label": "Goal",
+              "text": "Use the key language from How Old Are You accurately.",
+              "speak_text": "Use the key language from How Old Are You accurately."
+            },
+            {
+              "label": "Focus",
+              "text": "Work through the lesson in small steps and check each answer after you try it.",
+              "speak_text": "Work through the lesson in small steps and check each answer after you try it."
+            }
+          ]
+        },
+        {
+          "key": "guided_discovery",
+          "title_ar": "تعلّم وطبّق",
+          "title_en": "Learn and apply",
+          "lines": [
+            {
+              "label": "Understand",
+              "text": "Connect the key language to the meaning or function required in this lesson.",
+              "speak_text": "Connect the key language to the meaning or function required in this lesson."
+            },
+            {
+              "label": "Practise",
+              "text": "Answer a controlled task without looking at the model first.",
+              "speak_text": "Answer a controlled task without looking at the model first."
+            }
+          ]
+        },
+        {
+          "key": "self_check",
+          "title_ar": "تحقق من إتقانك",
+          "title_en": "Self-check",
+          "lines": [
+            {
+              "label": "Check 1",
+              "text": "Can I recognise when to use the target language?",
+              "speak_text": "Can I recognise when to use the target language?"
+            },
+            {
+              "label": "Check 2",
+              "text": "Can I complete a new example accurately?",
+              "speak_text": "Can I complete a new example accurately?"
+            },
+            {
+              "label": "Check 3",
+              "text": "Can I use the target language independently in a short response?",
+              "speak_text": "Can I use the target language independently in a short response?"
+            }
+          ]
+        }
+      ]
     },
     {
       "lesson_id": "u1_l6",
@@ -1062,7 +1491,6 @@
       "section_id": null,
       "section_order": null,
       "section_title_en": null,
-      "section_title_ar": null,
       "lesson_title_en": "Numbers 1–10",
       "lesson_title_ar": "الأعداد من 1 إلى 10",
       "objectives_ar": [
@@ -1129,7 +1557,10 @@
               "eight"
             ],
             "answer": "three",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “three”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «three». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l6_mcq_002",
@@ -1141,7 +1572,10 @@
               "ten"
             ],
             "answer": "seven",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “seven”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «seven». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l6_mcq_003",
@@ -1153,7 +1587,10 @@
               "10"
             ],
             "answer": "9",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “9”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «9». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l6_mcq_004",
@@ -1165,7 +1602,10 @@
               "8"
             ],
             "answer": "4",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “4”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «4». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_mcq_01",
@@ -1178,7 +1618,10 @@
               "4"
             ],
             "answer": "1",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “1”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «1». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_en_01",
@@ -1191,7 +1634,10 @@
               "four"
             ],
             "answer": "one",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “one”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «one». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_mcq_02",
@@ -1204,7 +1650,10 @@
               "4"
             ],
             "answer": "2",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “2”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «2». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_en_02",
@@ -1217,7 +1666,10 @@
               "four"
             ],
             "answer": "two",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “two”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «two». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           }
         ],
         "matching": [
@@ -1226,56 +1678,80 @@
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "one",
             "right_ar": "1",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “one” with “1”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «one» مع «1». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_02",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "two",
             "right_ar": "2",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “two” with “2”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «two» مع «2». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_03",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "three",
             "right_ar": "3",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “three” with “3”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «three» مع «3». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_04",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "four",
             "right_ar": "4",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “four” with “4”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «four» مع «4». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_05",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "five",
             "right_ar": "5",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “five” with “5”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «five» مع «5». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_06",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "six",
             "right_ar": "6",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “six” with “6”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «six» مع «6». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_07",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "seven",
             "right_ar": "7",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “seven” with “7”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «seven» مع «7». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_08",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "eight",
             "right_ar": "8",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “eight” with “8”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «eight» مع «8». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           }
         ],
         "true_false": [],
@@ -1285,21 +1761,30 @@
             "instruction_ar": "أكمل الفراغ.",
             "sentence_en": "1 2 __ 4 5",
             "answer": "3",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “3”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «3». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "u1_l6_missing_002",
             "instruction_ar": "أكمل الفراغ.",
             "sentence_en": "5 6 __ 8 9 10",
             "answer": "7",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “7”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «7». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "u1_l6_missing_003",
             "instruction_ar": "أكمل الفراغ.",
             "sentence_en": "7 8 9 __",
             "answer": "10",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “10”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «10». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           }
         ],
         "writing": []
@@ -1309,7 +1794,6 @@
         "title_ar": "اختبار قصير",
         "total_points": 67
       },
-      "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson06_Numbers_1_10_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",
       "lesson_extension": {
         "title_ar": "تثبيت الدرس",
@@ -1344,7 +1828,65 @@
             "instruction_ar": "اختر كلمة أو جملة من الدرس واقرأها بصوت واضح."
           }
         ]
-      }
+      },
+      "tool_panels": [
+        {
+          "key": "self_study_start",
+          "title_ar": "مسار التعلّم الذاتي",
+          "title_en": "Self-study path",
+          "lines": [
+            {
+              "label": "Goal",
+              "text": "Use the key language from Numbers 1–10 accurately.",
+              "speak_text": "Use the key language from Numbers 1–10 accurately."
+            },
+            {
+              "label": "Focus",
+              "text": "Work through the lesson in small steps and check each answer after you try it.",
+              "speak_text": "Work through the lesson in small steps and check each answer after you try it."
+            }
+          ]
+        },
+        {
+          "key": "guided_discovery",
+          "title_ar": "تعلّم وطبّق",
+          "title_en": "Learn and apply",
+          "lines": [
+            {
+              "label": "Understand",
+              "text": "Connect the key language to the meaning or function required in this lesson.",
+              "speak_text": "Connect the key language to the meaning or function required in this lesson."
+            },
+            {
+              "label": "Practise",
+              "text": "Answer a controlled task without looking at the model first.",
+              "speak_text": "Answer a controlled task without looking at the model first."
+            }
+          ]
+        },
+        {
+          "key": "self_check",
+          "title_ar": "تحقق من إتقانك",
+          "title_en": "Self-check",
+          "lines": [
+            {
+              "label": "Check 1",
+              "text": "Can I recognise when to use the target language?",
+              "speak_text": "Can I recognise when to use the target language?"
+            },
+            {
+              "label": "Check 2",
+              "text": "Can I complete a new example accurately?",
+              "speak_text": "Can I complete a new example accurately?"
+            },
+            {
+              "label": "Check 3",
+              "text": "Can I use the target language independently in a short response?",
+              "speak_text": "Can I use the target language independently in a short response?"
+            }
+          ]
+        }
+      ]
     },
     {
       "lesson_id": "u1_l7",
@@ -1353,7 +1895,6 @@
       "section_id": null,
       "section_order": null,
       "section_title_en": null,
-      "section_title_ar": null,
       "lesson_title_en": "My Family",
       "lesson_title_ar": "عائلتي",
       "objectives_ar": [
@@ -1540,7 +2081,10 @@
               "الأخ"
             ],
             "answer": "الأب",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “الأب”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «الأب». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l7_mcq_002",
@@ -1552,7 +2096,10 @@
               "الابنة"
             ],
             "answer": "الأخت",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “الأخت”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «الأخت». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l7_mcq_003",
@@ -1564,7 +2111,10 @@
               "I"
             ],
             "answer": "he",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “he”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «he». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l7_mcq_004",
@@ -1576,7 +2126,10 @@
               "you"
             ],
             "answer": "she",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “she”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «she». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l7_mcq_005",
@@ -1588,7 +2141,10 @@
               "I'm 8."
             ],
             "answer": "He's my father.",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “He's my father.”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «He's my father.». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l7_mcq_006",
@@ -1600,7 +2156,10 @@
               "I'm fine."
             ],
             "answer": "She's my mother.",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “She's my mother.”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «She's my mother.». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_mcq_01",
@@ -1613,7 +2172,10 @@
               "الأم"
             ],
             "answer": "الجد",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “الجد”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «الجد». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_en_01",
@@ -1626,7 +2188,10 @@
               "mother"
             ],
             "answer": "grandfather",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “grandfather”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «grandfather». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           }
         ],
         "matching": [
@@ -1635,56 +2200,80 @@
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "grandfather",
             "right_ar": "الجد",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “grandfather” with “الجد”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «grandfather» مع «الجد». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_02",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "grandmother",
             "right_ar": "الجدة",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “grandmother” with “الجدة”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «grandmother» مع «الجدة». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_03",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "father",
             "right_ar": "الأب",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “father” with “الأب”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «father» مع «الأب». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_04",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "mother",
             "right_ar": "الأم",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “mother” with “الأم”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «mother» مع «الأم». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_05",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "son",
             "right_ar": "الابن",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “son” with “الابن”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «son» مع «الابن». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_06",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "daughter",
             "right_ar": "الابنة",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “daughter” with “الابنة”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «daughter» مع «الابنة». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_07",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "brother",
             "right_ar": "الأخ",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “brother” with “الأخ”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «brother» مع «الأخ». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_08",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "sister",
             "right_ar": "الأخت",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “sister” with “الأخت”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «sister» مع «الأخت». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           }
         ],
         "true_false": [],
@@ -1694,42 +2283,60 @@
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "Who is he? ___'s my grandpa.",
             "answer": "He",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “He”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «He». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill014",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "How old are you? ___'m 10.",
             "answer": "I",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “I”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «I». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill015",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "How old is she? ___'s 5.",
             "answer": "She",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “She”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «She». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill016",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "Who is he? ___'s my dad.",
             "answer": "He",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “He”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «He». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill017",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "Who is she? ___'s my mum.",
             "answer": "She",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “She”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «She». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill018",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "How old are ___? I'm 5.",
             "answer": "you",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “you”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «you». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           }
         ],
         "writing": [
@@ -1737,19 +2344,25 @@
             "id": "auto_write_01",
             "instruction_ar": "اقرأ واكتب الجملة.",
             "prompt_en": "Who's this woman?",
-            "points": 10
+            "points": 10,
+            "self_check_feedback_en": "Use this checklist: answer the task directly, include the target lesson language, organise the ideas clearly, and review basic accuracy before finishing.",
+            "self_check_feedback_ar": "استعمل قائمة التحقق هذه: أجب عن المطلوب مباشرة، وظّف لغة الدرس المستهدفة، نظّم الأفكار بوضوح، ثم راجع الصحة الأساسية قبل الإنهاء."
           },
           {
             "id": "auto_write_02",
             "instruction_ar": "اقرأ واكتب الجملة.",
             "prompt_en": "Who's this man?",
-            "points": 10
+            "points": 10,
+            "self_check_feedback_en": "Use this checklist: answer the task directly, include the target lesson language, organise the ideas clearly, and review basic accuracy before finishing.",
+            "self_check_feedback_ar": "استعمل قائمة التحقق هذه: أجب عن المطلوب مباشرة، وظّف لغة الدرس المستهدفة، نظّم الأفكار بوضوح، ثم راجع الصحة الأساسية قبل الإنهاء."
           },
           {
             "id": "auto_write_03",
             "instruction_ar": "اقرأ واكتب الجملة.",
             "prompt_en": "Who's this girl?",
-            "points": 10
+            "points": 10,
+            "self_check_feedback_en": "Use this checklist: answer the task directly, include the target lesson language, organise the ideas clearly, and review basic accuracy before finishing.",
+            "self_check_feedback_ar": "استعمل قائمة التحقق هذه: أجب عن المطلوب مباشرة، وظّف لغة الدرس المستهدفة، نظّم الأفكار بوضوح، ثم راجع الصحة الأساسية قبل الإنهاء."
           }
         ]
       },
@@ -1758,8 +2371,70 @@
         "title_ar": "اختبار قصير",
         "total_points": 86
       },
-      "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson07_My_Family_TOOL.json",
-      "schema_version": "teacherat_platform_lesson_v3"
+      "schema_version": "teacherat_platform_lesson_v3",
+      "tool_panels": [
+        {
+          "key": "self_study_start",
+          "title_ar": "مسار التعلّم الذاتي",
+          "title_en": "Self-study path",
+          "lines": [
+            {
+              "label": "Goal",
+              "text": "Use the key language from My Family accurately.",
+              "speak_text": "Use the key language from My Family accurately."
+            },
+            {
+              "label": "Focus",
+              "text": "Work through the lesson in small steps and check each answer after you try it.",
+              "speak_text": "Work through the lesson in small steps and check each answer after you try it."
+            }
+          ]
+        },
+        {
+          "key": "guided_discovery",
+          "title_ar": "تعلّم وطبّق",
+          "title_en": "Learn and apply",
+          "lines": [
+            {
+              "label": "Focus",
+              "text": "Identify the target form and what it means before answering any exercise.",
+              "speak_text": "Identify the target form and what it means before answering any exercise."
+            },
+            {
+              "label": "Apply",
+              "text": "Use the rule in one new controlled example, then compare your form with the lesson pattern.",
+              "speak_text": "Use the rule in one new controlled example, then compare your form with the lesson pattern."
+            },
+            {
+              "label": "Repair",
+              "text": "When an answer is wrong, locate the exact form that breaks the rule and correct only that part.",
+              "speak_text": "When an answer is wrong, locate the exact form that breaks the rule and correct only that part."
+            }
+          ]
+        },
+        {
+          "key": "self_check",
+          "title_ar": "تحقق من إتقانك",
+          "title_en": "Self-check",
+          "lines": [
+            {
+              "label": "Check 1",
+              "text": "Can I choose the correct target form in a new sentence?",
+              "speak_text": "Can I choose the correct target form in a new sentence?"
+            },
+            {
+              "label": "Check 2",
+              "text": "Can I explain why a wrong form does not fit the rule?",
+              "speak_text": "Can I explain why a wrong form does not fit the rule?"
+            },
+            {
+              "label": "Check 3",
+              "text": "Can I produce one correct sentence without copying a model?",
+              "speak_text": "Can I produce one correct sentence without copying a model?"
+            }
+          ]
+        }
+      ]
     },
     {
       "lesson_id": "u1_l8",
@@ -1768,7 +2443,6 @@
       "section_id": null,
       "section_order": null,
       "section_title_en": null,
-      "section_title_ar": null,
       "lesson_title_en": "My Friend and I",
       "lesson_title_ar": "صديقي وأنا",
       "objectives_ar": [
@@ -1890,7 +2564,10 @@
               "Peter"
             ],
             "answer": "Walid",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “Walid”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «Walid». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l8_mcq_002",
@@ -1902,7 +2579,10 @@
               "I living in Algiers."
             ],
             "answer": "I live in Algiers.",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “I live in Algiers.”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «I live in Algiers.». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l8_mcq_003",
@@ -1914,7 +2594,10 @@
               "ArAbic"
             ],
             "answer": "Arabic",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “Arabic”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «Arabic». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l8_mcq_004",
@@ -1926,7 +2609,10 @@
               "Paris"
             ],
             "answer": "London",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “London”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «London». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l8_mcq_005",
@@ -1938,7 +2624,10 @@
               "Arabic"
             ],
             "answer": "English",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “English”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «English». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l8_mcq_006",
@@ -1950,7 +2639,10 @@
               "He living"
             ],
             "answer": "He lives",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “He lives”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «He lives». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_mcq_01",
@@ -1963,7 +2655,10 @@
               "يعيش / يسكن"
             ],
             "answer": "صديق",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “صديق”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «صديق». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_en_01",
@@ -1976,7 +2671,10 @@
               "lives"
             ],
             "answer": "friend",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the response that best fits the situation and language of this lesson.",
+            "self_check_feedback_en": "The correct choice is “friend”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «friend». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           }
         ],
         "matching": [
@@ -1985,56 +2683,80 @@
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "friend",
             "right_ar": "صديق",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “friend” with “صديق”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «friend» مع «صديق». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_02",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "friends",
             "right_ar": "أصدقاء",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “friends” with “أصدقاء”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «friends» مع «أصدقاء». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_03",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "live",
             "right_ar": "يعيش / أسكن",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “live” with “يعيش / أسكن”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «live» مع «يعيش / أسكن». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_04",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "lives",
             "right_ar": "يعيش / يسكن",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “lives” with “يعيش / يسكن”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «lives» مع «يعيش / يسكن». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_05",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "speak",
             "right_ar": "أتحدث / يتحدث بصيغة I",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “speak” with “أتحدث / يتحدث بصيغة I”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «speak» مع «أتحدث / يتحدث بصيغة I». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_06",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "speaks",
             "right_ar": "يتحدث بصيغة he/she",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “speaks” with “يتحدث بصيغة he/she”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «speaks» مع «يتحدث بصيغة he/she». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_07",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "Algiers",
             "right_ar": "الجزائر العاصمة",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “Algiers” with “الجزائر العاصمة”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «Algiers» مع «الجزائر العاصمة». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_08",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "London",
             "right_ar": "لندن",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each expression with the meaning or situation where it is used.",
+            "self_check_feedback_en": "Match “London” with “لندن”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «London» مع «لندن». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           }
         ],
         "true_false": [
@@ -2044,7 +2766,10 @@
             "sentence_en": "Walid lives in Algiers.",
             "answer": true,
             "points": 1,
-            "question_ar": "Walid lives in Algiers."
+            "question_ar": "يعيش وليد في الجزائر العاصمة.",
+            "instruction_en": "Decide using the lesson rule or text, then check your answer.",
+            "self_check_feedback_en": "Expected answer: “True”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «True». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "u1_l8_tf_002",
@@ -2052,7 +2777,10 @@
             "sentence_en": "Walid speaks only English.",
             "answer": false,
             "points": 1,
-            "question_ar": "Walid speaks only English."
+            "question_ar": "يتحدث وليد الإنجليزية فقط.",
+            "instruction_en": "Decide using the lesson rule or text, then check your answer.",
+            "self_check_feedback_en": "Expected answer: “False”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «False». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "u1_l8_tf_003",
@@ -2060,7 +2788,10 @@
             "sentence_en": "Peter lives in London.",
             "answer": true,
             "points": 1,
-            "question_ar": "Peter lives in London."
+            "question_ar": "يعيش بيتر في لندن.",
+            "instruction_en": "Decide using the lesson rule or text, then check your answer.",
+            "self_check_feedback_en": "Expected answer: “True”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «True». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "u1_l8_tf_004",
@@ -2068,7 +2799,10 @@
             "sentence_en": "Peter speaks French.",
             "answer": false,
             "points": 1,
-            "question_ar": "Peter speaks French."
+            "question_ar": "يتحدث بيتر الفرنسية.",
+            "instruction_en": "Decide using the lesson rule or text, then check your answer.",
+            "self_check_feedback_en": "Expected answer: “False”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «False». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           }
         ],
         "fill_blanks": [
@@ -2077,35 +2811,50 @@
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "I ___ in Algiers.",
             "answer": "live",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “live”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «live». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill014",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "He ___ in London.",
             "answer": "lives",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “lives”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «lives». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill015",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "I ___ English.",
             "answer": "speak",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “speak”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «speak». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill016",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "He ___ English.",
             "answer": "speaks",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “speaks”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «speaks». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill017",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "This is my ___.",
             "answer": "friend",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the expression so it communicates the lesson meaning correctly.",
+            "self_check_feedback_en": "Expected answer: “friend”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «friend». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           }
         ],
         "writing": []
@@ -2115,8 +2864,65 @@
         "title_ar": "اختبار قصير",
         "total_points": 85
       },
-      "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson08_My_Friend_and_I_TOOL.json",
-      "schema_version": "teacherat_platform_lesson_v3"
+      "schema_version": "teacherat_platform_lesson_v3",
+      "tool_panels": [
+        {
+          "key": "self_study_start",
+          "title_ar": "مسار التعلّم الذاتي",
+          "title_en": "Self-study path",
+          "lines": [
+            {
+              "label": "Goal",
+              "text": "Use the key language from My Friend and I accurately.",
+              "speak_text": "Use the key language from My Friend and I accurately."
+            },
+            {
+              "label": "Focus",
+              "text": "Work through the lesson in small steps and check each answer after you try it.",
+              "speak_text": "Work through the lesson in small steps and check each answer after you try it."
+            }
+          ]
+        },
+        {
+          "key": "guided_discovery",
+          "title_ar": "تعلّم وطبّق",
+          "title_en": "Learn and apply",
+          "lines": [
+            {
+              "label": "Understand",
+              "text": "Connect the key language to the meaning or function required in this lesson.",
+              "speak_text": "Connect the key language to the meaning or function required in this lesson."
+            },
+            {
+              "label": "Practise",
+              "text": "Answer a controlled task without looking at the model first.",
+              "speak_text": "Answer a controlled task without looking at the model first."
+            }
+          ]
+        },
+        {
+          "key": "self_check",
+          "title_ar": "تحقق من إتقانك",
+          "title_en": "Self-check",
+          "lines": [
+            {
+              "label": "Check 1",
+              "text": "Can I recognise when to use the target language?",
+              "speak_text": "Can I recognise when to use the target language?"
+            },
+            {
+              "label": "Check 2",
+              "text": "Can I complete a new example accurately?",
+              "speak_text": "Can I complete a new example accurately?"
+            },
+            {
+              "label": "Check 3",
+              "text": "Can I use the target language independently in a short response?",
+              "speak_text": "Can I use the target language independently in a short response?"
+            }
+          ]
+        }
+      ]
     },
     {
       "lesson_id": "u1_l9",
@@ -2125,7 +2931,6 @@
       "section_id": null,
       "section_order": null,
       "section_title_en": null,
-      "section_title_ar": null,
       "lesson_title_en": "My Phonics",
       "lesson_title_ar": "الصوتيات – صوت i القصير",
       "objectives_ar": [
@@ -2189,7 +2994,10 @@
               "a"
             ],
             "answer": "i",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the sound or spelling pattern that matches the pronunciation target.",
+            "self_check_feedback_en": "The correct choice is “i”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «i». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l9_mcq_002",
@@ -2201,7 +3009,10 @@
               "cat"
             ],
             "answer": "six",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the sound or spelling pattern that matches the pronunciation target.",
+            "self_check_feedback_en": "The correct choice is “six”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «six». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l9_mcq_003",
@@ -2213,7 +3024,10 @@
               "saster"
             ],
             "answer": "sister",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the sound or spelling pattern that matches the pronunciation target.",
+            "self_check_feedback_en": "The correct choice is “sister”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «sister». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l9_mcq_004",
@@ -2225,7 +3039,10 @@
               "sister"
             ],
             "answer": "English",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the sound or spelling pattern that matches the pronunciation target.",
+            "self_check_feedback_en": "The correct choice is “English”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «English». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_mcq_01",
@@ -2238,7 +3055,10 @@
               "اللغة الإنجليزية"
             ],
             "answer": "ستة",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the sound or spelling pattern that matches the pronunciation target.",
+            "self_check_feedback_en": "The correct choice is “ستة”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «ستة». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_en_01",
@@ -2251,7 +3071,10 @@
               "English"
             ],
             "answer": "six",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the sound or spelling pattern that matches the pronunciation target.",
+            "self_check_feedback_en": "The correct choice is “six”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «six». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_mcq_02",
@@ -2264,7 +3087,10 @@
               "اللغة الإنجليزية"
             ],
             "answer": "استمع",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the sound or spelling pattern that matches the pronunciation target.",
+            "self_check_feedback_en": "The correct choice is “استمع”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «استمع». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "auto_vocab_en_02",
@@ -2277,7 +3103,10 @@
               "English"
             ],
             "answer": "listen",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Choose the sound or spelling pattern that matches the pronunciation target.",
+            "self_check_feedback_en": "The correct choice is “listen”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «listen». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           }
         ],
         "matching": [
@@ -2286,28 +3115,40 @@
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "six",
             "right_ar": "ستة",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each word with its target sound or pronunciation pattern.",
+            "self_check_feedback_en": "Match “six” with “ستة”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «six» مع «ستة». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_02",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "listen",
             "right_ar": "استمع",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each word with its target sound or pronunciation pattern.",
+            "self_check_feedback_en": "Match “listen” with “استمع”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «listen» مع «استمع». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_03",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "sister",
             "right_ar": "أخت",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each word with its target sound or pronunciation pattern.",
+            "self_check_feedback_en": "Match “sister” with “أخت”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «sister» مع «أخت». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           },
           {
             "id": "auto_match_04",
             "instruction_ar": "طابق الكلمة بمعناها الصحيح.",
             "left_en": "English",
             "right_ar": "اللغة الإنجليزية",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Match each word with its target sound or pronunciation pattern.",
+            "self_check_feedback_en": "Match “English” with “اللغة الإنجليزية”. Recheck the lesson relation between the two items before moving on.",
+            "self_check_feedback_ar": "طابق «English» مع «اللغة الإنجليزية». راجع العلاقة بين العنصرين في الدرس قبل الانتقال."
           }
         ],
         "true_false": [
@@ -2317,7 +3158,10 @@
             "sentence_en": "The word six has the short i sound.",
             "answer": true,
             "points": 1,
-            "question_ar": "هل تحتوي كلمة six على صوت i القصير؟"
+            "question_ar": "هل تحتوي كلمة six على صوت i القصير؟",
+            "instruction_en": "Decide using the lesson rule or text, then check your answer.",
+            "self_check_feedback_en": "Expected answer: “True”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «True». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "u1_l9_tf_002",
@@ -2325,7 +3169,10 @@
             "sentence_en": "The word sister has the short i sound.",
             "answer": true,
             "points": 1,
-            "question_ar": "هل تحتوي كلمة sister على صوت i القصير؟"
+            "question_ar": "هل تحتوي كلمة sister على صوت i القصير؟",
+            "instruction_en": "Decide using the lesson rule or text, then check your answer.",
+            "self_check_feedback_en": "Expected answer: “True”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «True». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "u1_l9_tf_003",
@@ -2333,7 +3180,10 @@
             "sentence_en": "The word sun has the short i sound.",
             "answer": false,
             "points": 1,
-            "question_ar": "هل تحتوي كلمة sun على صوت i القصير؟"
+            "question_ar": "هل تحتوي كلمة sun على صوت i القصير؟",
+            "instruction_en": "Decide using the lesson rule or text, then check your answer.",
+            "self_check_feedback_en": "Expected answer: “False”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «False». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "u1_l9_tf_004",
@@ -2341,7 +3191,10 @@
             "sentence_en": "The word listen has the short i sound.",
             "answer": true,
             "points": 1,
-            "question_ar": "هل تحتوي كلمة listen على صوت i القصير؟"
+            "question_ar": "هل تحتوي كلمة listen على صوت i القصير؟",
+            "instruction_en": "Decide using the lesson rule or text, then check your answer.",
+            "self_check_feedback_en": "Expected answer: “True”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «True». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           }
         ],
         "fill_blanks": [
@@ -2350,28 +3203,40 @@
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "s_x",
             "answer": "six",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the pronunciation model using the target sound or spelling pattern.",
+            "self_check_feedback_en": "Expected answer: “six”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «six». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill010",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "l_sten",
             "answer": "listen",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the pronunciation model using the target sound or spelling pattern.",
+            "self_check_feedback_en": "Expected answer: “listen”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «listen». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill011",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "s_ster",
             "answer": "sister",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the pronunciation model using the target sound or spelling pattern.",
+            "self_check_feedback_en": "Expected answer: “sister”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «sister». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           },
           {
             "id": "gen_fill012",
             "instruction_ar": "أكمل الفراغ بالكلمة المناسبة.",
             "sentence_en": "Engl_sh",
             "answer": "English",
-            "points": 5
+            "points": 5,
+            "instruction_en": "Complete the pronunciation model using the target sound or spelling pattern.",
+            "self_check_feedback_en": "Expected answer: “English”. Check it against the exact information or language pattern used in this lesson.",
+            "self_check_feedback_ar": "الإجابة المتوقعة: «English». تحقق منها بالرجوع إلى المعلومة أو النمط اللغوي المستهدف في هذا الدرس."
           }
         ],
         "writing": []
@@ -2381,7 +3246,6 @@
         "title_ar": "اختبار قصير",
         "total_points": 68
       },
-      "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson09_My_Phonics_Short_I_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",
       "lesson_extension": {
         "title_ar": "تثبيت الدرس",
@@ -2416,7 +3280,70 @@
             "instruction_ar": "اختر كلمة أو جملة من الدرس واقرأها بصوت واضح."
           }
         ]
-      }
+      },
+      "tool_panels": [
+        {
+          "key": "self_study_start",
+          "title_ar": "مسار التعلّم الذاتي",
+          "title_en": "Self-study path",
+          "lines": [
+            {
+              "label": "Goal",
+              "text": "Use the key language from My Phonics accurately.",
+              "speak_text": "Use the key language from My Phonics accurately."
+            },
+            {
+              "label": "Focus",
+              "text": "Work through the lesson in small steps and check each answer after you try it.",
+              "speak_text": "Work through the lesson in small steps and check each answer after you try it."
+            }
+          ]
+        },
+        {
+          "key": "guided_discovery",
+          "title_ar": "تعلّم وطبّق",
+          "title_en": "Learn and apply",
+          "lines": [
+            {
+              "label": "Hear",
+              "text": "Listen to the target sound or pattern in several lesson examples.",
+              "speak_text": "Listen to the target sound or pattern in several lesson examples."
+            },
+            {
+              "label": "Compare",
+              "text": "Compare the examples and identify what changes in the pronunciation.",
+              "speak_text": "Compare the examples and identify what changes in the pronunciation."
+            },
+            {
+              "label": "Classify",
+              "text": "Sort new lesson words by the sound or pronunciation pattern, then say them aloud.",
+              "speak_text": "Sort new lesson words by the sound or pronunciation pattern, then say them aloud."
+            }
+          ]
+        },
+        {
+          "key": "self_check",
+          "title_ar": "تحقق من إتقانك",
+          "title_en": "Self-check",
+          "lines": [
+            {
+              "label": "Check 1",
+              "text": "Can I recognise the target sound or pattern when I hear it?",
+              "speak_text": "Can I recognise the target sound or pattern when I hear it?"
+            },
+            {
+              "label": "Check 2",
+              "text": "Can I classify a new word using the pronunciation rule?",
+              "speak_text": "Can I classify a new word using the pronunciation rule?"
+            },
+            {
+              "label": "Check 3",
+              "text": "Can I pronounce the lesson examples clearly and consistently?",
+              "speak_text": "Can I pronounce the lesson examples clearly and consistently?"
+            }
+          ]
+        }
+      ]
     },
     {
       "lesson_id": "u1_l10",
@@ -2425,7 +3352,6 @@
       "section_id": null,
       "section_order": null,
       "section_title_en": null,
-      "section_title_ar": null,
       "lesson_title_en": "My Handwriting",
       "lesson_title_ar": "الكتابة بخط اليد",
       "objectives_ar": [
@@ -2478,7 +3404,10 @@
               "l"
             ],
             "answer": "i",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the sentence or connector that best supports clear, correct writing.",
+            "self_check_feedback_en": "The correct choice is “i”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «i». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l10_mcq_002",
@@ -2490,7 +3419,10 @@
               "T"
             ],
             "answer": "J",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the sentence or connector that best supports clear, correct writing.",
+            "self_check_feedback_en": "The correct choice is “J”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «J». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l10_mcq_003",
@@ -2502,7 +3434,10 @@
               "U"
             ],
             "answer": "t",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the sentence or connector that best supports clear, correct writing.",
+            "self_check_feedback_en": "The correct choice is “t”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «t». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           },
           {
             "id": "u1_l10_mcq_004",
@@ -2514,7 +3449,10 @@
               "U"
             ],
             "answer": "U",
-            "points": 1
+            "points": 1,
+            "instruction_en": "Choose the sentence or connector that best supports clear, correct writing.",
+            "self_check_feedback_en": "The correct choice is “U”. Compare it with the lesson rule or model and identify why the other choices do not fit.",
+            "self_check_feedback_ar": "الاختيار الصحيح هو «U». قارنه بقاعدة الدرس أو نموذجه وحدد لماذا لا تناسب الاختيارات الأخرى."
           }
         ],
         "matching": [],
@@ -2527,7 +3465,6 @@
         "title_ar": "اختبار قصير",
         "total_points": 4
       },
-      "source_tool_file": "educational_tool/Unit_01/3AP_Unit1_Lesson10_My_Handwriting_TOOL.json",
       "schema_version": "teacherat_platform_lesson_v3",
       "lesson_extension": {
         "title_ar": "تثبيت الدرس",
@@ -2562,7 +3499,70 @@
             "instruction_ar": "اختر كلمة أو جملة من الدرس واقرأها بصوت واضح."
           }
         ]
-      }
+      },
+      "tool_panels": [
+        {
+          "key": "self_study_start",
+          "title_ar": "مسار التعلّم الذاتي",
+          "title_en": "Self-study path",
+          "lines": [
+            {
+              "label": "Goal",
+              "text": "Use the key language from My Handwriting accurately.",
+              "speak_text": "Use the key language from My Handwriting accurately."
+            },
+            {
+              "label": "Focus",
+              "text": "Work through the lesson in small steps and check each answer after you try it.",
+              "speak_text": "Work through the lesson in small steps and check each answer after you try it."
+            }
+          ]
+        },
+        {
+          "key": "guided_discovery",
+          "title_ar": "تعلّم وطبّق",
+          "title_en": "Learn and apply",
+          "lines": [
+            {
+              "label": "Model",
+              "text": "Identify how the model is organised and which target expressions make it clear.",
+              "speak_text": "Identify how the model is organised and which target expressions make it clear."
+            },
+            {
+              "label": "Plan",
+              "text": "Put the ideas in a logical order before writing complete sentences.",
+              "speak_text": "Put the ideas in a logical order before writing complete sentences."
+            },
+            {
+              "label": "Review",
+              "text": "Check target language, sentence order, capitals and punctuation before finishing.",
+              "speak_text": "Check target language, sentence order, capitals and punctuation before finishing."
+            }
+          ]
+        },
+        {
+          "key": "self_check",
+          "title_ar": "تحقق من إتقانك",
+          "title_en": "Self-check",
+          "lines": [
+            {
+              "label": "Check 1",
+              "text": "Can I organise the required ideas before I write?",
+              "speak_text": "Can I organise the required ideas before I write?"
+            },
+            {
+              "label": "Check 2",
+              "text": "Can I use the target language without copying the model sentence by sentence?",
+              "speak_text": "Can I use the target language without copying the model sentence by sentence?"
+            },
+            {
+              "label": "Check 3",
+              "text": "Can I revise my text for clarity and basic accuracy?",
+              "speak_text": "Can I revise my text for clarity and basic accuracy?"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

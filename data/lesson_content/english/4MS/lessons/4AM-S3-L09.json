@@ -17,7 +17,6 @@
     "sequence_or_unit": {
       "id": "seq3",
       "order": 3,
-      "title_ar": "",
       "title_en": "Me, My Community and Citizenship"
     },
     "section": null,
@@ -26,7 +25,6 @@
       "number": 9,
       "number_in_section": 9,
       "title": "Likes, Dislikes and Hobbies",
-      "title_ar": "",
       "canonical_title": "Likes, Dislikes and Hobbies"
     }
   },
@@ -34,13 +32,6 @@
     "Talk about preferences and hobbies."
   ],
   "content_blocks": [
-    {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
-      "text_en": "Today you will study: Likes, Dislikes and Hobbies."
-    },
     {
       "type": "vocabulary",
       "title_ar": "المفردات",
@@ -98,6 +89,35 @@
       "items": [
         {
           "text_en": "I enjoy reading.",
+          "speakable": true,
+          "meaning_ar": "أستمتع بالقراءة."
+        },
+        {
+          "text_en": "She loves playing chess.",
+          "speakable": true,
+          "meaning_ar": "هي تحب لعب الشطرنج."
+        },
+        {
+          "text_en": "They prefer walking to school.",
+          "speakable": true,
+          "meaning_ar": "هم يفضلون الذهاب إلى المدرسة مشيًا."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "I enjoy reading. She loves playing chess. They prefer walking to school. A good citizen respects others. Our community can solve problems together.",
+      "text_ar": "أستمتع بالقراءة. هي تحب لعب الشطرنج. هم يفضلون الذهاب إلى المدرسة مشيًا. المواطن الصالح يحترم الآخرين. يمكن لمجتمعنا أن يحل المشكلات معًا."
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "I enjoy reading.",
           "speakable": true
         },
         {
@@ -111,48 +131,15 @@
       ]
     },
     {
-      "type": "reading",
-      "title_ar": "القراءة والفهم",
-      "title_en": "Reading",
-      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
-      "text_en": "I enjoy reading. She loves playing chess. They prefer walking to school. A good citizen respects others. Our community can solve problems together.",
-      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
-    },
-    {
-      "type": "listening",
-      "title_ar": "الاستماع",
-      "title_en": "Listening",
-      "items": [
-        {
-          "text_en": "I enjoy reading.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "She loves playing chess.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "They prefer walking to school.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        }
-      ],
-      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
-    },
-    {
       "type": "speaking",
       "title_ar": "التعبير الشفهي",
       "title_en": "Speaking",
-      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
       "prompt_en": "Share your view about hobbies and support it with reasons."
     },
     {
       "type": "writing",
       "title_ar": "الكتابة",
       "title_en": "Writing",
-      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
       "prompt_en": "Write a structured response about hobbies."
     },
     {
@@ -169,19 +156,6 @@
         "interact",
         "interpret",
         "produce"
-      ]
-    },
-    {
-      "type": "summary",
-      "title_ar": "خلاصة الدرس",
-      "title_en": "Lesson Summary",
-      "items": [
-        {
-          "text": "I can talk about preferences and hobbies."
-        },
-        {
-          "text": "I can use the key language for likes, dislikes and hobbies."
-        }
       ]
     }
   ],

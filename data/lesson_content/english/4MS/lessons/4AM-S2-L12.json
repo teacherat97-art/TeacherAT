@@ -17,7 +17,6 @@
     "sequence_or_unit": {
       "id": "seq2",
       "order": 2,
-      "title_ar": "",
       "title_en": "Me, My Personality and Life Experiences"
     },
     "section": null,
@@ -26,7 +25,6 @@
       "number": 12,
       "number_in_section": 12,
       "title": "Pronunciation 2 — -ed Endings",
-      "title_ar": "",
       "canonical_title": "Pronunciation 2 — -ed Endings"
     }
   },
@@ -35,16 +33,9 @@
   ],
   "content_blocks": [
     {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
-      "text_en": "Today you will study: Pronunciation 2 — -ed Endings."
-    },
-    {
       "type": "vocabulary",
-      "title_ar": "المفردات",
-      "title_en": "Vocabulary",
+      "title_ar": "مفردات داعمة للنطق",
+      "title_en": "Vocabulary for Pronunciation",
       "items": [
         {
           "word": "wanted",
@@ -76,85 +67,8 @@
           "example_en": "He worked hard.",
           "speakable": true
         }
-      ]
-    },
-    {
-      "type": "grammar",
-      "title_ar": "القاعدة / التركيز اللغوي",
-      "title_en": "Grammar / Language Focus",
-      "topic": "-ed pronunciation /t/ /d/ /ɪd/",
-      "explanation_en": "Use the target language to express the lesson meaning accurately. Notice the model sentences, identify the pattern, and reuse it in a new context."
-    },
-    {
-      "type": "structures",
-      "title_ar": "التراكيب والنماذج",
-      "title_en": "Structures & Models",
-      "items": [
-        {
-          "text_en": "Read the model carefully.",
-          "speakable": true
-        },
-        {
-          "text_en": "Notice how form and meaning work together.",
-          "speakable": true
-        },
-        {
-          "text_en": "Use the same pattern with your own information.",
-          "speakable": true
-        }
-      ]
-    },
-    {
-      "type": "reading",
-      "title_ar": "القراءة والفهم",
-      "title_en": "Reading",
-      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
-      "text_en": "Read the model carefully. Notice how form and meaning work together. Use the same pattern with your own information. I wanted to learn. She helped me.",
-      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
-    },
-    {
-      "type": "listening",
-      "title_ar": "الاستماع",
-      "title_en": "Listening",
-      "items": [
-        {
-          "text_en": "Read the model carefully.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "Notice how form and meaning work together.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "Use the same pattern with your own information.",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        }
       ],
-      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
-    },
-    {
-      "type": "speaking",
-      "title_ar": "التعبير الشفهي",
-      "title_en": "Speaking",
-      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
-      "prompt_en": "Talk for one minute about past verbs."
-    },
-    {
-      "type": "writing",
-      "title_ar": "الكتابة",
-      "title_en": "Writing",
-      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
-      "prompt_en": "Write a coherent paragraph about past verbs."
-    },
-    {
-      "type": "pronunciation",
-      "title_ar": "النطق",
-      "title_en": "Pronunciation",
-      "text_en": "{'focus': '-ed endings', 'explanation': 'Regular past -ed is pronounced /t/ after most voiceless sounds, /d/ after most voiced sounds and vowels, and /ɪd/ after /t/ or /d/.', 'examples': ['worked /t/', 'played /d/', 'wanted /ɪd/']}",
-      "speakable": true
+      "role": "lesson_support"
     },
     {
       "type": "skills",
@@ -178,12 +92,53 @@
       "title_en": "Lesson Summary",
       "items": [
         {
-          "text": "I can discriminate and pronounce the three -ed endings correctly."
-        },
-        {
-          "text": "I can use the key language for pronunciation 2 — -ed endings."
+          "text": "الخلاصة: يثبت الدرس النمط الصوتي المستهدف في «Pronunciation 2 — -ed Endings» من خلال أمثلة مرتبطة مباشرة بالدرس."
         }
       ]
+    },
+    {
+      "type": "pronunciation",
+      "title_ar": "النطق",
+      "title_en": "Pronunciation Focus",
+      "focus_en": "-ed endings",
+      "explanation_en": "Regular past -ed is pronounced /t/ after most voiceless sounds, /d/ after most voiced sounds and vowels, and /ɪd/ after /t/ or /d/.",
+      "examples": [
+        {
+          "text_en": "worked: /t/",
+          "speakable": true
+        },
+        {
+          "text_en": "played: /d/",
+          "speakable": true
+        },
+        {
+          "text_en": "wanted: /ɪd/",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع والنطق",
+      "title_en": "Listen and Pronounce",
+      "items": [
+        {
+          "text_en": "Say worked, played and wanted. Listen to the three different -ed endings: /t/, /d/ and /ɪd/.",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "title_ar": "تدريب شفهي",
+      "title_en": "Oral Practice",
+      "prompt_en": "Pronounce the target examples clearly, then identify or describe the sound pattern in each one."
+    },
+    {
+      "type": "writing",
+      "title_ar": "تثبيت كتابي",
+      "title_en": "Written Reinforcement",
+      "prompt_en": "Write the target examples in groups according to the pronunciation pattern, then use selected words in short sentences when appropriate."
     }
   ],
   "lesson_links": {

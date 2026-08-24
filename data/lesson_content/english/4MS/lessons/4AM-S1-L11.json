@@ -17,7 +17,6 @@
     "sequence_or_unit": {
       "id": "seq1",
       "order": 1,
-      "title_ar": "",
       "title_en": "Me, Universal Landmarks and Outstanding Figures in History, Literature and Arts"
     },
     "section": null,
@@ -26,7 +25,6 @@
       "number": 11,
       "number_in_section": 11,
       "title": "Questions about Historic Tourist Attractions",
-      "title_ar": "",
       "canonical_title": "Questions about Historic Tourist Attractions"
     }
   },
@@ -34,13 +32,6 @@
     "Ask and answer Wh- and yes/no questions to obtain information about historic attractions."
   ],
   "content_blocks": [
-    {
-      "type": "introduction",
-      "title_ar": "ابدأ الدرس",
-      "title_en": "Start Here",
-      "text_ar": "اقرأ الهدف والمفردات أولًا، ثم راجع القاعدة والنماذج واستعملها في القراءة والاستماع والتعبير.",
-      "text_en": "Today you will study: Questions about Historic Tourist Attractions."
-    },
     {
       "type": "vocabulary",
       "title_ar": "المفردات",
@@ -92,6 +83,35 @@
       "items": [
         {
           "text_en": "Where did they build the monument?",
+          "speakable": true,
+          "meaning_ar": "أين بنوا المعلم؟"
+        },
+        {
+          "text_en": "When did the writer publish the novel?",
+          "speakable": true,
+          "meaning_ar": "متى نشر الكاتب الرواية؟"
+        },
+        {
+          "text_en": "Who designed the building?",
+          "speakable": true,
+          "meaning_ar": "من صمّم المبنى؟"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "Where did they build the monument? When did the writer publish the novel? Who designed the building? When was it built? Where is it located?",
+      "text_ar": "أين بنوا المعلم؟ متى نشر الكاتب الرواية؟ من صمّم المبنى؟ متى بُني؟ أين يقع؟"
+    },
+    {
+      "type": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "items": [
+        {
+          "text_en": "Where did they build the monument?",
           "speakable": true
         },
         {
@@ -105,48 +125,15 @@
       ]
     },
     {
-      "type": "reading",
-      "title_ar": "القراءة والفهم",
-      "title_en": "Reading",
-      "instruction_ar": "اقرأ النص القصير ولاحظ كيف تُستعمل لغة الدرس.",
-      "text_en": "Where did they build the monument? When did the writer publish the novel? Who designed the building? When was it built? Where is it located?",
-      "focus_en": "use a level-appropriate text aligned with the lesson objective and target language."
-    },
-    {
-      "type": "listening",
-      "title_ar": "الاستماع",
-      "title_en": "Listening",
-      "items": [
-        {
-          "text_en": "Where did they build the monument?",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "When did the writer publish the novel?",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        },
-        {
-          "text_en": "Who designed the building?",
-          "instruction": "استمع ثم أعد.",
-          "speakable": true
-        }
-      ],
-      "focus_en": "use a TTS-ready spoken text aligned with the lesson objective."
-    },
-    {
       "type": "speaking",
       "title_ar": "التعبير الشفهي",
       "title_en": "Speaking",
-      "instruction_ar": "استعمل لغة الدرس شفهيًا وفق المطلوب.",
       "prompt_en": "Interview a partner about a historic attraction."
     },
     {
       "type": "writing",
       "title_ar": "الكتابة",
       "title_en": "Writing",
-      "instruction_ar": "اكتب باستعمال مفردات وتراكيب هذا الدرس فقط.",
       "prompt_en": "Write six questions and answers about a landmark."
     },
     {
@@ -163,19 +150,6 @@
         "interact",
         "interpret",
         "produce"
-      ]
-    },
-    {
-      "type": "summary",
-      "title_ar": "خلاصة الدرس",
-      "title_en": "Lesson Summary",
-      "items": [
-        {
-          "text": "I can ask and answer Wh- and yes/no questions to obtain information about historic attractions."
-        },
-        {
-          "text": "I can use the key language for questions about historic tourist attractions."
-        }
       ]
     }
   ],
