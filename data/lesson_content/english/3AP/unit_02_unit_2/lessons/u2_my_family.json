@@ -1,0 +1,99 @@
+{
+  "schema_version": "teacherat_lesson_content_v1",
+  "platform": "TeacherAT",
+  "resource_type": "lesson_content",
+  "curriculum": {
+    "country": "Algeria",
+    "subject": "English",
+    "subject_id": "english",
+    "level": "3AP",
+    "level_name_ar": "السنة الثالثة ابتدائي",
+    "level_name_en": "Third Year Primary",
+    "term": {
+      "id": "term1",
+      "number": 1,
+      "title_ar": "الفصل",
+      "title_en": null
+    },
+    "sequence_or_unit": {
+      "id": "u2_unit_2",
+      "order": 2,
+      "title_ar": "Unit 2",
+      "title_en": "Unit 2"
+    },
+    "section": {
+      "id": "u2_unit_2_s1",
+      "order": 1,
+      "title_en": "Generated section"
+    },
+    "lesson": {
+      "id": "u2_my_family",
+      "number": 1,
+      "number_in_section": 1,
+      "title": "My Family",
+      "title_ar": "My Family",
+      "canonical_title": "My Family"
+    }
+  },
+  "objectives": [
+    "Learn grammar"
+  ],
+  "content_blocks": [
+    {
+      "type": "vocabulary",
+      "title_ar": "المفردات",
+      "title_en": "Vocabulary",
+      "items": [
+        {
+          "word": "family",
+          "meaning_ar": "family",
+          "speakable": true
+        },
+        {
+          "word": "home",
+          "meaning_ar": "home",
+          "speakable": true
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title_ar": "القراءة والفهم",
+      "title_en": "Reading",
+      "text_en": "Hello world",
+      "speakable": true
+    },
+    {
+      "type": "summary",
+      "title_ar": "الخلاصة",
+      "title_en": "Summary",
+      "items": [
+        {
+          "text": "Learn grammar"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "type": "quiz",
+      "question": "Q?"
+    }
+  ],
+  "lesson_links": {
+    "educational_tool": {
+      "available": true,
+      "grade_id": "3AP",
+      "subject_id": "english",
+      "term_id": "term1",
+      "unit_id": "u2_unit_2",
+      "lesson_id": "u2_my_family"
+    },
+    "educational_games": {
+      "available": true,
+      "grade_id": "3AP",
+      "subject_id": "english",
+      "lesson_id": "u2_my_family"
+    }
+  }
+}
