@@ -65,17 +65,27 @@
           <label>السنة / المستوى</label>
           <select name="grade" id="grade" required>
             <option value="">اختر المستوى</option>
-            <option value="3AP">3AP</option>
-            <option value="4AP">4AP</option>
-            <option value="5AP">5AP</option>
-            <option value="1MS">1MS</option>
-            <option value="2MS">2MS</option>
-            <option value="3MS">3MS</option>
-            <option value="4MS">4MS</option>
-            <option value="1AS">1AS</option>
-            <option value="2AS">2AS</option>
-            <option value="3AS">3AS</option>
+            <option value="3AP">السنة الثالثة ابتدائي (3AP)</option>
+            <option value="4AP">السنة الرابعة ابتدائي (4AP)</option>
+            <option value="5AP">السنة الخامسة ابتدائي (5AP)</option>
+            <option value="1MS">السنة الأولى متوسط (1MS)</option>
+            <option value="2MS">السنة الثانية متوسط (2MS)</option>
+            <option value="3MS">السنة الثالثة متوسط (3MS)</option>
+            <option value="4MS">السنة الرابعة متوسط (4MS)</option>
+            <option value="1AS">السنة الأولى ثانوي (1AS)</option>
+            <option value="2AS">السنة الثانية ثانوي (2AS)</option>
+            <option value="3AS">السنة الثالثة ثانوي (3AS)</option>
           </select>
+        </div>
+
+        <div>
+          <label>رقم الوحدة (Unit Number)</label>
+          <input type="number" name="unit_number" id="unit_number" min="1" value="1" required>
+        </div>
+
+        <div>
+          <label>عنوان الدرس (Lesson Title)</label>
+          <input type="text" name="lesson_title" id="lesson_title" placeholder="مثال: My Family" required>
         </div>
 
         <div>
@@ -269,9 +279,11 @@
       const term = formData.get('term') || 'term1';
       const subject = formData.get('subject') || 'english';
       const stream = stage === 'secondary' ? (formData.get('stream') || 'general') : null;
+      const unitNumber = Number(formData.get('unit_number')) || 1;
+      const lessonTitleInput = normalizeText(formData.get('lesson_title'));
       const rawText = normalizeText(contentInput.value) || 'عنوان: درس جديد\nأهداف: تطوير مهارات القراءة والفهم.\nمحتوى: شرح الدرس مع أمثلة وتطبيقات عملية.\nمفردات: lesson, topic, example.';
 
-      const lessonTitle = extractTitle(rawText);
+      const lessonTitle = lessonTitleInput || extractTitle(rawText);
       const objectives = extractObjectives(rawText);
       const content = extractContentBlocks(rawText);
       const vocabulary = extractVocabulary(rawText);
@@ -284,7 +296,10 @@
         "subject_id": subject,
         "term_id": term,
         "stream": stream,
-        "lesson_id": `${subject}-${grade}-${term}`.toLowerCase(),
+        "unit_number": unitNumber,
+        "lesson_title": lessonTitle,
+        "unit_title": `Unit ${unitNumber}`,
+        "lesson_id": `u${unitNumber}_${lessonTitle.replace(/[^a-zA-Z0-9]+/g, '_').replace(/^_+|_+$/g, '').toLowerCase() || 'lesson'}`,
         "title": lessonTitle,
         "summary": content[0] || 'درس تعليمي جديد.',
         "objectives": objectives,
@@ -394,7 +409,8 @@
       })
       .then(async function (response) {
         const data = await response.json().catch(function () { return {}; });
-        if (!response.ok || !data.ok) {
+        const isSuccess = response.ok && (data.ok || data.status === 'success');
+        if (!isSuccess) {
           throw new Error(data.error || 'فشل حفظ الدرس على السيرفر.');
         }
         updatePreview();

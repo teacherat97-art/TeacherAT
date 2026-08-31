@@ -19,7 +19,7 @@ from werkzeug.utils import secure_filename
 from sqlalchemy import text, or_
 from itsdangerous import URLSafeTimedSerializer, BadSignature, SignatureExpired
 
-from flask import Flask, render_template, request, redirect, url_for, send_file, abort, session
+from flask import Flask, render_template, request, redirect, url_for, send_file, abort, session, jsonify
 from flask_login import LoginManager, current_user, login_required, login_user, logout_user
 
 from models import db, User, StudentProfile, TeacherProfile, Course, Enrollment, ZoomMeeting, SubscriptionRequest, ContentGrade, ContentStream, ContentSubject, ContentTerm, ContentUnit, ContentLesson, LessonFile, ContentDeletionRequest, PasswordResetRequest, BoardItem, AccessRule, AccessUsage, PreservedLessonEntitlement, EducationalAccessRequest
@@ -295,6 +295,29 @@ def _lesson_builder_title_from_text(value: Any) -> str:
     return first_line[:120].strip() or "درس جديد"
 
 
+def _slugify_filename(value: Any, fallback: str = "lesson") -> str:
+    raw = str(value or "").strip()
+    candidate = raw or fallback
+    candidate = candidate.replace("ـ", " ")
+    candidate = re.sub(r"[^\w\s-]+", " ", candidate, flags=re.UNICODE)
+    candidate = re.sub(r"\s+", " ", candidate).strip()
+    candidate = candidate.replace(" ", "_")
+    candidate = re.sub(r"_+", "_", candidate)
+    return (candidate or fallback).lower()[:80]
+
+
+def _coerce_unit_number(value: Any) -> int:
+    if value is None or value == "":
+        return 1
+    if isinstance(value, (int, float)):
+        return max(1, int(value))
+    text = str(value).strip()
+    if not text:
+        return 1
+    match = re.search(r"(\d+)", text)
+    return max(1, int(match.group(1))) if match else 1
+
+
 def _lesson_builder_grade_meta(grade_id: str) -> Dict[str, str]:
     normalized = normalize_student_grade(grade_id)
     meta = CANONICAL_GRADE_META.get(normalized, {})
@@ -315,15 +338,48 @@ def persist_lesson_builder_payload(payload: Dict[str, Any]) -> Dict[str, Any]:
     tool_payload = payload.get("tool") or {}
     games_payload = payload.get("games") or {}
     grade_id = normalize_student_grade(str(lesson_payload.get("grade_id") or payload.get("grade_id") or "3AP"))
-    lesson_id = str(lesson_payload.get("lesson_id") or payload.get("lesson_id") or "generated_lesson").strip() or "generated_lesson"
-    title = str(lesson_payload.get("title") or _lesson_builder_title_from_text(lesson_payload.get("summary") or payload.get("raw_text") or "درس جديد")).strip() or "درس جديد"
-    title_ar = str(lesson_payload.get("title_ar") or lesson_payload.get("title") or title).strip() or title
-    term_id = str(lesson_payload.get("term_id") or "term1")
-    unit_id = str(lesson_payload.get("unit_id") or "generated_unit")
+    term_id = str(lesson_payload.get("term_id") or payload.get("term_id") or "term1")
+
+    unit_number = _coerce_unit_number(
+        lesson_payload.get("unit_number")
+        or payload.get("unit_number")
+        or lesson_payload.get("unit_id")
+        or payload.get("unit_id")
+        or 1
+    )
+
+    title = str(
+        lesson_payload.get("lesson_title")
+        or payload.get("lesson_title")
+        or lesson_payload.get("title")
+        or payload.get("title")
+        or _lesson_builder_title_from_text(lesson_payload.get("summary") or payload.get("raw_text") or "درس جديد")
+    ).strip() or "درس جديد"
+    title_ar = str(lesson_payload.get("title_ar") or lesson_payload.get("title_ar") or lesson_payload.get("title") or payload.get("title_ar") or title).strip() or title
+
+    unit_title = str(
+        lesson_payload.get("unit_title")
+        or payload.get("unit_title")
+        or lesson_payload.get("unit_name")
+        or payload.get("unit_name")
+        or f"Unit {unit_number}"
+    ).strip() or f"Unit {unit_number}"
+
+    unit_slug = _slugify_filename(unit_title, f"unit_{unit_number}")
+    lesson_slug = _slugify_filename(title, f"lesson_{unit_number}")
+    lesson_id = str(
+        lesson_payload.get("lesson_id")
+        or payload.get("lesson_id")
+        or f"u{unit_number}_{lesson_slug}"
+    ).strip() or f"u{unit_number}_{lesson_slug}"
+    unit_id = str(lesson_payload.get("unit_id") or payload.get("unit_id") or f"u{unit_number}_{unit_slug}").strip() or f"u{unit_number}_{unit_slug}"
+    unit_folder_name = f"unit_{unit_number:02d}_{unit_slug}"
 
     target_dir = LESSON_CONTENT_DIR / grade_id
     target_dir.mkdir(parents=True, exist_ok=True)
-    lesson_dir = target_dir / "lessons"
+    unit_dir = target_dir / unit_folder_name
+    unit_dir.mkdir(parents=True, exist_ok=True)
+    lesson_dir = unit_dir / "lessons"
     lesson_dir.mkdir(parents=True, exist_ok=True)
 
     content_items = list(lesson_payload.get("content") or [])
@@ -380,7 +436,7 @@ def persist_lesson_builder_payload(payload: Dict[str, Any]) -> Dict[str, Any]:
             "level_name_ar": _lesson_builder_grade_meta(grade_id)["name_ar"],
             "level_name_en": _lesson_builder_grade_meta(grade_id)["name_en"],
             "term": {"id": term_id, "number": int(str(term_id).replace("term", "") or 1), "title_ar": "الفصل", "title_en": None},
-            "sequence_or_unit": {"id": unit_id, "order": 1, "title_ar": unit_id, "title_en": unit_id},
+            "sequence_or_unit": {"id": unit_id, "order": unit_number, "title_ar": unit_title, "title_en": unit_title},
             "section": {"id": f"{unit_id}_s1", "order": 1, "title_en": "Generated section"},
             "lesson": {
                 "id": lesson_id,
@@ -446,9 +502,9 @@ def persist_lesson_builder_payload(payload: Dict[str, Any]) -> Dict[str, Any]:
     if unit_entry is None:
         unit_entry = {
             "unit_id": unit_id,
-            "unit_order": len(units) + 1,
-            "title_ar": unit_id,
-            "title_en": unit_id,
+            "unit_order": unit_number,
+            "title_ar": unit_title,
+            "title_en": unit_title,
             "lessons": [],
         }
         units.append(unit_entry)
@@ -472,7 +528,7 @@ def persist_lesson_builder_payload(payload: Dict[str, Any]) -> Dict[str, Any]:
         json.dump(index_payload, file, ensure_ascii=False, indent=2)
         file.write("\n")
 
-    generated_dir = BASE_DIR / "data" / "generated" / "lesson_builder" / grade_id
+    generated_dir = BASE_DIR / "data" / "generated" / "lesson_builder" / grade_id / unit_folder_name
     generated_dir.mkdir(parents=True, exist_ok=True)
     if tool_payload:
         with (generated_dir / f"{lesson_id}_tool.json").open("w", encoding="utf-8") as file:
@@ -485,10 +541,15 @@ def persist_lesson_builder_payload(payload: Dict[str, Any]) -> Dict[str, Any]:
 
     return {
         "ok": True,
+        "status": "success",
         "grade_id": grade_id,
+        "unit_number": unit_number,
+        "unit_id": unit_id,
+        "title": title,
         "lesson_id": lesson_id,
         "lesson_file": str(lesson_path.relative_to(BASE_DIR)),
         "index_file": str(index_path.relative_to(BASE_DIR)),
+        "unit_folder": str(unit_dir.relative_to(BASE_DIR)),
     }
 
 
@@ -2325,10 +2386,10 @@ def admin_lesson_builder_save():
 
     try:
         result = persist_lesson_builder_payload(payload)
-        return jsonify({"ok": True, "message": "تم حفظ الدرس في السيرفر مباشرة وتحديثه في المنصة.", **result})
+        return jsonify({"ok": True, "status": "success", "message": "تم حفظ الدرس في السيرفر مباشرة وتحديثه في المنصة.", **result})
     except Exception as exc:  # pragma: no cover - safety fallback for runtime storage errors
         logger.exception("Lesson Builder server-side save failed")
-        return jsonify({"ok": False, "error": str(exc)}), 500
+        return jsonify({"ok": False, "status": "error", "error": str(exc)}), 500
 
 
 @app.route("/healthz")
