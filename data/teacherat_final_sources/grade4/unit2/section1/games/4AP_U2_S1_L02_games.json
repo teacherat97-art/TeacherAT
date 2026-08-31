@@ -1,0 +1,77 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Two",
+  "unit": "Unit 2",
+  "section": "Section One",
+  "theme": "School",
+  "language": "English",
+  "design_principle": "Each lesson must independently power both the educational tool and the educational games.",
+  "lesson_number": 2,
+  "lesson_title": "Phonics – Long /uː/ and Short /ʊ/",
+  "purpose": "Educational games content definition",
+  "learning_targets": [
+    "Hear and distinguish the long /uː/ sound and the short /ʊ/ sound.",
+    "Recognize familiar words containing the same vowel sound as school or good.",
+    "Sort words by sound rather than by spelling.",
+    "Read familiar target words accurately."
+  ],
+  "allowed_vocabulary": [
+    "school",
+    "classroom",
+    "computer room",
+    "library",
+    "ruler",
+    "swimming pool",
+    "glue",
+    "book",
+    "look",
+    "foot",
+    "bus",
+    "scissors"
+  ],
+  "allowed_language_patterns": [
+    "school → long /uː/",
+    "ruler → long /uː/",
+    "swimming pool → long /uː/",
+    "glue → long /uː/",
+    "good → short /ʊ/",
+    "book → short /ʊ/",
+    "look → short /ʊ/",
+    "foot → short /ʊ/"
+  ],
+  "games": [
+    {
+      "type": "sound_sort",
+      "title": "Long or Short?",
+      "instruction": "Sort each word into /uː/ or /ʊ/."
+    },
+    {
+      "type": "sound_match",
+      "title": "Same Sound",
+      "instruction": "Choose the word with the same vowel sound as the model word."
+    },
+    {
+      "type": "odd_one_out",
+      "title": "Which Sound Is Different?",
+      "instruction": "Find the word with a different target vowel sound."
+    },
+    {
+      "type": "word_reading",
+      "title": "Read the Word",
+      "instruction": "Identify the target sound in each familiar word."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "recognition and direct matching",
+    "medium": "sorting, completion or sentence choice",
+    "hard": "sentence construction or short reading comprehension"
+  },
+  "generation_rules": [
+    "Use only this lesson's declared content plus previously learned prerequisite language.",
+    "Do not introduce future core content.",
+    "Each game item must have one clear expected answer.",
+    "Give corrective feedback after errors.",
+    "For phonics, judge by sound category rather than spelling similarity."
+  ]
+}

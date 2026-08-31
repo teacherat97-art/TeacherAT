@@ -1,0 +1,156 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "curriculum": "Algerian Second Generation",
+  "term": 1,
+  "unit_id": "u1",
+  "unit_order": 1,
+  "unit_title_en": "Jobs, Occupations and Hobbies",
+  "lesson_id": "u1_l4",
+  "lesson_order": 4,
+  "lesson_title_en": "I Read and Understand",
+  "content_source": "paired_tool_file",
+  "rules": {
+    "shuffle": true,
+    "immediate_feedback": true,
+    "save_best_score": true,
+    "no_out_of_lesson_content": true
+  },
+  "paired_tool_file": "tool/TeacherAT_5AP_U1_L04_I_Read_and_Understand_tool.json",
+  "game_sets": [
+    {
+      "game_id": "u1_l4_reading_quiz",
+      "game_type": "multiple_choice",
+      "questions": [
+        {
+          "q": "What is Karim's job?",
+          "options": [
+            "carpenter",
+            "mechanic",
+            "builder"
+          ],
+          "answer": "carpenter"
+        },
+        {
+          "q": "How old is Karim?",
+          "options": [
+            "27",
+            "37",
+            "47"
+          ],
+          "answer": "37"
+        },
+        {
+          "q": "Where does Karim work?",
+          "options": [
+            "workshop",
+            "garage",
+            "hospital"
+          ],
+          "answer": "workshop"
+        },
+        {
+          "q": "What does he make?",
+          "options": [
+            "tables and chairs",
+            "books",
+            "cars"
+          ],
+          "answer": "tables and chairs"
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l4_fix_mistakes",
+      "game_type": "error_correction",
+      "wrong_sentences": [
+        {
+          "wrong": "Karim is a painter.",
+          "correct": "Karim is a carpenter."
+        },
+        {
+          "wrong": "He works in a garage.",
+          "correct": "He works in a workshop."
+        },
+        {
+          "wrong": "He makes books.",
+          "correct": "He makes tables and chairs."
+        },
+        {
+          "wrong": "He hates his job.",
+          "correct": "He loves his job."
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l4_what_where",
+      "game_type": "speed_choice",
+      "rounds": [
+        {
+          "prompt": "_____ is your father's job?",
+          "options": [
+            "What",
+            "Where"
+          ],
+          "answer": "What"
+        },
+        {
+          "prompt": "_____ does he work?",
+          "options": [
+            "What",
+            "Where"
+          ],
+          "answer": "Where"
+        },
+        {
+          "prompt": "_____ do you make?",
+          "options": [
+            "What",
+            "Where"
+          ],
+          "answer": "What"
+        },
+        {
+          "prompt": "_____ do you work?",
+          "options": [
+            "What",
+            "Where"
+          ],
+          "answer": "Where"
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l4_dialogue",
+      "game_type": "dialogue_completion",
+      "rounds": [
+        {
+          "prompt": "What's your job?",
+          "answer": "I am a carpenter."
+        },
+        {
+          "prompt": "What do you make?",
+          "answer": "I make tables and chairs."
+        },
+        {
+          "prompt": "Where do you work?",
+          "answer": "I work in a workshop."
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l4_final_order",
+      "game_type": "sentence_order",
+      "tokens": [
+        "My father",
+        "a journalist",
+        "is",
+        "at",
+        "a TV station",
+        "."
+      ],
+      "answer": "My father is a journalist at a TV station."
+    }
+  ]
+}

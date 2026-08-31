@@ -1,0 +1,399 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 2,
+  "unit": {
+    "unit_id": "u4",
+    "unit_order": 4,
+    "title_en": "My Playtime",
+    "title_ar": "وقت اللعب"
+  },
+  "lesson": {
+    "lesson_id": "u4_l1",
+    "lesson_order": 1,
+    "title_en": "My Favourite Toys",
+    "title_ar": "ألعابي المفضلة",
+    "source": {
+      "type": "official_textbook",
+      "verified_from_uploaded_pages": true
+    }
+  },
+  "objectives_ar": [
+    "يتعرف التلميذ على مفردات الألعاب الظاهرة في الدرس.",
+    "يسأل عن اللعبة المفضلة باستعمال: What's your favourite toy?",
+    "يجيب بجملة بسيطة من النمط: It's a ...",
+    "يربط الكلمة بالصورة وبالنطق.",
+    "يميز بين car و doll و kite في أنشطة تفاعلية قصيرة."
+  ],
+  "core_vocabulary": [
+    {
+      "word": "car",
+      "meaning_ar": "سيارة لعبة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "car",
+        "lang": "en-GB",
+        "rate": 0.78,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "doll",
+      "meaning_ar": "دمية",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "doll",
+        "lang": "en-GB",
+        "rate": 0.78,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "kite",
+      "meaning_ar": "طائرة ورقية",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "kite",
+        "lang": "en-GB",
+        "rate": 0.78,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    }
+  ],
+  "core_language": {
+    "question": {
+      "text_en": "What's your favourite toy?",
+      "meaning_ar": "ما لعبتك المفضلة؟",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "What's your favourite toy?",
+        "lang": "en-GB",
+        "rate": 0.75,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    "answer_pattern": {
+      "text_en": "It's a ...",
+      "meaning_ar": "إنها ...",
+      "examples": [
+        {
+          "text_en": "It's a car.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "It's a car.",
+            "lang": "en-GB",
+            "rate": 0.78,
+            "show_play_button": true,
+            "allow_replay": true
+          }
+        },
+        {
+          "text_en": "It's a doll.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "It's a doll.",
+            "lang": "en-GB",
+            "rate": 0.78,
+            "show_play_button": true,
+            "allow_replay": true
+          }
+        },
+        {
+          "text_en": "It's a kite.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "It's a kite.",
+            "lang": "en-GB",
+            "rate": 0.78,
+            "show_play_button": true,
+            "allow_replay": true
+          }
+        }
+      ]
+    }
+  },
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "picture_vocabulary",
+      "title_ar": "تعرّف على الألعاب"
+    },
+    {
+      "stage": 2,
+      "type": "listen_repeat",
+      "title_ar": "استمع وكرر",
+      "audio_required": true
+    },
+    {
+      "stage": 3,
+      "type": "question_answer",
+      "title_ar": "اسأل وأجب"
+    },
+    {
+      "stage": 4,
+      "type": "picture_word_match",
+      "title_ar": "طابق الكلمة بالصورة"
+    },
+    {
+      "stage": 5,
+      "type": "listen_choose",
+      "title_ar": "استمع واختر",
+      "audio_required": true
+    },
+    {
+      "stage": 6,
+      "type": "sentence_builder",
+      "title_ar": "كوّن الجملة"
+    },
+    {
+      "stage": 7,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "picture_word_match": {
+      "interaction": "two_column_click_match",
+      "left": [
+        "car",
+        "doll",
+        "kite"
+      ],
+      "right": [
+        "picture:kite",
+        "picture:car",
+        "picture:doll"
+      ],
+      "answers": {
+        "car": "picture:car",
+        "doll": "picture:doll",
+        "kite": "picture:kite"
+      },
+      "shuffle_right": true,
+      "draw_lines": true,
+      "lock_correct_pair": true
+    },
+    "choose_word": [
+      {
+        "id": "u4_l1_choose_001",
+        "context": "picture:car",
+        "options": [
+          "car",
+          "doll",
+          "kite"
+        ],
+        "answer": "car",
+        "points": 1
+      },
+      {
+        "id": "u4_l1_choose_002",
+        "context": "picture:doll",
+        "options": [
+          "kite",
+          "doll",
+          "car"
+        ],
+        "answer": "doll",
+        "points": 1
+      },
+      {
+        "id": "u4_l1_choose_003",
+        "context": "picture:kite",
+        "options": [
+          "doll",
+          "car",
+          "kite"
+        ],
+        "answer": "kite",
+        "points": 1
+      }
+    ],
+    "complete_answer": [
+      {
+        "id": "u4_l1_answer_001",
+        "prompt": "What's your favourite toy?",
+        "context": "picture:car",
+        "options": [
+          "It's a car.",
+          "It's a doll.",
+          "It's a kite."
+        ],
+        "answer": "It's a car.",
+        "points": 1
+      },
+      {
+        "id": "u4_l1_answer_002",
+        "prompt": "What's your favourite toy?",
+        "context": "picture:doll",
+        "options": [
+          "It's a kite.",
+          "It's a doll.",
+          "It's a car."
+        ],
+        "answer": "It's a doll.",
+        "points": 1
+      },
+      {
+        "id": "u4_l1_answer_003",
+        "prompt": "What's your favourite toy?",
+        "context": "picture:kite",
+        "options": [
+          "It's a car.",
+          "It's a kite.",
+          "It's a doll."
+        ],
+        "answer": "It's a kite.",
+        "points": 1
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "u4_l1_listen_001",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "car",
+          "lang": "en-GB",
+          "rate": 0.72,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "car",
+          "doll",
+          "kite"
+        ],
+        "answer": "car",
+        "points": 1
+      },
+      {
+        "id": "u4_l1_listen_002",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "doll",
+          "lang": "en-GB",
+          "rate": 0.72,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "kite",
+          "doll",
+          "car"
+        ],
+        "answer": "doll",
+        "points": 1
+      },
+      {
+        "id": "u4_l1_listen_003",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "kite",
+          "lang": "en-GB",
+          "rate": 0.72,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "doll",
+          "car",
+          "kite"
+        ],
+        "answer": "kite",
+        "points": 1
+      }
+    ],
+    "sentence_builder": [
+      {
+        "id": "u4_l1_build_001",
+        "tokens": [
+          "It's",
+          "a",
+          "car."
+        ],
+        "answer": "It's a car.",
+        "points": 1
+      },
+      {
+        "id": "u4_l1_build_002",
+        "tokens": [
+          "It's",
+          "a",
+          "doll."
+        ],
+        "answer": "It's a doll.",
+        "points": 1
+      },
+      {
+        "id": "u4_l1_build_003",
+        "tokens": [
+          "It's",
+          "a",
+          "kite."
+        ],
+        "answer": "It's a kite.",
+        "points": 1
+      },
+      {
+        "id": "u4_l1_build_004",
+        "tokens": [
+          "What's",
+          "your",
+          "favourite",
+          "toy?"
+        ],
+        "answer": "What's your favourite toy?",
+        "points": 1
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u4_l1_quiz_001",
+    "title_ar": "اختبر نفسك – My Favourite Toys",
+    "question_count": 8,
+    "score_out_of": 8,
+    "passing_score": 5,
+    "randomize": true,
+    "sources": [
+      "picture_word_match",
+      "choose_word",
+      "complete_answer",
+      "listen_and_choose",
+      "sentence_builder"
+    ],
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "audio_policy": {
+    "enabled": true,
+    "fallback": "browser_tts",
+    "lang": "en-GB",
+    "allow_replay": true,
+    "rule": "كل كلمة ونشاط استماع يحتوي زر تشغيل صوت فعّال."
+  },
+  "curriculum_guard": {
+    "strict_to_uploaded_textbook_content": true,
+    "allowed_vocabulary": [
+      "car",
+      "doll",
+      "kite"
+    ],
+    "allowed_question": "What's your favourite toy?",
+    "allowed_answer_pattern": "It's a ...",
+    "avoid_unseen_toys": true
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u3",
+  "lesson_id": "u3_l5",
+  "lesson_title_en": "My Handwriting – n, p, r",
+  "games": [
+    {
+      "game_id": "u3_l5_game_001",
+      "type": "case_match",
+      "title_ar": "الصغير والكبير",
+      "pairs": [
+        [
+          "n",
+          "N"
+        ],
+        [
+          "p",
+          "P"
+        ],
+        [
+          "r",
+          "R"
+        ]
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u3_l5_game_002",
+      "type": "letter_hunt",
+      "title_ar": "ابحث عن الحرف",
+      "rounds": [
+        {
+          "target": "n",
+          "items": [
+            "m",
+            "n",
+            "h",
+            "r"
+          ],
+          "answer": "n"
+        },
+        {
+          "target": "p",
+          "items": [
+            "b",
+            "q",
+            "p",
+            "r"
+          ],
+          "answer": "p"
+        },
+        {
+          "target": "r",
+          "items": [
+            "n",
+            "p",
+            "r",
+            "h"
+          ],
+          "answer": "r"
+        },
+        {
+          "target": "N",
+          "items": [
+            "M",
+            "N",
+            "H",
+            "R"
+          ],
+          "answer": "N"
+        },
+        {
+          "target": "P",
+          "items": [
+            "B",
+            "R",
+            "P",
+            "N"
+          ],
+          "answer": "P"
+        },
+        {
+          "target": "R",
+          "items": [
+            "P",
+            "N",
+            "B",
+            "R"
+          ],
+          "answer": "R"
+        }
+      ]
+    },
+    {
+      "game_id": "u3_l5_game_003",
+      "type": "visual_trace",
+      "title_ar": "تتبّع الحرف",
+      "letters": [
+        "n",
+        "p",
+        "r",
+        "N",
+        "P",
+        "R"
+      ],
+      "interaction": "finger_or_pointer_path",
+      "score_rule": "completion"
+    },
+    {
+      "game_id": "u3_l5_game_004",
+      "type": "case_sort",
+      "title_ar": "صغير أم كبير؟",
+      "buckets": [
+        "small",
+        "BIG"
+      ],
+      "items": [
+        "n",
+        "P",
+        "r",
+        "N",
+        "p",
+        "R"
+      ],
+      "answers": {
+        "n": "small",
+        "P": "BIG",
+        "r": "small",
+        "N": "BIG",
+        "p": "small",
+        "R": "BIG"
+      }
+    },
+    {
+      "game_id": "u3_l5_game_005",
+      "type": "copy_pattern",
+      "title_ar": "أكمل النمط",
+      "rounds": [
+        {
+          "pattern": [
+            "n",
+            "n",
+            "?"
+          ],
+          "options": [
+            "n",
+            "p",
+            "r"
+          ],
+          "answer": "n"
+        },
+        {
+          "pattern": [
+            "p",
+            "p",
+            "?"
+          ],
+          "options": [
+            "r",
+            "n",
+            "p"
+          ],
+          "answer": "p"
+        },
+        {
+          "pattern": [
+            "r",
+            "r",
+            "?"
+          ],
+          "options": [
+            "p",
+            "r",
+            "n"
+          ],
+          "answer": "r"
+        },
+        {
+          "pattern": [
+            "N",
+            "N",
+            "?"
+          ],
+          "options": [
+            "P",
+            "R",
+            "N"
+          ],
+          "answer": "N"
+        },
+        {
+          "pattern": [
+            "P",
+            "P",
+            "?"
+          ],
+          "options": [
+            "R",
+            "N",
+            "P"
+          ],
+          "answer": "P"
+        },
+        {
+          "pattern": [
+            "R",
+            "R",
+            "?"
+          ],
+          "options": [
+            "N",
+            "R",
+            "P"
+          ],
+          "answer": "R"
+        }
+      ]
+    },
+    {
+      "game_id": "u3_l5_game_006",
+      "type": "listen_and_tap_letter",
+      "title_ar": "استمع واضغط على الحرف",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "N",
+            "lang": "en-GB",
+            "rate": 0.75,
+            "show_play_button": true
+          },
+          "options": [
+            "N",
+            "P",
+            "R"
+          ],
+          "answer": "N"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "P",
+            "lang": "en-GB",
+            "rate": 0.75,
+            "show_play_button": true
+          },
+          "options": [
+            "R",
+            "P",
+            "N"
+          ],
+          "answer": "P"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "R",
+            "lang": "en-GB",
+            "rate": 0.75,
+            "show_play_button": true
+          },
+          "options": [
+            "P",
+            "N",
+            "R"
+          ],
+          "answer": "R"
+        }
+      ]
+    }
+  ],
+  "game_policy": {
+    "handwriting_simulation": true,
+    "use_only_target_letters": true,
+    "immediate_feedback": true,
+    "shuffle_where_possible": true,
+    "note_ar": "الألعاب تحاكي أهداف handwriting ولا تستبدل التدريب الحقيقي بالقلم والورق."
+  }
+}

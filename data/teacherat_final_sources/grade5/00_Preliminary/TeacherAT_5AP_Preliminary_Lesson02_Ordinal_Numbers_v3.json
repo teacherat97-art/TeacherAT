@@ -1,0 +1,435 @@
+{
+  "schema_version": "teacherat_interactive_lesson_v3",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "preliminary",
+  "unit_order": 0,
+  "unit_title_en": "Back to School",
+  "unit_title_ar": "العودة إلى المدرسة",
+  "lessons": [
+    {
+      "lesson_id": "pre_l2",
+      "lesson_order": 2,
+      "lesson_title_en": "Ordinal Numbers",
+      "lesson_title_ar": "الأعداد الترتيبية",
+      "source": {
+        "type": "official_textbook",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      "objectives_ar": [
+        "يتعرف التلميذ على الأعداد الترتيبية من الأول إلى العاشر.",
+        "يربط First–Tenth بالرموز 1st–10th.",
+        "يرتب الأشخاص أو الأشياء باستعمال الأعداد الترتيبية.",
+        "يكمل الكلمات الناقصة في أسماء الأعداد الترتيبية."
+      ],
+      "core_explanation": [
+        {
+          "en": "1st = first, 2nd = second, 3rd = third",
+          "ar": "للأول والثاني والثالث صيغ خاصة."
+        },
+        {
+          "en": "4th–10th",
+          "ar": "تستعمل الأعداد الترتيبية لتحديد ترتيب شخص أو شيء في صف أو سباق."
+        }
+      ],
+      "ordinal_numbers": [
+        {
+          "number": 1,
+          "word_en": "first",
+          "short_form": "1st",
+          "meaning_ar": "الأول",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "first",
+            "lang": "en-US",
+            "rate": 0.78,
+            "show_play_button": true
+          }
+        },
+        {
+          "number": 2,
+          "word_en": "second",
+          "short_form": "2nd",
+          "meaning_ar": "الثاني",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "second",
+            "lang": "en-US",
+            "rate": 0.78,
+            "show_play_button": true
+          }
+        },
+        {
+          "number": 3,
+          "word_en": "third",
+          "short_form": "3rd",
+          "meaning_ar": "الثالث",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "third",
+            "lang": "en-US",
+            "rate": 0.78,
+            "show_play_button": true
+          }
+        },
+        {
+          "number": 4,
+          "word_en": "fourth",
+          "short_form": "4th",
+          "meaning_ar": "الرابع",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "fourth",
+            "lang": "en-US",
+            "rate": 0.78,
+            "show_play_button": true
+          }
+        },
+        {
+          "number": 5,
+          "word_en": "fifth",
+          "short_form": "5th",
+          "meaning_ar": "الخامس",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "fifth",
+            "lang": "en-US",
+            "rate": 0.78,
+            "show_play_button": true
+          }
+        },
+        {
+          "number": 6,
+          "word_en": "sixth",
+          "short_form": "6th",
+          "meaning_ar": "السادس",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "sixth",
+            "lang": "en-US",
+            "rate": 0.78,
+            "show_play_button": true
+          }
+        },
+        {
+          "number": 7,
+          "word_en": "seventh",
+          "short_form": "7th",
+          "meaning_ar": "السابع",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "seventh",
+            "lang": "en-US",
+            "rate": 0.78,
+            "show_play_button": true
+          }
+        },
+        {
+          "number": 8,
+          "word_en": "eighth",
+          "short_form": "8th",
+          "meaning_ar": "الثامن",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "eighth",
+            "lang": "en-US",
+            "rate": 0.78,
+            "show_play_button": true
+          }
+        },
+        {
+          "number": 9,
+          "word_en": "ninth",
+          "short_form": "9th",
+          "meaning_ar": "التاسع",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "ninth",
+            "lang": "en-US",
+            "rate": 0.78,
+            "show_play_button": true
+          }
+        },
+        {
+          "number": 10,
+          "word_en": "tenth",
+          "short_form": "10th",
+          "meaning_ar": "العاشر",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "tenth",
+            "lang": "en-US",
+            "rate": 0.78,
+            "show_play_button": true
+          }
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "mcq01",
+            "question_en": "Which is 1st?",
+            "options": [
+              "first",
+              "second",
+              "third"
+            ],
+            "answer": "first"
+          },
+          {
+            "id": "mcq02",
+            "question_en": "Which is 5th?",
+            "options": [
+              "fifth",
+              "fourth",
+              "sixth"
+            ],
+            "answer": "fifth"
+          },
+          {
+            "id": "mcq03",
+            "question_en": "Which short form means 'eighth'?",
+            "options": [
+              "8th",
+              "7th",
+              "9th"
+            ],
+            "answer": "8th"
+          }
+        ],
+        "matching": [
+          {
+            "id": "match01",
+            "instruction_ar": "طابق العدد الترتيبي مع الكلمة.",
+            "interaction": "two_column_click_match",
+            "left": [
+              {
+                "id": "l1",
+                "text": "1st"
+              },
+              {
+                "id": "l2",
+                "text": "2nd"
+              },
+              {
+                "id": "l3",
+                "text": "3rd"
+              },
+              {
+                "id": "l4",
+                "text": "4th"
+              },
+              {
+                "id": "l5",
+                "text": "5th"
+              },
+              {
+                "id": "l6",
+                "text": "6th"
+              }
+            ],
+            "right": [
+              {
+                "id": "r1",
+                "text": "first"
+              },
+              {
+                "id": "r2",
+                "text": "second"
+              },
+              {
+                "id": "r3",
+                "text": "third"
+              },
+              {
+                "id": "r4",
+                "text": "fourth"
+              },
+              {
+                "id": "r5",
+                "text": "fifth"
+              },
+              {
+                "id": "r6",
+                "text": "sixth"
+              }
+            ],
+            "pairs": [
+              {
+                "left_id": "l1",
+                "right_id": "r1"
+              },
+              {
+                "left_id": "l2",
+                "right_id": "r2"
+              },
+              {
+                "left_id": "l3",
+                "right_id": "r3"
+              },
+              {
+                "left_id": "l4",
+                "right_id": "r4"
+              },
+              {
+                "left_id": "l5",
+                "right_id": "r5"
+              },
+              {
+                "left_id": "l6",
+                "right_id": "r6"
+              }
+            ],
+            "shuffle_right": true,
+            "draw_lines": true,
+            "lock_correct_pair": true
+          }
+        ],
+        "fill_blanks": [
+          {
+            "id": "fill01",
+            "sentence_en": "Fir___",
+            "answer": "st",
+            "accepted": [
+              "st"
+            ]
+          },
+          {
+            "id": "fill02",
+            "sentence_en": "Seco___",
+            "answer": "nd",
+            "accepted": [
+              "nd"
+            ]
+          },
+          {
+            "id": "fill03",
+            "sentence_en": "Thi___",
+            "answer": "rd",
+            "accepted": [
+              "rd"
+            ]
+          },
+          {
+            "id": "fill04",
+            "sentence_en": "Fif___",
+            "answer": "th",
+            "accepted": [
+              "th"
+            ]
+          },
+          {
+            "id": "fill05",
+            "sentence_en": "Nin___",
+            "answer": "th",
+            "accepted": [
+              "th"
+            ]
+          }
+        ],
+        "ordering": [
+          {
+            "id": "order01",
+            "instruction_ar": "رتب الأعداد من الأول إلى الخامس.",
+            "items": [
+              "third",
+              "first",
+              "fifth",
+              "second",
+              "fourth"
+            ],
+            "answer": [
+              "first",
+              "second",
+              "third",
+              "fourth",
+              "fifth"
+            ]
+          }
+        ],
+        "listen_and_choose": [
+          {
+            "id": "listen01",
+            "instruction_ar": "استمع ثم اختر.",
+            "audio": {
+              "enabled": true,
+              "mode": "tts",
+              "text_en": "seventh",
+              "lang": "en-US",
+              "rate": 0.85,
+              "show_play_button": true
+            },
+            "options": [
+              "sixth",
+              "seventh",
+              "eighth"
+            ],
+            "answer": "seventh"
+          }
+        ]
+      },
+      "games": {
+        "source": "lesson_content",
+        "enabled": true,
+        "recommended": [
+          {
+            "game": "ordinal_race",
+            "data_source": "ordinal_numbers",
+            "round_size": 10
+          },
+          {
+            "game": "memory_match",
+            "data_source": "ordinal_numbers",
+            "round_size": 8
+          },
+          {
+            "game": "speed_choice",
+            "data_source": "ordinal_numbers",
+            "round_size": 10
+          },
+          {
+            "game": "listen_and_catch",
+            "data_source": "ordinal_numbers",
+            "audio_required": true,
+            "round_size": 8
+          }
+        ],
+        "rules": {
+          "shuffle": true,
+          "immediate_feedback": true,
+          "allow_replay_audio": true
+        }
+      },
+      "quiz": {
+        "id": "pre_l2_final_quiz",
+        "title_ar": "اختبر نفسك",
+        "question_count": 10,
+        "score_out_of": 10,
+        "passing_score": 6,
+        "randomize": true,
+        "show_corrections_after_submit": true,
+        "save_best_score": true
+      },
+      "audio_policy": {
+        "rule": "Any listening activity must render an enabled play button.",
+        "fallback": "browser_tts",
+        "lang": "en-US",
+        "rate": 0.82
+      }
+    }
+  ]
+}

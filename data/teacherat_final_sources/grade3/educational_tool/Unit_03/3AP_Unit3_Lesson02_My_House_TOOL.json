@@ -1,0 +1,680 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 2,
+  "unit": {
+    "unit_id": "u3",
+    "unit_order": 3,
+    "title_en": "My Home",
+    "title_ar": "منزلي"
+  },
+  "lesson": {
+    "lesson_id": "u3_l2",
+    "lesson_order": 2,
+    "title_en": "My House",
+    "title_ar": "منزلي",
+    "source": {
+      "type": "official_textbook",
+      "pages": [
+        54,
+        55,
+        56
+      ],
+      "verified_from_uploaded_pages": true
+    }
+  },
+  "objectives_ar": [
+    "يصف التلميذ منزلاً بسيطاً ويحدد عدد بعض الغرف باستعمال There is / There are.",
+    "يتعرف على غرف أفراد الأسرة: grandparents' bedroom, parents' bedroom, Maria's bedroom, Riyad's bedroom.",
+    "يستعمل next to و opposite لتحديد موقع غرفة أو شخص.",
+    "يسأل عن المكان باستعمال Where's ...? ويجيب باستعمال It's / He's / She's ... .",
+    "يميز بين house و flat.",
+    "يرتب حروف أسماء بعض الغرف ويقرأها بصورة صحيحة."
+  ],
+  "core_language": {
+    "rooms": [
+      "kitchen",
+      "dining room",
+      "grandparents' bedroom",
+      "parents' bedroom",
+      "Riyad's bedroom",
+      "Maria's bedroom",
+      "garden",
+      "living room",
+      "bathroom"
+    ],
+    "room_words_for_spelling": [
+      "bedroom",
+      "bathroom",
+      "living room",
+      "dining room"
+    ],
+    "home_types": [
+      {
+        "word_en": "flat",
+        "meaning_ar": "شقة"
+      },
+      {
+        "word_en": "house",
+        "meaning_ar": "منزل"
+      }
+    ],
+    "position_words": [
+      {
+        "word_en": "next to",
+        "meaning_ar": "بجانب"
+      },
+      {
+        "word_en": "opposite",
+        "meaning_ar": "مقابل"
+      }
+    ],
+    "question_answer_patterns": [
+      {
+        "question": "Where's the kitchen?",
+        "answer": "It's next to the dining room."
+      },
+      {
+        "question": "Where's she?",
+        "answer_pattern": "She's in the ..."
+      },
+      {
+        "question": "Where's he?",
+        "answer_pattern": "He's in the ..."
+      }
+    ],
+    "there_is_are_review": {
+      "singular": "There is + one + singular noun.",
+      "plural": "There are + number + plural noun."
+    }
+  },
+  "house_plan": {
+    "garden_count": 1,
+    "bedrooms_count": 4,
+    "bathrooms_count": 1,
+    "living_rooms_count": 1,
+    "bedroom_labels": {
+      "1": "grandparents' bedroom",
+      "2": "Riyad's bedroom",
+      "3": "Maria's bedroom",
+      "4": "parents' bedroom"
+    }
+  },
+  "audio_items": [
+    {
+      "id": "u3_l2_audio_001",
+      "text_en": "My house",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "My house",
+        "lang": "en-GB",
+        "rate": 0.8,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u3_l2_audio_002",
+      "text_en": "grandparents' bedroom",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "grandparents' bedroom",
+        "lang": "en-GB",
+        "rate": 0.8,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u3_l2_audio_003",
+      "text_en": "parents' bedroom",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "parents' bedroom",
+        "lang": "en-GB",
+        "rate": 0.8,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u3_l2_audio_004",
+      "text_en": "Riyad's bedroom",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Riyad's bedroom",
+        "lang": "en-GB",
+        "rate": 0.8,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u3_l2_audio_005",
+      "text_en": "Maria's bedroom",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Maria's bedroom",
+        "lang": "en-GB",
+        "rate": 0.8,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u3_l2_audio_006",
+      "text_en": "next to",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "next to",
+        "lang": "en-GB",
+        "rate": 0.8,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u3_l2_audio_007",
+      "text_en": "opposite",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "opposite",
+        "lang": "en-GB",
+        "rate": 0.8,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u3_l2_audio_008",
+      "text_en": "Where's the kitchen?",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Where's the kitchen?",
+        "lang": "en-GB",
+        "rate": 0.8,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u3_l2_audio_009",
+      "text_en": "It's next to the dining room.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "It's next to the dining room.",
+        "lang": "en-GB",
+        "rate": 0.8,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u3_l2_audio_010",
+      "text_en": "Where's she?",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Where's she?",
+        "lang": "en-GB",
+        "rate": 0.8,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u3_l2_audio_011",
+      "text_en": "She's in the bedroom.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "She's in the bedroom.",
+        "lang": "en-GB",
+        "rate": 0.8,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u3_l2_audio_012",
+      "text_en": "Where's he?",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Where's he?",
+        "lang": "en-GB",
+        "rate": 0.8,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u3_l2_audio_013",
+      "text_en": "He's in the bathroom.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "He's in the bathroom.",
+        "lang": "en-GB",
+        "rate": 0.8,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u3_l2_audio_014",
+      "text_en": "flat",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "flat",
+        "lang": "en-GB",
+        "rate": 0.8,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u3_l2_audio_015",
+      "text_en": "house",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "house",
+        "lang": "en-GB",
+        "rate": 0.8,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    }
+  ],
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "house_plan",
+      "title_ar": "اكتشف غرف المنزل"
+    },
+    {
+      "stage": 2,
+      "type": "yes_no",
+      "title_ar": "Yes or No"
+    },
+    {
+      "stage": 3,
+      "type": "bedroom_number_match",
+      "title_ar": "طابق غرفة النوم برقمها"
+    },
+    {
+      "stage": 4,
+      "type": "position_words",
+      "title_ar": "next to / opposite",
+      "audio_required": true
+    },
+    {
+      "stage": 5,
+      "type": "where_is",
+      "title_ar": "Where's ...?"
+    },
+    {
+      "stage": 6,
+      "type": "room_spelling",
+      "title_ar": "رتب الحروف"
+    },
+    {
+      "stage": 7,
+      "type": "code_decode",
+      "title_ar": "فك الشفرة: flat / house"
+    },
+    {
+      "stage": 8,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "yes_no": [
+      {
+        "id": "u3_l2_yesno_001",
+        "sentence_en": "There is one garden in the house.",
+        "answer": "Yes",
+        "points": 1
+      },
+      {
+        "id": "u3_l2_yesno_002",
+        "sentence_en": "There are six bedrooms in the house.",
+        "answer": "No",
+        "points": 1
+      },
+      {
+        "id": "u3_l2_yesno_003",
+        "sentence_en": "There are four bedrooms in the house.",
+        "answer": "Yes",
+        "points": 1
+      },
+      {
+        "id": "u3_l2_yesno_004",
+        "sentence_en": "There are two bathrooms in the house.",
+        "answer": "No",
+        "points": 1
+      },
+      {
+        "id": "u3_l2_yesno_005",
+        "sentence_en": "There is one bathroom in the house.",
+        "answer": "Yes",
+        "points": 1
+      },
+      {
+        "id": "u3_l2_yesno_006",
+        "sentence_en": "There is one living room in the house.",
+        "answer": "Yes",
+        "points": 1
+      }
+    ],
+    "bedroom_number_match": {
+      "interaction": "two_column_click_match",
+      "left": [
+        "grandparents' bedroom",
+        "parents' bedroom",
+        "Maria's bedroom",
+        "Riyad's bedroom"
+      ],
+      "right": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answers": {
+        "grandparents' bedroom": "1",
+        "parents' bedroom": "4",
+        "Maria's bedroom": "3",
+        "Riyad's bedroom": "2"
+      },
+      "shuffle_right": true,
+      "draw_lines": true,
+      "lock_correct_pair": true
+    },
+    "position_words": [
+      {
+        "id": "u3_l2_pos_001",
+        "prompt_ar": "اختر معنى next to.",
+        "options": [
+          "بجانب",
+          "مقابل",
+          "داخل"
+        ],
+        "answer": "بجانب",
+        "points": 1
+      },
+      {
+        "id": "u3_l2_pos_002",
+        "prompt_ar": "اختر معنى opposite.",
+        "options": [
+          "مقابل",
+          "بجانب",
+          "تحت"
+        ],
+        "answer": "مقابل",
+        "points": 1
+      },
+      {
+        "id": "u3_l2_pos_003",
+        "sentence_en": "Mohamed is ___ his friend.",
+        "context": "two boys facing each other",
+        "options": [
+          "opposite",
+          "next to"
+        ],
+        "answer": "opposite",
+        "points": 1
+      },
+      {
+        "id": "u3_l2_pos_004",
+        "sentence_en": "Nabil is ___ his friend.",
+        "context": "two boys standing side by side",
+        "options": [
+          "next to",
+          "opposite"
+        ],
+        "answer": "next to",
+        "points": 1
+      }
+    ],
+    "where_is": [
+      {
+        "id": "u3_l2_where_001",
+        "question": "Where's the kitchen?",
+        "answer": "It's next to the dining room.",
+        "points": 1
+      },
+      {
+        "id": "u3_l2_where_002",
+        "question": "Where's she?",
+        "context": "girl in bedroom",
+        "options": [
+          "She's in the bedroom.",
+          "She's in the living room.",
+          "She's in the kitchen."
+        ],
+        "answer": "She's in the bedroom.",
+        "points": 1
+      },
+      {
+        "id": "u3_l2_where_003",
+        "question": "Where's he?",
+        "context": "boy in bathroom",
+        "options": [
+          "He's in the dining room.",
+          "He's in the bathroom.",
+          "He's in the bedroom."
+        ],
+        "answer": "He's in the bathroom.",
+        "points": 1
+      },
+      {
+        "id": "u3_l2_where_004",
+        "question": "Where's she?",
+        "context": "girl in kitchen",
+        "options": [
+          "She's in the living room.",
+          "She's in the bedroom.",
+          "She's in the kitchen."
+        ],
+        "answer": "She's in the kitchen.",
+        "points": 1
+      }
+    ],
+    "reorder_letters": [
+      {
+        "id": "u3_l2_reorder_001",
+        "letters": [
+          "d",
+          "e",
+          "b",
+          "r",
+          "o",
+          "o",
+          "m"
+        ],
+        "answer": "bedroom",
+        "points": 1
+      },
+      {
+        "id": "u3_l2_reorder_002",
+        "letters": [
+          "t",
+          "h",
+          "a",
+          "b",
+          "r",
+          "o",
+          "o",
+          "m"
+        ],
+        "answer": "bathroom",
+        "points": 1
+      },
+      {
+        "id": "u3_l2_reorder_003",
+        "letters": [
+          "v",
+          "i",
+          "l",
+          "i",
+          "n",
+          "g",
+          "r",
+          "o",
+          "o",
+          "m"
+        ],
+        "answer": "living room",
+        "points": 1
+      },
+      {
+        "id": "u3_l2_reorder_004",
+        "letters": [
+          "n",
+          "i",
+          "d",
+          "i",
+          "n",
+          "g",
+          "r",
+          "o",
+          "o",
+          "m"
+        ],
+        "answer": "dining room",
+        "points": 1
+      }
+    ],
+    "code_decode": {
+      "code": {
+        "1": "a",
+        "2": "e",
+        "3": "f",
+        "4": "h",
+        "5": "l",
+        "6": "o",
+        "7": "s",
+        "8": "t",
+        "9": "u"
+      },
+      "items": [
+        {
+          "id": "u3_l2_code_001",
+          "code_sequence": "3518",
+          "answer": "flat",
+          "points": 1
+        },
+        {
+          "id": "u3_l2_code_002",
+          "code_sequence": "46972",
+          "answer": "house",
+          "points": 1
+        }
+      ]
+    },
+    "listen_and_choose": [
+      {
+        "id": "u3_l2_listen_001",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "next to",
+          "lang": "en-GB",
+          "rate": 0.78,
+          "show_play_button": true
+        },
+        "options": [
+          "next to",
+          "opposite",
+          "in"
+        ],
+        "answer": "next to",
+        "points": 1
+      },
+      {
+        "id": "u3_l2_listen_002",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "opposite",
+          "lang": "en-GB",
+          "rate": 0.78,
+          "show_play_button": true
+        },
+        "options": [
+          "next to",
+          "opposite",
+          "under"
+        ],
+        "answer": "opposite",
+        "points": 1
+      },
+      {
+        "id": "u3_l2_listen_003",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "She's in the bedroom.",
+          "lang": "en-GB",
+          "rate": 0.78,
+          "show_play_button": true
+        },
+        "options": [
+          "She's in the bedroom.",
+          "She's in the kitchen.",
+          "He's in the bathroom."
+        ],
+        "answer": "She's in the bedroom.",
+        "points": 1
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u3_l2_quiz_001",
+    "title_ar": "اختبر نفسك – My House",
+    "question_count": 10,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "sources": [
+      "yes_no",
+      "bedroom_number_match",
+      "position_words",
+      "where_is",
+      "reorder_letters",
+      "code_decode",
+      "listen_and_choose"
+    ],
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "audio_policy": {
+    "enabled": true,
+    "rule": "كل نشاط استماع يحتوي زر تشغيل صوت فعّال، ويمكن إعادة النطق.",
+    "fallback": "browser_tts",
+    "lang": "en-GB",
+    "allow_replay": true
+  },
+  "curriculum_guard": {
+    "strict_to_uploaded_textbook_content": true,
+    "allowed_position_words": [
+      "next to",
+      "opposite"
+    ],
+    "note_ar": "لم تُضف حروف مكان أخرى خارج next to و opposite في هذا الدرس، مع الإبقاء على in داخل تراكيب Where's he/she? الموجودة في الصفحة."
+  }
+}

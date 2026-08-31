@@ -1,0 +1,53 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "preliminary",
+  "unit_order": 0,
+  "unit_title_en": "Preliminary Lessons",
+  "unit_title_ar": "دروس تمهيدية",
+  "lesson_id": "pre_l1",
+  "lesson_order": 1,
+  "lesson_title_en": "Book Instructions",
+  "lesson_title_ar": "تعليمات الكتاب",
+  "games": {
+    "source": "lesson_content",
+    "enabled": true,
+    "recommended": [
+      {
+        "game": "memory_match",
+        "data_source": "vocabulary",
+        "round_size": 6
+      },
+      {
+        "game": "speed_choice",
+        "data_source": "vocabulary",
+        "round_size": 10
+      },
+      {
+        "game": "listen_and_catch",
+        "data_source": "vocabulary",
+        "audio_required": true,
+        "show_play_button": true,
+        "round_size": 8
+      },
+      {
+        "game": "meaning_match",
+        "data_source": "vocabulary",
+        "round_size": 6
+      },
+      {
+        "game": "command_challenge",
+        "data_source": "exercises.action_tasks",
+        "round_size": 3
+      }
+    ],
+    "rules": {
+      "shuffle": true,
+      "immediate_feedback": true,
+      "allow_replay_audio": true
+    }
+  },
+  "source_original_file": "TeacherAT_3AP_Preliminary_Lesson01_Book_Instructions_v3.json"
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit_id": "u2",
+  "section_id": "u2_s1",
+  "lesson_id": "u2_s1_l6",
+  "lesson_order_in_section": 6,
+  "lesson_order_in_unit": 6,
+  "lesson_title_en": "I Read and Understand",
+  "games": [
+    {
+      "game_id": "u2_s1_l6_game_001",
+      "type": "true_false",
+      "title_ar": "افهم قصة Oliver",
+      "skill": "reading_comprehension",
+      "items": [
+        {
+          "statement": "Oliver is from England.",
+          "answer": true
+        },
+        {
+          "statement": "Oliver lives in York.",
+          "answer": true
+        },
+        {
+          "statement": "York is a village.",
+          "answer": false
+        },
+        {
+          "statement": "The school is next to the library.",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s1_l6_game_002",
+      "type": "quick_choice",
+      "title_ar": "اختر المعلومة الصحيحة",
+      "skill": "fact_retrieval",
+      "questions": [
+        {
+          "prompt": "Oliver lives in ___",
+          "options": [
+            "York",
+            "London",
+            "Algiers"
+          ],
+          "answer": "York"
+        },
+        {
+          "prompt": "His hometown is a small ___",
+          "options": [
+            "town",
+            "village",
+            "farm"
+          ],
+          "answer": "town"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s1_l6_game_003",
+      "type": "memory_match",
+      "title_ar": "كلمات النص",
+      "skill": "vocabulary",
+      "pairs": [
+        {
+          "left": "hometown",
+          "right": "مسقط الرأس"
+        },
+        {
+          "left": "town",
+          "right": "بلدة / مدينة صغيرة"
+        },
+        {
+          "left": "village",
+          "right": "قرية"
+        },
+        {
+          "left": "library",
+          "right": "مكتبة"
+        },
+        {
+          "left": "bank",
+          "right": "بنك"
+        }
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u2_s1_l6_game_004",
+      "type": "sentence_builder",
+      "title_ar": "أكمل وصف مسقط الرأس",
+      "skill": "there_is_location",
+      "rounds": [
+        {
+          "tokens": [
+            "There",
+            "is",
+            "a",
+            "library."
+          ],
+          "answer": "There is a library."
+        },
+        {
+          "tokens": [
+            "The school",
+            "is",
+            "next to",
+            "the library."
+          ],
+          "answer": "The school is next to the library."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+TEACHERAT — FINAL MIDDLE SCHOOL REPAIR REPORT
+============================================================
+
+النطاق:
+- إصلاح النسخة الحالية فقط وفق MINIMAL SAFE CHANGE.
+- التركيز: 1MS / 2MS / 3MS، Educational Tool، Educational Games، Quiz، TTS، العناوين، المفردات، القراءة، التراكيب، accepted_answers.
+- لم يتم تنفيذ نظام Lesson Content JSON الجديد في هذه المرحلة.
+
+النتيجة النهائية:
+- 91 درسًا/مدخلًا في المتوسط تم فحصها وربطها.
+- 585 لعبة تم فحصها: 1MS=231، 2MS=200، 3MS=154.
+- أخطاء Game schema المانعة بعد الإصلاح: 0.
+- JSON parse: 404/404 PASS.
+- Python compile: 25/25 PASS.
+- JavaScript syntax (english_games.js): PASS.
+- Jinja parse: 81/81 PASS.
+
+الإصلاحات الرقمية:
+- Metadata/editorial panels المحذوفة من عرض الطالب: 179 panel.
+- Tool panel lines الإضافية/المكررة/التحريرية التي أزيلت أو نُقلت من العرض العام: 1050+ (منها 682 تحريرية/تقنية و368 تكرارات بعد إنشاء الأقسام المخصصة).
+- TTS speak_text التي تم تنظيفها/تطبيعها: 2017 هدفًا؛ الفحص النهائي يجد 0 نص يبدأ بـ Text:/Prompt:/Title:/Meaning:/Speaker:/ID أو ID درس تقني.
+- True/False duplicate data المصححة: 159.
+- عناوين Lesson N الحقيقية المستعادة من المصدر الموجود داخل المشروع: 26/26؛ المتبقي Generic Lesson N = 0.
+- Vocabulary meaning_ar المصححة إلى العربية: 324/324؛ المتبقي فارغ/إنجليزي = 0.
+- English-only _ar values في بيانات المتوسط نُقلت إلى حقول _en المناسبة أو أُفرغت من الحقل العربي؛ المتبقي في الفحص النهائي = 0.
+- Structures/Models استخرجت من المصدر الفعلي دون تغيير نطاق الدرس: 1031 عنصرًا قبل إزالة التكرارات من Tool Panels.
+- Reading blocks المضافة من نصوص القراءة الموجودة في المصدر: 6.
+- accepted_answers: المحرك الآن يدعمها في Fill/Open Response، وتم ضمان وجود accepted_answers لكل صف قابل للتصحيح في هذه المحركات؛ إجمالي الصفوف المغطاة حاليًا = 456.
+- تم إصلاح لعبتين في 1MS كانتا عمليًا MCQ لكن ممثلتين كـ open_response دون prompt صالح.
+
+حماية الابتدائي:
+- لم يتم تعديل أي ملف بيانات داخل data/grade3 أو data/grade4 أو data/grade5 أو game catalogs الخاصة بها.
+- ملفات العرض/المحرك المشتركة عُدلت بتوافق خلفي فقط (fallbacks وaccepted_answers) ثم مرّت فحوص Syntax/Jinja.
+- Primary data files changed: 0.
+
+الملفات الأصلية المعدلة فقط (19 ملفًا):
+- app.py
+- data/games/english/middle1/catalog.json
+- data/games/english/middle2/catalog.json
+- data/games/english/middle3/catalog.json
+- data/middle1/english/curriculum/sequence1.json
+- data/middle1/english/curriculum/sequence2.json
+- data/middle1/english/curriculum/sequence3.json
+- data/middle2/english/curriculum/sequence1.json
+- data/middle2/english/curriculum/sequence2.json
+- data/middle2/english/curriculum/sequence3.json
+- data/middle2/english/curriculum/sequence4.json
+- data/middle3/english/curriculum/sequence1.json
+- data/middle3/english/curriculum/sequence2.json
+- data/middle3/english/curriculum/sequence3.json
+- data/middle3/english/curriculum/sequence4.json
+- static/js/english_games.js
+- templates/lesson.html
+- templates/quiz.html
+- templates/result.html
+
+نتائج التدقيق النهائي للمتوسط:
+- tool lessons: 1MS=32, 2MS=34, 3MS=25.
+- game counts: 1MS=231, 2MS=200, 3MS=154.
+- generic lesson titles remaining: 0.
+- vocabulary entries without Arabic meaning: 0.
+- visible technical metadata panels remaining: 0.
+- bad TTS prefixes/internal IDs remaining: 0.
+- duplicated True/False question/sentence data remaining: 0.
+- English-only strings remaining inside _ar fields: 0.
+- game validation errors: 1MS=0, 2MS=0, 3MS=0.
+- reading blocks: 1MS=9, 2MS=8, 3MS=5.
+- lessons with non-empty Structures: 1MS=32/32, 2MS=32/34, 3MS=24/25. الدروس الباقية بدون Structures هي دروس قراءة/نطق لا تحتاج قسم تراكيب مستقل.
+
+حدود التحقق:
+- Static validation: مكتمل وناجح.
+- Backend syntax/compile validation: مكتمل وناجح.
+- Flask Test Client / live backend runtime: غير منفذ لأن مكتبة Flask غير مثبتة في بيئة التنفيذ الحالية.
+- Browser smoke test / Web Speech output: غير ممكن من هذه البيئة؛ يجب اختباره بعد النشر على Chrome/Edge لأن Web Speech API يعتمد على المتصفح والجهاز.
+
+الحالة: READY FOR LIVE SMOKE TEST — لا توجد أخطاء معروفة متبقية في التدقيق الساكن للمتوسط أو Game schema.

@@ -1,0 +1,273 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u2",
+  "lesson_id": "u2_l9",
+  "lesson_title_en": "My Phonics – /ʌ/ Sound",
+  "games": [
+    {
+      "game_id": "u2_l9_game_001",
+      "type": "listen_pick",
+      "title_ar": "اسمع واختر",
+      "audio_required": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "sun",
+            "lang": "en-GB",
+            "rate": 0.75,
+            "show_play_button": true
+          },
+          "answer": "sun",
+          "options": [
+            "sun",
+            "cup",
+            "mum"
+          ]
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "cup",
+            "lang": "en-GB",
+            "rate": 0.75,
+            "show_play_button": true
+          },
+          "answer": "cup",
+          "options": [
+            "cup",
+            "sun",
+            "mum"
+          ]
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "mum",
+            "lang": "en-GB",
+            "rate": 0.75,
+            "show_play_button": true
+          },
+          "answer": "mum",
+          "options": [
+            "mum",
+            "sun",
+            "cup"
+          ]
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "rug",
+            "lang": "en-GB",
+            "rate": 0.75,
+            "show_play_button": true
+          },
+          "answer": "rug",
+          "options": [
+            "rug",
+            "sun",
+            "cup"
+          ]
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "bus",
+            "lang": "en-GB",
+            "rate": 0.75,
+            "show_play_button": true
+          },
+          "answer": "bus",
+          "options": [
+            "bus",
+            "sun",
+            "cup"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l9_game_002",
+      "type": "missing_letter",
+      "title_ar": "أين حرف u؟",
+      "rounds": [
+        {
+          "prompt": "s_n",
+          "options": [
+            "a",
+            "u",
+            "i"
+          ],
+          "answer": "u"
+        },
+        {
+          "prompt": "c_p",
+          "options": [
+            "e",
+            "o",
+            "u"
+          ],
+          "answer": "u"
+        },
+        {
+          "prompt": "m_m",
+          "options": [
+            "u",
+            "a",
+            "e"
+          ],
+          "answer": "u"
+        },
+        {
+          "prompt": "r_g",
+          "options": [
+            "i",
+            "u",
+            "o"
+          ],
+          "answer": "u"
+        },
+        {
+          "prompt": "b_s",
+          "options": [
+            "e",
+            "a",
+            "u"
+          ],
+          "answer": "u"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l9_game_003",
+      "type": "memory_pairs",
+      "title_ar": "الكلمة والصورة",
+      "pairs": [
+        {
+          "left": "sun",
+          "right": "picture:sun"
+        },
+        {
+          "left": "cup",
+          "right": "picture:cup"
+        },
+        {
+          "left": "mum",
+          "right": "picture:mum"
+        },
+        {
+          "left": "rug",
+          "right": "picture:rug"
+        },
+        {
+          "left": "bus",
+          "right": "picture:bus"
+        }
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u2_l9_game_004",
+      "type": "sound_detector",
+      "title_ar": "التقط صوت /ʌ/",
+      "instruction_ar": "اختر فقط الكلمات التي تحتوي على صوت /ʌ/.",
+      "items": [
+        {
+          "word": "sun",
+          "correct": true
+        },
+        {
+          "word": "pen",
+          "correct": false
+        },
+        {
+          "word": "cup",
+          "correct": true
+        },
+        {
+          "word": "sit",
+          "correct": false
+        },
+        {
+          "word": "mum",
+          "correct": true
+        },
+        {
+          "word": "rug",
+          "correct": true
+        },
+        {
+          "word": "book",
+          "correct": false
+        },
+        {
+          "word": "bus",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l9_game_005",
+      "type": "word_builder",
+      "title_ar": "كوّن الكلمة",
+      "rounds": [
+        {
+          "letters": [
+            "s",
+            "u",
+            "n"
+          ],
+          "answer": "sun"
+        },
+        {
+          "letters": [
+            "c",
+            "u",
+            "p"
+          ],
+          "answer": "cup"
+        },
+        {
+          "letters": [
+            "m",
+            "u",
+            "m"
+          ],
+          "answer": "mum"
+        },
+        {
+          "letters": [
+            "r",
+            "u",
+            "g"
+          ],
+          "answer": "rug"
+        },
+        {
+          "letters": [
+            "b",
+            "u",
+            "s"
+          ],
+          "answer": "bus"
+        }
+      ],
+      "shuffle_letters": true
+    }
+  ],
+  "game_policy": {
+    "use_only_lesson_focus": true,
+    "immediate_feedback": true,
+    "shuffle": true,
+    "progressive_difficulty": true,
+    "audio_rule": "ألعاب الاستماع يجب أن تحتوي زر صوت فعّال وقابل للإعادة."
+  }
+}

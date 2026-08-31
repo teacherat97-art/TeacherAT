@@ -1,0 +1,416 @@
+{% extends "base.html" %}
+{% set title = "Lesson Builder" %}
+{% block content %}
+<style>
+  .lesson-builder-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .lesson-builder-full {
+    width: 100%;
+    min-height: 320px;
+  }
+
+  .lesson-builder-preview {
+    font-family: "Consolas", "Courier New", monospace;
+    white-space: pre-wrap;
+    word-break: break-word;
+    background: #0f172a;
+    color: #e2e8f0;
+    border-radius: 12px;
+    padding: 1rem;
+    min-height: 260px;
+    overflow: auto;
+  }
+
+  .stream-block.hidden {
+    display: none;
+  }
+
+  .toolbar-row {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+  }
+</style>
+
+<section class="page-hero">
+  <div>
+    <h1>Lesson Builder</h1>
+    <p>مولّد ذكي للدرس، الأداة التعليمية، والألعاب مع توافق كامل مع هيكل المنهاج الجزائري.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="panel">
+    <h2>محرر الدروس الذكي</h2>
+
+    <form id="lesson-builder-form">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <div class="lesson-builder-grid">
+        <div>
+          <label>الطور التعليمي</label>
+          <select name="stage" id="stage" required>
+            <option value="">اختر الطور</option>
+            <option value="primary">ابتدائي</option>
+            <option value="middle">متوسط</option>
+            <option value="secondary">ثانوي</option>
+          </select>
+        </div>
+
+        <div>
+          <label>السنة / المستوى</label>
+          <select name="grade" id="grade" required>
+            <option value="">اختر المستوى</option>
+            <option value="3AP">3AP</option>
+            <option value="4AP">4AP</option>
+            <option value="5AP">5AP</option>
+            <option value="1MS">1MS</option>
+            <option value="2MS">2MS</option>
+            <option value="3MS">3MS</option>
+            <option value="4MS">4MS</option>
+            <option value="1AS">1AS</option>
+            <option value="2AS">2AS</option>
+            <option value="3AS">3AS</option>
+          </select>
+        </div>
+
+        <div>
+          <label>الفصل / المرحلة</label>
+          <select name="term" id="term">
+            <option value="term1">الفصل الأول</option>
+            <option value="term2">الفصل الثاني</option>
+            <option value="term3">الفصل الثالث</option>
+          </select>
+        </div>
+
+        <div>
+          <label>المادة</label>
+          <select name="subject" id="subject" required>
+            <option value="">اختر المادة</option>
+            <option value="english">اللغة الإنجليزية</option>
+            <option value="math">الرياضيات</option>
+            <option value="arabic">اللغة العربية</option>
+            <option value="science">العلوم</option>
+            <option value="history">التاريخ</option>
+            <option value="geography">الجغرافيا</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="stream-block" class="stream-block hidden" style="margin-top: 1rem;">
+        <label>الشعبة (للطور الثانوي فقط)</label>
+        <select name="stream" id="stream">
+          <option value="general">شعبة عامة</option>
+          <option value="science">شعبة علمية</option>
+          <option value="literature">شعبة أدبية</option>
+          <option value="technical">شعبة تقنية</option>
+        </select>
+      </div>
+
+      <div style="margin-top: 1rem;">
+        <label>محتوى الدرس الكامل</label>
+        <textarea id="lesson-content" class="text-answer lesson-builder-full" rows="14" placeholder="اكتب هنا محتوى الدرس الكامل، الأهداف التعليمية، الشرح، الأمثلة، ومفردات الدرس... مثال:&#10;&#10;عنوان: Daily Routine&#10;أهداف: ...&#10;محتوى: ...&#10;مفردات: ...&#10;تمارين: ..."></textarea>
+      </div>
+
+      <div class="toolbar-row">
+        <button class="btn primary" type="submit">حفظ الدرس مباشرة على السيرفر</button>
+        <button class="btn ghost" type="button" id="preview-json-btn">معاينة JSON</button>
+      </div>
+      <p id="save-status" class="lesson-save-status" aria-live="polite" style="margin-top: 0.75rem; color: #d9d0b3; min-height: 1.5em;"></p>
+    </form>
+  </div>
+
+  <div class="panel">
+    <h2>معاينة ملفات JSON</h2>
+    <pre id="json-preview" class="lesson-builder-preview">{
+  "stage": "primary",
+  "grade_id": "3AP",
+  "subject_id": "english",
+  "term_id": "term1",
+  "stream": null,
+  "lesson": {
+    "title": "Daily Routine",
+    "description": "...",
+    "objectives": [],
+    "content": [],
+    "activities": []
+  },
+  "tool": { "resource_type": "tool", "items": [] },
+  "games": { "resource_type": "games", "items": [] }
+}</pre>
+  </div>
+</section>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const form = document.getElementById('lesson-builder-form');
+    const stageField = document.getElementById('stage');
+    const streamBlock = document.getElementById('stream-block');
+    const streamField = document.getElementById('stream');
+    const preview = document.getElementById('json-preview');
+    const previewBtn = document.getElementById('preview-json-btn');
+    const contentInput = document.getElementById('lesson-content');
+
+    function updateStreamVisibility() {
+      const stage = stageField.value;
+      const showStream = stage === 'secondary';
+      streamBlock.classList.toggle('hidden', !showStream);
+      if (!showStream) {
+        streamField.value = 'general';
+      }
+    }
+
+    function normalizeText(value) {
+      return (value || '').trim().replace(/\r/g, '');
+    }
+
+    function splitIntoSentences(value) {
+      return value
+        .split(/[\n\r]+/)
+        .map(function (item) {
+          return item.trim();
+        })
+        .filter(Boolean);
+    }
+
+    function extractTitle(text) {
+      const match = text.match(/(?:عنوان|title)\s*[:\-]?\s*(.+)/i);
+      if (match && match[1]) return match[1].trim();
+      const firstLine = splitIntoSentences(text)[0] || 'درس جديد';
+      return firstLine.replace(/^[-•*\s]+/, '');
+    }
+
+    function extractObjectives(text) {
+      const lines = splitIntoSentences(text);
+      const items = [];
+      for (const line of lines) {
+        if (/أهداف|objectives|هدف/i.test(line)) {
+          const after = line.replace(/.*(?:أهداف|objectives|هدف)\s*[:\-]?\s*/i, '').trim();
+          if (after) items.push(after);
+        }
+      }
+      if (items.length) return items;
+      return ['تطوير مهارات القراءة والفهم.', 'تطبيق المفردات في جمل صحيحة.', 'تحفيز التفاعل والمناقشة.'];
+    }
+
+    function extractVocabulary(text) {
+      const lines = splitIntoSentences(text);
+      const vocab = [];
+      for (const line of lines) {
+        if (/مفردات|vocabulary|words/i.test(line)) {
+          const after = line.replace(/.*(?:مفردات|vocabulary|words)\s*[:\-]?\s*/i, '').trim();
+          if (after) {
+            const tokens = after.split(/[،,;]/).map(function (part) { return part.trim(); }).filter(Boolean);
+            vocab.push(...tokens);
+          }
+        }
+      }
+      if (vocab.length) return vocab.slice(0, 10);
+      return ['lesson', 'topic', 'practice', 'example'];
+    }
+
+    function extractContentBlocks(text) {
+      const lines = splitIntoSentences(text);
+      const content = [];
+      const paragraphs = [];
+      let current = '';
+
+      for (const line of lines) {
+        if (/^(أهداف|objectives|مفردات|vocabulary|تمارين|exercises|محتوى|content|شرح|explanation|مثال|example)/i.test(line)) {
+          if (current.trim()) paragraphs.push(current.trim());
+          current = line;
+        } else {
+          current += (current ? ' ' : '') + line;
+        }
+      }
+      if (current.trim()) paragraphs.push(current.trim());
+
+      for (const paragraph of paragraphs) {
+        if (paragraph.length > 15) content.push(paragraph);
+      }
+
+      if (!content.length) {
+        return [
+          'شرح الدرس بشكل مبسط مع أمثلة عملية ومباشرة.',
+          'تقديم مفهوم واضح مرتبط بالحياة اليومية للمتعلمين.',
+          'تطبيق تمارين قصيرة لتعزيز الفهم والاستيعاب.'
+        ];
+      }
+
+      return content.slice(0, 6);
+    }
+
+    function buildQuestionSet() {
+      return [
+        {
+          "type": "quiz",
+          "question": "اختر الإجابة الصحيحة بناءً على محتوى الدرس.",
+          "options": ["الخيار الأول", "الخيار الثاني", "الخيار الثالث", "الخيار الرابع"],
+          "answer": "الخيار الأول"
+        },
+        {
+          "type": "matching",
+          "pairs": [
+            { "left": "keyword", "right": "مفهوم" },
+            { "left": "practice", "right": "تطبيق" }
+          ]
+        }
+      ];
+    }
+
+    function buildPayload() {
+      const formData = new FormData(form);
+      const stage = formData.get('stage') || 'primary';
+      const grade = formData.get('grade') || '3AP';
+      const term = formData.get('term') || 'term1';
+      const subject = formData.get('subject') || 'english';
+      const stream = stage === 'secondary' ? (formData.get('stream') || 'general') : null;
+      const rawText = normalizeText(contentInput.value) || 'عنوان: درس جديد\nأهداف: تطوير مهارات القراءة والفهم.\nمحتوى: شرح الدرس مع أمثلة وتطبيقات عملية.\nمفردات: lesson, topic, example.';
+
+      const lessonTitle = extractTitle(rawText);
+      const objectives = extractObjectives(rawText);
+      const content = extractContentBlocks(rawText);
+      const vocabulary = extractVocabulary(rawText);
+      const activities = buildQuestionSet();
+
+      const lessonPayload = {
+        "resource_type": "lesson_content",
+        "stage": stage,
+        "grade_id": grade,
+        "subject_id": subject,
+        "term_id": term,
+        "stream": stream,
+        "lesson_id": `${subject}-${grade}-${term}`.toLowerCase(),
+        "title": lessonTitle,
+        "summary": content[0] || 'درس تعليمي جديد.',
+        "objectives": objectives,
+        "vocabulary": vocabulary,
+        "content": content,
+        "activities": activities,
+        "metadata": {
+          "alpha_state": "guide",
+          "difficulty": "medium",
+          "language": "ar"
+        }
+      };
+
+      const toolPayload = {
+        "resource_type": "tool",
+        "stage": stage,
+        "grade_id": grade,
+        "subject_id": subject,
+        "term_id": term,
+        "stream": stream,
+        "title": lessonTitle,
+        "instructions": [
+          'اقرأ النص الرئيسي بعناية.',
+          'حدد المفردات الأساسية في الدرس.',
+          'استعمل الأمثلة في جمل قصيرة.',
+          'أجب عن الأسئلة التفاعلية مع التحقق من الفهم.'
+        ],
+        "tasks": [
+          {
+            "type": "word-match",
+            "prompt": "طابق المفردات مع معانيها.",
+            "items": vocabulary.slice(0, 5)
+          },
+          {
+            "type": "comprehension",
+            "prompt": "أجب عن سؤال الفهم باستخدام النص المقدم.",
+            "question": "ما الفكرة الأساسية للدرس؟"
+          }
+        ]
+      };
+
+      const gamesPayload = {
+        "resource_type": "games",
+        "stage": stage,
+        "grade_id": grade,
+        "subject_id": subject,
+        "term_id": term,
+        "stream": stream,
+        "title": `${lessonTitle} — Games`,
+        "games": [
+          {
+            "type": "quiz",
+            "prompt": "اختر الإجابة الصحيحة.",
+            "questions": [
+              {
+                "question": "ما الهدف الرئيسي من هذا الدرس؟",
+                "options": ["فهم النص", "حفظ القصة فقط", "التحدث باللغة العربية فقط", "عدم التفاعل"],
+                "answer": "فهم النص"
+              }
+            ]
+          },
+          {
+            "type": "memory",
+            "prompt": "اربط كل كلمة بمعناها الصحيح.",
+            "pairs": vocabulary.slice(0, 4).map(function (word) {
+              return { "left": word, "right": word };
+            })
+          }
+        ]
+      };
+
+      return {
+        lesson: lessonPayload,
+        tool: toolPayload,
+        games: gamesPayload
+      };
+    }
+
+    function updatePreview() {
+      const payload = buildPayload();
+      preview.textContent = JSON.stringify(payload, null, 2);
+    }
+
+    function setSaveStatus(message, isError) {
+      const status = document.getElementById('save-status');
+      if (!status) return;
+      status.textContent = message;
+      status.style.color = isError ? '#ffb4b4' : '#d9d0b3';
+    }
+
+    stageField.addEventListener('change', updateStreamVisibility);
+    stageField.addEventListener('input', updateStreamVisibility);
+    contentInput.addEventListener('input', updatePreview);
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      const payload = buildPayload();
+      const csrfToken = form.querySelector('input[name="csrf_token"]').value;
+      setSaveStatus('جارٍ حفظ الدرس مباشرة على السيرفر...');
+
+      fetch('/admin/lesson-builder/save', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'X-CSRFToken': csrfToken
+        },
+        body: JSON.stringify(payload)
+      })
+      .then(async function (response) {
+        const data = await response.json().catch(function () { return {}; });
+        if (!response.ok || !data.ok) {
+          throw new Error(data.error || 'فشل حفظ الدرس على السيرفر.');
+        }
+        updatePreview();
+        setSaveStatus('تم حفظ الدرس بنجاح على السيرفر، وسيظهر فورًا في العرض داخل المنصة.');
+      })
+      .catch(function (error) {
+        setSaveStatus(error.message || 'حدثت مشكلة أثناء الحفظ.', true);
+      });
+    });
+
+    previewBtn.addEventListener('click', function () {
+      updatePreview();
+    });
+
+    updateStreamVisibility();
+    updatePreview();
+  });
+</script>
+{% endblock %}

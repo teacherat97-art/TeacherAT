@@ -1,0 +1,341 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u6",
+  "lesson_id": "u6_l2",
+  "lesson_title_en": "My Birthday Party",
+  "games": [
+    {
+      "game_id": "u6_l2_game_001",
+      "type": "dialogue_order",
+      "title_ar": "رتب حوار عيد الميلاد",
+      "items": [
+        "I'm happy. My birthday party is on Saturday.",
+        "Happy birthday, Rassim!",
+        "Thanks, Aissem.",
+        "What time is the party?",
+        "It's at three."
+      ],
+      "answer_order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u6_l2_game_002",
+      "type": "on_or_at",
+      "title_ar": "ON أم AT؟",
+      "rounds": [
+        {
+          "sentence": "My birthday is ___ Saturday.",
+          "options": [
+            "on",
+            "at"
+          ],
+          "answer": "on"
+        },
+        {
+          "sentence": "It's ___ three.",
+          "options": [
+            "on",
+            "at"
+          ],
+          "answer": "at"
+        },
+        {
+          "sentence": "The party is ___ Monday.",
+          "options": [
+            "on",
+            "at"
+          ],
+          "answer": "on"
+        },
+        {
+          "sentence": "The party is ___ five.",
+          "options": [
+            "on",
+            "at"
+          ],
+          "answer": "at"
+        }
+      ]
+    },
+    {
+      "game_id": "u6_l2_game_003",
+      "type": "a_or_an",
+      "title_ar": "A أم AN؟",
+      "rounds": [
+        {
+          "item": "mouth",
+          "options": [
+            "a",
+            "an"
+          ],
+          "answer": "a"
+        },
+        {
+          "item": "eye",
+          "options": [
+            "a",
+            "an"
+          ],
+          "answer": "an"
+        },
+        {
+          "item": "nose",
+          "options": [
+            "a",
+            "an"
+          ],
+          "answer": "a"
+        },
+        {
+          "item": "ear",
+          "options": [
+            "a",
+            "an"
+          ],
+          "answer": "an"
+        },
+        {
+          "item": "soda",
+          "options": [
+            "a",
+            "an"
+          ],
+          "answer": "a"
+        },
+        {
+          "item": "apple",
+          "options": [
+            "a",
+            "an"
+          ],
+          "answer": "an"
+        },
+        {
+          "item": "biscuit",
+          "options": [
+            "a",
+            "an"
+          ],
+          "answer": "a"
+        },
+        {
+          "item": "ice cream",
+          "options": [
+            "a",
+            "an"
+          ],
+          "answer": "an"
+        }
+      ]
+    },
+    {
+      "game_id": "u6_l2_game_004",
+      "type": "picture_word_match",
+      "title_ar": "أجزاء الوجه",
+      "pairs": [
+        [
+          "mouth",
+          "img_mouth"
+        ],
+        [
+          "eye",
+          "img_eye"
+        ],
+        [
+          "nose",
+          "img_nose"
+        ],
+        [
+          "ear",
+          "img_ear"
+        ],
+        [
+          "cheek",
+          "img_cheek"
+        ],
+        [
+          "lip",
+          "img_lip"
+        ]
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u6_l2_game_005",
+      "type": "odd_one_out",
+      "title_ar": "الكلمة الدخيلة",
+      "rounds": [
+        {
+          "items": [
+            "white",
+            "black",
+            "yellow",
+            "car"
+          ],
+          "answer": "car"
+        },
+        {
+          "items": [
+            "fork",
+            "knife",
+            "doll",
+            "plate"
+          ],
+          "answer": "doll"
+        },
+        {
+          "items": [
+            "Monday",
+            "birthday",
+            "Saturday",
+            "Friday"
+          ],
+          "answer": "birthday"
+        },
+        {
+          "items": [
+            "friend",
+            "mother",
+            "brother",
+            "father"
+          ],
+          "answer": "friend"
+        },
+        {
+          "items": [
+            "bedroom",
+            "kitchen",
+            "classroom",
+            "dining room"
+          ],
+          "answer": "classroom"
+        }
+      ]
+    },
+    {
+      "game_id": "u6_l2_game_006",
+      "type": "listen_and_choose",
+      "title_ar": "استمع واختر",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Saturday",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "Saturday",
+            "Monday",
+            "Friday"
+          ],
+          "answer": "Saturday"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "at three",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "at three",
+            "on three",
+            "at five"
+          ],
+          "answer": "at three"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "an eye",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "an eye",
+            "a nose",
+            "an ear"
+          ],
+          "answer": "an eye"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Have an apple.",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "Have an apple.",
+            "Have a biscuit.",
+            "Have a soda."
+          ],
+          "answer": "Have an apple."
+        }
+      ]
+    },
+    {
+      "game_id": "u6_l2_game_007",
+      "type": "roleplay_choice",
+      "title_ar": "حفلة عيد الميلاد",
+      "rounds": [
+        {
+          "prompt": "Happy birthday!",
+          "options": [
+            "Thanks.",
+            "It's at three.",
+            "Saturday."
+          ],
+          "answer": "Thanks."
+        },
+        {
+          "prompt": "What time is the party?",
+          "options": [
+            "It's at three.",
+            "Thanks.",
+            "I'm happy."
+          ],
+          "answer": "It's at three."
+        },
+        {
+          "prompt": "Have a sweet, please!",
+          "options": [
+            "Thanks.",
+            "On Saturday.",
+            "An eye."
+          ],
+          "answer": "Thanks."
+        }
+      ]
+    }
+  ],
+  "game_policy": {
+    "strict_to_lesson": true,
+    "immediate_feedback": true,
+    "shuffle_where_possible": true,
+    "audio_replay": true
+  }
+}

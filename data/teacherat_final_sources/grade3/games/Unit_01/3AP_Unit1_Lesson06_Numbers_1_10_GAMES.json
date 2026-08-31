@@ -1,0 +1,372 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u1",
+  "lesson_id": "u1_l6",
+  "lesson_title_en": "Numbers 1–10",
+  "games": [
+    {
+      "game_id": "u1_l6_game_001",
+      "type": "number_word_memory",
+      "title_ar": "ذاكرة الرقم والكلمة",
+      "skill": "number_word_matching",
+      "pairs": [
+        {
+          "left": "1",
+          "right": "one"
+        },
+        {
+          "left": "2",
+          "right": "two"
+        },
+        {
+          "left": "3",
+          "right": "three"
+        },
+        {
+          "left": "4",
+          "right": "four"
+        },
+        {
+          "left": "5",
+          "right": "five"
+        },
+        {
+          "left": "6",
+          "right": "six"
+        },
+        {
+          "left": "7",
+          "right": "seven"
+        },
+        {
+          "left": "8",
+          "right": "eight"
+        },
+        {
+          "left": "9",
+          "right": "nine"
+        },
+        {
+          "left": "10",
+          "right": "ten"
+        }
+      ],
+      "levels": {
+        "easy": 4,
+        "medium": 6,
+        "hard": 10
+      },
+      "shuffle": true
+    },
+    {
+      "game_id": "u1_l6_game_002",
+      "type": "count_and_catch",
+      "title_ar": "عُدّ والتقط العدد",
+      "skill": "counting",
+      "rounds": [
+        {
+          "count": 2,
+          "symbol": "★",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "answer": "2"
+        },
+        {
+          "count": 5,
+          "symbol": "●",
+          "options": [
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": "5"
+        },
+        {
+          "count": 7,
+          "symbol": "■",
+          "options": [
+            "6",
+            "7",
+            "8"
+          ],
+          "answer": "7"
+        },
+        {
+          "count": 10,
+          "symbol": "★",
+          "options": [
+            "8",
+            "9",
+            "10"
+          ],
+          "answer": "10"
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l6_game_003",
+      "type": "missing_number_train",
+      "title_ar": "قطار العدد الناقص",
+      "skill": "number_sequence",
+      "levels": [
+        {
+          "level": "easy",
+          "rounds": [
+            {
+              "sequence": [
+                "1",
+                "2",
+                "__",
+                "4"
+              ],
+              "answer": "3"
+            },
+            {
+              "sequence": [
+                "4",
+                "5",
+                "__",
+                "7"
+              ],
+              "answer": "6"
+            }
+          ]
+        },
+        {
+          "level": "medium",
+          "rounds": [
+            {
+              "sequence": [
+                "6",
+                "__",
+                "8",
+                "9"
+              ],
+              "answer": "7"
+            },
+            {
+              "sequence": [
+                "7",
+                "8",
+                "9",
+                "__"
+              ],
+              "answer": "10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l6_game_004",
+      "type": "listen_and_catch",
+      "title_ar": "استمع والتقط الرقم",
+      "skill": "listening",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "one",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "1",
+            "4",
+            "7"
+          ],
+          "answer": "1"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "three",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "2",
+            "3",
+            "6"
+          ],
+          "answer": "3"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "six",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "5",
+            "6",
+            "9"
+          ],
+          "answer": "6"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "nine",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "7",
+            "8",
+            "9"
+          ],
+          "answer": "9"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "ten",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "8",
+            "9",
+            "10"
+          ],
+          "answer": "10"
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l6_game_005",
+      "type": "number_order_race",
+      "title_ar": "سباق ترتيب الأعداد",
+      "skill": "sequence",
+      "levels": [
+        {
+          "level": "easy",
+          "tokens": [
+            "3",
+            "1",
+            "2",
+            "4",
+            "5"
+          ],
+          "answer": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "level": "medium",
+          "tokens": [
+            "10",
+            "7",
+            "9",
+            "6",
+            "8"
+          ],
+          "answer": [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ]
+        },
+        {
+          "level": "hard",
+          "tokens": [
+            "5",
+            "1",
+            "10",
+            "3",
+            "8",
+            "2",
+            "7",
+            "4",
+            "9",
+            "6"
+          ],
+          "answer": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l6_game_006",
+      "type": "speed_choice",
+      "title_ar": "تحدي الأرقام",
+      "skill": "rapid_recognition",
+      "time_limit_seconds": 40,
+      "questions": [
+        {
+          "prompt_ar": "اختر seven.",
+          "options": [
+            "6",
+            "7",
+            "9"
+          ],
+          "answer": "7"
+        },
+        {
+          "prompt_ar": "اختر 4 بالكلمة.",
+          "options": [
+            "four",
+            "five",
+            "one"
+          ],
+          "answer": "four"
+        },
+        {
+          "prompt_ar": "اختر ten.",
+          "options": [
+            "8",
+            "9",
+            "10"
+          ],
+          "answer": "10"
+        },
+        {
+          "prompt_ar": "اختر 2 بالكلمة.",
+          "options": [
+            "two",
+            "three",
+            "six"
+          ],
+          "answer": "two"
+        }
+      ]
+    }
+  ],
+  "game_policy": {
+    "use_only_lesson_content": true,
+    "immediate_feedback": true,
+    "shuffle": true,
+    "progressive_difficulty": true,
+    "audio_rule": "أي لعبة استماع يجب أن تحتوي زر صوت فعّال."
+  }
+}

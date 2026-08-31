@@ -1,0 +1,308 @@
+{
+  "schema_version": "teacherat_interactive_lesson_v3",
+  "grade_id": "4AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "preliminary",
+  "unit_order": 0,
+  "unit_title_en": "Pre-sequence",
+  "unit_title_ar": "الدروس التمهيدية",
+  "lessons": [
+    {
+      "lesson_id": "pre_l1",
+      "lesson_order": 1,
+      "lesson_title_en": "Class Instructions",
+      "lesson_title_ar": "تعليمات القسم",
+      "source": {
+        "type": "official_textbook",
+        "pages": [
+          2
+        ]
+      },
+      "objectives_ar": [
+        "يفهم التلميذ أشهر التعليمات المستعملة في القسم والكتاب.",
+        "يربط الأمر الإنجليزي بالفعل المطلوب تنفيذه.",
+        "يميّز بين تعليمات القراءة والكتابة والاستماع والمطابقة والترتيب.",
+        "يستجيب لتعليمات بسيطة مثل Look, Read, Write, Listen, Match, Circle وRepeat.",
+        "يستعمل Ask وAnswer في مواقف صفية بسيطة."
+      ],
+      "core_explanation": [
+        {
+          "en": "Look / Read / Listen",
+          "ar": "تعليمات لفهم ما يُعرض أو يُقرأ أو يُسمع."
+        },
+        {
+          "en": "Write / Circle / Underline / Match",
+          "ar": "تعليمات لتنفيذ نشاط كتابي أو بصري."
+        },
+        {
+          "en": "Find / Unscramble",
+          "ar": "تعليمات للبحث عن كلمة أو إعادة ترتيب الحروف."
+        },
+        {
+          "en": "Ask / Answer / Say / Repeat",
+          "ar": "تعليمات للتفاعل الشفهي داخل القسم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "vocab_001",
+          "key": "look",
+          "word_en": "Look",
+          "meaning_ar": "انظر",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Look",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Look at the picture."
+        },
+        {
+          "id": "vocab_002",
+          "key": "read",
+          "word_en": "Read",
+          "meaning_ar": "اقرأ",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Read",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Read the sentence."
+        },
+        {
+          "id": "vocab_003",
+          "key": "find",
+          "word_en": "Find",
+          "meaning_ar": "جد / ابحث",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Find",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Find the word."
+        },
+        {
+          "id": "vocab_004",
+          "key": "write",
+          "word_en": "Write",
+          "meaning_ar": "اكتب",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Write",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Write your name."
+        },
+        {
+          "id": "vocab_005",
+          "key": "circle",
+          "word_en": "Circle",
+          "meaning_ar": "ضع دائرة حول",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Circle",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Circle the correct answer."
+        },
+        {
+          "id": "vocab_006",
+          "key": "underline",
+          "word_en": "Underline",
+          "meaning_ar": "ضع خطًا تحت",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Underline",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Underline the word."
+        },
+        {
+          "id": "vocab_007",
+          "key": "match",
+          "word_en": "Match",
+          "meaning_ar": "طابق",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Match",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Match the words."
+        },
+        {
+          "id": "vocab_008",
+          "key": "ask",
+          "word_en": "Ask",
+          "meaning_ar": "اسأل",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Ask",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Ask your friend."
+        },
+        {
+          "id": "vocab_009",
+          "key": "answer",
+          "word_en": "Answer",
+          "meaning_ar": "أجب",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Answer",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Answer the question."
+        },
+        {
+          "id": "vocab_010",
+          "key": "listen",
+          "word_en": "Listen",
+          "meaning_ar": "استمع",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Listen",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Listen carefully."
+        },
+        {
+          "id": "vocab_011",
+          "key": "unscramble",
+          "word_en": "Unscramble",
+          "meaning_ar": "رتب الحروف",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Unscramble",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Unscramble the word."
+        },
+        {
+          "id": "vocab_012",
+          "key": "say",
+          "word_en": "Say",
+          "meaning_ar": "قل",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Say",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Say the word."
+        },
+        {
+          "id": "vocab_013",
+          "key": "repeat",
+          "word_en": "Repeat",
+          "meaning_ar": "أعد / كرر",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Repeat",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Repeat after me."
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dialogue_01",
+          "lines": [
+            {
+              "speaker": "Teacher",
+              "text_en": "Look at the picture."
+            },
+            {
+              "speaker": "Pupil",
+              "text_en": "Okay."
+            },
+            {
+              "speaker": "Teacher",
+              "text_en": "Read and circle the correct answer."
+            }
+          ]
+        },
+        {
+          "id": "dialogue_02",
+          "lines": [
+            {
+              "speaker": "Teacher",
+              "text_en": "What’s your name?"
+            },
+            {
+              "speaker": "Pupil",
+              "text_en": "My name is Sami."
+            }
+          ]
+        }
+      ],
+      "exercises": {
+        "types": [
+          "instruction_recognition",
+          "matching",
+          "multiple_choice",
+          "ordering",
+          "listen_and_choose"
+        ],
+        "notes_ar": "يجب أن تقيس الأنشطة فهم معنى التعليمة نفسها، لا معلومات جديدة خارج الدرس."
+      },
+      "games": {
+        "enabled": true,
+        "recommended": [
+          "instruction_action_match",
+          "memory_match",
+          "speed_choice",
+          "listen_and_catch"
+        ]
+      },
+      "quiz": {
+        "enabled": true,
+        "question_count": 10,
+        "pass_score_percent": 70
+      },
+      "audio_policy": {
+        "rule": "Any listening activity must render an enabled play button.",
+        "fallback": "browser_tts",
+        "lang": "en-US",
+        "rate": 0.85
+      }
+    }
+  ]
+}

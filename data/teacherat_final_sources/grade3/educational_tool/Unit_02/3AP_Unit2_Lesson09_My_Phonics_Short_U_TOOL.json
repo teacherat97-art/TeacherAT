@@ -1,0 +1,324 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 1,
+  "unit": {
+    "unit_id": "u2",
+    "unit_order": 2,
+    "title_en": "My School",
+    "title_ar": "مدرستي"
+  },
+  "lesson": {
+    "lesson_id": "u2_l9",
+    "lesson_order": 9,
+    "title_en": "My Phonics – /ʌ/ Sound",
+    "title_ar": "الصوتيات – صوت /ʌ/",
+    "source": {
+      "type": "official_textbook",
+      "verified_from_uploaded_page": true
+    }
+  },
+  "objectives_ar": [
+    "يتعرف التلميذ على صوت /ʌ/ في كلمات بسيطة.",
+    "يستمع إلى الكلمات ويميز الصوت المستهدف.",
+    "يقرأ كلمات الدرس: sun, cup, mum, rug, bus.",
+    "يميز الكلمات التي تحتوي على صوت /ʌ/ من كلمات مشتتة.",
+    "يربط الكلمة بصورتها ومعناها."
+  ],
+  "phonics": {
+    "target_letter": "u",
+    "target_sound": "/ʌ/",
+    "focus_words": [
+      {
+        "word": "sun",
+        "meaning_ar": "شمس"
+      },
+      {
+        "word": "cup",
+        "meaning_ar": "كوب"
+      },
+      {
+        "word": "mum",
+        "meaning_ar": "أم"
+      },
+      {
+        "word": "rug",
+        "meaning_ar": "بساط"
+      },
+      {
+        "word": "bus",
+        "meaning_ar": "حافلة"
+      }
+    ],
+    "highlight_target_letter": true
+  },
+  "audio_items": [
+    {
+      "id": "u2_l9_audio_01",
+      "text_en": "sun",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "sun",
+        "lang": "en-GB",
+        "rate": 0.75,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u2_l9_audio_02",
+      "text_en": "cup",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "cup",
+        "lang": "en-GB",
+        "rate": 0.75,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u2_l9_audio_03",
+      "text_en": "mum",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "mum",
+        "lang": "en-GB",
+        "rate": 0.75,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u2_l9_audio_04",
+      "text_en": "rug",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "rug",
+        "lang": "en-GB",
+        "rate": 0.75,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u2_l9_audio_05",
+      "text_en": "bus",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "bus",
+        "lang": "en-GB",
+        "rate": 0.75,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    }
+  ],
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "sound_intro",
+      "title_ar": "استمع إلى صوت /ʌ/",
+      "audio_required": true
+    },
+    {
+      "stage": 2,
+      "type": "word_cards",
+      "title_ar": "استمع واقرأ الكلمات",
+      "audio_required": true
+    },
+    {
+      "stage": 3,
+      "type": "picture_word_match",
+      "title_ar": "طابق الكلمة بالصورة"
+    },
+    {
+      "stage": 4,
+      "type": "listen_choose",
+      "title_ar": "استمع واختر الكلمة",
+      "audio_required": true
+    },
+    {
+      "stage": 5,
+      "type": "find_target_sound",
+      "title_ar": "اختر الكلمات التي تحتوي على صوت /ʌ/"
+    },
+    {
+      "stage": 6,
+      "type": "missing_letter",
+      "title_ar": "أكمل بحرف u"
+    },
+    {
+      "stage": 7,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "picture_word_match": {
+      "interaction": "two_column_click_match",
+      "items": [
+        {
+          "word": "sun",
+          "picture_key": "sun"
+        },
+        {
+          "word": "cup",
+          "picture_key": "cup"
+        },
+        {
+          "word": "mum",
+          "picture_key": "mum"
+        },
+        {
+          "word": "rug",
+          "picture_key": "rug"
+        },
+        {
+          "word": "bus",
+          "picture_key": "bus"
+        }
+      ],
+      "shuffle": true
+    },
+    "missing_letter": [
+      {
+        "prompt": "s_n",
+        "answer": "u"
+      },
+      {
+        "prompt": "c_p",
+        "answer": "u"
+      },
+      {
+        "prompt": "m_m",
+        "answer": "u"
+      },
+      {
+        "prompt": "r_g",
+        "answer": "u"
+      },
+      {
+        "prompt": "b_s",
+        "answer": "u"
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "sun",
+          "lang": "en-GB",
+          "rate": 0.75,
+          "show_play_button": true
+        },
+        "options": [
+          "sun",
+          "bus",
+          "cup"
+        ],
+        "answer": "sun"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "rug",
+          "lang": "en-GB",
+          "rate": 0.75,
+          "show_play_button": true
+        },
+        "options": [
+          "mum",
+          "rug",
+          "bus"
+        ],
+        "answer": "rug"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "cup",
+          "lang": "en-GB",
+          "rate": 0.75,
+          "show_play_button": true
+        },
+        "options": [
+          "cup",
+          "sun",
+          "mum"
+        ],
+        "answer": "cup"
+      }
+    ],
+    "sound_sort": [
+      {
+        "prompt": "sun",
+        "has_target_sound": true
+      },
+      {
+        "prompt": "cup",
+        "has_target_sound": true
+      },
+      {
+        "prompt": "mum",
+        "has_target_sound": true
+      },
+      {
+        "prompt": "rug",
+        "has_target_sound": true
+      },
+      {
+        "prompt": "bus",
+        "has_target_sound": true
+      },
+      {
+        "prompt": "pen",
+        "has_target_sound": false
+      },
+      {
+        "prompt": "sit",
+        "has_target_sound": false
+      },
+      {
+        "prompt": "book",
+        "has_target_sound": false
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u2_l9_quiz_001",
+    "question_count": 10,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "audio_policy": {
+    "enabled": true,
+    "rule": "الصوت عنصر أساسي في درس phonics؛ يجب أن يكون لكل كلمة زر نطق، وأن تعمل أنشطة الاستماع بالصوت.",
+    "fallback": "browser_tts",
+    "lang": "en-GB",
+    "allow_replay": true
+  },
+  "curriculum_guard": {
+    "focus": "short u /ʌ/",
+    "source_words": [
+      "sun",
+      "cup",
+      "mum",
+      "rug",
+      "bus"
+    ],
+    "note_ar": "الكلمات الأساسية مطابقة للصورة المرفوعة، والأنشطة الإضافية تخدم تمييز الصوت فقط."
+  }
+}

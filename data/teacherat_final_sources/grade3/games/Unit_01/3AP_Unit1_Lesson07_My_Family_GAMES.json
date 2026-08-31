@@ -1,0 +1,289 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u1",
+  "lesson_id": "u1_l7",
+  "lesson_title_en": "My Family",
+  "games": [
+    {
+      "game_id": "u1_l7_game_001",
+      "type": "family_memory",
+      "title_ar": "ذاكرة العائلة",
+      "skill": "family_vocabulary",
+      "pairs": [
+        {
+          "left": "father",
+          "right": "الأب"
+        },
+        {
+          "left": "mother",
+          "right": "الأم"
+        },
+        {
+          "left": "brother",
+          "right": "الأخ"
+        },
+        {
+          "left": "sister",
+          "right": "الأخت"
+        },
+        {
+          "left": "grandfather",
+          "right": "الجد"
+        },
+        {
+          "left": "grandmother",
+          "right": "الجدة"
+        }
+      ],
+      "levels": {
+        "easy": 4,
+        "medium": 5,
+        "hard": 6
+      },
+      "shuffle": true
+    },
+    {
+      "game_id": "u1_l7_game_002",
+      "type": "he_she_sort",
+      "title_ar": "He أم She؟",
+      "skill": "pronouns",
+      "items": [
+        "father",
+        "mother",
+        "brother",
+        "sister",
+        "man",
+        "woman",
+        "boy",
+        "girl"
+      ],
+      "baskets": [
+        {
+          "label": "he",
+          "accept": [
+            "father",
+            "brother",
+            "man",
+            "boy"
+          ]
+        },
+        {
+          "label": "she",
+          "accept": [
+            "mother",
+            "sister",
+            "woman",
+            "girl"
+          ]
+        }
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u1_l7_game_003",
+      "type": "who_is_it",
+      "title_ar": "Who is he / she?",
+      "skill": "question_answer",
+      "rounds": [
+        {
+          "prompt": "Who is he?",
+          "options": [
+            "He's my father.",
+            "She's my mother.",
+            "She's my sister."
+          ],
+          "answer": "He's my father."
+        },
+        {
+          "prompt": "Who is she?",
+          "options": [
+            "She's my mother.",
+            "He's my brother.",
+            "He's my father."
+          ],
+          "answer": "She's my mother."
+        },
+        {
+          "prompt": "Who is he?",
+          "options": [
+            "He's my brother.",
+            "She's my sister.",
+            "She's my mother."
+          ],
+          "answer": "He's my brother."
+        },
+        {
+          "prompt": "Who is she?",
+          "options": [
+            "She's my sister.",
+            "He's my father.",
+            "He's my brother."
+          ],
+          "answer": "She's my sister."
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l7_game_004",
+      "type": "word_builder",
+      "title_ar": "كوّن كلمة العائلة",
+      "skill": "spelling",
+      "rounds": [
+        {
+          "letters": [
+            "t",
+            "f",
+            "a",
+            "h",
+            "e",
+            "r"
+          ],
+          "answer": "father"
+        },
+        {
+          "letters": [
+            "t",
+            "m",
+            "o",
+            "e",
+            "h",
+            "r"
+          ],
+          "answer": "mother"
+        },
+        {
+          "letters": [
+            "r",
+            "r",
+            "h",
+            "t",
+            "b",
+            "e",
+            "o"
+          ],
+          "answer": "brother"
+        },
+        {
+          "letters": [
+            "s",
+            "t",
+            "e",
+            "r",
+            "i",
+            "s"
+          ],
+          "answer": "sister"
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l7_game_005",
+      "type": "listen_and_catch",
+      "title_ar": "استمع والتقط",
+      "skill": "listening",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "grandfather",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "grandfather",
+            "grandmother",
+            "father"
+          ],
+          "answer": "grandfather"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "sister",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "brother",
+            "sister",
+            "mother"
+          ],
+          "answer": "sister"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Who is he?",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "Who is he?",
+            "Who is she?",
+            "How old are you?"
+          ],
+          "answer": "Who is he?"
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l7_game_006",
+      "type": "speed_choice",
+      "title_ar": "تحدي العائلة",
+      "skill": "rapid_recognition",
+      "time_limit_seconds": 45,
+      "questions": [
+        {
+          "prompt_ar": "اختر «الأب».",
+          "options": [
+            "father",
+            "mother",
+            "brother"
+          ],
+          "answer": "father"
+        },
+        {
+          "prompt_ar": "اختر «الجدة».",
+          "options": [
+            "grandfather",
+            "grandmother",
+            "sister"
+          ],
+          "answer": "grandmother"
+        },
+        {
+          "prompt_ar": "اختر ضمير sister.",
+          "options": [
+            "she",
+            "he",
+            "I"
+          ],
+          "answer": "she"
+        },
+        {
+          "prompt_ar": "اختر ضمير brother.",
+          "options": [
+            "he",
+            "she",
+            "you"
+          ],
+          "answer": "he"
+        }
+      ]
+    }
+  ],
+  "game_policy": {
+    "use_only_lesson_content": true,
+    "immediate_feedback": true,
+    "shuffle": true,
+    "progressive_difficulty": true,
+    "audio_rule": "أي لعبة استماع يجب أن تحتوي زر صوت فعّال."
+  }
+}

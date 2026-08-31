@@ -1,0 +1,207 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "curriculum": "Algerian Second Generation",
+  "term": 1,
+  "unit_id": "u1",
+  "unit_order": 1,
+  "unit_title_en": "Jobs, Occupations and Hobbies",
+  "unit_title_ar": "المهن والوظائف والهوايات",
+  "section_id": "section_2",
+  "section_order": 2,
+  "section_title_en": "Hobbies",
+  "section_title_ar": "الهوايات",
+  "interface_language": "ar",
+  "target_language": "en",
+  "lesson_id": "u1_s2_l2",
+  "lesson_order_in_section": 2,
+  "lesson_order_in_unit": 10,
+  "lesson_title_en": "I Read and Discover",
+  "lesson_title_ar": "أقرأ وأكتشف",
+  "content_boundaries": {
+    "starts_at": "2 I read and discover",
+    "ends_before": "3 I read and understand"
+  },
+  "objectives_ar": [
+    "يفهم التلميذ حوارًا قصيرًا حول الهوايات.",
+    "يعبّر عن الهوايات باستعمال love و prefer.",
+    "يتعرف على كلمات الهوايات: painting, playing, biking.",
+    "يميز بصريًا وسمعيًا كلمات تنتهي أو ترتبط بصيغة -ing في سياق الهوايات.",
+    "ينسخ ويصنف مفردات الهوايات وفق النمط الصوتي/الكتابي المعروض في الدرس."
+  ],
+  "reading_dialogue": [
+    "What's your hobby?",
+    "I love painting.",
+    "Do you like playing video games on weekends?",
+    "No, I don't. I prefer riding my bike.",
+    "Great!"
+  ],
+  "vocabulary": [
+    {
+      "word_en": "painting",
+      "meaning_ar": "الرسم",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "painting",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "playing",
+      "meaning_ar": "اللعب",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "playing",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "biking",
+      "meaning_ar": "ركوب الدراجة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "biking",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "football",
+      "meaning_ar": "كرة القدم",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "football",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "jogging",
+      "meaning_ar": "الركض الخفيف",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "jogging",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "drawing",
+      "meaning_ar": "الرسم",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "drawing",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "karate",
+      "meaning_ar": "الكاراتيه",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "karate",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "fishing",
+      "meaning_ar": "الصيد",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "fishing",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "swimming",
+      "meaning_ar": "السباحة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "swimming",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    }
+  ],
+  "key_language": [
+    {
+      "en": "What's your hobby?",
+      "ar": "ما هوايتك؟"
+    },
+    {
+      "en": "I love painting.",
+      "ar": "أحب الرسم."
+    },
+    {
+      "en": "Do you like playing video games on weekends?",
+      "ar": "هل تحب لعب ألعاب الفيديو في عطلة نهاية الأسبوع؟"
+    },
+    {
+      "en": "No, I don't. I prefer riding my bike.",
+      "ar": "لا. أفضل ركوب دراجتي."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task1",
+      "type": "read_words",
+      "instruction_en": "Read the words.",
+      "words": [
+        "painting",
+        "playing",
+        "biking"
+      ]
+    },
+    {
+      "id": "task2",
+      "type": "sound_and_copy",
+      "instruction_en": "Listen and copy the words that have the same target sound/pattern as in the model.",
+      "word_bank": [
+        "football",
+        "jogging",
+        "drawing",
+        "karate",
+        "fishing",
+        "swimming",
+        "Britain"
+      ]
+    },
+    {
+      "id": "task3",
+      "type": "copy_from_sentences",
+      "instruction_en": "Copy the words that have the same sound/pattern as in 'painting'.",
+      "sentences": [
+        "I love swimming.",
+        "We enjoy playing football.",
+        "I like watching cartoons.",
+        "I love helping blind people."
+      ],
+      "focus_note_ar": "يُحافظ على الكلمات والنمط كما في الكتاب دون توسيع صوتيات الدرس خارج الأمثلة المعروضة."
+    }
+  ],
+  "games_link": "games/TeacherAT_5AP_U1_S2_L02_I_Read_and_Discover_games.json"
+}

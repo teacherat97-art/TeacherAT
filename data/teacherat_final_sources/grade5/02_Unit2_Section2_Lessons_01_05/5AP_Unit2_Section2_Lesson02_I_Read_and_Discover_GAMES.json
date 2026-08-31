@@ -1,0 +1,104 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit_id": "u2",
+  "unit_order": 2,
+  "unit_title_en": "Home Town – City / Village: Amenities, Directions and Signs",
+  "unit_title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+  "section_id": "u2_s2",
+  "section_order": 2,
+  "section_title_en": "Directions and Signs",
+  "section_title_ar": "الاتجاهات والإشارات",
+  "lesson_id": "u2_s2_l2",
+  "lesson_order_in_section": 2,
+  "lesson_title_en": "I Read and Discover",
+  "games": [
+    {
+      "game_id": "u2_s2_l2_game_001",
+      "type": "sound_hunt",
+      "title_ar": "اصطد صوت Y",
+      "target_sound": "/j/",
+      "words": [
+        "Yacine",
+        "happy",
+        "yellow",
+        "Yemen",
+        "yes",
+        "family",
+        "make",
+        "you",
+        "yoyo"
+      ],
+      "answers": [
+        "Yacine",
+        "yellow",
+        "Yemen",
+        "yes",
+        "you",
+        "yoyo"
+      ]
+    },
+    {
+      "game_id": "u2_s2_l2_game_002",
+      "type": "picture_phonics",
+      "title_ar": "أي صورة تبدأ بصوت Y؟",
+      "items": [
+        {
+          "word": "yoga",
+          "correct": true
+        },
+        {
+          "word": "yacht",
+          "correct": true
+        },
+        {
+          "word": "yogurt",
+          "correct": true
+        },
+        {
+          "word": "baby",
+          "correct": false
+        },
+        {
+          "word": "city",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s2_l2_game_003",
+      "type": "route_builder",
+      "title_ar": "ابنِ الطريق",
+      "steps": [
+        "Go along this road.",
+        "Turn right.",
+        "It is next to the yellow building."
+      ]
+    },
+    {
+      "game_id": "u2_s2_l2_game_004",
+      "type": "quick_choice",
+      "title_ar": "اختر العبارة الصحيحة",
+      "questions": [
+        {
+          "prompt": "To continue on the same road:",
+          "options": [
+            "Go along this road.",
+            "Turn left."
+          ],
+          "answer": "Go along this road."
+        },
+        {
+          "prompt": "بجانب = ?",
+          "options": [
+            "next to",
+            "opposite"
+          ],
+          "answer": "next to"
+        }
+      ]
+    }
+  ]
+}

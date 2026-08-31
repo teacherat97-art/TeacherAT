@@ -1,0 +1,42 @@
+{
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit": {
+    "unit_id": "u2",
+    "title_en": "Home Town – City / Village: Amenities, Directions and Signs"
+  },
+  "section": {
+    "section_id": "u2_s1",
+    "title_en": "Amenities"
+  },
+  "lessons_in_package": [
+    {
+      "lesson": 1,
+      "title": "I Get Ready"
+    },
+    {
+      "lesson": 2,
+      "title": "Reading"
+    },
+    {
+      "lesson": 3,
+      "title": "I Read and Interact"
+    },
+    {
+      "lesson": 4,
+      "title": "I Read and Repeat"
+    }
+  ],
+  "file_pair_rule": "Each lesson has one TOOL JSON and one GAMES JSON.",
+  "files": [
+    "5AP_Unit2_Section1_Lesson01_I_Get_Ready_TOOL.json",
+    "5AP_Unit2_Section1_Lesson01_I_Get_Ready_GAMES.json",
+    "5AP_Unit2_Section1_Lesson02_Reading_TOOL.json",
+    "5AP_Unit2_Section1_Lesson02_Reading_GAMES.json",
+    "5AP_Unit2_Section1_Lesson03_I_Read_and_Interact_TOOL.json",
+    "5AP_Unit2_Section1_Lesson03_I_Read_and_Interact_GAMES.json",
+    "5AP_Unit2_Section1_Lesson04_I_Read_and_Repeat_TOOL.json",
+    "5AP_Unit2_Section1_Lesson04_I_Read_and_Repeat_GAMES.json"
+  ]
+}

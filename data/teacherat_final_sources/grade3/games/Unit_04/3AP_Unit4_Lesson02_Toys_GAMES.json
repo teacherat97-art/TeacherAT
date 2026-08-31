@@ -1,0 +1,351 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u4",
+  "lesson_id": "u4_l2",
+  "lesson_title_en": "Toys",
+  "games": [
+    {
+      "game_id": "u4_l2_game_001",
+      "type": "picture_word_match",
+      "title_ar": "طابق اللعبة باسمها",
+      "pairs": [
+        [
+          "ball",
+          "picture:ball"
+        ],
+        [
+          "teddy bear",
+          "picture:teddy_bear"
+        ],
+        [
+          "car",
+          "picture:car"
+        ],
+        [
+          "bike",
+          "picture:bike"
+        ],
+        [
+          "robot",
+          "picture:robot"
+        ],
+        [
+          "doll",
+          "picture:doll"
+        ],
+        [
+          "train",
+          "picture:train"
+        ],
+        [
+          "kite",
+          "picture:kite"
+        ]
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u4_l2_game_002",
+      "type": "unscramble",
+      "title_ar": "رتب الحروف",
+      "rounds": [
+        {
+          "scrambled": "IBEK",
+          "answer": "BIKE"
+        },
+        {
+          "scrambled": "RBOTO",
+          "answer": "ROBOT"
+        },
+        {
+          "scrambled": "IEKT",
+          "answer": "KITE"
+        },
+        {
+          "scrambled": "ACR",
+          "answer": "CAR"
+        },
+        {
+          "scrambled": "BLLA",
+          "answer": "BALL"
+        }
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u4_l2_game_003",
+      "type": "listen_and_tap",
+      "title_ar": "استمع واضغط على اللعبة",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "ball",
+            "lang": "en-GB",
+            "rate": 0.7,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "ball",
+            "teddy bear",
+            "car",
+            "bike",
+            "robot",
+            "doll",
+            "train",
+            "kite"
+          ],
+          "answer": "ball"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "teddy bear",
+            "lang": "en-GB",
+            "rate": 0.7,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "ball",
+            "teddy bear",
+            "car",
+            "bike",
+            "robot",
+            "doll",
+            "train",
+            "kite"
+          ],
+          "answer": "teddy bear"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "car",
+            "lang": "en-GB",
+            "rate": 0.7,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "ball",
+            "teddy bear",
+            "car",
+            "bike",
+            "robot",
+            "doll",
+            "train",
+            "kite"
+          ],
+          "answer": "car"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "bike",
+            "lang": "en-GB",
+            "rate": 0.7,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "ball",
+            "teddy bear",
+            "car",
+            "bike",
+            "robot",
+            "doll",
+            "train",
+            "kite"
+          ],
+          "answer": "bike"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "robot",
+            "lang": "en-GB",
+            "rate": 0.7,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "ball",
+            "teddy bear",
+            "car",
+            "bike",
+            "robot",
+            "doll",
+            "train",
+            "kite"
+          ],
+          "answer": "robot"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "doll",
+            "lang": "en-GB",
+            "rate": 0.7,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "ball",
+            "teddy bear",
+            "car",
+            "bike",
+            "robot",
+            "doll",
+            "train",
+            "kite"
+          ],
+          "answer": "doll"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "train",
+            "lang": "en-GB",
+            "rate": 0.7,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "ball",
+            "teddy bear",
+            "car",
+            "bike",
+            "robot",
+            "doll",
+            "train",
+            "kite"
+          ],
+          "answer": "train"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "kite",
+            "lang": "en-GB",
+            "rate": 0.7,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "ball",
+            "teddy bear",
+            "car",
+            "bike",
+            "robot",
+            "doll",
+            "train",
+            "kite"
+          ],
+          "answer": "kite"
+        }
+      ]
+    },
+    {
+      "game_id": "u4_l2_game_004",
+      "type": "colour_correction",
+      "title_ar": "صحح اللون",
+      "rounds": [
+        {
+          "statement": "It's a green ball.",
+          "context": "picture:red_ball",
+          "answer": "No, it's a red ball."
+        },
+        {
+          "statement": "It's a red car.",
+          "context": "picture:blue_car",
+          "answer": "No, it's a blue car."
+        },
+        {
+          "statement": "It's a brown bike.",
+          "context": "picture:yellow_bike",
+          "answer": "No, it's a yellow bike."
+        },
+        {
+          "statement": "It's a white kite.",
+          "context": "picture:green_kite",
+          "answer": "No, it's a green kite."
+        }
+      ]
+    },
+    {
+      "game_id": "u4_l2_game_005",
+      "type": "memory_pairs",
+      "title_ar": "ذاكرة الألعاب",
+      "pairs": [
+        [
+          "ball",
+          "picture:ball"
+        ],
+        [
+          "teddy bear",
+          "picture:teddy_bear"
+        ],
+        [
+          "car",
+          "picture:car"
+        ],
+        [
+          "bike",
+          "picture:bike"
+        ],
+        [
+          "robot",
+          "picture:robot"
+        ],
+        [
+          "doll",
+          "picture:doll"
+        ],
+        [
+          "train",
+          "picture:train"
+        ],
+        [
+          "kite",
+          "picture:kite"
+        ]
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u4_l2_game_006",
+      "type": "word_search",
+      "title_ar": "ابحث عن الألعاب",
+      "target_words": [
+        "CAR",
+        "BALL",
+        "KITE",
+        "BIKE",
+        "DOLL",
+        "TRAIN",
+        "ROBOT"
+      ],
+      "randomize_grid_on_retry": true
+    }
+  ],
+  "game_policy": {
+    "use_only_lesson_content": true,
+    "immediate_feedback": true,
+    "shuffle_where_possible": true,
+    "audio_rule": "أي لعبة استماع يجب أن تحتوي زر تشغيل وإعادة تشغيل فعّال."
+  }
+}

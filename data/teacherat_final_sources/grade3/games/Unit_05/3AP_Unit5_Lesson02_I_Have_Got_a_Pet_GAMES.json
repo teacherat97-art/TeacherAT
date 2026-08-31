@@ -1,0 +1,254 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u5",
+  "lesson_id": "u5_l2",
+  "lesson_title_en": "I Have Got a Pet",
+  "games": [
+    {
+      "game_id": "u5_l2_game_001",
+      "type": "question_answer_match",
+      "title_ar": "طابق السؤال بالإجابة",
+      "pairs": [
+        [
+          "Have you got a pet?",
+          "Yes, I have."
+        ],
+        [
+          "Has the goldfish got a fin?",
+          "Yes, it has."
+        ],
+        [
+          "Has the rabbit got a long tail?",
+          "No, it has not."
+        ],
+        [
+          "Have you got a big dog?",
+          "No, I have not."
+        ]
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u5_l2_game_002",
+      "type": "grammar_sort",
+      "title_ar": "Have got أم Has got؟",
+      "buckets": [
+        "have got",
+        "has got"
+      ],
+      "items": [
+        "I",
+        "you",
+        "we",
+        "they",
+        "he",
+        "she",
+        "it"
+      ],
+      "answers": {
+        "I": "have got",
+        "you": "have got",
+        "we": "have got",
+        "they": "have got",
+        "he": "has got",
+        "she": "has got",
+        "it": "has got"
+      }
+    },
+    {
+      "game_id": "u5_l2_game_003",
+      "type": "animal_parts_match",
+      "title_ar": "أجزاء الحيوان",
+      "pairs": [
+        [
+          "fin",
+          "picture:fin"
+        ],
+        [
+          "tail",
+          "picture:tail"
+        ],
+        [
+          "bill",
+          "picture:bill"
+        ]
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u5_l2_game_004",
+      "type": "sentence_builder",
+      "title_ar": "كوّن الجملة",
+      "rounds": [
+        {
+          "words": [
+            "I",
+            "have got",
+            "a",
+            "pet",
+            "."
+          ],
+          "answer": "I have got a pet."
+        },
+        {
+          "words": [
+            "Lina",
+            "has got",
+            "a",
+            "cat",
+            "."
+          ],
+          "answer": "Lina has got a cat."
+        },
+        {
+          "words": [
+            "The rabbit",
+            "has got",
+            "a",
+            "short tail",
+            "."
+          ],
+          "answer": "The rabbit has got a short tail."
+        },
+        {
+          "words": [
+            "My cat",
+            "is",
+            "brown",
+            "."
+          ],
+          "answer": "My cat is brown."
+        }
+      ]
+    },
+    {
+      "game_id": "u5_l2_game_005",
+      "type": "listen_and_choose",
+      "title_ar": "استمع واختر",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Have you got a pet?",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "Have you got a pet?",
+            "What colour is it?",
+            "What is it?"
+          ],
+          "answer": "Have you got a pet?"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "What is it?",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "What is it?",
+            "Has it got a tail?",
+            "What colour is it?"
+          ],
+          "answer": "What is it?"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "What colour is it?",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "What colour is it?",
+            "Have you got a pet?",
+            "What is it?"
+          ],
+          "answer": "What colour is it?"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Yes, I have.",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "Yes, I have.",
+            "No, I have not.",
+            "Yes, it has."
+          ],
+          "answer": "Yes, I have."
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "No, I have not.",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "No, it has not.",
+            "No, I have not.",
+            "Yes, I have."
+          ],
+          "answer": "No, I have not."
+        }
+      ]
+    },
+    {
+      "game_id": "u5_l2_game_006",
+      "type": "quick_correction",
+      "title_ar": "صحح بسرعة",
+      "rounds": [
+        {
+          "statement": "Aissem has got a cat.",
+          "picture": "boy_with_dog",
+          "answer": "No, he has not. He has a dog."
+        },
+        {
+          "statement": "Aissem has a small dog.",
+          "picture": "boy_with_small_dog",
+          "answer": "Yes, he has."
+        },
+        {
+          "statement": "The dog has got a long tail.",
+          "picture": "dog_short_tail",
+          "answer": "No, it has not. It has a short tail."
+        },
+        {
+          "statement": "The dog is brown.",
+          "picture": "brown_dog",
+          "answer": "Yes, it is."
+        }
+      ]
+    }
+  ],
+  "game_policy": {
+    "strict_to_lesson": true,
+    "immediate_feedback": true,
+    "shuffle_where_possible": true,
+    "audio_replay": true
+  }
+}

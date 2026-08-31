@@ -1,0 +1,90 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit": {
+    "unit_id": "u2",
+    "unit_order": 2,
+    "title_en": "Home Town – City / Village: Amenities, Directions and Signs",
+    "title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+    "section": {
+      "section_id": "u2_s1",
+      "section_order": 1,
+      "title_en": "Amenities",
+      "title_ar": "المرافق"
+    }
+  },
+  "lesson": {
+    "lesson_id": "u2_s1_l7",
+    "lesson_order_in_section": 7,
+    "lesson_order_in_unit": 7,
+    "title_en": "I Read and Discover",
+    "title_ar": "أقرأ وأكتشف",
+    "source": {
+      "type": "official_textbook",
+      "verified_from_uploaded_pages": true
+    }
+  },
+  "pedagogical_note_ar": "هذا الدرس مخصص لفهم الاتجاهات على خريطة وربطها بالمرافق، مع الحفاظ على نفس الهدف التعليمي للكتاب.",
+  "objectives_ar": [
+    "يفهم التلميذ تعليمات اتجاه بسيطة على خريطة.",
+    "يستعمل go straight ahead وturn left وturn right.",
+    "يفهم first turn عند إعطاء اتجاه.",
+    "يربط تعليمات الاتجاه بمرافق مثل bank, library, town hall, hotel, bakery, butcher's, stadium, police station, supermarket, school.",
+    "يحدد موقع مرفق بالنسبة إلى مرفق آخر باستعمال between وopposite وnext to."
+  ],
+  "core_language": {
+    "directions": [
+      "Go straight ahead.",
+      "Turn left.",
+      "Turn right.",
+      "Take the first turn on the right.",
+      "Take the first turn on the left."
+    ],
+    "position_words": [
+      "next to",
+      "between",
+      "opposite",
+      "behind",
+      "in front of"
+    ],
+    "amenities": [
+      "bank",
+      "library",
+      "town hall",
+      "café",
+      "hotel",
+      "bakery",
+      "butcher's",
+      "stadium",
+      "police station",
+      "supermarket",
+      "school"
+    ],
+    "model_route": [
+      "Go along the street.",
+      "Turn left.",
+      "Go straight ahead.",
+      "The place is between two amenities."
+    ]
+  },
+  "tool_activities": [
+    {
+      "type": "interactive_map",
+      "focus": "follow directions"
+    },
+    {
+      "type": "route_builder",
+      "focus": "left/right/straight"
+    },
+    {
+      "type": "location_completion",
+      "focus": "next to/between/opposite/behind/in front of"
+    },
+    {
+      "type": "drag_route_steps",
+      "focus": "ordering directions"
+    }
+  ]
+}

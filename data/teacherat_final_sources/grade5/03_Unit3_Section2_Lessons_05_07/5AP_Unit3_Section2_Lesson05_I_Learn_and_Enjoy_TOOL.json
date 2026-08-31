@@ -1,0 +1,84 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 3,
+  "unit_id": "u3",
+  "unit_order": 3,
+  "unit_title_en": "Holidays and Travelling",
+  "unit_title_ar": "العطل والسفر",
+  "section_id": "u3_s2",
+  "section_order": 2,
+  "section_title_en": "Travelling",
+  "section_title_ar": "السفر",
+  "lesson_id": "u3_s2_l5",
+  "lesson_order_in_section": 5,
+  "lesson_title_en": "I Learn and Enjoy",
+  "lesson_focus_en": "Transport categories, travel vocabulary, and sentence building",
+  "lesson_focus_ar": "تصنيف وسائل النقل وتثبيت مفردات السفر وبناء الجمل",
+  "objectives_ar": [
+    "يصنف التلميذ وسائل النقل إلى جوية وبرية ومائية.",
+    "يتعرف بصريًا ولفظيًا على plane, boat, car, train, bike, bus.",
+    "يثبت مفردات السفر من خلال ألعاب كلمات وتقاطع كلمات.",
+    "يرتب كلمات مبعثرة لتكوين جمل صحيحة عن تفضيلات السفر.",
+    "يستعمل love / like / enjoy / prefer مع travelling by + وسيلة نقل."
+  ],
+  "core_language": {
+    "transport_vocabulary": [
+      "plane",
+      "boat",
+      "car",
+      "train",
+      "bike",
+      "bus"
+    ],
+    "transport_categories": {
+      "air_transport": [
+        "plane"
+      ],
+      "land_transport": [
+        "car",
+        "train",
+        "bike",
+        "bus"
+      ],
+      "water_transport": [
+        "boat"
+      ]
+    },
+    "preference_verbs": [
+      "love",
+      "like",
+      "enjoy",
+      "prefer"
+    ],
+    "model_sentences": [
+      "I love travelling by car.",
+      "I enjoy travelling by boat.",
+      "I prefer travelling by plane.",
+      "I like travelling by bus."
+    ]
+  },
+  "tool_activities": [
+    {
+      "type": "category_table",
+      "focus": "air / land / water transport"
+    },
+    {
+      "type": "crossword",
+      "focus": "transport vocabulary"
+    },
+    {
+      "type": "word_order",
+      "focus": "travel preference sentences"
+    },
+    {
+      "type": "picture_word_match",
+      "focus": "transport recognition"
+    },
+    {
+      "type": "quick_review",
+      "focus": "love/like/enjoy/prefer + travelling by"
+    }
+  ]
+}

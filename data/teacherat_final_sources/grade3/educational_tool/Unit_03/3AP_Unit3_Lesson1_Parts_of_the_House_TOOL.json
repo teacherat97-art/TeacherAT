@@ -1,0 +1,318 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 2,
+  "unit": {
+    "unit_id": "u3",
+    "unit_order": 3,
+    "title_en": "My Home",
+    "title_ar": "منزلي"
+  },
+  "lesson": {
+    "lesson_id": "u3_l1",
+    "lesson_order": 1,
+    "title_en": "Parts of the House",
+    "title_ar": "أجزاء المنزل",
+    "source": {
+      "type": "official_textbook",
+      "verified_from_uploaded_pages": true
+    }
+  },
+  "objectives_ar": [
+    "يتعرف التلميذ على أجزاء المنزل ويسميها بالإنجليزية.",
+    "يربط بعض قطع الأثاث بالغرفة المناسبة.",
+    "يستعمل جملاً بسيطة للتعبير عن النشاط والمكان.",
+    "يميز بين There is و There are للتعبير عن المفرد والجمع."
+  ],
+  "vocabulary": {
+    "parts_of_house": [
+      "house",
+      "bedroom",
+      "living room",
+      "kitchen",
+      "bathroom",
+      "dining room",
+      "garage",
+      "garden",
+      "hallway",
+      "stairs",
+      "toilet",
+      "study room"
+    ],
+    "furniture": [
+      "bed",
+      "sofa",
+      "fridge",
+      "bookcase"
+    ]
+  },
+  "language_focus": {
+    "place_sentences": [
+      {
+        "pattern": "I eat food in the dining room.",
+        "meaning_ar": "آكل الطعام في غرفة الطعام."
+      },
+      {
+        "pattern": "I do my homework in the study room.",
+        "meaning_ar": "أقوم بواجبي في غرفة الدراسة."
+      },
+      {
+        "pattern": "I wash my face in the bathroom.",
+        "meaning_ar": "أغسل وجهي في الحمام."
+      },
+      {
+        "pattern": "I cook dinner in the kitchen.",
+        "meaning_ar": "أطبخ العشاء في المطبخ."
+      }
+    ],
+    "there_is_are": {
+      "singular": {
+        "form": "There is + one/singular noun",
+        "example": "There is one kitchen."
+      },
+      "plural": {
+        "form": "There are + number/plural noun",
+        "example": "There are two bedrooms."
+      }
+    }
+  },
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "picture_vocabulary",
+      "title_ar": "تعرّف على أجزاء المنزل",
+      "items": [
+        "house",
+        "bedroom",
+        "living room",
+        "kitchen",
+        "bathroom",
+        "dining room",
+        "garage",
+        "garden",
+        "hallway",
+        "stairs",
+        "toilet",
+        "study room"
+      ]
+    },
+    {
+      "stage": 2,
+      "type": "furniture_to_room",
+      "title_ar": "أين نجد هذه الأشياء؟",
+      "items": [
+        "bed",
+        "sofa",
+        "fridge",
+        "bookcase"
+      ]
+    },
+    {
+      "stage": 3,
+      "type": "activity_to_room",
+      "title_ar": "ماذا نفعل في كل غرفة؟"
+    },
+    {
+      "stage": 4,
+      "type": "grammar",
+      "title_ar": "There is / There are"
+    },
+    {
+      "stage": 5,
+      "type": "interactive_practice",
+      "title_ar": "تدرّب"
+    },
+    {
+      "stage": 6,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "audio": {
+    "enabled": true,
+    "mode": "tts",
+    "lang": "en-GB",
+    "rate": 0.78,
+    "play_buttons_for_vocabulary": true,
+    "play_buttons_for_examples": true
+  },
+  "exercises": {
+    "room_recognition": [
+      {
+        "prompt_ar": "اختر غرفة النوم.",
+        "options": [
+          "bedroom",
+          "kitchen",
+          "garage"
+        ],
+        "answer": "bedroom"
+      },
+      {
+        "prompt_ar": "اختر المطبخ.",
+        "options": [
+          "garden",
+          "kitchen",
+          "hallway"
+        ],
+        "answer": "kitchen"
+      },
+      {
+        "prompt_ar": "اختر غرفة الجلوس.",
+        "options": [
+          "living room",
+          "bathroom",
+          "study room"
+        ],
+        "answer": "living room"
+      },
+      {
+        "prompt_ar": "اختر غرفة الدراسة.",
+        "options": [
+          "dining room",
+          "study room",
+          "garage"
+        ],
+        "answer": "study room"
+      }
+    ],
+    "furniture_room_match": {
+      "interaction": "two_column_click_match",
+      "left": [
+        "bed",
+        "sofa",
+        "fridge",
+        "bookcase"
+      ],
+      "right": [
+        "kitchen",
+        "bedroom",
+        "study room",
+        "living room"
+      ],
+      "shuffle": true,
+      "answers": {
+        "bed": "bedroom",
+        "sofa": "living room",
+        "fridge": "kitchen",
+        "bookcase": "study room"
+      }
+    },
+    "activity_room": [
+      {
+        "prompt": "I eat food in the _____.",
+        "options": [
+          "dining room",
+          "garage",
+          "bedroom"
+        ],
+        "answer": "dining room"
+      },
+      {
+        "prompt": "I do my homework in the _____.",
+        "options": [
+          "study room",
+          "bathroom",
+          "garden"
+        ],
+        "answer": "study room"
+      },
+      {
+        "prompt": "I wash my face in the _____.",
+        "options": [
+          "bathroom",
+          "garage",
+          "living room"
+        ],
+        "answer": "bathroom"
+      },
+      {
+        "prompt": "I cook dinner in the _____.",
+        "options": [
+          "kitchen",
+          "hallway",
+          "bedroom"
+        ],
+        "answer": "kitchen"
+      }
+    ],
+    "there_is_are": [
+      {
+        "prompt": "_____ one kitchen.",
+        "options": [
+          "There is",
+          "There are"
+        ],
+        "answer": "There is"
+      },
+      {
+        "prompt": "_____ two bedrooms.",
+        "options": [
+          "There is",
+          "There are"
+        ],
+        "answer": "There are"
+      },
+      {
+        "prompt": "_____ one living room.",
+        "options": [
+          "There is",
+          "There are"
+        ],
+        "answer": "There is"
+      },
+      {
+        "prompt": "_____ two garages.",
+        "options": [
+          "There is",
+          "There are"
+        ],
+        "answer": "There are"
+      },
+      {
+        "prompt": "_____ three toilets.",
+        "options": [
+          "There is",
+          "There are"
+        ],
+        "answer": "There are"
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u3_l1_quiz_001",
+    "question_count": 10,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "curriculum_guard": {
+    "strict_to_uploaded_textbook_content": true,
+    "core_rooms": [
+      "house",
+      "bedroom",
+      "living room",
+      "kitchen",
+      "bathroom",
+      "dining room",
+      "garage",
+      "garden",
+      "hallway",
+      "stairs",
+      "toilet",
+      "study room"
+    ],
+    "core_furniture": [
+      "bed",
+      "sofa",
+      "fridge",
+      "bookcase"
+    ],
+    "grammar": [
+      "There is",
+      "There are"
+    ]
+  }
+}

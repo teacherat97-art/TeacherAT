@@ -1,0 +1,61 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "curriculum": "Algerian Second Generation",
+  "term": 1,
+  "unit_id": "u1",
+  "unit_order": 1,
+  "unit_title_en": "Jobs, Occupations and Hobbies",
+  "unit_title_ar": "المهن والوظائف والهوايات",
+  "sequence_title_en": "Sequence One",
+  "interface_language": "ar",
+  "target_language": "en",
+  "lesson_id": "u1_l8",
+  "lesson_order": 8,
+  "lesson_title_en": "I Write",
+  "lesson_title_ar": "أكتب",
+  "source": {
+    "type": "official_textbook",
+    "pages": [
+      23
+    ]
+  },
+  "content_boundaries": {
+    "starts_at": "8 — I write",
+    "note_ar": "هذا هو نشاط الإنتاج الكتابي الختامي في هذه المجموعة من دروس الوحدة."
+  },
+  "objectives_ar": [
+    "يكتب التلميذ جملًا مترابطة انطلاقًا من جدول معلومات.",
+    "يصف شخصًا من العائلة بذكر صلة القرابة والعمر والمهنة ومكان العمل.",
+    "يوظف He is و He works في إنتاج كتابي قصير صحيح."
+  ],
+  "writing_task": {
+    "instruction_en": "Use the information in the table and write sentences.",
+    "table": {
+      "Family Relation": "my grandfather",
+      "Age": "74",
+      "Job": "a farmer",
+      "Workplace": "farm"
+    },
+    "expected_points": [
+      "My grandfather is 74.",
+      "He is a farmer.",
+      "He works on a farm."
+    ],
+    "model_en": "My grandfather is 74. He is a farmer. He works on a farm."
+  },
+  "writing_support": {
+    "sentence_starters": [
+      "My grandfather is ...",
+      "He is a ...",
+      "He works on a ..."
+    ],
+    "checklist_ar": [
+      "أبدأ الجملة بحرف كبير.",
+      "أضع نقطة في نهاية الجملة.",
+      "أكتب العمر والمهنة ومكان العمل كما في الجدول."
+    ]
+  },
+  "games_link": "games/TeacherAT_5AP_U1_L08_I_Write_games.json"
+}

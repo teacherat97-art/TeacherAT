@@ -1,0 +1,105 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit": {
+    "unit_id": "u2",
+    "unit_order": 2,
+    "title_en": "Home Town – City / Village: Amenities, Directions and Signs",
+    "title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+    "section": {
+      "section_id": "u2_s1",
+      "section_order": 1,
+      "title_en": "Amenities",
+      "title_ar": "المرافق"
+    }
+  },
+  "lesson": {
+    "lesson_id": "u2_s1_l8",
+    "lesson_order_in_section": 8,
+    "lesson_order_in_unit": 8,
+    "title_en": "I Learn and Enjoy",
+    "title_ar": "أتعلم وأستمتع",
+    "source": {
+      "type": "official_textbook",
+      "verified_from_uploaded_pages": true
+    }
+  },
+  "pedagogical_note_ar": "الدرس عبارة عن تثبيت تفاعلي لما سبق: مفردات المرافق، There is/There are، وحروف المكان، وليس نسخ ألعاب الكتاب حرفياً.",
+  "objectives_ar": [
+    "يراجع التلميذ أسماء المرافق في المدينة والقرية.",
+    "يثبت استعمال There is وThere are.",
+    "يصحح أخطاء شائعة في الجملة الإنجليزية البسيطة.",
+    "يرتب كلمات لتكوين جمل صحيحة عن المرافق في مسقط الرأس.",
+    "يثبت حروف وتراكيب المكان: next to, opposite, between, in front of, behind.",
+    "يوظف المهارات السابقة في ألعاب قصيرة متنوعة."
+  ],
+  "core_language": {
+    "amenities": [
+      "bank",
+      "school",
+      "café",
+      "stadium",
+      "hotel",
+      "mall",
+      "market",
+      "post office",
+      "airport",
+      "library",
+      "theatre",
+      "park",
+      "museum",
+      "bakery",
+      "cinema",
+      "town hall",
+      "restaurant",
+      "bookstore"
+    ],
+    "grammar_review": [
+      "There is + singular amenity.",
+      "There are + plural amenities.",
+      "My name is ...",
+      "There is an airport in my hometown."
+    ],
+    "position_words": [
+      "next to",
+      "opposite",
+      "between",
+      "in front of",
+      "behind"
+    ],
+    "common_error_models": [
+      {
+        "incorrect": "My name are Mohamed.",
+        "correct": "My name is Mohamed."
+      },
+      {
+        "incorrect": "There are a airport at my hometown.",
+        "correct": "There is an airport in my hometown."
+      }
+    ]
+  },
+  "tool_activities": [
+    {
+      "type": "word_search_style_review",
+      "focus": "amenities vocabulary"
+    },
+    {
+      "type": "crossword_style_review",
+      "focus": "amenities recognition"
+    },
+    {
+      "type": "error_correction",
+      "focus": "is/are + a/an + in/at"
+    },
+    {
+      "type": "sentence_builder",
+      "focus": "There is / There are"
+    },
+    {
+      "type": "position_visual_quiz",
+      "focus": "next to/opposite/between/in front of/behind"
+    }
+  ]
+}

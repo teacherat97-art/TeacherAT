@@ -1,0 +1,445 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u4",
+  "lesson_id": "u4_l4",
+  "lesson_title_en": "My Handwriting – c, a, d, e, g",
+  "games": [
+    {
+      "game_id": "u4_l4_game_001",
+      "type": "case_match",
+      "title_ar": "الصغير والكبير",
+      "pairs": [
+        [
+          "c",
+          "C"
+        ],
+        [
+          "a",
+          "A"
+        ],
+        [
+          "d",
+          "D"
+        ],
+        [
+          "e",
+          "E"
+        ],
+        [
+          "g",
+          "G"
+        ]
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u4_l4_game_002",
+      "type": "letter_hunt",
+      "title_ar": "ابحث عن الحرف",
+      "rounds": [
+        {
+          "target": "c",
+          "items": [
+            "e",
+            "c",
+            "a",
+            "g"
+          ],
+          "answer": "c"
+        },
+        {
+          "target": "a",
+          "items": [
+            "d",
+            "g",
+            "a",
+            "c"
+          ],
+          "answer": "a"
+        },
+        {
+          "target": "d",
+          "items": [
+            "a",
+            "d",
+            "g",
+            "e"
+          ],
+          "answer": "d"
+        },
+        {
+          "target": "e",
+          "items": [
+            "c",
+            "a",
+            "g",
+            "e"
+          ],
+          "answer": "e"
+        },
+        {
+          "target": "g",
+          "items": [
+            "e",
+            "d",
+            "g",
+            "a"
+          ],
+          "answer": "g"
+        },
+        {
+          "target": "C",
+          "items": [
+            "G",
+            "C",
+            "E",
+            "A"
+          ],
+          "answer": "C"
+        },
+        {
+          "target": "A",
+          "items": [
+            "D",
+            "G",
+            "A",
+            "C"
+          ],
+          "answer": "A"
+        },
+        {
+          "target": "D",
+          "items": [
+            "A",
+            "D",
+            "G",
+            "E"
+          ],
+          "answer": "D"
+        },
+        {
+          "target": "E",
+          "items": [
+            "C",
+            "A",
+            "G",
+            "E"
+          ],
+          "answer": "E"
+        },
+        {
+          "target": "G",
+          "items": [
+            "E",
+            "D",
+            "G",
+            "A"
+          ],
+          "answer": "G"
+        }
+      ]
+    },
+    {
+      "game_id": "u4_l4_game_003",
+      "type": "visual_trace",
+      "title_ar": "تتبّع الحرف",
+      "letters": [
+        "c",
+        "a",
+        "d",
+        "e",
+        "g",
+        "C",
+        "A",
+        "D",
+        "E",
+        "G"
+      ],
+      "interaction": "finger_or_pointer_path",
+      "score_rule": "completion"
+    },
+    {
+      "game_id": "u4_l4_game_004",
+      "type": "case_sort",
+      "title_ar": "صغير أم كبير؟",
+      "buckets": [
+        "small",
+        "BIG"
+      ],
+      "items": [
+        "c",
+        "A",
+        "d",
+        "E",
+        "g",
+        "C",
+        "a",
+        "D",
+        "e",
+        "G"
+      ],
+      "answers": {
+        "c": "small",
+        "A": "BIG",
+        "d": "small",
+        "E": "BIG",
+        "g": "small",
+        "C": "BIG",
+        "a": "small",
+        "D": "BIG",
+        "e": "small",
+        "G": "BIG"
+      }
+    },
+    {
+      "game_id": "u4_l4_game_005",
+      "type": "copy_pattern",
+      "title_ar": "أكمل النمط",
+      "rounds": [
+        {
+          "pattern": [
+            "c",
+            "c",
+            "?"
+          ],
+          "options": [
+            "c",
+            "a",
+            "e"
+          ],
+          "answer": "c"
+        },
+        {
+          "pattern": [
+            "a",
+            "a",
+            "?"
+          ],
+          "options": [
+            "d",
+            "a",
+            "g"
+          ],
+          "answer": "a"
+        },
+        {
+          "pattern": [
+            "d",
+            "d",
+            "?"
+          ],
+          "options": [
+            "d",
+            "g",
+            "a"
+          ],
+          "answer": "d"
+        },
+        {
+          "pattern": [
+            "e",
+            "e",
+            "?"
+          ],
+          "options": [
+            "c",
+            "e",
+            "g"
+          ],
+          "answer": "e"
+        },
+        {
+          "pattern": [
+            "g",
+            "g",
+            "?"
+          ],
+          "options": [
+            "a",
+            "d",
+            "g"
+          ],
+          "answer": "g"
+        },
+        {
+          "pattern": [
+            "C",
+            "C",
+            "?"
+          ],
+          "options": [
+            "C",
+            "A",
+            "G"
+          ],
+          "answer": "C"
+        },
+        {
+          "pattern": [
+            "A",
+            "A",
+            "?"
+          ],
+          "options": [
+            "D",
+            "A",
+            "E"
+          ],
+          "answer": "A"
+        },
+        {
+          "pattern": [
+            "D",
+            "D",
+            "?"
+          ],
+          "options": [
+            "G",
+            "D",
+            "C"
+          ],
+          "answer": "D"
+        },
+        {
+          "pattern": [
+            "E",
+            "E",
+            "?"
+          ],
+          "options": [
+            "E",
+            "C",
+            "A"
+          ],
+          "answer": "E"
+        },
+        {
+          "pattern": [
+            "G",
+            "G",
+            "?"
+          ],
+          "options": [
+            "D",
+            "A",
+            "G"
+          ],
+          "answer": "G"
+        }
+      ]
+    },
+    {
+      "game_id": "u4_l4_game_006",
+      "type": "listen_and_tap_letter",
+      "title_ar": "استمع واضغط على الحرف",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "C",
+            "lang": "en-GB",
+            "rate": 0.75,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "C",
+            "A",
+            "D",
+            "E",
+            "G"
+          ],
+          "answer": "C"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "A",
+            "lang": "en-GB",
+            "rate": 0.75,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "C",
+            "A",
+            "D",
+            "E",
+            "G"
+          ],
+          "answer": "A"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "D",
+            "lang": "en-GB",
+            "rate": 0.75,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "C",
+            "A",
+            "D",
+            "E",
+            "G"
+          ],
+          "answer": "D"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "E",
+            "lang": "en-GB",
+            "rate": 0.75,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "C",
+            "A",
+            "D",
+            "E",
+            "G"
+          ],
+          "answer": "E"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "G",
+            "lang": "en-GB",
+            "rate": 0.75,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "C",
+            "A",
+            "D",
+            "E",
+            "G"
+          ],
+          "answer": "G"
+        }
+      ]
+    }
+  ],
+  "game_policy": {
+    "handwriting_simulation": true,
+    "use_only_target_letters": true,
+    "immediate_feedback": true,
+    "shuffle_where_possible": true,
+    "note_ar": "الألعاب تحاكي أهداف handwriting ولا تستبدل التدريب الحقيقي بالقلم والورق."
+  }
+}

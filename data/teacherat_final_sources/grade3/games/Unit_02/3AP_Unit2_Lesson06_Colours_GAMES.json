@@ -1,0 +1,481 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u2",
+  "lesson_id": "u2_l6",
+  "lesson_title_en": "Colours",
+  "games": [
+    {
+      "game_id": "u2_l6_game_001",
+      "type": "colour_match",
+      "title_ar": "طابق اللون",
+      "skill": "colour_word_recognition",
+      "items": [
+        {
+          "word": "red",
+          "target_colour": "red"
+        },
+        {
+          "word": "pink",
+          "target_colour": "pink"
+        },
+        {
+          "word": "yellow",
+          "target_colour": "yellow"
+        },
+        {
+          "word": "orange",
+          "target_colour": "orange"
+        },
+        {
+          "word": "black",
+          "target_colour": "black"
+        },
+        {
+          "word": "grey",
+          "target_colour": "grey"
+        },
+        {
+          "word": "white",
+          "target_colour": "white"
+        },
+        {
+          "word": "brown",
+          "target_colour": "brown"
+        },
+        {
+          "word": "purple",
+          "target_colour": "purple"
+        },
+        {
+          "word": "blue",
+          "target_colour": "blue"
+        },
+        {
+          "word": "green",
+          "target_colour": "green"
+        }
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u2_l6_game_002",
+      "type": "colour_hunt",
+      "title_ar": "اصطد اللون الصحيح",
+      "skill": "visual_recognition",
+      "rounds": [
+        {
+          "prompt_en": "red",
+          "options": [
+            "red",
+            "pink",
+            "grey"
+          ],
+          "answer": "red"
+        },
+        {
+          "prompt_en": "pink",
+          "options": [
+            "pink",
+            "yellow",
+            "white"
+          ],
+          "answer": "pink"
+        },
+        {
+          "prompt_en": "yellow",
+          "options": [
+            "yellow",
+            "orange",
+            "brown"
+          ],
+          "answer": "yellow"
+        },
+        {
+          "prompt_en": "orange",
+          "options": [
+            "orange",
+            "black",
+            "purple"
+          ],
+          "answer": "orange"
+        },
+        {
+          "prompt_en": "black",
+          "options": [
+            "black",
+            "grey",
+            "blue"
+          ],
+          "answer": "black"
+        },
+        {
+          "prompt_en": "grey",
+          "options": [
+            "grey",
+            "white",
+            "green"
+          ],
+          "answer": "grey"
+        },
+        {
+          "prompt_en": "white",
+          "options": [
+            "white",
+            "brown",
+            "red"
+          ],
+          "answer": "white"
+        },
+        {
+          "prompt_en": "brown",
+          "options": [
+            "brown",
+            "purple",
+            "pink"
+          ],
+          "answer": "brown"
+        },
+        {
+          "prompt_en": "purple",
+          "options": [
+            "purple",
+            "blue",
+            "yellow"
+          ],
+          "answer": "purple"
+        },
+        {
+          "prompt_en": "blue",
+          "options": [
+            "blue",
+            "green",
+            "orange"
+          ],
+          "answer": "blue"
+        },
+        {
+          "prompt_en": "green",
+          "options": [
+            "green",
+            "red",
+            "black"
+          ],
+          "answer": "green"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l6_game_003",
+      "type": "missing_letters",
+      "title_ar": "أكمل اللون",
+      "skill": "spelling",
+      "rounds": [
+        {
+          "prompt": "r_d",
+          "answer": "red"
+        },
+        {
+          "prompt": "p_nk",
+          "answer": "pink"
+        },
+        {
+          "prompt": "y_llow",
+          "answer": "yellow"
+        },
+        {
+          "prompt": "or_nge",
+          "answer": "orange"
+        },
+        {
+          "prompt": "bl_ck",
+          "answer": "black"
+        },
+        {
+          "prompt": "gr_y",
+          "answer": "grey"
+        },
+        {
+          "prompt": "wh_te",
+          "answer": "white"
+        },
+        {
+          "prompt": "br_wn",
+          "answer": "brown"
+        },
+        {
+          "prompt": "pur_le",
+          "answer": "purple"
+        },
+        {
+          "prompt": "bl_e",
+          "answer": "blue"
+        },
+        {
+          "prompt": "gr_en",
+          "answer": "green"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l6_game_004",
+      "type": "listen_and_catch",
+      "title_ar": "استمع والتقط اللون",
+      "skill": "listening",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "red",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "red",
+            "pink",
+            "orange"
+          ],
+          "answer": "red"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "pink",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "pink",
+            "yellow",
+            "black"
+          ],
+          "answer": "pink"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "yellow",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "yellow",
+            "orange",
+            "grey"
+          ],
+          "answer": "yellow"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "orange",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "orange",
+            "black",
+            "white"
+          ],
+          "answer": "orange"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "black",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "black",
+            "grey",
+            "brown"
+          ],
+          "answer": "black"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "grey",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "grey",
+            "white",
+            "purple"
+          ],
+          "answer": "grey"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "white",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "white",
+            "brown",
+            "blue"
+          ],
+          "answer": "white"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "brown",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "brown",
+            "purple",
+            "green"
+          ],
+          "answer": "brown"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "purple",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "purple",
+            "blue",
+            "red"
+          ],
+          "answer": "purple"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "blue",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "blue",
+            "green",
+            "pink"
+          ],
+          "answer": "blue"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "green",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "green",
+            "red",
+            "yellow"
+          ],
+          "answer": "green"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l6_game_005",
+      "type": "memory_pairs",
+      "title_ar": "ذاكرة الألوان",
+      "skill": "word_colour_association",
+      "pairs": [
+        {
+          "word": "red",
+          "colour": "red"
+        },
+        {
+          "word": "pink",
+          "colour": "pink"
+        },
+        {
+          "word": "yellow",
+          "colour": "yellow"
+        },
+        {
+          "word": "orange",
+          "colour": "orange"
+        },
+        {
+          "word": "black",
+          "colour": "black"
+        },
+        {
+          "word": "grey",
+          "colour": "grey"
+        },
+        {
+          "word": "white",
+          "colour": "white"
+        },
+        {
+          "word": "brown",
+          "colour": "brown"
+        },
+        {
+          "word": "purple",
+          "colour": "purple"
+        },
+        {
+          "word": "blue",
+          "colour": "blue"
+        },
+        {
+          "word": "green",
+          "colour": "green"
+        }
+      ],
+      "shuffle": true
+    }
+  ],
+  "game_policy": {
+    "use_only_lesson_content": true,
+    "allowed_vocabulary": [
+      "red",
+      "pink",
+      "yellow",
+      "orange",
+      "black",
+      "grey",
+      "white",
+      "brown",
+      "purple",
+      "blue",
+      "green"
+    ],
+    "immediate_feedback": true,
+    "shuffle": true,
+    "progressive_difficulty": true,
+    "audio_rule": "أي لعبة استماع يجب أن تحتوي زر صوت فعّال."
+  }
+}

@@ -1,0 +1,514 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 1,
+  "unit": {
+    "unit_id": "u1",
+    "unit_order": 1,
+    "title_en": "Me, My Family and My Friends",
+    "title_ar": "أنا، عائلتي وأصدقائي"
+  },
+  "lesson": {
+    "lesson_id": "u1_l2",
+    "lesson_order": 2,
+    "title_en": "Greetings and Farewells",
+    "title_ar": "التحيات والوداع",
+    "source": {
+      "type": "official_textbook",
+      "verified_from_uploaded_pages": true
+    }
+  },
+  "objectives_ar": [
+    "يتعرف التلميذ على التحيات الأساسية والعبارات المستعملة عند الوداع.",
+    "يميّز بين Good morning وGood afternoon وGood evening وGood night.",
+    "يستعمل Hello وHi للتحية.",
+    "يستعمل Goodbye وBye وSee you عند الوداع.",
+    "يفهم الفرق الوظيفي بين greetings وfarewells.",
+    "يختار العبارة المناسبة حسب الوقت أو الموقف."
+  ],
+  "core_language": {
+    "time_words": [
+      {
+        "word_en": "morning",
+        "meaning_ar": "الصباح"
+      },
+      {
+        "word_en": "afternoon",
+        "meaning_ar": "بعد الظهر"
+      },
+      {
+        "word_en": "evening",
+        "meaning_ar": "المساء"
+      },
+      {
+        "word_en": "night",
+        "meaning_ar": "الليل"
+      }
+    ],
+    "greetings": [
+      "Hello",
+      "Hi",
+      "Good morning",
+      "Good afternoon",
+      "Good evening"
+    ],
+    "farewells": [
+      "Goodbye",
+      "Bye",
+      "See you",
+      "Good night"
+    ],
+    "usage_notes_ar": [
+      "Good morning تستعمل في الصباح.",
+      "Good afternoon تستعمل بعد الظهر.",
+      "Good evening تستعمل في المساء.",
+      "Good night تستعمل عند الوداع أو قبل النوم، وليست تحية افتتاحية عادية."
+    ]
+  },
+  "audio_items": [
+    {
+      "id": "u1_l2_audio_001",
+      "text_en": "Hello",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Hello",
+        "lang": "en-US",
+        "rate": 0.85,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l2_audio_002",
+      "text_en": "Hi",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Hi",
+        "lang": "en-US",
+        "rate": 0.85,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l2_audio_003",
+      "text_en": "Good morning",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Good morning",
+        "lang": "en-US",
+        "rate": 0.85,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l2_audio_004",
+      "text_en": "Good afternoon",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Good afternoon",
+        "lang": "en-US",
+        "rate": 0.85,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l2_audio_005",
+      "text_en": "Good evening",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Good evening",
+        "lang": "en-US",
+        "rate": 0.85,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l2_audio_006",
+      "text_en": "Goodbye",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Goodbye",
+        "lang": "en-US",
+        "rate": 0.85,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l2_audio_007",
+      "text_en": "Bye",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Bye",
+        "lang": "en-US",
+        "rate": 0.85,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l2_audio_008",
+      "text_en": "See you",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "See you",
+        "lang": "en-US",
+        "rate": 0.85,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l2_audio_009",
+      "text_en": "Good night",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Good night",
+        "lang": "en-US",
+        "rate": 0.85,
+        "show_play_button": true
+      }
+    }
+  ],
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "learn",
+      "title_ar": "تعلّم التحيات والوداع",
+      "show_audio_button": true
+    },
+    {
+      "stage": 2,
+      "type": "classify",
+      "title_ar": "صنّف: Greeting أم Farewell"
+    },
+    {
+      "stage": 3,
+      "type": "time_context",
+      "title_ar": "اختر العبارة المناسبة حسب الوقت"
+    },
+    {
+      "stage": 4,
+      "type": "practice",
+      "title_ar": "تدرّب"
+    },
+    {
+      "stage": 5,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "u1_l2_mcq_001",
+        "question_ar": "ماذا نقول في الصباح؟",
+        "options": [
+          "Good morning",
+          "Good evening",
+          "Good night"
+        ],
+        "answer": "Good morning",
+        "points": 1
+      },
+      {
+        "id": "u1_l2_mcq_002",
+        "question_ar": "ماذا نقول بعد الظهر؟",
+        "options": [
+          "Good afternoon",
+          "Good morning",
+          "Goodbye"
+        ],
+        "answer": "Good afternoon",
+        "points": 1
+      },
+      {
+        "id": "u1_l2_mcq_003",
+        "question_ar": "ماذا نقول في المساء؟",
+        "options": [
+          "Good evening",
+          "Good morning",
+          "See you"
+        ],
+        "answer": "Good evening",
+        "points": 1
+      },
+      {
+        "id": "u1_l2_mcq_004",
+        "question_ar": "أي عبارة تستعمل عند الوداع؟",
+        "options": [
+          "Goodbye",
+          "Hello",
+          "Good morning"
+        ],
+        "answer": "Goodbye",
+        "points": 1
+      },
+      {
+        "id": "u1_l2_mcq_005",
+        "question_ar": "أي عبارة تعني «أراك لاحقًا»؟",
+        "options": [
+          "See you",
+          "Hi",
+          "Good afternoon"
+        ],
+        "answer": "See you",
+        "points": 1
+      },
+      {
+        "id": "u1_l2_mcq_006",
+        "question_ar": "ماذا نقول عادة قبل النوم أو عند الوداع ليلًا؟",
+        "options": [
+          "Good night",
+          "Good evening",
+          "Hello"
+        ],
+        "answer": "Good night",
+        "points": 1
+      }
+    ],
+    "classification": [
+      {
+        "id": "u1_l2_class_001",
+        "instruction_ar": "ضع كل عبارة في المجموعة الصحيحة.",
+        "interaction": "drag_to_basket",
+        "items": [
+          "Hello",
+          "Hi",
+          "Good morning",
+          "Good afternoon",
+          "Good evening",
+          "Goodbye",
+          "Bye",
+          "See you",
+          "Good night"
+        ],
+        "baskets": [
+          {
+            "id": "greetings",
+            "label": "Greetings",
+            "accept": [
+              "Hello",
+              "Hi",
+              "Good morning",
+              "Good afternoon",
+              "Good evening"
+            ]
+          },
+          {
+            "id": "farewells",
+            "label": "Farewells",
+            "accept": [
+              "Goodbye",
+              "Bye",
+              "See you",
+              "Good night"
+            ]
+          }
+        ]
+      }
+    ],
+    "matching": [
+      {
+        "id": "u1_l2_match_001",
+        "instruction_ar": "طابق وقت اليوم بالعبارة المناسبة.",
+        "interaction": "two_column_click_match",
+        "left": [
+          {
+            "id": "time_morning",
+            "text": "morning"
+          },
+          {
+            "id": "time_afternoon",
+            "text": "afternoon"
+          },
+          {
+            "id": "time_evening",
+            "text": "evening"
+          },
+          {
+            "id": "time_night",
+            "text": "night"
+          }
+        ],
+        "right": [
+          {
+            "id": "phrase_morning",
+            "text": "Good morning"
+          },
+          {
+            "id": "phrase_afternoon",
+            "text": "Good afternoon"
+          },
+          {
+            "id": "phrase_evening",
+            "text": "Good evening"
+          },
+          {
+            "id": "phrase_night",
+            "text": "Good night"
+          }
+        ],
+        "pairs": [
+          {
+            "left_id": "time_morning",
+            "right_id": "phrase_morning"
+          },
+          {
+            "left_id": "time_afternoon",
+            "right_id": "phrase_afternoon"
+          },
+          {
+            "left_id": "time_evening",
+            "right_id": "phrase_evening"
+          },
+          {
+            "left_id": "time_night",
+            "right_id": "phrase_night"
+          }
+        ],
+        "shuffle_right": true,
+        "draw_lines": true,
+        "lock_correct_pair": true
+      }
+    ],
+    "fill_blanks": [
+      {
+        "id": "u1_l2_fill_001",
+        "instruction_ar": "أكمل العبارة.",
+        "sentence_en": "Good ________.",
+        "hint_ar": "في الصباح",
+        "answer": "morning",
+        "accepted_answers": [
+          "morning",
+          "Morning"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u1_l2_fill_002",
+        "instruction_ar": "أكمل العبارة.",
+        "sentence_en": "Good ________.",
+        "hint_ar": "بعد الظهر",
+        "answer": "afternoon",
+        "accepted_answers": [
+          "afternoon",
+          "Afternoon"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u1_l2_fill_003",
+        "instruction_ar": "أكمل العبارة.",
+        "sentence_en": "Good ________.",
+        "hint_ar": "في المساء",
+        "answer": "evening",
+        "accepted_answers": [
+          "evening",
+          "Evening"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u1_l2_fill_004",
+        "instruction_ar": "أكمل العبارة.",
+        "sentence_en": "See ____.",
+        "answer": "you",
+        "accepted_answers": [
+          "you",
+          "You"
+        ],
+        "points": 1
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "u1_l2_listen_001",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر العبارة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Good morning",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "Good morning",
+          "Good evening",
+          "Good night"
+        ],
+        "answer": "Good morning",
+        "points": 1
+      },
+      {
+        "id": "u1_l2_listen_002",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر العبارة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "See you",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "See you",
+          "Hello",
+          "Good afternoon"
+        ],
+        "answer": "See you",
+        "points": 1
+      },
+      {
+        "id": "u1_l2_listen_003",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر العبارة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Good night",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "Good night",
+          "Good evening",
+          "Hi"
+        ],
+        "answer": "Good night",
+        "points": 1
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u1_l2_quiz_001",
+    "title_ar": "اختبر نفسك – Greetings and Farewells",
+    "question_count": 10,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "sources": [
+      "multiple_choice",
+      "classification",
+      "matching",
+      "fill_blanks",
+      "listen_and_choose"
+    ],
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "audio_policy": {
+    "enabled": true,
+    "rule": "أي نشاط استماع يجب أن يعرض زر تشغيل صوت فعّال.",
+    "fallback": "browser_tts",
+    "lang": "en-US",
+    "allow_replay": true
+  }
+}

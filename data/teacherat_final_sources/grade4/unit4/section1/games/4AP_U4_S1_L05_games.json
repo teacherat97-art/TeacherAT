@@ -1,0 +1,120 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Four",
+  "unit": "Unit 4",
+  "section": "Section One",
+  "section_title": "Healthy Food",
+  "language": "English",
+  "design_principle": "Each lesson independently supports the educational tool and the educational games system.",
+  "pedagogical_rule": "Preserve the learning objectives, vocabulary, phonics and grammar value of the textbook while creating original digital activities rather than reproducing textbook pages verbatim.",
+  "lesson_number": 5,
+  "lesson_title": "I Read and Do + My Handwriting – Healthy Food",
+  "purpose": "Educational games lesson definition",
+  "learning_targets": [
+    "Read a short dialogue about lunch and food preferences.",
+    "Match meals with typical times.",
+    "Decide whether foods mentioned are healthy or unhealthy.",
+    "Form a simple present continuous question from word cards.",
+    "Identify food seen in a fridge.",
+    "Copy healthy-food vocabulary and short model sentences accurately."
+  ],
+  "allowed_vocabulary": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "7:00",
+    "12:00",
+    "20:30",
+    "soup",
+    "fish",
+    "orange juice",
+    "burger",
+    "fries",
+    "ketchup",
+    "pizza",
+    "fruit",
+    "eggs",
+    "meat",
+    "water",
+    "chips",
+    "jam",
+    "vegetables",
+    "milk",
+    "cake",
+    "cheese",
+    "chocolate",
+    "healthy food",
+    "unhealthy food"
+  ],
+  "allowed_language_focus": [
+    "What are you doing?",
+    "I am having pizza.",
+    "What's for lunch?",
+    "I want / I prefer ...",
+    "breakfast – lunch – dinner",
+    "accurate copying, spacing, capitalization and punctuation"
+  ],
+  "model_language": [
+    "What's for lunch?",
+    "I want a burger with fries and ketchup.",
+    "I prefer soup, fish and fresh orange juice.",
+    "What are you doing?",
+    "I am having pizza.",
+    "I eat healthy food."
+  ],
+  "games": [
+    {
+      "type": "meal_time_match",
+      "title": "Meals and Times",
+      "instruction": "Match breakfast, lunch and dinner with the correct times."
+    },
+    {
+      "type": "reading_classify",
+      "title": "Healthy Lunch or Not?",
+      "instruction": "Read short meal choices and classify them as healthy or unhealthy."
+    },
+    {
+      "type": "question_builder",
+      "title": "Build the Question",
+      "instruction": "Arrange word cards to form 'What are you doing?'"
+    },
+    {
+      "type": "fridge_hunt",
+      "title": "What Is in the Fridge?",
+      "instruction": "Select the food items shown in a fridge."
+    },
+    {
+      "type": "spelling_choice",
+      "title": "Healthy Food Spelling",
+      "instruction": "Choose the correctly spelled food words."
+    },
+    {
+      "type": "handwriting_order",
+      "title": "Copy in the Right Order",
+      "instruction": "Arrange model chunks before copying them in the educational tool."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "picture recognition, direct matching and simple classification",
+    "medium": "true/false, completion, sound sorting and sentence building",
+    "hard": "short reading comprehension, cause/effect, question formation and controlled production"
+  },
+  "generation_rules": [
+    "Stay within this lesson's core vocabulary and learning targets.",
+    "Use previously learned language only as support.",
+    "Do not introduce later lessons as new content.",
+    "Use original digital examples rather than copying textbook tasks verbatim.",
+    "For phonics, ensure all activities can work visually without audio.",
+    "For handwriting, keep actual copying in the educational tool and use spelling/order reinforcement in games."
+  ],
+  "constraints": [
+    "Do not introduce core vocabulary or grammar from later lessons.",
+    "Use short, age-appropriate English for 4AP pupils.",
+    "All auto-marked activities must have one clear expected answer.",
+    "Give immediate corrective feedback for wrong answers.",
+    "Phonics tasks must also work without audio through written discrimination and teacher-led pronunciation.",
+    "Reuse previously learned language only as support.",
+    "For handwriting, preserve copying and spelling practice in the educational tool and use spelling/order games in the games file."
+  ]
+}

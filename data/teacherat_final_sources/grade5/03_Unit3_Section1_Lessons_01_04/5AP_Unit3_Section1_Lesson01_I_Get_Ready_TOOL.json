@@ -1,0 +1,74 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 3,
+  "unit_id": "u3",
+  "unit_order": 3,
+  "unit_title_en": "Holidays and Travelling",
+  "unit_title_ar": "العطل والسفر",
+  "section_id": "u3_s1",
+  "section_order": 1,
+  "section_title_en": "Holidays",
+  "section_title_ar": "العطل",
+  "lesson_id": "u3_s1_l1",
+  "lesson_order_in_section": 1,
+  "lesson_title_en": "I Get Ready",
+  "lesson_focus_en": "Introducing holidays, travelling and means of transport",
+  "lesson_focus_ar": "تمهيد لموضوع العطل والسفر ووسائل النقل",
+  "objectives_ar": [
+    "يفهم التلميذ حوارًا قصيرًا عن العطلة الصيفية والسفر.",
+    "يميز موضوع الدرس: holidays and travelling.",
+    "يتعرف على وسائل نقل شائعة ويطابق الاسم بالصورة.",
+    "يجيب عن أسئلة بسيطة حول وجهة العطلة ووسيلة النقل.",
+    "يستعمل تراكيب أولية مثل: Where are you going for holidays? و I’m going to…"
+  ],
+  "core_language": {
+    "key_vocabulary": [
+      "summer",
+      "holidays",
+      "travelling",
+      "car",
+      "bus",
+      "plane",
+      "motorbike",
+      "bike",
+      "mountains",
+      "photos"
+    ],
+    "conversation_models": [
+      "It’s summer!",
+      "Where are you going for holidays?",
+      "I’m going to Oran.",
+      "How do you like to travel?",
+      "I like travelling by car.",
+      "I like taking photos of mountains."
+    ],
+    "question_patterns": [
+      "Where are you going for holidays?",
+      "How do you like to travel?"
+    ]
+  },
+  "tool_activities": [
+    {
+      "type": "topic_identification",
+      "focus": "holidays and travelling"
+    },
+    {
+      "type": "picture_vocabulary",
+      "focus": "means of transport"
+    },
+    {
+      "type": "dialogue_comprehension",
+      "focus": "destination and transport"
+    },
+    {
+      "type": "matching",
+      "focus": "transport word to picture"
+    },
+    {
+      "type": "guided_speaking",
+      "focus": "Where are you going? / I’m going to…"
+    }
+  ]
+}

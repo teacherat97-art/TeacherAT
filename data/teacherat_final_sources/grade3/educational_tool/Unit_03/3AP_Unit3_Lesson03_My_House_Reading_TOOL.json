@@ -1,0 +1,360 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 2,
+  "unit": {
+    "unit_id": "u3",
+    "unit_order": 3,
+    "title_en": "My Home",
+    "title_ar": "منزلي"
+  },
+  "lesson": {
+    "lesson_id": "u3_l3",
+    "lesson_order": 3,
+    "title_en": "I Read and Do – My House",
+    "title_ar": "أقرأ وأنجز – منزلي",
+    "source": {
+      "type": "official_textbook",
+      "pages": [
+        57
+      ],
+      "verified_from_uploaded_pages": true
+    }
+  },
+  "reading_text": {
+    "title": "My House",
+    "text": "Hi! My name is Adam. I live in London, in a white house. In my house, there are three bedrooms, a living room, a dining room, a kitchen and a bathroom. My bedroom is next to the kitchen. My sister's bedroom is opposite the living room and my parents' bedroom is next to the bathroom.",
+    "audio": {
+      "enabled": true,
+      "mode": "tts",
+      "text_en": "Hi! My name is Adam. I live in London, in a white house. In my house, there are three bedrooms, a living room, a dining room, a kitchen and a bathroom. My bedroom is next to the kitchen. My sister's bedroom is opposite the living room and my parents' bedroom is next to the bathroom.",
+      "lang": "en-GB",
+      "rate": 0.76,
+      "show_play_button": true,
+      "allow_replay": true
+    }
+  },
+  "objectives_ar": [
+    "يقرأ التلميذ نصاً قصيراً عن المنزل ويفهم معلوماته الأساسية.",
+    "يحدد مكان السكن ونوع المسكن من النص.",
+    "يستخرج عدد الغرف وأسماءها.",
+    "يفهم ويستعمل next to و opposite في سياق المنزل.",
+    "يجيب عن أسئلة الفهم باختيار الإجابة الصحيحة وYes/No.",
+    "يكمل مخطط منزل Adam اعتماداً على النص."
+  ],
+  "vocabulary": [
+    {
+      "word": "house",
+      "meaning_ar": "منزل",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "house",
+        "lang": "en-GB",
+        "rate": 0.8,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "bedroom",
+      "meaning_ar": "غرفة نوم",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "bedroom",
+        "lang": "en-GB",
+        "rate": 0.8,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "living room",
+      "meaning_ar": "غرفة الجلوس",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "living room",
+        "lang": "en-GB",
+        "rate": 0.8,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "dining room",
+      "meaning_ar": "غرفة الطعام",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "dining room",
+        "lang": "en-GB",
+        "rate": 0.8,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "kitchen",
+      "meaning_ar": "مطبخ",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "kitchen",
+        "lang": "en-GB",
+        "rate": 0.8,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "bathroom",
+      "meaning_ar": "حمام",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "bathroom",
+        "lang": "en-GB",
+        "rate": 0.8,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "next to",
+      "meaning_ar": "بجانب",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "next to",
+        "lang": "en-GB",
+        "rate": 0.8,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "opposite",
+      "meaning_ar": "مقابل",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "opposite",
+        "lang": "en-GB",
+        "rate": 0.8,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    }
+  ],
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "read_and_listen",
+      "title_ar": "اقرأ واستمع",
+      "audio_required": true
+    },
+    {
+      "stage": 2,
+      "type": "multiple_choice",
+      "title_ar": "اختر الإجابة الصحيحة"
+    },
+    {
+      "stage": 3,
+      "type": "yes_no",
+      "title_ar": "Yes or No"
+    },
+    {
+      "stage": 4,
+      "type": "complete_house",
+      "title_ar": "أكمل منزل Adam"
+    },
+    {
+      "stage": 5,
+      "type": "listening_comprehension",
+      "title_ar": "استمع وأجب",
+      "audio_required": true
+    },
+    {
+      "stage": 6,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "u3_l3_mc_001",
+        "prompt": "Adam lives in:",
+        "options": [
+          "Algiers",
+          "London",
+          "Paris"
+        ],
+        "answer": "London",
+        "points": 1
+      },
+      {
+        "id": "u3_l3_mc_002",
+        "prompt": "He lives in:",
+        "options": [
+          "a house",
+          "a flat"
+        ],
+        "answer": "a house",
+        "points": 1
+      }
+    ],
+    "yes_no": [
+      {
+        "id": "u3_l3_yn_001",
+        "sentence": "Adam lives in a blue house.",
+        "answer": "No",
+        "points": 1
+      },
+      {
+        "id": "u3_l3_yn_002",
+        "sentence": "There are three bedrooms in the house.",
+        "answer": "Yes",
+        "points": 1
+      },
+      {
+        "id": "u3_l3_yn_003",
+        "sentence": "There are two bathrooms.",
+        "answer": "No",
+        "points": 1
+      },
+      {
+        "id": "u3_l3_yn_004",
+        "sentence": "His sister's bedroom is next to Adam's bedroom.",
+        "answer": "No",
+        "points": 1
+      },
+      {
+        "id": "u3_l3_yn_005",
+        "sentence": "His parents' bedroom is next to the bathroom.",
+        "answer": "Yes",
+        "points": 1
+      }
+    ],
+    "complete_adams_house": {
+      "instruction_ar": "أكمل التسميات الناقصة اعتماداً على النص.",
+      "fixed_labels": [
+        "kitchen",
+        "Adam's room",
+        "living room",
+        "bathroom"
+      ],
+      "missing_labels": [
+        {
+          "id": "u3_l3_house_001",
+          "slot": "top_left",
+          "answer": "parents' bedroom"
+        },
+        {
+          "id": "u3_l3_house_002",
+          "slot": "bottom_right",
+          "answer": "sister's bedroom"
+        }
+      ],
+      "accepted_answers": {
+        "u3_l3_house_001": [
+          "parents' bedroom",
+          "Adam's parents' bedroom"
+        ],
+        "u3_l3_house_002": [
+          "sister's bedroom",
+          "Adam's sister's bedroom"
+        ]
+      }
+    },
+    "listen_and_choose": [
+      {
+        "id": "u3_l3_listen_001",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "I live in London, in a white house.",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "prompt_ar": "أين يعيش Adam؟",
+        "options": [
+          "London",
+          "Paris",
+          "Algiers"
+        ],
+        "answer": "London",
+        "points": 1
+      },
+      {
+        "id": "u3_l3_listen_002",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "My bedroom is next to the kitchen.",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "next to the kitchen",
+          "opposite the kitchen",
+          "next to the bathroom"
+        ],
+        "answer": "next to the kitchen",
+        "points": 1
+      },
+      {
+        "id": "u3_l3_listen_003",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "My sister's bedroom is opposite the living room.",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "opposite the living room",
+          "next to the living room",
+          "opposite the bathroom"
+        ],
+        "answer": "opposite the living room",
+        "points": 1
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u3_l3_quiz_001",
+    "title_ar": "اختبر نفسك – My House",
+    "question_count": 10,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "sources": [
+      "multiple_choice",
+      "yes_no",
+      "complete_adams_house",
+      "listen_and_choose"
+    ],
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "audio_policy": {
+    "enabled": true,
+    "fallback": "browser_tts",
+    "lang": "en-GB",
+    "allow_replay": true,
+    "rule": "النص والكلمات وأنشطة الاستماع تحتوي زر تشغيل صوت فعّال."
+  },
+  "curriculum_guard": {
+    "strict_to_uploaded_textbook_content": true
+  }
+}

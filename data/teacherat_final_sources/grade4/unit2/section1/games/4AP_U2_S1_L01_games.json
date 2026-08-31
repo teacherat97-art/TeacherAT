@@ -1,0 +1,74 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Two",
+  "unit": "Unit 2",
+  "section": "Section One",
+  "theme": "School",
+  "language": "English",
+  "design_principle": "Each lesson must independently power both the educational tool and the educational games.",
+  "lesson_number": 1,
+  "lesson_title": "Places in School",
+  "purpose": "Educational games content definition",
+  "learning_targets": [
+    "Identify and name the main places and facilities in a school.",
+    "Read a short description of a school and extract factual information.",
+    "Distinguish between different school places from pictures.",
+    "Use simple sentences to describe what a school has."
+  ],
+  "allowed_vocabulary": [
+    "school",
+    "classroom",
+    "library",
+    "canteen",
+    "staffroom",
+    "headmaster's office",
+    "schoolyard",
+    "toilets",
+    "computer room"
+  ],
+  "allowed_language_patterns": [
+    "My school is large.",
+    "There are 12 classrooms.",
+    "There is a library.",
+    "There is a canteen.",
+    "There is a staffroom.",
+    "There is a headmaster's office.",
+    "There is a schoolyard.",
+    "There are toilets."
+  ],
+  "games": [
+    {
+      "type": "picture_label",
+      "title": "Name the School Place",
+      "instruction": "Choose the correct name for each school place."
+    },
+    {
+      "type": "true_false",
+      "title": "Read About the School",
+      "instruction": "Read a short school description and decide True or False."
+    },
+    {
+      "type": "place_sort",
+      "title": "School Place Sort",
+      "instruction": "Sort each picture into the correct school-place label."
+    },
+    {
+      "type": "memory_match",
+      "title": "School Places Match",
+      "instruction": "Match identical place-picture and word pairs."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "recognition and direct matching",
+    "medium": "sorting, completion or sentence choice",
+    "hard": "sentence construction or short reading comprehension"
+  },
+  "generation_rules": [
+    "Use only this lesson's declared content plus previously learned prerequisite language.",
+    "Do not introduce future core content.",
+    "Each game item must have one clear expected answer.",
+    "Give corrective feedback after errors.",
+    "For phonics, judge by sound category rather than spelling similarity."
+  ]
+}

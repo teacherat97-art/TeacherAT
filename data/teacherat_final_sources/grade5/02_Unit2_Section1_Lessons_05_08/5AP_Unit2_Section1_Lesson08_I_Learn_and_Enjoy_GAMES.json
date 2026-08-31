@@ -1,0 +1,105 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit_id": "u2",
+  "section_id": "u2_s1",
+  "lesson_id": "u2_s1_l8",
+  "lesson_order_in_section": 8,
+  "lesson_order_in_unit": 8,
+  "lesson_title_en": "I Learn and Enjoy",
+  "games": [
+    {
+      "game_id": "u2_s1_l8_game_001",
+      "type": "word_search",
+      "title_ar": "ابحث عن المرافق",
+      "skill": "amenities_vocabulary",
+      "words": [
+        "bank",
+        "school",
+        "cafe",
+        "stadium",
+        "hotel",
+        "mall",
+        "market",
+        "airport",
+        "library",
+        "park",
+        "museum",
+        "cinema"
+      ]
+    },
+    {
+      "game_id": "u2_s1_l8_game_002",
+      "type": "crossword",
+      "title_ar": "الكلمات المتقاطعة",
+      "skill": "amenities_spelling",
+      "answers": [
+        "town hall",
+        "restaurant",
+        "bookstore",
+        "bakery",
+        "museum",
+        "stadium"
+      ]
+    },
+    {
+      "game_id": "u2_s1_l8_game_003",
+      "type": "error_hunt",
+      "title_ar": "اكتشف الخطأ",
+      "skill": "grammar_correction",
+      "items": [
+        {
+          "incorrect": "My name are Mohamed.",
+          "correct": "My name is Mohamed."
+        },
+        {
+          "incorrect": "There are a airport at my hometown.",
+          "correct": "There is an airport in my hometown."
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s1_l8_game_004",
+      "type": "sentence_builder",
+      "title_ar": "رتّب الجملة",
+      "skill": "there_is_there_are",
+      "rounds": [
+        {
+          "tokens": [
+            "There",
+            "is",
+            "a hotel",
+            "in",
+            "my hometown."
+          ],
+          "answer": "There is a hotel in my hometown."
+        },
+        {
+          "tokens": [
+            "There",
+            "are",
+            "malls",
+            "in",
+            "my hometown."
+          ],
+          "answer": "There are malls in my hometown."
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s1_l8_game_005",
+      "type": "visual_position_quiz",
+      "title_ar": "أين القطة؟",
+      "skill": "prepositions_of_place",
+      "answers": [
+        "next to",
+        "opposite",
+        "between",
+        "in front of",
+        "behind"
+      ]
+    }
+  ]
+}

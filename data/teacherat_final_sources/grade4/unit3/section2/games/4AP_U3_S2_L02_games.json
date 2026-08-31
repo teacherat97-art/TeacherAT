@@ -1,0 +1,86 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Three",
+  "unit": "Unit 3",
+  "section": "Section Two",
+  "section_title": "Games and Favourite Sports",
+  "language": "English",
+  "design_principle": "Each lesson must independently support both the educational tool and the educational games system.",
+  "pedagogical_rule": "Preserve the learning objectives, vocabulary, phonics and grammar value of the textbook while creating original digital learning activities rather than reproducing the page verbatim.",
+  "lesson_number": 2,
+  "lesson_title": "My Phonics – /ɑː/ in ar",
+  "purpose": "Educational games lesson definition",
+  "learning_targets": [
+    "Recognize the long /ɑː/ sound in familiar words.",
+    "Notice the spelling ar in key lesson words.",
+    "Identify words that share the target sound.",
+    "Read and classify familiar /ɑː/ words."
+  ],
+  "allowed_vocabulary": [
+    "car",
+    "farm",
+    "yard",
+    "far",
+    "father",
+    "shark",
+    "star",
+    "barn",
+    "arm"
+  ],
+  "allowed_language_focus": [
+    "target sound /ɑː/",
+    "ar spelling in car, farm, yard, far, shark, star, barn, arm",
+    "same-sound discrimination"
+  ],
+  "model_language": [
+    "car – /ɑː/",
+    "farm – /ɑː/",
+    "yard – /ɑː/",
+    "shark – /ɑː/",
+    "star – /ɑː/"
+  ],
+  "games": [
+    {
+      "type": "same_sound_choice",
+      "title": "Same Sound as Car",
+      "instruction": "Choose the words with the same long vowel sound as car."
+    },
+    {
+      "type": "phonics_sort",
+      "title": "Find the /ɑː/ Words",
+      "instruction": "Sort familiar words into target-sound and non-target-sound groups."
+    },
+    {
+      "type": "missing_letters",
+      "title": "Complete the AR Word",
+      "instruction": "Fill in missing letters to rebuild lesson words."
+    },
+    {
+      "type": "picture_word_match",
+      "title": "Sound and Picture",
+      "instruction": "Match the target words with their pictures."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "recognition, picture matching and direct choice",
+    "medium": "completion, sorting, true/false and sentence building",
+    "hard": "short reading comprehension, profile extraction and controlled production"
+  },
+  "generation_rules": [
+    "Stay within this lesson's core vocabulary and language targets.",
+    "Use previously learned language only as support.",
+    "Do not introduce later lessons as new content.",
+    "Use original digital examples rather than copying textbook tasks verbatim.",
+    "For phonics, include visual/written discrimination so no audio is required.",
+    "For handwriting, games reinforce spelling and sentence order while the educational tool keeps copying practice."
+  ],
+  "constraints": [
+    "Do not introduce core vocabulary or grammar from later lessons.",
+    "Use short, age-appropriate 4AP English.",
+    "All auto-marked activities must have one clear expected answer.",
+    "Give immediate corrective feedback for wrong answers.",
+    "Phonics activities must also work without audio through written discrimination and teacher-led pronunciation.",
+    "Reuse previously learned vocabulary only as support."
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Two",
+  "unit": "Unit 2",
+  "section": "Section Two",
+  "section_title": "Mapping",
+  "theme": "School",
+  "language": "English",
+  "design_principle": "Each lesson must independently power both the educational tool and the educational games.",
+  "pedagogical_rule": "Preserve the textbook learning objectives and core language, but generate original teaching and game activities rather than copying the page verbatim.",
+  "lesson_number": 3,
+  "lesson_title": "Locating Objects",
+  "purpose": "Educational games content definition",
+  "learning_targets": [
+    "Use basic prepositions of place to locate objects.",
+    "Understand spatial relations in simple pictures.",
+    "Describe where an object is using a complete short sentence.",
+    "Differentiate behind, in, in front of, under, on and left/right position cues."
+  ],
+  "allowed_vocabulary": [
+    "ball",
+    "box",
+    "road",
+    "left",
+    "right"
+  ],
+  "allowed_language_focus": [
+    "behind",
+    "in",
+    "in front of",
+    "under",
+    "on",
+    "to the left",
+    "to the right"
+  ],
+  "allowed_model_language": [
+    "The ball is behind the box.",
+    "The ball is in the box.",
+    "The ball is in front of the box.",
+    "The ball is under the box.",
+    "The ball is on the box.",
+    "Turn to the left.",
+    "Turn to the right."
+  ],
+  "games": [
+    {
+      "type": "picture_preposition_choice",
+      "title": "Where Is the Ball?",
+      "instruction": "Choose the correct preposition for each picture."
+    },
+    {
+      "type": "position_sentence_builder",
+      "title": "Build the Position",
+      "instruction": "Arrange words to describe an object's position."
+    },
+    {
+      "type": "left_right_choice",
+      "title": "Left or Right?",
+      "instruction": "Choose the correct direction from the picture."
+    },
+    {
+      "type": "preposition_match",
+      "title": "Match the Place Word",
+      "instruction": "Match each preposition with a visual example."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "recognition and direct matching",
+    "medium": "completion, sorting, true/false or controlled sentence building",
+    "hard": "map reasoning, reading comprehension or full sentence construction"
+  },
+  "generation_rules": [
+    "Use this lesson's declared content plus only previously learned prerequisite language.",
+    "Do not introduce future core content.",
+    "Use original items rather than reproducing the textbook tasks verbatim.",
+    "For handwriting, games reinforce spelling, order and recognition; actual handwriting remains part of the educational tool."
+  ],
+  "constraints": [
+    "Do not introduce core vocabulary or grammar from later lessons.",
+    "Keep examples short, concrete and suitable for Algerian 4AP learners.",
+    "Use school-based contexts whenever possible.",
+    "All game items must have one clear expected answer.",
+    "Give immediate corrective feedback after wrong answers.",
+    "Avoid audio-only dependence; phonics tasks should also be usable through text and teacher-led pronunciation."
+  ]
+}

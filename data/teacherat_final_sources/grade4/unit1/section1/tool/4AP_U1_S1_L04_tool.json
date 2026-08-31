@@ -1,0 +1,225 @@
+{
+  "schema_version": "teacherat_interactive_lesson_v3",
+  "grade_id": "4AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "unit_1",
+  "unit_order": 1,
+  "unit_title_en": "Sequence One: Family and Friends",
+  "unit_title_ar": "المقطع الأول: العائلة والأصدقاء",
+  "section_id": "section_1",
+  "section_order": 1,
+  "section_title_en": "Family",
+  "section_title_ar": "العائلة",
+  "lessons": [
+    {
+      "lesson_id": "u1_s1_l4",
+      "lesson_order": 4,
+      "lesson_title_en": "Phonics: Short /ɪ/ and Long /iː/",
+      "lesson_title_ar": "الصوتيات: الصوت القصير /ɪ/ والصوت الطويل /iː/",
+      "source": {
+        "type": "official_textbook",
+        "pages": [
+          16
+        ]
+      },
+      "objectives_ar": [
+        "يميز التلميذ سمعيًا بين الصوت القصير /ɪ/ كما في sister والصوت الطويل /iː/ كما في niece.",
+        "يصنف كلمات حسب الصوت المستهدف.",
+        "يتعرف على كلمات تشترك في الصوت الطويل مع niece مثل see, meet, feet.",
+        "يتعرف على كلمات تشترك في الصوت القصير مع sister مثل six, big, kid, hill.",
+        "يطور الانتباه إلى النطق دون تحويل الدرس إلى قاعدة إملائية عامة."
+      ],
+      "phonics": {
+        "short_sound": {
+          "ipa": "/ɪ/",
+          "anchor": "sister",
+          "examples": [
+            "sister",
+            "six",
+            "big",
+            "kid",
+            "hill"
+          ]
+        },
+        "long_sound": {
+          "ipa": "/iː/",
+          "anchor": "niece",
+          "examples": [
+            "niece",
+            "see",
+            "meet",
+            "feet",
+            "teacher"
+          ]
+        }
+      },
+      "vocabulary": [
+        {
+          "id": "vocab_001",
+          "key": "sister",
+          "word_en": "sister",
+          "meaning_ar": "أخت",
+          "example_en": "Sister has the short /ɪ/ sound.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "sister",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_002",
+          "key": "niece",
+          "word_en": "niece",
+          "meaning_ar": "بنت الأخ أو الأخت",
+          "example_en": "Niece has the long /iː/ sound.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "niece",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_003",
+          "key": "see",
+          "word_en": "see",
+          "meaning_ar": "يرى",
+          "example_en": "See has /iː/.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "see",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_004",
+          "key": "meet",
+          "word_en": "meet",
+          "meaning_ar": "يلتقي",
+          "example_en": "Meet has /iː/.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "meet",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_005",
+          "key": "feet",
+          "word_en": "feet",
+          "meaning_ar": "أقدام",
+          "example_en": "Feet has /iː/.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "feet",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_006",
+          "key": "six",
+          "word_en": "six",
+          "meaning_ar": "ستة",
+          "example_en": "Six has /ɪ/.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "six",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_007",
+          "key": "big",
+          "word_en": "big",
+          "meaning_ar": "كبير",
+          "example_en": "Big has /ɪ/.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "big",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_008",
+          "key": "kid",
+          "word_en": "kid",
+          "meaning_ar": "طفل",
+          "example_en": "Kid has /ɪ/.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "kid",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_009",
+          "key": "hill",
+          "word_en": "hill",
+          "meaning_ar": "تل",
+          "example_en": "Hill has /ɪ/.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "hill",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        }
+      ],
+      "exercises": {
+        "types": [
+          "sound_discrimination",
+          "tick_same_sound",
+          "word_sort",
+          "listen_and_choose"
+        ],
+        "notes_ar": "التركيز على السماع والتمييز بين الصوتين، لا على شرح قواعد تهجئة موسعة."
+      },
+      "games": {
+        "enabled": true,
+        "recommended": [
+          "sound_sort",
+          "listen_and_catch",
+          "same_sound_hunt",
+          "speed_choice"
+        ]
+      },
+      "quiz": {
+        "enabled": true,
+        "question_count": 10,
+        "pass_score_percent": 70
+      },
+      "audio_policy": {
+        "rule": "Any listening activity must render an enabled play button.",
+        "fallback": "browser_tts",
+        "lang": "en-US",
+        "rate": 0.85
+      }
+    }
+  ]
+}

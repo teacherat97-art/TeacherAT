@@ -1,0 +1,98 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Four",
+  "unit": "Unit 4",
+  "section": "Section Two",
+  "section_title": "Health",
+  "language": "English",
+  "design_principle": "Each lesson independently supports both the educational tool and the educational games system.",
+  "pedagogical_rule": "Preserve the textbook learning objectives, vocabulary, phonics and grammar value while creating original digital activities rather than copying the textbook tasks verbatim.",
+  "lesson_number": 5,
+  "lesson_title": "I Read and Do – At the Doctor",
+  "purpose": "Educational games lesson definition",
+  "learning_targets": [
+    "Understand a short doctor-patient conversation.",
+    "Identify the health problem and the suggested treatment from a dialogue.",
+    "Decide whether statements about the conversation are true or false.",
+    "Complete a health problem/treatment table.",
+    "Build simple sentences such as 'I have a headache' and 'Ali has a fever'."
+  ],
+  "allowed_vocabulary": [
+    "doctor",
+    "patient",
+    "feel",
+    "stomachache",
+    "headache",
+    "fever",
+    "medicine",
+    "bed",
+    "treatment"
+  ],
+  "allowed_language_focus": [
+    "How do you feel today?",
+    "I don't feel well.",
+    "What's up?",
+    "I have a stomachache.",
+    "Take medicine and stay in bed.",
+    "I have a headache.",
+    "Ali has a fever."
+  ],
+  "model_language": [
+    "How do you feel today?",
+    "I don't feel well.",
+    "I have a stomachache.",
+    "Take medicine and stay in bed.",
+    "I have a headache.",
+    "Ali has a fever."
+  ],
+  "games": [
+    {
+      "type": "dialogue_order",
+      "title": "Doctor Dialogue",
+      "instruction": "Put the doctor-patient dialogue in the correct order."
+    },
+    {
+      "type": "reading_true_false",
+      "title": "Read and Check",
+      "instruction": "Decide whether statements about the dialogue are true or false."
+    },
+    {
+      "type": "problem_treatment_table",
+      "title": "Problem and Treatment",
+      "instruction": "Match health problems with the treatments mentioned in the lesson."
+    },
+    {
+      "type": "sentence_builder",
+      "title": "Build the Health Sentence",
+      "instruction": "Arrange word cards to make 'I have a headache' or 'Ali has a fever'."
+    },
+    {
+      "type": "role_choice",
+      "title": "Doctor or Patient?",
+      "instruction": "Choose who says each sentence in the dialogue."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "picture recognition, direct matching and simple word identification",
+    "medium": "yes/no questions, sorting, true/false and sentence completion",
+    "hard": "short dialogue comprehension, word ordering and controlled problem-treatment production"
+  },
+  "generation_rules": [
+    "Stay within this lesson's learning targets and vocabulary.",
+    "Use previously learned language only as support.",
+    "Do not introduce later lessons as new content.",
+    "Create original digital activities rather than copying textbook exercises verbatim.",
+    "For phonics, keep the game usable visually without audio.",
+    "Medical content must remain at the textbook's simple educational level."
+  ],
+  "constraints": [
+    "Do not introduce core vocabulary or grammar from later lessons.",
+    "Use short, age-appropriate English for 4AP pupils.",
+    "All auto-marked activities must have a clear expected answer.",
+    "Give immediate corrective feedback for wrong answers.",
+    "Use previously learned language only as support.",
+    "Phonics activities must remain usable without audio through visual/written discrimination.",
+    "Keep medical content strictly elementary and educational; do not turn it into real-world diagnosis or treatment advice."
+  ]
+}

@@ -1,0 +1,589 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 1,
+  "unit": {
+    "unit_id": "u2",
+    "unit_order": 2,
+    "title_en": "My School",
+    "title_ar": "مدرستي"
+  },
+  "lesson": {
+    "lesson_id": "u2_l5",
+    "lesson_order": 5,
+    "title_en": "Days of the Week",
+    "title_ar": "أيام الأسبوع",
+    "source": {
+      "type": "official_textbook",
+      "pages": [
+        38,
+        39
+      ],
+      "verified_from_uploaded_pages": true
+    }
+  },
+  "objectives_ar": [
+    "يتعرف التلميذ على أيام الأسبوع السبعة بالإنجليزية.",
+    "يرتب أيام الأسبوع من Sunday إلى Saturday.",
+    "يكمل أسماء الأيام بإضافة day أو الحروف الناقصة.",
+    "يربط رقم اليوم باسمه الصحيح.",
+    "يستمع إلى أسماء الأيام ويميزها."
+  ],
+  "core_language": {
+    "statement_en": "There are seven (7) days in a week.",
+    "days": [
+      {
+        "order": 1,
+        "word_en": "Sunday"
+      },
+      {
+        "order": 2,
+        "word_en": "Monday"
+      },
+      {
+        "order": 3,
+        "word_en": "Tuesday"
+      },
+      {
+        "order": 4,
+        "word_en": "Wednesday"
+      },
+      {
+        "order": 5,
+        "word_en": "Thursday"
+      },
+      {
+        "order": 6,
+        "word_en": "Friday"
+      },
+      {
+        "order": 7,
+        "word_en": "Saturday"
+      }
+    ],
+    "word_building": [
+      {
+        "stem": "Sun",
+        "suffix": "day",
+        "word": "Sunday"
+      },
+      {
+        "stem": "Mon",
+        "suffix": "day",
+        "word": "Monday"
+      },
+      {
+        "stem": "Tues",
+        "suffix": "day",
+        "word": "Tuesday"
+      },
+      {
+        "stem": "Wednes",
+        "suffix": "day",
+        "word": "Wednesday"
+      },
+      {
+        "stem": "Thurs",
+        "suffix": "day",
+        "word": "Thursday"
+      },
+      {
+        "stem": "Fri",
+        "suffix": "day",
+        "word": "Friday"
+      },
+      {
+        "stem": "Satur",
+        "suffix": "day",
+        "word": "Saturday"
+      }
+    ]
+  },
+  "audio_items": [
+    {
+      "id": "u2_l5_audio_001",
+      "text_en": "Sunday",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Sunday",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l5_audio_002",
+      "text_en": "Monday",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Monday",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l5_audio_003",
+      "text_en": "Tuesday",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Tuesday",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l5_audio_004",
+      "text_en": "Wednesday",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Wednesday",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l5_audio_005",
+      "text_en": "Thursday",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Thursday",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l5_audio_006",
+      "text_en": "Friday",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Friday",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l5_audio_007",
+      "text_en": "Saturday",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Saturday",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    }
+  ],
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "learn",
+      "title_ar": "تعلّم أيام الأسبوع",
+      "show_audio_button": true
+    },
+    {
+      "stage": 2,
+      "type": "sequence",
+      "title_ar": "رتّب أيام الأسبوع"
+    },
+    {
+      "stage": 3,
+      "type": "word_building",
+      "title_ar": "أضف day"
+    },
+    {
+      "stage": 4,
+      "type": "missing_letters",
+      "title_ar": "أكمل الحروف الناقصة"
+    },
+    {
+      "stage": 5,
+      "type": "day_number",
+      "title_ar": "اكتب اسم اليوم حسب رقمه"
+    },
+    {
+      "stage": 6,
+      "type": "listen_choose",
+      "title_ar": "استمع واختر",
+      "audio_required": true
+    },
+    {
+      "stage": 7,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "add_day": [
+      {
+        "id": "u2_l5_addday_001",
+        "prompt": "Sun___",
+        "answer": "Sunday",
+        "points": 1
+      },
+      {
+        "id": "u2_l5_addday_002",
+        "prompt": "Mon___",
+        "answer": "Monday",
+        "points": 1
+      },
+      {
+        "id": "u2_l5_addday_003",
+        "prompt": "Tues___",
+        "answer": "Tuesday",
+        "points": 1
+      },
+      {
+        "id": "u2_l5_addday_004",
+        "prompt": "Wednes___",
+        "answer": "Wednesday",
+        "points": 1
+      },
+      {
+        "id": "u2_l5_addday_005",
+        "prompt": "Thurs___",
+        "answer": "Thursday",
+        "points": 1
+      },
+      {
+        "id": "u2_l5_addday_006",
+        "prompt": "Fri___",
+        "answer": "Friday",
+        "points": 1
+      },
+      {
+        "id": "u2_l5_addday_007",
+        "prompt": "Satur___",
+        "answer": "Saturday",
+        "points": 1
+      }
+    ],
+    "missing_letters": [
+      {
+        "id": "u2_l5_missing_001",
+        "prompt": "S__urd__y",
+        "answer": "Saturday",
+        "points": 1
+      },
+      {
+        "id": "u2_l5_missing_002",
+        "prompt": "__o__day",
+        "answer": "Monday",
+        "points": 1
+      },
+      {
+        "id": "u2_l5_missing_003",
+        "prompt": "F____day",
+        "answer": "Friday",
+        "points": 1
+      },
+      {
+        "id": "u2_l5_missing_004",
+        "prompt": "S____day",
+        "answer": "Sunday",
+        "points": 1
+      },
+      {
+        "id": "u2_l5_missing_005",
+        "prompt": "Tu____day",
+        "answer": "Tuesday",
+        "points": 1
+      },
+      {
+        "id": "u2_l5_missing_006",
+        "prompt": "We____e__d__y",
+        "answer": "Wednesday",
+        "points": 1
+      },
+      {
+        "id": "u2_l5_missing_007",
+        "prompt": "T____sday",
+        "answer": "Thursday",
+        "points": 1
+      }
+    ],
+    "day_number": [
+      {
+        "id": "u2_l5_daynum_001",
+        "prompt": "Day 1",
+        "answer": "Sunday",
+        "points": 1
+      },
+      {
+        "id": "u2_l5_daynum_002",
+        "prompt": "Day 2",
+        "answer": "Monday",
+        "points": 1
+      },
+      {
+        "id": "u2_l5_daynum_003",
+        "prompt": "Day 3",
+        "answer": "Tuesday",
+        "points": 1
+      },
+      {
+        "id": "u2_l5_daynum_004",
+        "prompt": "Day 4",
+        "answer": "Wednesday",
+        "points": 1
+      },
+      {
+        "id": "u2_l5_daynum_005",
+        "prompt": "Day 5",
+        "answer": "Thursday",
+        "points": 1
+      },
+      {
+        "id": "u2_l5_daynum_006",
+        "prompt": "Day 6",
+        "answer": "Friday",
+        "points": 1
+      },
+      {
+        "id": "u2_l5_daynum_007",
+        "prompt": "Day 7",
+        "answer": "Saturday",
+        "points": 1
+      }
+    ],
+    "multiple_choice": [
+      {
+        "id": "u2_l5_mcq_001",
+        "question_ar": "كم عدد أيام الأسبوع؟",
+        "options": [
+          "7",
+          "5",
+          "6"
+        ],
+        "answer": "7",
+        "points": 1
+      },
+      {
+        "id": "u2_l5_mcq_002",
+        "question_en": "Day 1 is ...",
+        "options": [
+          "Sunday",
+          "Monday",
+          "Saturday"
+        ],
+        "answer": "Sunday",
+        "points": 1
+      },
+      {
+        "id": "u2_l5_mcq_003",
+        "question_en": "Day 5 is ...",
+        "options": [
+          "Thursday",
+          "Friday",
+          "Wednesday"
+        ],
+        "answer": "Thursday",
+        "points": 1
+      },
+      {
+        "id": "u2_l5_mcq_004",
+        "question_en": "Day 7 is ...",
+        "options": [
+          "Saturday",
+          "Sunday",
+          "Friday"
+        ],
+        "answer": "Saturday",
+        "points": 1
+      }
+    ],
+    "sequence": [
+      {
+        "id": "u2_l5_sequence_001",
+        "instruction_ar": "رتب أيام الأسبوع.",
+        "tokens": [
+          "Thursday",
+          "Sunday",
+          "Saturday",
+          "Tuesday",
+          "Friday",
+          "Monday",
+          "Wednesday"
+        ],
+        "answer": [
+          "Sunday",
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "points": 1
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "u2_l5_listen_001",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Sunday",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "Sunday",
+          "Monday",
+          "Wednesday"
+        ],
+        "answer": "Sunday",
+        "points": 1
+      },
+      {
+        "id": "u2_l5_listen_002",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Monday",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "Monday",
+          "Tuesday",
+          "Thursday"
+        ],
+        "answer": "Monday",
+        "points": 1
+      },
+      {
+        "id": "u2_l5_listen_003",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Tuesday",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "Tuesday",
+          "Wednesday",
+          "Friday"
+        ],
+        "answer": "Tuesday",
+        "points": 1
+      },
+      {
+        "id": "u2_l5_listen_004",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Wednesday",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "Wednesday",
+          "Thursday",
+          "Saturday"
+        ],
+        "answer": "Wednesday",
+        "points": 1
+      },
+      {
+        "id": "u2_l5_listen_005",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Thursday",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "Thursday",
+          "Friday",
+          "Sunday"
+        ],
+        "answer": "Thursday",
+        "points": 1
+      },
+      {
+        "id": "u2_l5_listen_006",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Friday",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "Friday",
+          "Saturday",
+          "Monday"
+        ],
+        "answer": "Friday",
+        "points": 1
+      },
+      {
+        "id": "u2_l5_listen_007",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Saturday",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "Saturday",
+          "Sunday",
+          "Tuesday"
+        ],
+        "answer": "Saturday",
+        "points": 1
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u2_l5_quiz_001",
+    "title_ar": "اختبر نفسك – Days of the Week",
+    "question_count": 10,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "sources": [
+      "add_day",
+      "missing_letters",
+      "day_number",
+      "multiple_choice",
+      "sequence",
+      "listen_and_choose"
+    ],
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "audio_policy": {
+    "enabled": true,
+    "rule": "كل عنصر تعلم أو استماع يدعم زر تشغيل صوت فعّال.",
+    "fallback": "browser_tts",
+    "lang": "en-GB",
+    "allow_replay": true
+  },
+  "curriculum_guard": {
+    "note_ar": "المحتوى محصور في أيام الأسبوع السبعة وترتيبها وكتابتها كما في الصفحتين المرفقتين."
+  }
+}

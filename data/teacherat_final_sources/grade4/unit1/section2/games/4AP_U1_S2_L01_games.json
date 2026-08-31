@@ -1,0 +1,62 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence One: Family and Friends",
+  "unit": "Unit 1",
+  "section": "Section Two: Friends",
+  "language": "English",
+  "design_principle": "Each lesson independently supports the educational tool and educational games.",
+  "lesson_number": 1,
+  "lesson_title": "My Friends and I",
+  "purpose": "Educational games content definition",
+  "learning_targets": [
+    "Introduce oneself and a friend using country, nationality and language.",
+    "Distinguish country, nationality and language.",
+    "Use I am from..., I am..., I speak... and corresponding he/she forms.",
+    "Extract information from a short dialogue into a table."
+  ],
+  "allowed_vocabulary": [
+    "friend",
+    "Algeria",
+    "Britain",
+    "Algerian",
+    "British",
+    "Arabic",
+    "Tamazight",
+    "English",
+    "country",
+    "nationality",
+    "language"
+  ],
+  "allowed_language_patterns": [
+    "I am from Algeria.",
+    "I am Algerian.",
+    "I speak Arabic, Tamazight and English.",
+    "She is from Britain.",
+    "She is British.",
+    "She speaks English."
+  ],
+  "games": [
+    {
+      "title": "Country-Nationality-Language Table",
+      "rule": "Generate a short interactive activity using only this lesson's declared content and previously learned prerequisites."
+    },
+    {
+      "title": "Country or Nationality?",
+      "rule": "Generate a short interactive activity using only this lesson's declared content and previously learned prerequisites."
+    },
+    {
+      "title": "Introduce Your Friend",
+      "rule": "Generate a short interactive activity using only this lesson's declared content and previously learned prerequisites."
+    },
+    {
+      "title": "What Does She Speak?",
+      "rule": "Generate a short interactive activity using only this lesson's declared content and previously learned prerequisites."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "recognition/matching",
+    "medium": "completion/sorting",
+    "hard": "sentence reconstruction/information extraction"
+  }
+}

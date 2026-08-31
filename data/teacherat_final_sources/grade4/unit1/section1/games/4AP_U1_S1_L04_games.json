@@ -1,0 +1,256 @@
+{
+  "schema_version": "teacherat_games_v1",
+  "grade_id": "4AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "unit_1",
+  "unit_order": 1,
+  "section_id": "section_1",
+  "section_order": 1,
+  "lesson_id": "u1_s1_l4",
+  "lesson_order": 4,
+  "lesson_title_en": "Phonics: Short /ɪ/ and Long /iː/",
+  "lesson_title_ar": "الصوتيات /ɪ/ و /iː/",
+  "games": {
+    "enabled": true,
+    "recommended": [
+      "sound_sort",
+      "listen_and_catch",
+      "same_sound_hunt",
+      "speed_choice"
+    ],
+    "rules": {
+      "shuffle": true,
+      "immediate_feedback": true,
+      "allow_replay_audio": true
+    }
+  },
+  "exercise_sources": {
+    "multiple_choice": [
+      {
+        "id": "mcq01",
+        "question_en": "Which word has the same long sound as 'niece'?",
+        "options": [
+          "meet",
+          "six",
+          "hill"
+        ],
+        "answer": "meet"
+      },
+      {
+        "id": "mcq02",
+        "question_en": "Which word has the same short sound as 'sister'?",
+        "options": [
+          "big",
+          "see",
+          "feet"
+        ],
+        "answer": "big"
+      },
+      {
+        "id": "mcq03",
+        "question_en": "Choose the /iː/ word.",
+        "options": [
+          "feet",
+          "kid",
+          "six"
+        ],
+        "answer": "feet"
+      },
+      {
+        "id": "mcq04",
+        "question_en": "Choose the /ɪ/ word.",
+        "options": [
+          "hill",
+          "niece",
+          "see"
+        ],
+        "answer": "hill"
+      }
+    ],
+    "matching": [
+      {
+        "id": "match01",
+        "instruction_ar": "طابق العناصر المناسبة.",
+        "interaction": "two_column_click_match",
+        "left": [
+          {
+            "id": "l1",
+            "text": "niece"
+          },
+          {
+            "id": "l2",
+            "text": "see"
+          },
+          {
+            "id": "l3",
+            "text": "sister"
+          },
+          {
+            "id": "l4",
+            "text": "six"
+          },
+          {
+            "id": "l5",
+            "text": "big"
+          },
+          {
+            "id": "l6",
+            "text": "feet"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": "/iː/"
+          },
+          {
+            "id": "r2",
+            "text": "/iː/"
+          },
+          {
+            "id": "r3",
+            "text": "/ɪ/"
+          },
+          {
+            "id": "r4",
+            "text": "/ɪ/"
+          },
+          {
+            "id": "r5",
+            "text": "/ɪ/"
+          },
+          {
+            "id": "r6",
+            "text": "/iː/"
+          }
+        ],
+        "pairs": [
+          {
+            "left_id": "l1",
+            "right_id": "r1"
+          },
+          {
+            "left_id": "l2",
+            "right_id": "r2"
+          },
+          {
+            "left_id": "l3",
+            "right_id": "r3"
+          },
+          {
+            "left_id": "l4",
+            "right_id": "r4"
+          },
+          {
+            "left_id": "l5",
+            "right_id": "r5"
+          },
+          {
+            "left_id": "l6",
+            "right_id": "r6"
+          }
+        ],
+        "shuffle_right": true,
+        "draw_lines": true,
+        "lock_correct_pair": true
+      }
+    ],
+    "fill_blanks": [
+      {
+        "id": "fill01",
+        "sentence_en": "n__ce",
+        "answer": "ie",
+        "accepted": [
+          "ie"
+        ]
+      },
+      {
+        "id": "fill02",
+        "sentence_en": "s__x",
+        "answer": "i",
+        "accepted": [
+          "i"
+        ]
+      },
+      {
+        "id": "fill03",
+        "sentence_en": "f__et",
+        "answer": "e",
+        "accepted": [
+          "e"
+        ]
+      },
+      {
+        "id": "fill04",
+        "sentence_en": "b__g",
+        "answer": "i",
+        "accepted": [
+          "i"
+        ]
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "listen01",
+        "instruction_ar": "استمع ثم اختر الكلمة الصحيحة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "sister",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "sister",
+          "niece",
+          "see"
+        ],
+        "answer": "sister"
+      },
+      {
+        "id": "listen02",
+        "instruction_ar": "استمع ثم اختر الكلمة الصحيحة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "niece",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "niece",
+          "sister",
+          "see"
+        ],
+        "answer": "niece"
+      },
+      {
+        "id": "listen03",
+        "instruction_ar": "استمع ثم اختر الكلمة الصحيحة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "see",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "see",
+          "sister",
+          "niece"
+        ],
+        "answer": "see"
+      }
+    ]
+  },
+  "audio_policy": {
+    "rule": "Any listening activity must render an enabled play button.",
+    "fallback": "browser_tts",
+    "lang": "en-US",
+    "rate": 0.85
+  }
+}

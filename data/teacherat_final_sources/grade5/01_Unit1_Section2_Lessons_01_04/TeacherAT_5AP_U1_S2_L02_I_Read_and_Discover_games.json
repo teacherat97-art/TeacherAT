@@ -1,0 +1,72 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "u1",
+  "unit_order": 1,
+  "section_id": "section_2",
+  "section_order": 2,
+  "lesson_id": "u1_s2_l2",
+  "lesson_order_in_section": 2,
+  "lesson_order_in_unit": 10,
+  "lesson_title_en": "I Read and Discover",
+  "paired_tool_file": "tool/TeacherAT_5AP_U1_S2_L02_I_Read_and_Discover_tool.json",
+  "rules": {
+    "shuffle": true,
+    "immediate_feedback": true,
+    "save_best_score": true,
+    "no_out_of_lesson_content": true
+  },
+  "game_sets": [
+    {
+      "game_id": "dialogue_order",
+      "game_type": "dialogue_order",
+      "lines": [
+        "What's your hobby?",
+        "I love painting.",
+        "Do you like playing video games on weekends?",
+        "No, I don't. I prefer riding my bike.",
+        "Great!"
+      ]
+    },
+    {
+      "game_id": "hobby_words",
+      "game_type": "word_picture_match",
+      "words": [
+        "painting",
+        "playing",
+        "biking",
+        "jogging",
+        "drawing",
+        "fishing",
+        "swimming"
+      ]
+    },
+    {
+      "game_id": "pattern_sort",
+      "game_type": "word_sort",
+      "model": "painting",
+      "words": [
+        "football",
+        "jogging",
+        "drawing",
+        "karate",
+        "fishing",
+        "swimming",
+        "Britain"
+      ],
+      "note_ar": "يتم التصنيف وفق النمط الصوتي/الكتابي المعروض في واجهة الدرس ولا يضاف محتوى صوتي خارج أمثلة الكتاب."
+    },
+    {
+      "game_id": "sentence_extract",
+      "game_type": "find_word",
+      "sentences": [
+        "I love swimming.",
+        "We enjoy playing football.",
+        "I like watching cartoons.",
+        "I love helping blind people."
+      ]
+    }
+  ]
+}

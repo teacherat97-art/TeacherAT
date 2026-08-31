@@ -1,11 +1,744 @@
 {% extends "base.html" %}{% set title = "TeacherAT | تعلم، جرّب، ثم اشترك" %}{% block content %}
 <style>
-.ta-home{overflow:hidden}.ta-hero{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center;padding:70px clamp(20px,6vw,88px);min-height:68vh}.ta-title{font-size:clamp(2.5rem,6vw,5.4rem);line-height:1.03;margin:14px 0}.ta-title em{font-style:normal;color:#e5ba62}.ta-lead{font-size:1.1rem;line-height:2;max-width:760px}.ta-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.ta-showcase{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.ta-showcase .card{min-height:150px}.trial-section{padding:64px clamp(20px,6vw,88px)}.trial-grade{border:1px solid rgba(214,173,96,.3);border-radius:24px;padding:0;margin:15px 0;background:rgba(20,16,12,.78)}.trial-grade summary{cursor:pointer;padding:20px;font-weight:800;font-size:1.15rem}.trial-body{padding:0 20px 20px}.trial-cols{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.trial-col{border:1px solid rgba(214,173,96,.2);border-radius:18px;padding:16px}.trial-link{display:block;text-decoration:none;color:inherit;padding:11px;border-radius:12px;margin-top:8px;background:rgba(255,255,255,.04)}.trial-link:hover{background:rgba(214,173,96,.12)}.free-badge{display:inline-block;padding:5px 9px;border-radius:999px;background:rgba(214,173,96,.16);font-size:.8rem}.ta-pricing{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.ta-note{padding:28px;border-radius:24px;border:1px solid rgba(214,173,96,.3);background:rgba(214,173,96,.08)}@media(max-width:900px){.ta-hero,.trial-cols,.ta-pricing{grid-template-columns:1fr}.ta-showcase{grid-template-columns:1fr}}
-</style>
-<div class="ta-home">
-<section class="ta-hero"><div><span class="lesson-label">TeacherAT · English Learning for Algeria</span><h1 class="ta-title">تعلّم الإنجليزية، <em>جرّبها فعليًا</em>، ثم اختر اشتراكك.</h1><p class="ta-lead">دعم منظم حسب المستوى، أدوات تعليمية للتعلّم الذاتي وألعاب تفاعلية للمراجعة والإتقان. يمكنك تجربة أداة وألعاب حقيقية من كل سنة قبل الاشتراك، بينما تبقى الدروس والدورات خاصة بأصحابها.</p><div class="ta-actions"><a class="btn primary" href="#free-trials">جرّب مجانًا الآن</a><a class="btn ghost" href="{{ url_for('tool') }}">الأداة التعليمية</a><a class="btn ghost" href="{{ url_for('educational_games') }}">الألعاب التعليمية</a></div></div><div class="ta-showcase"><div class="card"><h3>📘 Lessons & Courses</h3><p>مساحة خاصة بالدروس والدورات التي يملكها الأستاذ.</p></div><div class="card"><h3>🧠 Educational Tools</h3><p>تعلّم ذاتي موجّه مع تدريب وتصحيح.</p></div><div class="card"><h3>🎮 Educational Games</h3><p>تثبيت ومراجعة بطريقة تفاعلية.</p></div><div class="card"><h3>🇩🇿 حسب البرنامج والمستوى</h3><p>3AP إلى 4MS ضمن المحتوى المدمج الحالي.</p></div></div></section>
-<section class="trial-section" id="free-trials"><div class="page-hero" style="padding:0 0 22px"><div><h2>جرّب الأدوات والألعاب مجانًا من كل سنة</h2><p>يتغير الاختيار يوميًا بشكل ثابت خلال اليوم: هويتان لدرسين، وتتاح منهما أداتان تعليميتان ومجموعتا ألعاب فقط. محتوى الدرس نفسه ليس ضمن التجربة المجانية.</p></div></div>
-{% for group in free_trial_groups %}<details class="trial-grade" {% if loop.first %}open{% endif %}><summary>{{ group.name_ar }} · {{ group.grade_id }}</summary><div class="trial-body"><div class="trial-cols"><div class="trial-col"><span class="free-badge">أداتان مجانيتان</span>{% for item in group.tools %}<a class="trial-link" href="{{ item.href }}"><strong>{{ item.title_ar or item.title_en }}</strong><br><small>جرّب الأداة ←</small></a>{% endfor %}</div><div class="trial-col"><span class="free-badge">مجموعتا ألعاب مجانًا</span>{% for item in group.games %}<a class="trial-link" href="{{ item.href }}"><strong>{{ item.title_ar or item.title_en }}</strong><br><small>العب الآن ←</small></a>{% endfor %}</div></div></div></details>{% endfor %}</section>
-<section class="trial-section"><div class="ta-pricing"><div class="ta-note"><h2>اشتراك الأدوات + الألعاب</h2><p><strong>{{ educational_price }} دج / 31 يومًا</strong></p><p>يفتح Educational Tools وEducational Games للسنة المحددة فقط. Teacher role لا يمنح هذه الصلاحية تلقائيًا.</p><a class="btn primary" href="{{ url_for('login') if not current_user.is_authenticated else url_for('tool') }}">ابدأ من مستواك</a></div><div class="ta-note"><h2>الدروس والدورات منفصلة</h2><p>صفحة الدروس والدورات تخص الأستاذ صاحب المحتوى ولا تدخل ضمن اشتراك 1000 دج. التجربة المجانية أعلاه تخص الأدوات التعليمية والألعاب فقط، ولا تجعل أي Lesson Content عامًا.</p>{% if current_user.is_authenticated and current_user.role in ['admin','teacher'] %}<a class="btn ghost" href="{{ url_for('courses') }}">دروسي ودوراتي</a>{% endif %}</div></div></section>
+  .home-shell {
+    padding-bottom: 32px;
+  }
 
-</div>{% endblock %}
+  .announcement-bar {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, rgba(17, 14, 11, 0.94), rgba(72, 49, 27, 0.9));
+    border-bottom: 1px solid rgba(242, 207, 106, 0.34);
+    box-shadow: 0 16px 38px rgba(0, 0, 0, 0.18);
+  }
+
+  .marquee {
+    white-space: nowrap;
+    overflow: hidden;
+    position: relative;
+    padding: 14px 0;
+  }
+
+  .marquee::before,
+  .marquee::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 120px;
+    height: 100%;
+    z-index: 2;
+    pointer-events: none;
+  }
+
+  .marquee::before {
+    left: 0;
+    background: linear-gradient(90deg, rgba(17, 14, 11, 1), rgba(17, 14, 11, 0));
+  }
+
+  .marquee::after {
+    right: 0;
+    background: linear-gradient(270deg, rgba(17, 14, 11, 1), rgba(17, 14, 11, 0));
+  }
+
+  .marquee-track {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    min-width: max-content;
+    padding-left: 100%;
+    animation: ticker 28s linear infinite;
+  }
+
+  .marquee-track a,
+  .marquee-track span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--silver2);
+    font-weight: 800;
+    font-size: 0.96rem;
+    letter-spacing: 0.02em;
+  }
+
+  .marquee-track a {
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(242, 207, 106, 0.18);
+    transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+  }
+
+  .marquee-track a:hover {
+    transform: translateY(-2px);
+    background: rgba(242, 207, 106, 0.12);
+    border-color: rgba(242, 207, 106, 0.42);
+  }
+
+  .hero-section {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 28px;
+    align-items: center;
+    min-height: 70vh;
+    padding: clamp(32px, 5vw, 72px) clamp(18px, 4vw, 80px) 14px;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 16px;
+    border-radius: 999px;
+    background: rgba(242, 207, 106, 0.12);
+    border: 1px solid rgba(242, 207, 106, 0.28);
+    color: var(--gold2);
+    font-size: 0.82rem;
+    font-weight: 900;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .hero-copy h1 {
+    margin: 18px 0 18px;
+    font-size: clamp(2.8rem, 5vw, 5.4rem);
+    line-height: 1.05;
+    color: var(--silver2);
+    font-weight: 900;
+    letter-spacing: -0.07em;
+  }
+
+  .hero-copy h1 span {
+    color: var(--gold2);
+    text-shadow: 0 0 30px rgba(242, 207, 106, 0.22);
+  }
+
+  .hero-copy p {
+    max-width: 760px;
+    margin: 0;
+    color: rgba(246, 239, 229, 0.9);
+    font-size: 1.08rem;
+    line-height: 2;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 26px;
+  }
+
+  .mini-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+  }
+
+  .stat-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 16px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(242, 207, 106, 0.18);
+    color: var(--silver2);
+    font-size: 0.85rem;
+    font-weight: 800;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+  }
+
+  .stat-pill:hover {
+    transform: translateY(-2px);
+    border-color: rgba(242, 207, 106, 0.42);
+  }
+
+  .hero-visual {
+    position: relative;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .visual-panel {
+    position: relative;
+    display: block;
+    width: min(100%, 510px);
+    min-height: 420px;
+    padding: 24px;
+    border-radius: 32px;
+    background: linear-gradient(145deg, rgba(68, 41, 24, 0.9), rgba(18, 15, 12, 0.96));
+    border: 1px solid rgba(242, 207, 106, 0.34);
+    box-shadow: 0 30px 72px rgba(0, 0, 0, 0.35);
+    overflow: hidden;
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .visual-panel:hover,
+  .visual-card:hover,
+  .stage-card:hover,
+  .feature-card:hover,
+  .cta-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 30px 68px rgba(215, 165, 45, 0.14), 0 18px 46px rgba(0, 0, 0, 0.28);
+    border-color: rgba(242, 207, 106, 0.52);
+  }
+
+  .visual-panel::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 15% 0%, rgba(242, 207, 106, 0.22), transparent 34%);
+    pointer-events: none;
+  }
+
+  .panel-label {
+    position: relative;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 12px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(242, 207, 106, 0.18);
+    color: var(--gold2);
+    font-size: 0.8rem;
+    font-weight: 800;
+  }
+
+  .visual-content {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    gap: 18px;
+    margin-top: 26px;
+  }
+
+  .visual-card {
+    display: block;
+    padding: 18px 20px;
+    border-radius: 20px;
+    border: 1px solid rgba(242, 207, 106, 0.16);
+    background: rgba(255, 255, 255, 0.04);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+  }
+
+  .visual-card strong {
+    display: block;
+    color: var(--silver2);
+    font-size: 1.28rem;
+    margin-bottom: 4px;
+  }
+
+  .visual-card span {
+    color: rgba(246, 239, 229, 0.75);
+    font-size: 0.92rem;
+    line-height: 1.9;
+  }
+
+  .floating-score {
+    position: absolute;
+    right: -12px;
+    bottom: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 18px 20px;
+    min-width: 170px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, rgba(242, 207, 106, 0.18), rgba(0, 0, 0, 0.36));
+    border: 1px solid rgba(242, 207, 106, 0.3);
+    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.22);
+  }
+
+  .floating-score .num {
+    color: var(--gold2);
+    font-size: 2rem;
+    font-weight: 900;
+  }
+
+  .floating-score .tiny {
+    color: var(--silver2);
+    font-size: 0.76rem;
+    font-weight: 700;
+  }
+
+  .section-wrap {
+    padding: 0 clamp(18px, 4vw, 80px);
+  }
+
+  .section-header {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 22px;
+  }
+
+  .section-header h2 {
+    margin: 0;
+    color: var(--silver2);
+    font-size: clamp(2rem, 3vw, 3rem);
+    font-weight: 900;
+  }
+
+  .section-header p {
+    margin: 0;
+    color: rgba(246, 239, 229, 0.72);
+    font-size: 1rem;
+  }
+
+  .quick-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 18px;
+  }
+
+  .stage-card,
+  .feature-card,
+  .cta-card {
+    display: block;
+    position: relative;
+    text-decoration: none;
+    color: inherit;
+    border-radius: 26px;
+    border: 1px solid rgba(242, 207, 106, 0.22);
+    background: linear-gradient(150deg, rgba(70, 45, 25, 0.9), rgba(19, 15, 12, 0.96));
+    box-shadow: var(--shadow-soft);
+    overflow: hidden;
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .stage-card {
+    padding: 22px 20px 18px;
+    min-height: 220px;
+  }
+
+  .stage-badge {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 7px 11px;
+    min-width: 52px;
+    border-radius: 12px;
+    background: rgba(242, 207, 106, 0.15);
+    color: var(--gold2);
+    font-size: 1.1rem;
+    font-weight: 900;
+  }
+
+  .stage-card h3 {
+    margin: 16px 0 8px;
+    color: var(--silver2);
+    font-size: 1.55rem;
+    font-weight: 900;
+  }
+
+  .stage-card p,
+  .feature-card p,
+  .cta-card p {
+    margin: 0;
+    color: rgba(246, 239, 229, 0.8);
+    line-height: 1.8;
+    font-size: 0.95rem;
+  }
+
+  .stage-card .meta {
+    display: inline-flex;
+    align-items: center;
+    margin-top: 20px;
+    color: var(--gold2);
+    font-weight: 800;
+  }
+
+  .feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 22px;
+  }
+
+  .feature-card {
+    padding: 24px;
+    min-height: 210px;
+  }
+
+  .feature-card .icon {
+    width: 54px;
+    height: 54px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 18px;
+    background: linear-gradient(135deg, rgba(242, 207, 106, 0.2), rgba(255, 255, 255, 0.06));
+    border: 1px solid rgba(242, 207, 106, 0.26);
+    font-size: 1.8rem;
+    margin-bottom: 18px;
+  }
+
+  .feature-card h3 {
+    margin: 0 0 12px;
+    color: var(--silver2);
+    font-size: 1.5rem;
+    font-weight: 900;
+  }
+
+  .trial-section {
+    padding: 40px clamp(18px, 4vw, 80px) 0;
+  }
+
+  .trial-grade {
+    border: 1px solid rgba(242, 207, 106, 0.22);
+    border-radius: 24px;
+    margin: 18px 0;
+    background: rgba(17, 14, 11, 0.72);
+    overflow: hidden;
+    box-shadow: var(--shadow-soft);
+  }
+
+  .trial-grade summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 22px 22px;
+    font-weight: 900;
+    color: var(--silver2);
+    font-size: 1.12rem;
+    background: linear-gradient(135deg, rgba(242, 207, 106, 0.08), rgba(255, 255, 255, 0.02));
+  }
+
+  .trial-grade summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .trial-body {
+    padding: 0 20px 20px;
+  }
+
+  .trial-cols {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .trial-col {
+    padding: 18px;
+    border-radius: 18px;
+    border: 1px solid rgba(242, 207, 106, 0.12);
+    background: rgba(255, 255, 255, 0.03);
+  }
+
+  .free-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 12px;
+    border-radius: 999px;
+    background: rgba(242, 207, 106, 0.1);
+    border: 1px solid rgba(242, 207, 106, 0.2);
+    color: var(--gold2);
+    font-size: 0.8rem;
+    font-weight: 800;
+  }
+
+  .trial-link {
+    display: block;
+    padding: 12px 14px;
+    margin-top: 12px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(242, 207, 106, 0.1);
+    color: var(--silver2);
+    transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+  }
+
+  .trial-link:hover {
+    transform: translateY(-1px);
+    background: rgba(242, 207, 106, 0.08);
+    border-color: rgba(242, 207, 106, 0.3);
+  }
+
+  .trial-link strong {
+    display: block;
+    color: var(--silver2);
+    margin-bottom: 4px;
+    font-size: 1rem;
+  }
+
+  .trial-link small {
+    color: var(--gold2);
+    font-weight: 800;
+  }
+
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    padding: 28px clamp(18px, 4vw, 80px) 0;
+  }
+
+  .cta-card {
+    padding: 28px;
+    min-height: 220px;
+  }
+
+  .cta-card h3 {
+    margin: 0 0 12px;
+    color: var(--silver2);
+    font-size: 1.8rem;
+    font-weight: 900;
+  }
+
+  .cta-card .price-tag {
+    display: inline-block;
+    margin: 12px 0 10px;
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: rgba(242, 207, 106, 0.15);
+    color: var(--gold2);
+    font-weight: 900;
+  }
+
+  .cta-card .btn {
+    margin-top: 18px;
+  }
+
+  @keyframes ticker {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
+  @media (max-width: 1180px) {
+    .quick-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 980px) {
+    .hero-section,
+    .feature-grid,
+    .pricing-grid,
+    .trial-cols {
+      grid-template-columns: 1fr;
+    }
+
+    .hero-visual {
+      min-height: 440px;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .quick-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .section-header {
+      display: block;
+    }
+
+    .marquee-track a,
+    .marquee-track span {
+      font-size: 0.82rem;
+    }
+  }
+</style>
+
+<div class="home-shell">
+  <div class="announcement-bar" aria-label="شريط إعلانات متحرك">
+    <div class="marquee">
+      <div class="marquee-track">
+        <a href="{{ url_for('home') }}#free-trials">جرّب الدروس التجريبية المجانية</a>
+        <span>•</span>
+        <a href="{{ url_for('educational_games') }}">الألعاب التعليمية الشاملة</a>
+        <span>•</span>
+        <a href="{{ url_for('tool') }}">الأدوات التعليمية الذكية</a>
+        <span>•</span>
+        <a href="{{ url_for('login') }}">تسجيل الدخول</a>
+        <span>•</span>
+        <a href="{{ url_for('login') }}">إنشاء حساب جديد</a>
+        <span>•</span>
+        <a href="{{ url_for('home') }}#free-trials">جرّب الدروس التجريبية المجانية</a>
+        <span>•</span>
+        <a href="{{ url_for('educational_games') }}">الألعاب التعليمية الشاملة</a>
+        <span>•</span>
+        <a href="{{ url_for('tool') }}">الأدوات التعليمية الذكية</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="hero-section">
+    <div class="hero-copy reveal">
+      <span class="hero-badge">TeacherAT · التعليم الرقمي في الجزائر</span>
+      <h1>تعلّم الإنجليزية <span>بالتفاعل،</span><br>وارتقِ يوميًا بثقة.</h1>
+      <p>
+        منصة تعليمية متكاملة تجمع بين المناهج الرسمية، الدروس المنظمة، الأدوات الذكية، والألعاب التفاعلية
+        لتجعل التعلم في اللغة الإنجليزية أسهل، أكثر فاعلية، وأكثر متعة للطلاب والأساتذة وأولياء الأمور.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn primary" href="{{ url_for('home') }}#free-trials">جرّب مجانًا الآن</a>
+        <a class="btn ghost" href="{{ url_for('tool') }}">الأدوات التعليمية</a>
+        <a class="btn ghost" href="{{ url_for('educational_games') }}">الألعاب التعليمية</a>
+      </div>
+
+      <div class="mini-stats">
+        <a class="stat-pill" href="{{ url_for('home') }}#free-trials">تجربة مجانية</a>
+        <a class="stat-pill" href="{{ url_for('educational_games') }}">أنشطة تفاعلية</a>
+        <a class="stat-pill" href="{{ url_for('tool') }}">محتوى منظم</a>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal delay">
+      <a class="visual-panel" href="{{ url_for('tool') }}">
+        <div class="panel-label">TeacherAT Smart Learning</div>
+
+        <div class="visual-content">
+          <div class="visual-card">
+            <strong>دروس موجهة</strong>
+            <span>محتوى مبني على مستويات الطلاب وفق مسارات المنهاج الجزائري.</span>
+          </div>
+
+          <div class="visual-card">
+            <strong>ألعاب تعليمية</strong>
+            <span>مهارات الاستماع، القراءة، التفاعل، والمراجعة عبر أسئلة ممتعة.</span>
+          </div>
+
+          <div class="visual-card">
+            <strong>أدوات ذكية</strong>
+            <span>تمارين وترتيب للمفردات، الفهم، والتطبيق العملي داخل الصف.</span>
+          </div>
+        </div>
+
+        <div class="floating-score">
+          <span class="tiny">مستوى التفاعل</span>
+          <span class="num">96%</span>
+          <span class="tiny">رحلة تعليمية فعّالة</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section class="section-wrap">
+    <div class="section-header">
+      <h2>اختر مسارك التعليمي</h2>
+      <p>كل مسار مصمم ليمنح الطالب تجربة تعليمية واضحة، متدرجة، وممتعة.</p>
+    </div>
+
+    <div class="quick-grid">
+      <a class="stage-card" href="{{ url_for('home') }}#free-trials">
+        <span class="stage-badge">📘</span>
+        <h3>الابتدائي</h3>
+        <p>مراحل مبكرة، مفردات أساسية، ومحتوى تدريجي يراعي نمو التلميذ.</p>
+        <span class="meta">انطلق الآن →</span>
+      </a>
+
+      <a class="stage-card" href="{{ url_for('home') }}#free-trials">
+        <span class="stage-badge">🎓</span>
+        <h3>المتوسط</h3>
+        <p>توسيع المفردات، فهم النصوص، وتمارين تطبيقية أكثر عمقًا.</p>
+        <span class="meta">استكشف المستوى →</span>
+      </a>
+
+      <a class="stage-card" href="{{ url_for('home') }}#free-trials">
+        <span class="stage-badge">🏫</span>
+        <h3>الثانوي</h3>
+        <p>دعم التفاعل وتطوير مهارات اللغة من خلال أنشطة أكثر تحديًا.</p>
+        <span class="meta">تعرّف على المسار →</span>
+      </a>
+
+      <a class="stage-card" href="{{ url_for('educational_games') }}">
+        <span class="stage-badge">🎮</span>
+        <h3>الألعاب</h3>
+        <p>مراجعة ممتعة وتحديات تربوية ترفع التفاعل وتثري الحصة.</p>
+        <span class="meta">ابدأ اللعب →</span>
+      </a>
+
+      <a class="stage-card" href="{{ url_for('tool') }}">
+        <span class="stage-badge">🧠</span>
+        <h3>الأدوات</h3>
+        <p>تمارين ذكية، تعليم مبني على الفهم، وأدوات داعمة للتعلم اليومي.</p>
+        <span class="meta">تجربة الأداة →</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="section-wrap" style="padding-top: 34px;">
+    <div class="section-header">
+      <h2>لماذا TeacherAT؟</h2>
+      <p>تصميم تربوي يوازن بين الاحترافية والسهولة والتفاعل.</p>
+    </div>
+
+    <div class="feature-grid">
+      <a class="feature-card" href="{{ url_for('educational_games') }}">
+        <div class="icon">🎯</div>
+        <h3>تعلم موجه</h3>
+        <p>أنشطة تعليمية تساعد الطالب على التقدم خطوة بخطوة، مع مخرجات واضحة وقابلة للتطبيق.</p>
+      </a>
+
+      <a class="feature-card" href="{{ url_for('tool') }}">
+        <div class="icon">📚</div>
+        <h3>محتوى منظم</h3>
+        <p>دروس، مفردات، تراكيب، وأهداف تعليمية مصممة لتناسب كل مرحلة ومستوى.</p>
+      </a>
+
+      <a class="feature-card" href="{{ url_for('login') }}">
+        <div class="icon">👩‍🏫</div>
+        <h3>مشاركة تعليمية فعالة</h3>
+        <p>يسهل الوصول للمعلمين والطلاب عبر تجربة بسيطة، موحدة، وموجهة نحو الإنجاز والدافعية.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="trial-section" id="free-trials">
+    <div class="section-header">
+      <h2>جرّب الأدوات والألعاب مجانًا</h2>
+      <p>تجارب قصيرة عالية التفاعل، موجهة لكل سنة ومستوى.</p>
+    </div>
+
+    {% for group in free_trial_groups %}
+      <details class="trial-grade" {% if loop.first %}open{% endif %}>
+        <summary>{{ group.name_ar }} · {{ group.grade_id }}</summary>
+        <div class="trial-body">
+          <div class="trial-cols">
+            <div class="trial-col">
+              <span class="free-badge">أدوات مجانية</span>
+              {% for item in group.tools %}
+                <a class="trial-link" href="{{ item.href }}">
+                  <strong>{{ item.title_ar or item.title_en }}</strong>
+                  <small>جرّب الأداة ←</small>
+                </a>
+              {% endfor %}
+            </div>
+
+            <div class="trial-col">
+              <span class="free-badge">ألعاب مجانية</span>
+              {% for item in group.games %}
+                <a class="trial-link" href="{{ item.href }}">
+                  <strong>{{ item.title_ar or item.title_en }}</strong>
+                  <small>العب الآن ←</small>
+                </a>
+              {% endfor %}
+            </div>
+          </div>
+        </div>
+      </details>
+    {% endfor %}
+  </section>
+
+  <div class="pricing-grid">
+    <a class="cta-card" href="{{ url_for('educational_access_payment', grade_id='3AP') if current_user.is_authenticated else url_for('login') }}">
+      <h3>اشتراك الأدوات + الألعاب</h3>
+      <div class="price-tag">{{ educational_price }} دج / 31 يومًا</div>
+      <p>فتح كامل للمستوى المختار، مع تجربة مبنية على التفاعل والمراجعة المستمرة.</p>
+      <span class="btn primary">ابدأ من مستواك</span>
+    </a>
+
+    <a class="cta-card" href="{{ url_for('login') }}">
+      <h3>التحقق كمعلم أو طالب</h3>
+      <p>لوحة الدخول سهلة ومباشرة لكلا النوعين، مع تنقل ذكي إلى تجربة التعلم أو إدارة المحتوى.</p>
+      <span class="btn ghost">تسجيل الدخول / الحساب</span>
+    </a>
+  </div>
+</div>
+{% endblock %}

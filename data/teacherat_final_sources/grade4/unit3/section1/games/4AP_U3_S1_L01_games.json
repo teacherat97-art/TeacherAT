@@ -1,0 +1,86 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Three",
+  "unit": "Unit 3",
+  "section": "Section One",
+  "section_title": "Fun Time Activities",
+  "language": "English",
+  "design_principle": "Each lesson is independently usable by both the educational tool and the educational games system.",
+  "pedagogical_rule": "Preserve the textbook's learning objectives, vocabulary and grammar value while using original digital activities rather than copying the textbook page word for word.",
+  "lesson_number": 1,
+  "lesson_title": "I Read and Do – Fun Time Activities",
+  "purpose": "Educational games lesson definition",
+  "learning_targets": [
+    "Read and understand short dialogues about fun-time preferences.",
+    "Identify a person's favourite school or holiday activity from context.",
+    "Distinguish between activities such as hide-and-seek, rope skipping and swimming.",
+    "Answer simple comprehension questions about likes and preferences."
+  ],
+  "allowed_vocabulary": [
+    "break time",
+    "have fun",
+    "schoolyard",
+    "hide-and-seek",
+    "rope skipping",
+    "swimming",
+    "summer",
+    "beach",
+    "fun time activity"
+  ],
+  "allowed_language_focus": [
+    "Do you like ...?",
+    "I prefer ...",
+    "I love ...",
+    "Let's ...",
+    "like / prefer / love + activity"
+  ],
+  "model_language": [
+    "Do you like playing rope skipping in the schoolyard?",
+    "No, I prefer to play hide-and-seek.",
+    "It's summer. Let's go to the beach.",
+    "I love swimming."
+  ],
+  "games": [
+    {
+      "type": "reading_picture_choice",
+      "title": "Choose the Favourite Activity",
+      "instruction": "Read a short dialogue and choose the matching activity picture."
+    },
+    {
+      "type": "reading_mcq",
+      "title": "Read and Choose",
+      "instruction": "Answer short comprehension questions about the dialogue."
+    },
+    {
+      "type": "preference_match",
+      "title": "Who Likes What?",
+      "instruction": "Match each speaker with the activity they like, love or prefer."
+    },
+    {
+      "type": "sentence_completion",
+      "title": "Complete the Dialogue",
+      "instruction": "Complete a short dialogue using lesson vocabulary."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "recognition, picture matching and direct choice",
+    "medium": "sorting, completion, true/false and controlled sentence building",
+    "hard": "short reading comprehension, preference production and spelling reconstruction"
+  },
+  "generation_rules": [
+    "Use only this lesson's declared core content plus previously learned support language.",
+    "Do not teach core content from later lessons.",
+    "Generate original items rather than copying textbook tasks verbatim.",
+    "For phonics, include written discrimination so the game works even without audio.",
+    "For handwriting, digital games reinforce spelling and order while the educational tool preserves copying practice."
+  ],
+  "constraints": [
+    "Do not introduce core vocabulary or grammar from later lessons.",
+    "Use only age-appropriate 4AP English and short concrete examples.",
+    "All automatically marked activities must have one unambiguous expected answer.",
+    "Provide immediate feedback and a short explanation after an incorrect answer.",
+    "Do not make any lesson depend only on audio; phonics must also be usable through written words and teacher-led pronunciation.",
+    "Reuse previously learned language only as support, not as new lesson content."
+  ]
+}

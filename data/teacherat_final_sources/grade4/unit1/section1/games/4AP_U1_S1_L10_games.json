@@ -1,0 +1,79 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence One: Family and Friends",
+  "unit": "Unit 1",
+  "section": "Section One: Family",
+  "language": "English",
+  "design_principle": "Each lesson is self-contained and can power both the educational tool and educational games independently.",
+  "lesson_number": 10,
+  "lesson_title": "Who – What – Where – How Old",
+  "source_label": "Lesson Ten",
+  "purpose": "Educational games content definition",
+  "learning_targets": [
+    "Understand and distinguish the question words who, what, where and how old.",
+    "Ask about a person, a job/name, a place of residence and age.",
+    "Answer simple questions about family members using short correct sentences.",
+    "Extract personal information from a short family-related text and organize it in a table."
+  ],
+  "allowed_vocabulary": [
+    "who",
+    "what",
+    "where",
+    "how old",
+    "uncle",
+    "teacher",
+    "city",
+    "Batna",
+    "age",
+    "job",
+    "family relationship"
+  ],
+  "allowed_language_patterns": [
+    "Who is ...?",
+    "What is ...?",
+    "Where does ... live?",
+    "How old is ...?",
+    "He is ...",
+    "He lives in ...",
+    "He is ... years old."
+  ],
+  "games": [
+    {
+      "type": "question_word_choice",
+      "title": "Choose the Question Word",
+      "instruction": "Choose who, what, where or how old.",
+      "skill": "question words"
+    },
+    {
+      "type": "match_qa",
+      "title": "Question and Answer",
+      "instruction": "Match each question with its correct answer.",
+      "skill": "reading comprehension"
+    },
+    {
+      "type": "info_table",
+      "title": "Family Info Table",
+      "instruction": "Read the short text and fill in name, relation, age, city and job.",
+      "skill": "information extraction"
+    },
+    {
+      "type": "sentence_builder",
+      "title": "Build the Question",
+      "instruction": "Arrange the words to make a correct question.",
+      "skill": "sentence formation"
+    }
+  ],
+  "question_generation_rules": [
+    "Generate content only from this lesson's declared vocabulary and language patterns.",
+    "Do not introduce later-lesson grammar or vocabulary.",
+    "Use one clearly correct answer unless the activity explicitly supports more.",
+    "Use varied names and contexts only when they preserve the same target.",
+    "Give immediate corrective feedback after wrong answers."
+  ],
+  "difficulty_levels": {
+    "easy": "direct recognition, matching or copying",
+    "medium": "short completion, true/false or ordering",
+    "hard": "information extraction, sentence reconstruction or error correction"
+  }
+}

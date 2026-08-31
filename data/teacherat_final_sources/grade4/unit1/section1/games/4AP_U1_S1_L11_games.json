@@ -1,0 +1,80 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence One: Family and Friends",
+  "unit": "Unit 1",
+  "section": "Section One: Family",
+  "language": "English",
+  "design_principle": "Each lesson is self-contained and can power both the educational tool and educational games independently.",
+  "lesson_number": 11,
+  "lesson_title": "I Read and Do – Family Jobs",
+  "source_label": "Lesson Eleven",
+  "purpose": "Educational games content definition",
+  "learning_targets": [
+    "Read a short text about a family member and identify relationship, job and workplace/context.",
+    "Distinguish correct from incorrect statements about a short text.",
+    "Complete a short paragraph about a family member using familiar occupation vocabulary.",
+    "Consolidate previously learned family and job vocabulary."
+  ],
+  "allowed_vocabulary": [
+    "grandfather",
+    "farm",
+    "farmer",
+    "raises animals",
+    "carpenter",
+    "workshop",
+    "tables",
+    "chairs",
+    "cook",
+    "nurse",
+    "teacher",
+    "dentist"
+  ],
+  "allowed_language_patterns": [
+    "This is the farm of my grandfather.",
+    "He is a farmer.",
+    "He raises animals.",
+    "My ... is a ...",
+    "He/She works in ...",
+    "He/She makes ...",
+    "He/She gives ..."
+  ],
+  "games": [
+    {
+      "type": "true_false",
+      "title": "Read and Decide",
+      "instruction": "Read the short text and choose true or false.",
+      "skill": "reading comprehension"
+    },
+    {
+      "type": "word_bank_fill",
+      "title": "Complete the Paragraph",
+      "instruction": "Use the word bank to complete the family-job paragraph.",
+      "skill": "vocabulary in context"
+    },
+    {
+      "type": "job_relation_match",
+      "title": "Family and Job",
+      "instruction": "Match the family member with the occupation and workplace.",
+      "skill": "association"
+    },
+    {
+      "type": "clue_guess",
+      "title": "Guess the Job",
+      "instruction": "Read what the person does and choose the job.",
+      "skill": "meaning"
+    }
+  ],
+  "question_generation_rules": [
+    "Generate content only from this lesson's declared vocabulary and language patterns.",
+    "Do not introduce later-lesson grammar or vocabulary.",
+    "Use one clearly correct answer unless the activity explicitly supports more.",
+    "Use varied names and contexts only when they preserve the same target.",
+    "Give immediate corrective feedback after wrong answers."
+  ],
+  "difficulty_levels": {
+    "easy": "direct recognition, matching or copying",
+    "medium": "short completion, true/false or ordering",
+    "hard": "information extraction, sentence reconstruction or error correction"
+  }
+}

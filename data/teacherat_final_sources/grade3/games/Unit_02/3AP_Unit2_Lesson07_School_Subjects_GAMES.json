@@ -1,0 +1,377 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u2",
+  "lesson_id": "u2_l7",
+  "lesson_title_en": "School Subjects",
+  "games": [
+    {
+      "game_id": "u2_l7_game_001",
+      "type": "subject_match",
+      "title_ar": "طابق المادة",
+      "skill": "vocabulary",
+      "pairs": [
+        {
+          "subject_en": "Arabic",
+          "meaning_ar": "العربية"
+        },
+        {
+          "subject_en": "maths",
+          "meaning_ar": "الرياضيات"
+        },
+        {
+          "subject_en": "science and technology",
+          "meaning_ar": "العلوم والتكنولوجيا"
+        },
+        {
+          "subject_en": "French",
+          "meaning_ar": "الفرنسية"
+        },
+        {
+          "subject_en": "English",
+          "meaning_ar": "الإنجليزية"
+        },
+        {
+          "subject_en": "Islamic education",
+          "meaning_ar": "التربية الإسلامية"
+        },
+        {
+          "subject_en": "civics",
+          "meaning_ar": "التربية المدنية"
+        },
+        {
+          "subject_en": "arts",
+          "meaning_ar": "الفنون"
+        },
+        {
+          "subject_en": "physical education",
+          "meaning_ar": "التربية البدنية"
+        },
+        {
+          "subject_en": "history and geography",
+          "meaning_ar": "التاريخ والجغرافيا"
+        }
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u2_l7_game_002",
+      "type": "timetable_challenge",
+      "title_ar": "تحدي جدول الحصص",
+      "skill": "reading_timetable",
+      "timetable": {
+        "Sunday": [
+          "English",
+          "maths",
+          "French"
+        ],
+        "Monday": [
+          "history and geography",
+          "science and technology",
+          "Islamic education"
+        ],
+        "Tuesday": [
+          "Arabic",
+          "French",
+          "arts"
+        ],
+        "Wednesday": [
+          "science and technology",
+          "Arabic",
+          "civics"
+        ],
+        "Thursday": [
+          "maths",
+          "history and geography",
+          "physical education"
+        ]
+      },
+      "rounds": [
+        {
+          "question": "When do you have English?",
+          "answer": "Sunday"
+        },
+        {
+          "question": "When do you have arts?",
+          "answer": "Tuesday"
+        },
+        {
+          "question": "When do you have civics?",
+          "answer": "Wednesday"
+        },
+        {
+          "question": "When do you have physical education?",
+          "answer": "Thursday"
+        },
+        {
+          "question": "When do you have Islamic education?",
+          "answer": "Monday"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l7_game_003",
+      "type": "sentence_builder",
+      "title_ar": "ابنِ الجملة",
+      "skill": "grammar",
+      "rounds": [
+        {
+          "tokens": [
+            "I",
+            "have",
+            "English",
+            "on",
+            "Sunday."
+          ],
+          "answer": "I have English on Sunday."
+        },
+        {
+          "tokens": [
+            "I",
+            "have",
+            "arts",
+            "on",
+            "Tuesday."
+          ],
+          "answer": "I have arts on Tuesday."
+        },
+        {
+          "tokens": [
+            "I",
+            "live",
+            "in",
+            "Oran."
+          ],
+          "answer": "I live in Oran."
+        },
+        {
+          "tokens": [
+            "I",
+            "am",
+            "Sami."
+          ],
+          "answer": "I am Sami."
+        }
+      ],
+      "shuffle_tokens": true
+    },
+    {
+      "game_id": "u2_l7_game_004",
+      "type": "in_or_on",
+      "title_ar": "in أم on؟",
+      "skill": "prepositions",
+      "rounds": [
+        {
+          "prompt": "I live ___ Oran.",
+          "options": [
+            "in",
+            "on"
+          ],
+          "answer": "in"
+        },
+        {
+          "prompt": "I have English ___ Sunday.",
+          "options": [
+            "in",
+            "on"
+          ],
+          "answer": "on"
+        },
+        {
+          "prompt": "Maria lives ___ Bejaia.",
+          "options": [
+            "in",
+            "on"
+          ],
+          "answer": "in"
+        },
+        {
+          "prompt": "I have maths ___ Thursday.",
+          "options": [
+            "in",
+            "on"
+          ],
+          "answer": "on"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l7_game_005",
+      "type": "listen_and_catch",
+      "title_ar": "استمع والتقط المادة",
+      "skill": "listening",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Arabic",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "Arabic",
+            "maths",
+            "French"
+          ],
+          "answer": "Arabic"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "maths",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "maths",
+            "science and technology",
+            "English"
+          ],
+          "answer": "maths"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "science and technology",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "science and technology",
+            "French",
+            "Islamic education"
+          ],
+          "answer": "science and technology"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "French",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "French",
+            "English",
+            "civics"
+          ],
+          "answer": "French"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "English",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "English",
+            "Islamic education",
+            "arts"
+          ],
+          "answer": "English"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Islamic education",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "Islamic education",
+            "civics",
+            "physical education"
+          ],
+          "answer": "Islamic education"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "civics",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "civics",
+            "arts",
+            "history and geography"
+          ],
+          "answer": "civics"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "arts",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "arts",
+            "physical education",
+            "Arabic"
+          ],
+          "answer": "arts"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "physical education",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "physical education",
+            "history and geography",
+            "maths"
+          ],
+          "answer": "physical education"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "history and geography",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "history and geography",
+            "Arabic",
+            "science and technology"
+          ],
+          "answer": "history and geography"
+        }
+      ]
+    }
+  ],
+  "game_policy": {
+    "use_only_lesson_content": true,
+    "immediate_feedback": true,
+    "shuffle": true,
+    "progressive_difficulty": true,
+    "audio_rule": "أي نشاط استماع يحتوي زر صوت فعّال."
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Five",
+  "unit": "Unit 5",
+  "section": "Section One",
+  "section_title": "Farm Animals",
+  "language": "English",
+  "design_principle": "Each lesson must power both the educational tool and the educational games system.",
+  "pedagogical_rule": "Preserve the lesson objectives, vocabulary, grammar and phonics value from the textbook, while creating original digital learning activities rather than copying the printed tasks verbatim.",
+  "lesson_number": 1,
+  "lesson_title": "Favourite Animals",
+  "purpose": "Educational games lesson definition",
+  "learning_targets": [
+    "Recognize and name common farm animals.",
+    "Express likes and preferences about animals.",
+    "Describe simple animal characteristics such as fur, size and strength.",
+    "Identify simple animal food."
+  ],
+  "allowed_vocabulary": [
+    "horse",
+    "rabbit",
+    "chicken",
+    "duck",
+    "turkey",
+    "grass",
+    "grains",
+    "fur",
+    "big",
+    "strong",
+    "beautiful",
+    "chicks",
+    "baby"
+  ],
+  "allowed_language_focus": [
+    "I love the ...",
+    "I prefer the ...",
+    "It is ...",
+    "Its fur is ...",
+    "It eats ...",
+    "They eat ..."
+  ],
+  "model_language": [
+    "I love the horse. It is big and strong.",
+    "I prefer the rabbit. Its fur is beautiful.",
+    "The chicken has chicks.",
+    "The chickens eat grains."
+  ],
+  "games": [
+    {
+      "type": "animal_picture_match",
+      "title": "Farm Animal Match",
+      "instruction": "Match each farm animal to its picture."
+    },
+    {
+      "type": "preference_choice",
+      "title": "My Favourite Animal",
+      "instruction": "Choose the sentence that correctly expresses a preference."
+    },
+    {
+      "type": "animal_fact_match",
+      "title": "Animal Facts",
+      "instruction": "Match each animal with a simple fact about size, fur, babies or food."
+    },
+    {
+      "type": "sentence_builder",
+      "title": "Build the Animal Sentence",
+      "instruction": "Arrange word cards to make a correct sentence about a farm animal."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "picture recognition and direct matching",
+    "medium": "sorting, true/false, sound discrimination and sentence completion",
+    "hard": "short reading comprehension, sentence building, animal-family and this/these application"
+  },
+  "generation_rules": [
+    "Stay within this lesson's learning targets and vocabulary.",
+    "Do not introduce later lessons as new content.",
+    "Use previously learned language only as support.",
+    "Create original digital activities rather than copying textbook exercises verbatim.",
+    "For phonics, keep the game fully usable visually without audio."
+  ],
+  "constraints": [
+    "Use short, age-appropriate English suitable for 4AP pupils.",
+    "Do not introduce core vocabulary or grammar from later lessons.",
+    "Previously learned language may be reused only as support.",
+    "Every auto-marked activity must have a clear expected answer.",
+    "Provide immediate corrective feedback in the educational tool.",
+    "Phonics tasks must remain usable without audio through written and visual discrimination.",
+    "Keep animal and farm content concrete, visual and child-friendly."
+  ]
+}

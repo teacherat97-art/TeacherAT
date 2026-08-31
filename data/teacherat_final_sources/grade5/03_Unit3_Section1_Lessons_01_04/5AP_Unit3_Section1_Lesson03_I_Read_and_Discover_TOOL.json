@@ -1,0 +1,86 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 3,
+  "unit_id": "u3",
+  "unit_order": 3,
+  "unit_title_en": "Holidays and Travelling",
+  "unit_title_ar": "العطل والسفر",
+  "section_id": "u3_s1",
+  "section_order": 1,
+  "section_title_en": "Holidays",
+  "section_title_ar": "العطل",
+  "lesson_id": "u3_s1_l3",
+  "lesson_order_in_section": 3,
+  "lesson_title_en": "I Read and Discover",
+  "lesson_focus_en": "Holiday plans and the -ing sound/spelling pattern",
+  "lesson_focus_ar": "خطط العطلة ونمط الكلمات المنتهية بـ -ing",
+  "objectives_ar": [
+    "يفهم التلميذ حوارًا قصيرًا عن وجهات العطلة والأنشطة المفضلة.",
+    "يستعمل صيغة be going to للتعبير عن خطة قريبة في سياق العطلة.",
+    "يتعرف على كلمات تنتهي بـ -ing ويقرأها قراءة صحيحة.",
+    "يميز النمط الصوتي المشترك في كلمات مثل playing, camping, skiing, going.",
+    "يربط النشاط بالمكان أو نوع العطلة المناسب."
+  ],
+  "core_language": {
+    "holiday_plans": [
+      "Are you going to Bouira for holidays?",
+      "I am going to Tamanrasset.",
+      "I enjoy camping with my friends.",
+      "I love skiing and playing with snow."
+    ],
+    "ing_words": [
+      "going",
+      "skiing",
+      "playing",
+      "camping",
+      "taking",
+      "eating",
+      "seeing",
+      "meeting"
+    ],
+    "grammar_focus": {
+      "structure": "be going to + place / activity context",
+      "examples": [
+        "I am going to Tamanrasset.",
+        "Are you going to Bouira for holidays?"
+      ]
+    },
+    "phonics_focus": {
+      "pattern": "-ing",
+      "target_examples": [
+        "playing",
+        "camping",
+        "skiing",
+        "going",
+        "taking",
+        "eating",
+        "seeing",
+        "meeting"
+      ]
+    }
+  },
+  "tool_activities": [
+    {
+      "type": "dialogue_reading",
+      "focus": "holiday plans"
+    },
+    {
+      "type": "ing_word_highlight",
+      "focus": "identify -ing endings"
+    },
+    {
+      "type": "sound_sort",
+      "focus": "words sharing -ing ending"
+    },
+    {
+      "type": "sentence_completion",
+      "focus": "am/is/are going to"
+    },
+    {
+      "type": "speaking_prompt",
+      "focus": "destination + activity"
+    }
+  ]
+}

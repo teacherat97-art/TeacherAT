@@ -1,0 +1,137 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "u1",
+  "section_id": "u1_s2",
+  "lesson_id": "u1_s2_l5",
+  "lesson_order_in_section": 5,
+  "lesson_order_in_unit": 13,
+  "lesson_title_en": "I Learn and Enjoy",
+  "games": [
+    {
+      "game_id": "u1_s2_l5_game_001",
+      "type": "quick_choice",
+      "title_ar": "تعرف على الهواية",
+      "skill": "hobby_recognition",
+      "levels": [
+        {
+          "level": "easy",
+          "questions": [
+            {
+              "prompt_ar": "اختر الهواية التي تعني ركوب الدراجة.",
+              "options": [
+                "biking",
+                "reading",
+                "painting"
+              ],
+              "answer": "biking"
+            },
+            {
+              "prompt_ar": "اختر الهواية التي تعني السباحة.",
+              "options": [
+                "swimming",
+                "jogging",
+                "fishing"
+              ],
+              "answer": "swimming"
+            }
+          ]
+        },
+        {
+          "level": "medium",
+          "questions": [
+            {
+              "prompt_ar": "اختر الكلمة المناسبة: I enjoy ___ on Fridays.",
+              "options": [
+                "jogging",
+                "Sunday",
+                "books"
+              ],
+              "answer": "jogging"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "u1_s2_l5_game_002",
+      "type": "word_unscramble",
+      "title_ar": "رتب حروف الهواية",
+      "skill": "spelling",
+      "rounds": [
+        {
+          "scrambled": "nibkig",
+          "answer": "biking"
+        },
+        {
+          "scrambled": "gireand",
+          "answer": "reading"
+        },
+        {
+          "scrambled": "piatnig",
+          "answer": "painting"
+        },
+        {
+          "scrambled": "swmiming",
+          "answer": "swimming"
+        }
+      ]
+    },
+    {
+      "game_id": "u1_s2_l5_game_003",
+      "type": "sequence_order",
+      "title_ar": "رتب أيام الأسبوع",
+      "skill": "days_order",
+      "items": [
+        "Tuesday",
+        "Friday",
+        "Sunday",
+        "Wednesday",
+        "Monday",
+        "Saturday",
+        "Thursday"
+      ],
+      "answer": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ]
+    },
+    {
+      "game_id": "u1_s2_l5_game_004",
+      "type": "sentence_builder",
+      "title_ar": "كوّن الجملة",
+      "skill": "day_hobby_sentence",
+      "rounds": [
+        {
+          "prompt_ar": "كوّن جملة عن يوم الأحد والرسم.",
+          "tokens": [
+            "I",
+            "love",
+            "painting",
+            "on",
+            "Sundays."
+          ],
+          "answer": "I love painting on Sundays."
+        },
+        {
+          "prompt_ar": "كوّن جملة عن يوم الجمعة والجري الخفيف.",
+          "tokens": [
+            "I",
+            "enjoy",
+            "jogging",
+            "on",
+            "Fridays."
+          ],
+          "answer": "I enjoy jogging on Fridays."
+        }
+      ]
+    }
+  ]
+}

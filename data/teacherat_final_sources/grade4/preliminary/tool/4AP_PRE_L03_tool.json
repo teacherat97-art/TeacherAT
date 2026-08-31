@@ -1,0 +1,229 @@
+{
+  "schema_version": "teacherat_interactive_lesson_v3",
+  "grade_id": "4AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "preliminary",
+  "unit_order": 0,
+  "unit_title_en": "Pre-sequence",
+  "unit_title_ar": "الدروس التمهيدية",
+  "lessons": [
+    {
+      "lesson_id": "pre_l3",
+      "lesson_order": 3,
+      "lesson_title_en": "Family Members and Colours",
+      "lesson_title_ar": "أفراد الأسرة والألوان",
+      "source": {
+        "type": "official_textbook",
+        "pages": [
+          4
+        ]
+      },
+      "objectives_ar": [
+        "يراجع التلميذ أسماء أفراد الأسرة الأساسية: father, mother, brother, sister.",
+        "يميز بين أفراد الأسرة من خلال الصور والكلمات.",
+        "يراجع الألوان الأساسية: red, blue, green, yellow.",
+        "يربط اللون باسمه ويستعمله في وصف بسيط.",
+        "يستعمل This is my … للتعريف بفرد من الأسرة في أمثلة تعليمية بسيطة."
+      ],
+      "core_explanation": [
+        {
+          "en": "father / mother / brother / sister",
+          "ar": "أسماء أفراد الأسرة الأساسية في هذا الدرس."
+        },
+        {
+          "en": "red / blue / green / yellow",
+          "ar": "الألوان الأساسية المستهدفة في هذا الدرس."
+        },
+        {
+          "en": "This is my father.",
+          "ar": "نموذج بسيط للتعريف بفرد من الأسرة."
+        },
+        {
+          "en": "It is blue.",
+          "ar": "نموذج بسيط لوصف اللون."
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "vocab_001",
+          "key": "father",
+          "word_en": "father",
+          "meaning_ar": "أب",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "father",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "This is my father."
+        },
+        {
+          "id": "vocab_002",
+          "key": "mother",
+          "word_en": "mother",
+          "meaning_ar": "أم",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "mother",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "This is my mother."
+        },
+        {
+          "id": "vocab_003",
+          "key": "brother",
+          "word_en": "brother",
+          "meaning_ar": "أخ",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "brother",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "This is my brother."
+        },
+        {
+          "id": "vocab_004",
+          "key": "sister",
+          "word_en": "sister",
+          "meaning_ar": "أخت",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "sister",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "This is my sister."
+        },
+        {
+          "id": "vocab_005",
+          "key": "red",
+          "word_en": "red",
+          "meaning_ar": "أحمر",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "red",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "It is red."
+        },
+        {
+          "id": "vocab_006",
+          "key": "blue",
+          "word_en": "blue",
+          "meaning_ar": "أزرق",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "blue",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "It is blue."
+        },
+        {
+          "id": "vocab_007",
+          "key": "green",
+          "word_en": "green",
+          "meaning_ar": "أخضر",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "green",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "It is green."
+        },
+        {
+          "id": "vocab_008",
+          "key": "yellow",
+          "word_en": "yellow",
+          "meaning_ar": "أصفر",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "yellow",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "It is yellow."
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dialogue_01",
+          "lines": [
+            {
+              "speaker": "Pupil A",
+              "text_en": "Who is this?"
+            },
+            {
+              "speaker": "Pupil B",
+              "text_en": "This is my brother."
+            }
+          ]
+        },
+        {
+          "id": "dialogue_02",
+          "lines": [
+            {
+              "speaker": "Teacher",
+              "text_en": "What colour is it?"
+            },
+            {
+              "speaker": "Pupil",
+              "text_en": "It is green."
+            }
+          ]
+        }
+      ],
+      "exercises": {
+        "types": [
+          "picture_word_match",
+          "colour_choice",
+          "family_member_choice",
+          "fill_blanks",
+          "listen_and_choose"
+        ],
+        "notes_ar": "لا تضاف أسماء أفراد أسرة أو ألوان أخرى بوصفها مفردات أساسية في هذا الدرس."
+      },
+      "games": {
+        "enabled": true,
+        "recommended": [
+          "family_match",
+          "colour_match",
+          "memory_match",
+          "speed_choice"
+        ]
+      },
+      "quiz": {
+        "enabled": true,
+        "question_count": 10,
+        "pass_score_percent": 70
+      },
+      "audio_policy": {
+        "rule": "Any listening activity must render an enabled play button.",
+        "fallback": "browser_tts",
+        "lang": "en-US",
+        "rate": 0.85
+      }
+    }
+  ]
+}

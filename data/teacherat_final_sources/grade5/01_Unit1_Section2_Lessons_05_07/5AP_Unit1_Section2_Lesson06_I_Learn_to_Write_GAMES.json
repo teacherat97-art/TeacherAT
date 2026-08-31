@@ -1,0 +1,125 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "u1",
+  "section_id": "u1_s2",
+  "lesson_id": "u1_s2_l6",
+  "lesson_order_in_section": 6,
+  "lesson_order_in_unit": 14,
+  "lesson_title_en": "I Learn to Write",
+  "games": [
+    {
+      "game_id": "u1_s2_l6_game_001",
+      "type": "quick_choice",
+      "title_ar": "اختر الفعل الصحيح",
+      "skill": "subject_verb_agreement",
+      "levels": [
+        {
+          "level": "easy",
+          "questions": [
+            {
+              "prompt_ar": "My father ___ reading books.",
+              "options": [
+                "likes",
+                "like"
+              ],
+              "answer": "likes"
+            },
+            {
+              "prompt_ar": "I ___ painting.",
+              "options": [
+                "enjoy",
+                "enjoys"
+              ],
+              "answer": "enjoy"
+            }
+          ]
+        },
+        {
+          "level": "medium",
+          "questions": [
+            {
+              "prompt_ar": "My sister ___ playing tennis.",
+              "options": [
+                "prefers",
+                "prefer"
+              ],
+              "answer": "prefers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "u1_s2_l6_game_002",
+      "type": "quick_choice",
+      "title_ar": "اختر حرف الجر",
+      "skill": "prepositions_time",
+      "levels": [
+        {
+          "level": "easy",
+          "questions": [
+            {
+              "prompt_ar": "I play football ___ Sundays.",
+              "options": [
+                "on",
+                "in",
+                "at"
+              ],
+              "answer": "on"
+            },
+            {
+              "prompt_ar": "I read books ___ night.",
+              "options": [
+                "at",
+                "on",
+                "in"
+              ],
+              "answer": "at"
+            },
+            {
+              "prompt_ar": "I paint ___ my free time.",
+              "options": [
+                "in",
+                "at",
+                "on"
+              ],
+              "answer": "in"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "u1_s2_l6_game_003",
+      "type": "sentence_builder",
+      "title_ar": "ابنِ جملة عن الهواية",
+      "skill": "guided_writing",
+      "rounds": [
+        {
+          "tokens": [
+            "My",
+            "brother",
+            "enjoys",
+            "playing football",
+            "on",
+            "Saturdays."
+          ],
+          "answer": "My brother enjoys playing football on Saturdays."
+        },
+        {
+          "tokens": [
+            "I",
+            "love",
+            "reading books",
+            "in",
+            "my free time."
+          ],
+          "answer": "I love reading books in my free time."
+        }
+      ]
+    }
+  ]
+}

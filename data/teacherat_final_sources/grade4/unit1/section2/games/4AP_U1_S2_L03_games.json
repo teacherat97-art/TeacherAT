@@ -1,0 +1,64 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence One: Family and Friends",
+  "unit": "Unit 1",
+  "section": "Section Two: Friends",
+  "language": "English",
+  "design_principle": "Each lesson independently supports the educational tool and educational games.",
+  "lesson_number": 3,
+  "lesson_title": "Languages",
+  "purpose": "Educational games content definition",
+  "learning_targets": [
+    "Ask and answer about country, nationality and language.",
+    "Use speak/speaks with languages.",
+    "Read short descriptions and judge information.",
+    "Match people with languages."
+  ],
+  "allowed_vocabulary": [
+    "English",
+    "Arabic",
+    "French",
+    "Chinese",
+    "American",
+    "British",
+    "French",
+    "Chinese",
+    "Algerian",
+    "speak",
+    "speaks",
+    "language"
+  ],
+  "allowed_language_patterns": [
+    "Where are you from?",
+    "What nationality are you?",
+    "What language do you speak?",
+    "I speak Arabic.",
+    "He speaks English.",
+    "She speaks French.",
+    "She speaks Chinese."
+  ],
+  "games": [
+    {
+      "title": "Ask About Language",
+      "rule": "Generate a short interactive activity using only this lesson's declared content and previously learned prerequisites."
+    },
+    {
+      "title": "Speak or Speaks?",
+      "rule": "Generate a short interactive activity using only this lesson's declared content and previously learned prerequisites."
+    },
+    {
+      "title": "Which Language?",
+      "rule": "Generate a short interactive activity using only this lesson's declared content and previously learned prerequisites."
+    },
+    {
+      "title": "Read and Decide",
+      "rule": "Generate a short interactive activity using only this lesson's declared content and previously learned prerequisites."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "recognition/matching",
+    "medium": "completion/sorting",
+    "hard": "sentence reconstruction/information extraction"
+  }
+}

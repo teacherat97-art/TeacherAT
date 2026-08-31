@@ -1,0 +1,265 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u4",
+  "lesson_id": "u4_l3",
+  "lesson_title_en": "My Phonics – Short a /æ/",
+  "games": [
+    {
+      "game_id": "u4_l3_g1",
+      "type": "listen_and_tap",
+      "title_ar": "استمع واضغط",
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "cat",
+            "lang": "en-GB",
+            "rate": 0.7,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "answer": "cat",
+          "options": [
+            "cat",
+            "bat",
+            "flat",
+            "man",
+            "hat",
+            "black"
+          ],
+          "shuffle_options": true
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "bat",
+            "lang": "en-GB",
+            "rate": 0.7,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "answer": "bat",
+          "options": [
+            "cat",
+            "bat",
+            "flat",
+            "man",
+            "hat",
+            "black"
+          ],
+          "shuffle_options": true
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "flat",
+            "lang": "en-GB",
+            "rate": 0.7,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "answer": "flat",
+          "options": [
+            "cat",
+            "bat",
+            "flat",
+            "man",
+            "hat",
+            "black"
+          ],
+          "shuffle_options": true
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "man",
+            "lang": "en-GB",
+            "rate": 0.7,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "answer": "man",
+          "options": [
+            "cat",
+            "bat",
+            "flat",
+            "man",
+            "hat",
+            "black"
+          ],
+          "shuffle_options": true
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "hat",
+            "lang": "en-GB",
+            "rate": 0.7,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "answer": "hat",
+          "options": [
+            "cat",
+            "bat",
+            "flat",
+            "man",
+            "hat",
+            "black"
+          ],
+          "shuffle_options": true
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "black",
+            "lang": "en-GB",
+            "rate": 0.7,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "answer": "black",
+          "options": [
+            "cat",
+            "bat",
+            "flat",
+            "man",
+            "hat",
+            "black"
+          ],
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "game_id": "u4_l3_g2",
+      "type": "picture_word_match",
+      "title_ar": "الصورة والكلمة",
+      "pairs": [
+        [
+          "cat",
+          "picture:cat"
+        ],
+        [
+          "bat",
+          "picture:bat"
+        ],
+        [
+          "flat",
+          "picture:flat"
+        ],
+        [
+          "man",
+          "picture:man"
+        ],
+        [
+          "hat",
+          "picture:hat"
+        ],
+        [
+          "black",
+          "picture:black"
+        ]
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u4_l3_g3",
+      "type": "missing_letter",
+      "title_ar": "أين حرف a؟",
+      "rounds": [
+        {
+          "prompt": "c_t",
+          "answer": "a"
+        },
+        {
+          "prompt": "b_t",
+          "answer": "a"
+        },
+        {
+          "prompt": "fl_t",
+          "answer": "a"
+        },
+        {
+          "prompt": "m_n",
+          "answer": "a"
+        },
+        {
+          "prompt": "h_t",
+          "answer": "a"
+        },
+        {
+          "prompt": "bl_ck",
+          "answer": "a"
+        }
+      ]
+    },
+    {
+      "game_id": "u4_l3_g4",
+      "type": "memory_pairs",
+      "title_ar": "لعبة الذاكرة",
+      "pairs": [
+        [
+          "cat",
+          "picture:cat"
+        ],
+        [
+          "bat",
+          "picture:bat"
+        ],
+        [
+          "flat",
+          "picture:flat"
+        ],
+        [
+          "man",
+          "picture:man"
+        ],
+        [
+          "hat",
+          "picture:hat"
+        ],
+        [
+          "black",
+          "picture:black"
+        ]
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u4_l3_g5",
+      "type": "sound_hunt",
+      "title_ar": "اصطد صوت /æ/",
+      "target_sound": "/æ/",
+      "words": [
+        "cat",
+        "bat",
+        "flat",
+        "man",
+        "hat",
+        "black"
+      ],
+      "target_words": [
+        "cat",
+        "bat",
+        "flat",
+        "man",
+        "hat",
+        "black"
+      ]
+    }
+  ],
+  "game_policy": {
+    "use_only_lesson_content": true,
+    "immediate_feedback": true,
+    "shuffle_where_possible": true
+  }
+}

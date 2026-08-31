@@ -1,0 +1,27 @@
+TeacherAT — تقرير الإصلاح النهائي للأداة التعليمية والألعاب
+===============================================
+
+نطاق العمل: 3AP + 4AP + 5AP — Educational Tool + Educational Games فقط.
+- 3AP: 39 درسًا، 290 تعريف لعبة نهائي.
+- 4AP: 62 درسًا، 430 تعريف لعبة نهائي.
+- 5AP: 51 درسًا، 358 تعريف لعبة نهائي.
+
+ملفات JSON المقروءة بنجاح: 386
+أخطاء Validation المتبقية: 0
+
+لم يبق أي خطأ من قواعد Validation المحددة للألعاب والأنشطة.
+
+أهم الإصلاحات:
+- حذف/استبدال أسئلة Choice العامة التي لا تحتوي سؤالًا حقيقيًا.
+- إزالة التكرار غير المفيد في MCQ وFill-in.
+- إعادة بناء كتالوج الألعاب بمحركات مطابقة لطبيعة النشاط: Choice, True/False, Fill, Spelling, Order, Matching, Memory, Sorting, Listening.
+- إعادة بناء درس The English Alphabet 3AP يدويًا: ترتيب، Capital/Small Memory، Listening، Missing Letter، Vowels/Consonants، Letter/Word Match، Speed Quiz.
+- جعل فحص ترتيب الجمل متسامحًا مع علامات الترقيم والمسافات حتى لا تُرفض الإجابة الصحيحة شكليًا.
+- إثراء الدروس التي فقدت Vocabulary/Structures/Listening من ملفات المصدر الأصلية عندما كان ذلك آمنًا ومتوافقًا مع الدرس.
+
+الملفات التي تغيّرت:
+- data/grade3/english/term1/unit0.json
+- data/games/english/grade3/catalog.json
+- data/games/english/grade4/catalog.json
+- data/games/english/grade5/catalog.json
+- static/js/english_games.js

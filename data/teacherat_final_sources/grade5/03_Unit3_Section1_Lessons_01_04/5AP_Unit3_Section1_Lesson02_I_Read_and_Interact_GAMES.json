@@ -1,0 +1,104 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 3,
+  "unit_id": "u3",
+  "unit_order": 3,
+  "unit_title_en": "Holidays and Travelling",
+  "unit_title_ar": "العطل والسفر",
+  "section_id": "u3_s1",
+  "section_order": 1,
+  "section_title_en": "Holidays",
+  "section_title_ar": "العطل",
+  "lesson_id": "u3_s1_l2",
+  "lesson_order_in_section": 2,
+  "lesson_title_en": "I Read and Interact",
+  "games": [
+    {
+      "game_id": "u3_s1_l2_game_001",
+      "type": "season_match",
+      "title_ar": "طابق الفصل",
+      "pairs": [
+        [
+          "winter",
+          "cold and snowy"
+        ],
+        [
+          "summer",
+          "hot and sunny"
+        ],
+        [
+          "spring",
+          "mild / green"
+        ],
+        [
+          "autumn",
+          "falling leaves"
+        ]
+      ]
+    },
+    {
+      "game_id": "u3_s1_l2_game_002",
+      "type": "reading_extract",
+      "title_ar": "استخرج من النص",
+      "questions": [
+        {
+          "prompt": "Season",
+          "answer": "winter"
+        },
+        {
+          "prompt": "Weather",
+          "answer": "cold and snowy"
+        },
+        {
+          "prompt": "Destination",
+          "answer": "Djurdjura Mountains"
+        },
+        {
+          "prompt": "Means of transport",
+          "answer": "bus"
+        },
+        {
+          "prompt": "Activity",
+          "answer_any": [
+            "play with snow",
+            "take photos"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "u3_s1_l2_game_003",
+      "type": "holiday_activity_match",
+      "title_ar": "طابق نشاط العطلة",
+      "items": [
+        "going to the beach",
+        "building sandcastles",
+        "visiting monuments",
+        "camping in the mountains",
+        "meeting friends",
+        "taking photos"
+      ]
+    },
+    {
+      "game_id": "u3_s1_l2_game_004",
+      "type": "dialogue_builder",
+      "title_ar": "كوّن الحوار",
+      "rounds": [
+        {
+          "prompt": "Where are we going for summer holidays?",
+          "answer": "We are going to Oran."
+        },
+        {
+          "prompt": "What do you enjoy there?",
+          "answer_any": [
+            "going to the beach",
+            "building sandcastles",
+            "taking photos"
+          ]
+        }
+      ]
+    }
+  ]
+}

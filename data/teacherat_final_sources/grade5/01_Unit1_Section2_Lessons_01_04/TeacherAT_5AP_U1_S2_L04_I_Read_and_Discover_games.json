@@ -1,0 +1,128 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "u1",
+  "unit_order": 1,
+  "section_id": "section_2",
+  "section_order": 2,
+  "lesson_id": "u1_s2_l4",
+  "lesson_order_in_section": 4,
+  "lesson_order_in_unit": 12,
+  "lesson_title_en": "I Read and Discover",
+  "paired_tool_file": "tool/TeacherAT_5AP_U1_S2_L04_I_Read_and_Discover_tool.json",
+  "rules": {
+    "shuffle": true,
+    "immediate_feedback": true,
+    "save_best_score": true,
+    "no_out_of_lesson_content": true
+  },
+  "game_sets": [
+    {
+      "game_id": "reading_check",
+      "game_type": "multiple_choice",
+      "questions": [
+        {
+          "q": "Mustapha loves watching...",
+          "options": [
+            "cartoons",
+            "the news",
+            "football"
+          ],
+          "answer": "cartoons"
+        },
+        {
+          "q": "He reads stories...",
+          "options": [
+            "at night",
+            "on Monday",
+            "in the morning"
+          ],
+          "answer": "at night"
+        },
+        {
+          "q": "He enjoys playing games...",
+          "options": [
+            "on Tuesdays",
+            "at night",
+            "on Fridays"
+          ],
+          "answer": "on Tuesdays"
+        }
+      ]
+    },
+    {
+      "game_id": "time_prepositions",
+      "game_type": "speed_choice",
+      "rounds": [
+        {
+          "prompt": "___ weekends",
+          "options": [
+            "at",
+            "in",
+            "on"
+          ],
+          "answer": "on"
+        },
+        {
+          "prompt": "___ Sundays",
+          "options": [
+            "at",
+            "in",
+            "on"
+          ],
+          "answer": "on"
+        },
+        {
+          "prompt": "___ Saturdays",
+          "options": [
+            "at",
+            "in",
+            "on"
+          ],
+          "answer": "on"
+        },
+        {
+          "prompt": "___ night",
+          "options": [
+            "at",
+            "in",
+            "on"
+          ],
+          "answer": "at"
+        }
+      ]
+    },
+    {
+      "game_id": "third_person_s",
+      "game_type": "multiple_choice",
+      "questions": [
+        {
+          "q": "My father ___ reading the news.",
+          "options": [
+            "like",
+            "likes"
+          ],
+          "answer": "likes"
+        },
+        {
+          "q": "My grandmother ___ knitting.",
+          "options": [
+            "prefer",
+            "prefers"
+          ],
+          "answer": "prefers"
+        },
+        {
+          "q": "Karim ___ reading books.",
+          "options": [
+            "like",
+            "likes"
+          ],
+          "answer": "likes"
+        }
+      ]
+    }
+  ]
+}

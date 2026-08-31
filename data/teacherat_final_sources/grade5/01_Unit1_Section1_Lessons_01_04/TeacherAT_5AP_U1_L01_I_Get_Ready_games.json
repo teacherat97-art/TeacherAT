@@ -1,0 +1,180 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "curriculum": "Algerian Second Generation",
+  "term": 1,
+  "unit_id": "u1",
+  "unit_order": 1,
+  "unit_title_en": "Jobs, Occupations and Hobbies",
+  "lesson_id": "u1_l1",
+  "lesson_order": 1,
+  "lesson_title_en": "I Get Ready",
+  "content_source": "paired_tool_file",
+  "rules": {
+    "shuffle": true,
+    "immediate_feedback": true,
+    "save_best_score": true,
+    "no_out_of_lesson_content": true
+  },
+  "paired_tool_file": "tool/TeacherAT_5AP_U1_L01_I_Get_Ready_tool.json",
+  "game_sets": [
+    {
+      "game_id": "u1_l1_memory_vocab",
+      "game_type": "memory_match",
+      "title_ar": "طابق الكلمة مع معناها",
+      "pairs": [
+        [
+          "surgeon",
+          "جرّاح"
+        ],
+        [
+          "hospital",
+          "مستشفى"
+        ],
+        [
+          "hobbies",
+          "هوايات"
+        ],
+        [
+          "pottery",
+          "صناعة الفخار"
+        ],
+        [
+          "manager",
+          "مدير"
+        ],
+        [
+          "sports club",
+          "نادٍ رياضي"
+        ],
+        [
+          "swimming",
+          "السباحة"
+        ],
+        [
+          "reading stories",
+          "قراءة القصص"
+        ]
+      ]
+    },
+    {
+      "game_id": "u1_l1_info_sort",
+      "game_type": "category_sort",
+      "title_ar": "صنّف المعلومات",
+      "categories": [
+        "Job",
+        "Workplace",
+        "Hobby"
+      ],
+      "items": [
+        {
+          "text": "surgeon",
+          "category": "Job"
+        },
+        {
+          "text": "manager",
+          "category": "Job"
+        },
+        {
+          "text": "hospital",
+          "category": "Workplace"
+        },
+        {
+          "text": "sports club",
+          "category": "Workplace"
+        },
+        {
+          "text": "doing sport",
+          "category": "Hobby"
+        },
+        {
+          "text": "making pottery",
+          "category": "Hobby"
+        },
+        {
+          "text": "swimming",
+          "category": "Hobby"
+        },
+        {
+          "text": "reading stories",
+          "category": "Hobby"
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l1_quick_quiz",
+      "game_type": "multiple_choice",
+      "title_ar": "اختبر فهمك",
+      "questions": [
+        {
+          "q": "What is Djaouad's job?",
+          "options": [
+            "surgeon",
+            "manager",
+            "teacher"
+          ],
+          "answer": "surgeon"
+        },
+        {
+          "q": "Where does Djaouad work?",
+          "options": [
+            "hospital",
+            "sports club",
+            "school"
+          ],
+          "answer": "hospital"
+        },
+        {
+          "q": "What is Sofiane's job?",
+          "options": [
+            "manager",
+            "doctor",
+            "barber"
+          ],
+          "answer": "manager"
+        },
+        {
+          "q": "Which is a hobby?",
+          "options": [
+            "swimming",
+            "hospital",
+            "surgeon"
+          ],
+          "answer": "swimming"
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l1_sentence_builder",
+      "game_type": "sentence_order",
+      "rounds": [
+        {
+          "tokens": [
+            "He",
+            "is",
+            "a",
+            "surgeon",
+            "at",
+            "the",
+            "hospital",
+            "."
+          ],
+          "answer": "He is a surgeon at the hospital."
+        },
+        {
+          "tokens": [
+            "He",
+            "likes",
+            "swimming",
+            "and",
+            "reading",
+            "stories",
+            "."
+          ],
+          "answer": "He likes swimming and reading stories."
+        }
+      ]
+    }
+  ]
+}

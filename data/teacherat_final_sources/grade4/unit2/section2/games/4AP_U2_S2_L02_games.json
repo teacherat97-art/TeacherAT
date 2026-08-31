@@ -1,0 +1,83 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Two",
+  "unit": "Unit 2",
+  "section": "Section Two",
+  "section_title": "Mapping",
+  "theme": "School",
+  "language": "English",
+  "design_principle": "Each lesson must independently power both the educational tool and the educational games.",
+  "pedagogical_rule": "Preserve the textbook learning objectives and core language, but generate original teaching and game activities rather than copying the page verbatim.",
+  "lesson_number": 2,
+  "lesson_title": "Phonics – th Sounds",
+  "purpose": "Educational games content definition",
+  "learning_targets": [
+    "Recognize the two common sounds represented by the letters th.",
+    "Distinguish voiced /ð/ from voiceless /θ/ in familiar words.",
+    "Read familiar th words accurately.",
+    "Sort words according to their th sound."
+  ],
+  "allowed_vocabulary": [
+    "there",
+    "this",
+    "father",
+    "mother",
+    "brother",
+    "three",
+    "think",
+    "thank you",
+    "maths"
+  ],
+  "allowed_language_focus": [
+    "voiced th /ð/: there, this, father, mother, brother",
+    "voiceless th /θ/: three, think, thank, maths"
+  ],
+  "allowed_model_language": [
+    "There is my brother.",
+    "This is my father.",
+    "Thank you.",
+    "I like maths."
+  ],
+  "games": [
+    {
+      "type": "sound_sort",
+      "title": "Which TH Sound?",
+      "instruction": "Sort each word into /ð/ or /θ/."
+    },
+    {
+      "type": "same_sound_choice",
+      "title": "Same Sound",
+      "instruction": "Choose the word that has the same th sound as the model word."
+    },
+    {
+      "type": "missing_th",
+      "title": "Complete with TH",
+      "instruction": "Complete familiar words containing th."
+    },
+    {
+      "type": "phonics_word_match",
+      "title": "Read and Match",
+      "instruction": "Match each th word with its picture or meaning."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "recognition and direct matching",
+    "medium": "completion, sorting, true/false or controlled sentence building",
+    "hard": "map reasoning, reading comprehension or full sentence construction"
+  },
+  "generation_rules": [
+    "Use this lesson's declared content plus only previously learned prerequisite language.",
+    "Do not introduce future core content.",
+    "Use original items rather than reproducing the textbook tasks verbatim.",
+    "For handwriting, games reinforce spelling, order and recognition; actual handwriting remains part of the educational tool."
+  ],
+  "constraints": [
+    "Do not introduce core vocabulary or grammar from later lessons.",
+    "Keep examples short, concrete and suitable for Algerian 4AP learners.",
+    "Use school-based contexts whenever possible.",
+    "All game items must have one clear expected answer.",
+    "Give immediate corrective feedback after wrong answers.",
+    "Avoid audio-only dependence; phonics tasks should also be usable through text and teacher-led pronunciation."
+  ]
+}

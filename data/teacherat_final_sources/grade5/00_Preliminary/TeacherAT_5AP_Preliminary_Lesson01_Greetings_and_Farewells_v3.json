@@ -1,0 +1,544 @@
+{
+  "schema_version": "teacherat_interactive_lesson_v3",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "preliminary",
+  "unit_order": 0,
+  "unit_title_en": "Back to School",
+  "unit_title_ar": "العودة إلى المدرسة",
+  "lessons": [
+    {
+      "lesson_id": "pre_l1",
+      "lesson_order": 1,
+      "lesson_title_en": "Greetings and Farewells",
+      "lesson_title_ar": "التحيات والوداع",
+      "source": {
+        "type": "official_textbook",
+        "pages": [
+          3,
+          4,
+          5
+        ]
+      },
+      "objectives_ar": [
+        "يستعمل التلميذ التحيات الأساسية عند اللقاء.",
+        "يميّز بين Good morning وGood afternoon وGood evening وGood night حسب السياق.",
+        "يسأل عن الحال ويجيب: How are you? / I am fine, thanks.",
+        "يسأل عن الاسم ويجيب: What is your name? / I am ...",
+        "يستعمل عبارات التعارف: Nice/Glad/Happy to meet you.",
+        "يستعمل عبارات الوداع: Goodbye وBye."
+      ],
+      "core_explanation": [
+        {
+          "en": "Hello / Hi",
+          "ar": "تُستعملان للتحية."
+        },
+        {
+          "en": "How are you? — I am fine, thanks.",
+          "ar": "للسؤال عن الحال والإجابة عنه."
+        },
+        {
+          "en": "What is your name? — I am Fadi.",
+          "ar": "للسؤال عن الاسم والتعريف بالنفس."
+        },
+        {
+          "en": "Good morning / Good afternoon / Good evening",
+          "ar": "تحيات مرتبطة بوقت اليوم."
+        },
+        {
+          "en": "Good night / Goodbye / Bye",
+          "ar": "تُستعمل عند المغادرة أو في نهاية اليوم بحسب السياق."
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "vocab_001",
+          "key": "hi",
+          "word_en": "Hi!",
+          "meaning_ar": "مرحبًا!",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Hi!",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Hi! How are you?"
+        },
+        {
+          "id": "vocab_002",
+          "key": "hello",
+          "word_en": "Hello!",
+          "meaning_ar": "مرحبًا!",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Hello!",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Hello!"
+        },
+        {
+          "id": "vocab_003",
+          "key": "how_are_you",
+          "word_en": "How are you?",
+          "meaning_ar": "كيف حالك؟",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "How are you?",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "How are you?"
+        },
+        {
+          "id": "vocab_004",
+          "key": "i_am_fine",
+          "word_en": "I am fine, thanks.",
+          "meaning_ar": "أنا بخير، شكرًا.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "I am fine, thanks.",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "I am fine, thanks."
+        },
+        {
+          "id": "vocab_005",
+          "key": "what_is_your_name",
+          "word_en": "What is your name?",
+          "meaning_ar": "ما اسمك؟",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "What is your name?",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "What is your name?"
+        },
+        {
+          "id": "vocab_006",
+          "key": "i_am_fadi",
+          "word_en": "I am Fadi.",
+          "meaning_ar": "أنا فادي.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "I am Fadi.",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "I am Fadi."
+        },
+        {
+          "id": "vocab_007",
+          "key": "nice_to_meet_you",
+          "word_en": "Nice to meet you!",
+          "meaning_ar": "سعيد بلقائك!",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Nice to meet you!",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Nice to meet you!"
+        },
+        {
+          "id": "vocab_008",
+          "key": "glad_to_meet_you",
+          "word_en": "Glad to meet you!",
+          "meaning_ar": "سعيد بلقائك!",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Glad to meet you!",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Glad to meet you!"
+        },
+        {
+          "id": "vocab_009",
+          "key": "happy_to_meet_you",
+          "word_en": "Happy to meet you!",
+          "meaning_ar": "سعيد بلقائك!",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Happy to meet you!",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Happy to meet you!"
+        },
+        {
+          "id": "vocab_010",
+          "key": "good_morning",
+          "word_en": "Good morning",
+          "meaning_ar": "صباح الخير",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Good morning",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Good morning!"
+        },
+        {
+          "id": "vocab_011",
+          "key": "good_afternoon",
+          "word_en": "Good afternoon",
+          "meaning_ar": "مساء الخير / تحية بعد الظهر",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Good afternoon",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Good afternoon!"
+        },
+        {
+          "id": "vocab_012",
+          "key": "good_evening",
+          "word_en": "Good evening",
+          "meaning_ar": "مساء الخير",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Good evening",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Good evening!"
+        },
+        {
+          "id": "vocab_013",
+          "key": "good_night",
+          "word_en": "Good night",
+          "meaning_ar": "تصبح على خير",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Good night",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Good night!"
+        },
+        {
+          "id": "vocab_014",
+          "key": "goodbye",
+          "word_en": "Goodbye",
+          "meaning_ar": "إلى اللقاء",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Goodbye",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Goodbye!"
+        },
+        {
+          "id": "vocab_015",
+          "key": "bye",
+          "word_en": "Bye",
+          "meaning_ar": "إلى اللقاء",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Bye",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Bye!"
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dlg01",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "Hi! How are you?"
+            },
+            {
+              "speaker": "B",
+              "text": "Hello! I am fine, thanks."
+            },
+            {
+              "speaker": "A",
+              "text": "What is your name?"
+            },
+            {
+              "speaker": "B",
+              "text": "I am Fadi."
+            },
+            {
+              "speaker": "A",
+              "text": "Nice to meet you!"
+            },
+            {
+              "speaker": "B",
+              "text": "Happy to meet you!"
+            }
+          ]
+        }
+      ],
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "mcq01",
+            "question_en": "You meet your friend in the morning. What do you say?",
+            "options": [
+              "Good morning",
+              "Good night",
+              "Goodbye"
+            ],
+            "answer": "Good morning"
+          },
+          {
+            "id": "mcq02",
+            "question_en": "Choose the correct answer: How are you?",
+            "options": [
+              "I am fine, thanks.",
+              "Goodbye.",
+              "What is your name?"
+            ],
+            "answer": "I am fine, thanks."
+          },
+          {
+            "id": "mcq03",
+            "question_en": "Choose a farewell.",
+            "options": [
+              "Bye",
+              "Hello",
+              "Good morning"
+            ],
+            "answer": "Bye"
+          },
+          {
+            "id": "mcq04",
+            "question_en": "What do you say before sleeping?",
+            "options": [
+              "Good night",
+              "Good afternoon",
+              "Hi"
+            ],
+            "answer": "Good night"
+          }
+        ],
+        "matching": [
+          {
+            "id": "match01",
+            "instruction_ar": "طابق العبارة مع الاستعمال المناسب.",
+            "interaction": "two_column_click_match",
+            "left": [
+              {
+                "id": "l1",
+                "text": "Good morning"
+              },
+              {
+                "id": "l2",
+                "text": "Good afternoon"
+              },
+              {
+                "id": "l3",
+                "text": "Good evening"
+              },
+              {
+                "id": "l4",
+                "text": "Good night"
+              }
+            ],
+            "right": [
+              {
+                "id": "r1",
+                "text": "morning"
+              },
+              {
+                "id": "r2",
+                "text": "afternoon"
+              },
+              {
+                "id": "r3",
+                "text": "evening"
+              },
+              {
+                "id": "r4",
+                "text": "night"
+              }
+            ],
+            "pairs": [
+              {
+                "left_id": "l1",
+                "right_id": "r1"
+              },
+              {
+                "left_id": "l2",
+                "right_id": "r2"
+              },
+              {
+                "left_id": "l3",
+                "right_id": "r3"
+              },
+              {
+                "left_id": "l4",
+                "right_id": "r4"
+              }
+            ],
+            "shuffle_right": true,
+            "draw_lines": true,
+            "lock_correct_pair": true
+          }
+        ],
+        "fill_blanks": [
+          {
+            "id": "fill01",
+            "sentence_en": "How are you? — I am _____, thanks.",
+            "answer": "fine",
+            "accepted": [
+              "fine"
+            ]
+          },
+          {
+            "id": "fill02",
+            "sentence_en": "What is your _____?",
+            "answer": "name",
+            "accepted": [
+              "name"
+            ]
+          },
+          {
+            "id": "fill03",
+            "sentence_en": "Good _____.",
+            "hint_ar": "تصبح على خير",
+            "answer": "night",
+            "accepted": [
+              "night"
+            ]
+          },
+          {
+            "id": "fill04",
+            "sentence_en": "Nice to _____ you!",
+            "answer": "meet",
+            "accepted": [
+              "meet"
+            ]
+          }
+        ],
+        "listen_and_choose": [
+          {
+            "id": "listen01",
+            "instruction_ar": "استمع ثم اختر العبارة.",
+            "audio": {
+              "enabled": true,
+              "mode": "tts",
+              "text_en": "Good morning",
+              "lang": "en-US",
+              "rate": 0.85,
+              "show_play_button": true
+            },
+            "options": [
+              "Good morning",
+              "Good night",
+              "Goodbye"
+            ],
+            "answer": "Good morning"
+          },
+          {
+            "id": "listen02",
+            "instruction_ar": "استمع ثم اختر العبارة.",
+            "audio": {
+              "enabled": true,
+              "mode": "tts",
+              "text_en": "Nice to meet you",
+              "lang": "en-US",
+              "rate": 0.85,
+              "show_play_button": true
+            },
+            "options": [
+              "Nice to meet you",
+              "How are you",
+              "Bye"
+            ],
+            "answer": "Nice to meet you"
+          }
+        ]
+      },
+      "games": {
+        "source": "lesson_content",
+        "enabled": true,
+        "recommended": [
+          {
+            "game": "memory_match",
+            "data_source": "vocabulary",
+            "round_size": 8
+          },
+          {
+            "game": "speed_choice",
+            "data_source": "vocabulary",
+            "round_size": 10
+          },
+          {
+            "game": "listen_and_catch",
+            "data_source": "vocabulary",
+            "audio_required": true,
+            "show_play_button": true,
+            "round_size": 8
+          },
+          {
+            "game": "dialogue_builder",
+            "data_source": "dialogues",
+            "round_size": 6
+          }
+        ],
+        "rules": {
+          "shuffle": true,
+          "immediate_feedback": true,
+          "allow_replay_audio": true
+        }
+      },
+      "quiz": {
+        "id": "pre_l1_final_quiz",
+        "title_ar": "اختبر نفسك",
+        "question_count": 10,
+        "score_out_of": 10,
+        "passing_score": 6,
+        "randomize": true,
+        "show_corrections_after_submit": true,
+        "save_best_score": true
+      },
+      "audio_policy": {
+        "rule": "Any listening activity must render an enabled play button.",
+        "fallback": "browser_tts",
+        "lang": "en-US",
+        "rate": 0.85
+      }
+    }
+  ]
+}

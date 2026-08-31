@@ -1,0 +1,244 @@
+{
+  "schema_version": "teacherat_games_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "preliminary",
+  "unit_order": 0,
+  "lesson_id": "pre_l3",
+  "lesson_order": 3,
+  "lesson_title_en": "Cardinal Numbers",
+  "lesson_title_ar": "الأعداد الأصلية",
+  "games": {
+    "source": "lesson_content",
+    "enabled": true,
+    "recommended": [
+      {
+        "game": "number_word_match",
+        "data_source": "cardinal_numbers",
+        "round_size": 10
+      },
+      {
+        "game": "number_bingo",
+        "data_source": "cardinal_numbers",
+        "round_size": 12
+      },
+      {
+        "game": "speed_choice",
+        "data_source": "cardinal_numbers",
+        "round_size": 10
+      },
+      {
+        "game": "listen_and_catch",
+        "data_source": "cardinal_numbers",
+        "audio_required": true,
+        "round_size": 8
+      }
+    ],
+    "rules": {
+      "shuffle": true,
+      "immediate_feedback": true,
+      "allow_replay_audio": true
+    }
+  },
+  "exercise_sources": {
+    "multiple_choice": [
+      {
+        "id": "mcq01",
+        "question_en": "35 = ?",
+        "options": [
+          "thirty-five",
+          "fifty-three",
+          "thirty-four"
+        ],
+        "answer": "thirty-five"
+      },
+      {
+        "id": "mcq02",
+        "question_en": "80 = ?",
+        "options": [
+          "eighty",
+          "eighteen",
+          "eight"
+        ],
+        "answer": "eighty"
+      },
+      {
+        "id": "mcq03",
+        "question_en": "100 = ?",
+        "options": [
+          "one hundred",
+          "one thousand",
+          "ten"
+        ],
+        "answer": "one hundred"
+      }
+    ],
+    "matching": [
+      {
+        "id": "match01",
+        "instruction_ar": "طابق الرقم مع كتابته.",
+        "interaction": "two_column_click_match",
+        "left": [
+          {
+            "id": "l30",
+            "text": "30"
+          },
+          {
+            "id": "l35",
+            "text": "35"
+          },
+          {
+            "id": "l40",
+            "text": "40"
+          },
+          {
+            "id": "l60",
+            "text": "60"
+          },
+          {
+            "id": "l90",
+            "text": "90"
+          },
+          {
+            "id": "l100",
+            "text": "100"
+          }
+        ],
+        "right": [
+          {
+            "id": "r30",
+            "text": "thirty"
+          },
+          {
+            "id": "r35",
+            "text": "thirty-five"
+          },
+          {
+            "id": "r40",
+            "text": "forty"
+          },
+          {
+            "id": "r60",
+            "text": "sixty"
+          },
+          {
+            "id": "r90",
+            "text": "ninety"
+          },
+          {
+            "id": "r100",
+            "text": "one hundred"
+          }
+        ],
+        "pairs": [
+          {
+            "left_id": "l30",
+            "right_id": "r30"
+          },
+          {
+            "left_id": "l35",
+            "right_id": "r35"
+          },
+          {
+            "left_id": "l40",
+            "right_id": "r40"
+          },
+          {
+            "left_id": "l60",
+            "right_id": "r60"
+          },
+          {
+            "left_id": "l90",
+            "right_id": "r90"
+          },
+          {
+            "left_id": "l100",
+            "right_id": "r100"
+          }
+        ],
+        "shuffle_right": true,
+        "draw_lines": true,
+        "lock_correct_pair": true
+      }
+    ],
+    "fill_blanks": [
+      {
+        "id": "fill01",
+        "sentence_en": "31 = thirty-_____",
+        "answer": "one",
+        "accepted": [
+          "one"
+        ]
+      },
+      {
+        "id": "fill02",
+        "sentence_en": "38 = thirty-_____",
+        "answer": "eight",
+        "accepted": [
+          "eight"
+        ]
+      },
+      {
+        "id": "fill03",
+        "sentence_en": "50 = _____",
+        "answer": "fifty",
+        "accepted": [
+          "fifty"
+        ]
+      },
+      {
+        "id": "fill04",
+        "sentence_en": "70 = _____",
+        "answer": "seventy",
+        "accepted": [
+          "seventy"
+        ]
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "listen01",
+        "instruction_ar": "استمع ثم اختر الرقم.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "thirty-seven",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "37",
+          "73",
+          "35"
+        ],
+        "answer": "37"
+      },
+      {
+        "id": "listen02",
+        "instruction_ar": "استمع ثم اختر الرقم.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "ninety",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "19",
+          "90",
+          "80"
+        ],
+        "answer": "90"
+      }
+    ]
+  },
+  "audio_policy": {
+    "rule": "Any listening activity must render an enabled play button.",
+    "fallback": "browser_tts",
+    "lang": "en-US",
+    "rate": 0.82
+  }
+}

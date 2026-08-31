@@ -1,0 +1,75 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Two",
+  "unit": "Unit 2",
+  "section": "Section One",
+  "theme": "School",
+  "language": "English",
+  "design_principle": "Each lesson must independently power both the educational tool and the educational games.",
+  "lesson_number": 7,
+  "lesson_title": "My Handwriting – School Places",
+  "purpose": "Educational games content definition",
+  "learning_targets": [
+    "Copy familiar school-related words and a short sentence accurately.",
+    "Practise correct letter formation, spacing and word boundaries in handwriting.",
+    "Reinforce spelling of the school-place vocabulary already learned in this section.",
+    "Write capital letters correctly at the beginning of a sentence and in multiword place names where appropriate."
+  ],
+  "allowed_vocabulary": [
+    "I love my school.",
+    "Classroom",
+    "Staffroom",
+    "Library",
+    "Canteen",
+    "Schoolyard",
+    "Computer Room",
+    "Headmaster's Office",
+    "Toilets"
+  ],
+  "allowed_language_patterns": [
+    "I love my school.",
+    "Classroom",
+    "Staffroom",
+    "Library",
+    "Canteen",
+    "Schoolyard",
+    "Computer Room",
+    "Headmaster's Office",
+    "Toilets"
+  ],
+  "games": [
+    {
+      "type": "word_order",
+      "title": "Build the School Word",
+      "instruction": "Arrange letters or word chunks to form a target school-place word."
+    },
+    {
+      "type": "missing_letters",
+      "title": "Complete the Word",
+      "instruction": "Fill in missing letters in familiar school-place vocabulary."
+    },
+    {
+      "type": "capitalization_choice",
+      "title": "Write It Correctly",
+      "instruction": "Choose the correctly written version of the sentence or place name."
+    },
+    {
+      "type": "spelling_match",
+      "title": "Word and Picture",
+      "instruction": "Match each school-place word with its correct picture."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "recognition and direct matching",
+    "medium": "sorting, completion or sentence choice",
+    "hard": "sentence construction, spelling accuracy or short reading comprehension"
+  },
+  "generation_rules": [
+    "Use only this lesson's declared content plus previously learned prerequisite language.",
+    "Do not introduce future core content.",
+    "Each game item must have one clear expected answer.",
+    "Give corrective feedback after errors.",
+    "For handwriting content, games reinforce spelling, order, capitalization and recognition; they do not replace actual handwriting practice."
+  ]
+}

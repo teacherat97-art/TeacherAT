@@ -1,0 +1,615 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 3,
+  "unit": {
+    "unit_id": "u5",
+    "unit_order": 5,
+    "title_en": "My Pets",
+    "title_ar": "حيواناتي الأليفة"
+  },
+  "lesson": {
+    "lesson_id": "u5_l1",
+    "lesson_order": 1,
+    "title_en": "Pets – Describing Pets",
+    "title_ar": "الحيوانات الأليفة ووصفها",
+    "source": {
+      "type": "official_textbook",
+      "verified_from_uploaded_pages": true
+    }
+  },
+  "objectives_ar": [
+    "يتعرف التلميذ على أسماء الحيوانات الأليفة الواردة في الدرس.",
+    "يميز بين: big / small و long / short.",
+    "يصف الحيوان وصفاً بسيطاً باستعمال الحجم أو طول الذيل.",
+    "يربط الكلمة بالصورة المناسبة.",
+    "يفهم تراكيب بسيطة مثل: big cat, small cat, long tail, short tail."
+  ],
+  "vocabulary": {
+    "pets": [
+      {
+        "word": "goldfish",
+        "ar": "سمكة ذهبية",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "goldfish",
+          "lang": "en-GB",
+          "rate": 0.78,
+          "show_play_button": true,
+          "allow_replay": true
+        }
+      },
+      {
+        "word": "chick",
+        "ar": "كتكوت",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "chick",
+          "lang": "en-GB",
+          "rate": 0.78,
+          "show_play_button": true,
+          "allow_replay": true
+        }
+      },
+      {
+        "word": "dog",
+        "ar": "كلب",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "dog",
+          "lang": "en-GB",
+          "rate": 0.78,
+          "show_play_button": true,
+          "allow_replay": true
+        }
+      },
+      {
+        "word": "cat",
+        "ar": "قط",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "cat",
+          "lang": "en-GB",
+          "rate": 0.78,
+          "show_play_button": true,
+          "allow_replay": true
+        }
+      },
+      {
+        "word": "hamster",
+        "ar": "هامستر",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "hamster",
+          "lang": "en-GB",
+          "rate": 0.78,
+          "show_play_button": true,
+          "allow_replay": true
+        }
+      },
+      {
+        "word": "rabbit",
+        "ar": "أرنب",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "rabbit",
+          "lang": "en-GB",
+          "rate": 0.78,
+          "show_play_button": true,
+          "allow_replay": true
+        }
+      },
+      {
+        "word": "canary",
+        "ar": "كناري",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "canary",
+          "lang": "en-GB",
+          "rate": 0.78,
+          "show_play_button": true,
+          "allow_replay": true
+        }
+      }
+    ],
+    "describing_words": [
+      {
+        "word": "big",
+        "ar": "كبير",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "big",
+          "lang": "en-GB",
+          "rate": 0.78,
+          "show_play_button": true,
+          "allow_replay": true
+        }
+      },
+      {
+        "word": "small",
+        "ar": "صغير",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "small",
+          "lang": "en-GB",
+          "rate": 0.78,
+          "show_play_button": true,
+          "allow_replay": true
+        }
+      },
+      {
+        "word": "long",
+        "ar": "طويل",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "long",
+          "lang": "en-GB",
+          "rate": 0.78,
+          "show_play_button": true,
+          "allow_replay": true
+        }
+      },
+      {
+        "word": "short",
+        "ar": "قصير",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "short",
+          "lang": "en-GB",
+          "rate": 0.78,
+          "show_play_button": true,
+          "allow_replay": true
+        }
+      },
+      {
+        "word": "tail",
+        "ar": "ذيل",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "tail",
+          "lang": "en-GB",
+          "rate": 0.78,
+          "show_play_button": true,
+          "allow_replay": true
+        }
+      }
+    ]
+  },
+  "target_language": [
+    {
+      "pattern": "big + animal",
+      "examples": [
+        "big cat",
+        "big dog"
+      ]
+    },
+    {
+      "pattern": "small + animal",
+      "examples": [
+        "small cat",
+        "small dog"
+      ]
+    },
+    {
+      "pattern": "long tail",
+      "examples": [
+        "long tail"
+      ]
+    },
+    {
+      "pattern": "short tail",
+      "examples": [
+        "short tail"
+      ]
+    }
+  ],
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "picture_vocabulary",
+      "title_ar": "تعرّف على الحيوانات",
+      "items": [
+        "goldfish",
+        "chick",
+        "dog",
+        "cat",
+        "hamster",
+        "rabbit",
+        "canary"
+      ]
+    },
+    {
+      "stage": 2,
+      "type": "listen_repeat",
+      "title_ar": "استمع وكرر",
+      "items": [
+        "goldfish",
+        "chick",
+        "dog",
+        "cat",
+        "hamster",
+        "rabbit",
+        "canary"
+      ],
+      "audio_required": true
+    },
+    {
+      "stage": 3,
+      "type": "concept_contrast",
+      "title_ar": "تعلّم الوصف",
+      "pairs": [
+        [
+          "big",
+          "small"
+        ],
+        [
+          "long",
+          "short"
+        ]
+      ]
+    },
+    {
+      "stage": 4,
+      "type": "picture_match",
+      "title_ar": "طابق الوصف مع الصورة"
+    },
+    {
+      "stage": 5,
+      "type": "choose_answer",
+      "title_ar": "اختر الإجابة الصحيحة"
+    },
+    {
+      "stage": 6,
+      "type": "listen_choose",
+      "title_ar": "استمع واختر",
+      "audio_required": true
+    },
+    {
+      "stage": 7,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "pet_word_match": {
+      "interaction": "two_column_click_match",
+      "words": [
+        "goldfish",
+        "chick",
+        "dog",
+        "cat",
+        "hamster",
+        "rabbit",
+        "canary"
+      ],
+      "image_keys": [
+        "img_dog",
+        "img_rabbit",
+        "img_canary",
+        "img_goldfish",
+        "img_cat",
+        "img_chick",
+        "img_hamster"
+      ],
+      "answers": {
+        "goldfish": "img_goldfish",
+        "chick": "img_chick",
+        "dog": "img_dog",
+        "cat": "img_cat",
+        "hamster": "img_hamster",
+        "rabbit": "img_rabbit",
+        "canary": "img_canary"
+      },
+      "shuffle_images": true,
+      "draw_lines": true,
+      "lock_correct_pair": true
+    },
+    "description_match": {
+      "interaction": "picture_label_match",
+      "labels": [
+        "big cat",
+        "small cat",
+        "long tail",
+        "short tail"
+      ],
+      "image_keys": [
+        "img_big_cat",
+        "img_small_cat",
+        "img_long_tail",
+        "img_short_tail"
+      ],
+      "answers": {
+        "big cat": "img_big_cat",
+        "small cat": "img_small_cat",
+        "long tail": "img_long_tail",
+        "short tail": "img_short_tail"
+      }
+    },
+    "choose_pet": [
+      {
+        "prompt_ar": "اختر صورة الكلب.",
+        "options": [
+          "cat",
+          "dog",
+          "rabbit"
+        ],
+        "answer": "dog"
+      },
+      {
+        "prompt_ar": "اختر صورة الأرنب.",
+        "options": [
+          "rabbit",
+          "hamster",
+          "chick"
+        ],
+        "answer": "rabbit"
+      },
+      {
+        "prompt_ar": "اختر صورة الكناري.",
+        "options": [
+          "goldfish",
+          "canary",
+          "cat"
+        ],
+        "answer": "canary"
+      },
+      {
+        "prompt_ar": "اختر صورة الهامستر.",
+        "options": [
+          "dog",
+          "hamster",
+          "rabbit"
+        ],
+        "answer": "hamster"
+      },
+      {
+        "prompt_ar": "اختر صورة السمكة الذهبية.",
+        "options": [
+          "goldfish",
+          "chick",
+          "canary"
+        ],
+        "answer": "goldfish"
+      }
+    ],
+    "choose_description": [
+      {
+        "visual": "large_animal",
+        "options": [
+          "big",
+          "small"
+        ],
+        "answer": "big"
+      },
+      {
+        "visual": "small_animal",
+        "options": [
+          "big",
+          "small"
+        ],
+        "answer": "small"
+      },
+      {
+        "visual": "long_tail",
+        "options": [
+          "long",
+          "short"
+        ],
+        "answer": "long"
+      },
+      {
+        "visual": "short_tail",
+        "options": [
+          "long",
+          "short"
+        ],
+        "answer": "short"
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "goldfish",
+          "lang": "en-GB",
+          "rate": 0.78,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "goldfish",
+          "chick",
+          "dog",
+          "cat",
+          "hamster",
+          "rabbit",
+          "canary"
+        ],
+        "answer": "goldfish"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "chick",
+          "lang": "en-GB",
+          "rate": 0.78,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "goldfish",
+          "chick",
+          "dog",
+          "cat",
+          "hamster",
+          "rabbit",
+          "canary"
+        ],
+        "answer": "chick"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "dog",
+          "lang": "en-GB",
+          "rate": 0.78,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "goldfish",
+          "chick",
+          "dog",
+          "cat",
+          "hamster",
+          "rabbit",
+          "canary"
+        ],
+        "answer": "dog"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "cat",
+          "lang": "en-GB",
+          "rate": 0.78,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "goldfish",
+          "chick",
+          "dog",
+          "cat",
+          "hamster",
+          "rabbit",
+          "canary"
+        ],
+        "answer": "cat"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "hamster",
+          "lang": "en-GB",
+          "rate": 0.78,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "goldfish",
+          "chick",
+          "dog",
+          "cat",
+          "hamster",
+          "rabbit",
+          "canary"
+        ],
+        "answer": "hamster"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "rabbit",
+          "lang": "en-GB",
+          "rate": 0.78,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "goldfish",
+          "chick",
+          "dog",
+          "cat",
+          "hamster",
+          "rabbit",
+          "canary"
+        ],
+        "answer": "rabbit"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "canary",
+          "lang": "en-GB",
+          "rate": 0.78,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "goldfish",
+          "chick",
+          "dog",
+          "cat",
+          "hamster",
+          "rabbit",
+          "canary"
+        ],
+        "answer": "canary"
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u5_l1_quiz_001",
+    "title_ar": "اختبر نفسك – Pets",
+    "question_count": 10,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "sources": [
+      "pet_word_match",
+      "description_match",
+      "choose_pet",
+      "choose_description",
+      "listen_and_choose"
+    ],
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "audio_policy": {
+    "enabled": true,
+    "fallback": "browser_tts",
+    "lang": "en-GB",
+    "allow_replay": true,
+    "rule": "كل مفردة أساسية لها زر نطق، وأنشطة الاستماع تسمح بإعادة التشغيل."
+  },
+  "curriculum_guard": {
+    "strict_to_uploaded_textbook_content": true,
+    "core_pets": [
+      "goldfish",
+      "chick",
+      "dog",
+      "cat",
+      "hamster",
+      "rabbit",
+      "canary"
+    ],
+    "core_adjectives": [
+      "big",
+      "small",
+      "long",
+      "short"
+    ],
+    "avoid_adding_grammar_not_shown_in_lesson": true
+  }
+}

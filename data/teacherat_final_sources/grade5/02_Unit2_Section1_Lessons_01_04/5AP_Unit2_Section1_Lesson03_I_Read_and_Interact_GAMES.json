@@ -1,0 +1,149 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit_id": "u2",
+  "section_id": "u2_s1",
+  "lesson_id": "u2_s1_l3",
+  "lesson_order_in_section": 3,
+  "lesson_order_in_unit": 3,
+  "lesson_title_en": "I Read and Interact",
+  "games": [
+    {
+      "game_id": "u2_s1_l3_game_001",
+      "type": "quick_choice",
+      "title_ar": "مدينة أم بلدة أم قرية؟",
+      "skill": "settlement_classification",
+      "levels": [
+        {
+          "level": "easy",
+          "questions": [
+            {
+              "prompt_ar": "اختر الكلمة التي تعني قرية.",
+              "options": [
+                "village",
+                "city",
+                "town"
+              ],
+              "answer": "village"
+            },
+            {
+              "prompt_ar": "اختر الكلمة التي تعني مدينة كبيرة.",
+              "options": [
+                "city",
+                "village",
+                "bank"
+              ],
+              "answer": "city"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s1_l3_game_002",
+      "type": "memory_match",
+      "title_ar": "طابق المرافق",
+      "skill": "amenities_vocabulary",
+      "pairs": [
+        {
+          "left": "hospital",
+          "right": "مستشفى"
+        },
+        {
+          "left": "bank",
+          "right": "بنك"
+        },
+        {
+          "left": "stadium",
+          "right": "ملعب"
+        },
+        {
+          "left": "pharmacy",
+          "right": "صيدلية"
+        },
+        {
+          "left": "post office",
+          "right": "مكتب بريد"
+        },
+        {
+          "left": "airport",
+          "right": "مطار"
+        },
+        {
+          "left": "restaurant",
+          "right": "مطعم"
+        },
+        {
+          "left": "supermarket",
+          "right": "سوبرماركت"
+        }
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u2_s1_l3_game_003",
+      "type": "quick_choice",
+      "title_ar": "اختر a أو an",
+      "skill": "articles",
+      "levels": [
+        {
+          "level": "medium",
+          "questions": [
+            {
+              "prompt_ar": "There is ___ airport.",
+              "options": [
+                "an",
+                "a"
+              ],
+              "answer": "an"
+            },
+            {
+              "prompt_ar": "There is ___ hospital.",
+              "options": [
+                "a",
+                "an"
+              ],
+              "answer": "a"
+            },
+            {
+              "prompt_ar": "There is ___ bookshop.",
+              "options": [
+                "a",
+                "an"
+              ],
+              "answer": "a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s1_l3_game_004",
+      "type": "sentence_builder",
+      "title_ar": "كوّن جملة عن المرفق",
+      "skill": "there_is",
+      "rounds": [
+        {
+          "tokens": [
+            "There",
+            "is",
+            "a",
+            "bank."
+          ],
+          "answer": "There is a bank."
+        },
+        {
+          "tokens": [
+            "There",
+            "is",
+            "an",
+            "airport."
+          ],
+          "answer": "There is an airport."
+        }
+      ]
+    }
+  ]
+}

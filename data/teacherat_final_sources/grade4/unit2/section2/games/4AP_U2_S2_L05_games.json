@@ -1,0 +1,91 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Two",
+  "unit": "Unit 2",
+  "section": "Section Two",
+  "section_title": "Mapping",
+  "theme": "School",
+  "language": "English",
+  "design_principle": "Each lesson must independently power both the educational tool and the educational games.",
+  "pedagogical_rule": "Preserve the textbook learning objectives and core language, but generate original teaching and game activities rather than copying the page verbatim.",
+  "lesson_number": 5,
+  "lesson_title": "My Handwriting – School and Location Words",
+  "purpose": "Educational games content definition",
+  "learning_targets": [
+    "Copy familiar school and location words accurately.",
+    "Practise correct letter formation, spacing and word boundaries.",
+    "Reinforce spelling of vocabulary learned in Section Two.",
+    "Copy a short school sentence with correct capitalization and punctuation."
+  ],
+  "allowed_vocabulary": [
+    "My school is big.",
+    "Small",
+    "Nice",
+    "My classroom is next to the staffroom.",
+    "Next to",
+    "Opposite",
+    "On the left",
+    "On the right",
+    "Behind",
+    "In front of"
+  ],
+  "allowed_language_focus": [
+    "accurate copying",
+    "capital letters",
+    "spacing",
+    "full stop",
+    "spelling of multiword location expressions"
+  ],
+  "allowed_model_language": [
+    "My school is big.",
+    "My classroom is next to the staffroom.",
+    "Next to",
+    "Opposite",
+    "On the left",
+    "On the right",
+    "Behind",
+    "In front of"
+  ],
+  "games": [
+    {
+      "type": "word_order",
+      "title": "Build the Phrase",
+      "instruction": "Arrange word chunks to form a location expression."
+    },
+    {
+      "type": "missing_letters",
+      "title": "Complete the School Word",
+      "instruction": "Fill in missing letters in familiar school and mapping vocabulary."
+    },
+    {
+      "type": "capitalization_punctuation",
+      "title": "Write It Correctly",
+      "instruction": "Choose the correctly capitalized and punctuated sentence."
+    },
+    {
+      "type": "spelling_match",
+      "title": "Word and Meaning",
+      "instruction": "Match each location expression with the correct visual relation."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "recognition and direct matching",
+    "medium": "completion, sorting, true/false or controlled sentence building",
+    "hard": "map reasoning, reading comprehension or full sentence construction"
+  },
+  "generation_rules": [
+    "Use this lesson's declared content plus only previously learned prerequisite language.",
+    "Do not introduce future core content.",
+    "Use original items rather than reproducing the textbook tasks verbatim.",
+    "For handwriting, games reinforce spelling, order and recognition; actual handwriting remains part of the educational tool."
+  ],
+  "constraints": [
+    "Do not introduce core vocabulary or grammar from later lessons.",
+    "Keep examples short, concrete and suitable for Algerian 4AP learners.",
+    "Use school-based contexts whenever possible.",
+    "All game items must have one clear expected answer.",
+    "Give immediate corrective feedback after wrong answers.",
+    "Avoid audio-only dependence; phonics tasks should also be usable through text and teacher-led pronunciation."
+  ]
+}

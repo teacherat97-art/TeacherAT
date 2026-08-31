@@ -1,0 +1,328 @@
+TeacherAT — تقرير الإصلاح النهائي لنظام Lesson Content JSON
+==============================================================================
+
+النسخة المصدر:
+TeacherAT_LESSON_CONTENT_JSON_FINAL_VERIFIED(2).zip
+
+منهجية التنفيذ:
+- MINIMAL SAFE CHANGE.
+- تم العمل على نسخة منفصلة ولم يتم تعديل ZIP الأصلي.
+- Master Curriculum Reference المرفوع لكل مستوى هو المرجع التربوي النهائي.
+- لم تتم إعادة بناء Educational Tool أو Educational Games.
+- لم يتم حذف نظام fallback أو الصور/المحتوى القديم.
+
+الخلاصة:
+- إجمالي Lesson Content: 294/294.
+- تم تعديل 214 ملف Lesson Content فقط من أصل 294، لأن بقية الملفات لم تحتج تغييرًا مؤكدًا.
+- تم تعديل 3 ملفات كود مشتركة مرتبطة مباشرة بالمهمة: template + games JS + validator.
+- لا يوجد أي ملف محذوف.
+- Schema بقي teacherat_lesson_content_v1 ولم تكن هناك حاجة لتغييره.
+
+الإصلاحات المؤكدة المنفذة:
+- Reading blocks المضافة للدروس التي كان هدفها القراءة دون نص فعلي: 28.
+- Writing teaching blocks المضافة: 16.
+- Handwriting blocks المضافة: 13.
+- Phonics/Pronunciation focused blocks المضافة: 31.
+- Phonics/Pronunciation mini-practice rewrites لتحويل التدريب إلى هدف صوتي واضح: 13.
+- إصلاح أهداف 4AP التي كانت مولدة بقالب عام/تحتوي leakage من درس آخر: 53 درسًا؛ استبدلت فقط بأهداف Master Reference نفسها.
+- إصلاح Summary ذات رقم Vocabulary الثابت غير الصحيح: 104.
+- إصلاح duplicate visible options المؤكدة: 3.
+- تنظيف القيم التقنية student-visible/TTS مثل wh_question / yes_no_question / daily_routine / time_expressions / book_example / closest_meaning.
+- توضيح prompts التي كانت كلمات منفردة غير واضحة في بعض Pronunciation activities.
+- إصلاح Comparator في Lesson Content: trim + collapse spaces افتراضيًا، تجاهل case فقط عندما لا تكون case هدفًا، ودعم comparison_mode=exact.
+- حماية Capitalization/Stress: مثل V ≠ v و EN-joy ≠ en-JOY عندما يكون الهدف حساسًا للحالة.
+- إصلاح Game direct-link: lesson_id غير صالح لم يعد يسقط بصمت إلى أول درس.
+
+ملاحظة مهمة اكتشفت أثناء التدقيق:
+- 4AP كان يحتوي في 53 درسًا على objectives عامة غير مطابقة بدقة للمرجع، وبعضها أدخل هدفًا من درس آخر (مثل his/her داخل Occupations and Jobs).
+- تم استبدال تلك objectives فقط بالأهداف الموجودة في Master Reference النهائي، دون تغيير IDs أو ترتيب الدروس أو Tool/Games.
+
+Vocabulary / meaning_ar:
+- تم التحقق من Vocabulary الحالية وفق قواعد الـvalidator.
+- 4MS Master Reference يقدّم تعريفات Vocabulary بالإنجليزية (meaning_en) وليس ترجمات عربية؛ لم يتم اختراع 284 ترجمة عربية غير موجودة في المرجع.
+- Renderer/Schema يقبل meaning_en لهذه الحالة، مع بقاء النص التعليمي مطابقًا للمصدر.
+
+العناوين والهوية:
+- 3AP / 4AP / 5AP: ترتيب وعناوين Lesson Content مطابقان للـMaster References بالترتيب الكامل.
+- 1MS: 32/32 عنوانًا مرتبًا مطابقًا للمرجع.
+- 4MS: 51/51 lesson_id + canonical title مطابقان صراحة للمرجع.
+- 2MS و3MS: بعض رؤوس المرجع نفسها عامة من نوع Lesson N؛ تم الحفاظ على العناوين الوصفية المستقرة الموجودة في Tool/Games/Lesson Content بدل إرجاعها إلى عنوان عام.
+
+النتيجة لكل مستوى:
+- 3AP: expected=39, found=39, complete=39, repaired_files=35, tool_links=39, game_links=39, unresolved_content_errors=0
+- 4AP: expected=62, found=62, complete=62, repaired_files=60, tool_links=62, game_links=62, unresolved_content_errors=0
+- 5AP: expected=51, found=51, complete=51, repaired_files=43, tool_links=51, game_links=51, unresolved_content_errors=0
+- 1MS: expected=32, found=32, complete=32, repaired_files=28, tool_links=32, game_links=32, unresolved_content_errors=0
+- 2MS: expected=34, found=34, complete=34, repaired_files=27, tool_links=34, game_links=34, unresolved_content_errors=0
+- 3MS: expected=25, found=25, complete=25, repaired_files=21, tool_links=25, game_links=25, unresolved_content_errors=0
+- 4MS: expected=51, found=51, complete=51, repaired_files=0, tool_links=0, game_links=0, unresolved_content_errors=0
+
+4MS:
+- Lesson Content: 51/51.
+- Educational Tool: غير موجود في النسخة المصدر.
+- Educational Games: غير موجود في النسخة المصدر.
+- لم تُنشأ Routes أو links وهمية، ولم يُربط 4MS بمستوى آخر.
+
+Regression — Educational Games:
+- 1MS = 231 game definitions.
+- 2MS = 200 game definitions.
+- 3MS = 154 game definitions.
+- الإجمالي = 585، دون تغيير.
+- لم يتم تعديل أي ملف Games JSON أو Tool JSON.
+
+نتائج Validators / Static Checks:
+- JSON parse: 706/706 PASS.
+- Canonical Lesson Content schema: 294/294 PASS (jsonschema Draft 2020-12).
+- validate_lesson_content.py extended quality validator: PASS, warnings=0, errors=0.
+- Duplicate lesson IDs: PASS.
+- Missing/orphan Lesson Content: PASS.
+- Reading/Writing/Handwriting/Phonics completeness by lesson title: PASS.
+- Student-visible snake_case/internal tokens: PASS (0 found after repair).
+- TTS technical prefixes/internal speak values: PASS (0 found).
+- Duplicate visible Mini Practice options: PASS (0 found).
+- Choice answers outside options: PASS.
+- Case/stress-sensitive comparison guard: PASS.
+- Summary vocabulary-count mismatch: PASS (0 remaining).
+- Raw null/undefined/[object Object] risks in Lesson Content strings: PASS (0 found).
+- Python compile: 26/26 PASS.
+- JavaScript syntax (Node --check): 2/2 PASS.
+- Jinja parse: 85/85 PASS.
+
+Runtime / Browser:
+- Flask runtime test: NOT RUN. بيئة التنفيذ الحالية لا تحتوي حزمة flask (ModuleNotFoundError).
+- Browser smoke test: NOT RUN؛ لا يوجد Browser runtime متاح في بيئة التنفيذ المستخدمة.
+- Web Speech/TTS browser behavior: NOT CLAIMED / يحتاج Smoke Test محلي أو على Vercel.
+
+Legacy resolver:
+- تمت مراجعته ولم يتم تعديله لأن الخطأ كان خطرًا نظريًا ولم يثبت Wrong Mapping فعلي في البيانات المتاحة.
+- بقيت أولوية الربط الموجودة دون broad refactor، التزامًا بـ MINIMAL SAFE CHANGE.
+
+Modified files (existing files changed):
+- data/lesson_content/english/1MS/lessons/1AM-S3-L04.json
+- data/lesson_content/english/1MS/lessons/1AM-S3-L05.json
+- data/lesson_content/english/1MS/lessons/1AM_SEQ1_GETREADY_P1.json
+- data/lesson_content/english/1MS/lessons/1AM_SEQ1_GETREADY_P2.json
+- data/lesson_content/english/1MS/lessons/1AM_SEQ1_L01.json
+- data/lesson_content/english/1MS/lessons/1AM_SEQ1_L02.json
+- data/lesson_content/english/1MS/lessons/1AM_SEQ1_L03.json
+- data/lesson_content/english/1MS/lessons/1AM_SEQ1_L05.json
+- data/lesson_content/english/1MS/lessons/1AM_SEQ1_L06.json
+- data/lesson_content/english/1MS/lessons/1AM_SEQ1_L07.json
+- data/lesson_content/english/1MS/lessons/1AM_SEQ1_L08.json
+- data/lesson_content/english/1MS/lessons/1AM_SEQ1_L09.json
+- data/lesson_content/english/1MS/lessons/1AM_SEQ1_L10.json
+- data/lesson_content/english/1MS/lessons/1AM_SEQ1_L11.json
+- data/lesson_content/english/1MS/lessons/1AM_SEQ1_L12.json
+- data/lesson_content/english/1MS/lessons/1AM_SEQ1_L13.json
+- data/lesson_content/english/1MS/lessons/1AM_SEQ2_GETREADY_P1.json
+- data/lesson_content/english/1MS/lessons/1AM_SEQ2_GETREADY_P2.json
+- data/lesson_content/english/1MS/lessons/1AM_SEQ2_L01.json
+- data/lesson_content/english/1MS/lessons/1AM_SEQ2_L02.json
+- data/lesson_content/english/1MS/lessons/1AM_SEQ2_L06.json
+- data/lesson_content/english/1MS/lessons/1AM_SEQ2_L07.json
+- data/lesson_content/english/1MS/lessons/1AM_SEQ3_ENTRY_08.json
+- data/lesson_content/english/1MS/lessons/1AM_SEQ3_GETREADY_P1.json
+- data/lesson_content/english/1MS/lessons/1AM_SEQ3_GETREADY_P2.json
+- data/lesson_content/english/1MS/lessons/1AM_SEQ3_L01.json
+- data/lesson_content/english/1MS/lessons/1AM_SEQ3_L02.json
+- data/lesson_content/english/1MS/lessons/1AM_SEQ3_L03.json
+- data/lesson_content/english/2MS/lessons/2AM_SEQ1_L01.json
+- data/lesson_content/english/2MS/lessons/2AM_SEQ1_L02.json
+- data/lesson_content/english/2MS/lessons/2AM_SEQ1_L03.json
+- data/lesson_content/english/2MS/lessons/2AM_SEQ1_L05.json
+- data/lesson_content/english/2MS/lessons/2AM_SEQ1_L06.json
+- data/lesson_content/english/2MS/lessons/2AM_SEQ1_L08.json
+- data/lesson_content/english/2MS/lessons/2AM_SEQ1_L09.json
+- data/lesson_content/english/2MS/lessons/2AM_SEQ2_L01.json
+- data/lesson_content/english/2MS/lessons/2AM_SEQ2_L02.json
+- data/lesson_content/english/2MS/lessons/2AM_SEQ2_L04.json
+- data/lesson_content/english/2MS/lessons/2AM_SEQ2_L05.json
+- data/lesson_content/english/2MS/lessons/2AM_SEQ2_L06.json
+- data/lesson_content/english/2MS/lessons/2AM_SEQ2_L07.json
+- data/lesson_content/english/2MS/lessons/2AM_SEQ3_L01.json
+- data/lesson_content/english/2MS/lessons/2AM_SEQ3_L03.json
+- data/lesson_content/english/2MS/lessons/2AM_SEQ3_L05.json
+- data/lesson_content/english/2MS/lessons/2AM_SEQ3_L06.json
+- data/lesson_content/english/2MS/lessons/2AM_SEQ3_L08.json
+- data/lesson_content/english/2MS/lessons/2AM_SEQ4_L01.json
+- data/lesson_content/english/2MS/lessons/2AM_SEQ4_L03.json
+- data/lesson_content/english/2MS/lessons/2AM_SEQ4_L04.json
+- data/lesson_content/english/2MS/lessons/2AM_SEQ4_L05.json
+- data/lesson_content/english/2MS/lessons/2AM_SEQ4_L06.json
+- data/lesson_content/english/2MS/lessons/2AM_SEQ4_L07.json
+- data/lesson_content/english/2MS/lessons/2AM_SEQ4_L08.json
+- data/lesson_content/english/2MS/lessons/2AM_SEQ4_L09.json
+- data/lesson_content/english/2MS/lessons/2AM_SEQ4_L10.json
+- data/lesson_content/english/3AP/lessons/pre_l1.json
+- data/lesson_content/english/3AP/lessons/pre_l2.json
+- data/lesson_content/english/3AP/lessons/u1_l1.json
+- data/lesson_content/english/3AP/lessons/u1_l10.json
+- data/lesson_content/english/3AP/lessons/u1_l2.json
+- data/lesson_content/english/3AP/lessons/u1_l3.json
+- data/lesson_content/english/3AP/lessons/u1_l4.json
+- data/lesson_content/english/3AP/lessons/u1_l5.json
+- data/lesson_content/english/3AP/lessons/u1_l6.json
+- data/lesson_content/english/3AP/lessons/u1_l7.json
+- data/lesson_content/english/3AP/lessons/u1_l8.json
+- data/lesson_content/english/3AP/lessons/u1_l9.json
+- data/lesson_content/english/3AP/lessons/u2_l1.json
+- data/lesson_content/english/3AP/lessons/u2_l10.json
+- data/lesson_content/english/3AP/lessons/u2_l2.json
+- data/lesson_content/english/3AP/lessons/u2_l3.json
+- data/lesson_content/english/3AP/lessons/u2_l4.json
+- data/lesson_content/english/3AP/lessons/u2_l5.json
+- data/lesson_content/english/3AP/lessons/u2_l6.json
+- data/lesson_content/english/3AP/lessons/u2_l7.json
+- data/lesson_content/english/3AP/lessons/u2_l8.json
+- data/lesson_content/english/3AP/lessons/u2_l9.json
+- data/lesson_content/english/3AP/lessons/u3_l1.json
+- data/lesson_content/english/3AP/lessons/u3_l2.json
+- data/lesson_content/english/3AP/lessons/u3_l4.json
+- data/lesson_content/english/3AP/lessons/u3_l5.json
+- data/lesson_content/english/3AP/lessons/u4_l3.json
+- data/lesson_content/english/3AP/lessons/u4_l4.json
+- data/lesson_content/english/3AP/lessons/u5_l2.json
+- data/lesson_content/english/3AP/lessons/u5_l3.json
+- data/lesson_content/english/3AP/lessons/u5_l4.json
+- data/lesson_content/english/3AP/lessons/u6_l1.json
+- data/lesson_content/english/3AP/lessons/u6_l2.json
+- data/lesson_content/english/3AP/lessons/u6_l3.json
+- data/lesson_content/english/3AP/lessons/u6_l4.json
+- data/lesson_content/english/3MS/lessons/3AM_SEQ1_L01.json
+- data/lesson_content/english/3MS/lessons/3AM_SEQ1_L02.json
+- data/lesson_content/english/3MS/lessons/3AM_SEQ1_L03.json
+- data/lesson_content/english/3MS/lessons/3AM_SEQ1_L05.json
+- data/lesson_content/english/3MS/lessons/3AM_SEQ1_L06.json
+- data/lesson_content/english/3MS/lessons/3AM_SEQ1_L07.json
+- data/lesson_content/english/3MS/lessons/3AM_SEQ2_L01.json
+- data/lesson_content/english/3MS/lessons/3AM_SEQ2_L02.json
+- data/lesson_content/english/3MS/lessons/3AM_SEQ2_L03.json
+- data/lesson_content/english/3MS/lessons/3AM_SEQ2_L04.json
+- data/lesson_content/english/3MS/lessons/3AM_SEQ2_L05.json
+- data/lesson_content/english/3MS/lessons/3AM_SEQ2_L06.json
+- data/lesson_content/english/3MS/lessons/3AM_SEQ3_L01.json
+- data/lesson_content/english/3MS/lessons/3AM_SEQ3_L02.json
+- data/lesson_content/english/3MS/lessons/3AM_SEQ3_L03.json
+- data/lesson_content/english/3MS/lessons/3AM_SEQ3_L04.json
+- data/lesson_content/english/3MS/lessons/3AM_SEQ3_L05.json
+- data/lesson_content/english/3MS/lessons/3AM_SEQ4_L01.json
+- data/lesson_content/english/3MS/lessons/3AM_SEQ4_L02.json
+- data/lesson_content/english/3MS/lessons/3AM_SEQ4_L04.json
+- data/lesson_content/english/3MS/lessons/3AM_SEQ4_L06.json
+- data/lesson_content/english/4AP/lessons/pre_l1.json
+- data/lesson_content/english/4AP/lessons/pre_l2.json
+- data/lesson_content/english/4AP/lessons/pre_l4.json
+- data/lesson_content/english/4AP/lessons/u1_s1_l10.json
+- data/lesson_content/english/4AP/lessons/u1_s1_l11.json
+- data/lesson_content/english/4AP/lessons/u1_s1_l12.json
+- data/lesson_content/english/4AP/lessons/u1_s1_l2.json
+- data/lesson_content/english/4AP/lessons/u1_s1_l3.json
+- data/lesson_content/english/4AP/lessons/u1_s1_l4.json
+- data/lesson_content/english/4AP/lessons/u1_s1_l5.json
+- data/lesson_content/english/4AP/lessons/u1_s1_l6.json
+- data/lesson_content/english/4AP/lessons/u1_s1_l7.json
+- data/lesson_content/english/4AP/lessons/u1_s1_l8.json
+- data/lesson_content/english/4AP/lessons/u1_s1_l9.json
+- data/lesson_content/english/4AP/lessons/u1_s2_l1.json
+- data/lesson_content/english/4AP/lessons/u1_s2_l2.json
+- data/lesson_content/english/4AP/lessons/u1_s2_l3.json
+- data/lesson_content/english/4AP/lessons/u1_s2_l4.json
+- data/lesson_content/english/4AP/lessons/u1_s2_l5.json
+- data/lesson_content/english/4AP/lessons/u1_s2_l6.json
+- data/lesson_content/english/4AP/lessons/u1_s2_l7.json
+- data/lesson_content/english/4AP/lessons/u2_s1_l1.json
+- data/lesson_content/english/4AP/lessons/u2_s1_l2.json
+- data/lesson_content/english/4AP/lessons/u2_s1_l3.json
+- data/lesson_content/english/4AP/lessons/u2_s1_l4.json
+- data/lesson_content/english/4AP/lessons/u2_s1_l5.json
+- data/lesson_content/english/4AP/lessons/u2_s1_l6.json
+- data/lesson_content/english/4AP/lessons/u2_s1_l7.json
+- data/lesson_content/english/4AP/lessons/u2_s2_l1.json
+- data/lesson_content/english/4AP/lessons/u2_s2_l2.json
+- data/lesson_content/english/4AP/lessons/u2_s2_l3.json
+- data/lesson_content/english/4AP/lessons/u2_s2_l4.json
+- data/lesson_content/english/4AP/lessons/u2_s2_l5.json
+- data/lesson_content/english/4AP/lessons/u3_s1_l1.json
+- data/lesson_content/english/4AP/lessons/u3_s1_l2.json
+- data/lesson_content/english/4AP/lessons/u3_s1_l3.json
+- data/lesson_content/english/4AP/lessons/u3_s1_l4.json
+- data/lesson_content/english/4AP/lessons/u3_s1_l5.json
+- data/lesson_content/english/4AP/lessons/u3_s2_l1.json
+- data/lesson_content/english/4AP/lessons/u3_s2_l2.json
+- data/lesson_content/english/4AP/lessons/u3_s2_l3.json
+- data/lesson_content/english/4AP/lessons/u3_s2_l4.json
+- data/lesson_content/english/4AP/lessons/u3_s2_l5.json
+- data/lesson_content/english/4AP/lessons/u4_s1_l1.json
+- data/lesson_content/english/4AP/lessons/u4_s1_l2.json
+- data/lesson_content/english/4AP/lessons/u4_s1_l3.json
+- data/lesson_content/english/4AP/lessons/u4_s1_l4.json
+- data/lesson_content/english/4AP/lessons/u4_s1_l5.json
+- data/lesson_content/english/4AP/lessons/u4_s2_l1.json
+- data/lesson_content/english/4AP/lessons/u4_s2_l2.json
+- data/lesson_content/english/4AP/lessons/u4_s2_l3.json
+- data/lesson_content/english/4AP/lessons/u4_s2_l4.json
+- data/lesson_content/english/4AP/lessons/u4_s2_l5.json
+- data/lesson_content/english/4AP/lessons/u5_s1_l1.json
+- data/lesson_content/english/4AP/lessons/u5_s1_l2.json
+- data/lesson_content/english/4AP/lessons/u5_s1_l3.json
+- data/lesson_content/english/4AP/lessons/u5_s1_l4.json
+- data/lesson_content/english/4AP/lessons/u5_s2_l1.json
+- data/lesson_content/english/4AP/lessons/u5_s2_l2.json
+- data/lesson_content/english/4AP/lessons/u5_s2_l3.json
+- data/lesson_content/english/5AP/lessons/pre_l1.json
+- data/lesson_content/english/5AP/lessons/pre_l2.json
+- data/lesson_content/english/5AP/lessons/pre_l3.json
+- data/lesson_content/english/5AP/lessons/pre_l4.json
+- data/lesson_content/english/5AP/lessons/u1_l1.json
+- data/lesson_content/english/5AP/lessons/u1_l2.json
+- data/lesson_content/english/5AP/lessons/u1_l3.json
+- data/lesson_content/english/5AP/lessons/u1_l5.json
+- data/lesson_content/english/5AP/lessons/u1_l6.json
+- data/lesson_content/english/5AP/lessons/u1_l7.json
+- data/lesson_content/english/5AP/lessons/u1_l8.json
+- data/lesson_content/english/5AP/lessons/u1_s2_l1.json
+- data/lesson_content/english/5AP/lessons/u1_s2_l2.json
+- data/lesson_content/english/5AP/lessons/u1_s2_l3.json
+- data/lesson_content/english/5AP/lessons/u1_s2_l5.json
+- data/lesson_content/english/5AP/lessons/u1_s2_l6.json
+- data/lesson_content/english/5AP/lessons/u1_s2_l7.json
+- data/lesson_content/english/5AP/lessons/u2_s1_l10.json
+- data/lesson_content/english/5AP/lessons/u2_s1_l2.json
+- data/lesson_content/english/5AP/lessons/u2_s1_l3.json
+- data/lesson_content/english/5AP/lessons/u2_s1_l4.json
+- data/lesson_content/english/5AP/lessons/u2_s1_l5.json
+- data/lesson_content/english/5AP/lessons/u2_s1_l7.json
+- data/lesson_content/english/5AP/lessons/u2_s1_l8.json
+- data/lesson_content/english/5AP/lessons/u2_s1_l9.json
+- data/lesson_content/english/5AP/lessons/u2_s2_l1.json
+- data/lesson_content/english/5AP/lessons/u2_s2_l2.json
+- data/lesson_content/english/5AP/lessons/u2_s2_l3.json
+- data/lesson_content/english/5AP/lessons/u2_s2_l4.json
+- data/lesson_content/english/5AP/lessons/u2_s2_l5.json
+- data/lesson_content/english/5AP/lessons/u2_s2_l6.json
+- data/lesson_content/english/5AP/lessons/u2_s2_l7.json
+- data/lesson_content/english/5AP/lessons/u3_s1_l1.json
+- data/lesson_content/english/5AP/lessons/u3_s1_l2.json
+- data/lesson_content/english/5AP/lessons/u3_s1_l3.json
+- data/lesson_content/english/5AP/lessons/u3_s1_l4.json
+- data/lesson_content/english/5AP/lessons/u3_s1_l5.json
+- data/lesson_content/english/5AP/lessons/u3_s1_l7.json
+- data/lesson_content/english/5AP/lessons/u3_s1_l8.json
+- data/lesson_content/english/5AP/lessons/u3_s2_l1.json
+- data/lesson_content/english/5AP/lessons/u3_s2_l4.json
+- data/lesson_content/english/5AP/lessons/u3_s2_l6.json
+- data/lesson_content/english/5AP/lessons/u3_s2_l7.json
+- static/js/english_games.js
+- templates/lesson_content.html
+- validate_lesson_content.py
+
+Added files:
+- TEACHERAT_LESSON_CONTENT_FINAL_REPAIR_REPORT_AR.txt
+
+Deleted files:
+- None
+
+الخلاصة النهائية:
+- الإصلاح تم على العيوب المؤكدة فقط.
+- لا توجد أخطاء معروفة متبقية ضمن الفحوص الثابتة والمنهجية المنفذة.
+- قبل النشر النهائي يجب إجراء Smoke Test فعلي محليًا/على Vercel للـRoutes والـDOM وWeb Speech.

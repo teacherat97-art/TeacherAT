@@ -1,0 +1,328 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 3,
+  "unit": {
+    "unit_id": "u5",
+    "unit_order": 5,
+    "title_en": "My Pets",
+    "title_ar": "حيواناتي الأليفة"
+  },
+  "lesson": {
+    "lesson_id": "u5_l4",
+    "lesson_order": 4,
+    "title_en": "My Handwriting",
+    "title_ar": "الخط",
+    "source": {
+      "type": "official_textbook",
+      "verified_from_uploaded_page": true,
+      "page": 70
+    }
+  },
+  "target_letters": {
+    "lowercase": [
+      "o",
+      "q",
+      "f",
+      "s"
+    ],
+    "uppercase": [
+      "O",
+      "Q",
+      "F",
+      "S"
+    ],
+    "audio": [
+      {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "O",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      },
+      {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Q",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      },
+      {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "F",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      },
+      {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "S",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    ]
+  },
+  "objectives_ar": [
+    "يتعرف التلميذ على الحروف o, q, f, s.",
+    "ينطق أسماء الحروف نطقًا صحيحًا.",
+    "يميز بين الحروف الصغيرة والكبيرة.",
+    "يتتبع شكل الحروف ثم يكتبها بطريقة صحيحة.",
+    "يربط كل حرف صغير بنظيره الكبير."
+  ],
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "listen_letters",
+      "title_ar": "استمع إلى الحروف وردد",
+      "audio_required": true
+    },
+    {
+      "stage": 2,
+      "type": "air_writing",
+      "title_ar": "اكتب الحروف بإصبعك في الهواء"
+    },
+    {
+      "stage": 3,
+      "type": "trace_lowercase",
+      "title_ar": "تتبع الحروف الصغيرة"
+    },
+    {
+      "stage": 4,
+      "type": "write_lowercase",
+      "title_ar": "اكتب الحروف الصغيرة"
+    },
+    {
+      "stage": 5,
+      "type": "trace_uppercase",
+      "title_ar": "تتبع الحروف الكبيرة"
+    },
+    {
+      "stage": 6,
+      "type": "write_uppercase",
+      "title_ar": "اكتب الحروف الكبيرة"
+    },
+    {
+      "stage": 7,
+      "type": "case_match",
+      "title_ar": "طابق الحرف الصغير بالكبير"
+    },
+    {
+      "stage": 8,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "handwriting": {
+    "lowercase_rows": [
+      {
+        "letter": "o",
+        "model": "o o o",
+        "practice_cells": 8
+      },
+      {
+        "letter": "q",
+        "model": "q q q",
+        "practice_cells": 8
+      },
+      {
+        "letter": "f",
+        "model": "f f f",
+        "practice_cells": 8
+      },
+      {
+        "letter": "s",
+        "model": "s s s",
+        "practice_cells": 8
+      }
+    ],
+    "uppercase_rows": [
+      {
+        "letter": "O",
+        "model": "O O O",
+        "practice_cells": 8
+      },
+      {
+        "letter": "Q",
+        "model": "Q Q Q",
+        "practice_cells": 8
+      },
+      {
+        "letter": "F",
+        "model": "F F F",
+        "practice_cells": 8
+      },
+      {
+        "letter": "S",
+        "model": "S S S",
+        "practice_cells": 8
+      }
+    ],
+    "guideline_style": "primary_three_line",
+    "finger_or_stylus_input": true,
+    "clear_button": true,
+    "retry_button": true
+  },
+  "exercises": {
+    "case_match": {
+      "interaction": "two_column_click_match",
+      "left": [
+        "o",
+        "q",
+        "f",
+        "s"
+      ],
+      "right": [
+        "S",
+        "F",
+        "O",
+        "Q"
+      ],
+      "answers": {
+        "o": "O",
+        "q": "Q",
+        "f": "F",
+        "s": "S"
+      },
+      "shuffle_right": true,
+      "draw_lines": true,
+      "lock_correct_pair": true
+    },
+    "recognition": [
+      {
+        "prompt": "Choose the big letter for o.",
+        "options": [
+          "O",
+          "Q",
+          "F"
+        ],
+        "answer": "O"
+      },
+      {
+        "prompt": "Choose the big letter for q.",
+        "options": [
+          "S",
+          "Q",
+          "O"
+        ],
+        "answer": "Q"
+      },
+      {
+        "prompt": "Choose the small letter for F.",
+        "options": [
+          "f",
+          "s",
+          "q"
+        ],
+        "answer": "f"
+      },
+      {
+        "prompt": "Choose the small letter for S.",
+        "options": [
+          "o",
+          "f",
+          "s"
+        ],
+        "answer": "s"
+      }
+    ],
+    "listen_choose": [
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "O",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "o",
+          "q",
+          "s"
+        ],
+        "answer": "o"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Q",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "f",
+          "q",
+          "o"
+        ],
+        "answer": "q"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "F",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "s",
+          "f",
+          "q"
+        ],
+        "answer": "f"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "S",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "s",
+          "o",
+          "f"
+        ],
+        "answer": "s"
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u5_l4_quiz_001",
+    "question_count": 8,
+    "score_out_of": 8,
+    "passing_score": 5,
+    "randomize": true,
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "audio_policy": {
+    "enabled": true,
+    "fallback": "browser_tts",
+    "lang": "en-GB",
+    "allow_replay": true
+  },
+  "curriculum_guard": {
+    "strict_to_uploaded_textbook_content": true,
+    "page": 70
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "u1",
+  "unit_order": 1,
+  "section_id": "section_2",
+  "section_order": 2,
+  "lesson_id": "u1_s2_l3",
+  "lesson_order_in_section": 3,
+  "lesson_order_in_unit": 11,
+  "lesson_title_en": "I Read and Understand",
+  "paired_tool_file": "tool/TeacherAT_5AP_U1_S2_L03_I_Read_and_Understand_tool.json",
+  "rules": {
+    "shuffle": true,
+    "immediate_feedback": true,
+    "save_best_score": true,
+    "no_out_of_lesson_content": true
+  },
+  "game_sets": [
+    {
+      "game_id": "family_hobby_match",
+      "game_type": "memory_match",
+      "pairs": [
+        [
+          "Mother",
+          "making cakes"
+        ],
+        [
+          "Mother",
+          "watching TV"
+        ],
+        [
+          "Father",
+          "listening to the radio"
+        ],
+        [
+          "Sister",
+          "reading books"
+        ],
+        [
+          "Brother",
+          "riding his bike"
+        ]
+      ]
+    },
+    {
+      "game_id": "phrase_match",
+      "game_type": "memory_match",
+      "pairs": [
+        [
+          "watching",
+          "TV"
+        ],
+        [
+          "reading",
+          "books"
+        ],
+        [
+          "listening",
+          "to the radio"
+        ],
+        [
+          "riding",
+          "a bike"
+        ]
+      ]
+    },
+    {
+      "game_id": "verb_form_choice",
+      "game_type": "multiple_choice",
+      "questions": [
+        {
+          "q": "My mother ___ making cakes.",
+          "options": [
+            "like",
+            "likes"
+          ],
+          "answer": "likes"
+        },
+        {
+          "q": "My father ___ listening to the radio.",
+          "options": [
+            "love",
+            "loves"
+          ],
+          "answer": "loves"
+        },
+        {
+          "q": "My sister ___ reading books.",
+          "options": [
+            "enjoy",
+            "enjoys"
+          ],
+          "answer": "enjoys"
+        },
+        {
+          "q": "My brother ___ riding his bike.",
+          "options": [
+            "prefer",
+            "prefers"
+          ],
+          "answer": "prefers"
+        }
+      ]
+    }
+  ]
+}

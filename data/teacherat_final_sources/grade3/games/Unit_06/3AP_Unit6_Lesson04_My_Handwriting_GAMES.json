@@ -1,0 +1,277 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u6",
+  "lesson_id": "u6_l4",
+  "lesson_title_en": "My Handwriting",
+  "is_course_final_lesson": true,
+  "games": [
+    {
+      "game_id": "u6_l4_g1",
+      "type": "case_match",
+      "title_ar": "الصغير مع الكبير",
+      "pairs": [
+        [
+          "v",
+          "V"
+        ],
+        [
+          "w",
+          "W"
+        ],
+        [
+          "x",
+          "X"
+        ],
+        [
+          "y",
+          "Y"
+        ],
+        [
+          "z",
+          "Z"
+        ]
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u6_l4_g2",
+      "type": "letter_train",
+      "title_ar": "قطار الحروف",
+      "sequence": [
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u6_l4_g3",
+      "type": "missing_letter",
+      "title_ar": "الحرف المفقود",
+      "rounds": [
+        {
+          "prompt": "v, w, __, y, z",
+          "answer": "x"
+        },
+        {
+          "prompt": "V, __, X, Y, Z",
+          "answer": "W"
+        },
+        {
+          "prompt": "v, w, x, __, z",
+          "answer": "y"
+        },
+        {
+          "prompt": "__, W, X, Y, Z",
+          "answer": "V"
+        },
+        {
+          "prompt": "v, w, x, y, __",
+          "answer": "z"
+        }
+      ]
+    },
+    {
+      "game_id": "u6_l4_g4",
+      "type": "listen_and_choose",
+      "title_ar": "اسمع واختر الحرف",
+      "audio_required": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "vee",
+            "lang": "en-GB",
+            "rate": 0.7,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "v",
+            "w",
+            "z"
+          ],
+          "answer": "v"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "double u",
+            "lang": "en-GB",
+            "rate": 0.7,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "w",
+            "x",
+            "v"
+          ],
+          "answer": "w"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "ex",
+            "lang": "en-GB",
+            "rate": 0.7,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "x",
+            "y",
+            "z"
+          ],
+          "answer": "x"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "why",
+            "lang": "en-GB",
+            "rate": 0.7,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "y",
+            "v",
+            "w"
+          ],
+          "answer": "y"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "zed",
+            "lang": "en-GB",
+            "rate": 0.7,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "z",
+            "x",
+            "y"
+          ],
+          "answer": "z"
+        }
+      ]
+    },
+    {
+      "game_id": "u6_l4_g5",
+      "type": "upper_or_lower",
+      "title_ar": "كبير أم صغير؟",
+      "rounds": [
+        {
+          "shown": "V",
+          "answer": "uppercase"
+        },
+        {
+          "shown": "w",
+          "answer": "lowercase"
+        },
+        {
+          "shown": "X",
+          "answer": "uppercase"
+        },
+        {
+          "shown": "y",
+          "answer": "lowercase"
+        },
+        {
+          "shown": "Z",
+          "answer": "uppercase"
+        }
+      ]
+    },
+    {
+      "game_id": "u6_l4_g6",
+      "type": "quick_fire",
+      "title_ar": "الحرف الصحيح بسرعة",
+      "time_seconds": 40,
+      "rounds": [
+        {
+          "prompt": "After v comes...",
+          "options": [
+            "w",
+            "x",
+            "z"
+          ],
+          "answer": "w"
+        },
+        {
+          "prompt": "Before z comes...",
+          "options": [
+            "y",
+            "x",
+            "w"
+          ],
+          "answer": "y"
+        },
+        {
+          "prompt": "Between w and y is...",
+          "options": [
+            "x",
+            "v",
+            "z"
+          ],
+          "answer": "x"
+        },
+        {
+          "prompt": "The big letter of y is...",
+          "options": [
+            "Y",
+            "V",
+            "X"
+          ],
+          "answer": "Y"
+        }
+      ]
+    },
+    {
+      "game_id": "u6_l4_g7",
+      "type": "memory_pairs",
+      "title_ar": "ذاكرة الحروف",
+      "pairs": [
+        {
+          "a": "v",
+          "b": "V"
+        },
+        {
+          "a": "w",
+          "b": "W"
+        },
+        {
+          "a": "x",
+          "b": "X"
+        },
+        {
+          "a": "y",
+          "b": "Y"
+        },
+        {
+          "a": "z",
+          "b": "Z"
+        }
+      ],
+      "shuffle": true
+    }
+  ],
+  "game_policy": {
+    "strict_to_lesson": true,
+    "immediate_feedback": true,
+    "shuffle_where_possible": true,
+    "audio_replay": true
+  }
+}

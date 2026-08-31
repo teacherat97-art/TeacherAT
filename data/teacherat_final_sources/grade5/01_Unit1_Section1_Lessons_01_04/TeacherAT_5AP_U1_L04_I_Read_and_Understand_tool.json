@@ -1,0 +1,320 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "curriculum": "Algerian Second Generation",
+  "term": 1,
+  "unit_id": "u1",
+  "unit_order": 1,
+  "unit_title_en": "Jobs, Occupations and Hobbies",
+  "unit_title_ar": "المهن والوظائف والهوايات",
+  "sequence_title_en": "Sequence One",
+  "interface_language": "ar",
+  "target_language": "en",
+  "lesson_id": "u1_l4",
+  "lesson_order": 4,
+  "lesson_title_en": "I Read and Understand",
+  "lesson_title_ar": "أقرأ وأفهم",
+  "source": {
+    "type": "official_textbook",
+    "pages": [
+      17,
+      18
+    ]
+  },
+  "content_boundaries": {
+    "starts_at": "4 — I Read and Understand",
+    "ends_at": "Task Six — Order the boxes to get a correct sentence.",
+    "final_target_sentence": "My father is a journalist at a TV station."
+  },
+  "objectives_ar": [
+    "يقرأ التلميذ نصًا قصيرًا عن Karim the Carpenter ويفهم معلوماته الأساسية.",
+    "يستخرج من النص صلة القرابة والعمر والمهنة ومكان العمل وما يصنعه الشخص.",
+    "يميز بين what و where في الأسئلة.",
+    "يجيب عن أسئلة حول المهنة ومكان العمل.",
+    "يرتب كلمات مبعثرة لتكوين جملة صحيحة عن المهنة ومكان العمل.",
+    "يكشف الأخطاء في نص قصير بالرجوع إلى معلومات النص الأصلي."
+  ],
+  "reading": {
+    "title_en": "Karim the Carpenter",
+    "text_en": "Karim is my uncle. He is 37 years old. He is a carpenter. He makes beautiful tables and chairs. He works in a workshop. He loves his job.",
+    "audio": {
+      "enabled": true,
+      "mode": "tts",
+      "text_en": "Karim is my uncle. He is thirty-seven years old. He is a carpenter. He makes beautiful tables and chairs. He works in a workshop. He loves his job.",
+      "lang": "en-GB",
+      "rate": 0.8,
+      "show_play_button": true
+    }
+  },
+  "vocabulary": [
+    {
+      "id": "u1_l4_v01",
+      "word_en": "carpenter",
+      "meaning_ar": "نجّار",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "carpenter",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l4_v02",
+      "word_en": "workshop",
+      "meaning_ar": "ورشة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "workshop",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l4_v03",
+      "word_en": "table",
+      "meaning_ar": "طاولة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "table",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l4_v04",
+      "word_en": "chair",
+      "meaning_ar": "كرسي",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "chair",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l4_v05",
+      "word_en": "make",
+      "meaning_ar": "يصنع",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "make",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l4_v06",
+      "word_en": "works",
+      "meaning_ar": "يعمل",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "works",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l4_v07",
+      "word_en": "job",
+      "meaning_ar": "عمل / وظيفة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "job",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l4_v08",
+      "word_en": "age",
+      "meaning_ar": "العمر",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "age",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    }
+  ],
+  "structures": [
+    {
+      "en": "What's your job?",
+      "ar": "ما مهنتك؟"
+    },
+    {
+      "en": "I am a carpenter.",
+      "ar": "أنا نجار."
+    },
+    {
+      "en": "What do you make?",
+      "ar": "ماذا تصنع؟"
+    },
+    {
+      "en": "I make tables and chairs.",
+      "ar": "أصنع طاولات وكراسي."
+    },
+    {
+      "en": "Where do you work?",
+      "ar": "أين تعمل؟"
+    },
+    {
+      "en": "I work in a workshop.",
+      "ar": "أعمل في ورشة."
+    },
+    {
+      "en": "What is your father's job?",
+      "ar": "ما مهنة والدك؟"
+    },
+    {
+      "en": "Where does he work?",
+      "ar": "أين يعمل؟"
+    }
+  ],
+  "grammar_focus": [
+    {
+      "point": "what",
+      "rule_ar": "What تسأل عن الشيء أو المهنة.",
+      "examples": [
+        "What's your job?",
+        "What do you make?",
+        "What is your father's job?"
+      ]
+    },
+    {
+      "point": "where",
+      "rule_ar": "Where تسأل عن المكان.",
+      "examples": [
+        "Where do you work?",
+        "Where does he work?"
+      ]
+    },
+    {
+      "point": "work_in_at",
+      "rule_ar": "يستعمل الكتاب in أو at مع مكان العمل حسب التركيب المعروض.",
+      "examples": [
+        "I work in a workshop.",
+        "He works at a TV station."
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task1",
+      "type": "reading_mcq",
+      "prompt_en": "Read the text and circle the correct answer.",
+      "items": [
+        {
+          "question_en": "Karim is:",
+          "options": [
+            "a mechanic",
+            "a carpenter",
+            "a builder"
+          ],
+          "answer": "a carpenter"
+        }
+      ]
+    },
+    {
+      "id": "task2",
+      "type": "information_table",
+      "prompt_en": "Read the text and complete the table.",
+      "fields": [
+        "Family relation",
+        "Age",
+        "Job",
+        "Workplace"
+      ],
+      "answers": {
+        "Family relation": "uncle",
+        "Age": "37",
+        "Job": "carpenter",
+        "Workplace": "workshop"
+      }
+    },
+    {
+      "id": "task3",
+      "type": "spot_mistakes",
+      "prompt_en": "Read the text about Karim again and find the mistakes.",
+      "wrong_text": "Karim is a painter. He works in a garage. He makes books. He hates his job.",
+      "corrections": [
+        [
+          "painter",
+          "carpenter"
+        ],
+        [
+          "garage",
+          "workshop"
+        ],
+        [
+          "books",
+          "tables and chairs"
+        ],
+        [
+          "hates",
+          "loves"
+        ]
+      ]
+    },
+    {
+      "id": "task4",
+      "type": "dialogue_completion",
+      "questions": [
+        "What's your job?",
+        "What do you make?",
+        "Where do you work?"
+      ],
+      "answers": [
+        "I am a carpenter.",
+        "I make tables and chairs.",
+        "I work in a workshop."
+      ]
+    },
+    {
+      "id": "task5",
+      "type": "what_where",
+      "prompt_en": "Complete with what or where.",
+      "items": [
+        {
+          "sentence": "_____ is your father's job?",
+          "answer": "What"
+        },
+        {
+          "sentence": "_____ does he work?",
+          "answer": "Where"
+        }
+      ]
+    },
+    {
+      "id": "task6",
+      "type": "sentence_order",
+      "prompt_en": "Order the boxes to get a correct sentence.",
+      "tokens": [
+        "My father",
+        "is",
+        "a journalist",
+        "at",
+        "a TV station",
+        "."
+      ],
+      "answer": "My father is a journalist at a TV station."
+    }
+  ],
+  "games_link": "games/TeacherAT_5AP_U1_L04_I_Read_and_Understand_games.json"
+}

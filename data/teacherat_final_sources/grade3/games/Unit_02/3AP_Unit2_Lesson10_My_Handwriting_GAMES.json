@@ -1,0 +1,193 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u2",
+  "lesson_id": "u2_l10",
+  "lesson_title_en": "My Handwriting – b, h, k, m",
+  "games": [
+    {
+      "game_id": "u2_l10_game_001",
+      "type": "case_match",
+      "title_ar": "الصغير والكبير",
+      "pairs": [
+        {
+          "left": "b",
+          "right": "B"
+        },
+        {
+          "left": "h",
+          "right": "H"
+        },
+        {
+          "left": "k",
+          "right": "K"
+        },
+        {
+          "left": "m",
+          "right": "M"
+        }
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u2_l10_game_002",
+      "type": "letter_hunt",
+      "title_ar": "ابحث عن الحرف",
+      "rounds": [
+        {
+          "target": "b",
+          "items": [
+            "d",
+            "b",
+            "p",
+            "h"
+          ],
+          "answer": "b"
+        },
+        {
+          "target": "h",
+          "items": [
+            "n",
+            "k",
+            "h",
+            "m"
+          ],
+          "answer": "h"
+        },
+        {
+          "target": "k",
+          "items": [
+            "h",
+            "x",
+            "k",
+            "m"
+          ],
+          "answer": "k"
+        },
+        {
+          "target": "m",
+          "items": [
+            "w",
+            "n",
+            "m",
+            "h"
+          ],
+          "answer": "m"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l10_game_003",
+      "type": "visual_trace",
+      "title_ar": "تتبّع الحرف",
+      "letters": [
+        "b",
+        "h",
+        "k",
+        "m",
+        "B",
+        "H",
+        "K",
+        "M"
+      ],
+      "interaction": "finger_or_pointer_path",
+      "score_rule": "completion"
+    },
+    {
+      "game_id": "u2_l10_game_004",
+      "type": "case_sort",
+      "title_ar": "صغير أم كبير؟",
+      "buckets": [
+        "small",
+        "BIG"
+      ],
+      "items": [
+        "b",
+        "H",
+        "m",
+        "K",
+        "B",
+        "h",
+        "M",
+        "k"
+      ],
+      "answers": {
+        "b": "small",
+        "H": "BIG",
+        "m": "small",
+        "K": "BIG",
+        "B": "BIG",
+        "h": "small",
+        "M": "BIG",
+        "k": "small"
+      }
+    },
+    {
+      "game_id": "u2_l10_game_005",
+      "type": "copy_pattern",
+      "title_ar": "أكمل نمط الحروف",
+      "rounds": [
+        {
+          "pattern": [
+            "b",
+            "b",
+            "?"
+          ],
+          "options": [
+            "b",
+            "h",
+            "B"
+          ],
+          "answer": "b"
+        },
+        {
+          "pattern": [
+            "h",
+            "h",
+            "?"
+          ],
+          "options": [
+            "k",
+            "H",
+            "h"
+          ],
+          "answer": "h"
+        },
+        {
+          "pattern": [
+            "K",
+            "K",
+            "?"
+          ],
+          "options": [
+            "K",
+            "k",
+            "M"
+          ],
+          "answer": "K"
+        },
+        {
+          "pattern": [
+            "M",
+            "M",
+            "?"
+          ],
+          "options": [
+            "m",
+            "H",
+            "M"
+          ],
+          "answer": "M"
+        }
+      ]
+    }
+  ],
+  "game_policy": {
+    "handwriting_simulation": true,
+    "use_only_target_letters": true,
+    "immediate_feedback": true,
+    "shuffle_where_possible": true,
+    "note_ar": "الألعاب تحاكي أهداف handwriting ولا تستبدل التدريب الحقيقي بالقلم والورق."
+  }
+}

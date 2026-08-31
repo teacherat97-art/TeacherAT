@@ -1,0 +1,555 @@
+{
+  "schema_version": "teacherat_interactive_lesson_v3",
+  "grade_id": "4AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "preliminary",
+  "unit_order": 0,
+  "unit_title_en": "Pre-sequence",
+  "unit_title_ar": "الدروس التمهيدية",
+  "lessons": [
+    {
+      "lesson_id": "pre_l4",
+      "lesson_order": 4,
+      "lesson_title_en": "Numbers 1–30",
+      "lesson_title_ar": "الأعداد من 1 إلى 30",
+      "source": {
+        "type": "official_textbook",
+        "pages": [
+          8,
+          9,
+          10
+        ]
+      },
+      "objectives_ar": [
+        "يقرأ التلميذ الأعداد من 1 إلى 30 بالإنجليزية.",
+        "يربط الشكل الرقمي للاسم بصيغته المكتوبة.",
+        "يكتب أسماء الأعداد الأساسية من one إلى thirty.",
+        "يميّز بناء الأعداد من 21 إلى 29 باستعمال twenty- + الرقم.",
+        "يعيد ترتيب حروف أسماء بعض الأعداد لتكوين الكلمة الصحيحة.",
+        "يستعمل الأعداد في عمليات جمع بسيطة للمراجعة."
+      ],
+      "core_explanation": [
+        {
+          "en": "1–10: one, two, three … ten",
+          "ar": "مراجعة الأعداد الأساسية من 1 إلى 10."
+        },
+        {
+          "en": "11–19: eleven, twelve, thirteen … nineteen",
+          "ar": "مراجعة أسماء الأعداد من 11 إلى 19."
+        },
+        {
+          "en": "20 = twenty",
+          "ar": "العدد عشرون."
+        },
+        {
+          "en": "21–29 = twenty-one … twenty-nine",
+          "ar": "تُبنى الأعداد من 21 إلى 29 باستعمال twenty ثم الرقم مع شرطة في الكتابة."
+        },
+        {
+          "en": "30 = thirty",
+          "ar": "العدد ثلاثون."
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "num_01",
+          "key": "1",
+          "word_en": "one",
+          "meaning_ar": "1",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "one",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "1 = one"
+        },
+        {
+          "id": "num_02",
+          "key": "2",
+          "word_en": "two",
+          "meaning_ar": "2",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "two",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "2 = two"
+        },
+        {
+          "id": "num_03",
+          "key": "3",
+          "word_en": "three",
+          "meaning_ar": "3",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "three",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "3 = three"
+        },
+        {
+          "id": "num_04",
+          "key": "4",
+          "word_en": "four",
+          "meaning_ar": "4",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "four",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "4 = four"
+        },
+        {
+          "id": "num_05",
+          "key": "5",
+          "word_en": "five",
+          "meaning_ar": "5",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "five",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "5 = five"
+        },
+        {
+          "id": "num_06",
+          "key": "6",
+          "word_en": "six",
+          "meaning_ar": "6",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "six",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "6 = six"
+        },
+        {
+          "id": "num_07",
+          "key": "7",
+          "word_en": "seven",
+          "meaning_ar": "7",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "seven",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "7 = seven"
+        },
+        {
+          "id": "num_08",
+          "key": "8",
+          "word_en": "eight",
+          "meaning_ar": "8",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "eight",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "8 = eight"
+        },
+        {
+          "id": "num_09",
+          "key": "9",
+          "word_en": "nine",
+          "meaning_ar": "9",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "nine",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "9 = nine"
+        },
+        {
+          "id": "num_10",
+          "key": "10",
+          "word_en": "ten",
+          "meaning_ar": "10",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "ten",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "10 = ten"
+        },
+        {
+          "id": "num_11",
+          "key": "11",
+          "word_en": "eleven",
+          "meaning_ar": "11",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "eleven",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "11 = eleven"
+        },
+        {
+          "id": "num_12",
+          "key": "12",
+          "word_en": "twelve",
+          "meaning_ar": "12",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "twelve",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "12 = twelve"
+        },
+        {
+          "id": "num_13",
+          "key": "13",
+          "word_en": "thirteen",
+          "meaning_ar": "13",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "thirteen",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "13 = thirteen"
+        },
+        {
+          "id": "num_14",
+          "key": "14",
+          "word_en": "fourteen",
+          "meaning_ar": "14",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "fourteen",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "14 = fourteen"
+        },
+        {
+          "id": "num_15",
+          "key": "15",
+          "word_en": "fifteen",
+          "meaning_ar": "15",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "fifteen",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "15 = fifteen"
+        },
+        {
+          "id": "num_16",
+          "key": "16",
+          "word_en": "sixteen",
+          "meaning_ar": "16",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "sixteen",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "16 = sixteen"
+        },
+        {
+          "id": "num_17",
+          "key": "17",
+          "word_en": "seventeen",
+          "meaning_ar": "17",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "seventeen",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "17 = seventeen"
+        },
+        {
+          "id": "num_18",
+          "key": "18",
+          "word_en": "eighteen",
+          "meaning_ar": "18",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "eighteen",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "18 = eighteen"
+        },
+        {
+          "id": "num_19",
+          "key": "19",
+          "word_en": "nineteen",
+          "meaning_ar": "19",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "nineteen",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "19 = nineteen"
+        },
+        {
+          "id": "num_20",
+          "key": "20",
+          "word_en": "twenty",
+          "meaning_ar": "20",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "twenty",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "20 = twenty"
+        },
+        {
+          "id": "num_21",
+          "key": "21",
+          "word_en": "twenty-one",
+          "meaning_ar": "21",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "twenty-one",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "21 = twenty-one"
+        },
+        {
+          "id": "num_22",
+          "key": "22",
+          "word_en": "twenty-two",
+          "meaning_ar": "22",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "twenty-two",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "22 = twenty-two"
+        },
+        {
+          "id": "num_23",
+          "key": "23",
+          "word_en": "twenty-three",
+          "meaning_ar": "23",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "twenty-three",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "23 = twenty-three"
+        },
+        {
+          "id": "num_24",
+          "key": "24",
+          "word_en": "twenty-four",
+          "meaning_ar": "24",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "twenty-four",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "24 = twenty-four"
+        },
+        {
+          "id": "num_25",
+          "key": "25",
+          "word_en": "twenty-five",
+          "meaning_ar": "25",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "twenty-five",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "25 = twenty-five"
+        },
+        {
+          "id": "num_26",
+          "key": "26",
+          "word_en": "twenty-six",
+          "meaning_ar": "26",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "twenty-six",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "26 = twenty-six"
+        },
+        {
+          "id": "num_27",
+          "key": "27",
+          "word_en": "twenty-seven",
+          "meaning_ar": "27",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "twenty-seven",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "27 = twenty-seven"
+        },
+        {
+          "id": "num_28",
+          "key": "28",
+          "word_en": "twenty-eight",
+          "meaning_ar": "28",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "twenty-eight",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "28 = twenty-eight"
+        },
+        {
+          "id": "num_29",
+          "key": "29",
+          "word_en": "twenty-nine",
+          "meaning_ar": "29",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "twenty-nine",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "29 = twenty-nine"
+        },
+        {
+          "id": "num_30",
+          "key": "30",
+          "word_en": "thirty",
+          "meaning_ar": "30",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "thirty",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "30 = thirty"
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dialogue_01",
+          "lines": [
+            {
+              "speaker": "Teacher",
+              "text_en": "What number is this?"
+            },
+            {
+              "speaker": "Pupil",
+              "text_en": "It is twenty-six."
+            }
+          ]
+        }
+      ],
+      "exercises": {
+        "types": [
+          "number_word_match",
+          "multiple_choice",
+          "unscramble",
+          "write_the_number",
+          "simple_addition",
+          "listen_and_choose"
+        ],
+        "notes_ar": "جميع الأنشطة تبقى ضمن 1–30؛ لا تُدخل أعدادًا أعلى من 30 كمحتوى أساسي."
+      },
+      "games": {
+        "enabled": true,
+        "recommended": [
+          "number_bingo",
+          "number_word_match",
+          "speed_choice",
+          "unscramble_race",
+          "listen_and_catch"
+        ]
+      },
+      "quiz": {
+        "enabled": true,
+        "question_count": 12,
+        "pass_score_percent": 70
+      },
+      "audio_policy": {
+        "rule": "Any listening activity must render an enabled play button.",
+        "fallback": "browser_tts",
+        "lang": "en-US",
+        "rate": 0.85
+      }
+    }
+  ]
+}

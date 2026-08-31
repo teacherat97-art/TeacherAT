@@ -1,0 +1,26 @@
+{
+  "scope": "middle_school_integration_only",
+  "source_files": {
+    "1MS": "TeacherAT_1AM_FINAL_VALIDATED.json",
+    "2MS": "TeacherAT_2AM_FINAL_VALIDATED.json",
+    "3MS": "TeacherAT_3AM_FINAL_VALIDATED.json"
+  },
+  "integrated": {
+    "1MS": {
+      "lessons": 32,
+      "games": 231,
+      "catalog_key": "middle1"
+    },
+    "2MS": {
+      "lessons": 34,
+      "games": 200,
+      "catalog_key": "middle2"
+    },
+    "3MS": {
+      "lessons": 25,
+      "games": 154,
+      "catalog_key": "middle3"
+    }
+  },
+  "untouched_primary": true
+}

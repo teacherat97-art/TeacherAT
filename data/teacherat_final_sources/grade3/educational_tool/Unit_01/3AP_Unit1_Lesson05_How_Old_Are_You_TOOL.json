@@ -1,0 +1,386 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 1,
+  "unit": {
+    "unit_id": "u1",
+    "unit_order": 1,
+    "title_en": "Me, My Family and My Friends",
+    "title_ar": "أنا، عائلتي وأصدقائي"
+  },
+  "lesson": {
+    "lesson_id": "u1_l5",
+    "lesson_order": 5,
+    "title_en": "How Old Are You?",
+    "title_ar": "كم عمرك؟",
+    "source": {
+      "type": "official_textbook",
+      "page": 20,
+      "verified_from_uploaded_page": true
+    }
+  },
+  "objectives_ar": [
+    "يسأل التلميذ عن العمر باستعمال: How old are you?",
+    "يجيب عن العمر باستعمال: I'm + number.",
+    "يفهم نموذجَي الكتاب: I'm 6. و I'm 8.",
+    "يرتب كلمات السؤال ترتيبًا صحيحًا ويختار جواب العمر المناسب."
+  ],
+  "core_language": {
+    "question": {
+      "sentence_en": "How old are you?",
+      "meaning_ar": "كم عمرك؟"
+    },
+    "answer_pattern": {
+      "sentence_en": "I'm + number.",
+      "meaning_ar": "أنا عمري ..."
+    },
+    "book_examples": [
+      "I'm 6.",
+      "I'm 8."
+    ]
+  },
+  "audio_items": [
+    {
+      "id": "u1_l5_audio_001",
+      "text_en": "How old are you?",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "How old are you?",
+        "lang": "en-US",
+        "rate": 0.85,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l5_audio_002",
+      "text_en": "I'm six.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "I'm six.",
+        "lang": "en-US",
+        "rate": 0.85,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l5_audio_003",
+      "text_en": "I'm eight.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "I'm eight.",
+        "lang": "en-US",
+        "rate": 0.85,
+        "show_play_button": true
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "u1_l5_dialogue_001",
+      "turns": [
+        {
+          "speaker": "A",
+          "text_en": "How old are you?"
+        },
+        {
+          "speaker": "B",
+          "text_en": "I'm 6."
+        }
+      ]
+    },
+    {
+      "id": "u1_l5_dialogue_002",
+      "turns": [
+        {
+          "speaker": "A",
+          "text_en": "How old are you?"
+        },
+        {
+          "speaker": "B",
+          "text_en": "I'm 8."
+        }
+      ]
+    }
+  ],
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "learn",
+      "title_ar": "اسأل عن العمر"
+    },
+    {
+      "stage": 2,
+      "type": "model",
+      "title_ar": "أجب عن العمر",
+      "show_audio_button": true
+    },
+    {
+      "stage": 3,
+      "type": "dialogue",
+      "title_ar": "استمع إلى الحوار",
+      "audio_required": true
+    },
+    {
+      "stage": 4,
+      "type": "practice",
+      "title_ar": "تدرّب"
+    },
+    {
+      "stage": 5,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "u1_l5_mcq_001",
+        "question_ar": "كيف نسأل عن العمر؟",
+        "options": [
+          "How old are you?",
+          "How are you?",
+          "What's your name?"
+        ],
+        "answer": "How old are you?",
+        "points": 1
+      },
+      {
+        "id": "u1_l5_mcq_002",
+        "question_ar": "اختر جوابًا مناسبًا: How old are you?",
+        "options": [
+          "I'm 8.",
+          "I'm fine.",
+          "I'm Lina."
+        ],
+        "answer": "I'm 8.",
+        "points": 1
+      },
+      {
+        "id": "u1_l5_mcq_003",
+        "question_ar": "أي جملة تتحدث عن العمر؟",
+        "options": [
+          "I'm 6.",
+          "I'm sad.",
+          "My name is Lina."
+        ],
+        "answer": "I'm 6.",
+        "points": 1
+      }
+    ],
+    "matching": [
+      {
+        "id": "u1_l5_match_001",
+        "instruction_ar": "طابق السؤال بالإجابة المناسبة.",
+        "interaction": "two_column_click_match",
+        "left": [
+          {
+            "id": "q_age",
+            "text": "How old are you?"
+          },
+          {
+            "id": "q_name",
+            "text": "What's your name?"
+          },
+          {
+            "id": "q_state",
+            "text": "How are you?"
+          }
+        ],
+        "right": [
+          {
+            "id": "a_age",
+            "text": "I'm 8."
+          },
+          {
+            "id": "a_name",
+            "text": "I'm Lina."
+          },
+          {
+            "id": "a_state",
+            "text": "I'm fine."
+          }
+        ],
+        "pairs": [
+          {
+            "left_id": "q_age",
+            "right_id": "a_age"
+          },
+          {
+            "left_id": "q_name",
+            "right_id": "a_name"
+          },
+          {
+            "left_id": "q_state",
+            "right_id": "a_state"
+          }
+        ],
+        "shuffle_right": true,
+        "draw_lines": true,
+        "lock_correct_pair": true
+      }
+    ],
+    "sentence_order": [
+      {
+        "id": "u1_l5_order_001",
+        "instruction_ar": "رتب كلمات السؤال.",
+        "tokens": [
+          "old",
+          "are",
+          "How",
+          "you",
+          "?"
+        ],
+        "answer": [
+          "How",
+          "old",
+          "are",
+          "you",
+          "?"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u1_l5_order_002",
+        "instruction_ar": "رتب كلمات الإجابة.",
+        "tokens": [
+          "8.",
+          "I'm"
+        ],
+        "answer": [
+          "I'm",
+          "8."
+        ],
+        "points": 1
+      }
+    ],
+    "fill_blanks": [
+      {
+        "id": "u1_l5_fill_001",
+        "instruction_ar": "أكمل السؤال.",
+        "sentence_en": "How ___ are you?",
+        "answer": "old",
+        "accepted_answers": [
+          "old",
+          "Old"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u1_l5_fill_002",
+        "instruction_ar": "أكمل جواب الكتاب.",
+        "sentence_en": "I'm ___.",
+        "hint_ar": "ثمانية",
+        "answer": "8",
+        "accepted_answers": [
+          "8",
+          "eight",
+          "Eight"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u1_l5_fill_003",
+        "instruction_ar": "أكمل جواب الكتاب.",
+        "sentence_en": "I'm ___.",
+        "hint_ar": "ستة",
+        "answer": "6",
+        "accepted_answers": [
+          "6",
+          "six",
+          "Six"
+        ],
+        "points": 1
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "u1_l5_listen_001",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر السؤال.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "How old are you?",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "How old are you?",
+          "How are you?",
+          "What's your name?"
+        ],
+        "answer": "How old are you?",
+        "points": 1
+      },
+      {
+        "id": "u1_l5_listen_002",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر العمر.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "I'm six.",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "6",
+          "8",
+          "9"
+        ],
+        "answer": "6",
+        "points": 1
+      },
+      {
+        "id": "u1_l5_listen_003",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر العمر.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "I'm eight.",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "7",
+          "8",
+          "10"
+        ],
+        "answer": "8",
+        "points": 1
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u1_l5_quiz_001",
+    "title_ar": "اختبر نفسك – How Old Are You?",
+    "question_count": 10,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "sources": [
+      "multiple_choice",
+      "matching",
+      "sentence_order",
+      "fill_blanks",
+      "listen_and_choose"
+    ],
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "audio_policy": {
+    "enabled": true,
+    "rule": "أي نشاط استماع يجب أن يحتوي زر تشغيل صوت فعّال.",
+    "fallback": "browser_tts",
+    "lang": "en-US",
+    "allow_replay": true
+  },
+  "curriculum_guard": {
+    "note_ar": "الأرقام 1–10 تُدرّس تفصيليًا في Lesson 6 Numbers؛ هنا تُستعمل الأرقام لخدمة سؤال العمر دون تحويل الدرس إلى درس أرقام."
+  }
+}

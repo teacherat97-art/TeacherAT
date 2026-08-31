@@ -1,0 +1,95 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 3,
+  "unit_id": "u3",
+  "unit_order": 3,
+  "unit_title_en": "Holidays and Travelling",
+  "unit_title_ar": "العطل والسفر",
+  "section_id": "u3_s1",
+  "section_order": 1,
+  "section_title_en": "Holidays",
+  "section_title_ar": "العطل",
+  "lesson_id": "u3_s1_l6",
+  "lesson_order_in_section": 6,
+  "lesson_title_en": "I Learn and Enjoy",
+  "games": [
+    {
+      "game_id": "u3_s1_l6_game_001",
+      "type": "crossword_words",
+      "title_ar": "فصول السنة",
+      "answers": [
+        "autumn",
+        "winter",
+        "spring",
+        "summer"
+      ]
+    },
+    {
+      "game_id": "u3_s1_l6_game_002",
+      "type": "weather_match",
+      "title_ar": "طابق حالة الطقس",
+      "items": [
+        "windy",
+        "rainy",
+        "snowy",
+        "sunny"
+      ]
+    },
+    {
+      "game_id": "u3_s1_l6_game_003",
+      "type": "missing_letters",
+      "title_ar": "أكمل الحروف",
+      "questions": [
+        {
+          "masked": "w...ater",
+          "answer": "water"
+        },
+        {
+          "masked": "...ournalist",
+          "answer": "journalist"
+        },
+        {
+          "masked": "Bri...e",
+          "answer": "bridge"
+        },
+        {
+          "masked": "...eans",
+          "answer": "jeans"
+        },
+        {
+          "masked": "Swimmin...",
+          "answer": "swimming"
+        },
+        {
+          "masked": "...inter",
+          "answer": "winter"
+        }
+      ]
+    },
+    {
+      "game_id": "u3_s1_l6_game_004",
+      "type": "season_weather_sort",
+      "title_ar": "الفصل والطقس",
+      "pairs": [
+        [
+          "winter",
+          "snowy"
+        ],
+        [
+          "summer",
+          "sunny"
+        ],
+        [
+          "autumn",
+          "windy"
+        ],
+        [
+          "spring",
+          "mild"
+        ]
+      ]
+    }
+  ]
+}

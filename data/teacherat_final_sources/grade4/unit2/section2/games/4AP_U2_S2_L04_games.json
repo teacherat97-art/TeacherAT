@@ -1,0 +1,85 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Two",
+  "unit": "Unit 2",
+  "section": "Section Two",
+  "section_title": "Mapping",
+  "theme": "School",
+  "language": "English",
+  "design_principle": "Each lesson must independently power both the educational tool and the educational games.",
+  "pedagogical_rule": "Preserve the textbook learning objectives and core language, but generate original teaching and game activities rather than copying the page verbatim.",
+  "lesson_number": 4,
+  "lesson_title": "I Read and Do – School Locations",
+  "purpose": "Educational games content definition",
+  "learning_targets": [
+    "Read a short dialogue about places in a school.",
+    "Understand and answer simple location questions.",
+    "Use there is / there is not to confirm the presence of a school place.",
+    "Use next to, on the left of and behind to describe school locations.",
+    "Locate school places on a simple map from written clues."
+  ],
+  "allowed_vocabulary": [
+    "canteen",
+    "library",
+    "computer room",
+    "classroom",
+    "staffroom",
+    "school"
+  ],
+  "allowed_language_focus": [
+    "There is ...",
+    "There is not ...",
+    "next to",
+    "on the left of",
+    "behind"
+  ],
+  "allowed_model_language": [
+    "Is there a canteen in your school? Yes, there is.",
+    "Where is the canteen? It is on the left of the library.",
+    "Is there a computer room? Yes, there is.",
+    "The computer room is next to my classroom.",
+    "The library is on the left of the staffroom."
+  ],
+  "games": [
+    {
+      "type": "reading_true_false",
+      "title": "Read the School Clues",
+      "instruction": "Read short school statements and choose true or false."
+    },
+    {
+      "type": "map_from_clues",
+      "title": "Place It on the Map",
+      "instruction": "Use written clues to locate school places."
+    },
+    {
+      "type": "there_is_choice",
+      "title": "Is There...?",
+      "instruction": "Choose the correct Yes/No answer from the school map."
+    },
+    {
+      "type": "location_completion",
+      "title": "Complete the Location",
+      "instruction": "Complete sentences with next to, on the left of or behind."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "recognition and direct matching",
+    "medium": "completion, sorting, true/false or controlled sentence building",
+    "hard": "map reasoning, reading comprehension or full sentence construction"
+  },
+  "generation_rules": [
+    "Use this lesson's declared content plus only previously learned prerequisite language.",
+    "Do not introduce future core content.",
+    "Use original items rather than reproducing the textbook tasks verbatim.",
+    "For handwriting, games reinforce spelling, order and recognition; actual handwriting remains part of the educational tool."
+  ],
+  "constraints": [
+    "Do not introduce core vocabulary or grammar from later lessons.",
+    "Keep examples short, concrete and suitable for Algerian 4AP learners.",
+    "Use school-based contexts whenever possible.",
+    "All game items must have one clear expected answer.",
+    "Give immediate corrective feedback after wrong answers.",
+    "Avoid audio-only dependence; phonics tasks should also be usable through text and teacher-led pronunciation."
+  ]
+}

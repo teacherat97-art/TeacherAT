@@ -1,0 +1,486 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 2,
+  "unit": {
+    "unit_id": "u3",
+    "unit_order": 3,
+    "title_en": "My Home",
+    "title_ar": "منزلي"
+  },
+  "lesson": {
+    "lesson_id": "u3_l4",
+    "lesson_order": 4,
+    "title_en": "My Phonics",
+    "title_ar": "الصوتيات",
+    "source": {
+      "type": "official_textbook",
+      "pages": [
+        58
+      ],
+      "verified_from_uploaded_page": true
+    }
+  },
+  "objectives_ar": [
+    "يقرأ التلميذ الكلمات الواردة في صفحة My Phonics وينطقها نطقاً واضحاً.",
+    "يربط الكلمة بالصورة والصوت.",
+    "يميز سمعياً بين الكلمات المتقاربة.",
+    "يتدرب على أنماط الأصوات الظاهرة في كلمات الدرس دون إضافة قائمة كلمات خارج الصفحة."
+  ],
+  "words": [
+    {
+      "word": "bin",
+      "sound_focus": "short i",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "bin",
+        "lang": "en-GB",
+        "rate": 0.72,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "bed",
+      "sound_focus": "short e",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "bed",
+        "lang": "en-GB",
+        "rate": 0.72,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "pie",
+      "sound_focus": "long i",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "pie",
+        "lang": "en-GB",
+        "rate": 0.72,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "pen",
+      "sound_focus": "short e",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "pen",
+        "lang": "en-GB",
+        "rate": 0.72,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "bull",
+      "sound_focus": "short u /ʊ/",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "bull",
+        "lang": "en-GB",
+        "rate": 0.72,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "bear",
+      "sound_focus": "ear /eə/",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "bear",
+        "lang": "en-GB",
+        "rate": 0.72,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "pear",
+      "sound_focus": "ear /eə/",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "pear",
+        "lang": "en-GB",
+        "rate": 0.72,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "bee",
+      "sound_focus": "long e",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "bee",
+        "lang": "en-GB",
+        "rate": 0.72,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "red",
+      "sound_focus": "short e",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "red",
+        "lang": "en-GB",
+        "rate": 0.72,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    }
+  ],
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "listen_repeat",
+      "title_ar": "استمع وكرر",
+      "audio_required": true
+    },
+    {
+      "stage": 2,
+      "type": "picture_word_match",
+      "title_ar": "طابق الكلمة بالصورة"
+    },
+    {
+      "stage": 3,
+      "type": "listen_choose",
+      "title_ar": "استمع واختر",
+      "audio_required": true
+    },
+    {
+      "stage": 4,
+      "type": "sound_sort",
+      "title_ar": "صنف الكلمات حسب الصوت"
+    },
+    {
+      "stage": 5,
+      "type": "missing_letter",
+      "title_ar": "أكمل الحرف الناقص"
+    },
+    {
+      "stage": 6,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "picture_word_match": {
+      "interaction": "two_column_click_match",
+      "words": [
+        "bin",
+        "bed",
+        "pie",
+        "pen",
+        "bull",
+        "bear",
+        "pear",
+        "bee",
+        "red"
+      ],
+      "pictures": [
+        "picture:bin",
+        "picture:bed",
+        "picture:pie",
+        "picture:pen",
+        "picture:bull",
+        "picture:bear",
+        "picture:pear",
+        "picture:bee",
+        "picture:red"
+      ],
+      "answers": {
+        "bin": "picture:bin",
+        "bed": "picture:bed",
+        "pie": "picture:pie",
+        "pen": "picture:pen",
+        "bull": "picture:bull",
+        "bear": "picture:bear",
+        "pear": "picture:pear",
+        "bee": "picture:bee",
+        "red": "picture:red"
+      },
+      "shuffle": true
+    },
+    "listen_choose": [
+      {
+        "id": "u3_l4_listen_001",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "bin",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "bin",
+          "bed",
+          "bee"
+        ],
+        "answer": "bin",
+        "points": 1
+      },
+      {
+        "id": "u3_l4_listen_002",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "bed",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "bed",
+          "red",
+          "bin"
+        ],
+        "answer": "bed",
+        "points": 1
+      },
+      {
+        "id": "u3_l4_listen_003",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "pie",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "pie",
+          "pear",
+          "pen"
+        ],
+        "answer": "pie",
+        "points": 1
+      },
+      {
+        "id": "u3_l4_listen_004",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "pen",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "pen",
+          "pear",
+          "pie"
+        ],
+        "answer": "pen",
+        "points": 1
+      },
+      {
+        "id": "u3_l4_listen_005",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "bull",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "bull",
+          "bear",
+          "bin"
+        ],
+        "answer": "bull",
+        "points": 1
+      },
+      {
+        "id": "u3_l4_listen_006",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "bear",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "bear",
+          "bee",
+          "bed"
+        ],
+        "answer": "bear",
+        "points": 1
+      },
+      {
+        "id": "u3_l4_listen_007",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "pear",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "pear",
+          "pie",
+          "pen"
+        ],
+        "answer": "pear",
+        "points": 1
+      },
+      {
+        "id": "u3_l4_listen_008",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "bee",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "bee",
+          "bear",
+          "bed"
+        ],
+        "answer": "bee",
+        "points": 1
+      },
+      {
+        "id": "u3_l4_listen_009",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "red",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "red",
+          "bed",
+          "bin"
+        ],
+        "answer": "red",
+        "points": 1
+      }
+    ],
+    "sound_sort": {
+      "groups": {
+        "short_e": [
+          "bed",
+          "pen",
+          "red"
+        ],
+        "ear_sound": [
+          "bear",
+          "pear"
+        ]
+      },
+      "instruction_ar": "اسحب الكلمات إلى المجموعة الصوتية المناسبة.",
+      "points_per_correct": 1
+    },
+    "missing_letter": [
+      {
+        "id": "u3_l4_missing_001",
+        "prompt": "b_n",
+        "answer": "i",
+        "word": "bin",
+        "points": 1
+      },
+      {
+        "id": "u3_l4_missing_002",
+        "prompt": "b_d",
+        "answer": "e",
+        "word": "bed",
+        "points": 1
+      },
+      {
+        "id": "u3_l4_missing_003",
+        "prompt": "p_n",
+        "answer": "e",
+        "word": "pen",
+        "points": 1
+      },
+      {
+        "id": "u3_l4_missing_004",
+        "prompt": "r_d",
+        "answer": "e",
+        "word": "red",
+        "points": 1
+      },
+      {
+        "id": "u3_l4_missing_005",
+        "prompt": "b_e",
+        "answer": "e",
+        "word": "bee",
+        "points": 1
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u3_l4_quiz_001",
+    "title_ar": "اختبر نفسك – My Phonics",
+    "question_count": 10,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "sources": [
+      "picture_word_match",
+      "listen_choose",
+      "sound_sort",
+      "missing_letter"
+    ],
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "audio_policy": {
+    "enabled": true,
+    "fallback": "browser_tts",
+    "lang": "en-GB",
+    "rate": 0.72,
+    "allow_replay": true,
+    "rule": "كل كلمة وكل سؤال استماع له زر صوت مستقل قابل لإعادة التشغيل."
+  },
+  "curriculum_guard": {
+    "strict_to_uploaded_textbook_content": true,
+    "allowed_words": [
+      "bin",
+      "bed",
+      "pie",
+      "pen",
+      "bull",
+      "bear",
+      "pear",
+      "bee",
+      "red"
+    ]
+  }
+}

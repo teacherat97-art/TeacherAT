@@ -1,0 +1,467 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 3,
+  "unit": {
+    "unit_id": "u6",
+    "unit_order": 6,
+    "title_en": "My Fancy Birthday",
+    "title_ar": "عيد ميلادي المميز"
+  },
+  "lesson": {
+    "lesson_id": "u6_l3",
+    "lesson_order": 3,
+    "title_en": "My Phonics",
+    "title_ar": "الصوتيات",
+    "source": {
+      "type": "official_textbook",
+      "verified_from_uploaded_page": true,
+      "page": 75
+    }
+  },
+  "objectives_ar": [
+    "يقرأ وينطق كلمات الدرس نطقًا صحيحًا.",
+    "يميز صوت حرف a القصير /æ/ وصوت حرف e القصير /e/ داخل الكلمات.",
+    "يربط الكلمة المكتوبة بالصورة المناسبة.",
+    "يصنف كلمات الدرس حسب الصوت.",
+    "يتدرّب على تهجئة الكلمات القصيرة."
+  ],
+  "phonics_focus": [
+    {
+      "letter": "a",
+      "sound": "/æ/",
+      "examples": [
+        "bag",
+        "hat",
+        "cat",
+        "pan",
+        "fat",
+        "ant"
+      ]
+    },
+    {
+      "letter": "e",
+      "sound": "/e/",
+      "examples": [
+        "red",
+        "pen",
+        "ten",
+        "bed",
+        "yet"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "red",
+      "ar": "أحمر",
+      "sound_group": "e",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "red",
+        "lang": "en-GB",
+        "rate": 0.72,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "pen",
+      "ar": "قلم",
+      "sound_group": "e",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "pen",
+        "lang": "en-GB",
+        "rate": 0.72,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "bag",
+      "ar": "حقيبة",
+      "sound_group": "a",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "bag",
+        "lang": "en-GB",
+        "rate": 0.72,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "ten",
+      "ar": "عشرة",
+      "sound_group": "e",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "ten",
+        "lang": "en-GB",
+        "rate": 0.72,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "hat",
+      "ar": "قبعة",
+      "sound_group": "a",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "hat",
+        "lang": "en-GB",
+        "rate": 0.72,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "cat",
+      "ar": "قطة",
+      "sound_group": "a",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "cat",
+        "lang": "en-GB",
+        "rate": 0.72,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "bed",
+      "ar": "سرير",
+      "sound_group": "e",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "bed",
+        "lang": "en-GB",
+        "rate": 0.72,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "pan",
+      "ar": "مقلاة",
+      "sound_group": "a",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "pan",
+        "lang": "en-GB",
+        "rate": 0.72,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "fat",
+      "ar": "سمين",
+      "sound_group": "a",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "fat",
+        "lang": "en-GB",
+        "rate": 0.72,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "yet",
+      "ar": "بعد / حتى الآن",
+      "sound_group": "e",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "yet",
+        "lang": "en-GB",
+        "rate": 0.72,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "ant",
+      "ar": "نملة",
+      "sound_group": "a",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "ant",
+        "lang": "en-GB",
+        "rate": 0.72,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    }
+  ],
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "listen_repeat",
+      "title_ar": "استمع وردد",
+      "items": [
+        "red",
+        "pen",
+        "bag",
+        "ten",
+        "hat",
+        "cat",
+        "bed",
+        "pan",
+        "fat",
+        "yet",
+        "ant"
+      ],
+      "audio_required": true
+    },
+    {
+      "stage": 2,
+      "type": "picture_word",
+      "title_ar": "انظر إلى الصورة واقرأ الكلمة"
+    },
+    {
+      "stage": 3,
+      "type": "sound_sort",
+      "title_ar": "صنّف الكلمات حسب الصوت",
+      "groups": [
+        "a /æ/",
+        "e /e/"
+      ]
+    },
+    {
+      "stage": 4,
+      "type": "listen_choose",
+      "title_ar": "استمع واختر الكلمة الصحيحة",
+      "audio_required": true
+    },
+    {
+      "stage": 5,
+      "type": "missing_letter",
+      "title_ar": "أكمل الحرف الناقص"
+    },
+    {
+      "stage": 6,
+      "type": "spell_word",
+      "title_ar": "رتب الحروف لتكوين الكلمة"
+    },
+    {
+      "stage": 7,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "sound_sort": {
+      "a": [
+        "bag",
+        "hat",
+        "cat",
+        "pan",
+        "fat",
+        "ant"
+      ],
+      "e": [
+        "red",
+        "pen",
+        "ten",
+        "bed",
+        "yet"
+      ]
+    },
+    "missing_letter": [
+      {
+        "prompt": "r_d",
+        "answer": "e"
+      },
+      {
+        "prompt": "p_n",
+        "answer": "e"
+      },
+      {
+        "prompt": "b_g",
+        "answer": "a"
+      },
+      {
+        "prompt": "t_n",
+        "answer": "e"
+      },
+      {
+        "prompt": "h_t",
+        "answer": "a"
+      },
+      {
+        "prompt": "c_t",
+        "answer": "a"
+      },
+      {
+        "prompt": "b_d",
+        "answer": "e"
+      },
+      {
+        "prompt": "p_n",
+        "answer": "a"
+      },
+      {
+        "prompt": "f_t",
+        "answer": "a"
+      },
+      {
+        "prompt": "y_t",
+        "answer": "e"
+      },
+      {
+        "prompt": "_nt",
+        "answer": "a"
+      }
+    ],
+    "spell": [
+      {
+        "letters": [
+          "t",
+          "a",
+          "c"
+        ],
+        "answer": "cat"
+      },
+      {
+        "letters": [
+          "n",
+          "e",
+          "p"
+        ],
+        "answer": "pen"
+      },
+      {
+        "letters": [
+          "t",
+          "a",
+          "h"
+        ],
+        "answer": "hat"
+      },
+      {
+        "letters": [
+          "d",
+          "e",
+          "b"
+        ],
+        "answer": "bed"
+      },
+      {
+        "letters": [
+          "t",
+          "n",
+          "a"
+        ],
+        "answer": "ant"
+      },
+      {
+        "letters": [
+          "d",
+          "e",
+          "r"
+        ],
+        "answer": "red"
+      }
+    ],
+    "minimal_choice": [
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "pen",
+          "lang": "en-GB",
+          "rate": 0.72,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "pen",
+          "pan"
+        ],
+        "answer": "pen"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "bed",
+          "lang": "en-GB",
+          "rate": 0.72,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "bed",
+          "bad"
+        ],
+        "answer": "bed"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "ten",
+          "lang": "en-GB",
+          "rate": 0.72,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "ten",
+          "tan"
+        ],
+        "answer": "ten"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "hat",
+          "lang": "en-GB",
+          "rate": 0.72,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "hat",
+          "het"
+        ],
+        "answer": "hat"
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u6_l3_quiz_001",
+    "question_count": 12,
+    "score_out_of": 12,
+    "passing_score": 7,
+    "randomize": true,
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "audio_policy": {
+    "enabled": true,
+    "fallback": "browser_tts",
+    "lang": "en-GB",
+    "rate": 0.72,
+    "allow_replay": true
+  },
+  "curriculum_guard": {
+    "strict_to_uploaded_textbook_content": true
+  }
+}

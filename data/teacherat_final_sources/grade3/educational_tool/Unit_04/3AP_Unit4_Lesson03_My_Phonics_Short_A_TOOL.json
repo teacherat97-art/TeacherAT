@@ -1,0 +1,368 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 2,
+  "unit": {
+    "unit_id": "u4",
+    "unit_order": 4,
+    "title_en": "My Playtime",
+    "title_ar": "وقت اللعب"
+  },
+  "lesson": {
+    "lesson_id": "u4_l3",
+    "lesson_order": 3,
+    "title_en": "My Phonics",
+    "title_ar": "الصوتيات",
+    "source": {
+      "type": "official_textbook",
+      "verified_from_uploaded_page": true
+    }
+  },
+  "phonics_focus": {
+    "sound": "/æ/",
+    "letter": "a",
+    "note_ar": "التدرب على صوت a القصير كما في cat و bat و man و hat و flat و black."
+  },
+  "core_words": [
+    {
+      "word": "cat",
+      "meaning_ar": "قطة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "cat",
+        "lang": "en-GB",
+        "rate": 0.7,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "bat",
+      "meaning_ar": "خفاش",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "bat",
+        "lang": "en-GB",
+        "rate": 0.7,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "flat",
+      "meaning_ar": "شقة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "flat",
+        "lang": "en-GB",
+        "rate": 0.7,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "man",
+      "meaning_ar": "رجل",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "man",
+        "lang": "en-GB",
+        "rate": 0.7,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "hat",
+      "meaning_ar": "قبعة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "hat",
+        "lang": "en-GB",
+        "rate": 0.7,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "black",
+      "meaning_ar": "أسود",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "black",
+        "lang": "en-GB",
+        "rate": 0.7,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    }
+  ],
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "listen_repeat",
+      "title_ar": "استمع وكرر",
+      "items": [
+        "cat",
+        "bat",
+        "flat",
+        "man",
+        "hat",
+        "black"
+      ]
+    },
+    {
+      "stage": 2,
+      "type": "picture_word_match",
+      "title_ar": "طابق الكلمة بالصورة"
+    },
+    {
+      "stage": 3,
+      "type": "find_sound",
+      "title_ar": "حدد صوت a القصير"
+    },
+    {
+      "stage": 4,
+      "type": "missing_letter",
+      "title_ar": "أكمل الحرف الناقص"
+    },
+    {
+      "stage": 5,
+      "type": "listen_choose",
+      "title_ar": "استمع واختر الكلمة",
+      "audio_required": true
+    },
+    {
+      "stage": 6,
+      "type": "sort",
+      "title_ar": "ميّز كلمات الصوت المستهدف"
+    },
+    {
+      "stage": 7,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "match": {
+      "pairs": [
+        [
+          "cat",
+          "picture:cat"
+        ],
+        [
+          "bat",
+          "picture:bat"
+        ],
+        [
+          "flat",
+          "picture:flat"
+        ],
+        [
+          "man",
+          "picture:man"
+        ],
+        [
+          "hat",
+          "picture:hat"
+        ],
+        [
+          "black",
+          "picture:black"
+        ]
+      ],
+      "shuffle": true,
+      "draw_lines": true
+    },
+    "missing_letter": [
+      {
+        "prompt": "c_t",
+        "answer": "a"
+      },
+      {
+        "prompt": "b_t",
+        "answer": "a"
+      },
+      {
+        "prompt": "fl_t",
+        "answer": "a"
+      },
+      {
+        "prompt": "m_n",
+        "answer": "a"
+      },
+      {
+        "prompt": "h_t",
+        "answer": "a"
+      },
+      {
+        "prompt": "bl_ck",
+        "answer": "a"
+      }
+    ],
+    "listen_choose": [
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "cat",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "cat",
+          "bat",
+          "flat"
+        ],
+        "answer": "cat",
+        "shuffle_options": true
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "bat",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "bat",
+          "cat",
+          "flat"
+        ],
+        "answer": "bat",
+        "shuffle_options": true
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "flat",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "flat",
+          "cat",
+          "bat"
+        ],
+        "answer": "flat",
+        "shuffle_options": true
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "man",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "man",
+          "cat",
+          "bat"
+        ],
+        "answer": "man",
+        "shuffle_options": true
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "hat",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "hat",
+          "cat",
+          "bat"
+        ],
+        "answer": "hat",
+        "shuffle_options": true
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "black",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "black",
+          "cat",
+          "bat"
+        ],
+        "answer": "black",
+        "shuffle_options": true
+      }
+    ],
+    "sound_identification": {
+      "instruction_ar": "اضغط على الحرف الذي يعطي الصوت /æ/ في الكلمة.",
+      "items": [
+        {
+          "word": "cat",
+          "answer": "a"
+        },
+        {
+          "word": "bat",
+          "answer": "a"
+        },
+        {
+          "word": "flat",
+          "answer": "a"
+        },
+        {
+          "word": "man",
+          "answer": "a"
+        },
+        {
+          "word": "hat",
+          "answer": "a"
+        },
+        {
+          "word": "black",
+          "answer": "a"
+        }
+      ]
+    }
+  },
+  "quiz": {
+    "question_count": 10,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "audio_policy": {
+    "enabled": true,
+    "fallback": "browser_tts",
+    "lang": "en-GB",
+    "allow_replay": true
+  },
+  "curriculum_guard": {
+    "strict_to_uploaded_textbook_content": true,
+    "avoid_unseen_vocabulary": true
+  }
+}

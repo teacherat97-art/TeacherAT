@@ -1,0 +1,110 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 3,
+  "unit_id": "u3",
+  "unit_order": 3,
+  "unit_title_en": "Holidays and Travelling",
+  "unit_title_ar": "العطل والسفر",
+  "section_id": "u3_s1",
+  "section_order": 1,
+  "section_title_en": "Holidays",
+  "section_title_ar": "العطل",
+  "lesson_id": "u3_s1_l4",
+  "lesson_order_in_section": 4,
+  "lesson_title_en": "I Read and Understand",
+  "games": [
+    {
+      "game_id": "u3_s1_l4_game_001",
+      "type": "yes_no_reading",
+      "title_ar": "صح أم خطأ",
+      "questions": [
+        {
+          "statement": "It is winter holidays.",
+          "answer": "No"
+        },
+        {
+          "statement": "It is hot and sunny.",
+          "answer": "Yes"
+        },
+        {
+          "statement": "They are going to Tipaza.",
+          "answer": "Yes"
+        },
+        {
+          "statement": "They love swimming.",
+          "answer": "Yes"
+        }
+      ]
+    },
+    {
+      "game_id": "u3_s1_l4_game_002",
+      "type": "reading_table",
+      "title_ar": "أكمل جدول الفهم",
+      "answers": {
+        "Season": "summer",
+        "Weather": "hot and sunny",
+        "Destination": "Tipaza",
+        "Activities": [
+          "swimming",
+          "building sandcastles"
+        ]
+      }
+    },
+    {
+      "game_id": "u3_s1_l4_game_003",
+      "type": "choose_correct_detail",
+      "title_ar": "اختر المعلومة الصحيحة",
+      "questions": [
+        {
+          "prompt": "Tipaza is a lovely ___ city.",
+          "options": [
+            "seaside",
+            "snowy",
+            "mountain"
+          ],
+          "answer": "seaside"
+        },
+        {
+          "prompt": "They build ___ on the beach.",
+          "options": [
+            "sandcastles",
+            "schools",
+            "roads"
+          ],
+          "answer": "sandcastles"
+        }
+      ]
+    },
+    {
+      "game_id": "u3_s1_l4_game_004",
+      "type": "sentence_rebuild",
+      "title_ar": "رتب الجملة",
+      "rounds": [
+        {
+          "tokens": [
+            "We",
+            "are",
+            "going",
+            "to",
+            "Tipaza",
+            "."
+          ],
+          "answer": "We are going to Tipaza."
+        },
+        {
+          "tokens": [
+            "It",
+            "is",
+            "hot",
+            "and",
+            "sunny",
+            "."
+          ],
+          "answer": "It is hot and sunny."
+        }
+      ]
+    }
+  ]
+}

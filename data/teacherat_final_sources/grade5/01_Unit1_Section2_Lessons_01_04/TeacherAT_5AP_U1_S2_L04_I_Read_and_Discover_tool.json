@@ -1,0 +1,130 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "curriculum": "Algerian Second Generation",
+  "term": 1,
+  "unit_id": "u1",
+  "unit_order": 1,
+  "unit_title_en": "Jobs, Occupations and Hobbies",
+  "unit_title_ar": "المهن والوظائف والهوايات",
+  "section_id": "section_2",
+  "section_order": 2,
+  "section_title_en": "Hobbies",
+  "section_title_ar": "الهوايات",
+  "interface_language": "ar",
+  "target_language": "en",
+  "lesson_id": "u1_s2_l4",
+  "lesson_order_in_section": 4,
+  "lesson_order_in_unit": 12,
+  "lesson_title_en": "I Read and Discover",
+  "lesson_title_ar": "أقرأ وأكتشف",
+  "content_boundaries": {
+    "starts_at": "4 I read and discover",
+    "ends_before": "the next numbered lesson in Section Two"
+  },
+  "objectives_ar": [
+    "يقرأ التلميذ نصًا قصيرًا عن الهوايات المفضلة ويفهمه.",
+    "يستعمل love و enjoy للتعبير عن الهوايات.",
+    "يستعمل حروف الجر الزمنية الأساسية كما وردت في الدرس: on و at.",
+    "يميز صيغة الفعل الصحيحة مع الغائب المفرد: likes / enjoys / prefers.",
+    "يكمل جملًا مرتبطة بالهوايات والأيام وعطلة نهاية الأسبوع والليل."
+  ],
+  "reading": {
+    "title_en": "My Favourite Hobbies",
+    "text_en": "Hello, my name is Mustapha. On weekends, I love watching cartoons and reading stories at night. I also enjoy playing games with my friends in the park on Tuesdays.",
+    "audio": {
+      "enabled": true,
+      "mode": "tts",
+      "text_en": "Hello, my name is Mustapha. On weekends, I love watching cartoons and reading stories at night. I also enjoy playing games with my friends in the park on Tuesdays.",
+      "lang": "en-GB",
+      "rate": 0.8,
+      "show_play_button": true
+    }
+  },
+  "repeat_models": [
+    "I love watching cartoons on weekends.",
+    "I love reading stories at night.",
+    "I enjoy playing games on Tuesdays."
+  ],
+  "grammar_focus": [
+    {
+      "point": "time_prepositions",
+      "rule_ar": "يستعمل الدرس on مع الأيام وعطلة نهاية الأسبوع في أمثلته، وat مع night.",
+      "examples": [
+        "on weekends",
+        "on Tuesdays",
+        "on Sundays",
+        "on Saturdays",
+        "at night"
+      ]
+    },
+    {
+      "point": "third_person_s",
+      "rule_ar": "مع he / she أو اسم مفرد نضيف s إلى الفعل.",
+      "examples": [
+        "My father likes reading the news.",
+        "My grandmother prefers knitting.",
+        "Karim likes reading books."
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task1",
+      "type": "preposition_fill",
+      "instruction_en": "Complete the sentences with the missing words.",
+      "options": [
+        "at",
+        "in",
+        "on"
+      ],
+      "items": [
+        {
+          "sentence": "I love playing tennis ___ weekends.",
+          "answer": "on"
+        },
+        {
+          "sentence": "I enjoy jogging ___ Sundays.",
+          "answer": "on"
+        },
+        {
+          "sentence": "My brother prefers doing sport ___ Saturdays.",
+          "answer": "on"
+        },
+        {
+          "sentence": "Karim likes reading books ___ weekends.",
+          "answer": "on"
+        },
+        {
+          "sentence": "My mother enjoys watching TV ___ night.",
+          "answer": "at"
+        }
+      ]
+    },
+    {
+      "id": "task2",
+      "type": "circle_correct_answer",
+      "instruction_en": "Circle the correct answer.",
+      "items": [
+        {
+          "sentence": "My father ___ reading the news.",
+          "options": [
+            "like",
+            "likes"
+          ],
+          "answer": "likes"
+        },
+        {
+          "sentence": "My grandmother ___ knitting.",
+          "options": [
+            "prefer",
+            "prefers"
+          ],
+          "answer": "prefers"
+        }
+      ]
+    }
+  ],
+  "games_link": "games/TeacherAT_5AP_U1_S2_L04_I_Read_and_Discover_games.json"
+}

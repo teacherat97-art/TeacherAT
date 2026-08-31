@@ -1,0 +1,91 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 3,
+  "unit_id": "u3",
+  "unit_order": 3,
+  "unit_title_en": "Holidays and Travelling",
+  "unit_title_ar": "العطل والسفر",
+  "section_id": "u3_s2",
+  "section_order": 2,
+  "section_title_en": "Travelling",
+  "section_title_ar": "السفر",
+  "lesson_id": "u3_s2_l1",
+  "lesson_order_in_section": 1,
+  "lesson_title_en": "I Read and Interact",
+  "games": [
+    {
+      "game_id": "u3_s2_l1_game_001",
+      "type": "picture_match",
+      "title_ar": "طابق وسيلة النقل",
+      "items": [
+        "plane",
+        "car",
+        "boat",
+        "bus",
+        "train",
+        "bike"
+      ]
+    },
+    {
+      "game_id": "u3_s2_l1_game_002",
+      "type": "sentence_builder",
+      "title_ar": "رتب الجملة",
+      "rounds": [
+        {
+          "tokens": [
+            "I",
+            "love",
+            "travelling",
+            "by",
+            "plane",
+            "."
+          ],
+          "answer": "I love travelling by plane."
+        },
+        {
+          "tokens": [
+            "How",
+            "do",
+            "you",
+            "like",
+            "to",
+            "travel",
+            "?"
+          ],
+          "answer": "How do you like to travel?"
+        }
+      ]
+    },
+    {
+      "game_id": "u3_s2_l1_game_003",
+      "type": "dialogue_match",
+      "title_ar": "طابق السؤال بالجواب",
+      "pairs": [
+        [
+          "Where are you going for holidays?",
+          "I am going to London."
+        ],
+        [
+          "How do you like to travel?",
+          "I love travelling by plane."
+        ]
+      ]
+    },
+    {
+      "game_id": "u3_s2_l1_game_004",
+      "type": "transport_choice",
+      "title_ar": "اختر وسيلة السفر",
+      "prompt": "I love travelling by ____.",
+      "options": [
+        "plane",
+        "car",
+        "boat",
+        "bus",
+        "train",
+        "bike"
+      ]
+    }
+  ]
+}

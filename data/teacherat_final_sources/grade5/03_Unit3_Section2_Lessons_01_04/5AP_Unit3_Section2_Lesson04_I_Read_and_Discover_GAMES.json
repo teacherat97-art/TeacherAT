@@ -1,0 +1,122 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 3,
+  "unit_id": "u3",
+  "unit_order": 3,
+  "unit_title_en": "Holidays and Travelling",
+  "unit_title_ar": "العطل والسفر",
+  "section_id": "u3_s2",
+  "section_order": 2,
+  "section_title_en": "Travelling",
+  "section_title_ar": "السفر",
+  "lesson_id": "u3_s2_l4",
+  "lesson_order_in_section": 4,
+  "lesson_title_en": "I Read and Discover",
+  "games": [
+    {
+      "game_id": "u3_s2_l4_game_001",
+      "type": "dialogue_match",
+      "title_ar": "طابق السؤال بالجواب",
+      "pairs": [
+        [
+          "Where are you going for holidays?",
+          "I am going to Ghardaia."
+        ],
+        [
+          "How do you like to travel?",
+          "I enjoy travelling by bus."
+        ]
+      ]
+    },
+    {
+      "game_id": "u3_s2_l4_game_002",
+      "type": "verb_choice",
+      "title_ar": "اختر فعل التفضيل",
+      "verbs": [
+        "love",
+        "like",
+        "enjoy",
+        "prefer"
+      ]
+    },
+    {
+      "game_id": "u3_s2_l4_game_003",
+      "type": "sentence_builder",
+      "title_ar": "ابنِ جملة السفر",
+      "rounds": [
+        {
+          "tokens": [
+            "Mustapha",
+            "loves",
+            "travelling",
+            "to",
+            "Annaba",
+            "by",
+            "car",
+            "."
+          ],
+          "answer": "Mustapha loves travelling to Annaba by car."
+        },
+        {
+          "tokens": [
+            "Fatima",
+            "enjoys",
+            "travelling",
+            "to",
+            "Bejaia",
+            "by",
+            "bus",
+            "."
+          ],
+          "answer": "Fatima enjoys travelling to Bejaia by bus."
+        },
+        {
+          "tokens": [
+            "Nadia",
+            "prefers",
+            "travelling",
+            "to",
+            "Tamanrasset",
+            "by",
+            "plane",
+            "."
+          ],
+          "answer": "Nadia prefers travelling to Tamanrasset by plane."
+        }
+      ]
+    },
+    {
+      "game_id": "u3_s2_l4_game_004",
+      "type": "third_person_inflection",
+      "title_ar": "اختر الصيغة الصحيحة",
+      "questions": [
+        {
+          "prompt": "Mustapha ___ travelling by car.",
+          "options": [
+            "love",
+            "loves"
+          ],
+          "answer": "loves"
+        },
+        {
+          "prompt": "Fatima ___ travelling by bus.",
+          "options": [
+            "enjoy",
+            "enjoys"
+          ],
+          "answer": "enjoys"
+        },
+        {
+          "prompt": "Nadia ___ travelling by plane.",
+          "options": [
+            "prefer",
+            "prefers"
+          ],
+          "answer": "prefers"
+        }
+      ]
+    }
+  ]
+}

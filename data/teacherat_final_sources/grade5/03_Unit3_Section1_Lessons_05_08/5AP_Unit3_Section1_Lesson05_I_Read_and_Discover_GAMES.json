@@ -1,0 +1,117 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 3,
+  "unit_id": "u3",
+  "unit_order": 3,
+  "unit_title_en": "Holidays and Travelling",
+  "unit_title_ar": "العطل والسفر",
+  "section_id": "u3_s1",
+  "section_order": 1,
+  "section_title_en": "Holidays",
+  "section_title_ar": "العطل",
+  "lesson_id": "u3_s1_l5",
+  "lesson_order_in_section": 5,
+  "lesson_title_en": "I Read and Discover",
+  "games": [
+    {
+      "game_id": "u3_s1_l5_game_001",
+      "type": "sentence_builder",
+      "title_ar": "رتب السؤال",
+      "rounds": [
+        {
+          "tokens": [
+            "Where",
+            "are",
+            "you",
+            "going",
+            "for",
+            "holidays",
+            "?"
+          ],
+          "answer": "Where are you going for holidays?"
+        },
+        {
+          "tokens": [
+            "Are",
+            "you",
+            "going",
+            "to",
+            "Setif",
+            "?"
+          ],
+          "answer": "Are you going to Setif?"
+        }
+      ]
+    },
+    {
+      "game_id": "u3_s1_l5_game_002",
+      "type": "grammar_choice",
+      "title_ar": "اختر am / is / are",
+      "questions": [
+        {
+          "prompt": "She ___ going to take pictures.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": "is"
+        },
+        {
+          "prompt": "We ___ going to the beach.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": "are"
+        },
+        {
+          "prompt": "They ___ going camping.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": "are"
+        },
+        {
+          "prompt": "I ___ going to Oran.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": "am"
+        }
+      ]
+    },
+    {
+      "game_id": "u3_s1_l5_game_003",
+      "type": "dialogue_match",
+      "title_ar": "طابق السؤال بالجواب",
+      "pairs": [
+        [
+          "Are you going to the beach?",
+          "No, I am not. I am going to the leisure park."
+        ],
+        [
+          "Where are you going for holidays?",
+          "I am going to Oran."
+        ]
+      ]
+    },
+    {
+      "game_id": "u3_s1_l5_game_004",
+      "type": "destination_choice",
+      "title_ar": "اختر الوجهة المناسبة",
+      "items": [
+        "beach",
+        "leisure park",
+        "Oran"
+      ]
+    }
+  ]
+}

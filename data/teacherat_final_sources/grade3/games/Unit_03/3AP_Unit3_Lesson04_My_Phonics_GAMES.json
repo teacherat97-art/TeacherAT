@@ -1,0 +1,267 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u3",
+  "lesson_id": "u3_l4",
+  "lesson_title_en": "My Phonics",
+  "games": [
+    {
+      "game_id": "u3_l4_game_001",
+      "type": "sound_hunt",
+      "title_ar": "صيد الصوت",
+      "skill": "listening",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "bin",
+            "lang": "en-GB",
+            "rate": 0.7,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "bin",
+            "bed",
+            "bee"
+          ],
+          "answer": "bin"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "pear",
+            "lang": "en-GB",
+            "rate": 0.7,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "pear",
+            "pie",
+            "pen"
+          ],
+          "answer": "pear"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "bull",
+            "lang": "en-GB",
+            "rate": 0.7,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "bull",
+            "bear",
+            "bed"
+          ],
+          "answer": "bull"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "red",
+            "lang": "en-GB",
+            "rate": 0.7,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "red",
+            "bed",
+            "bin"
+          ],
+          "answer": "red"
+        }
+      ]
+    },
+    {
+      "game_id": "u3_l4_game_002",
+      "type": "phonics_memory",
+      "title_ar": "ذاكرة الكلمات والصور",
+      "skill": "word_picture_association",
+      "pairs": [
+        [
+          "bin",
+          "picture:bin"
+        ],
+        [
+          "bed",
+          "picture:bed"
+        ],
+        [
+          "pie",
+          "picture:pie"
+        ],
+        [
+          "pen",
+          "picture:pen"
+        ],
+        [
+          "bull",
+          "picture:bull"
+        ],
+        [
+          "bear",
+          "picture:bear"
+        ],
+        [
+          "pear",
+          "picture:pear"
+        ],
+        [
+          "bee",
+          "picture:bee"
+        ],
+        [
+          "red",
+          "picture:red"
+        ]
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u3_l4_game_003",
+      "type": "sound_family_sort",
+      "title_ar": "عائلة الصوت",
+      "skill": "sound_discrimination",
+      "groups": [
+        {
+          "label": "bed / pen / red",
+          "items": [
+            "bed",
+            "pen",
+            "red"
+          ]
+        },
+        {
+          "label": "bear / pear",
+          "items": [
+            "bear",
+            "pear"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "u3_l4_game_004",
+      "type": "missing_letter_race",
+      "title_ar": "سباق الحرف الناقص",
+      "skill": "spelling",
+      "rounds": [
+        {
+          "prompt": "b_n",
+          "options": [
+            "i",
+            "e",
+            "a"
+          ],
+          "answer": "i"
+        },
+        {
+          "prompt": "b_d",
+          "options": [
+            "e",
+            "i",
+            "u"
+          ],
+          "answer": "e"
+        },
+        {
+          "prompt": "p_n",
+          "options": [
+            "e",
+            "i",
+            "a"
+          ],
+          "answer": "e"
+        },
+        {
+          "prompt": "r_d",
+          "options": [
+            "e",
+            "i",
+            "u"
+          ],
+          "answer": "e"
+        }
+      ]
+    },
+    {
+      "game_id": "u3_l4_game_005",
+      "type": "hear_and_tap",
+      "title_ar": "اسمع واضغط",
+      "skill": "rapid_listening",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "bee",
+            "lang": "en-GB",
+            "rate": 0.68,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "targets": [
+            "bee",
+            "bear",
+            "bed"
+          ],
+          "answer": "bee"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "pie",
+            "lang": "en-GB",
+            "rate": 0.68,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "targets": [
+            "pie",
+            "pear",
+            "pen"
+          ],
+          "answer": "pie"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "bear",
+            "lang": "en-GB",
+            "rate": 0.68,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "targets": [
+            "bear",
+            "bull",
+            "bee"
+          ],
+          "answer": "bear"
+        }
+      ]
+    }
+  ],
+  "game_policy": {
+    "use_only_lesson_content": true,
+    "immediate_feedback": true,
+    "shuffle": true,
+    "audio_rule": "ألعاب الاستماع تحتوي زر تشغيل وإعادة تشغيل فعّال."
+  }
+}

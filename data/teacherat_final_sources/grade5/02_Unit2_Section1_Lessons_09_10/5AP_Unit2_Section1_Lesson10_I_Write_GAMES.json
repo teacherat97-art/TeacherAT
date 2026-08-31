@@ -1,0 +1,119 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit_id": "u2",
+  "section_id": "u2_s1",
+  "lesson_id": "u2_s1_l10",
+  "lesson_order_in_section": 10,
+  "lesson_order_in_unit": 10,
+  "lesson_title_en": "I Write",
+  "games": [
+    {
+      "game_id": "u2_s1_l10_game_001",
+      "type": "guided_paragraph",
+      "title_ar": "ابنِ الفقرة",
+      "skill": "paragraph_writing",
+      "data": {
+        "name": "Razane",
+        "family_relation": "my aunt",
+        "hometown": "Algiers",
+        "amenities": [
+          "big port",
+          "university",
+          "malls"
+        ]
+      }
+    },
+    {
+      "game_id": "u2_s1_l10_game_002",
+      "type": "sentence_builder",
+      "title_ar": "كوّن جمل الفقرة",
+      "skill": "sentence_construction",
+      "rounds": [
+        {
+          "tokens": [
+            "Razane",
+            "is",
+            "my aunt",
+            "."
+          ],
+          "answer": "Razane is my aunt."
+        },
+        {
+          "tokens": [
+            "She",
+            "lives",
+            "in",
+            "Algiers",
+            "."
+          ],
+          "answer": "She lives in Algiers."
+        },
+        {
+          "tokens": [
+            "There",
+            "is",
+            "a big port",
+            "in her hometown",
+            "."
+          ],
+          "answer": "There is a big port in her hometown."
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s1_l10_game_003",
+      "type": "choose_the_form",
+      "title_ar": "اختر الصيغة الصحيحة",
+      "skill": "grammar_in_writing",
+      "questions": [
+        {
+          "prompt": "Razane ___ my aunt.",
+          "options": [
+            "is",
+            "are"
+          ],
+          "answer": "is"
+        },
+        {
+          "prompt": "She ___ in Algiers.",
+          "options": [
+            "live",
+            "lives"
+          ],
+          "answer": "lives"
+        },
+        {
+          "prompt": "___ a university.",
+          "options": [
+            "There is",
+            "There are"
+          ],
+          "answer": "There is"
+        },
+        {
+          "prompt": "___ malls.",
+          "options": [
+            "There is",
+            "There are"
+          ],
+          "answer": "There are"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s1_l10_game_004",
+      "type": "paragraph_order",
+      "title_ar": "رتّب الفقرة",
+      "skill": "coherence",
+      "sentences": [
+        "Razane is my aunt.",
+        "She lives in Algiers.",
+        "There is a big port and a university in her hometown.",
+        "There are malls too."
+      ]
+    }
+  ]
+}

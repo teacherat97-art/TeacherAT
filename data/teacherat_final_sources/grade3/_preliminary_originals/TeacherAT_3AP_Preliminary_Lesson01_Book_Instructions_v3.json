@@ -1,0 +1,763 @@
+{
+  "schema_version": "teacherat_interactive_lesson_v3",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "preliminary",
+  "unit_order": 0,
+  "unit_title_en": "Preliminary Lessons",
+  "unit_title_ar": "دروس تمهيدية",
+  "lessons": [
+    {
+      "lesson_id": "pre_l1",
+      "lesson_order": 1,
+      "lesson_title_en": "Book Instructions",
+      "lesson_title_ar": "تعليمات الكتاب",
+      "source": {
+        "type": "official_textbook",
+        "page": 3
+      },
+      "objectives_ar": [
+        "يفهم التلميذ تعليمات الكتاب الأساسية.",
+        "يربط التعليمة الإنجليزية بالفعل المناسب.",
+        "يميّز التعليمات عند سماعها.",
+        "ينفذ تعليمات بسيطة أثناء استعمال الكتاب."
+      ],
+      "content_policy_ar": "الإثراء للتوضيح والتدريب فقط. لا تُضاف أوامر جديدة على أنها من محتوى المقرر.",
+      "vocabulary": [
+        {
+          "id": "pre_l1_vocab_001",
+          "key": "look",
+          "word_en": "Look",
+          "meaning_ar": "انظر",
+          "example_en": "Look at the picture.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Look",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "pre_l1_vocab_002",
+          "key": "read",
+          "word_en": "Read",
+          "meaning_ar": "اقرأ",
+          "example_en": "Read the word.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Read",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "pre_l1_vocab_003",
+          "key": "find",
+          "word_en": "Find",
+          "meaning_ar": "ابحث / أوجد",
+          "example_en": "Find the word.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Find",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "pre_l1_vocab_004",
+          "key": "write",
+          "word_en": "Write",
+          "meaning_ar": "اكتب",
+          "example_en": "Write the word.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Write",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "pre_l1_vocab_005",
+          "key": "circle",
+          "word_en": "Circle",
+          "meaning_ar": "ضع دائرة حول",
+          "example_en": "Circle the word.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Circle",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "pre_l1_vocab_006",
+          "key": "underline",
+          "word_en": "Underline",
+          "meaning_ar": "ضع خطًا تحت",
+          "example_en": "Underline the word.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Underline",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "pre_l1_vocab_007",
+          "key": "match",
+          "word_en": "Match",
+          "meaning_ar": "طابق / صِل",
+          "example_en": "Match the pairs.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Match",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "pre_l1_vocab_008",
+          "key": "ask",
+          "word_en": "Ask",
+          "meaning_ar": "اسأل",
+          "example_en": "Ask a question.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Ask",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "pre_l1_vocab_009",
+          "key": "answer",
+          "word_en": "Answer",
+          "meaning_ar": "أجب",
+          "example_en": "Answer the question.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Answer",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "pre_l1_vocab_010",
+          "key": "listen",
+          "word_en": "Listen",
+          "meaning_ar": "استمع",
+          "example_en": "Listen carefully.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Listen",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "pre_l1_vocab_011",
+          "key": "point",
+          "word_en": "Point",
+          "meaning_ar": "أشر",
+          "example_en": "Point to the picture.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Point",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "pre_l1_vocab_012",
+          "key": "say",
+          "word_en": "Say",
+          "meaning_ar": "قل",
+          "example_en": "Say the word.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Say",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "pre_l1_vocab_013",
+          "key": "repeat",
+          "word_en": "Repeat",
+          "meaning_ar": "كرّر",
+          "example_en": "Repeat the word.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Repeat",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "pre_l1_vocab_014",
+          "key": "sing",
+          "word_en": "Sing",
+          "meaning_ar": "غنِّ / أنشد",
+          "example_en": "Sing.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Sing",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        }
+      ],
+      "book_examples": [
+        {
+          "instruction": "Ask",
+          "example_en": "What's your name?",
+          "note_ar": "مثال لفهم Ask فقط."
+        },
+        {
+          "instruction": "Answer",
+          "example_en": "My name is...",
+          "note_ar": "مثال لفهم Answer فقط."
+        },
+        {
+          "instruction": "Repeat",
+          "example_en": "apple",
+          "note_ar": "مثال لفهم Repeat فقط."
+        }
+      ],
+      "learning_cards": {
+        "show_english": true,
+        "arabic_mode": "tap_to_reveal",
+        "show_audio_button": true,
+        "item_ids": [
+          "pre_l1_vocab_001",
+          "pre_l1_vocab_002",
+          "pre_l1_vocab_003",
+          "pre_l1_vocab_004",
+          "pre_l1_vocab_005",
+          "pre_l1_vocab_006",
+          "pre_l1_vocab_007",
+          "pre_l1_vocab_008",
+          "pre_l1_vocab_009",
+          "pre_l1_vocab_010",
+          "pre_l1_vocab_011",
+          "pre_l1_vocab_012",
+          "pre_l1_vocab_013",
+          "pre_l1_vocab_014"
+        ]
+      },
+      "exercises": {
+        "multiple_choice": [
+          {
+            "id": "mcq01",
+            "question_ar": "ما معنى Look؟",
+            "options": [
+              "انظر",
+              "اكتب",
+              "استمع"
+            ],
+            "answer": "انظر"
+          },
+          {
+            "id": "mcq02",
+            "question_ar": "كيف نقول «اقرأ»؟",
+            "options": [
+              "Read",
+              "Find",
+              "Write"
+            ],
+            "answer": "Read"
+          },
+          {
+            "id": "mcq03",
+            "question_ar": "أي تعليمة تعني «ضع دائرة حول»؟",
+            "options": [
+              "Circle",
+              "Underline",
+              "Match"
+            ],
+            "answer": "Circle"
+          },
+          {
+            "id": "mcq04",
+            "question_ar": "أي تعليمة تعني «أجب»؟",
+            "options": [
+              "Ask",
+              "Answer",
+              "Say"
+            ],
+            "answer": "Answer"
+          },
+          {
+            "id": "mcq05",
+            "question_ar": "أي تعليمة تعني «أشر»؟",
+            "options": [
+              "Point",
+              "Listen",
+              "Find"
+            ],
+            "answer": "Point"
+          },
+          {
+            "id": "mcq06",
+            "question_ar": "ما معنى Repeat؟",
+            "options": [
+              "كرّر",
+              "اسأل",
+              "اكتب"
+            ],
+            "answer": "كرّر"
+          }
+        ],
+        "matching": [
+          {
+            "id": "match01",
+            "instruction_ar": "طابق كل تعليمة مع معناها الصحيح.",
+            "interaction": "two_column_click_match",
+            "left": [
+              {
+                "id": "m1",
+                "text": "Look"
+              },
+              {
+                "id": "m2",
+                "text": "Read"
+              },
+              {
+                "id": "m3",
+                "text": "Write"
+              },
+              {
+                "id": "m4",
+                "text": "Listen"
+              },
+              {
+                "id": "m5",
+                "text": "Point"
+              },
+              {
+                "id": "m6",
+                "text": "Repeat"
+              }
+            ],
+            "right": [
+              {
+                "id": "r1",
+                "text": "انظر"
+              },
+              {
+                "id": "r2",
+                "text": "اقرأ"
+              },
+              {
+                "id": "r3",
+                "text": "اكتب"
+              },
+              {
+                "id": "r4",
+                "text": "استمع"
+              },
+              {
+                "id": "r5",
+                "text": "أشر"
+              },
+              {
+                "id": "r6",
+                "text": "كرّر"
+              }
+            ],
+            "pairs": [
+              {
+                "left_id": "m1",
+                "right_id": "r1"
+              },
+              {
+                "left_id": "m2",
+                "right_id": "r2"
+              },
+              {
+                "left_id": "m3",
+                "right_id": "r3"
+              },
+              {
+                "left_id": "m4",
+                "right_id": "r4"
+              },
+              {
+                "left_id": "m5",
+                "right_id": "r5"
+              },
+              {
+                "left_id": "m6",
+                "right_id": "r6"
+              }
+            ],
+            "shuffle_right": true,
+            "draw_lines": true,
+            "lock_correct_pair": true
+          },
+          {
+            "id": "match02",
+            "instruction_ar": "طابق كل تعليمة مع معناها الصحيح.",
+            "interaction": "two_column_click_match",
+            "left": [
+              {
+                "id": "m7",
+                "text": "Find"
+              },
+              {
+                "id": "m8",
+                "text": "Circle"
+              },
+              {
+                "id": "m9",
+                "text": "Underline"
+              },
+              {
+                "id": "m10",
+                "text": "Match"
+              },
+              {
+                "id": "m11",
+                "text": "Ask"
+              },
+              {
+                "id": "m12",
+                "text": "Answer"
+              }
+            ],
+            "right": [
+              {
+                "id": "r7",
+                "text": "ابحث / أوجد"
+              },
+              {
+                "id": "r8",
+                "text": "ضع دائرة حول"
+              },
+              {
+                "id": "r9",
+                "text": "ضع خطًا تحت"
+              },
+              {
+                "id": "r10",
+                "text": "طابق / صِل"
+              },
+              {
+                "id": "r11",
+                "text": "اسأل"
+              },
+              {
+                "id": "r12",
+                "text": "أجب"
+              }
+            ],
+            "pairs": [
+              {
+                "left_id": "m7",
+                "right_id": "r7"
+              },
+              {
+                "left_id": "m8",
+                "right_id": "r8"
+              },
+              {
+                "left_id": "m9",
+                "right_id": "r9"
+              },
+              {
+                "left_id": "m10",
+                "right_id": "r10"
+              },
+              {
+                "left_id": "m11",
+                "right_id": "r11"
+              },
+              {
+                "left_id": "m12",
+                "right_id": "r12"
+              }
+            ],
+            "shuffle_right": true,
+            "draw_lines": true,
+            "lock_correct_pair": true
+          }
+        ],
+        "listen_and_choose": [
+          {
+            "id": "listen01",
+            "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر الكلمة.",
+            "audio": {
+              "enabled": true,
+              "mode": "tts",
+              "text_en": "Listen",
+              "lang": "en-US",
+              "show_play_button": true
+            },
+            "options": [
+              "Listen",
+              "Read",
+              "Write"
+            ],
+            "answer": "Listen"
+          },
+          {
+            "id": "listen02",
+            "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر الكلمة.",
+            "audio": {
+              "enabled": true,
+              "mode": "tts",
+              "text_en": "Repeat",
+              "lang": "en-US",
+              "show_play_button": true
+            },
+            "options": [
+              "Say",
+              "Repeat",
+              "Ask"
+            ],
+            "answer": "Repeat"
+          },
+          {
+            "id": "listen03",
+            "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر الكلمة.",
+            "audio": {
+              "enabled": true,
+              "mode": "tts",
+              "text_en": "Underline",
+              "lang": "en-US",
+              "show_play_button": true
+            },
+            "options": [
+              "Circle",
+              "Underline",
+              "Match"
+            ],
+            "answer": "Underline"
+          },
+          {
+            "id": "listen04",
+            "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر الكلمة.",
+            "audio": {
+              "enabled": true,
+              "mode": "tts",
+              "text_en": "Answer",
+              "lang": "en-US",
+              "show_play_button": true
+            },
+            "options": [
+              "Ask",
+              "Answer",
+              "Find"
+            ],
+            "answer": "Answer"
+          },
+          {
+            "id": "listen05",
+            "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر الكلمة.",
+            "audio": {
+              "enabled": true,
+              "mode": "tts",
+              "text_en": "Point",
+              "lang": "en-US",
+              "show_play_button": true
+            },
+            "options": [
+              "Point",
+              "Look",
+              "Say"
+            ],
+            "answer": "Point"
+          }
+        ],
+        "true_false": [
+          {
+            "id": "tf01",
+            "sentence": "Read means اقرأ.",
+            "answer": true
+          },
+          {
+            "id": "tf02",
+            "sentence": "Write means استمع.",
+            "answer": false
+          },
+          {
+            "id": "tf03",
+            "sentence": "Ask means اسأل.",
+            "answer": true
+          },
+          {
+            "id": "tf04",
+            "sentence": "Underline means ضع دائرة حول.",
+            "answer": false
+          }
+        ],
+        "fill_blanks": [
+          {
+            "id": "fill01",
+            "sentence_en": "_____ the picture.",
+            "hint_ar": "انظر إلى الصورة.",
+            "answer": "Look",
+            "accepted": [
+              "Look",
+              "look"
+            ]
+          },
+          {
+            "id": "fill02",
+            "sentence_en": "_____ the word.",
+            "hint_ar": "اقرأ الكلمة.",
+            "answer": "Read",
+            "accepted": [
+              "Read",
+              "read"
+            ]
+          },
+          {
+            "id": "fill03",
+            "sentence_en": "_____ carefully.",
+            "hint_ar": "استمع جيدًا.",
+            "answer": "Listen",
+            "accepted": [
+              "Listen",
+              "listen"
+            ]
+          },
+          {
+            "id": "fill04",
+            "sentence_en": "_____ the question.",
+            "hint_ar": "أجب عن السؤال.",
+            "answer": "Answer",
+            "accepted": [
+              "Answer",
+              "answer"
+            ]
+          }
+        ],
+        "action_tasks": [
+          {
+            "id": "act01",
+            "type": "circle_target",
+            "instruction_en": "Circle apple.",
+            "items": [
+              "apple",
+              "ball",
+              "book"
+            ],
+            "answer": "apple"
+          },
+          {
+            "id": "act02",
+            "type": "underline_target",
+            "instruction_en": "Underline book.",
+            "items": [
+              "ball",
+              "book",
+              "apple"
+            ],
+            "answer": "book"
+          },
+          {
+            "id": "act03",
+            "type": "find_target",
+            "instruction_en": "Find ball.",
+            "items": [
+              "book",
+              "apple",
+              "ball"
+            ],
+            "answer": "ball"
+          }
+        ]
+      },
+      "games": {
+        "source": "lesson_content",
+        "enabled": true,
+        "recommended": [
+          {
+            "game": "memory_match",
+            "data_source": "vocabulary",
+            "round_size": 6
+          },
+          {
+            "game": "speed_choice",
+            "data_source": "vocabulary",
+            "round_size": 10
+          },
+          {
+            "game": "listen_and_catch",
+            "data_source": "vocabulary",
+            "audio_required": true,
+            "show_play_button": true,
+            "round_size": 8
+          },
+          {
+            "game": "meaning_match",
+            "data_source": "vocabulary",
+            "round_size": 6
+          },
+          {
+            "game": "command_challenge",
+            "data_source": "exercises.action_tasks",
+            "round_size": 3
+          }
+        ],
+        "rules": {
+          "shuffle": true,
+          "immediate_feedback": true,
+          "allow_replay_audio": true
+        }
+      },
+      "quiz": {
+        "id": "pre_l1_final_quiz",
+        "title_ar": "اختبر نفسك",
+        "question_count": 10,
+        "score_out_of": 10,
+        "passing_score": 6,
+        "randomize": true,
+        "sources": [
+          "multiple_choice",
+          "true_false",
+          "fill_blanks",
+          "listen_and_choose"
+        ],
+        "show_corrections_after_submit": true,
+        "save_best_score": true
+      },
+      "audio_policy": {
+        "rule": "Any activity that asks the learner to listen must render an enabled play button.",
+        "fallback": "browser_tts",
+        "lang": "en-US",
+        "rate": 0.85
+      }
+    }
+  ]
+}

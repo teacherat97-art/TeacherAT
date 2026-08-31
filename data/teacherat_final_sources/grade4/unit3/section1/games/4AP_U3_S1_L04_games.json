@@ -1,0 +1,85 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Three",
+  "unit": "Unit 3",
+  "section": "Section One",
+  "section_title": "Fun Time Activities",
+  "language": "English",
+  "design_principle": "Each lesson is independently usable by both the educational tool and the educational games system.",
+  "pedagogical_rule": "Preserve the textbook's learning objectives, vocabulary and grammar value while using original digital activities rather than copying the textbook page word for word.",
+  "lesson_number": 4,
+  "lesson_title": "I Read and Do – Likes, Loves and Prefers",
+  "purpose": "Educational games lesson definition",
+  "learning_targets": [
+    "Read and understand a short dialogue about leisure preferences.",
+    "Identify activities a speaker likes, loves or prefers.",
+    "Use like, love and prefer correctly with activity expressions.",
+    "Answer true/false and completion questions based on a short text."
+  ],
+  "allowed_vocabulary": [
+    "drawing",
+    "cartoons",
+    "watching cartoons",
+    "hide-and-seek",
+    "video games",
+    "rope skipping",
+    "swing",
+    "fun time activities"
+  ],
+  "allowed_language_focus": [
+    "I like + activity / -ing",
+    "I love + activity / -ing",
+    "I prefer + to-infinitive or activity expression",
+    "likes / loves / prefers for he or she"
+  ],
+  "model_language": [
+    "I prefer to play hide-and-seek and video games.",
+    "I love drawing and watching cartoons.",
+    "I like playing rope skipping.",
+    "She likes watching cartoons.",
+    "She loves playing on a swing."
+  ],
+  "games": [
+    {
+      "type": "reading_true_false",
+      "title": "True or False?",
+      "instruction": "Read a short preference text and judge statements."
+    },
+    {
+      "type": "verb_choice",
+      "title": "Like, Love or Prefer?",
+      "instruction": "Choose the correct preference verb for a model sentence."
+    },
+    {
+      "type": "sentence_builder",
+      "title": "Build the Preference",
+      "instruction": "Arrange chunks to form a correct preference sentence."
+    },
+    {
+      "type": "who_prefers_what",
+      "title": "Who Likes It?",
+      "instruction": "Match speakers with their stated activities."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "recognition, picture matching and direct choice",
+    "medium": "sorting, completion, true/false and controlled sentence building",
+    "hard": "short reading comprehension, preference production and spelling reconstruction"
+  },
+  "generation_rules": [
+    "Use only this lesson's declared core content plus previously learned support language.",
+    "Do not teach core content from later lessons.",
+    "Generate original items rather than copying textbook tasks verbatim.",
+    "For phonics, include written discrimination so the game works even without audio.",
+    "For handwriting, digital games reinforce spelling and order while the educational tool preserves copying practice."
+  ],
+  "constraints": [
+    "Do not introduce core vocabulary or grammar from later lessons.",
+    "Use only age-appropriate 4AP English and short concrete examples.",
+    "All automatically marked activities must have one unambiguous expected answer.",
+    "Provide immediate feedback and a short explanation after an incorrect answer.",
+    "Do not make any lesson depend only on audio; phonics must also be usable through written words and teacher-led pronunciation.",
+    "Reuse previously learned language only as support, not as new lesson content."
+  ]
+}

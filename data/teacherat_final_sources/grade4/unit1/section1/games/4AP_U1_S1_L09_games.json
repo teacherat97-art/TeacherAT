@@ -1,0 +1,83 @@
+{
+  "grade": "4AP",
+  "sequence": "Sequence One: Family and Friends",
+  "unit": "Unit 1",
+  "section": "Section One: Family",
+  "language": "English",
+  "project": "TeacherAT",
+  "design_principle": "Each lesson file is self-contained and usable independently by the educational tool or educational games engine.",
+  "lesson_number": 9,
+  "lesson_title": "His / Her",
+  "source_label": "Lesson Nine",
+  "purpose": "Educational games content definition",
+  "learning_targets": [
+    "Distinguish between he and she.",
+    "Use his for something belonging to a male person.",
+    "Use her for something belonging to a female person.",
+    "Connect a family member, occupation and job-related object in short sentences."
+  ],
+  "allowed_vocabulary": [
+    "father",
+    "mother",
+    "brother",
+    "sister",
+    "uncle",
+    "aunt",
+    "architect",
+    "farmer",
+    "doctor",
+    "dentist",
+    "stethoscope",
+    "saw",
+    "hairdryer",
+    "watering can",
+    "teacher's bag"
+  ],
+  "allowed_language_patterns": [
+    "He → his",
+    "She → her",
+    "This is my father. His job is ...",
+    "This is my mother. Her job is ...",
+    "His name is ...",
+    "Her name is ..."
+  ],
+  "games": [
+    {
+      "type": "his_her_choice",
+      "title": "His or Her?",
+      "instruction": "Choose his or her for each person.",
+      "skill": "possessive adjectives"
+    },
+    {
+      "type": "matching",
+      "title": "Person and Object",
+      "instruction": "Match each person with the correct job object.",
+      "skill": "context association"
+    },
+    {
+      "type": "sentence_builder",
+      "title": "Build with His/Her",
+      "instruction": "Build a sentence using his or her.",
+      "skill": "grammar production"
+    },
+    {
+      "type": "error_correction",
+      "title": "Fix the Sentence",
+      "instruction": "Find and correct the wrong his/her choice.",
+      "skill": "grammar editing"
+    }
+  ],
+  "question_generation_rules": [
+    "Generate questions only from the lesson's declared vocabulary and language focus.",
+    "Use one clear correct answer unless the game type explicitly supports multiple answers.",
+    "Keep distractors plausible but unambiguous.",
+    "Avoid introducing vocabulary or grammar from later lessons.",
+    "Rotate names and contexts while preserving the same learning target.",
+    "Provide immediate corrective feedback after wrong answers."
+  ],
+  "difficulty_levels": {
+    "easy": "picture/word recognition and direct matching",
+    "medium": "short sentence completion and categorisation",
+    "hard": "sentence building, error correction, or short contextual clues"
+  }
+}

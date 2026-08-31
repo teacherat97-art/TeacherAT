@@ -1,0 +1,71 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 3,
+  "unit_id": "u3",
+  "unit_order": 3,
+  "unit_title_en": "Holidays and Travelling",
+  "unit_title_ar": "العطل والسفر",
+  "section_id": "u3_s2",
+  "section_order": 2,
+  "section_title_en": "Travelling",
+  "section_title_ar": "السفر",
+  "lesson_id": "u3_s2_l3",
+  "lesson_order_in_section": 3,
+  "lesson_title_en": "I Read and Understand",
+  "lesson_focus_en": "Reading comprehension: travelling by car",
+  "lesson_focus_ar": "فهم نص قصير عن السفر بالسيارة",
+  "objectives_ar": [
+    "يفهم التلميذ نصًا قصيرًا عن عطلة صيفية.",
+    "يستخرج من النص: الفصل، الطقس، الوجهة، وسيلة النقل، والنشاط.",
+    "يفهم معنى travelling by car.",
+    "يختار المعلومة الصحيحة اعتمادًا على النص.",
+    "يعيد استعمال مفردات السفر والطقس والأنشطة."
+  ],
+  "reading_text": {
+    "title": "Travelling by Car",
+    "text": "On summer holidays, Lina prefers travelling to Mostaganem by car. It is a beautiful seaside city. The weather is warm and sunny. She enjoys taking photos."
+  },
+  "core_language": {
+    "key_vocabulary": [
+      "summer holidays",
+      "Mostaganem",
+      "car",
+      "seaside city",
+      "warm",
+      "sunny",
+      "taking photos"
+    ],
+    "preference_model": "Lina prefers travelling by car.",
+    "information_fields": [
+      "season",
+      "weather",
+      "destination",
+      "means of transport",
+      "activity"
+    ]
+  },
+  "tool_activities": [
+    {
+      "type": "reading_comprehension",
+      "focus": "short holiday text"
+    },
+    {
+      "type": "multiple_choice",
+      "focus": "means of transport"
+    },
+    {
+      "type": "table_completion",
+      "focus": "extract key information"
+    },
+    {
+      "type": "conversation_completion",
+      "focus": "destination + transport"
+    },
+    {
+      "type": "true_false",
+      "focus": "text details"
+    }
+  ]
+}

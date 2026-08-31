@@ -1,0 +1,94 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "u1",
+  "unit_order": 1,
+  "unit_title_en": "Jobs, Occupations and Hobbies",
+  "lesson_id": "u1_l7",
+  "lesson_order": 7,
+  "lesson_title_en": "I Learn to Write",
+  "paired_tool_file": "tool/TeacherAT_5AP_U1_L07_I_Learn_to_Write_tool.json",
+  "rules": {
+    "shuffle": true,
+    "immediate_feedback": true,
+    "save_best_score": true,
+    "no_out_of_lesson_content": true
+  },
+  "game_sets": [
+    {
+      "game_id": "l7_job_match",
+      "game_type": "picture_choice",
+      "items": [
+        "journalist",
+        "teacher",
+        "engineer"
+      ]
+    },
+    {
+      "game_id": "l7_table_fill",
+      "game_type": "fill_blanks",
+      "items": [
+        {
+          "sentence": "Ahmed's aunt is a ________.",
+          "answer": "journalist"
+        },
+        {
+          "sentence": "She is ________.",
+          "answer": "43"
+        },
+        {
+          "sentence": "She works for a ________.",
+          "answer": "TV channel"
+        }
+      ]
+    },
+    {
+      "game_id": "l7_order",
+      "game_type": "sentence_order",
+      "rounds": [
+        {
+          "tokens": [
+            "My father",
+            "is",
+            "a teacher",
+            "."
+          ],
+          "answer": "My father is a teacher."
+        },
+        {
+          "tokens": [
+            "He",
+            "is",
+            "56",
+            "."
+          ],
+          "answer": "He is 56."
+        },
+        {
+          "tokens": [
+            "He",
+            "works",
+            "at",
+            "a",
+            "primary school",
+            "."
+          ],
+          "answer": "He works at a primary school."
+        }
+      ]
+    },
+    {
+      "game_id": "l7_paragraph_builder",
+      "game_type": "guided_writing",
+      "data": {
+        "relation": "My father",
+        "age": "47",
+        "job": "an engineer",
+        "workplace": "an office"
+      },
+      "model": "My father is 47. He is an engineer. He works in an office."
+    }
+  ]
+}

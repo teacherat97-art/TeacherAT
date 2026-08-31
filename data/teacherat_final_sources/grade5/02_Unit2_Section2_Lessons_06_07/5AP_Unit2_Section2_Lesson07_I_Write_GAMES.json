@@ -1,0 +1,95 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit_id": "u2",
+  "unit_order": 2,
+  "unit_title_en": "Home Town – City / Village: Amenities, Directions and Signs",
+  "unit_title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+  "section_id": "u2_s2",
+  "section_order": 2,
+  "section_title_en": "Directions and Signs",
+  "section_title_ar": "الاتجاهات والإشارات",
+  "lesson_id": "u2_s2_l7",
+  "lesson_order_in_section": 7,
+  "lesson_title_en": "I Write",
+  "games": [
+    {
+      "game_id": "u2_s2_l7_game_001",
+      "type": "paragraph_ordering",
+      "title_ar": "رتّب الفقرة",
+      "sentences": [
+        "The hotel is opposite the post office.",
+        "To go to the hotel, go straight ahead.",
+        "Then turn left."
+      ],
+      "correct_order": [
+        "To go to the hotel, go straight ahead.",
+        "Then turn left.",
+        "The hotel is opposite the post office."
+      ]
+    },
+    {
+      "game_id": "u2_s2_l7_game_002",
+      "type": "complete_paragraph",
+      "title_ar": "أكمل الفقرة",
+      "prompt": "To go to the ___, go ___. Then turn ___. It is ___ the post office.",
+      "answers": [
+        "hotel",
+        "straight ahead",
+        "left",
+        "opposite"
+      ]
+    },
+    {
+      "game_id": "u2_s2_l7_game_003",
+      "type": "punctuation_fix",
+      "title_ar": "صحّح الكتابة",
+      "items": [
+        {
+          "incorrect": "to go to the hotel go straight ahead",
+          "correct": "To go to the hotel, go straight ahead."
+        },
+        {
+          "incorrect": "then turn left",
+          "correct": "Then turn left."
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s2_l7_game_004",
+      "type": "route_mastery_review",
+      "title_ar": "مراجعة الاتجاهات",
+      "questions": [
+        {
+          "prompt": "مقابل =",
+          "options": [
+            "opposite",
+            "next to",
+            "between"
+          ],
+          "answer": "opposite"
+        },
+        {
+          "prompt": "انعطف يسارًا =",
+          "options": [
+            "turn left",
+            "turn right",
+            "go straight ahead"
+          ],
+          "answer": "turn left"
+        },
+        {
+          "prompt": "اذهب مباشرة =",
+          "options": [
+            "go straight ahead",
+            "turn left",
+            "between"
+          ],
+          "answer": "go straight ahead"
+        }
+      ]
+    }
+  ]
+}

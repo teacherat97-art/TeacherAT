@@ -1,0 +1,278 @@
+{
+  "schema_version": "teacherat_games_v1",
+  "grade_id": "4AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "preliminary",
+  "unit_order": 0,
+  "lesson_id": "pre_l4",
+  "lesson_order": 4,
+  "lesson_title_en": "Numbers 1–30",
+  "lesson_title_ar": "الأعداد من 1 إلى 30",
+  "games": {
+    "source": "lesson_content",
+    "enabled": true,
+    "recommended": [
+      {
+        "game": "number_bingo",
+        "data_source": "numbers",
+        "round_size": 12
+      },
+      {
+        "game": "number_word_match",
+        "data_source": "numbers",
+        "round_size": 10
+      },
+      {
+        "game": "speed_choice",
+        "data_source": "numbers",
+        "round_size": 10
+      },
+      {
+        "game": "unscramble_race",
+        "data_source": "numbers",
+        "round_size": 8
+      },
+      {
+        "game": "listen_and_catch",
+        "data_source": "numbers",
+        "audio_required": true,
+        "show_play_button": true,
+        "round_size": 8
+      }
+    ],
+    "rules": {
+      "shuffle": true,
+      "immediate_feedback": true,
+      "allow_replay_audio": true
+    }
+  },
+  "exercise_sources": {
+    "multiple_choice": [
+      {
+        "id": "mcq01",
+        "question_en": "Which word is 11?",
+        "options": [
+          "eleven",
+          "twelve",
+          "thirteen"
+        ],
+        "answer": "eleven"
+      },
+      {
+        "id": "mcq02",
+        "question_en": "Which number is twenty?",
+        "options": [
+          "20",
+          "12",
+          "30"
+        ],
+        "answer": "20"
+      },
+      {
+        "id": "mcq03",
+        "question_en": "Which word is 26?",
+        "options": [
+          "twenty-six",
+          "twenty-seven",
+          "sixteen"
+        ],
+        "answer": "twenty-six"
+      },
+      {
+        "id": "mcq04",
+        "question_en": "Which number is thirty?",
+        "options": [
+          "30",
+          "13",
+          "23"
+        ],
+        "answer": "30"
+      }
+    ],
+    "fill_blanks": [
+      {
+        "id": "fill01",
+        "sentence_en": "21 = twenty-_____",
+        "answer": "one",
+        "accepted": [
+          "one"
+        ]
+      },
+      {
+        "id": "fill02",
+        "sentence_en": "28 = twenty-_____",
+        "answer": "eight",
+        "accepted": [
+          "eight"
+        ]
+      },
+      {
+        "id": "fill03",
+        "sentence_en": "16 = six_____",
+        "answer": "teen",
+        "accepted": [
+          "teen"
+        ]
+      },
+      {
+        "id": "fill04",
+        "sentence_en": "30 = _____",
+        "answer": "thirty",
+        "accepted": [
+          "thirty"
+        ]
+      }
+    ],
+    "matching": [
+      {
+        "id": "match01",
+        "instruction_ar": "طابق العناصر المناسبة.",
+        "interaction": "two_column_click_match",
+        "left": [
+          {
+            "id": "l1",
+            "text": "11"
+          },
+          {
+            "id": "l2",
+            "text": "15"
+          },
+          {
+            "id": "l3",
+            "text": "20"
+          },
+          {
+            "id": "l4",
+            "text": "21"
+          },
+          {
+            "id": "l5",
+            "text": "26"
+          },
+          {
+            "id": "l6",
+            "text": "30"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": "eleven"
+          },
+          {
+            "id": "r2",
+            "text": "fifteen"
+          },
+          {
+            "id": "r3",
+            "text": "twenty"
+          },
+          {
+            "id": "r4",
+            "text": "twenty-one"
+          },
+          {
+            "id": "r5",
+            "text": "twenty-six"
+          },
+          {
+            "id": "r6",
+            "text": "thirty"
+          }
+        ],
+        "pairs": [
+          {
+            "left_id": "l1",
+            "right_id": "r1"
+          },
+          {
+            "left_id": "l2",
+            "right_id": "r2"
+          },
+          {
+            "left_id": "l3",
+            "right_id": "r3"
+          },
+          {
+            "left_id": "l4",
+            "right_id": "r4"
+          },
+          {
+            "left_id": "l5",
+            "right_id": "r5"
+          },
+          {
+            "left_id": "l6",
+            "right_id": "r6"
+          }
+        ],
+        "shuffle_right": true,
+        "draw_lines": true,
+        "lock_correct_pair": true
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "listen01",
+        "instruction_ar": "استمع ثم اختر.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "eleven",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "eleven",
+          "twenty",
+          "twelve"
+        ],
+        "answer": "eleven"
+      },
+      {
+        "id": "listen02",
+        "instruction_ar": "استمع ثم اختر.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "twenty-three",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "twenty-three",
+          "twenty",
+          "twelve"
+        ],
+        "answer": "twenty-three"
+      },
+      {
+        "id": "listen03",
+        "instruction_ar": "استمع ثم اختر.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "thirty",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "thirty",
+          "thirteen",
+          "twenty"
+        ],
+        "answer": "thirty"
+      }
+    ]
+  },
+  "audio_policy": {
+    "rule": "Any listening activity must render an enabled play button.",
+    "fallback": "browser_tts",
+    "lang": "en-US",
+    "rate": 0.85
+  }
+}

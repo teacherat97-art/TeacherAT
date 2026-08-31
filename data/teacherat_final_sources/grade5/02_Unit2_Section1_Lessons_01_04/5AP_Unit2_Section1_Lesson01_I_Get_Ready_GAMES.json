@@ -1,0 +1,114 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit_id": "u2",
+  "section_id": "u2_s1",
+  "lesson_id": "u2_s1_l1",
+  "lesson_order_in_section": 1,
+  "lesson_order_in_unit": 1,
+  "lesson_title_en": "I Get Ready",
+  "games": [
+    {
+      "game_id": "u2_s1_l1_game_001",
+      "type": "quick_choice",
+      "title_ar": "افهم الحوار",
+      "skill": "dialogue_comprehension",
+      "levels": [
+        {
+          "level": "easy",
+          "questions": [
+            {
+              "prompt_ar": "ما المرفق الذي يبحث عنه أكرم؟",
+              "options": [
+                "hotel",
+                "school",
+                "mall"
+              ],
+              "answer": "hotel"
+            },
+            {
+              "prompt_ar": "اختر العبارة التي تعني: اذهب مباشرة.",
+              "options": [
+                "Go straight ahead.",
+                "Turn left.",
+                "Stop here."
+              ],
+              "answer": "Go straight ahead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s1_l1_game_002",
+      "type": "memory_match",
+      "title_ar": "طابق المرفق",
+      "skill": "amenities_vocabulary",
+      "pairs": [
+        {
+          "left": "hotel",
+          "right": "فندق"
+        },
+        {
+          "left": "park",
+          "right": "حديقة"
+        },
+        {
+          "left": "school",
+          "right": "مدرسة"
+        },
+        {
+          "left": "mall",
+          "right": "مركز تجاري"
+        },
+        {
+          "left": "police station",
+          "right": "مركز شرطة"
+        },
+        {
+          "left": "town hall",
+          "right": "بلدية / دار البلدية"
+        }
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u2_s1_l1_game_003",
+      "type": "sentence_builder",
+      "title_ar": "رتب تعليمات الاتجاه",
+      "skill": "directions",
+      "rounds": [
+        {
+          "tokens": [
+            "Go",
+            "straight",
+            "ahead."
+          ],
+          "answer": "Go straight ahead."
+        },
+        {
+          "tokens": [
+            "Take",
+            "the first turn",
+            "on the right."
+          ],
+          "answer": "Take the first turn on the right."
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s1_l1_game_004",
+      "type": "map_navigation",
+      "title_ar": "اعثر على الفندق",
+      "skill": "map_directions",
+      "target": "hotel",
+      "clues": [
+        "Go straight ahead.",
+        "Take the first turn on the right.",
+        "It is next to the park."
+      ]
+    }
+  ]
+}

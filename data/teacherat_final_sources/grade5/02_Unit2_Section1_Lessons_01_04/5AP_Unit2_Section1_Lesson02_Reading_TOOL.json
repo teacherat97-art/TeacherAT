@@ -1,0 +1,120 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit": {
+    "unit_id": "u2",
+    "unit_order": 2,
+    "title_en": "Home Town – City / Village: Amenities, Directions and Signs",
+    "title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+    "section": {
+      "section_id": "u2_s1",
+      "section_order": 1,
+      "title_en": "Amenities",
+      "title_ar": "المرافق"
+    }
+  },
+  "lesson": {
+    "lesson_id": "u2_s1_l2",
+    "lesson_order_in_section": 2,
+    "lesson_order_in_unit": 2,
+    "title_en": "Reading",
+    "title_ar": "قراءة",
+    "source": {
+      "type": "official_textbook",
+      "pages": [
+        35
+      ],
+      "verified_from_uploaded_page": true
+    }
+  },
+  "objectives_ar": [
+    "يقرأ التلميذ حواراً قصيراً حول طلب الاتجاه إلى مرفق في المدينة.",
+    "يفهم السؤال: Is there a bookshop nearby?",
+    "يفهم: Where is it? Can you show me the way, please?",
+    "يتعرف على تعليمات الاتجاه: Go along the main road.",
+    "يفهم وصف الموقع باستعمال between.",
+    "يستخرج معلومات من حوار ويجيب عن أسئلة الفهم.",
+    "يكمل حواراً جديداً اعتماداً على خريطة."
+  ],
+  "core_language": {
+    "amenities": [
+      "bookshop",
+      "primary school",
+      "cybercafé",
+      "toy shop",
+      "library",
+      "town hall",
+      "garden",
+      "shops"
+    ],
+    "questions": [
+      "Is there a bookshop nearby?",
+      "Where is it?",
+      "Can you show me the way, please?"
+    ],
+    "directions_and_location": [
+      "Go along the main road.",
+      "The bookshop is between the primary school and the cybercafé.",
+      "Go straight ahead.",
+      "It's next to the library."
+    ],
+    "dialogue": [
+      {
+        "speaker": "Mohamed",
+        "text_en": "Excuse me! Is there a bookshop nearby?"
+      },
+      {
+        "speaker": "Ania",
+        "text_en": "Sure!"
+      },
+      {
+        "speaker": "Mohamed",
+        "text_en": "Where is it? Can you show me the way, please?"
+      },
+      {
+        "speaker": "Ania",
+        "text_en": "Go along the main road. The bookshop is between the primary school and the cybercafé."
+      },
+      {
+        "speaker": "Mohamed",
+        "text_en": "Thanks!"
+      },
+      {
+        "speaker": "Ania",
+        "text_en": "You're welcome!"
+      }
+    ]
+  },
+  "learning_activities": [
+    {
+      "id": "u2_s1_l2_act_01",
+      "type": "reading_comprehension",
+      "questions": [
+        "Is Ania giving Mohamed directions to the bookshop?",
+        "Where is the bookshop?"
+      ]
+    },
+    {
+      "id": "u2_s1_l2_act_02",
+      "type": "map_dialogue_completion",
+      "map_landmarks": [
+        "toy shop",
+        "library",
+        "town hall",
+        "garden",
+        "shops"
+      ],
+      "target": "toy shop",
+      "expected_language": [
+        "Excuse me!",
+        "Where is the toy shop, please?",
+        "Go straight ahead.",
+        "It's next to the library.",
+        "Thanks!",
+        "You're welcome!"
+      ]
+    }
+  ]
+}

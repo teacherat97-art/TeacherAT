@@ -1,0 +1,82 @@
+{
+  "grade": "4AP",
+  "sequence": "Sequence One: Family and Friends",
+  "unit": "Unit 1",
+  "section": "Section One: Family",
+  "language": "English",
+  "project": "TeacherAT",
+  "design_principle": "Each lesson file is self-contained and usable independently by the educational tool or educational games engine.",
+  "lesson_number": 6,
+  "lesson_title": "Occupations and Jobs",
+  "source_label": "Lesson Six",
+  "purpose": "Educational games content definition",
+  "learning_targets": [
+    "Identify and name common occupations shown in the lesson.",
+    "Distinguish between different job words through pictures and spelling.",
+    "Use the article a before job nouns in simple naming sentences.",
+    "Build correct job words from letter groups."
+  ],
+  "allowed_vocabulary": [
+    "teacher",
+    "dentist",
+    "fireman",
+    "policeman",
+    "pilot",
+    "doctor",
+    "painter",
+    "farmer",
+    "taxi driver",
+    "bus driver"
+  ],
+  "allowed_language_patterns": [
+    "a teacher",
+    "a dentist",
+    "a fireman",
+    "a policeman",
+    "a pilot",
+    "a doctor",
+    "a painter",
+    "a farmer",
+    "a taxi driver",
+    "a bus driver"
+  ],
+  "games": [
+    {
+      "type": "picture_choice",
+      "title": "Who is it?",
+      "instruction": "Look at the worker and choose the correct job.",
+      "skill": "vocabulary recognition"
+    },
+    {
+      "type": "unscramble",
+      "title": "Build the Job",
+      "instruction": "Unscramble the letters to make the job word.",
+      "skill": "spelling"
+    },
+    {
+      "type": "word_parts",
+      "title": "Join the Parts",
+      "instruction": "Join the beginning and ending to make a correct occupation.",
+      "skill": "word formation"
+    },
+    {
+      "type": "quick_quiz",
+      "title": "Job Challenge",
+      "instruction": "Choose the correct occupation for each short clue.",
+      "skill": "meaning"
+    }
+  ],
+  "question_generation_rules": [
+    "Generate questions only from the lesson's declared vocabulary and language focus.",
+    "Use one clear correct answer unless the game type explicitly supports multiple answers.",
+    "Keep distractors plausible but unambiguous.",
+    "Avoid introducing vocabulary or grammar from later lessons.",
+    "Rotate names and contexts while preserving the same learning target.",
+    "Provide immediate corrective feedback after wrong answers."
+  ],
+  "difficulty_levels": {
+    "easy": "picture/word recognition and direct matching",
+    "medium": "short sentence completion and categorisation",
+    "hard": "sentence building, error correction, or short contextual clues"
+  }
+}

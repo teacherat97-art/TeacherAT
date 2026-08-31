@@ -1,0 +1,179 @@
+TeacherAT — FINAL WEBSITE PRODUCTION V4 REPORT
+تاريخ الإغلاق: 2026-08-24
+
+1. Executive Summary
+الحالة: PASS على الدمج البنيوي والكود الساكن، مع NOT RUN لاختبارات HTTP الفعلية وNOT VERIFIED EXTERNALLY لتكامل Google Meet بسبب غياب dependency (werkzeug) في بيئة الفحص الحالية.
+تم دمج الحزمة التربوية Master-Validated دون إعادة توليدها، وفصل Lesson/Course access عن اشتراك Tools/Games، وإلغاء أي Free Curriculum Lesson exposure في منطق التجربة المجانية.
+
+2. Input Website ZIP
+TeacherAT_FINAL_PRODUCTION_RELEASE(2).zip
+
+3. Input Curriculum ZIP
+TeacherAT_FINAL_CURRICULUM_CONTENT_RELEASE_V3_MASTER_VALIDATED(1).zip
+
+4. Current architecture discovered
+Flask/Python + SQLAlchemy-style models + Jinja templates + static JS/CSS + PostgreSQL/runtime configuration + Google Meet service + JSON curriculum loaders.
+
+5. Files changed
+342 ملفًا اختلفت عن الإدخال، معظمها ملفات المحتوى Master-Validated المدمجة. أضيفت 5 ملفات QA/traceability تحت data/curriculum_release_meta بالإضافة إلى هذا التقرير.
+أهم ملفات الكود/الواجهة المعدلة: app.py, templates/home.html, templates/base.html, templates/free_lessons.html, templates/content_unit_lessons.html.
+
+6. Curriculum integration — PASS
+تم استبدال Lesson payloads وTool payloads وGames sets بالمحتوى Master-Validated. فحص المطابقة المباشرة بين الحزمة المصدر والمحتوى المدمج: 0 mismatches عبر الطبقات الثلاث.
+
+7. Final curriculum counts — PASS
+3AP 39 / 4AP 62 / 5AP 51 / 1MS 32 / 2MS 34 / 3MS 25 / 4MS 51.
+TOTAL = 294 Lessons + 294 Tools + 294 Games sets.
+
+8. Triple validation — PASS
+294/294 complete triples. Missing triples = 0.
+
+9. Identity validation — PASS
+تم بناء canonical indexes من Master-Validated grade indexes مع الحفاظ على grade_id + lesson_id والـtitles/order/unit/sequence/real section.
+
+10. Renderer compatibility — PASS STATIC / NOT RUN HTTP
+تم الحفاظ على schemas التي يقرأها الموقع: Lesson files منفردة، Tools مجمعة في unit/sequence JSON، Games مجمعة في catalog per grade.
+
+11. Lessons/Courses privacy model — FIXED
+تم إلغاء free-trial bypass للدروس canonical. Route الخاص بالدرس لا يمنح وصولًا مجانيًا بسبب lesson identity.
+
+12. Teacher ownership protection — FIXED
+Teacher يستطيع فتح الدرس الخاص به فقط؛ Teacher آخر لا يحصل على owner access. ملفات الدرس الداعمة ترث نفس الحماية.
+
+13. Tools/Games subscription model — PASS CODE AUDIT
+resource_access يفصل tool/game عن lesson access.
+
+14. Teacher premium correction — PASS CODE AUDIT
+Teacher role وحده لا يفتح Premium Tools/Games؛ يحتاج grade entitlement مثل Student، مع Admin exception فقط.
+
+15. Grade entitlement enforcement — PASS CODE AUDIT
+active_educational_access مربوط بـgrade_id، مع legacy student compatibility محصور في grade الطالب نفسه.
+
+16. Legacy subscription compatibility — PASS CODE AUDIT
+Legacy content subscription لا يفتح Lesson/Course بعد الإصلاح؛ preserved explicit lesson entitlement فقط يمكن أن يبقي وصول طالب قديم إلى درس خاص.
+
+17. Free sample engine — FIXED
+Tool وGames يستخدمان الآن نفس هويتي الدرسين لكل Grade، باختيار deterministic daily hash.
+Free Tools active = 14.
+Free Games sets active = 14.
+
+18. Proof Lessons are not Free Samples — PASS CODE AUDIT
+free_trial_lesson_ids يقبل tool/game فقط. is_free_trial_item يعيد False لأي kind آخر. can_access_canonical_lesson لا يحتوي free lesson bypass.
+Free Curriculum Lessons exposed by trial engine = 0.
+Legacy /free-lessons يعيد التوجيه إلى Free Tools/Games section بدل عرض Lessons.
+
+19. Homepage changes — FIXED
+حذفت Free Lesson column وteacher-authored free lesson section. الصفحة تعرض Tools + Games فقط، وتشرح بوضوح أن Lessons/Courses خاصة ومنفصلة.
+
+20. Clickability defects found/fixed
+تم إصلاح 2 حالات مؤكدة مرتبطة بتجربة الدروس: رابط/قسم Free Lessons القديم ومسار /free-lessons. Static scan النهائي: href="#" = 0، javascript:void(0) = 0، empty href = 0.
+الفحص التفاعلي في browser: NOT RUN.
+
+21. Dead links found/fixed
+Known policy-dead Free Lesson navigation: 2 found / 2 fixed. Full runtime route crawl: NOT RUN.
+
+22. Marketing copy changes — FIXED
+أزيلت صياغات توحي بأن Lesson Content جزء من التجربة المجانية. الاشتراك موضح: 1000 DZD / 31 days = Tools + Games للسنة المحددة فقط.
+
+23. Navigation changes — FIXED
+"دروس مجانية" أصبحت "تجارب مجانية" وتشير إلى صفحة التجارب التي تقود إلى Tools/Games.
+
+24. Student dashboard — PASS CODE/TEMPLATE AUDIT
+النص الحالي يوضح أن 1000 DZD لا يشمل دروس الأساتذة.
+
+25. Teacher dashboard — PASS CODE AUDIT
+Ownership منفصل عن Tools/Games entitlement.
+
+26. Visual support requirements
+35 requirements عبر 29 lessons كما ورد في VISUAL_SUPPORT_REQUIREMENTS.json.
+
+27. Visual support implemented
+0 assets جديدة: لم يتم اختراع URLs أو صور غير موثوقة، ولا توجد assets Master-provided تسمح بإغلاق المتطلبات الـ35 بأمان.
+
+28. Visual support remaining — NEEDS VISUAL ASSET
+35 requirements / 29 lessons محفوظة في data/curriculum_release_meta/VISUAL_SUPPORT_REQUIREMENTS.json للمراجعة/الإضافة اللاحقة.
+
+29. TTS integration — PASS CONTENT / NOT RUN BROWSER
+الحزمة المصدر تؤكد final validator: 0 Arabic TTS, 0 metadata/developer TTS, 0 placeholder TTS, 0 malformed-frame TTS, 0 known wrong-grammar TTS. Browser speech execution: NOT RUN.
+
+30. Reading integration — PASS CONTENT / STATIC COMPATIBILITY
+الحزمة Master-Validated تفيد 0 unresolved text dependency. Renderer بقي متوافقًا مع payloads الحالية. HTTP/browser rendering: NOT RUN.
+
+31. Listening integration — PASS CONTENT / STATIC COMPATIBILITY
+الحزمة Master-Validated تفيد أن listening games المحتاجة للصوت تملك source/TTS. Browser playback: NOT RUN.
+
+32. Security/IDOR tests
+Static authorization audit: FIXED/PASS CODE AUDIT.
+Live authenticated HTTP matrix: NOT RUN بسبب عدم إمكانية استيراد Flask stack في البيئة الحالية.
+
+33. Direct URL tests
+Premium Tool/Game / private Lesson HTTP requests: NOT RUN.
+Server-side guards موجودة في routes وتمت مراجعتها ساكنًا.
+
+34. Google Meet regression audit
+Python source compiled successfully، ولم يتم تعديل google_meet_service.py أو منطق Meet عمدًا. External Google integration: NOT VERIFIED EXTERNALLY.
+
+35. JSON validation — PASS
+714 JSON files في الموقع النهائي parsed successfully. Broken JSON = 0.
+الحزمة التربوية الأصلية نفسها تسجل 892/892 JSON PASS قبل الدمج.
+
+36. Python validation — PASS
+27 Python files compiled; failures = 0.
+
+37. Jinja validation — PASS
+87 templates parsed; failures = 0.
+
+38. JavaScript validation — PASS
+2 JS files checked with node --check; failures = 0.
+
+39. Runtime HTTP validation — NOT RUN
+Import attempt failed لأن بيئة الفحص لا تحتوي werkzeug. هذا نقص dependency في بيئة العمل الحالية، وليس دليلًا على خطأ داخل ZIP. HTTP routes tested = 0; HTTP failures attributable to application = NOT VERIFIED.
+
+40. Vercel compatibility — PASS STATIC
+تم الحفاظ على project structure, entry point, requirements, environment names/configuration. لم يتم deploy.
+
+41. Secrets/security scan
+لم تتم إضافة secrets/tokens/passwords جديدة. Production credentials لم تُطلب ولم تُستخدم.
+
+42. Remaining limitations
+- 35 visual requirements تحتاج assets/support حقيقي.
+- HTTP/browser tests لم تعمل في هذه البيئة.
+- Google Meet external execution لم يتم التحقق منه.
+
+43. Human-review items
+0 curriculum human-review blockers موروثة من Master package.
+Visual assets remaining = 35 NEEDS VISUAL ASSET.
+
+44. Deployment notes
+لا يوجد deploy أو git push أو production DB mutation. النسخة معدة للرفع/النشر بعد أخذ backup واختبار staging/preview على Vercel مع environment variables الفعلية.
+
+45. Final verdict
+PASS FOR MASTER CURRICULUM INTEGRATION AND STATIC PRODUCTION CLOSURE.
+NOT RUN: runtime HTTP/security matrix بسبب dependency غير متاحة محليًا.
+NOT VERIFIED EXTERNALLY: Google Meet.
+NEEDS VISUAL ASSET: 35 requirements.
+
+ACTUAL COUNTS SUMMARY
+Curriculum Lessons integrated: 294
+Tools integrated: 294
+Games sets integrated: 294
+Missing triples: 0
+Free Tools active: 14
+Free Games sets active: 14
+Free Curriculum Lessons exposed by trial engine: 0
+Premium direct URLs blocked: NOT RUN (server-side guards verified statically)
+Private lesson direct URLs blocked: NOT RUN (server-side guards verified statically)
+Clickability defects found/fixed: 2 / 2 confirmed policy-navigation cases
+Broken links found/fixed: 2 / 2 confirmed legacy Free Lesson navigation cases
+Misleading subscription/free-lesson texts fixed: homepage/navigation/locked-copy set corrected
+Student-facing technical strings: no new internal metadata exposed by integration; full browser scan NOT RUN
+Visual requirements total: 35
+Visual requirements implemented: 0
+Visual requirements remaining: 35
+JSON files parsed: 714
+Python files compiled: 27
+Templates validated: 87
+JS files validated: 2
+HTTP routes tested: 0
+HTTP failures: NOT RUN
+Human-review curriculum items: 0

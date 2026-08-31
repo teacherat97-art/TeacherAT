@@ -1,0 +1,178 @@
+TeacherAT — FINAL PRODUCTION VERIFICATION REPORT
+تقرير التحقق النهائي للإنتاج
+==============================================================================
+
+SUMMARY
+- تم العمل على نسخة مستقلة مستخرجة مباشرة من TeacherAT_LESSON_CONTENT_JSON_FINAL_REPAIRED(2).zip.
+- المنهج: MINIMAL SAFE CHANGE؛ لم تتم إعادة بناء الموقع أو Lesson Content أو Games engines.
+- تم إصلاح العيوب المؤكدة فقط، مع إبقاء الروابط المباشرة الحالية للدروس.
+
+ARCHITECTURE / INTEGRATION
+- Lesson Content يبقى JSON-per-lesson مع index لكل مستوى.
+- أضيفت طبقة Section خفيفة عبر query parameter داخل route الوحدة نفسها؛ لم تتغير lesson URLs.
+- 4MS ما زال Lesson Content فقط داخل المشروع؛ لا Tool/Games links وهمية.
+
+CONFIRMED DEFECTS FIXED
+1. Section navigation: أضيف عرض Sections قبل الدروس في الوحدات التي تستعمل Sections.
+2. Section numbering: العرض يستعمل number_in_section عند وجود Section.
+3. 5AP Unit 1 Section One: أضيفت metadata المفقودة.
+4. 4AP Section metadata: وُحّدت العناوين/IDs وفق المرجع.
+5. Technical dotted paths: أزيلت blocks داخلية مثل reading.text / integration.model من UI/TTS.
+6. 1MS I Pronounce: صيغت أسئلة Odd Sound Out بوضوح.
+7. hear/fear: تم توحيد fear مع كلمات نفس صوت hear في target البريطاني /ɪə/.
+8. 1MS G06 Match the Sound: أزيل تكرار hear الغامض وأصبحت العناصر فريدة.
+9. Games duplicate visible options: أصلحت الخيارات التي كانت تختلف فقط بمسافتين وتنهار بصريًا في HTML.
+10. 4MS Reading renderer: يعرض instruction_ar عندما تكون Student-facing.
+11. Middle-school navigation copy: لم يعد UI يطلب اختيار Term حقيقي غير موجود؛ يعرض Sequences.
+12. TTS locale: أضيف tts_locale اختياري، واستخدم en-GB فقط للدروس التي تستهدف /ɪə/ صراحة.
+13. Legacy resolver: أوقف البحث الصامت عبر Units غير مرتبطة؛ عند غياب match موثوق يعود legacy fallback.
+
+NOT REPRODUCIBLE / PRIOR AUDIT FALSE POSITIVE
+- Tuesday / d: الملاحظة السابقة بأن Tuesday لا تحتوي d كانت خاطئة. الكلمة تُكتب Tuesday ويُنطق /d/ في UK/US؛ لذلك بقيت في Pronounced d ولم تُعدل.
+- Jinja count القديم غير الدقيق: العد الفعلي الحالي 84 template، وليس 85.
+
+REFERENCE FACTUAL CORRECTIONS
+- 1MS I Pronounce: المرجع وضع fear ضمن distractors رغم أنه يشارك hear في target البريطاني /ɪə/. تم توحيد Tool/Lesson Content/Games إلى التصنيف الصحيح لهذا target.
+- Tuesday لم تُعتبر Reference defect بعد التحقق؛ بقيت كما هي.
+
+SECTION VALIDATION
+- Section issues after repair: 0
+- 4AP/5AP: كل درس غير تمهيدي يحمل Section metadata، وnumber_in_section متصل من 1 داخل كل Section.
+
+COUNTS
+- 3AP: lessons=39/39, tool_links=39, game_links=39, missing_tool=0, missing_games=0
+- 4AP: lessons=62/62, tool_links=62, game_links=62, missing_tool=0, missing_games=0
+- 5AP: lessons=51/51, tool_links=51, game_links=51, missing_tool=0, missing_games=0
+- 1MS: lessons=32/32, tool_links=32, game_links=32, missing_tool=0, missing_games=0
+- 2MS: lessons=34/34, tool_links=34, game_links=34, missing_tool=0, missing_games=0
+- 3MS: lessons=25/25, tool_links=25, game_links=25, missing_tool=0, missing_games=0
+- 4MS: lessons=51/51, tool_links=0, game_links=0, missing_tool=51, missing_games=51
+
+GAMES
+- 1MS = 231
+- 2MS = 200
+- 3MS = 154
+- Middle School total = 585
+- Ambiguous sorting / duplicate choice issues after repair = 0
+
+TTS / PRONUNCIATION
+- Student-visible dotted technical paths after repair = 0
+- fear category in Sounds Like Hear = True
+- Tuesday category in Silent or pronounced d? = Pronounced d
+- en-GB scoped only to four Lesson Content files that explicitly teach /ɪə/.
+
+VALIDATORS
+- Lesson Content validator: PASS; errors=0, warnings=0
+- JSON parse: 706/706 PASS
+- Lesson Content Schema: 294/294 PASS
+- Python compileall: PASS
+- JavaScript node --check: PASS
+- Jinja parse: 84/84 PASS
+- Technical dotted path audit: PASS (0 found)
+- Game ambiguity/duplicate choice audit: PASS (0 found)
+
+RUNTIME / BROWSER
+- Flask runtime: NOT RUN — Flask is not installed in this execution environment.
+- Browser smoke test: NOT RUN — no local browser/runtime session against this Flask app was available.
+- Web Speech runtime: NOT RUN.
+
+SECURITY
+- CSP still contains unsafe-inline in security_utils.py (style-src and script-src).
+- لم يتم تغييره لأن إزالته بأمان تتطلب نقل/nonce-hash للـinline code وقد توسع المهمة وتسبب regression. Remaining hardening note فقط.
+
+MODIFIED FILES
+- Existing files modified: 84
+  app.py
+  data/games/english/grade4/catalog.json
+  data/games/english/grade5/catalog.json
+  data/games/english/middle1/catalog.json
+  data/lesson_content/english/1MS/lessons/1AM-S3-L05.json
+  data/lesson_content/english/1MS/lessons/1AM_SEQ1_L04.json
+  data/lesson_content/english/1MS/lessons/1AM_SEQ2_L03.json
+  data/lesson_content/english/1MS/lessons/1AM_SEQ3_L02.json
+  data/lesson_content/english/2MS/lessons/2AM_SEQ4_L09.json
+  data/lesson_content/english/2MS/lessons/2AM_SEQ4_L10.json
+  data/lesson_content/english/4AP/index.json
+  data/lesson_content/english/4AP/lessons/u1_s1_l1.json
+  data/lesson_content/english/4AP/lessons/u1_s1_l10.json
+  data/lesson_content/english/4AP/lessons/u1_s1_l11.json
+  data/lesson_content/english/4AP/lessons/u1_s1_l12.json
+  data/lesson_content/english/4AP/lessons/u1_s1_l2.json
+  data/lesson_content/english/4AP/lessons/u1_s1_l3.json
+  data/lesson_content/english/4AP/lessons/u1_s1_l4.json
+  data/lesson_content/english/4AP/lessons/u1_s1_l5.json
+  data/lesson_content/english/4AP/lessons/u1_s1_l6.json
+  data/lesson_content/english/4AP/lessons/u1_s1_l7.json
+  data/lesson_content/english/4AP/lessons/u1_s1_l8.json
+  data/lesson_content/english/4AP/lessons/u1_s1_l9.json
+  data/lesson_content/english/4AP/lessons/u1_s2_l1.json
+  data/lesson_content/english/4AP/lessons/u1_s2_l2.json
+  data/lesson_content/english/4AP/lessons/u1_s2_l3.json
+  data/lesson_content/english/4AP/lessons/u1_s2_l4.json
+  data/lesson_content/english/4AP/lessons/u1_s2_l5.json
+  data/lesson_content/english/4AP/lessons/u1_s2_l6.json
+  data/lesson_content/english/4AP/lessons/u1_s2_l7.json
+  data/lesson_content/english/4AP/lessons/u2_s2_l1.json
+  data/lesson_content/english/4AP/lessons/u2_s2_l2.json
+  data/lesson_content/english/4AP/lessons/u2_s2_l3.json
+  data/lesson_content/english/4AP/lessons/u2_s2_l4.json
+  data/lesson_content/english/4AP/lessons/u2_s2_l5.json
+  data/lesson_content/english/4AP/lessons/u3_s1_l1.json
+  data/lesson_content/english/4AP/lessons/u3_s1_l2.json
+  data/lesson_content/english/4AP/lessons/u3_s1_l3.json
+  data/lesson_content/english/4AP/lessons/u3_s1_l4.json
+  data/lesson_content/english/4AP/lessons/u3_s1_l5.json
+  data/lesson_content/english/4AP/lessons/u3_s2_l1.json
+  data/lesson_content/english/4AP/lessons/u3_s2_l2.json
+  data/lesson_content/english/4AP/lessons/u3_s2_l3.json
+  data/lesson_content/english/4AP/lessons/u3_s2_l4.json
+  data/lesson_content/english/4AP/lessons/u3_s2_l5.json
+  data/lesson_content/english/4AP/lessons/u4_s1_l1.json
+  data/lesson_content/english/4AP/lessons/u4_s1_l2.json
+  data/lesson_content/english/4AP/lessons/u4_s1_l3.json
+  data/lesson_content/english/4AP/lessons/u4_s1_l4.json
+  data/lesson_content/english/4AP/lessons/u4_s1_l5.json
+  data/lesson_content/english/4AP/lessons/u4_s2_l1.json
+  data/lesson_content/english/4AP/lessons/u4_s2_l2.json
+  data/lesson_content/english/4AP/lessons/u4_s2_l3.json
+  data/lesson_content/english/4AP/lessons/u4_s2_l4.json
+  data/lesson_content/english/4AP/lessons/u4_s2_l5.json
+  data/lesson_content/english/4AP/lessons/u5_s1_l1.json
+  data/lesson_content/english/4AP/lessons/u5_s1_l2.json
+  data/lesson_content/english/4AP/lessons/u5_s1_l3.json
+  data/lesson_content/english/4AP/lessons/u5_s1_l4.json
+  data/lesson_content/english/4AP/lessons/u5_s2_l1.json
+  data/lesson_content/english/4AP/lessons/u5_s2_l2.json
+  data/lesson_content/english/4AP/lessons/u5_s2_l3.json
+  data/lesson_content/english/4MS/lessons/4AM-S1-L17.json
+  data/lesson_content/english/5AP/index.json
+  data/lesson_content/english/5AP/lessons/u1_l1.json
+  data/lesson_content/english/5AP/lessons/u1_l2.json
+  data/lesson_content/english/5AP/lessons/u1_l3.json
+  data/lesson_content/english/5AP/lessons/u1_l4.json
+  data/lesson_content/english/5AP/lessons/u1_l5.json
+  data/lesson_content/english/5AP/lessons/u1_l6.json
+  data/lesson_content/english/5AP/lessons/u1_l7.json
+  data/lesson_content/english/5AP/lessons/u1_l8.json
+  data/lesson_content/english/5AP/lessons/u1_s2_l4.json
+  data/lesson_content/english/5AP/lessons/u2_s1_l1.json
+  data/lesson_content/english/5AP/lessons/u2_s1_l6.json
+  data/lesson_content/english/5AP/lessons/u3_s1_l6.json
+  data/lesson_content/english/5AP/lessons/u3_s2_l2.json
+  data/lesson_content/english/5AP/lessons/u3_s2_l3.json
+  data/lesson_content/english/5AP/lessons/u3_s2_l5.json
+  data/middle1/english/curriculum/sequence2.json
+  templates/lesson_content.html
+  templates/lesson_content_index.html
+  templates/lesson_content_unit.html
+  validate_lesson_content.py
+
+ADDED FILES
+- TEACHERAT_FINAL_PRODUCTION_VERIFICATION_REPORT_AR.txt
+
+DELETED FILES
+- None
+
+FINAL STATUS
+- Static/schema/content/link/regression validation: PASS.
+- Production runtime/browser validation remains required on the user machine before deployment because it could not be executed here.

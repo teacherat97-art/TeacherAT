@@ -1,0 +1,205 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u5",
+  "lesson_id": "u5_l3",
+  "lesson_title_en": "My Phonics",
+  "games": [
+    {
+      "game_id": "u5_l3_g1",
+      "type": "picture_word_match",
+      "title_ar": "الكلمة والصورة",
+      "pairs": [
+        [
+          "long hair",
+          "picture:long_hair"
+        ],
+        [
+          "doll",
+          "picture:doll"
+        ],
+        [
+          "box",
+          "picture:box"
+        ],
+        [
+          "fox",
+          "picture:fox"
+        ],
+        [
+          "frog",
+          "picture:frog"
+        ]
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u5_l3_g2",
+      "type": "listen_and_choose",
+      "title_ar": "استمع واختر",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "doll",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "doll",
+            "fox",
+            "box"
+          ],
+          "answer": "doll"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "box",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "frog",
+            "box",
+            "doll"
+          ],
+          "answer": "box"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "fox",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "fox",
+            "box",
+            "frog"
+          ],
+          "answer": "fox"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "frog",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "doll",
+            "frog",
+            "fox"
+          ],
+          "answer": "frog"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "long hair",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "long hair",
+            "frog",
+            "box"
+          ],
+          "answer": "long hair"
+        }
+      ]
+    },
+    {
+      "game_id": "u5_l3_g3",
+      "type": "missing_letter",
+      "title_ar": "الحرف الناقص",
+      "rounds": [
+        {
+          "prompt": "d _ l l",
+          "answer": "o"
+        },
+        {
+          "prompt": "b _ x",
+          "answer": "o"
+        },
+        {
+          "prompt": "f _ x",
+          "answer": "o"
+        },
+        {
+          "prompt": "fr _ g",
+          "answer": "o"
+        },
+        {
+          "prompt": "l _ ng hair",
+          "answer": "o"
+        }
+      ]
+    },
+    {
+      "game_id": "u5_l3_g4",
+      "type": "word_builder",
+      "title_ar": "كوّن الكلمة",
+      "rounds": [
+        {
+          "letters": [
+            "l",
+            "l",
+            "o",
+            "d"
+          ],
+          "answer": "doll"
+        },
+        {
+          "letters": [
+            "x",
+            "b",
+            "o"
+          ],
+          "answer": "box"
+        },
+        {
+          "letters": [
+            "x",
+            "o",
+            "f"
+          ],
+          "answer": "fox"
+        },
+        {
+          "letters": [
+            "g",
+            "f",
+            "r",
+            "o"
+          ],
+          "answer": "frog"
+        }
+      ]
+    }
+  ],
+  "game_policy": {
+    "strict_to_lesson": true,
+    "immediate_feedback": true,
+    "audio_replay": true
+  }
+}

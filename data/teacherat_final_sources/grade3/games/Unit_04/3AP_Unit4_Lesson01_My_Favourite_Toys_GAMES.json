@@ -1,0 +1,177 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u4",
+  "lesson_id": "u4_l1",
+  "lesson_title_en": "My Favourite Toys",
+  "games": [
+    {
+      "game_id": "u4_l1_game_001",
+      "type": "picture_word_match",
+      "title_ar": "طابق اللعبة باسمها",
+      "pairs": [
+        [
+          "car",
+          "picture:car"
+        ],
+        [
+          "doll",
+          "picture:doll"
+        ],
+        [
+          "kite",
+          "picture:kite"
+        ]
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u4_l1_game_002",
+      "type": "listen_and_tap",
+      "title_ar": "استمع واضغط",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "car",
+            "lang": "en-GB",
+            "rate": 0.7,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "car",
+            "doll",
+            "kite"
+          ],
+          "answer": "car"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "doll",
+            "lang": "en-GB",
+            "rate": 0.7,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "kite",
+            "doll",
+            "car"
+          ],
+          "answer": "doll"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "kite",
+            "lang": "en-GB",
+            "rate": 0.7,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "doll",
+            "car",
+            "kite"
+          ],
+          "answer": "kite"
+        }
+      ]
+    },
+    {
+      "game_id": "u4_l1_game_003",
+      "type": "favourite_toy_dialogue",
+      "title_ar": "لعبتي المفضلة",
+      "question": "What's your favourite toy?",
+      "rounds": [
+        {
+          "context": "picture:car",
+          "answer": "It's a car."
+        },
+        {
+          "context": "picture:doll",
+          "answer": "It's a doll."
+        },
+        {
+          "context": "picture:kite",
+          "answer": "It's a kite."
+        }
+      ]
+    },
+    {
+      "game_id": "u4_l1_game_004",
+      "type": "sentence_builder",
+      "title_ar": "رتب الجملة",
+      "rounds": [
+        {
+          "tokens": [
+            "It's",
+            "a",
+            "car."
+          ],
+          "answer": "It's a car."
+        },
+        {
+          "tokens": [
+            "It's",
+            "a",
+            "doll."
+          ],
+          "answer": "It's a doll."
+        },
+        {
+          "tokens": [
+            "It's",
+            "a",
+            "kite."
+          ],
+          "answer": "It's a kite."
+        },
+        {
+          "tokens": [
+            "What's",
+            "your",
+            "favourite",
+            "toy?"
+          ],
+          "answer": "What's your favourite toy?"
+        }
+      ],
+      "shuffle_tokens": true
+    },
+    {
+      "game_id": "u4_l1_game_005",
+      "type": "memory_pairs",
+      "title_ar": "ذاكرة الألعاب",
+      "pairs": [
+        [
+          "car",
+          "picture:car"
+        ],
+        [
+          "doll",
+          "picture:doll"
+        ],
+        [
+          "kite",
+          "picture:kite"
+        ]
+      ],
+      "shuffle": true
+    }
+  ],
+  "game_policy": {
+    "use_only_lesson_content": true,
+    "immediate_feedback": true,
+    "shuffle_where_possible": true,
+    "audio_rule": "أي لعبة استماع يجب أن تحتوي زر تشغيل وإعادة تشغيل فعّال."
+  }
+}

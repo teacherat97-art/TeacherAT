@@ -1,0 +1,114 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit_id": "u2",
+  "unit_order": 2,
+  "unit_title_en": "Home Town – City / Village: Amenities, Directions and Signs",
+  "unit_title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+  "section_id": "u2_s2",
+  "section_order": 2,
+  "section_title_en": "Directions and Signs",
+  "section_title_ar": "الاتجاهات والإشارات",
+  "lesson_id": "u2_s2_l6",
+  "lesson_order_in_section": 6,
+  "lesson_title_en": "I Learn to Write",
+  "games": [
+    {
+      "game_id": "u2_s2_l6_game_001",
+      "type": "route_sentence_builder",
+      "title_ar": "ابنِ جملة الطريق",
+      "rounds": [
+        {
+          "tokens": [
+            "To go to the mosque,",
+            "go straight ahead",
+            "."
+          ],
+          "answer": "To go to the mosque, go straight ahead."
+        },
+        {
+          "tokens": [
+            "The mosque",
+            "is",
+            "next to the library",
+            "."
+          ],
+          "answer": "The mosque is next to the library."
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s2_l6_game_002",
+      "type": "choose_route_word",
+      "title_ar": "اختر كلمة الطريق",
+      "questions": [
+        {
+          "prompt": "Turn ___",
+          "options": [
+            "left",
+            "library",
+            "mosque"
+          ],
+          "answer": "left"
+        },
+        {
+          "prompt": "go ___ this street",
+          "options": [
+            "along",
+            "between",
+            "next"
+          ],
+          "answer": "along"
+        },
+        {
+          "prompt": "___ the library and the town hall",
+          "options": [
+            "between",
+            "straight",
+            "right"
+          ],
+          "answer": "between"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s2_l6_game_003",
+      "type": "map_route_challenge",
+      "title_ar": "تحدي الخريطة",
+      "start": "garden road",
+      "destination": "bookshop",
+      "correct_route": [
+        "go along this street",
+        "turn right",
+        "between the library and the town hall"
+      ]
+    },
+    {
+      "game_id": "u2_s2_l6_game_004",
+      "type": "where_is_it",
+      "title_ar": "أين يقع؟",
+      "questions": [
+        {
+          "prompt": "The bookshop is ___ the library and the town hall.",
+          "options": [
+            "between",
+            "behind",
+            "opposite"
+          ],
+          "answer": "between"
+        },
+        {
+          "prompt": "The mosque is ___ the library.",
+          "options": [
+            "next to",
+            "inside",
+            "under"
+          ],
+          "answer": "next to"
+        }
+      ]
+    }
+  ]
+}

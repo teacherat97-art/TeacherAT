@@ -1,0 +1,79 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 3,
+  "unit_id": "u3",
+  "unit_order": 3,
+  "unit_title_en": "Holidays and Travelling",
+  "unit_title_ar": "العطل والسفر",
+  "section_id": "u3_s2",
+  "section_order": 2,
+  "section_title_en": "Travelling",
+  "section_title_ar": "السفر",
+  "lesson_id": "u3_s2_l1",
+  "lesson_order_in_section": 1,
+  "lesson_title_en": "I Read and Interact",
+  "lesson_focus_en": "Means of transport and expressing travel preferences",
+  "lesson_focus_ar": "وسائل النقل والتعبير عن وسيلة السفر المفضلة",
+  "objectives_ar": [
+    "يتعرف التلميذ على وسائل النقل الأساسية المرتبطة بالسفر.",
+    "يفهم حوارًا بسيطًا عن وجهة العطلة ووسيلة السفر.",
+    "يسأل: Where are you going for holidays?",
+    "يسأل: How do you like to travel?",
+    "يجيب باستعمال: I am going to ... / I love travelling by ...",
+    "يستعمل by + means of transport استعمالًا صحيحًا."
+  ],
+  "core_language": {
+    "means_of_transport": [
+      "plane",
+      "car",
+      "boat",
+      "bus",
+      "train",
+      "bike"
+    ],
+    "questions": [
+      "Where are you going for holidays?",
+      "How do you like to travel?"
+    ],
+    "answers": [
+      "I am going to London.",
+      "I love travelling by plane.",
+      "That's amazing!"
+    ],
+    "grammar_focus": {
+      "pattern": "travel by + means of transport",
+      "examples": [
+        "by plane",
+        "by car",
+        "by bus",
+        "by train",
+        "by boat",
+        "by bike"
+      ]
+    }
+  },
+  "tool_activities": [
+    {
+      "type": "picture_vocabulary",
+      "focus": "means of transport"
+    },
+    {
+      "type": "dialogue_reading",
+      "focus": "destination + transport"
+    },
+    {
+      "type": "guided_question_answer",
+      "focus": "How do you like to travel?"
+    },
+    {
+      "type": "sentence_completion",
+      "focus": "I love travelling by ..."
+    },
+    {
+      "type": "speaking_practice",
+      "focus": "personal travel preference"
+    }
+  ]
+}

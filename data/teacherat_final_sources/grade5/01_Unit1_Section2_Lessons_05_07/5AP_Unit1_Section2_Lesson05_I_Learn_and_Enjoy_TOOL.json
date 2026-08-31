@@ -1,0 +1,177 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 1,
+  "unit": {
+    "unit_id": "u1",
+    "unit_order": 1,
+    "title_en": "Jobs, Occupations and Hobbies",
+    "title_ar": "المهن والهوايات",
+    "section": {
+      "section_id": "u1_s2",
+      "section_order": 2,
+      "title_en": "Hobbies",
+      "title_ar": "الهوايات"
+    }
+  },
+  "lesson": {
+    "lesson_id": "u1_s2_l5",
+    "lesson_order_in_section": 5,
+    "lesson_order_in_unit": 13,
+    "title_en": "I Learn and Enjoy",
+    "title_ar": "أتعلم وأستمتع",
+    "source": {
+      "type": "official_textbook",
+      "pages": [
+        30,
+        31
+      ],
+      "verified_from_uploaded_pages": true
+    }
+  },
+  "objectives_ar": [
+    "يراجع التلميذ مفردات الهوايات والأفعال المرتبطة بها.",
+    "يتعرف على الهواية من صورة أو وصف قصير.",
+    "يعيد ترتيب حروف كلمات الهوايات لتكوين الكلمة الصحيحة.",
+    "يرتب أيام الأسبوع ترتيبًا صحيحًا.",
+    "يربط بين اليوم والهواية ويكوّن جملة صحيحة باستعمال on مع أيام الأسبوع.",
+    "يثبت استعمال تراكيب مثل: I love / I enjoy / I like / I prefer + hobby."
+  ],
+  "core_language": {
+    "hobbies": [
+      "watching TV",
+      "cooking",
+      "fishing",
+      "running",
+      "biking",
+      "reading",
+      "painting",
+      "swimming",
+      "playing video games",
+      "drawing",
+      "playing football",
+      "jogging",
+      "reading stories"
+    ],
+    "days_of_week": [
+      "Sunday",
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "sentence_patterns": [
+      "I love painting on Sundays.",
+      "I enjoy jogging on Fridays.",
+      "I like reading stories on Saturdays.",
+      "I prefer biking on Tuesdays."
+    ],
+    "preposition_focus": {
+      "on": "used with days of the week"
+    }
+  },
+  "learning_activities": [
+    {
+      "id": "u1_s2_l5_act_01",
+      "type": "picture_word_identification",
+      "title_en": "Guess the action",
+      "items": [
+        {
+          "image_concept": "watching TV",
+          "answer": "watching TV"
+        },
+        {
+          "image_concept": "cooking",
+          "answer": "cooking"
+        },
+        {
+          "image_concept": "fishing",
+          "answer": "fishing"
+        },
+        {
+          "image_concept": "knitting",
+          "answer": "knitting"
+        },
+        {
+          "image_concept": "running",
+          "answer": "running"
+        }
+      ]
+    },
+    {
+      "id": "u1_s2_l5_act_02",
+      "type": "unscramble",
+      "title_en": "Order the letters to find the hobby",
+      "items": [
+        {
+          "scrambled": "nibkig",
+          "answer": "biking"
+        },
+        {
+          "scrambled": "gireand",
+          "answer": "reading"
+        },
+        {
+          "scrambled": "piatnig",
+          "answer": "painting"
+        },
+        {
+          "scrambled": "swmiming",
+          "answer": "swimming"
+        }
+      ]
+    },
+    {
+      "id": "u1_s2_l5_act_03",
+      "type": "ordering",
+      "title_en": "Order the days of the week",
+      "correct_order": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ]
+    },
+    {
+      "id": "u1_s2_l5_act_04",
+      "type": "table_to_sentence",
+      "title_en": "Make correct sentences",
+      "rows": [
+        {
+          "day": "Sunday",
+          "hobby": "painting"
+        },
+        {
+          "day": "Monday",
+          "hobby": "playing video games"
+        },
+        {
+          "day": "Tuesday",
+          "hobby": "biking"
+        },
+        {
+          "day": "Wednesday",
+          "hobby": "drawing"
+        },
+        {
+          "day": "Thursday",
+          "hobby": "playing football"
+        },
+        {
+          "day": "Friday",
+          "hobby": "jogging"
+        },
+        {
+          "day": "Saturday",
+          "hobby": "reading stories"
+        }
+      ]
+    }
+  ]
+}

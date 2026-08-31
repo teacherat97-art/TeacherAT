@@ -1,0 +1,245 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u2",
+  "lesson_id": "u2_l4",
+  "lesson_title_en": "Prepositions of Place",
+  "games": [
+    {
+      "game_id": "u2_l4_game_001",
+      "type": "place_sort",
+      "title_ar": "On أم Under أم In؟",
+      "skill": "preposition_recognition",
+      "rounds": [
+        {
+          "context": "car on box",
+          "options": [
+            "on",
+            "under",
+            "in"
+          ],
+          "answer": "on"
+        },
+        {
+          "context": "car under box",
+          "options": [
+            "on",
+            "under",
+            "in"
+          ],
+          "answer": "under"
+        },
+        {
+          "context": "car in box",
+          "options": [
+            "on",
+            "under",
+            "in"
+          ],
+          "answer": "in"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l4_game_002",
+      "type": "where_is_it",
+      "title_ar": "Where is it?",
+      "skill": "sentence_completion",
+      "rounds": [
+        {
+          "prompt": "The pencil is ___ the table.",
+          "context": "pencil below table",
+          "options": [
+            "under",
+            "on",
+            "in"
+          ],
+          "answer": "under"
+        },
+        {
+          "prompt": "The book is ___ the chair.",
+          "context": "book on chair",
+          "options": [
+            "on",
+            "in",
+            "under"
+          ],
+          "answer": "on"
+        },
+        {
+          "prompt": "The books are ___ the schoolbag.",
+          "context": "books inside schoolbag",
+          "options": [
+            "in",
+            "under",
+            "on"
+          ],
+          "answer": "in"
+        },
+        {
+          "prompt": "The rubber is ___ the table.",
+          "context": "rubber on table",
+          "options": [
+            "on",
+            "under",
+            "in"
+          ],
+          "answer": "on"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l4_game_003",
+      "type": "yes_no_flash",
+      "title_ar": "Yes أم No؟",
+      "skill": "visual_sentence_verification",
+      "rounds": [
+        {
+          "context": "pencil on table",
+          "sentence": "The pencil is on the table.",
+          "answer": "Yes"
+        },
+        {
+          "context": "book under table",
+          "sentence": "The book is under the table.",
+          "answer": "Yes"
+        },
+        {
+          "context": "rubber on table",
+          "sentence": "The rubber is under the table.",
+          "answer": "No"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l4_game_004",
+      "type": "listen_and_catch",
+      "title_ar": "استمع واختر المكان",
+      "skill": "listening",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "under",
+            "lang": "en-GB",
+            "show_play_button": true
+          },
+          "options": [
+            "on",
+            "under",
+            "in"
+          ],
+          "answer": "under"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "on",
+            "lang": "en-GB",
+            "show_play_button": true
+          },
+          "options": [
+            "in",
+            "on",
+            "under"
+          ],
+          "answer": "on"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "in",
+            "lang": "en-GB",
+            "show_play_button": true
+          },
+          "options": [
+            "under",
+            "in",
+            "on"
+          ],
+          "answer": "in"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l4_game_005",
+      "type": "sentence_race",
+      "title_ar": "سباق الجملة",
+      "skill": "sentence_order",
+      "rounds": [
+        {
+          "tokens": [
+            "table.",
+            "under",
+            "The",
+            "is",
+            "the",
+            "pencil"
+          ],
+          "answer": [
+            "The",
+            "pencil",
+            "is",
+            "under",
+            "the",
+            "table."
+          ]
+        },
+        {
+          "tokens": [
+            "chair.",
+            "book",
+            "on",
+            "The",
+            "the",
+            "is"
+          ],
+          "answer": [
+            "The",
+            "book",
+            "is",
+            "on",
+            "the",
+            "chair."
+          ]
+        },
+        {
+          "tokens": [
+            "are",
+            "schoolbag.",
+            "The",
+            "in",
+            "books",
+            "the"
+          ],
+          "answer": [
+            "The",
+            "books",
+            "are",
+            "in",
+            "the",
+            "schoolbag."
+          ]
+        }
+      ]
+    }
+  ],
+  "game_policy": {
+    "use_only_lesson_content": true,
+    "allowed_prepositions": [
+      "on",
+      "under",
+      "in"
+    ],
+    "immediate_feedback": true,
+    "shuffle": true,
+    "progressive_difficulty": true,
+    "audio_rule": "أي لعبة استماع يجب أن تحتوي زر صوت فعّال."
+  }
+}

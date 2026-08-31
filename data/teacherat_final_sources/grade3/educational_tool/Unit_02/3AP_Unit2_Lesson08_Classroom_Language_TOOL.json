@@ -1,0 +1,828 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 1,
+  "unit": {
+    "unit_id": "u2",
+    "unit_order": 2,
+    "title_en": "My School",
+    "title_ar": "مدرستي"
+  },
+  "lesson": {
+    "lesson_id": "u2_l8",
+    "lesson_order": 8,
+    "title_en": "Classroom Language",
+    "title_ar": "لغة القسم",
+    "source": {
+      "type": "official_textbook",
+      "pages": [
+        46,
+        47,
+        48
+      ],
+      "verified_from_uploaded_pages": true
+    }
+  },
+  "objectives_ar": [
+    "يفهم التلميذ الأوامر والتعليمات الأساسية المستعملة داخل القسم.",
+    "يميز بين أوامر مثل Sit down / Stand up / Open / Close / Read / Draw.",
+    "يستعمل عبارات طلب الإذن والمساعدة مثل Can I ...? و May I ...?",
+    "يفهم عبارات التواصل داخل القسم مثل I don't understand و I'm sorry.",
+    "يربط العبارة بالصورة أو الموقف المناسب.",
+    "يستمع إلى العبارات الصفية ويميزها."
+  ],
+  "core_language": {
+    "classroom_commands": [
+      "Sit down",
+      "Stand up",
+      "Write on the board",
+      "Close the door",
+      "Open the window",
+      "Look at the board.",
+      "Read",
+      "Erase the board",
+      "Raise your hands",
+      "Do the activity",
+      "Draw",
+      "Be quiet!"
+    ],
+    "classroom_requests": [
+      "Can you help me, please?",
+      "Can I go to the toilet?",
+      "Can I sharpen my pencil?",
+      "May I come in?",
+      "Can I borrow your pen?"
+    ],
+    "classroom_responses_and_feelings": [
+      "Yes, sure.",
+      "I don't understand",
+      "I'm sorry"
+    ],
+    "vocabulary": [
+      {
+        "text_en": "Sit down",
+        "meaning_ar": "اجلس"
+      },
+      {
+        "text_en": "Stand up",
+        "meaning_ar": "قف"
+      },
+      {
+        "text_en": "Write on the board",
+        "meaning_ar": "اكتب على السبورة"
+      },
+      {
+        "text_en": "Close the door",
+        "meaning_ar": "أغلق الباب"
+      },
+      {
+        "text_en": "Open the window",
+        "meaning_ar": "افتح النافذة"
+      },
+      {
+        "text_en": "Look at the board.",
+        "meaning_ar": "انظر إلى السبورة"
+      },
+      {
+        "text_en": "Read",
+        "meaning_ar": "اقرأ"
+      },
+      {
+        "text_en": "I don't understand",
+        "meaning_ar": "أنا لا أفهم"
+      },
+      {
+        "text_en": "I'm sorry",
+        "meaning_ar": "أنا آسف / آسفة"
+      },
+      {
+        "text_en": "Erase the board",
+        "meaning_ar": "امسح السبورة"
+      },
+      {
+        "text_en": "Can you help me, please?",
+        "meaning_ar": "هل يمكنك مساعدتي من فضلك؟"
+      },
+      {
+        "text_en": "Yes, sure.",
+        "meaning_ar": "نعم، بالتأكيد."
+      },
+      {
+        "text_en": "Raise your hands",
+        "meaning_ar": "ارفعوا أيديكم"
+      },
+      {
+        "text_en": "Do the activity",
+        "meaning_ar": "أنجز النشاط"
+      },
+      {
+        "text_en": "Draw",
+        "meaning_ar": "ارسم"
+      },
+      {
+        "text_en": "Can I go to the toilet?",
+        "meaning_ar": "هل يمكنني الذهاب إلى المرحاض؟"
+      },
+      {
+        "text_en": "Can I sharpen my pencil?",
+        "meaning_ar": "هل يمكنني بري قلمي؟"
+      },
+      {
+        "text_en": "May I come in?",
+        "meaning_ar": "هل يمكنني الدخول؟"
+      },
+      {
+        "text_en": "Can I borrow your pen?",
+        "meaning_ar": "هل يمكنني استعارة قلمك؟"
+      },
+      {
+        "text_en": "Be quiet!",
+        "meaning_ar": "الزموا الهدوء"
+      }
+    ]
+  },
+  "audio_items": [
+    {
+      "id": "u2_l8_audio_001",
+      "text_en": "Sit down",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Sit down",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u2_l8_audio_002",
+      "text_en": "Stand up",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Stand up",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u2_l8_audio_003",
+      "text_en": "Write on the board",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Write on the board",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u2_l8_audio_004",
+      "text_en": "Close the door",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Close the door",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u2_l8_audio_005",
+      "text_en": "Open the window",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Open the window",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u2_l8_audio_006",
+      "text_en": "Look at the board.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Look at the board.",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u2_l8_audio_007",
+      "text_en": "Read",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Read",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u2_l8_audio_008",
+      "text_en": "I don't understand",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "I don't understand",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u2_l8_audio_009",
+      "text_en": "I'm sorry",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "I'm sorry",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u2_l8_audio_010",
+      "text_en": "Erase the board",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Erase the board",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u2_l8_audio_011",
+      "text_en": "Can you help me, please?",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Can you help me, please?",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u2_l8_audio_012",
+      "text_en": "Yes, sure.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Yes, sure.",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u2_l8_audio_013",
+      "text_en": "Raise your hands",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Raise your hands",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u2_l8_audio_014",
+      "text_en": "Do the activity",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Do the activity",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u2_l8_audio_015",
+      "text_en": "Draw",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Draw",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u2_l8_audio_016",
+      "text_en": "Can I go to the toilet?",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Can I go to the toilet?",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u2_l8_audio_017",
+      "text_en": "Can I sharpen my pencil?",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Can I sharpen my pencil?",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u2_l8_audio_018",
+      "text_en": "May I come in?",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "May I come in?",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u2_l8_audio_019",
+      "text_en": "Can I borrow your pen?",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Can I borrow your pen?",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u2_l8_audio_020",
+      "text_en": "Be quiet!",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Be quiet!",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    }
+  ],
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "learn_commands",
+      "title_ar": "تعلّم أوامر القسم",
+      "audio_required": true
+    },
+    {
+      "stage": 2,
+      "type": "learn_requests",
+      "title_ar": "تعلّم طلب الإذن والمساعدة",
+      "audio_required": true
+    },
+    {
+      "stage": 3,
+      "type": "picture_choice",
+      "title_ar": "اختر العبارة المناسبة للصورة"
+    },
+    {
+      "stage": 4,
+      "type": "situation_match",
+      "title_ar": "طابق العبارة بالموقف"
+    },
+    {
+      "stage": 5,
+      "type": "listen_choose",
+      "title_ar": "استمع واختر",
+      "audio_required": true
+    },
+    {
+      "stage": 6,
+      "type": "sentence_order",
+      "title_ar": "رتّب العبارة"
+    },
+    {
+      "stage": 7,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "picture_choice": [
+      {
+        "id": "u2_l8_pic_001",
+        "context": "child sitting on a chair",
+        "options": [
+          "Sit down",
+          "Stand up"
+        ],
+        "answer": "Sit down",
+        "points": 1
+      },
+      {
+        "id": "u2_l8_pic_002",
+        "context": "child opening a window",
+        "options": [
+          "Open the book",
+          "Open the window"
+        ],
+        "answer": "Open the window",
+        "points": 1
+      },
+      {
+        "id": "u2_l8_pic_003",
+        "context": "pupil asking another pupil for a pen",
+        "options": [
+          "Can I borrow your pen?",
+          "Can I go out?"
+        ],
+        "answer": "Can I borrow your pen?",
+        "points": 1
+      },
+      {
+        "id": "u2_l8_pic_004",
+        "context": "girl apologising",
+        "options": [
+          "I'm happy.",
+          "I'm sorry."
+        ],
+        "answer": "I'm sorry.",
+        "points": 1
+      },
+      {
+        "id": "u2_l8_pic_005",
+        "context": "child standing",
+        "options": [
+          "Sit down",
+          "Stand up"
+        ],
+        "answer": "Stand up",
+        "points": 1
+      },
+      {
+        "id": "u2_l8_pic_006",
+        "context": "girl erasing the board",
+        "options": [
+          "Erase the board",
+          "Write on the board"
+        ],
+        "answer": "Erase the board",
+        "points": 1
+      },
+      {
+        "id": "u2_l8_pic_007",
+        "context": "teacher asking for silence",
+        "options": [
+          "Read",
+          "Be quiet!"
+        ],
+        "answer": "Be quiet!",
+        "points": 1
+      },
+      {
+        "id": "u2_l8_pic_008",
+        "context": "child closing a door",
+        "options": [
+          "Open the door.",
+          "Close the door."
+        ],
+        "answer": "Close the door.",
+        "points": 1
+      },
+      {
+        "id": "u2_l8_pic_009",
+        "context": "girl writing on the board",
+        "options": [
+          "Write on the board",
+          "Erase the board"
+        ],
+        "answer": "Write on the board",
+        "points": 1
+      }
+    ],
+    "matching": [
+      {
+        "id": "u2_l8_match_001",
+        "instruction_ar": "طابق العبارة بالموقف المناسب.",
+        "interaction": "two_column_click_match",
+        "left": [
+          {
+            "id": "l1",
+            "text": "I don't understand"
+          },
+          {
+            "id": "l2",
+            "text": "Can you help me, please?"
+          },
+          {
+            "id": "l3",
+            "text": "May I come in?"
+          },
+          {
+            "id": "l4",
+            "text": "Can I go to the toilet?"
+          },
+          {
+            "id": "l5",
+            "text": "Can I sharpen my pencil?"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": "لا أفهم الدرس"
+          },
+          {
+            "id": "r2",
+            "text": "أطلب المساعدة"
+          },
+          {
+            "id": "r3",
+            "text": "أطلب الدخول إلى القسم"
+          },
+          {
+            "id": "r4",
+            "text": "أطلب الذهاب إلى المرحاض"
+          },
+          {
+            "id": "r5",
+            "text": "أطلب بري القلم"
+          }
+        ],
+        "pairs": [
+          {
+            "left_id": "l1",
+            "right_id": "r1"
+          },
+          {
+            "left_id": "l2",
+            "right_id": "r2"
+          },
+          {
+            "left_id": "l3",
+            "right_id": "r3"
+          },
+          {
+            "left_id": "l4",
+            "right_id": "r4"
+          },
+          {
+            "left_id": "l5",
+            "right_id": "r5"
+          }
+        ],
+        "shuffle_right": true,
+        "draw_lines": true,
+        "lock_correct_pair": true
+      }
+    ],
+    "multiple_choice": [
+      {
+        "id": "u2_l8_mcq_001",
+        "question_ar": "ما العبارة المناسبة لطلب المساعدة؟",
+        "options": [
+          "Can you help me, please?",
+          "Sit down",
+          "Read"
+        ],
+        "answer": "Can you help me, please?",
+        "points": 1
+      },
+      {
+        "id": "u2_l8_mcq_002",
+        "question_ar": "ما العبارة المناسبة عند عدم الفهم؟",
+        "options": [
+          "I don't understand",
+          "I'm sorry",
+          "Yes, sure."
+        ],
+        "answer": "I don't understand",
+        "points": 1
+      },
+      {
+        "id": "u2_l8_mcq_003",
+        "question_ar": "اختر الأمر الذي يعني «قف».",
+        "options": [
+          "Stand up",
+          "Sit down",
+          "Be quiet!"
+        ],
+        "answer": "Stand up",
+        "points": 1
+      },
+      {
+        "id": "u2_l8_mcq_004",
+        "question_ar": "اختر العبارة المناسبة لطلب الدخول.",
+        "options": [
+          "May I come in?",
+          "Can I borrow your pen?",
+          "Can I go to the toilet?"
+        ],
+        "answer": "May I come in?",
+        "points": 1
+      }
+    ],
+    "sentence_order": [
+      {
+        "id": "u2_l8_order_001",
+        "tokens": [
+          "down",
+          "Sit"
+        ],
+        "answer": [
+          "Sit",
+          "down"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u2_l8_order_002",
+        "tokens": [
+          "window",
+          "the",
+          "Open"
+        ],
+        "answer": [
+          "Open",
+          "the",
+          "window"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u2_l8_order_003",
+        "tokens": [
+          "help",
+          "you",
+          "Can",
+          "me,",
+          "please?"
+        ],
+        "answer": [
+          "Can",
+          "you",
+          "help",
+          "me,",
+          "please?"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u2_l8_order_004",
+        "tokens": [
+          "borrow",
+          "Can",
+          "pen?",
+          "your",
+          "I"
+        ],
+        "answer": [
+          "Can",
+          "I",
+          "borrow",
+          "your",
+          "pen?"
+        ],
+        "points": 1
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "u2_l8_listen_001",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Sit down",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Read"
+        ],
+        "answer": "Sit down",
+        "points": 1
+      },
+      {
+        "id": "u2_l8_listen_002",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Open the window",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "Open the window",
+          "Close the door",
+          "Look at the board."
+        ],
+        "answer": "Open the window",
+        "points": 1
+      },
+      {
+        "id": "u2_l8_listen_003",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Be quiet!",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "Be quiet!",
+          "Draw",
+          "Stand up"
+        ],
+        "answer": "Be quiet!",
+        "points": 1
+      },
+      {
+        "id": "u2_l8_listen_004",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Can I borrow your pen?",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "Can I borrow your pen?",
+          "Can I sharpen my pencil?",
+          "May I come in?"
+        ],
+        "answer": "Can I borrow your pen?",
+        "points": 1
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u2_l8_quiz_001",
+    "title_ar": "اختبر نفسك – Classroom Language",
+    "question_count": 10,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "sources": [
+      "picture_choice",
+      "matching",
+      "multiple_choice",
+      "sentence_order",
+      "listen_and_choose"
+    ],
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "audio_policy": {
+    "enabled": true,
+    "rule": "كل عبارة صفية في هذا الدرس يجب أن تدعم النطق، وكل نشاط استماع يجب أن يحتوي زر صوت فعّال.",
+    "fallback": "browser_tts",
+    "lang": "en-GB",
+    "allow_replay": true
+  },
+  "curriculum_guard": {
+    "note_ar": "الدرس مقيد بالعبارات الظاهرة في الصفحات 46–48. لم تُضف أوامر صفية جديدة خارج الصور."
+  }
+}

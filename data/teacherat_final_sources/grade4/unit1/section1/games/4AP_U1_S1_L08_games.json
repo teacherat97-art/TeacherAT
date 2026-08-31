@@ -1,0 +1,80 @@
+{
+  "grade": "4AP",
+  "sequence": "Sequence One: Family and Friends",
+  "unit": "Unit 1",
+  "section": "Section One: Family",
+  "language": "English",
+  "project": "TeacherAT",
+  "design_principle": "Each lesson file is self-contained and usable independently by the educational tool or educational games engine.",
+  "lesson_number": 8,
+  "lesson_title": "Workplace",
+  "source_label": "Lesson Eight",
+  "purpose": "Educational games content definition",
+  "learning_targets": [
+    "Identify common workplaces.",
+    "Match occupations with their correct workplaces.",
+    "Understand the relationship between a job and where the person works.",
+    "Use simple job–workplace associations."
+  ],
+  "allowed_vocabulary": [
+    "restaurant",
+    "farm",
+    "hospital",
+    "school",
+    "workshop",
+    "police station",
+    "cook",
+    "farmer",
+    "doctor",
+    "teacher",
+    "carpenter",
+    "policeman"
+  ],
+  "allowed_language_patterns": [
+    "A cook works in a restaurant.",
+    "A farmer works on a farm.",
+    "A doctor works in a hospital.",
+    "A teacher works in a school.",
+    "A carpenter works in a workshop.",
+    "A policeman works in a police station."
+  ],
+  "games": [
+    {
+      "type": "matching",
+      "title": "Job and Workplace",
+      "instruction": "Match each worker with the correct workplace.",
+      "skill": "vocabulary association"
+    },
+    {
+      "type": "clue_guess",
+      "title": "Where Do I Work?",
+      "instruction": "Read the clue and choose the workplace.",
+      "skill": "reading comprehension"
+    },
+    {
+      "type": "sorting",
+      "title": "Sort It",
+      "instruction": "Sort words into Job and Workplace groups.",
+      "skill": "categorisation"
+    },
+    {
+      "type": "sentence_builder",
+      "title": "Workplace Sentence",
+      "instruction": "Build a correct sentence about where a worker works.",
+      "skill": "sentence formation"
+    }
+  ],
+  "question_generation_rules": [
+    "Generate questions only from the lesson's declared vocabulary and language focus.",
+    "Use one clear correct answer unless the game type explicitly supports multiple answers.",
+    "Keep distractors plausible but unambiguous.",
+    "Avoid introducing vocabulary or grammar from later lessons.",
+    "Rotate names and contexts while preserving the same learning target.",
+    "Provide immediate corrective feedback after wrong answers."
+  ],
+  "difficulty_levels": {
+    "easy": "picture/word recognition and direct matching",
+    "medium": "short sentence completion and categorisation",
+    "hard": "sentence building, error correction, or short contextual clues"
+  }
+}

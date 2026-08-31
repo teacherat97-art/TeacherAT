@@ -1,0 +1,94 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "u1",
+  "section_id": "u1_s2",
+  "lesson_id": "u1_s2_l7",
+  "lesson_order_in_section": 7,
+  "lesson_order_in_unit": 15,
+  "lesson_title_en": "I Write",
+  "games": [
+    {
+      "game_id": "u1_s2_l7_game_001",
+      "type": "information_match",
+      "title_ar": "طابق معلومات الجدول",
+      "skill": "table_comprehension",
+      "pairs": [
+        {
+          "left": "Family relation",
+          "right": "cousin"
+        },
+        {
+          "left": "Job",
+          "right": "an electrician"
+        },
+        {
+          "left": "Hobbies",
+          "right": "doing sport"
+        },
+        {
+          "left": "Day",
+          "right": "Sundays"
+        }
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u1_s2_l7_game_002",
+      "type": "sentence_builder",
+      "title_ar": "كوّن جملة من معلومات الجدول",
+      "skill": "writing_from_data",
+      "rounds": [
+        {
+          "tokens": [
+            "My cousin",
+            "is",
+            "an electrician."
+          ],
+          "answer": "My cousin is an electrician."
+        },
+        {
+          "tokens": [
+            "He",
+            "enjoys",
+            "doing sport",
+            "on",
+            "Sundays."
+          ],
+          "answer": "He enjoys doing sport on Sundays."
+        }
+      ]
+    },
+    {
+      "game_id": "u1_s2_l7_game_003",
+      "type": "quick_choice",
+      "title_ar": "اختر الجملة الصحيحة",
+      "skill": "grammar_and_writing",
+      "levels": [
+        {
+          "level": "medium",
+          "questions": [
+            {
+              "prompt_ar": "اختر الجملة الصحيحة.",
+              "options": [
+                "My cousin is an electrician.",
+                "My cousin are an electrician."
+              ],
+              "answer": "My cousin is an electrician."
+            },
+            {
+              "prompt_ar": "اختر الجملة الصحيحة.",
+              "options": [
+                "He enjoys doing sport on Sundays.",
+                "He enjoy doing sport in Sundays."
+              ],
+              "answer": "He enjoys doing sport on Sundays."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

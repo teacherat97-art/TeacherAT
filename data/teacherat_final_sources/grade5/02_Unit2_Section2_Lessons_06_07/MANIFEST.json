@@ -1,0 +1,32 @@
+{
+  "schema_version": "teacherat_package_manifest_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit_id": "u2",
+  "unit_order": 2,
+  "unit_title_en": "Home Town – City / Village: Amenities, Directions and Signs",
+  "unit_title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+  "section_id": "u2_s2",
+  "section_order": 2,
+  "section_title_en": "Directions and Signs",
+  "section_title_ar": "الاتجاهات والإشارات",
+  "package_scope": "Unit 2 – Section 2 – Lessons 6 and 7",
+  "section_status": "complete",
+  "numbering_note_ar": "الصفحة الأخيرة تحمل الرقم 6 مطبوعًا مرة ثانية، لكن الدرس مصنف هنا صحيحًا كدرس 7: I Write.",
+  "pedagogical_policy_ar": "الملفات تحافظ على أهداف الكتاب والقيمة العلمية والمفردات والقواعد والمهارات، ولا تنسخ الأنشطة حرفيًا. كل درس مهيأ ليخدم الأداة التعليمية والألعاب التعليمية.",
+  "lessons": [
+    {
+      "lesson_order": 6,
+      "title_en": "I Learn to Write",
+      "tool_file": "5AP_Unit2_Section2_Lesson06_I_Learn_to_Write_TOOL.json",
+      "games_file": "5AP_Unit2_Section2_Lesson06_I_Learn_to_Write_GAMES.json"
+    },
+    {
+      "lesson_order": 7,
+      "title_en": "I Write",
+      "tool_file": "5AP_Unit2_Section2_Lesson07_I_Write_TOOL.json",
+      "games_file": "5AP_Unit2_Section2_Lesson07_I_Write_GAMES.json"
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "curriculum": "Algerian Second Generation",
+  "term": 1,
+  "unit_id": "u1",
+  "unit_order": 1,
+  "unit_title_en": "Jobs, Occupations and Hobbies",
+  "unit_title_ar": "المهن والوظائف والهوايات",
+  "sequence_title_en": "Sequence One",
+  "interface_language": "ar",
+  "target_language": "en",
+  "lesson_id": "u1_l1",
+  "lesson_order": 1,
+  "lesson_title_en": "I Get Ready",
+  "lesson_title_ar": "أستعد",
+  "source": {
+    "type": "official_textbook",
+    "pages": [
+      13
+    ]
+  },
+  "content_boundaries": {
+    "starts_at": "1 — I Get Ready",
+    "ends_before": "2 — I Interact",
+    "note_ar": "هذا الملف يخص الدرس الأول فقط، ولا يضم مفردات أو قواعد من الدروس اللاحقة."
+  },
+  "objectives_ar": [
+    "يفهم التلميذ نصًا قصيرًا يعرّف بأب دجاميلة ومهنته ومكان عمله وهواياته.",
+    "يستخرج معلومات شخصية ومهنية بسيطة من نص قصير: الاسم، المهنة، مكان العمل، الهوايات.",
+    "يميّز بين job و hobbies داخل السياق.",
+    "يستعمل تراكيب بسيطة للتعريف بشخص ومهنته ومكان عمله وهواياته."
+  ],
+  "core_texts": [
+    {
+      "id": "u1_l1_text_01",
+      "title_en": "Djamila's Father",
+      "text_en": "This is my father, Djaouad. He is a surgeon at the hospital. His favourite hobbies are doing sport and making pottery.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "This is my father, Djaouad. He is a surgeon at the hospital. His favourite hobbies are doing sport and making pottery.",
+        "lang": "en-GB",
+        "rate": 0.8,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l1_text_02",
+      "text_en": "Uncle Sofiane is a manager at a sports club. He likes swimming and reading stories. He loves his job so much.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Uncle Sofiane is a manager at a sports club. He likes swimming and reading stories. He loves his job so much.",
+        "lang": "en-GB",
+        "rate": 0.8,
+        "show_play_button": true
+      }
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "u1_l1_v01",
+      "word_en": "father",
+      "meaning_ar": "أب",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "father",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l1_v02",
+      "word_en": "surgeon",
+      "meaning_ar": "جرّاح",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "surgeon",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l1_v03",
+      "word_en": "hospital",
+      "meaning_ar": "مستشفى",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "hospital",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l1_v04",
+      "word_en": "hobby",
+      "meaning_ar": "هواية",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "hobby",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l1_v05",
+      "word_en": "hobbies",
+      "meaning_ar": "هوايات",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "hobbies",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l1_v06",
+      "word_en": "sport",
+      "meaning_ar": "رياضة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "sport",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l1_v07",
+      "word_en": "pottery",
+      "meaning_ar": "صناعة الفخار",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "pottery",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l1_v08",
+      "word_en": "manager",
+      "meaning_ar": "مسير / مدير",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "manager",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l1_v09",
+      "word_en": "sports club",
+      "meaning_ar": "نادٍ رياضي",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "sports club",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l1_v10",
+      "word_en": "swimming",
+      "meaning_ar": "السباحة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "swimming",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l1_v11",
+      "word_en": "reading stories",
+      "meaning_ar": "قراءة القصص",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "reading stories",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    }
+  ],
+  "structures": [
+    {
+      "en": "This is my father, Djaouad.",
+      "ar": "هذا أبي، دجاواد."
+    },
+    {
+      "en": "He is a surgeon at the hospital.",
+      "ar": "هو جرّاح في المستشفى."
+    },
+    {
+      "en": "His favourite hobbies are doing sport and making pottery.",
+      "ar": "هواياته المفضلة ممارسة الرياضة وصناعة الفخار."
+    },
+    {
+      "en": "He is a manager at a sports club.",
+      "ar": "هو مدير في نادٍ رياضي."
+    },
+    {
+      "en": "He likes swimming and reading stories.",
+      "ar": "يحب السباحة وقراءة القصص."
+    },
+    {
+      "en": "He loves his job so much.",
+      "ar": "هو يحب عمله كثيرًا."
+    }
+  ],
+  "information_extraction": {
+    "fields": [
+      "Name",
+      "Job",
+      "Workplace",
+      "Hobbies"
+    ],
+    "examples": [
+      {
+        "person": "Djaouad",
+        "Name": "Djaouad",
+        "Job": "surgeon",
+        "Workplace": "hospital",
+        "Hobbies": [
+          "doing sport",
+          "making pottery"
+        ]
+      },
+      {
+        "person": "Sofiane",
+        "Name": "Sofiane",
+        "Job": "manager",
+        "Workplace": "sports club",
+        "Hobbies": [
+          "swimming",
+          "reading stories"
+        ]
+      }
+    ]
+  },
+  "activities": {
+    "reading_comprehension": [
+      {
+        "id": "rc1",
+        "question_en": "Who is Djaouad?",
+        "answer_en": "He is Djamila's father."
+      },
+      {
+        "id": "rc2",
+        "question_en": "What is Djaouad's job?",
+        "answer_en": "He is a surgeon."
+      },
+      {
+        "id": "rc3",
+        "question_en": "Where does he work?",
+        "answer_en": "He works at the hospital."
+      },
+      {
+        "id": "rc4",
+        "question_en": "What are his favourite hobbies?",
+        "answer_en": "Doing sport and making pottery."
+      },
+      {
+        "id": "rc5",
+        "question_en": "What is Sofiane's job?",
+        "answer_en": "He is a manager."
+      },
+      {
+        "id": "rc6",
+        "question_en": "Where does Sofiane work?",
+        "answer_en": "He works at a sports club."
+      }
+    ],
+    "form_completion": [
+      {
+        "id": "form1",
+        "person": "Sofiane",
+        "fields": {
+          "Name": "Sofiane",
+          "Job": "manager",
+          "Workplace": "sports club",
+          "Hobbies": "swimming and reading stories"
+        }
+      }
+    ]
+  },
+  "games_link": "games/TeacherAT_5AP_U1_L01_I_Get_Ready_games.json"
+}

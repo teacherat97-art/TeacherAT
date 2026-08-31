@@ -1,0 +1,519 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 1,
+  "unit": {
+    "unit_id": "u1",
+    "unit_order": 1,
+    "title_en": "Me, My Family and My Friends",
+    "title_ar": "أنا، عائلتي وأصدقائي"
+  },
+  "lesson": {
+    "lesson_id": "u1_l10",
+    "lesson_order": 10,
+    "title_en": "My Handwriting",
+    "title_ar": "الكتابة بخط اليد",
+    "source": {
+      "type": "official_textbook",
+      "page": 30,
+      "verified_from_uploaded_page": true
+    }
+  },
+  "objectives_ar": [
+    "يتعرّف التلميذ على أشكال الحروف i, j, l, t, u الصغيرة.",
+    "يتعرّف على أشكال الحروف I, J, L, T, U الكبيرة.",
+    "يميّز بين الحرف الكبير والحرف الصغير.",
+    "يربط كل حرف كبير بنظيره الصغير.",
+    "يتدرّب بصريًا على اتجاه وشكل الحروف قبل كتابتها يدويًا خارج الشاشة.",
+    "يعيد ترتيب الحروف ويختار الشكل الصحيح للحرف."
+  ],
+  "core_content": {
+    "small_letters": [
+      "i",
+      "j",
+      "l",
+      "t",
+      "u"
+    ],
+    "big_letters": [
+      "I",
+      "J",
+      "L",
+      "T",
+      "U"
+    ],
+    "pairs": [
+      {
+        "uppercase": "I",
+        "lowercase": "i"
+      },
+      {
+        "uppercase": "J",
+        "lowercase": "j"
+      },
+      {
+        "uppercase": "L",
+        "lowercase": "l"
+      },
+      {
+        "uppercase": "T",
+        "lowercase": "t"
+      },
+      {
+        "uppercase": "U",
+        "lowercase": "u"
+      }
+    ],
+    "book_instruction": "Read and sound the letters!",
+    "book_tasks": [
+      "Look and write the letters with your fingers in the air.",
+      "Write the small letters.",
+      "Write the big letters."
+    ]
+  },
+  "audio_items": [
+    {
+      "id": "u1_l10_audio_001",
+      "text_en": "I",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "I",
+        "lang": "en-US",
+        "rate": 0.75,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l10_audio_002",
+      "text_en": "J",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "J",
+        "lang": "en-US",
+        "rate": 0.75,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l10_audio_003",
+      "text_en": "L",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "L",
+        "lang": "en-US",
+        "rate": 0.75,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l10_audio_004",
+      "text_en": "T",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "T",
+        "lang": "en-US",
+        "rate": 0.75,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l10_audio_005",
+      "text_en": "U",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "U",
+        "lang": "en-US",
+        "rate": 0.75,
+        "show_play_button": true
+      }
+    }
+  ],
+  "digital_handwriting_policy": {
+    "note_ar": "لأن الموقع لا يقيّم جودة الخط اليدوي بدقة، يركز الجزء الرقمي على التعرّف البصري، المطابقة، ترتيب الحروف، التمييز بين الكبير والصغير، والتتبّع البصري. تبقى الكتابة الفعلية بالقلم نشاطًا ينجزه التلميذ على الدفتر أو الورقة.",
+    "manual_practice_prompt_ar": "بعد إنهاء التدريب الرقمي، اكتب كل حرف صغير وكبير عدة مرات في دفترك."
+  },
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "recognize",
+      "title_ar": "تعرّف على الحروف",
+      "show_audio_button": true
+    },
+    {
+      "stage": 2,
+      "type": "case_pairs",
+      "title_ar": "الحرف الكبير والحرف الصغير"
+    },
+    {
+      "stage": 3,
+      "type": "air_writing",
+      "title_ar": "اكتب الحرف بإصبعك في الهواء"
+    },
+    {
+      "stage": 4,
+      "type": "visual_trace",
+      "title_ar": "تتبّع شكل الحرف بصريًا"
+    },
+    {
+      "stage": 5,
+      "type": "practice",
+      "title_ar": "تدرّب"
+    },
+    {
+      "stage": 6,
+      "type": "manual_prompt",
+      "title_ar": "اكتب في دفترك"
+    },
+    {
+      "stage": 7,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "uppercase_lowercase_match": [
+      {
+        "id": "u1_l10_match_001",
+        "instruction_ar": "طابق كل حرف كبير مع الحرف الصغير المناسب.",
+        "interaction": "two_column_click_match",
+        "left": [
+          {
+            "id": "U_I",
+            "text": "I"
+          },
+          {
+            "id": "U_J",
+            "text": "J"
+          },
+          {
+            "id": "U_L",
+            "text": "L"
+          },
+          {
+            "id": "U_T",
+            "text": "T"
+          },
+          {
+            "id": "U_U",
+            "text": "U"
+          }
+        ],
+        "right": [
+          {
+            "id": "L_i",
+            "text": "i"
+          },
+          {
+            "id": "L_j",
+            "text": "j"
+          },
+          {
+            "id": "L_l",
+            "text": "l"
+          },
+          {
+            "id": "L_t",
+            "text": "t"
+          },
+          {
+            "id": "L_u",
+            "text": "u"
+          }
+        ],
+        "pairs": [
+          {
+            "left_id": "U_I",
+            "right_id": "L_i"
+          },
+          {
+            "left_id": "U_J",
+            "right_id": "L_j"
+          },
+          {
+            "left_id": "U_L",
+            "right_id": "L_l"
+          },
+          {
+            "left_id": "U_T",
+            "right_id": "L_t"
+          },
+          {
+            "left_id": "U_U",
+            "right_id": "L_u"
+          }
+        ],
+        "shuffle_right": true,
+        "draw_lines": true,
+        "lock_correct_pair": true
+      }
+    ],
+    "multiple_choice": [
+      {
+        "id": "u1_l10_mcq_001",
+        "question_ar": "ما الحرف الصغير المقابل لـ I؟",
+        "options": [
+          "i",
+          "j",
+          "l"
+        ],
+        "answer": "i",
+        "points": 1
+      },
+      {
+        "id": "u1_l10_mcq_002",
+        "question_ar": "ما الحرف الكبير المقابل لـ j؟",
+        "options": [
+          "J",
+          "L",
+          "T"
+        ],
+        "answer": "J",
+        "points": 1
+      },
+      {
+        "id": "u1_l10_mcq_003",
+        "question_ar": "اختر الحرف الصغير.",
+        "options": [
+          "t",
+          "T",
+          "U"
+        ],
+        "answer": "t",
+        "points": 1
+      },
+      {
+        "id": "u1_l10_mcq_004",
+        "question_ar": "اختر الحرف الكبير.",
+        "options": [
+          "u",
+          "l",
+          "U"
+        ],
+        "answer": "U",
+        "points": 1
+      }
+    ],
+    "case_classification": [
+      {
+        "id": "u1_l10_class_001",
+        "instruction_ar": "ضع الحروف في المجموعة الصحيحة.",
+        "interaction": "drag_to_basket",
+        "items": [
+          "I",
+          "j",
+          "L",
+          "t",
+          "u",
+          "J",
+          "i",
+          "T",
+          "U",
+          "l"
+        ],
+        "baskets": [
+          {
+            "id": "big",
+            "label": "Big letters",
+            "accept": [
+              "I",
+              "J",
+              "L",
+              "T",
+              "U"
+            ]
+          },
+          {
+            "id": "small",
+            "label": "Small letters",
+            "accept": [
+              "i",
+              "j",
+              "l",
+              "t",
+              "u"
+            ]
+          }
+        ]
+      }
+    ],
+    "letter_order": [
+      {
+        "id": "u1_l10_order_001",
+        "instruction_ar": "رتب الحروف الصغيرة كما في الدرس.",
+        "tokens": [
+          "u",
+          "i",
+          "t",
+          "j",
+          "l"
+        ],
+        "answer": [
+          "i",
+          "j",
+          "l",
+          "t",
+          "u"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u1_l10_order_002",
+        "instruction_ar": "رتب الحروف الكبيرة كما في الدرس.",
+        "tokens": [
+          "T",
+          "I",
+          "U",
+          "J",
+          "L"
+        ],
+        "answer": [
+          "I",
+          "J",
+          "L",
+          "T",
+          "U"
+        ],
+        "points": 1
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "u1_l10_listen_001",
+        "instruction_ar": "اضغط زر الصوت، استمع إلى اسم الحرف، ثم اختره.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "I",
+          "lang": "en-US",
+          "rate": 0.75,
+          "show_play_button": true
+        },
+        "options": [
+          "I",
+          "J",
+          "L"
+        ],
+        "answer": "I",
+        "points": 1
+      },
+      {
+        "id": "u1_l10_listen_002",
+        "instruction_ar": "اضغط زر الصوت، استمع إلى اسم الحرف، ثم اختره.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "J",
+          "lang": "en-US",
+          "rate": 0.75,
+          "show_play_button": true
+        },
+        "options": [
+          "J",
+          "T",
+          "U"
+        ],
+        "answer": "J",
+        "points": 1
+      },
+      {
+        "id": "u1_l10_listen_003",
+        "instruction_ar": "اضغط زر الصوت، استمع إلى اسم الحرف، ثم اختره.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "L",
+          "lang": "en-US",
+          "rate": 0.75,
+          "show_play_button": true
+        },
+        "options": [
+          "I",
+          "L",
+          "T"
+        ],
+        "answer": "L",
+        "points": 1
+      },
+      {
+        "id": "u1_l10_listen_004",
+        "instruction_ar": "اضغط زر الصوت، استمع إلى اسم الحرف، ثم اختره.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "T",
+          "lang": "en-US",
+          "rate": 0.75,
+          "show_play_button": true
+        },
+        "options": [
+          "T",
+          "U",
+          "J"
+        ],
+        "answer": "T",
+        "points": 1
+      },
+      {
+        "id": "u1_l10_listen_005",
+        "instruction_ar": "اضغط زر الصوت، استمع إلى اسم الحرف، ثم اختره.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "U",
+          "lang": "en-US",
+          "rate": 0.75,
+          "show_play_button": true
+        },
+        "options": [
+          "L",
+          "U",
+          "I"
+        ],
+        "answer": "U",
+        "points": 1
+      }
+    ],
+    "manual_handwriting": [
+      {
+        "id": "u1_l10_manual_001",
+        "instruction_ar": "اكتب في دفترك الحروف الصغيرة: i, j, l, t, u.",
+        "auto_correct": false
+      },
+      {
+        "id": "u1_l10_manual_002",
+        "instruction_ar": "اكتب في دفترك الحروف الكبيرة: I, J, L, T, U.",
+        "auto_correct": false
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u1_l10_quiz_001",
+    "title_ar": "اختبر نفسك – My Handwriting",
+    "question_count": 10,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "sources": [
+      "uppercase_lowercase_match",
+      "multiple_choice",
+      "case_classification",
+      "letter_order",
+      "listen_and_choose"
+    ],
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "audio_policy": {
+    "enabled": true,
+    "rule": "أي نشاط استماع يجب أن يحتوي زر تشغيل صوت فعّال.",
+    "fallback": "browser_tts",
+    "lang": "en-US",
+    "allow_replay": true
+  }
+}

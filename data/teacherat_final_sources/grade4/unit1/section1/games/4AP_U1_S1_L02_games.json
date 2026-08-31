@@ -1,0 +1,244 @@
+{
+  "schema_version": "teacherat_games_v1",
+  "grade_id": "4AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "unit_1",
+  "unit_order": 1,
+  "section_id": "section_1",
+  "section_order": 1,
+  "lesson_id": "u1_s1_l2",
+  "lesson_order": 2,
+  "lesson_title_en": "My Family Tree",
+  "lesson_title_ar": "شجرة عائلتي",
+  "games": {
+    "enabled": true,
+    "recommended": [
+      "family_tree_builder",
+      "relation_match",
+      "who_is_who",
+      "age_match"
+    ],
+    "rules": {
+      "shuffle": true,
+      "immediate_feedback": true,
+      "allow_replay_audio": true
+    }
+  },
+  "exercise_sources": {
+    "multiple_choice": [
+      {
+        "id": "mcq01",
+        "question_en": "Your father's brother can be your _____.",
+        "options": [
+          "uncle",
+          "nephew",
+          "cousin"
+        ],
+        "answer": "uncle"
+      },
+      {
+        "id": "mcq02",
+        "question_en": "A daughter of your brother or sister is your _____.",
+        "options": [
+          "niece",
+          "aunt",
+          "cousin"
+        ],
+        "answer": "niece"
+      },
+      {
+        "id": "mcq03",
+        "question_en": "Your uncle's child is your _____.",
+        "options": [
+          "cousin",
+          "grandfather",
+          "nephew"
+        ],
+        "answer": "cousin"
+      },
+      {
+        "id": "mcq04",
+        "question_en": "Your mother's mother is your _____.",
+        "options": [
+          "grandmother",
+          "aunt",
+          "niece"
+        ],
+        "answer": "grandmother"
+      }
+    ],
+    "matching": [
+      {
+        "id": "match01",
+        "instruction_ar": "طابق العناصر المناسبة.",
+        "interaction": "two_column_click_match",
+        "left": [
+          {
+            "id": "l1",
+            "text": "uncle"
+          },
+          {
+            "id": "l2",
+            "text": "aunt"
+          },
+          {
+            "id": "l3",
+            "text": "nephew"
+          },
+          {
+            "id": "l4",
+            "text": "niece"
+          },
+          {
+            "id": "l5",
+            "text": "cousin"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": "عم/خال"
+          },
+          {
+            "id": "r2",
+            "text": "عمة/خالة"
+          },
+          {
+            "id": "r3",
+            "text": "ابن الأخ/الأخت"
+          },
+          {
+            "id": "r4",
+            "text": "بنت الأخ/الأخت"
+          },
+          {
+            "id": "r5",
+            "text": "ابن/بنت العم أو الخال"
+          }
+        ],
+        "pairs": [
+          {
+            "left_id": "l1",
+            "right_id": "r1"
+          },
+          {
+            "left_id": "l2",
+            "right_id": "r2"
+          },
+          {
+            "left_id": "l3",
+            "right_id": "r3"
+          },
+          {
+            "left_id": "l4",
+            "right_id": "r4"
+          },
+          {
+            "left_id": "l5",
+            "right_id": "r5"
+          }
+        ],
+        "shuffle_right": true,
+        "draw_lines": true,
+        "lock_correct_pair": true
+      }
+    ],
+    "fill_blanks": [
+      {
+        "id": "fill01",
+        "sentence_en": "Kamel is my _____.",
+        "answer": "uncle",
+        "accepted": [
+          "uncle"
+        ]
+      },
+      {
+        "id": "fill02",
+        "sentence_en": "Selma is his _____.",
+        "answer": "daughter",
+        "accepted": [
+          "daughter"
+        ]
+      },
+      {
+        "id": "fill03",
+        "sentence_en": "Ryadh is my _____.",
+        "answer": "cousin",
+        "accepted": [
+          "cousin"
+        ]
+      },
+      {
+        "id": "fill04",
+        "sentence_en": "She is my _____.",
+        "answer": "niece",
+        "accepted": [
+          "niece"
+        ]
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "listen01",
+        "instruction_ar": "استمع ثم اختر الكلمة الصحيحة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "uncle",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "uncle",
+          "aunt",
+          "cousin"
+        ],
+        "answer": "uncle"
+      },
+      {
+        "id": "listen02",
+        "instruction_ar": "استمع ثم اختر الكلمة الصحيحة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "aunt",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "aunt",
+          "uncle",
+          "cousin"
+        ],
+        "answer": "aunt"
+      },
+      {
+        "id": "listen03",
+        "instruction_ar": "استمع ثم اختر الكلمة الصحيحة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "cousin",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "cousin",
+          "uncle",
+          "aunt"
+        ],
+        "answer": "cousin"
+      }
+    ]
+  },
+  "audio_policy": {
+    "rule": "Any listening activity must render an enabled play button.",
+    "fallback": "browser_tts",
+    "lang": "en-US",
+    "rate": 0.85
+  }
+}

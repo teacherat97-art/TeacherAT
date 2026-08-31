@@ -1,0 +1,414 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 1,
+  "unit": {
+    "unit_id": "u1",
+    "unit_order": 1,
+    "title_en": "Me, My Family and My Friends",
+    "title_ar": "أنا، عائلتي وأصدقائي"
+  },
+  "lesson": {
+    "lesson_id": "u1_l9",
+    "lesson_order": 9,
+    "title_en": "My Phonics",
+    "focus": "short i sound /ɪ/",
+    "title_ar": "الصوتيات – صوت i القصير",
+    "source": {
+      "type": "official_textbook",
+      "verified_from_uploaded_page": true
+    }
+  },
+  "accuracy_note": {
+    "letter": "i",
+    "phoneme": "/ɪ/",
+    "note_ar": "الكلمات الظاهرة في صفحة الكتاب هي six, listen, sister, English، والحرف المستهدف فيها هو i وصوته القصير /ɪ/، وليس حرف e."
+  },
+  "objectives_ar": [
+    "يتعرّف التلميذ على صوت i القصير /ɪ/.",
+    "يستمع إلى كلمات الدرس وينطقها نطقًا صحيحًا.",
+    "يميّز حرف i داخل الكلمات.",
+    "يتعرف على الكلمات الأساسية: six, listen, sister, English.",
+    "يميّز سمعيًا بين كلمات الدرس."
+  ],
+  "core_language": {
+    "instruction_en": "Read and sound the words!",
+    "target_letter": "i",
+    "target_sound": "/ɪ/",
+    "words": [
+      {
+        "word": "six",
+        "target": "i",
+        "ipa": "/sɪks/"
+      },
+      {
+        "word": "listen",
+        "target": "i",
+        "ipa": "/ˈlɪsən/"
+      },
+      {
+        "word": "sister",
+        "target": "i",
+        "ipa": "/ˈsɪstə(r)/"
+      },
+      {
+        "word": "English",
+        "target": "i",
+        "ipa": "/ˈɪŋɡlɪʃ/",
+        "note": "The lesson focuses on the /ɪ/ sound represented by i."
+      }
+    ]
+  },
+  "audio_items": [
+    {
+      "id": "u1_l9_audio_001",
+      "text_en": "six",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "six",
+        "lang": "en-US",
+        "rate": 0.72,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u1_l9_audio_002",
+      "text_en": "listen",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "listen",
+        "lang": "en-US",
+        "rate": 0.72,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u1_l9_audio_003",
+      "text_en": "sister",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "sister",
+        "lang": "en-US",
+        "rate": 0.72,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "id": "u1_l9_audio_004",
+      "text_en": "English",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "English",
+        "lang": "en-US",
+        "rate": 0.72,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    }
+  ],
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "sound_intro",
+      "title_ar": "تعرّف على صوت i",
+      "content": "i → /ɪ/"
+    },
+    {
+      "stage": 2,
+      "type": "listen_repeat",
+      "title_ar": "استمع وكرّر",
+      "words": [
+        "six",
+        "listen",
+        "sister",
+        "English"
+      ],
+      "audio_required": true
+    },
+    {
+      "stage": 3,
+      "type": "spot_letter",
+      "title_ar": "اكتشف حرف i في الكلمات"
+    },
+    {
+      "stage": 4,
+      "type": "listen_choose",
+      "title_ar": "استمع واختر",
+      "audio_required": true
+    },
+    {
+      "stage": 5,
+      "type": "practice",
+      "title_ar": "تدرّب على كلمات الدرس"
+    },
+    {
+      "stage": 6,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "tap_target_letter": [
+      {
+        "id": "u1_l9_tap_001",
+        "instruction_ar": "اضغط على حرف i في الكلمة.",
+        "word": "six",
+        "target_letter": "i",
+        "case_insensitive": true,
+        "points": 1
+      },
+      {
+        "id": "u1_l9_tap_002",
+        "instruction_ar": "اضغط على حرف i في الكلمة.",
+        "word": "listen",
+        "target_letter": "i",
+        "case_insensitive": true,
+        "points": 1
+      },
+      {
+        "id": "u1_l9_tap_003",
+        "instruction_ar": "اضغط على حرف i في الكلمة.",
+        "word": "sister",
+        "target_letter": "i",
+        "case_insensitive": true,
+        "points": 1
+      },
+      {
+        "id": "u1_l9_tap_004",
+        "instruction_ar": "اضغط على حرف i في الكلمة.",
+        "word": "English",
+        "target_letter": "i",
+        "case_insensitive": true,
+        "points": 1
+      }
+    ],
+    "multiple_choice": [
+      {
+        "id": "u1_l9_mcq_001",
+        "question_ar": "ما الحرف الذي نتدرّب على صوته في هذا الدرس؟",
+        "options": [
+          "i",
+          "e",
+          "a"
+        ],
+        "answer": "i",
+        "points": 1
+      },
+      {
+        "id": "u1_l9_mcq_002",
+        "question_ar": "اختر كلمة من كلمات الدرس.",
+        "options": [
+          "six",
+          "sun",
+          "cat"
+        ],
+        "answer": "six",
+        "points": 1
+      },
+      {
+        "id": "u1_l9_mcq_003",
+        "question_ar": "اختر الكلمة الصحيحة.",
+        "options": [
+          "sister",
+          "sester",
+          "saster"
+        ],
+        "answer": "sister",
+        "points": 1
+      },
+      {
+        "id": "u1_l9_mcq_004",
+        "question_ar": "أي كلمة تبدأ بصوت /ɪ/ في هذا الدرس؟",
+        "options": [
+          "English",
+          "six",
+          "sister"
+        ],
+        "answer": "English",
+        "points": 1
+      }
+    ],
+    "complete_word": [
+      {
+        "id": "u1_l9_complete_001",
+        "prompt": "s_x",
+        "answer": "six",
+        "missing": "i",
+        "points": 1
+      },
+      {
+        "id": "u1_l9_complete_002",
+        "prompt": "l_sten",
+        "answer": "listen",
+        "missing": "i",
+        "points": 1
+      },
+      {
+        "id": "u1_l9_complete_003",
+        "prompt": "s_ster",
+        "answer": "sister",
+        "missing": "i",
+        "points": 1
+      },
+      {
+        "id": "u1_l9_complete_004",
+        "prompt": "Engl_sh",
+        "answer": "English",
+        "missing": "i",
+        "points": 1
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "u1_l9_listen_001",
+        "instruction_ar": "استمع ثم اختر الكلمة التي سمعتها.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "six",
+          "lang": "en-US",
+          "rate": 0.72,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "six",
+          "sister",
+          "listen"
+        ],
+        "answer": "six",
+        "points": 1
+      },
+      {
+        "id": "u1_l9_listen_002",
+        "instruction_ar": "استمع ثم اختر الكلمة التي سمعتها.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "listen",
+          "lang": "en-US",
+          "rate": 0.72,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "listen",
+          "English",
+          "six"
+        ],
+        "answer": "listen",
+        "points": 1
+      },
+      {
+        "id": "u1_l9_listen_003",
+        "instruction_ar": "استمع ثم اختر الكلمة التي سمعتها.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "sister",
+          "lang": "en-US",
+          "rate": 0.72,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "sister",
+          "six",
+          "English"
+        ],
+        "answer": "sister",
+        "points": 1
+      },
+      {
+        "id": "u1_l9_listen_004",
+        "instruction_ar": "استمع ثم اختر الكلمة التي سمعتها.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "English",
+          "lang": "en-US",
+          "rate": 0.72,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "English",
+          "listen",
+          "sister"
+        ],
+        "answer": "English",
+        "points": 1
+      }
+    ],
+    "true_false": [
+      {
+        "id": "u1_l9_tf_001",
+        "sentence_ar": "كلمة six تحتوي على حرف i.",
+        "answer": true,
+        "points": 1
+      },
+      {
+        "id": "u1_l9_tf_002",
+        "sentence_ar": "كلمة sister من كلمات الدرس.",
+        "answer": true,
+        "points": 1
+      },
+      {
+        "id": "u1_l9_tf_003",
+        "sentence_ar": "الحرف المستهدف في الدرس هو e.",
+        "answer": false,
+        "points": 1
+      },
+      {
+        "id": "u1_l9_tf_004",
+        "sentence_ar": "كلمة listen تحتوي على حرف i.",
+        "answer": true,
+        "points": 1
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u1_l9_quiz_001",
+    "title_ar": "اختبر نفسك – My Phonics",
+    "question_count": 10,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "sources": [
+      "tap_target_letter",
+      "multiple_choice",
+      "complete_word",
+      "listen_and_choose",
+      "true_false"
+    ],
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "audio_policy": {
+    "enabled": true,
+    "rule": "الصوت أساسي في درس phonics، وكل نشاط استماع يجب أن يحتوي زر تشغيل فعّال.",
+    "fallback": "browser_tts",
+    "lang": "en-US",
+    "allow_replay": true
+  },
+  "curriculum_guard": {
+    "use_only_target_sound": true,
+    "target_sound": "/ɪ/",
+    "target_letter": "i",
+    "core_words_only": [
+      "six",
+      "listen",
+      "sister",
+      "English"
+    ],
+    "note_ar": "لا تُخلط أصوات أخرى مع هذا الدرس؛ التركيز على i القصيرة /ɪ/ فقط."
+  }
+}

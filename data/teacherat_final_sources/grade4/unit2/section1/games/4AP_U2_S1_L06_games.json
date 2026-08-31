@@ -1,0 +1,81 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Two",
+  "unit": "Unit 2",
+  "section": "Section One",
+  "theme": "School",
+  "language": "English",
+  "design_principle": "Each lesson must independently power both the educational tool and the educational games.",
+  "lesson_number": 6,
+  "lesson_title": "I Read and Do – My School",
+  "purpose": "Educational games content definition",
+  "learning_targets": [
+    "Read and understand a short paragraph describing a pupil and a school.",
+    "Retrieve explicit information about name, age, city and school facilities.",
+    "Answer simple comprehension questions using information from a short text.",
+    "Recognize the meaning relationships large = big and a lot of = many.",
+    "Identify familiar school places such as classroom, schoolyard, canteen and computer room."
+  ],
+  "allowed_vocabulary": [
+    "school",
+    "big",
+    "nice",
+    "classroom",
+    "schoolyard",
+    "canteen",
+    "computer room",
+    "flowers",
+    "library",
+    "large",
+    "many",
+    "a lot of",
+    "live",
+    "years old",
+    "city"
+  ],
+  "allowed_language_patterns": [
+    "Hello, I am Eline.",
+    "I am 10 years old.",
+    "I live in Bejaia.",
+    "My school is big and nice.",
+    "There are 13 classrooms, a schoolyard, a canteen and a computer room.",
+    "There are a lot of flowers in the schoolyard.",
+    "large = big",
+    "a lot of = many"
+  ],
+  "games": [
+    {
+      "type": "reading_quiz",
+      "title": "Read and Choose",
+      "instruction": "Read the short school text and choose the correct answer."
+    },
+    {
+      "type": "true_false",
+      "title": "School Facts",
+      "instruction": "Decide whether each statement agrees with the text."
+    },
+    {
+      "type": "synonym_match",
+      "title": "Same Meaning",
+      "instruction": "Match large with big and a lot of with many."
+    },
+    {
+      "type": "place_picture_choice",
+      "title": "Find the School Place",
+      "instruction": "Choose the picture that matches the named school place."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "recognition and direct matching",
+    "medium": "sorting, completion or sentence choice",
+    "hard": "sentence construction, spelling accuracy or short reading comprehension"
+  },
+  "generation_rules": [
+    "Use only this lesson's declared content plus previously learned prerequisite language.",
+    "Do not introduce future core content.",
+    "Each game item must have one clear expected answer.",
+    "Give corrective feedback after errors.",
+    "For handwriting content, games reinforce spelling, order, capitalization and recognition; they do not replace actual handwriting practice."
+  ]
+}

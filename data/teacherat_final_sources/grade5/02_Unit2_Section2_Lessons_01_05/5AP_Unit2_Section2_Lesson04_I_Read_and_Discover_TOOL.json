@@ -1,0 +1,75 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit_id": "u2",
+  "unit_order": 2,
+  "unit_title_en": "Home Town – City / Village: Amenities, Directions and Signs",
+  "unit_title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+  "section_id": "u2_s2",
+  "section_order": 2,
+  "section_title_en": "Directions and Signs",
+  "section_title_ar": "الاتجاهات والإشارات",
+  "lesson_id": "u2_s2_l4",
+  "lesson_order_in_section": 4,
+  "lesson_title_en": "I Read and Discover",
+  "lesson_focus_en": "Reading a route to school and road-safety signs",
+  "lesson_focus_ar": "قراءة طريق إلى المدرسة وفهم إشارات السلامة المرورية",
+  "objectives_ar": [
+    "يقرأ التلميذ فقرة قصيرة تصف الطريق إلى المدرسة.",
+    "يحدد أوامر الاتجاه الموجودة في النص.",
+    "يفهم pavement و main road و traffic lights و zebra crossing.",
+    "يستخرج ترتيب الخطوات من فقرة مكتوبة.",
+    "يفهم أن المدرسة تقع opposite the police station.",
+    "يميز دلالة ألوان إشارة المرور الأساسية."
+  ],
+  "core_language": {
+    "reading_model": [
+      "Walk on the pavement.",
+      "Go straight on the main road.",
+      "Take the second turn on the left.",
+      "Look at the traffic lights.",
+      "Cross the street at the zebra crossing when the light is green.",
+      "The school is opposite the police station."
+    ],
+    "vocabulary": [
+      "school",
+      "pavement",
+      "main road",
+      "second turn",
+      "traffic lights",
+      "zebra crossing",
+      "green light",
+      "police station",
+      "opposite"
+    ],
+    "road_safety": {
+      "red": "stop",
+      "yellow": "wait / get ready",
+      "green": "go"
+    }
+  },
+  "tool_activities": [
+    {
+      "type": "text_to_steps",
+      "focus": "extract directions from paragraph"
+    },
+    {
+      "type": "picture_instruction_match",
+      "focus": "road safety and directions"
+    },
+    {
+      "type": "traffic_light_meaning",
+      "focus": "red/yellow/green"
+    },
+    {
+      "type": "route_reconstruction",
+      "focus": "home to school"
+    },
+    {
+      "type": "location_relation",
+      "focus": "opposite"
+    }
+  ]
+}

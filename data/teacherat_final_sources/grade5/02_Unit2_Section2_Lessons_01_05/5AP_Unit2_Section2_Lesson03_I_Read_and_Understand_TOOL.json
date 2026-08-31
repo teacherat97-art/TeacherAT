@@ -1,0 +1,79 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit_id": "u2",
+  "unit_order": 2,
+  "unit_title_en": "Home Town – City / Village: Amenities, Directions and Signs",
+  "unit_title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+  "section_id": "u2_s2",
+  "section_order": 2,
+  "section_title_en": "Directions and Signs",
+  "section_title_ar": "الاتجاهات والإشارات",
+  "lesson_id": "u2_s2_l3",
+  "lesson_order_in_section": 3,
+  "lesson_title_en": "I Read and Understand",
+  "lesson_focus_en": "Following multi-step directions safely",
+  "lesson_focus_ar": "فهم تعليمات طريق متعددة الخطوات مع عبور الشارع بأمان",
+  "objectives_ar": [
+    "يفهم التلميذ سلسلة اتجاهات للوصول إلى السوبرماركت.",
+    "يتعرف على traffic lights و zebra crossing.",
+    "يرتب خطوات الطريق ترتيبًا صحيحًا.",
+    "يفهم opposite في تحديد موقع المرفق.",
+    "يصحح أخطاء بسيطة في كلمات الاتجاه.",
+    "يميز بين left و right و straight ahead."
+  ],
+  "core_language": {
+    "route_model": [
+      "Go straight ahead.",
+      "Stop at the traffic lights.",
+      "When you see the green light, cross at the zebra crossing.",
+      "Take the turn on the left.",
+      "The supermarket is opposite the mosque."
+    ],
+    "vocabulary": [
+      "traffic lights",
+      "green light",
+      "zebra crossing",
+      "supermarket",
+      "mosque",
+      "opposite",
+      "straight ahead",
+      "left",
+      "right"
+    ],
+    "spelling_attention": [
+      {
+        "wrong": "strait",
+        "correct": "straight"
+      },
+      {
+        "wrong": "write",
+        "correct": "right"
+      }
+    ]
+  },
+  "tool_activities": [
+    {
+      "type": "reading_comprehension",
+      "focus": "destination and route"
+    },
+    {
+      "type": "route_ordering",
+      "focus": "multi-step directions"
+    },
+    {
+      "type": "error_correction",
+      "focus": "straight / right"
+    },
+    {
+      "type": "map_route",
+      "focus": "reach the supermarket"
+    },
+    {
+      "type": "location_relation",
+      "focus": "opposite"
+    }
+  ]
+}

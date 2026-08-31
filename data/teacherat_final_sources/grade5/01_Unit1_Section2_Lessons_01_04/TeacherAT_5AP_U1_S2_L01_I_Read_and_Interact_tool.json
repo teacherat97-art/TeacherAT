@@ -1,0 +1,335 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "curriculum": "Algerian Second Generation",
+  "term": 1,
+  "unit_id": "u1",
+  "unit_order": 1,
+  "unit_title_en": "Jobs, Occupations and Hobbies",
+  "unit_title_ar": "المهن والوظائف والهوايات",
+  "section_id": "section_2",
+  "section_order": 2,
+  "section_title_en": "Hobbies",
+  "section_title_ar": "الهوايات",
+  "interface_language": "ar",
+  "target_language": "en",
+  "lesson_id": "u1_s2_l1",
+  "lesson_order_in_section": 1,
+  "lesson_order_in_unit": 9,
+  "lesson_title_en": "I Read and Interact",
+  "lesson_title_ar": "أقرأ وأتفاعل",
+  "content_boundaries": {
+    "starts_at": "Section Two — Hobbies — 1 I read and interact",
+    "ends_before": "2 I read and discover"
+  },
+  "objectives_ar": [
+    "يتعرف التلميذ على مفردات الهوايات الأساسية الواردة في الدرس.",
+    "يسأل عن الهواية المفضلة باستعمال: What's your favourite hobby?",
+    "يجيب عن الهوايات باستعمال love / like / enjoy / prefer.",
+    "يميز بين هوايات الأشخاص من خلال القراءة والمطابقة.",
+    "يرتب كلمات مبعثرة لتكوين سؤال صحيح عن الهواية."
+  ],
+  "vocabulary": [
+    {
+      "word_en": "colouring",
+      "meaning_ar": "التلوين",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "colouring",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "playing the violin",
+      "meaning_ar": "العزف على الكمان",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "playing the violin",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "watching cartoons",
+      "meaning_ar": "مشاهدة الرسوم المتحركة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "watching cartoons",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "fishing",
+      "meaning_ar": "الصيد",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "fishing",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "painting",
+      "meaning_ar": "الرسم بالألوان",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "painting",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "jogging",
+      "meaning_ar": "الركض الخفيف",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "jogging",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "playing with dolls",
+      "meaning_ar": "اللعب بالدمى",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "playing with dolls",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "drawing",
+      "meaning_ar": "الرسم",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "drawing",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "horse-riding",
+      "meaning_ar": "ركوب الخيل",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "horse riding",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "playing chess",
+      "meaning_ar": "لعب الشطرنج",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "playing chess",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "reading books",
+      "meaning_ar": "قراءة الكتب",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "reading books",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "camping",
+      "meaning_ar": "التخييم",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "camping",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "making puppets",
+      "meaning_ar": "صنع الدمى المتحركة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "making puppets",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "playing football",
+      "meaning_ar": "لعب كرة القدم",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "playing football",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    }
+  ],
+  "key_language": [
+    {
+      "en": "What's your favourite hobby?",
+      "ar": "ما هوايتك المفضلة؟",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "What's your favourite hobby?",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "en": "I love reading books.",
+      "ar": "أحب قراءة الكتب.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "I love reading books.",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "en": "I enjoy making puppets.",
+      "ar": "أستمتع بصنع الدمى المتحركة.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "I enjoy making puppets.",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "en": "I enjoy horse-riding.",
+      "ar": "أستمتع بركوب الخيل.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "I enjoy horse riding.",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "en": "I love playing football.",
+      "ar": "أحب لعب كرة القدم.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "I love playing football.",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    }
+  ],
+  "grammar_focus": {
+    "pattern": "like / love / enjoy / prefer + hobby",
+    "note_ar": "يستعمل الدرس أفعال التفضيل والحب والمتعة للتعبير عن الهوايات، وغالبًا تأتي الهواية في صيغة -ing أو عبارة اسمية.",
+    "examples": [
+      "I love reading books.",
+      "I enjoy making puppets.",
+      "I prefer horse-riding."
+    ]
+  },
+  "tasks": [
+    {
+      "id": "task1",
+      "type": "reading_match",
+      "instruction_en": "Read the conversation and match.",
+      "items": [
+        {
+          "person": "Fatima",
+          "hobby": "making puppets"
+        },
+        {
+          "person": "Meriem",
+          "hobby": "reading books"
+        }
+      ]
+    },
+    {
+      "id": "task2",
+      "type": "choose_correct_word",
+      "instruction_en": "Read again and circle the correct answers.",
+      "focus": [
+        "likes",
+        "enjoys",
+        "loves",
+        "reading books",
+        "making puppets"
+      ]
+    },
+    {
+      "id": "task3",
+      "type": "sentence_order",
+      "instruction_en": "Order the words to make a question.",
+      "tokens": [
+        "is",
+        "what",
+        "favourite",
+        "your",
+        "hobby",
+        "?"
+      ],
+      "answer": "What is your favourite hobby?"
+    },
+    {
+      "id": "task4",
+      "type": "guided_dialogue",
+      "instruction_en": "Use the clues to complete the dialogues.",
+      "prompts": [
+        {
+          "question": "What's your favourite hobby?",
+          "clue": "enjoy horse-riding",
+          "answer": "I enjoy horse-riding."
+        },
+        {
+          "question": "What's your favourite hobby?",
+          "clue": "love playing football",
+          "answer": "I love playing football."
+        }
+      ]
+    }
+  ],
+  "games_link": "games/TeacherAT_5AP_U1_S2_L01_I_Read_and_Interact_games.json"
+}

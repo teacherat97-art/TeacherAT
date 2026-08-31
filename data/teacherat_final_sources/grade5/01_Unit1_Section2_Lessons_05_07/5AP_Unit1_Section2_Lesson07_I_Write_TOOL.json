@@ -1,0 +1,65 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 1,
+  "unit": {
+    "unit_id": "u1",
+    "unit_order": 1,
+    "title_en": "Jobs, Occupations and Hobbies",
+    "title_ar": "المهن والهوايات",
+    "section": {
+      "section_id": "u1_s2",
+      "section_order": 2,
+      "title_en": "Hobbies",
+      "title_ar": "الهوايات"
+    }
+  },
+  "lesson": {
+    "lesson_id": "u1_s2_l7",
+    "lesson_order_in_section": 7,
+    "lesson_order_in_unit": 15,
+    "title_en": "I Write",
+    "title_ar": "أكتب",
+    "source": {
+      "type": "official_textbook",
+      "pages": [
+        32
+      ],
+      "verified_from_uploaded_page": true
+    }
+  },
+  "objectives_ar": [
+    "يوظف التلميذ معلومات جدول لكتابة جمل مترابطة.",
+    "يجمع في الجملة بين صلة القرابة والمهنة والهواية واليوم.",
+    "يطبق قاعدة الفعل مع المفرد الغائب مثل: works / enjoys / likes.",
+    "يستعمل on مع أيام الأسبوع.",
+    "ينتج كتابة قصيرة صحيحة اعتمادًا على معطيات محددة."
+  ],
+  "input_table": {
+    "family_relation": "cousin",
+    "job": "an electrician",
+    "hobbies": "doing sport",
+    "day": "Sundays"
+  },
+  "target_language": {
+    "model_sentences": [
+      "My cousin is an electrician.",
+      "He does sport on Sundays.",
+      "He enjoys doing sport on Sundays."
+    ],
+    "recommended_short_paragraph": "My cousin is an electrician. He enjoys doing sport on Sundays."
+  },
+  "writing_requirements": [
+    "Use the family relation.",
+    "Use the job.",
+    "Use the hobby.",
+    "Use the day.",
+    "Use correct punctuation and capitalization."
+  ],
+  "unit_completion": {
+    "ends_section_two": true,
+    "ends_unit_one": true,
+    "term": 1
+  }
+}

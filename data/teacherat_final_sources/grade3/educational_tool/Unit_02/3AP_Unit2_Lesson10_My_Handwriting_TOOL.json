@@ -1,0 +1,321 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 1,
+  "unit": {
+    "unit_id": "u2",
+    "unit_order": 2,
+    "title_en": "My School",
+    "title_ar": "مدرستي"
+  },
+  "lesson": {
+    "lesson_id": "u2_l10",
+    "lesson_order": 10,
+    "title_en": "My Handwriting – b, h, k, m",
+    "title_ar": "الكتابة – الحروف b, h, k, m",
+    "source": {
+      "type": "official_textbook",
+      "verified_from_uploaded_page": true
+    }
+  },
+  "objectives_ar": [
+    "يتعرف التلميذ على أشكال الحروف b, h, k, m.",
+    "يميز بين الحرف الصغير والحرف الكبير.",
+    "يتتبع اتجاه كتابة الحروف بصريًا وبالإصبع.",
+    "يرتب خطوات تكوين الحرف.",
+    "يختار الشكل الصحيح للحرف دون تحويل الدرس إلى درس مفردات."
+  ],
+  "handwriting_focus": {
+    "lowercase": [
+      "b",
+      "h",
+      "k",
+      "m"
+    ],
+    "uppercase": [
+      "B",
+      "H",
+      "K",
+      "M"
+    ],
+    "pairs": [
+      [
+        "b",
+        "B"
+      ],
+      [
+        "h",
+        "H"
+      ],
+      [
+        "k",
+        "K"
+      ],
+      [
+        "m",
+        "M"
+      ]
+    ],
+    "note_ar": "لأن الكتابة اليدوية بالقلم لا يمكن ممارستها فعليًا داخل الموقع، تحاكي الأداة مهارات handwriting بالتتبع البصري، تتبع الإصبع/المؤشر، تمييز الكبير والصغير، وترتيب خطوات تكوين الحرف."
+  },
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "letter_intro",
+      "title_ar": "تعرّف على الحروف",
+      "letters": [
+        "b",
+        "h",
+        "k",
+        "m"
+      ]
+    },
+    {
+      "stage": 2,
+      "type": "air_write",
+      "title_ar": "اكتب الحرف بإصبعك في الهواء",
+      "letters": [
+        "b",
+        "h",
+        "k",
+        "m"
+      ]
+    },
+    {
+      "stage": 3,
+      "type": "visual_trace",
+      "title_ar": "تتبّع مسار الحرف",
+      "interaction": "pointer_or_finger_trace"
+    },
+    {
+      "stage": 4,
+      "type": "case_pairs",
+      "title_ar": "طابق الحرف الصغير مع الكبير"
+    },
+    {
+      "stage": 5,
+      "type": "formation_order",
+      "title_ar": "رتّب خطوات كتابة الحرف"
+    },
+    {
+      "stage": 6,
+      "type": "recognition_quiz",
+      "title_ar": "اختر الحرف الصحيح"
+    }
+  ],
+  "letter_cards": [
+    {
+      "lower": "b",
+      "upper": "B",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "B",
+        "lang": "en-GB",
+        "rate": 0.75,
+        "show_play_button": true
+      }
+    },
+    {
+      "lower": "h",
+      "upper": "H",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "H",
+        "lang": "en-GB",
+        "rate": 0.75,
+        "show_play_button": true
+      }
+    },
+    {
+      "lower": "k",
+      "upper": "K",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "K",
+        "lang": "en-GB",
+        "rate": 0.75,
+        "show_play_button": true
+      }
+    },
+    {
+      "lower": "m",
+      "upper": "M",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "M",
+        "lang": "en-GB",
+        "rate": 0.75,
+        "show_play_button": true
+      }
+    }
+  ],
+  "exercises": {
+    "match_cases": {
+      "interaction": "two_column_click_match",
+      "left": [
+        "b",
+        "h",
+        "k",
+        "m"
+      ],
+      "right": [
+        "M",
+        "B",
+        "K",
+        "H"
+      ],
+      "shuffle": true,
+      "answers": {
+        "b": "B",
+        "h": "H",
+        "k": "K",
+        "m": "M"
+      }
+    },
+    "choose_lowercase": [
+      {
+        "prompt": "B",
+        "options": [
+          "b",
+          "d",
+          "p"
+        ],
+        "answer": "b"
+      },
+      {
+        "prompt": "H",
+        "options": [
+          "n",
+          "h",
+          "k"
+        ],
+        "answer": "h"
+      },
+      {
+        "prompt": "K",
+        "options": [
+          "k",
+          "h",
+          "m"
+        ],
+        "answer": "k"
+      },
+      {
+        "prompt": "M",
+        "options": [
+          "w",
+          "n",
+          "m"
+        ],
+        "answer": "m"
+      }
+    ],
+    "choose_uppercase": [
+      {
+        "prompt": "b",
+        "options": [
+          "D",
+          "B",
+          "P"
+        ],
+        "answer": "B"
+      },
+      {
+        "prompt": "h",
+        "options": [
+          "H",
+          "N",
+          "K"
+        ],
+        "answer": "H"
+      },
+      {
+        "prompt": "k",
+        "options": [
+          "X",
+          "K",
+          "H"
+        ],
+        "answer": "K"
+      },
+      {
+        "prompt": "m",
+        "options": [
+          "W",
+          "M",
+          "N"
+        ],
+        "answer": "M"
+      }
+    ],
+    "sequence_copy": {
+      "instruction_ar": "انظر إلى النموذج ثم اختر الحرف المطابق لإكمال السطر.",
+      "items": [
+        {
+          "model": "b b b",
+          "options": [
+            "b",
+            "d",
+            "p"
+          ],
+          "answer": "b"
+        },
+        {
+          "model": "h h h",
+          "options": [
+            "n",
+            "h",
+            "k"
+          ],
+          "answer": "h"
+        },
+        {
+          "model": "K K K",
+          "options": [
+            "K",
+            "H",
+            "X"
+          ],
+          "answer": "K"
+        },
+        {
+          "model": "M M M",
+          "options": [
+            "N",
+            "W",
+            "M"
+          ],
+          "answer": "M"
+        }
+      ]
+    }
+  },
+  "quiz": {
+    "id": "u2_l10_quiz_001",
+    "question_count": 8,
+    "score_out_of": 8,
+    "passing_score": 5,
+    "randomize": true,
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "curriculum_guard": {
+    "source_letters": [
+      "b",
+      "h",
+      "k",
+      "m",
+      "B",
+      "H",
+      "K",
+      "M"
+    ],
+    "keep_handwriting_focus": true,
+    "avoid_unrelated_vocabulary": true
+  }
+}

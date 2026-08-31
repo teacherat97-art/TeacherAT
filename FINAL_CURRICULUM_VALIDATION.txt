@@ -1,0 +1,25 @@
+TeacherAT Final Primary English Curriculum Validation
+Date: 2026-08-16
+
+Scope validated:
+- 3AP educational tool: 39 lessons
+- 3AP educational games: 39 matching lesson definitions
+- 4AP educational tool: 62 lessons
+- 4AP educational games: 62 matching lesson definitions
+- 5AP educational tool: 51 lessons
+- 5AP educational games: 51 matching lesson definitions
+- Total educational-tool lessons: 152
+- Total game lesson definitions: 152
+
+Checks completed:
+- All project JSON files parse successfully.
+- All generated lesson IDs are unique inside each grade.
+- Each educational-tool lesson has a corresponding educational-game lesson ID.
+- Python syntax check passed for app.py, models.py and security_utils.py.
+- Existing application routes, subscription logic, authentication, database models, payment logic, Google Meet integration and teacher-content logic were not intentionally changed.
+- The only application-code change is the English games loader preferring the finalized per-grade game catalog, with the previous lesson-derived behavior kept as fallback.
+- The educational-tool unit cards now show section labels when available.
+- The listening game accepts English-only vocabulary items so final curriculum lessons without Arabic glosses remain playable.
+
+Runtime note:
+A full Flask import/startup test was not run in the editing sandbox because the sandbox does not have the project's Python dependencies installed (Werkzeug is absent). This is an environment limitation, not a detected project syntax error.

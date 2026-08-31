@@ -1,0 +1,1480 @@
+{
+  "schema_version": "teacherat_interactive_lesson_v3",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "preliminary",
+  "unit_order": 0,
+  "unit_title_en": "Preliminary Lessons",
+  "unit_title_ar": "دروس تمهيدية",
+  "lessons": [
+    {
+      "lesson_id": "pre_l2",
+      "lesson_order": 2,
+      "lesson_title_en": "The English Alphabet",
+      "lesson_title_ar": "الحروف الإنجليزية",
+      "source": {
+        "type": "official_textbook",
+        "pages": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "objectives_ar": [
+        "يتعرف التلميذ على الحروف الإنجليزية الستة والعشرين بالترتيب.",
+        "يميّز بين الحرف الكبير Big letter والحرف الصغير Small letter.",
+        "يربط الحرف الكبير بنظيره الصغير.",
+        "يتعرف على الكلمات المصورة الواردة في صفحات الكتاب.",
+        "يميّز بين Vowels وConsonants وفق التصنيف المعروض في الكتاب.",
+        "يكمل الحروف الناقصة ويصنف الحروف تصنيفًا تفاعليًا."
+      ],
+      "core_explanation": [
+        {
+          "en": "There are 26 letters in the English alphabet.",
+          "ar": "توجد 26 حرفًا في الأبجدية الإنجليزية."
+        },
+        {
+          "en": "A is a big letter. a is a small letter.",
+          "ar": "A حرف كبير، و a حرف صغير."
+        },
+        {
+          "en": "Vowels: a, e, i, o, u, y.",
+          "ar": "حروف العلة كما يعرضها هذا الدرس في الكتاب: a, e, i, o, u, y."
+        },
+        {
+          "en": "Consonants: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, z.",
+          "ar": "بقية الحروف المعروضة في الكتاب مصنفة Consonants."
+        }
+      ],
+      "curriculum_note_ar": "حُفظ تصنيف الكتاب كما هو، بما في ذلك إدراج y ضمن Vowels في هذه الصفحة. لم يُستبدل بتصنيف خارجي.",
+      "alphabet": [
+        {
+          "id": "alpha_01",
+          "uppercase": "A",
+          "lowercase": "a",
+          "examples": [
+            "Apple"
+          ],
+          "letter_audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "A",
+            "lang": "en-US",
+            "rate": 0.72,
+            "show_play_button": true
+          },
+          "word_audio": [
+            {
+              "text_en": "Apple",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            }
+          ]
+        },
+        {
+          "id": "alpha_02",
+          "uppercase": "B",
+          "lowercase": "b",
+          "examples": [
+            "Ball",
+            "Bus"
+          ],
+          "letter_audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "B",
+            "lang": "en-US",
+            "rate": 0.72,
+            "show_play_button": true
+          },
+          "word_audio": [
+            {
+              "text_en": "Ball",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            },
+            {
+              "text_en": "Bus",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            }
+          ]
+        },
+        {
+          "id": "alpha_03",
+          "uppercase": "C",
+          "lowercase": "c",
+          "examples": [
+            "Car",
+            "Cow"
+          ],
+          "letter_audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "C",
+            "lang": "en-US",
+            "rate": 0.72,
+            "show_play_button": true
+          },
+          "word_audio": [
+            {
+              "text_en": "Car",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            },
+            {
+              "text_en": "Cow",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            }
+          ]
+        },
+        {
+          "id": "alpha_04",
+          "uppercase": "D",
+          "lowercase": "d",
+          "examples": [
+            "Dog",
+            "Dolphin"
+          ],
+          "letter_audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "D",
+            "lang": "en-US",
+            "rate": 0.72,
+            "show_play_button": true
+          },
+          "word_audio": [
+            {
+              "text_en": "Dog",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            },
+            {
+              "text_en": "Dolphin",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            }
+          ]
+        },
+        {
+          "id": "alpha_05",
+          "uppercase": "E",
+          "lowercase": "e",
+          "examples": [
+            "Eye",
+            "Elephant"
+          ],
+          "letter_audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "E",
+            "lang": "en-US",
+            "rate": 0.72,
+            "show_play_button": true
+          },
+          "word_audio": [
+            {
+              "text_en": "Eye",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            },
+            {
+              "text_en": "Elephant",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            }
+          ]
+        },
+        {
+          "id": "alpha_06",
+          "uppercase": "F",
+          "lowercase": "f",
+          "examples": [
+            "Frog",
+            "Fish"
+          ],
+          "letter_audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "F",
+            "lang": "en-US",
+            "rate": 0.72,
+            "show_play_button": true
+          },
+          "word_audio": [
+            {
+              "text_en": "Frog",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            },
+            {
+              "text_en": "Fish",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            }
+          ]
+        },
+        {
+          "id": "alpha_07",
+          "uppercase": "G",
+          "lowercase": "g",
+          "examples": [
+            "Gift",
+            "Grapes"
+          ],
+          "letter_audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "G",
+            "lang": "en-US",
+            "rate": 0.72,
+            "show_play_button": true
+          },
+          "word_audio": [
+            {
+              "text_en": "Gift",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            },
+            {
+              "text_en": "Grapes",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            }
+          ]
+        },
+        {
+          "id": "alpha_08",
+          "uppercase": "H",
+          "lowercase": "h",
+          "examples": [
+            "House",
+            "Horse"
+          ],
+          "letter_audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "H",
+            "lang": "en-US",
+            "rate": 0.72,
+            "show_play_button": true
+          },
+          "word_audio": [
+            {
+              "text_en": "House",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            },
+            {
+              "text_en": "Horse",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            }
+          ]
+        },
+        {
+          "id": "alpha_09",
+          "uppercase": "I",
+          "lowercase": "i",
+          "examples": [
+            "Milk",
+            "Ice cream"
+          ],
+          "letter_audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "I",
+            "lang": "en-US",
+            "rate": 0.72,
+            "show_play_button": true
+          },
+          "word_audio": [
+            {
+              "text_en": "Milk",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            },
+            {
+              "text_en": "Ice cream",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            }
+          ]
+        },
+        {
+          "id": "alpha_10",
+          "uppercase": "J",
+          "lowercase": "j",
+          "examples": [
+            "Jacket",
+            "Jam"
+          ],
+          "letter_audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "J",
+            "lang": "en-US",
+            "rate": 0.72,
+            "show_play_button": true
+          },
+          "word_audio": [
+            {
+              "text_en": "Jacket",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            },
+            {
+              "text_en": "Jam",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            }
+          ]
+        },
+        {
+          "id": "alpha_11",
+          "uppercase": "K",
+          "lowercase": "k",
+          "examples": [
+            "Kiwi",
+            "Koala"
+          ],
+          "letter_audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "K",
+            "lang": "en-US",
+            "rate": 0.72,
+            "show_play_button": true
+          },
+          "word_audio": [
+            {
+              "text_en": "Kiwi",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            },
+            {
+              "text_en": "Koala",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            }
+          ]
+        },
+        {
+          "id": "alpha_12",
+          "uppercase": "L",
+          "lowercase": "l",
+          "examples": [
+            "Lion",
+            "Lamp"
+          ],
+          "letter_audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "L",
+            "lang": "en-US",
+            "rate": 0.72,
+            "show_play_button": true
+          },
+          "word_audio": [
+            {
+              "text_en": "Lion",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            },
+            {
+              "text_en": "Lamp",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            }
+          ]
+        },
+        {
+          "id": "alpha_13",
+          "uppercase": "M",
+          "lowercase": "m",
+          "examples": [
+            "Monkey",
+            "Map"
+          ],
+          "letter_audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "M",
+            "lang": "en-US",
+            "rate": 0.72,
+            "show_play_button": true
+          },
+          "word_audio": [
+            {
+              "text_en": "Monkey",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            },
+            {
+              "text_en": "Map",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            }
+          ]
+        },
+        {
+          "id": "alpha_14",
+          "uppercase": "N",
+          "lowercase": "n",
+          "examples": [
+            "Nest",
+            "Nurse"
+          ],
+          "letter_audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "N",
+            "lang": "en-US",
+            "rate": 0.72,
+            "show_play_button": true
+          },
+          "word_audio": [
+            {
+              "text_en": "Nest",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            },
+            {
+              "text_en": "Nurse",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            }
+          ]
+        },
+        {
+          "id": "alpha_15",
+          "uppercase": "O",
+          "lowercase": "o",
+          "examples": [
+            "Orange",
+            "Oven"
+          ],
+          "letter_audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "O",
+            "lang": "en-US",
+            "rate": 0.72,
+            "show_play_button": true
+          },
+          "word_audio": [
+            {
+              "text_en": "Orange",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            },
+            {
+              "text_en": "Oven",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            }
+          ]
+        },
+        {
+          "id": "alpha_16",
+          "uppercase": "P",
+          "lowercase": "p",
+          "examples": [
+            "Pillow",
+            "Pencil"
+          ],
+          "letter_audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "P",
+            "lang": "en-US",
+            "rate": 0.72,
+            "show_play_button": true
+          },
+          "word_audio": [
+            {
+              "text_en": "Pillow",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            },
+            {
+              "text_en": "Pencil",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            }
+          ]
+        },
+        {
+          "id": "alpha_17",
+          "uppercase": "Q",
+          "lowercase": "q",
+          "examples": [
+            "Queen",
+            "Quarter"
+          ],
+          "letter_audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Q",
+            "lang": "en-US",
+            "rate": 0.72,
+            "show_play_button": true
+          },
+          "word_audio": [
+            {
+              "text_en": "Queen",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            },
+            {
+              "text_en": "Quarter",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            }
+          ]
+        },
+        {
+          "id": "alpha_18",
+          "uppercase": "R",
+          "lowercase": "r",
+          "examples": [
+            "Rabbit",
+            "Ring"
+          ],
+          "letter_audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "R",
+            "lang": "en-US",
+            "rate": 0.72,
+            "show_play_button": true
+          },
+          "word_audio": [
+            {
+              "text_en": "Rabbit",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            },
+            {
+              "text_en": "Ring",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            }
+          ]
+        },
+        {
+          "id": "alpha_19",
+          "uppercase": "S",
+          "lowercase": "s",
+          "examples": [
+            "Sun",
+            "Star"
+          ],
+          "letter_audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "S",
+            "lang": "en-US",
+            "rate": 0.72,
+            "show_play_button": true
+          },
+          "word_audio": [
+            {
+              "text_en": "Sun",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            },
+            {
+              "text_en": "Star",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            }
+          ]
+        },
+        {
+          "id": "alpha_20",
+          "uppercase": "T",
+          "lowercase": "t",
+          "examples": [
+            "Taxi",
+            "Tree"
+          ],
+          "letter_audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "T",
+            "lang": "en-US",
+            "rate": 0.72,
+            "show_play_button": true
+          },
+          "word_audio": [
+            {
+              "text_en": "Taxi",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            },
+            {
+              "text_en": "Tree",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            }
+          ]
+        },
+        {
+          "id": "alpha_21",
+          "uppercase": "U",
+          "lowercase": "u",
+          "examples": [
+            "Umbrella",
+            "Cup"
+          ],
+          "letter_audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "U",
+            "lang": "en-US",
+            "rate": 0.72,
+            "show_play_button": true
+          },
+          "word_audio": [
+            {
+              "text_en": "Umbrella",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            },
+            {
+              "text_en": "Cup",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            }
+          ]
+        },
+        {
+          "id": "alpha_22",
+          "uppercase": "V",
+          "lowercase": "v",
+          "examples": [
+            "Violin",
+            "Volcano"
+          ],
+          "letter_audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "V",
+            "lang": "en-US",
+            "rate": 0.72,
+            "show_play_button": true
+          },
+          "word_audio": [
+            {
+              "text_en": "Violin",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            },
+            {
+              "text_en": "Volcano",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            }
+          ]
+        },
+        {
+          "id": "alpha_23",
+          "uppercase": "W",
+          "lowercase": "w",
+          "examples": [
+            "Window",
+            "Watch"
+          ],
+          "letter_audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "W",
+            "lang": "en-US",
+            "rate": 0.72,
+            "show_play_button": true
+          },
+          "word_audio": [
+            {
+              "text_en": "Window",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            },
+            {
+              "text_en": "Watch",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            }
+          ]
+        },
+        {
+          "id": "alpha_24",
+          "uppercase": "X",
+          "lowercase": "x",
+          "examples": [
+            "Fox",
+            "Fax"
+          ],
+          "letter_audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "X",
+            "lang": "en-US",
+            "rate": 0.72,
+            "show_play_button": true
+          },
+          "word_audio": [
+            {
+              "text_en": "Fox",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            },
+            {
+              "text_en": "Fax",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            }
+          ]
+        },
+        {
+          "id": "alpha_25",
+          "uppercase": "Y",
+          "lowercase": "y",
+          "examples": [
+            "Yogurt",
+            "Toy"
+          ],
+          "letter_audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Y",
+            "lang": "en-US",
+            "rate": 0.72,
+            "show_play_button": true
+          },
+          "word_audio": [
+            {
+              "text_en": "Yogurt",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            },
+            {
+              "text_en": "Toy",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            }
+          ]
+        },
+        {
+          "id": "alpha_26",
+          "uppercase": "Z",
+          "lowercase": "z",
+          "examples": [
+            "Zebra",
+            "Zipper"
+          ],
+          "letter_audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Z",
+            "lang": "en-US",
+            "rate": 0.72,
+            "show_play_button": true
+          },
+          "word_audio": [
+            {
+              "text_en": "Zebra",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            },
+            {
+              "text_en": "Zipper",
+              "enabled": true,
+              "mode": "tts",
+              "lang": "en-US",
+              "rate": 0.82,
+              "show_play_button": true
+            }
+          ]
+        }
+      ],
+      "classification": {
+        "vowels_as_in_book": [
+          "a",
+          "e",
+          "i",
+          "o",
+          "u",
+          "y"
+        ],
+        "consonants_as_in_book": [
+          "b",
+          "c",
+          "d",
+          "f",
+          "g",
+          "h",
+          "j",
+          "k",
+          "l",
+          "m",
+          "n",
+          "p",
+          "q",
+          "r",
+          "s",
+          "t",
+          "v",
+          "w",
+          "x",
+          "z"
+        ]
+      },
+      "learning_flow": [
+        {
+          "stage": 1,
+          "title_ar": "تعلّم الحروف",
+          "mode": "alphabet_cards",
+          "audio": true
+        },
+        {
+          "stage": 2,
+          "title_ar": "الحرف الكبير والصغير",
+          "mode": "uppercase_lowercase_pairs"
+        },
+        {
+          "stage": 3,
+          "title_ar": "الحروف والكلمات",
+          "mode": "letter_word_cards",
+          "audio": true
+        },
+        {
+          "stage": 4,
+          "title_ar": "Vowels و Consonants",
+          "mode": "classification"
+        },
+        {
+          "stage": 5,
+          "title_ar": "تدرّب",
+          "mode": "interactive_practice"
+        },
+        {
+          "stage": 6,
+          "title_ar": "اختبر نفسك",
+          "mode": "scored_quiz"
+        }
+      ],
+      "exercises": {
+        "uppercase_lowercase_match": [
+          {
+            "id": "case01",
+            "instruction_ar": "طابق كل حرف كبير مع الحرف الصغير المناسب.",
+            "interaction": "two_column_click_match",
+            "left": [
+              {
+                "id": "UA",
+                "text": "A"
+              },
+              {
+                "id": "UB",
+                "text": "B"
+              },
+              {
+                "id": "UD",
+                "text": "D"
+              },
+              {
+                "id": "UG",
+                "text": "G"
+              },
+              {
+                "id": "UM",
+                "text": "M"
+              },
+              {
+                "id": "UT",
+                "text": "T"
+              },
+              {
+                "id": "UY",
+                "text": "Y"
+              }
+            ],
+            "right": [
+              {
+                "id": "Lm",
+                "text": "m"
+              },
+              {
+                "id": "La",
+                "text": "a"
+              },
+              {
+                "id": "Ly",
+                "text": "y"
+              },
+              {
+                "id": "Ld",
+                "text": "d"
+              },
+              {
+                "id": "Lt",
+                "text": "t"
+              },
+              {
+                "id": "Lb",
+                "text": "b"
+              },
+              {
+                "id": "Lg",
+                "text": "g"
+              }
+            ],
+            "pairs": [
+              {
+                "left_id": "UA",
+                "right_id": "La"
+              },
+              {
+                "left_id": "UB",
+                "right_id": "Lb"
+              },
+              {
+                "left_id": "UD",
+                "right_id": "Ld"
+              },
+              {
+                "left_id": "UG",
+                "right_id": "Lg"
+              },
+              {
+                "left_id": "UM",
+                "right_id": "Lm"
+              },
+              {
+                "left_id": "UT",
+                "right_id": "Lt"
+              },
+              {
+                "left_id": "UY",
+                "right_id": "Ly"
+              }
+            ],
+            "shuffle_right": true,
+            "draw_lines": true,
+            "lock_correct_pair": true
+          }
+        ],
+        "missing_letters": [
+          {
+            "id": "miss01",
+            "sequence": [
+              "a",
+              "b",
+              "c",
+              "__",
+              "e",
+              "f",
+              "g",
+              "__",
+              "i"
+            ],
+            "answers": [
+              "d",
+              "h"
+            ]
+          },
+          {
+            "id": "miss02",
+            "sequence": [
+              "j",
+              "__",
+              "__",
+              "__",
+              "n",
+              "o",
+              "__",
+              "q",
+              "r"
+            ],
+            "answers": [
+              "k",
+              "l",
+              "m",
+              "p"
+            ]
+          },
+          {
+            "id": "miss03",
+            "sequence": [
+              "s",
+              "__",
+              "__",
+              "v",
+              "w",
+              "__",
+              "y",
+              "z"
+            ],
+            "answers": [
+              "t",
+              "u",
+              "x"
+            ]
+          }
+        ],
+        "classification": [
+          {
+            "id": "class01",
+            "instruction_ar": "ضع كل حرف في المجموعة الصحيحة وفق تصنيف الكتاب.",
+            "interaction": "drag_to_basket",
+            "items": [
+              "A",
+              "Y",
+              "L",
+              "C",
+              "T",
+              "N",
+              "I",
+              "O",
+              "G",
+              "F",
+              "M",
+              "X",
+              "J",
+              "B",
+              "Z",
+              "K",
+              "U",
+              "W",
+              "D",
+              "R",
+              "Q",
+              "S",
+              "P",
+              "H",
+              "E",
+              "V"
+            ],
+            "baskets": [
+              {
+                "id": "vowels",
+                "label": "Vowels",
+                "accept": [
+                  "A",
+                  "E",
+                  "I",
+                  "O",
+                  "U",
+                  "Y"
+                ]
+              },
+              {
+                "id": "consonants",
+                "label": "Consonants",
+                "accept": [
+                  "B",
+                  "C",
+                  "D",
+                  "F",
+                  "G",
+                  "H",
+                  "J",
+                  "K",
+                  "L",
+                  "M",
+                  "N",
+                  "P",
+                  "Q",
+                  "R",
+                  "S",
+                  "T",
+                  "V",
+                  "W",
+                  "X",
+                  "Z"
+                ]
+              }
+            ]
+          }
+        ],
+        "listen_and_choose": [
+          {
+            "id": "lc01",
+            "instruction_ar": "اضغط زر الصوت، استمع إلى اسم الحرف، ثم اختره.",
+            "audio": {
+              "enabled": true,
+              "mode": "tts",
+              "text_en": "A",
+              "lang": "en-US",
+              "rate": 0.72,
+              "show_play_button": true
+            },
+            "options": [
+              "A",
+              "E",
+              "H"
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "lc02",
+            "instruction_ar": "اضغط زر الصوت، استمع إلى اسم الحرف، ثم اختره.",
+            "audio": {
+              "enabled": true,
+              "mode": "tts",
+              "text_en": "B",
+              "lang": "en-US",
+              "rate": 0.72,
+              "show_play_button": true
+            },
+            "options": [
+              "D",
+              "B",
+              "P"
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "lc03",
+            "instruction_ar": "اضغط زر الصوت، استمع إلى اسم الحرف، ثم اختره.",
+            "audio": {
+              "enabled": true,
+              "mode": "tts",
+              "text_en": "G",
+              "lang": "en-US",
+              "rate": 0.72,
+              "show_play_button": true
+            },
+            "options": [
+              "J",
+              "G",
+              "K"
+            ],
+            "answer": "G"
+          },
+          {
+            "id": "lc04",
+            "instruction_ar": "اضغط زر الصوت، استمع إلى اسم الحرف، ثم اختره.",
+            "audio": {
+              "enabled": true,
+              "mode": "tts",
+              "text_en": "M",
+              "lang": "en-US",
+              "rate": 0.72,
+              "show_play_button": true
+            },
+            "options": [
+              "N",
+              "M",
+              "W"
+            ],
+            "answer": "M"
+          },
+          {
+            "id": "lc05",
+            "instruction_ar": "اضغط زر الصوت، استمع إلى اسم الحرف، ثم اختره.",
+            "audio": {
+              "enabled": true,
+              "mode": "tts",
+              "text_en": "Q",
+              "lang": "en-US",
+              "rate": 0.72,
+              "show_play_button": true
+            },
+            "options": [
+              "O",
+              "Q",
+              "U"
+            ],
+            "answer": "Q"
+          },
+          {
+            "id": "lc06",
+            "instruction_ar": "اضغط زر الصوت، استمع إلى اسم الحرف، ثم اختره.",
+            "audio": {
+              "enabled": true,
+              "mode": "tts",
+              "text_en": "R",
+              "lang": "en-US",
+              "rate": 0.72,
+              "show_play_button": true
+            },
+            "options": [
+              "R",
+              "A",
+              "I"
+            ],
+            "answer": "R"
+          },
+          {
+            "id": "lc07",
+            "instruction_ar": "اضغط زر الصوت، استمع إلى اسم الحرف، ثم اختره.",
+            "audio": {
+              "enabled": true,
+              "mode": "tts",
+              "text_en": "V",
+              "lang": "en-US",
+              "rate": 0.72,
+              "show_play_button": true
+            },
+            "options": [
+              "B",
+              "V",
+              "W"
+            ],
+            "answer": "V"
+          },
+          {
+            "id": "lc08",
+            "instruction_ar": "اضغط زر الصوت، استمع إلى اسم الحرف، ثم اختره.",
+            "audio": {
+              "enabled": true,
+              "mode": "tts",
+              "text_en": "Y",
+              "lang": "en-US",
+              "rate": 0.72,
+              "show_play_button": true
+            },
+            "options": [
+              "I",
+              "Y",
+              "U"
+            ],
+            "answer": "Y"
+          }
+        ],
+        "letter_word_choice": [
+          {
+            "id": "lw01",
+            "question_en": "Which word has A?",
+            "options": [
+              "Apple",
+              "Ball",
+              "Cat"
+            ],
+            "answer": "Apple"
+          },
+          {
+            "id": "lw02",
+            "question_en": "Which word has B?",
+            "options": [
+              "Bus",
+              "Cow",
+              "Dog"
+            ],
+            "answer": "Bus"
+          },
+          {
+            "id": "lw03",
+            "question_en": "Which word has J?",
+            "options": [
+              "Jam",
+              "Kiwi",
+              "Lamp"
+            ],
+            "answer": "Jam"
+          },
+          {
+            "id": "lw04",
+            "question_en": "Which word has Q?",
+            "options": [
+              "Queen",
+              "Rabbit",
+              "Sun"
+            ],
+            "answer": "Queen"
+          },
+          {
+            "id": "lw05",
+            "question_en": "Which word has Z?",
+            "options": [
+              "Zebra",
+              "Toy",
+              "Watch"
+            ],
+            "answer": "Zebra"
+          }
+        ]
+      },
+      "quiz": {
+        "id": "pre_l2_final_quiz",
+        "title_ar": "اختبر نفسك – The English Alphabet",
+        "score_out_of": 10,
+        "question_count": 10,
+        "passing_score": 6,
+        "randomize": true,
+        "sources": [
+          "uppercase_lowercase_match",
+          "missing_letters",
+          "classification",
+          "listen_and_choose",
+          "letter_word_choice"
+        ],
+        "show_corrections_after_submit": true,
+        "save_best_score": true
+      },
+      "audio_policy": {
+        "rule": "Every listening activity must render an enabled play button.",
+        "fallback": "browser_tts",
+        "lang": "en-US",
+        "allow_replay": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,605 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 2,
+  "unit": {
+    "unit_id": "u4",
+    "unit_order": 4,
+    "title_en": "My Playtime",
+    "title_ar": "وقت اللعب"
+  },
+  "lesson": {
+    "lesson_id": "u4_l2",
+    "lesson_order": 2,
+    "title_en": "Toys",
+    "title_ar": "الألعاب",
+    "source": {
+      "type": "official_textbook",
+      "verified_from_uploaded_pages": true,
+      "pages": [
+        61,
+        62,
+        63
+      ]
+    }
+  },
+  "objectives_ar": [
+    "يتعرف التلميذ على أسماء الألعاب الواردة في الدرس.",
+    "يقرأ كلمات الألعاب ويربطها بالصور.",
+    "يرتب الحروف لتكوين كلمات صحيحة.",
+    "يسأل ويجيب عن اللعبة واللون المفضلين.",
+    "يصحح وصف لون اللعبة باستعمال: No, it's a ...",
+    "يراجع السؤال: Where is my ...? والجواب: Here I am."
+  ],
+  "core_vocabulary": [
+    {
+      "word": "ball",
+      "meaning_ar": "كرة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "ball",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "teddy bear",
+      "meaning_ar": "دب دمية",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "teddy bear",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "car",
+      "meaning_ar": "سيارة لعبة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "car",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "bike",
+      "meaning_ar": "دراجة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "bike",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "robot",
+      "meaning_ar": "روبوت",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "robot",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "doll",
+      "meaning_ar": "دمية",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "doll",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "train",
+      "meaning_ar": "قطار لعبة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "train",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "kite",
+      "meaning_ar": "طائرة ورقية",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "kite",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    }
+  ],
+  "language": {
+    "favourite_toy": {
+      "question": {
+        "text_en": "What's your favourite toy?",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "What's your favourite toy?",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        }
+      },
+      "answer_pattern": "It's ..."
+    },
+    "favourite_colour": {
+      "question": {
+        "text_en": "What's your favourite colour?",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "What's your favourite colour?",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        }
+      },
+      "answer_pattern": "It's ..."
+    },
+    "correction_pattern": {
+      "model": "No, it's a red ball.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "No, it's a red ball.",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    "where_pattern": {
+      "question_pattern": "Where is my ...?",
+      "answer": "Here I am.",
+      "audio_examples": [
+        {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Where is my ball? Here I am.",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Where is my car? Here I am.",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Where is my kite? Here I am.",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Where is my train? Here I am.",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Where is my robot? Here I am.",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Where is my doll? Here I am.",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        }
+      ]
+    }
+  },
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "picture_vocabulary",
+      "title_ar": "تعرّف على الألعاب"
+    },
+    {
+      "stage": 2,
+      "type": "listen_repeat",
+      "title_ar": "استمع وكرر",
+      "audio_required": true
+    },
+    {
+      "stage": 3,
+      "type": "unscramble",
+      "title_ar": "رتب الحروف"
+    },
+    {
+      "stage": 4,
+      "type": "picture_word_match",
+      "title_ar": "طابق الكلمات بالصور"
+    },
+    {
+      "stage": 5,
+      "type": "question_answer",
+      "title_ar": "اسأل وأجب"
+    },
+    {
+      "stage": 6,
+      "type": "correct_the_colour",
+      "title_ar": "صحح لون اللعبة"
+    },
+    {
+      "stage": 7,
+      "type": "word_search",
+      "title_ar": "ابحث عن الكلمات"
+    },
+    {
+      "stage": 8,
+      "type": "listen_choose",
+      "title_ar": "استمع واختر",
+      "audio_required": true
+    },
+    {
+      "stage": 9,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "unscramble": [
+      {
+        "scrambled": "IBEK",
+        "answer": "BIKE"
+      },
+      {
+        "scrambled": "RBOTO",
+        "answer": "ROBOT"
+      },
+      {
+        "scrambled": "IEKT",
+        "answer": "KITE"
+      },
+      {
+        "scrambled": "ACR",
+        "answer": "CAR"
+      },
+      {
+        "scrambled": "BLLA",
+        "answer": "BALL"
+      }
+    ],
+    "match": {
+      "interaction": "two_column_click_match",
+      "left": [
+        "ball",
+        "teddy bear",
+        "car",
+        "bike",
+        "robot",
+        "doll",
+        "train",
+        "kite"
+      ],
+      "right": [
+        "picture:robot",
+        "picture:ball",
+        "picture:train",
+        "picture:bike",
+        "picture:doll",
+        "picture:car",
+        "picture:kite",
+        "picture:teddy_bear"
+      ],
+      "answers": {
+        "ball": "picture:ball",
+        "teddy bear": "picture:teddy_bear",
+        "car": "picture:car",
+        "bike": "picture:bike",
+        "robot": "picture:robot",
+        "doll": "picture:doll",
+        "train": "picture:train",
+        "kite": "picture:kite"
+      },
+      "shuffle_right": true,
+      "draw_lines": true,
+      "lock_correct_pair": true
+    },
+    "correct_colour": [
+      {
+        "statement": "It's a green ball.",
+        "context": "picture:red_ball",
+        "answer": "No, it's a red ball."
+      },
+      {
+        "statement": "It's a red car.",
+        "context": "picture:blue_car",
+        "answer": "No, it's a blue car."
+      },
+      {
+        "statement": "It's a brown bike.",
+        "context": "picture:yellow_bike",
+        "answer": "No, it's a yellow bike."
+      },
+      {
+        "statement": "It's a white kite.",
+        "context": "picture:green_kite",
+        "answer": "No, it's a green kite."
+      }
+    ],
+    "word_search": {
+      "target_words": [
+        "CAR",
+        "BALL",
+        "KITE",
+        "BIKE",
+        "DOLL",
+        "TRAIN",
+        "ROBOT"
+      ],
+      "interaction": "tap_or_drag_letters",
+      "randomize_grid_on_retry": true
+    },
+    "listen_choose": [
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "ball",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "ball",
+          "teddy bear",
+          "car",
+          "bike",
+          "robot",
+          "doll",
+          "train",
+          "kite"
+        ],
+        "answer": "ball"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "teddy bear",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "ball",
+          "teddy bear",
+          "car",
+          "bike",
+          "robot",
+          "doll",
+          "train",
+          "kite"
+        ],
+        "answer": "teddy bear"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "car",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "ball",
+          "teddy bear",
+          "car",
+          "bike",
+          "robot",
+          "doll",
+          "train",
+          "kite"
+        ],
+        "answer": "car"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "bike",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "ball",
+          "teddy bear",
+          "car",
+          "bike",
+          "robot",
+          "doll",
+          "train",
+          "kite"
+        ],
+        "answer": "bike"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "robot",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "ball",
+          "teddy bear",
+          "car",
+          "bike",
+          "robot",
+          "doll",
+          "train",
+          "kite"
+        ],
+        "answer": "robot"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "doll",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "ball",
+          "teddy bear",
+          "car",
+          "bike",
+          "robot",
+          "doll",
+          "train",
+          "kite"
+        ],
+        "answer": "doll"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "train",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "ball",
+          "teddy bear",
+          "car",
+          "bike",
+          "robot",
+          "doll",
+          "train",
+          "kite"
+        ],
+        "answer": "train"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "kite",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "ball",
+          "teddy bear",
+          "car",
+          "bike",
+          "robot",
+          "doll",
+          "train",
+          "kite"
+        ],
+        "answer": "kite"
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u4_l2_quiz_001",
+    "title_ar": "اختبر نفسك – Toys",
+    "question_count": 10,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "show_corrections_after_submit": true,
+    "save_best_score": true,
+    "sources": [
+      "unscramble",
+      "match",
+      "correct_colour",
+      "word_search",
+      "listen_choose"
+    ]
+  },
+  "audio_policy": {
+    "enabled": true,
+    "fallback": "browser_tts",
+    "lang": "en-GB",
+    "allow_replay": true,
+    "rule": "كل كلمة ونشاط استماع يحتوي زر تشغيل وإعادة تشغيل فعّال."
+  },
+  "curriculum_guard": {
+    "strict_to_uploaded_textbook_content": true,
+    "allowed_vocabulary": [
+      "ball",
+      "teddy bear",
+      "car",
+      "bike",
+      "robot",
+      "doll",
+      "train",
+      "kite"
+    ],
+    "avoid_unseen_vocabulary": true
+  }
+}

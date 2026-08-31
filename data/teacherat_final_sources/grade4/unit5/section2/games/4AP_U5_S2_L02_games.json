@@ -1,0 +1,111 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Five",
+  "unit": "Unit 5",
+  "section": "Section Two",
+  "section_title": "Zoo Animals",
+  "language": "English",
+  "design_principle": "Each lesson must power both the educational tool and the educational games system.",
+  "pedagogical_rule": "Preserve the learning objectives, vocabulary, grammar, reading value and phonics value of the textbook while creating original digital activities rather than copying printed tasks verbatim.",
+  "lesson_number": 2,
+  "lesson_title": "Wild Animals",
+  "purpose": "Educational games lesson definition",
+  "learning_targets": [
+    "Recognize and name common wild animals.",
+    "Identify basic animal habitats.",
+    "Identify simple animal food.",
+    "Describe an animal using legs, colour, tail and speed.",
+    "Read and complete short animal fact cards."
+  ],
+  "allowed_vocabulary": [
+    "gazelle",
+    "lion",
+    "elephant",
+    "giraffe",
+    "tiger",
+    "wolf",
+    "rhinoceros",
+    "fox",
+    "gorilla",
+    "monkey",
+    "forest",
+    "savanna",
+    "desert",
+    "sea",
+    "ocean",
+    "meat",
+    "fruits",
+    "seeds",
+    "leaves",
+    "insects",
+    "legs",
+    "tail",
+    "colour",
+    "fast"
+  ],
+  "allowed_language_focus": [
+    "This is a ...",
+    "It lives in the ...",
+    "It eats ...",
+    "It has ...",
+    "It is ..."
+  ],
+  "model_language": [
+    "This is a lion. It lives in the savanna. It eats meat.",
+    "It has four legs.",
+    "It has a beautiful brown colour.",
+    "This is a monkey. It lives in the forest.",
+    "It eats fruits, seeds, leaves and insects.",
+    "It has a long tail."
+  ],
+  "games": [
+    {
+      "type": "animal_name_match",
+      "title": "Wild Animal Match",
+      "instruction": "Match each wild animal to its picture."
+    },
+    {
+      "type": "habitat_match",
+      "title": "Where Does It Live?",
+      "instruction": "Match animals to habitats such as forest, savanna or desert."
+    },
+    {
+      "type": "food_match",
+      "title": "What Does It Eat?",
+      "instruction": "Match animals to their food."
+    },
+    {
+      "type": "fact_card_builder",
+      "title": "Build an Animal Fact Card",
+      "instruction": "Complete a card with name, habitat, food and description."
+    },
+    {
+      "type": "description_quiz",
+      "title": "Guess the Wild Animal",
+      "instruction": "Choose the animal described by colour, body features, habitat or food."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "picture recognition, direct matching and simple multiple choice",
+    "medium": "habitat/food matching, sentence building, true/false and demonstrative choice",
+    "hard": "short reading comprehension, fact-card completion, synonym matching and text-information extraction"
+  },
+  "generation_rules": [
+    "Stay within this lesson's learning targets and vocabulary.",
+    "Do not introduce later lessons as new content.",
+    "Use previously learned language only as support.",
+    "Create original digital activities rather than copying textbook exercises verbatim.",
+    "Keep reading passages short, self-contained and appropriate for 4AP."
+  ],
+  "constraints": [
+    "Use short, age-appropriate English suitable for 4AP pupils.",
+    "Do not introduce core vocabulary or grammar from later lessons.",
+    "Previously learned language may be reused only as support.",
+    "Every auto-marked activity must have a clear expected answer.",
+    "Provide immediate corrective feedback in the educational tool.",
+    "Keep animal content concrete, visual and child-friendly.",
+    "Reading tasks must be self-contained and understandable without the original textbook.",
+    "Do not depend on audio unless an optional audio layer is later added."
+  ]
+}

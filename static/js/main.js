@@ -77,20 +77,86 @@ window.teacherATSpeak = function teacherATSpeak(text, options = {}) {
   const value = String(text || "").trim();
   if (!value || !/[A-Za-z]/.test(value)) return false;
   if (!("speechSynthesis" in window)) return false;
+
   const utterance = new SpeechSynthesisUtterance(value);
-  utterance.lang = options.lang || "en-US";
-  utterance.rate = Number(options.rate || 0.82);
-  utterance.pitch = Number(options.pitch || 1);
-  window.speechSynthesis.cancel();
+  const preferredLanguage = options.lang || "en-US";
+  utterance.lang = preferredLanguage;
+  utterance.rate = Number(options.rate ?? 0.85);
+  utterance.pitch = Number(options.pitch ?? 1);
+  utterance.volume = Number(options.volume ?? 1);
+
+  const voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+  const candidate = voices.find((voice) => new RegExp(`^${preferredLanguage.replace('-', '')}.*`, "i").test(voice.lang))
+    || voices.find((voice) => /^en[-_]/i.test(voice.lang))
+    || voices.find((voice) => /en-US|en-GB|en-AU|en-CA/i.test(voice.lang))
+    || voices[0]
+    || null;
+
+  if (candidate) utterance.voice = candidate;
+
+  if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
+    window.speechSynthesis.cancel();
+  }
   window.speechSynthesis.speak(utterance);
   return true;
 };
+
+function attachEnglishSpeechButtons() {
+  document.querySelectorAll("[data-speak], [data-speak-en]").forEach((node) => {
+    if (node.dataset.ttsBound === "true") return;
+    const text = String(node.dataset.speak || node.dataset.speakEn || node.textContent || "").trim();
+    if (!text || !/[A-Za-z]/.test(text)) return;
+
+    const existingButton = node.querySelector(".tts-btn");
+    if (existingButton) {
+      node.dataset.ttsBound = "true";
+      return;
+    }
+
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "tts-btn";
+    button.setAttribute("aria-label", "استمع إلى النص الإنجليزي");
+    button.title = "استمع إلى النص الإنجليزي";
+    button.innerHTML = "🔊";
+    button.addEventListener("click", (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      window.teacherATSpeak(text, { rate: 0.85 });
+    });
+
+    node.dataset.ttsBound = "true";
+    if (node.tagName === "BUTTON" || node.tagName === "A" || node.tagName === "INPUT") {
+      node.insertAdjacentElement("afterend", button);
+    } else {
+      node.appendChild(button);
+    }
+  });
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  attachEnglishSpeechButtons();
+
+  if ("speechSynthesis" in window && window.speechSynthesis.onvoiceschanged !== undefined) {
+    window.speechSynthesis.onvoiceschanged = () => {
+      attachEnglishSpeechButtons();
+    };
+  }
+});
 
 document.addEventListener("click", (event) => {
   const target = event.target.closest("[data-speak-en]");
   if (!target) return;
   const text = target.dataset.speakEn || target.textContent || "";
   if (!/[A-Za-z]/.test(text)) return;
-  // Radio labels remain selectable while their text can also be pronounced.
-  window.teacherATSpeak(text);
+  window.teacherATSpeak(text, { rate: 0.85 });
+});
+
+document.addEventListener("click", (event) => {
+  const target = event.target.closest("[data-speak]");
+  if (!target || target.querySelector(".tts-btn") === event.target) return;
+  if (target.dataset.ttsBound !== "true") return;
+  const text = target.dataset.speak || target.textContent || "";
+  if (!/[A-Za-z]/.test(text)) return;
+  window.teacherATSpeak(text, { rate: 0.85 });
 });

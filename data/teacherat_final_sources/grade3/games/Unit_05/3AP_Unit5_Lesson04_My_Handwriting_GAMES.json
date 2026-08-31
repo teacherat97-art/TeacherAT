@@ -1,0 +1,161 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u5",
+  "lesson_id": "u5_l4",
+  "lesson_title_en": "My Handwriting",
+  "games": [
+    {
+      "game_id": "u5_l4_g1",
+      "type": "case_match",
+      "title_ar": "الصغير والكبير",
+      "pairs": [
+        [
+          "o",
+          "O"
+        ],
+        [
+          "q",
+          "Q"
+        ],
+        [
+          "f",
+          "F"
+        ],
+        [
+          "s",
+          "S"
+        ]
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u5_l4_g2",
+      "type": "listen_and_choose_letter",
+      "title_ar": "استمع واختر الحرف",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "O",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "o",
+            "q",
+            "s"
+          ],
+          "answer": "o"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Q",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "f",
+            "q",
+            "o"
+          ],
+          "answer": "q"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "F",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "s",
+            "f",
+            "q"
+          ],
+          "answer": "f"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "S",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "s",
+            "o",
+            "f"
+          ],
+          "answer": "s"
+        }
+      ]
+    },
+    {
+      "game_id": "u5_l4_g3",
+      "type": "letter_sort",
+      "title_ar": "حروف كبيرة أم صغيرة؟",
+      "buckets": [
+        "small",
+        "big"
+      ],
+      "items": [
+        "o",
+        "Q",
+        "f",
+        "S",
+        "O",
+        "q",
+        "F",
+        "s"
+      ],
+      "answers": {
+        "o": "small",
+        "q": "small",
+        "f": "small",
+        "s": "small",
+        "O": "big",
+        "Q": "big",
+        "F": "big",
+        "S": "big"
+      }
+    },
+    {
+      "game_id": "u5_l4_g4",
+      "type": "handwriting_trace",
+      "title_ar": "تتبع واكتب",
+      "letters": [
+        "o",
+        "q",
+        "f",
+        "s",
+        "O",
+        "Q",
+        "F",
+        "S"
+      ],
+      "finger_or_stylus_input": true
+    }
+  ],
+  "game_policy": {
+    "strict_to_lesson": true,
+    "immediate_feedback": true,
+    "audio_replay": true
+  }
+}

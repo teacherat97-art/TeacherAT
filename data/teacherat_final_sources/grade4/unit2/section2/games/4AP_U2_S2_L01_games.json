@@ -1,0 +1,85 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Two",
+  "unit": "Unit 2",
+  "section": "Section Two",
+  "section_title": "Mapping",
+  "theme": "School",
+  "language": "English",
+  "design_principle": "Each lesson must independently power both the educational tool and the educational games.",
+  "pedagogical_rule": "Preserve the textbook learning objectives and core language, but generate original teaching and game activities rather than copying the page verbatim.",
+  "lesson_number": 1,
+  "lesson_title": "My School Map",
+  "purpose": "Educational games content definition",
+  "learning_targets": [
+    "Read and understand a simple school map.",
+    "Locate school places relative to one another.",
+    "Use basic location expressions to describe positions on a map.",
+    "Judge whether map-based statements are true or false."
+  ],
+  "allowed_vocabulary": [
+    "classroom",
+    "my classroom",
+    "Classroom 2",
+    "Classroom 3",
+    "headmaster's office",
+    "staffroom",
+    "schoolyard",
+    "canteen",
+    "toilets"
+  ],
+  "allowed_language_focus": [
+    "on the left of",
+    "on the right of",
+    "in front of",
+    "opposite"
+  ],
+  "allowed_model_language": [
+    "The staffroom is on the left of my classroom.",
+    "The headmaster's office is on the right of my classroom.",
+    "The toilets are in front of the canteen.",
+    "Classroom 2 is opposite Classroom 3."
+  ],
+  "games": [
+    {
+      "type": "map_true_false",
+      "title": "Map Detective",
+      "instruction": "Look at a school map and decide whether each statement is true or false."
+    },
+    {
+      "type": "place_position_choice",
+      "title": "Where Is It?",
+      "instruction": "Choose the correct location phrase for two school places."
+    },
+    {
+      "type": "map_sentence_builder",
+      "title": "Build the Map Sentence",
+      "instruction": "Arrange words to make a correct sentence about the school map."
+    },
+    {
+      "type": "school_map_match",
+      "title": "Place and Position",
+      "instruction": "Match each school place with its correct position."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "recognition and direct matching",
+    "medium": "completion, sorting, true/false or controlled sentence building",
+    "hard": "map reasoning, reading comprehension or full sentence construction"
+  },
+  "generation_rules": [
+    "Use this lesson's declared content plus only previously learned prerequisite language.",
+    "Do not introduce future core content.",
+    "Use original items rather than reproducing the textbook tasks verbatim.",
+    "For handwriting, games reinforce spelling, order and recognition; actual handwriting remains part of the educational tool."
+  ],
+  "constraints": [
+    "Do not introduce core vocabulary or grammar from later lessons.",
+    "Keep examples short, concrete and suitable for Algerian 4AP learners.",
+    "Use school-based contexts whenever possible.",
+    "All game items must have one clear expected answer.",
+    "Give immediate corrective feedback after wrong answers.",
+    "Avoid audio-only dependence; phonics tasks should also be usable through text and teacher-led pronunciation."
+  ]
+}

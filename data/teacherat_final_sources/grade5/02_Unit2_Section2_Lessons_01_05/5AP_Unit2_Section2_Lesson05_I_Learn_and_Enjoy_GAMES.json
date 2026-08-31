@@ -1,0 +1,115 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit_id": "u2",
+  "unit_order": 2,
+  "unit_title_en": "Home Town – City / Village: Amenities, Directions and Signs",
+  "unit_title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+  "section_id": "u2_s2",
+  "section_order": 2,
+  "section_title_en": "Directions and Signs",
+  "section_title_ar": "الاتجاهات والإشارات",
+  "lesson_id": "u2_s2_l5",
+  "lesson_order_in_section": 5,
+  "lesson_title_en": "I Learn and Enjoy",
+  "games": [
+    {
+      "game_id": "u2_s2_l5_game_001",
+      "type": "category_sort",
+      "title_ar": "مرافق أم اتجاهات؟",
+      "categories": {
+        "Amenities": [
+          "supermarket",
+          "toy store",
+          "post office",
+          "mosque",
+          "butcher's",
+          "library"
+        ],
+        "Directions": [
+          "go straight ahead",
+          "turn left",
+          "turn right"
+        ]
+      }
+    },
+    {
+      "game_id": "u2_s2_l5_game_002",
+      "type": "question_unscramble",
+      "title_ar": "رتّب السؤال",
+      "rounds": [
+        {
+          "tokens": [
+            "Where",
+            "is",
+            "the bookshop",
+            "?"
+          ],
+          "answer": "Where is the bookshop?"
+        },
+        {
+          "tokens": [
+            "Can",
+            "you",
+            "show me",
+            "the way",
+            "to the library",
+            "?"
+          ],
+          "answer": "Can you show me the way to the library?"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s2_l5_game_003",
+      "type": "map_challenge",
+      "title_ar": "تحدي الخريطة",
+      "amenities": [
+        "restaurant",
+        "supermarket",
+        "hotel",
+        "library",
+        "mosque"
+      ],
+      "commands": [
+        "go straight ahead",
+        "turn left",
+        "turn right"
+      ],
+      "goal": "reach the requested amenity"
+    },
+    {
+      "game_id": "u2_s2_l5_game_004",
+      "type": "speed_review",
+      "title_ar": "مراجعة سريعة",
+      "questions": [
+        {
+          "prompt": "A place where you borrow books:",
+          "options": [
+            "library",
+            "butcher's"
+          ],
+          "answer": "library"
+        },
+        {
+          "prompt": "انعطف يمينًا:",
+          "options": [
+            "turn right",
+            "turn left"
+          ],
+          "answer": "turn right"
+        },
+        {
+          "prompt": "Where is the ___?",
+          "options": [
+            "supermarket",
+            "straight"
+          ],
+          "answer": "supermarket"
+        }
+      ]
+    }
+  ]
+}

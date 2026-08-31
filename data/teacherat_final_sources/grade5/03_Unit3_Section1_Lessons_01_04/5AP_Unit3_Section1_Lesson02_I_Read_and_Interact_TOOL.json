@@ -1,0 +1,91 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 3,
+  "unit_id": "u3",
+  "unit_order": 3,
+  "unit_title_en": "Holidays and Travelling",
+  "unit_title_ar": "العطل والسفر",
+  "section_id": "u3_s1",
+  "section_order": 1,
+  "section_title_en": "Holidays",
+  "section_title_ar": "العطل",
+  "lesson_id": "u3_s1_l2",
+  "lesson_order_in_section": 2,
+  "lesson_title_en": "I Read and Interact",
+  "lesson_focus_en": "Talking about holiday season, weather, destination, transport and activities",
+  "lesson_focus_ar": "الحديث عن فصل العطلة والطقس والوجهة ووسيلة النقل والأنشطة",
+  "objectives_ar": [
+    "يقرأ التلميذ نصًا قصيرًا عن رحلة شتوية ويفهم تفاصيله الأساسية.",
+    "يستخرج من النص: season, weather, destination, means of transport, activity.",
+    "يتعرف على الفصول الأربعة وأوصاف الطقس المرتبطة بها.",
+    "يربط وجهات جزائرية بأنشطة عطلة مناسبة.",
+    "يستعمل تراكيب: Where are we going for … holidays? / We are going to …",
+    "يتحدث بصورة بسيطة عن خطط العطلة والأنشطة."
+  ],
+  "core_language": {
+    "seasons": [
+      "summer",
+      "winter",
+      "spring",
+      "autumn"
+    ],
+    "weather": [
+      "hot",
+      "sunny",
+      "cold",
+      "snowy"
+    ],
+    "destinations": [
+      "Oran",
+      "Djurdjura Mountains",
+      "Bouira",
+      "Tlemcen",
+      "Ghardaia",
+      "Tamanrasset",
+      "Algiers"
+    ],
+    "means_of_transport": [
+      "car",
+      "bus"
+    ],
+    "holiday_activities": [
+      "going to the beach",
+      "building sandcastles",
+      "visiting monuments",
+      "camping in the mountains",
+      "meeting friends",
+      "taking photos"
+    ],
+    "reading_model": "It is winter. We are on holidays. It’s cold and snowy. A travel agency is organising a trip to the Djurdjura Mountains. We are travelling by bus. We want to play with snow, take photos and share them with friends.",
+    "dialogue_models": [
+      "Where are we going for summer holidays?",
+      "We are going to Oran.",
+      "Great! I love going to the beach and building sandcastles.",
+      "Get ready, then!"
+    ]
+  },
+  "tool_activities": [
+    {
+      "type": "reading_comprehension",
+      "focus": "winter holiday text"
+    },
+    {
+      "type": "information_table",
+      "focus": "season/weather/destination/transport/activity"
+    },
+    {
+      "type": "season_picture_match",
+      "focus": "four seasons"
+    },
+    {
+      "type": "destination_activity_match",
+      "focus": "Algerian places and holiday activities"
+    },
+    {
+      "type": "dialogue_completion",
+      "focus": "Where are we going? / We are going to…"
+    }
+  ]
+}

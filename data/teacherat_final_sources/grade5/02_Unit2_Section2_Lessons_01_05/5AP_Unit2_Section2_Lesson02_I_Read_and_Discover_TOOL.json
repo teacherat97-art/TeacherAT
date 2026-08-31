@@ -1,0 +1,78 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit_id": "u2",
+  "unit_order": 2,
+  "unit_title_en": "Home Town – City / Village: Amenities, Directions and Signs",
+  "unit_title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+  "section_id": "u2_s2",
+  "section_order": 2,
+  "section_title_en": "Directions and Signs",
+  "section_title_ar": "الاتجاهات والإشارات",
+  "lesson_id": "u2_s2_l2",
+  "lesson_order_in_section": 2,
+  "lesson_title_en": "I Read and Discover",
+  "lesson_focus_en": "Directions in context + the /y/ sound",
+  "lesson_focus_ar": "الاتجاهات في سياق حواري + صوت الحرف Y",
+  "objectives_ar": [
+    "يفهم التلميذ حوارًا قصيرًا حول الطريق إلى مرفق.",
+    "يستعمل go along this road و turn right في وصف طريق بسيط.",
+    "يفهم عبارة next to مع معلم واضح.",
+    "يتعرف على الصوت /y/ في بداية الكلمات.",
+    "يميز الكلمات التي تبدأ بصوت /y/ عن كلمات لا تحمل الصوت نفسه."
+  ],
+  "core_language": {
+    "dialogue_models": [
+      "Can you show me the way to the mosque?",
+      "Go along this road.",
+      "Turn right.",
+      "It is next to the yellow building."
+    ],
+    "direction_vocabulary": [
+      "go along this road",
+      "turn right",
+      "next to",
+      "mosque",
+      "yellow building"
+    ],
+    "phonics_target": {
+      "letter": "y",
+      "sound": "/j/",
+      "examples": [
+        "Yacine",
+        "yellow",
+        "Yemen",
+        "yes",
+        "yoyo",
+        "yoga",
+        "yacht",
+        "yummy",
+        "yogurt"
+      ]
+    }
+  },
+  "tool_activities": [
+    {
+      "type": "dialogue_comprehension",
+      "focus": "route to the mosque"
+    },
+    {
+      "type": "direction_sequence",
+      "focus": "go along / turn right / next to"
+    },
+    {
+      "type": "sound_sort",
+      "focus": "initial /y/ sound"
+    },
+    {
+      "type": "phonics_choice",
+      "focus": "identify words beginning with y sound"
+    },
+    {
+      "type": "word_picture_match",
+      "focus": "yoga, yacht, yogurt"
+    }
+  ]
+}

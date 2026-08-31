@@ -1,0 +1,102 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Five",
+  "unit": "Unit 5",
+  "section": "Section One",
+  "section_title": "Farm Animals",
+  "language": "English",
+  "design_principle": "Each lesson must power both the educational tool and the educational games system.",
+  "pedagogical_rule": "Preserve the lesson objectives, vocabulary, grammar and phonics value from the textbook, while creating original digital learning activities rather than copying the printed tasks verbatim.",
+  "lesson_number": 3,
+  "lesson_title": "Domestic Animals",
+  "purpose": "Educational games lesson definition",
+  "learning_targets": [
+    "Recognize and name common domestic and farm animals.",
+    "Match adult animals with their babies.",
+    "Identify simple body features of animals.",
+    "Recognize what some animals eat."
+  ],
+  "allowed_vocabulary": [
+    "rabbit",
+    "horse",
+    "goat",
+    "duck",
+    "chicken",
+    "hen",
+    "donkey",
+    "cat",
+    "sheep",
+    "cow",
+    "dog",
+    "foal",
+    "calf",
+    "chick",
+    "lamb",
+    "tail",
+    "feathers",
+    "wings",
+    "fur",
+    "horns",
+    "grass",
+    "grains",
+    "plants",
+    "carrots"
+  ],
+  "allowed_language_focus": [
+    "It has ...",
+    "A ... eats ...",
+    "The baby of a ... is a ..."
+  ],
+  "model_language": [
+    "A rabbit eats carrots.",
+    "A sheep eats grass.",
+    "A chicken eats grains.",
+    "A horse has a long tail.",
+    "A duck has feathers and wings.",
+    "A rabbit has beautiful fur."
+  ],
+  "games": [
+    {
+      "type": "adult_baby_match",
+      "title": "Animal Families",
+      "instruction": "Match each adult animal to its baby."
+    },
+    {
+      "type": "feature_match",
+      "title": "Who Has It?",
+      "instruction": "Match animals with features such as tail, feathers, wings, fur or horns."
+    },
+    {
+      "type": "food_match",
+      "title": "What Does It Eat?",
+      "instruction": "Match each animal to its food."
+    },
+    {
+      "type": "animal_name_quiz",
+      "title": "Name the Animal",
+      "instruction": "Choose the correct animal name from a picture."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "picture recognition and direct matching",
+    "medium": "sorting, true/false, sound discrimination and sentence completion",
+    "hard": "short reading comprehension, sentence building, animal-family and this/these application"
+  },
+  "generation_rules": [
+    "Stay within this lesson's learning targets and vocabulary.",
+    "Do not introduce later lessons as new content.",
+    "Use previously learned language only as support.",
+    "Create original digital activities rather than copying textbook exercises verbatim.",
+    "For phonics, keep the game fully usable visually without audio."
+  ],
+  "constraints": [
+    "Use short, age-appropriate English suitable for 4AP pupils.",
+    "Do not introduce core vocabulary or grammar from later lessons.",
+    "Previously learned language may be reused only as support.",
+    "Every auto-marked activity must have a clear expected answer.",
+    "Provide immediate corrective feedback in the educational tool.",
+    "Phonics tasks must remain usable without audio through written and visual discrimination.",
+    "Keep animal and farm content concrete, visual and child-friendly."
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "curriculum": "Algerian Second Generation",
+  "term": 1,
+  "unit_id": "u1",
+  "unit_order": 1,
+  "unit_title_en": "Jobs, Occupations and Hobbies",
+  "unit_title_ar": "المهن والوظائف والهوايات",
+  "sequence_title_en": "Sequence One",
+  "interface_language": "ar",
+  "target_language": "en",
+  "lesson_id": "u1_l3",
+  "lesson_order": 3,
+  "lesson_title_en": "I Read and Discover",
+  "lesson_title_ar": "أقرأ وأكتشف",
+  "source": {
+    "type": "official_textbook",
+    "pages": [
+      16
+    ]
+  },
+  "content_boundaries": {
+    "starts_at": "3 — I Read and Discover",
+    "ends_before": "4 — I Read and Understand",
+    "note_ar": "هذا الدرس مستقل عن I Read and Understand."
+  },
+  "objectives_ar": [
+    "يقرأ التلميذ نصًا قصيرًا عن مهنة Djawad ومكان عمله.",
+    "يستخرج من النص صلة القرابة والمهنة ومكان العمل.",
+    "يقرأ كلمات من الدرس ويلاحظ الكلمات التي لها الصوت نفسه الموجود في كلمة job.",
+    "يميز بين كلمات متقاربة شكلاً وصوتًا داخل نشاط الاكتشاف."
+  ],
+  "reading": {
+    "title_en": "Djawad the Journalist",
+    "text_en": "Djawad is Djamila's uncle. He is a journalist. He works at a TV station. He loves his job.",
+    "audio": {
+      "enabled": true,
+      "mode": "tts",
+      "text_en": "Djawad is Djamila's uncle. He is a journalist. He works at a TV station. He loves his job.",
+      "lang": "en-GB",
+      "rate": 0.8,
+      "show_play_button": true
+    }
+  },
+  "vocabulary": [
+    {
+      "id": "u1_l3_v01",
+      "word_en": "uncle",
+      "meaning_ar": "عم / خال",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "uncle",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l3_v02",
+      "word_en": "journalist",
+      "meaning_ar": "صحفي",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "journalist",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l3_v03",
+      "word_en": "TV station",
+      "meaning_ar": "محطة تلفزيونية",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "TV station",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l3_v04",
+      "word_en": "job",
+      "meaning_ar": "عمل / وظيفة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "job",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l3_v05",
+      "word_en": "gift",
+      "meaning_ar": "هدية",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "gift",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l3_v06",
+      "word_en": "girl",
+      "meaning_ar": "فتاة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "girl",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l3_v07",
+      "word_en": "fridge",
+      "meaning_ar": "ثلاجة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "fridge",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l3_v08",
+      "word_en": "surgeon",
+      "meaning_ar": "جرّاح",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "surgeon",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l3_v09",
+      "word_en": "orange",
+      "meaning_ar": "برتقالة / برتقالي",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "orange",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l3_v10",
+      "word_en": "green",
+      "meaning_ar": "أخضر",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "green",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    }
+  ],
+  "structures": [
+    {
+      "en": "He is a journalist.",
+      "ar": "هو صحفي."
+    },
+    {
+      "en": "He works at a TV station.",
+      "ar": "هو يعمل في محطة تلفزيونية."
+    },
+    {
+      "en": "He loves his job.",
+      "ar": "هو يحب عمله."
+    }
+  ],
+  "phonics_discovery": {
+    "instruction_en": "Circle the words that have the same sound as in 'job'.",
+    "target_sound_context": "j / soft g sound as encountered in job and selected words",
+    "book_word_set": [
+      "Djawad",
+      "Djamila",
+      "journalist",
+      "job",
+      "gift",
+      "girl",
+      "fridge",
+      "surgeon",
+      "orange",
+      "green"
+    ],
+    "target_examples": [
+      "Djawad",
+      "Djamila",
+      "journalist",
+      "job",
+      "fridge",
+      "surgeon",
+      "orange"
+    ],
+    "contrast_examples": [
+      "gift",
+      "girl",
+      "green"
+    ],
+    "note_ar": "يحافظ الملف على نشاط الاكتشاف الصوتي كما يظهر في الكتاب، دون توسيع القاعدة خارج الكلمات المعروضة."
+  },
+  "comprehension": [
+    {
+      "question_en": "Who is Djawad?",
+      "answer_en": "He is Djamila's uncle."
+    },
+    {
+      "question_en": "What is his job?",
+      "answer_en": "He is a journalist."
+    },
+    {
+      "question_en": "Where does he work?",
+      "answer_en": "He works at a TV station."
+    },
+    {
+      "question_en": "Does he love his job?",
+      "answer_en": "Yes, he does."
+    }
+  ],
+  "games_link": "games/TeacherAT_5AP_U1_L03_I_Read_and_Discover_games.json"
+}

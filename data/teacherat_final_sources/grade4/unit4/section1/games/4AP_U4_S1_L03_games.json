@@ -1,0 +1,92 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Four",
+  "unit": "Unit 4",
+  "section": "Section One",
+  "section_title": "Healthy Food",
+  "language": "English",
+  "design_principle": "Each lesson independently supports the educational tool and the educational games system.",
+  "pedagogical_rule": "Preserve the learning objectives, vocabulary, phonics and grammar value of the textbook while creating original digital activities rather than reproducing textbook pages verbatim.",
+  "lesson_number": 3,
+  "lesson_title": "My Phonics – /ɜː/ in ir",
+  "purpose": "Educational games lesson definition",
+  "learning_targets": [
+    "Recognize the /ɜː/ sound in familiar words.",
+    "Notice the spelling ir in target words.",
+    "Identify words that share the same sound.",
+    "Read and classify target-sound and non-target-sound words."
+  ],
+  "allowed_vocabulary": [
+    "bird",
+    "girl",
+    "shirt",
+    "first",
+    "thirsty",
+    "nurse",
+    "burger",
+    "soup",
+    "sugar",
+    "flower",
+    "dinner",
+    "butter",
+    "water",
+    "lunch"
+  ],
+  "allowed_language_focus": [
+    "target sound /ɜː/",
+    "ir spelling in bird, girl, shirt, first, thirsty",
+    "same-sound discrimination"
+  ],
+  "model_language": [
+    "bird – /ɜː/",
+    "girl – /ɜː/",
+    "shirt – /ɜː/",
+    "first – /ɜː/",
+    "thirsty – /ɜː/"
+  ],
+  "games": [
+    {
+      "type": "same_sound_choice",
+      "title": "Same Sound as Bird",
+      "instruction": "Choose the words with the same target sound as bird."
+    },
+    {
+      "type": "phonics_sort",
+      "title": "IR Sound Sort",
+      "instruction": "Sort target-sound words and distractor words."
+    },
+    {
+      "type": "missing_letters",
+      "title": "Complete the IR Word",
+      "instruction": "Fill in missing letters to rebuild target words."
+    },
+    {
+      "type": "picture_word_match",
+      "title": "Sound and Picture",
+      "instruction": "Match phonics words with the correct pictures."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "picture recognition, direct matching and simple classification",
+    "medium": "true/false, completion, sound sorting and sentence building",
+    "hard": "short reading comprehension, cause/effect, question formation and controlled production"
+  },
+  "generation_rules": [
+    "Stay within this lesson's core vocabulary and learning targets.",
+    "Use previously learned language only as support.",
+    "Do not introduce later lessons as new content.",
+    "Use original digital examples rather than copying textbook tasks verbatim.",
+    "For phonics, ensure all activities can work visually without audio.",
+    "For handwriting, keep actual copying in the educational tool and use spelling/order reinforcement in games."
+  ],
+  "constraints": [
+    "Do not introduce core vocabulary or grammar from later lessons.",
+    "Use short, age-appropriate English for 4AP pupils.",
+    "All auto-marked activities must have one clear expected answer.",
+    "Give immediate corrective feedback for wrong answers.",
+    "Phonics tasks must also work without audio through written discrimination and teacher-led pronunciation.",
+    "Reuse previously learned language only as support.",
+    "For handwriting, preserve copying and spelling practice in the educational tool and use spelling/order games in the games file."
+  ]
+}

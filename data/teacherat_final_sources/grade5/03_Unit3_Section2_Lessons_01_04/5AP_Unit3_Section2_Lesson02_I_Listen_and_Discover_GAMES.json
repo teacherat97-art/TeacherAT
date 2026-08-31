@@ -1,0 +1,79 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 3,
+  "unit_id": "u3",
+  "unit_order": 3,
+  "unit_title_en": "Holidays and Travelling",
+  "unit_title_ar": "العطل والسفر",
+  "section_id": "u3_s2",
+  "section_order": 2,
+  "section_title_en": "Travelling",
+  "section_title_ar": "السفر",
+  "lesson_id": "u3_s2_l2",
+  "lesson_order_in_section": 2,
+  "lesson_title_en": "I Listen and Discover",
+  "games": [
+    {
+      "game_id": "u3_s2_l2_game_001",
+      "type": "sentence_builder",
+      "title_ar": "رتب جملة الخطة",
+      "rounds": [
+        {
+          "tokens": [
+            "I",
+            "am",
+            "going",
+            "to",
+            "visit",
+            "Djurdjura",
+            "National",
+            "Park",
+            "."
+          ],
+          "answer": "I am going to visit Djurdjura National Park."
+        }
+      ]
+    },
+    {
+      "game_id": "u3_s2_l2_game_002",
+      "type": "question_answer_match",
+      "title_ar": "السؤال والجواب",
+      "pairs": [
+        [
+          "Where are you going for holidays?",
+          "I am going to visit Djurdjura National Park."
+        ]
+      ]
+    },
+    {
+      "game_id": "u3_s2_l2_game_003",
+      "type": "category_sort",
+      "title_ar": "وجهة أم وسيلة نقل؟",
+      "categories": {
+        "destination": [
+          "Djurdjura National Park",
+          "London",
+          "Oran"
+        ],
+        "transport": [
+          "plane",
+          "bus",
+          "car"
+        ]
+      }
+    },
+    {
+      "game_id": "u3_s2_l2_game_004",
+      "type": "fill_blank",
+      "title_ar": "أكمل الجملة",
+      "questions": [
+        {
+          "prompt": "I am going to ___ Djurdjura National Park.",
+          "answer": "visit"
+        }
+      ]
+    }
+  ]
+}

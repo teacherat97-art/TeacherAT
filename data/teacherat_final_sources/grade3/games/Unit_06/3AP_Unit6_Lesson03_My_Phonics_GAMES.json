@@ -1,0 +1,340 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u6",
+  "lesson_id": "u6_l3",
+  "lesson_title_en": "My Phonics",
+  "games": [
+    {
+      "game_id": "u6_l3_g1",
+      "type": "sound_sort",
+      "title_ar": "بيت A وبيت E",
+      "groups": {
+        "a /æ/": [
+          "bag",
+          "hat",
+          "cat",
+          "pan",
+          "fat",
+          "ant"
+        ],
+        "e /e/": [
+          "red",
+          "pen",
+          "ten",
+          "bed",
+          "yet"
+        ]
+      },
+      "shuffle": true
+    },
+    {
+      "game_id": "u6_l3_g2",
+      "type": "listen_and_choose",
+      "title_ar": "اسمع واختر",
+      "audio_required": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "pen",
+            "lang": "en-GB",
+            "rate": 0.72,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "pen",
+            "pan"
+          ],
+          "answer": "pen"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "bed",
+            "lang": "en-GB",
+            "rate": 0.72,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "bed",
+            "bad"
+          ],
+          "answer": "bed"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "ten",
+            "lang": "en-GB",
+            "rate": 0.72,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "ten",
+            "tan"
+          ],
+          "answer": "ten"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "hat",
+            "lang": "en-GB",
+            "rate": 0.72,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "hat",
+            "het"
+          ],
+          "answer": "hat"
+        }
+      ]
+    },
+    {
+      "game_id": "u6_l3_g3",
+      "type": "word_builder",
+      "title_ar": "ابنِ الكلمة",
+      "rounds": [
+        {
+          "letters": [
+            "t",
+            "a",
+            "c"
+          ],
+          "answer": "cat"
+        },
+        {
+          "letters": [
+            "n",
+            "e",
+            "p"
+          ],
+          "answer": "pen"
+        },
+        {
+          "letters": [
+            "t",
+            "a",
+            "h"
+          ],
+          "answer": "hat"
+        },
+        {
+          "letters": [
+            "d",
+            "e",
+            "b"
+          ],
+          "answer": "bed"
+        },
+        {
+          "letters": [
+            "t",
+            "n",
+            "a"
+          ],
+          "answer": "ant"
+        },
+        {
+          "letters": [
+            "d",
+            "e",
+            "r"
+          ],
+          "answer": "red"
+        }
+      ],
+      "shuffle_letters": true
+    },
+    {
+      "game_id": "u6_l3_g4",
+      "type": "missing_letter",
+      "title_ar": "الحرف المفقود",
+      "rounds": [
+        {
+          "prompt": "r_d",
+          "answer": "e"
+        },
+        {
+          "prompt": "p_n",
+          "answer": "e"
+        },
+        {
+          "prompt": "b_g",
+          "answer": "a"
+        },
+        {
+          "prompt": "t_n",
+          "answer": "e"
+        },
+        {
+          "prompt": "h_t",
+          "answer": "a"
+        },
+        {
+          "prompt": "c_t",
+          "answer": "a"
+        },
+        {
+          "prompt": "b_d",
+          "answer": "e"
+        },
+        {
+          "prompt": "p_n",
+          "answer": "a"
+        },
+        {
+          "prompt": "f_t",
+          "answer": "a"
+        },
+        {
+          "prompt": "y_t",
+          "answer": "e"
+        },
+        {
+          "prompt": "_nt",
+          "answer": "a"
+        }
+      ]
+    },
+    {
+      "game_id": "u6_l3_g5",
+      "type": "picture_match",
+      "title_ar": "الكلمة والصورة",
+      "words": [
+        "red",
+        "pen",
+        "bag",
+        "ten",
+        "hat",
+        "cat",
+        "bed",
+        "pan",
+        "fat",
+        "yet",
+        "ant"
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u6_l3_g6",
+      "type": "quick_fire",
+      "title_ar": "A أم E؟",
+      "rounds": [
+        {
+          "word": "red",
+          "answer": "e"
+        },
+        {
+          "word": "pen",
+          "answer": "e"
+        },
+        {
+          "word": "bag",
+          "answer": "a"
+        },
+        {
+          "word": "ten",
+          "answer": "e"
+        },
+        {
+          "word": "hat",
+          "answer": "a"
+        },
+        {
+          "word": "cat",
+          "answer": "a"
+        },
+        {
+          "word": "bed",
+          "answer": "e"
+        },
+        {
+          "word": "pan",
+          "answer": "a"
+        },
+        {
+          "word": "fat",
+          "answer": "a"
+        },
+        {
+          "word": "yet",
+          "answer": "e"
+        },
+        {
+          "word": "ant",
+          "answer": "a"
+        }
+      ],
+      "time_seconds": 45
+    },
+    {
+      "game_id": "u6_l3_g7",
+      "type": "memory_pairs",
+      "title_ar": "لعبة الذاكرة",
+      "pairs": [
+        {
+          "word": "red",
+          "picture_key": "img_red"
+        },
+        {
+          "word": "pen",
+          "picture_key": "img_pen"
+        },
+        {
+          "word": "bag",
+          "picture_key": "img_bag"
+        },
+        {
+          "word": "ten",
+          "picture_key": "img_ten"
+        },
+        {
+          "word": "hat",
+          "picture_key": "img_hat"
+        },
+        {
+          "word": "cat",
+          "picture_key": "img_cat"
+        },
+        {
+          "word": "bed",
+          "picture_key": "img_bed"
+        },
+        {
+          "word": "pan",
+          "picture_key": "img_pan"
+        },
+        {
+          "word": "fat",
+          "picture_key": "img_fat"
+        },
+        {
+          "word": "yet",
+          "picture_key": "img_yet"
+        },
+        {
+          "word": "ant",
+          "picture_key": "img_ant"
+        }
+      ],
+      "shuffle": true
+    }
+  ],
+  "game_policy": {
+    "strict_to_lesson": true,
+    "immediate_feedback": true,
+    "audio_replay": true
+  }
+}

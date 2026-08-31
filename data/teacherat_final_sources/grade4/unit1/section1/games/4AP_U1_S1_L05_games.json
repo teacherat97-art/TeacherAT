@@ -1,0 +1,252 @@
+{
+  "schema_version": "teacherat_games_v1",
+  "grade_id": "4AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "unit_1",
+  "unit_order": 1,
+  "section_id": "section_1",
+  "section_order": 1,
+  "lesson_id": "u1_s1_l5",
+  "lesson_order": 5,
+  "lesson_title_en": "He and She",
+  "lesson_title_ar": "He و She",
+  "games": {
+    "enabled": true,
+    "recommended": [
+      "he_or_she",
+      "pronoun_sort",
+      "sentence_builder",
+      "who_is_it"
+    ],
+    "rules": {
+      "shuffle": true,
+      "immediate_feedback": true,
+      "allow_replay_audio": true
+    }
+  },
+  "exercise_sources": {
+    "multiple_choice": [
+      {
+        "id": "mcq01",
+        "question_en": "This is my mother. _____ is a dentist.",
+        "options": [
+          "She",
+          "He"
+        ],
+        "answer": "She"
+      },
+      {
+        "id": "mcq02",
+        "question_en": "This is my father. _____ is a doctor.",
+        "options": [
+          "He",
+          "She"
+        ],
+        "answer": "He"
+      },
+      {
+        "id": "mcq03",
+        "question_en": "My aunt is a nurse. _____ is 24.",
+        "options": [
+          "She",
+          "He"
+        ],
+        "answer": "She"
+      },
+      {
+        "id": "mcq04",
+        "question_en": "My grandfather is a cook. _____ cooks delicious food.",
+        "options": [
+          "He",
+          "She"
+        ],
+        "answer": "He"
+      }
+    ],
+    "matching": [
+      {
+        "id": "match01",
+        "instruction_ar": "طابق العناصر المناسبة.",
+        "interaction": "two_column_click_match",
+        "left": [
+          {
+            "id": "l1",
+            "text": "mother"
+          },
+          {
+            "id": "l2",
+            "text": "father"
+          },
+          {
+            "id": "l3",
+            "text": "niece"
+          },
+          {
+            "id": "l4",
+            "text": "nephew"
+          },
+          {
+            "id": "l5",
+            "text": "sister"
+          },
+          {
+            "id": "l6",
+            "text": "brother"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": "She"
+          },
+          {
+            "id": "r2",
+            "text": "He"
+          },
+          {
+            "id": "r3",
+            "text": "She"
+          },
+          {
+            "id": "r4",
+            "text": "He"
+          },
+          {
+            "id": "r5",
+            "text": "She"
+          },
+          {
+            "id": "r6",
+            "text": "He"
+          }
+        ],
+        "pairs": [
+          {
+            "left_id": "l1",
+            "right_id": "r1"
+          },
+          {
+            "left_id": "l2",
+            "right_id": "r2"
+          },
+          {
+            "left_id": "l3",
+            "right_id": "r3"
+          },
+          {
+            "left_id": "l4",
+            "right_id": "r4"
+          },
+          {
+            "left_id": "l5",
+            "right_id": "r5"
+          },
+          {
+            "left_id": "l6",
+            "right_id": "r6"
+          }
+        ],
+        "shuffle_right": true,
+        "draw_lines": true,
+        "lock_correct_pair": true
+      }
+    ],
+    "fill_blanks": [
+      {
+        "id": "fill01",
+        "sentence_en": "My father is a doctor. _____ is kind.",
+        "answer": "He",
+        "accepted": [
+          "He"
+        ]
+      },
+      {
+        "id": "fill02",
+        "sentence_en": "My sister is a pupil. _____ is nine.",
+        "answer": "She",
+        "accepted": [
+          "She"
+        ]
+      },
+      {
+        "id": "fill03",
+        "sentence_en": "My uncle is a cook. _____ works in a restaurant.",
+        "answer": "He",
+        "accepted": [
+          "He"
+        ]
+      },
+      {
+        "id": "fill04",
+        "sentence_en": "My aunt is a nurse. _____ works in a hospital.",
+        "answer": "She",
+        "accepted": [
+          "She"
+        ]
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "listen01",
+        "instruction_ar": "استمع ثم اختر الكلمة الصحيحة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "He",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "He",
+          "She",
+          "mother"
+        ],
+        "answer": "He"
+      },
+      {
+        "id": "listen02",
+        "instruction_ar": "استمع ثم اختر الكلمة الصحيحة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "She",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "She",
+          "He",
+          "mother"
+        ],
+        "answer": "She"
+      },
+      {
+        "id": "listen03",
+        "instruction_ar": "استمع ثم اختر الكلمة الصحيحة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "mother",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "mother",
+          "He",
+          "She"
+        ],
+        "answer": "mother"
+      }
+    ]
+  },
+  "audio_policy": {
+    "rule": "Any listening activity must render an enabled play button.",
+    "fallback": "browser_tts",
+    "lang": "en-US",
+    "rate": 0.85
+  }
+}

@@ -83,6 +83,47 @@ logging.basicConfig(level=os.getenv("LOG_LEVEL", "INFO"))
 logger = logging.getLogger("teacherat")
 
 
+def ensure_database_schema_compatibility() -> None:
+    """Backfill missing columns in pre-existing SQLite databases.
+
+    Older local databases may still be missing the Google Meet fields added in a
+    later migration. Those columns are referenced by the admin dashboard and the
+    teacher dashboard, so we add them automatically at startup when they are not
+    present.
+    """
+    try:
+        with app.app_context():
+            engine = db.engine
+            if engine.dialect.name != "sqlite":
+                return
+
+            with engine.begin() as conn:
+                teacher_columns = {
+                    row[1]
+                    for row in conn.exec_driver_sql("PRAGMA table_info(teacher_profile)").fetchall()
+                }
+                if "google_refresh_token" not in teacher_columns:
+                    conn.exec_driver_sql("ALTER TABLE teacher_profile ADD COLUMN google_refresh_token TEXT")
+                if "google_connected_at" not in teacher_columns:
+                    conn.exec_driver_sql("ALTER TABLE teacher_profile ADD COLUMN google_connected_at DATETIME")
+
+                zoom_columns = {
+                    row[1]
+                    for row in conn.exec_driver_sql("PRAGMA table_info(zoom_meeting)").fetchall()
+                }
+                if "provider" not in zoom_columns:
+                    conn.exec_driver_sql("ALTER TABLE zoom_meeting ADD COLUMN provider VARCHAR(30) NOT NULL DEFAULT 'zoom'")
+                if "google_event_id" not in zoom_columns:
+                    conn.exec_driver_sql("ALTER TABLE zoom_meeting ADD COLUMN google_event_id VARCHAR(255)")
+    except Exception:
+        logger.exception("Failed to ensure database schema compatibility")
+
+
+with app.app_context():
+    db.create_all()
+    ensure_database_schema_compatibility()
+
+
 PASSWORD_RESET_TOKEN_MAX_AGE = int(os.getenv("PASSWORD_RESET_TOKEN_MAX_AGE", "3600"))
 
 _EMAIL_RE = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
@@ -241,6 +282,214 @@ def load_lesson_content(grade_id: str, lesson_id: str) -> Optional[Dict[str, Any
 
 def lesson_content_available(grade_id: str) -> bool:
     return load_lesson_content_index(grade_id) is not None
+
+
+def _lesson_builder_title_from_text(value: Any) -> str:
+    text = str(value or "").strip()
+    if not text:
+        return "درس جديد"
+    match = re.search(r"(?:عنوان|title)\s*[:\-]?\s*(.+)", text, flags=re.IGNORECASE)
+    if match:
+        return match.group(1).strip()
+    first_line = next((line.strip() for line in text.splitlines() if line.strip()), "درس جديد")
+    return first_line[:120].strip() or "درس جديد"
+
+
+def _lesson_builder_grade_meta(grade_id: str) -> Dict[str, str]:
+    normalized = normalize_student_grade(grade_id)
+    meta = CANONICAL_GRADE_META.get(normalized, {})
+    return {
+        "grade_id": normalized,
+        "name_ar": meta.get("name_ar") or normalized,
+        "name_en": meta.get("name_en") or normalized,
+        "stage_key": meta.get("stage_key") or "primary",
+    }
+
+
+def persist_lesson_builder_payload(payload: Dict[str, Any]) -> Dict[str, Any]:
+    """Persist generated lesson-builder JSON on the server instead of downloading locally."""
+    if not isinstance(payload, dict):
+        raise ValueError("Payload JSON غير صالح.")
+
+    lesson_payload = payload.get("lesson") or {}
+    tool_payload = payload.get("tool") or {}
+    games_payload = payload.get("games") or {}
+    grade_id = normalize_student_grade(str(lesson_payload.get("grade_id") or payload.get("grade_id") or "3AP"))
+    lesson_id = str(lesson_payload.get("lesson_id") or payload.get("lesson_id") or "generated_lesson").strip() or "generated_lesson"
+    title = str(lesson_payload.get("title") or _lesson_builder_title_from_text(lesson_payload.get("summary") or payload.get("raw_text") or "درس جديد")).strip() or "درس جديد"
+    title_ar = str(lesson_payload.get("title_ar") or lesson_payload.get("title") or title).strip() or title
+    term_id = str(lesson_payload.get("term_id") or "term1")
+    unit_id = str(lesson_payload.get("unit_id") or "generated_unit")
+
+    target_dir = LESSON_CONTENT_DIR / grade_id
+    target_dir.mkdir(parents=True, exist_ok=True)
+    lesson_dir = target_dir / "lessons"
+    lesson_dir.mkdir(parents=True, exist_ok=True)
+
+    content_items = list(lesson_payload.get("content") or [])
+    vocab_items = lesson_payload.get("vocabulary") or []
+    objective_items = lesson_payload.get("objectives") or []
+    generated_blocks = []
+
+    if vocab_items:
+        word_items = []
+        for item in vocab_items:
+            if isinstance(item, str):
+                word_items.append({"word": item, "meaning_ar": item, "speakable": True})
+            elif isinstance(item, dict):
+                word_items.append({
+                    "word": str(item.get("word") or item.get("en") or item.get("word_en") or "").strip(),
+                    "meaning_ar": str(item.get("meaning_ar") or item.get("meaning") or item.get("ar") or "").strip(),
+                    "speakable": bool(item.get("speakable", True)),
+                })
+        valid_vocabulary = [entry for entry in word_items if entry.get("word")]
+        if valid_vocabulary:
+            generated_blocks.append({
+                "type": "vocabulary",
+                "title_ar": "المفردات",
+                "title_en": "Vocabulary",
+                "items": valid_vocabulary,
+            })
+
+    reading_text = "\n\n".join(str(part).strip() for part in content_items if str(part).strip())
+    if reading_text:
+        generated_blocks.append({
+            "type": "reading",
+            "title_ar": "القراءة والفهم",
+            "title_en": "Reading",
+            "text_en": reading_text,
+            "speakable": True,
+        })
+
+    if objective_items:
+        generated_blocks.append({
+            "type": "summary",
+            "title_ar": "الخلاصة",
+            "title_en": "Summary",
+            "items": [{"text": str(item).strip()} for item in objective_items if str(item).strip()],
+        })
+
+    canonical_content = {
+        "schema_version": "teacherat_lesson_content_v1",
+        "platform": "TeacherAT",
+        "resource_type": "lesson_content",
+        "curriculum": {
+            "country": "Algeria",
+            "subject": "English",
+            "level": grade_id,
+            "level_name_ar": _lesson_builder_grade_meta(grade_id)["name_ar"],
+            "level_name_en": _lesson_builder_grade_meta(grade_id)["name_en"],
+            "term": {"id": term_id, "number": int(str(term_id).replace("term", "") or 1), "title_ar": "الفصل", "title_en": None},
+            "sequence_or_unit": {"id": unit_id, "order": 1, "title_ar": unit_id, "title_en": unit_id},
+            "section": {"id": f"{unit_id}_s1", "order": 1, "title_en": "Generated section"},
+            "lesson": {
+                "id": lesson_id,
+                "number": 1,
+                "number_in_section": 1,
+                "title": title,
+                "title_ar": title_ar,
+                "canonical_title": title,
+            },
+        },
+        "objectives": [str(item).strip() for item in objective_items if str(item).strip()] or ["تطوير مهارات القراءة والفهم.", "تطبيق المفردات في جمل صحيحة."],
+        "content_blocks": generated_blocks or [{
+            "type": "summary",
+            "title_ar": "ملخص الدرس",
+            "title_en": "Lesson summary",
+            "items": [{"text": title}],
+        }],
+        "lesson_links": {
+            "educational_tool": {
+                "available": True,
+                "grade_id": grade_id,
+                "subject_id": "english",
+                "term_id": term_id,
+                "unit_id": unit_id,
+                "lesson_id": lesson_id,
+            },
+            "educational_games": {
+                "available": True,
+                "grade_id": grade_id,
+                "lesson_id": lesson_id,
+            },
+        },
+    }
+
+    lesson_path = lesson_dir / f"{lesson_id}.json"
+    with lesson_path.open("w", encoding="utf-8") as file:
+        json.dump(canonical_content, file, ensure_ascii=False, indent=2)
+        file.write("\n")
+
+    index_path = target_dir / "index.json"
+    index_payload = load_lesson_content_index(grade_id) or {
+        "schema_version": "teacherat_lesson_content_index_v1",
+        "grade_id": grade_id,
+        "grade_name_ar": _lesson_builder_grade_meta(grade_id)["name_ar"],
+        "grade_name_en": _lesson_builder_grade_meta(grade_id)["name_en"],
+        "terms": [],
+    }
+
+    terms = index_payload.setdefault("terms", [])
+    term_entry = next((item for item in terms if str(item.get("term_id")) == str(term_id)), None)
+    if term_entry is None:
+        term_entry = {
+            "term_id": term_id,
+            "term_number": int(str(term_id).replace("term", "") or 1),
+            "title_ar": "الفصل",
+            "title_en": None,
+            "units": [],
+        }
+        terms.append(term_entry)
+
+    units = term_entry.setdefault("units", [])
+    unit_entry = next((item for item in units if str(item.get("unit_id")) == str(unit_id)), None)
+    if unit_entry is None:
+        unit_entry = {
+            "unit_id": unit_id,
+            "unit_order": len(units) + 1,
+            "title_ar": unit_id,
+            "title_en": unit_id,
+            "lessons": [],
+        }
+        units.append(unit_entry)
+
+    entry = {
+        "lesson_id": lesson_id,
+        "lesson_number": len(unit_entry.get("lessons") or []) + 1,
+        "number_in_section": len(unit_entry.get("lessons") or []) + 1,
+        "section": None,
+        "title": title,
+        "title_ar": title_ar,
+    }
+    existing_index_entries = unit_entry.get("lessons") or []
+    existing_index = next((item for item in existing_index_entries if str(item.get("lesson_id")) == str(lesson_id)), None)
+    if existing_index is not None:
+        existing_index.update(entry)
+    else:
+        unit_entry.setdefault("lessons", []).append(entry)
+
+    with index_path.open("w", encoding="utf-8") as file:
+        json.dump(index_payload, file, ensure_ascii=False, indent=2)
+        file.write("\n")
+
+    generated_dir = BASE_DIR / "data" / "generated" / "lesson_builder" / grade_id
+    generated_dir.mkdir(parents=True, exist_ok=True)
+    if tool_payload:
+        with (generated_dir / f"{lesson_id}_tool.json").open("w", encoding="utf-8") as file:
+            json.dump(tool_payload, file, ensure_ascii=False, indent=2)
+            file.write("\n")
+    if games_payload:
+        with (generated_dir / f"{lesson_id}_games.json").open("w", encoding="utf-8") as file:
+            json.dump(games_payload, file, ensure_ascii=False, indent=2)
+            file.write("\n")
+
+    return {
+        "ok": True,
+        "grade_id": grade_id,
+        "lesson_id": lesson_id,
+        "lesson_file": str(lesson_path.relative_to(BASE_DIR)),
+        "index_file": str(index_path.relative_to(BASE_DIR)),
+    }
 
 
 def canonical_curriculum_terms(grade_id: str) -> List[Dict[str, Any]]:
@@ -1513,6 +1762,57 @@ def english_games(grade_id):
     )
 
 
+def _generated_english_lesson_rows_for_grade(grade_id: str) -> List[Dict[str, Any]]:
+    """Include builder-generated lesson JSON in the live English games catalog."""
+    normalized = normalize_student_grade(grade_id)
+    rows: List[Dict[str, Any]] = []
+    index = load_lesson_content_index(normalized) or {}
+    for term in index.get("terms") or []:
+        term_id = str(term.get("term_id") or "")
+        for unit in term.get("units") or []:
+            unit_id = str(unit.get("unit_id") or "")
+            for row in unit.get("lessons") or []:
+                lesson_id = str(row.get("lesson_id") or "").strip()
+                if not lesson_id:
+                    continue
+                payload = load_lesson_content(normalized, lesson_id)
+                if not payload or payload.get("resource_type") != "lesson_content":
+                    continue
+                vocab: List[Dict[str, str]] = []
+                listening: List[str] = []
+                for block in payload.get("content_blocks") or []:
+                    if block.get("type") == "vocabulary":
+                        for item in block.get("items") or []:
+                            word = str(item.get("word") or item.get("text_en") or item.get("en") or "").strip()
+                            meaning = str(item.get("meaning_ar") or item.get("meaning") or item.get("ar") or "").strip()
+                            if word:
+                                vocab.append({"en": word, "ar": meaning})
+                    if block.get("type") in {"listening", "reading"}:
+                        text = str(block.get("text_en") or "").strip()
+                        if text:
+                            listening.append(text)
+                        for item in block.get("items") or []:
+                            text = str(item.get("text_en") or "").strip()
+                            if text:
+                                listening.append(text)
+                rows.append({
+                    "term_id": term_id,
+                    "unit_id": unit_id,
+                    "unit_title_ar": unit.get("title_ar") or "",
+                    "unit_title_en": unit.get("title_en") or "",
+                    "lesson_id": lesson_id,
+                    "lesson_order": int(row.get("lesson_number") or 999),
+                    "title_ar": row.get("title_ar") or payload.get("curriculum", {}).get("lesson", {}).get("title_ar") or "",
+                    "title_en": row.get("title") or payload.get("curriculum", {}).get("lesson", {}).get("title") or "",
+                    "vocabulary": vocab,
+                    "matching": [],
+                    "multiple_choice": [],
+                    "listening": listening,
+                })
+    rows.sort(key=lambda r: (str(r.get("term_id") or ""), int(r.get("lesson_order") or 999), str(r.get("lesson_id") or "")))
+    return rows
+
+
 def build_english_game_catalog(game_grade_id: str) -> Dict[str, Any]:
     """Build reusable English games directly from lesson JSON.
 
@@ -1521,6 +1821,8 @@ def build_english_game_catalog(game_grade_id: str) -> Dict[str, Any]:
     """
     grade_map = {"3AP": "grade3", "4AP": "grade4", "5AP": "grade5", "1MS": "middle1", "2MS": "middle2", "3MS": "middle3", "4MS": "middle4"}
     catalog_grade_id = grade_map.get(normalize_student_grade(game_grade_id), game_grade_id)
+
+    generated_rows = _generated_english_lesson_rows_for_grade(game_grade_id)
 
     # Final TeacherAT game content is stored separately from the educational-tool lessons.
     # Prefer the finalized per-grade game catalog when present; keep the legacy
@@ -1531,9 +1833,20 @@ def build_english_game_catalog(game_grade_id: str) -> Dict[str, Any]:
             payload = read_json(final_game_catalog)
             if isinstance(payload, dict) and isinstance(payload.get("lessons"), list):
                 payload["grade_id"] = game_grade_id
+                merged = list(payload.get("lessons") or [])
+                seen = {(str(item.get("lesson_id") or ""), str(item.get("term_id") or ""), str(item.get("unit_id") or "")) for item in merged}
+                for row in generated_rows:
+                    key = (str(row.get("lesson_id") or ""), str(row.get("term_id") or ""), str(row.get("unit_id") or ""))
+                    if key not in seen:
+                        merged.append(row)
+                        seen.add(key)
+                payload["lessons"] = merged
                 return payload
         except (json.JSONDecodeError, OSError):
             pass
+
+    if generated_rows:
+        return {"grade_id": game_grade_id, "lessons": generated_rows}
 
     grade = get_grade(catalog_grade_id)
     if not grade:
@@ -1989,6 +2302,33 @@ def admin_dashboard():
         "pending_deletion_requests": ContentDeletionRequest.query.filter_by(status="pending").count(),
     }
     return render_template("admin/dashboard.html", stats=stats, alpha_state="guide")
+
+
+@app.route("/admin/lesson-builder")
+@login_required
+def admin_lesson_builder():
+    if not admin_required():
+        return render_template("404.html", message="هذه الصفحة خاصة بالمدير فقط.", alpha_state="try_again"), 403
+
+    return render_template("admin/lesson_builder.html", alpha_state="guide")
+
+
+@app.route("/admin/lesson-builder/save", methods=["POST"])
+@login_required
+def admin_lesson_builder_save():
+    if not admin_required():
+        return jsonify({"ok": False, "error": "هذه الصفحة خاصة بالمدير فقط."}), 403
+
+    payload = request.get_json(silent=True) or {}
+    if not isinstance(payload, dict):
+        return jsonify({"ok": False, "error": "بيانات الدرس غير صالحة."}), 400
+
+    try:
+        result = persist_lesson_builder_payload(payload)
+        return jsonify({"ok": True, "message": "تم حفظ الدرس في السيرفر مباشرة وتحديثه في المنصة.", **result})
+    except Exception as exc:  # pragma: no cover - safety fallback for runtime storage errors
+        logger.exception("Lesson Builder server-side save failed")
+        return jsonify({"ok": False, "error": str(exc)}), 500
 
 
 @app.route("/healthz")

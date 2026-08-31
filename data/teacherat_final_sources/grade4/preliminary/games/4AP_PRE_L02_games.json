@@ -1,0 +1,250 @@
+{
+  "schema_version": "teacherat_games_v1",
+  "grade_id": "4AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "preliminary",
+  "unit_order": 0,
+  "lesson_id": "pre_l2",
+  "lesson_order": 2,
+  "lesson_title_en": "Greetings and Introductions",
+  "lesson_title_ar": "التحيات والتعارف",
+  "games": {
+    "source": "lesson_content",
+    "enabled": true,
+    "recommended": [
+      {
+        "game": "memory_match",
+        "data_source": "vocabulary",
+        "round_size": 8
+      },
+      {
+        "game": "speed_choice",
+        "data_source": "vocabulary",
+        "round_size": 10
+      },
+      {
+        "game": "listen_and_catch",
+        "data_source": "vocabulary",
+        "audio_required": true,
+        "show_play_button": true,
+        "round_size": 8
+      },
+      {
+        "game": "dialogue_builder",
+        "data_source": "dialogues",
+        "round_size": 6
+      }
+    ],
+    "rules": {
+      "shuffle": true,
+      "immediate_feedback": true,
+      "allow_replay_audio": true
+    }
+  },
+  "exercise_sources": {
+    "multiple_choice": [
+      {
+        "id": "mcq01",
+        "question_en": "You meet your friend in the morning. What do you say?",
+        "options": [
+          "Good morning",
+          "Good night",
+          "Bye"
+        ],
+        "answer": "Good morning"
+      },
+      {
+        "id": "mcq02",
+        "question_en": "Choose the correct reply: What’s your name?",
+        "options": [
+          "My name is Sami.",
+          "Good night.",
+          "I am blue."
+        ],
+        "answer": "My name is Sami."
+      },
+      {
+        "id": "mcq03",
+        "question_en": "Choose a farewell.",
+        "options": [
+          "Goodbye",
+          "Hello",
+          "Good morning"
+        ],
+        "answer": "Goodbye"
+      },
+      {
+        "id": "mcq04",
+        "question_en": "What do you say before sleeping?",
+        "options": [
+          "Good night",
+          "Good afternoon",
+          "Hi"
+        ],
+        "answer": "Good night"
+      }
+    ],
+    "fill_blanks": [
+      {
+        "id": "fill01",
+        "sentence_en": "Good _____.",
+        "answer": "morning",
+        "accepted": [
+          "morning"
+        ]
+      },
+      {
+        "id": "fill02",
+        "sentence_en": "What’s your _____?",
+        "answer": "name",
+        "accepted": [
+          "name"
+        ]
+      },
+      {
+        "id": "fill03",
+        "sentence_en": "Nice to _____ you.",
+        "answer": "meet",
+        "accepted": [
+          "meet"
+        ]
+      },
+      {
+        "id": "fill04",
+        "sentence_en": "_____! See you tomorrow.",
+        "answer": "Bye",
+        "accepted": [
+          "bye",
+          "Bye"
+        ]
+      }
+    ],
+    "matching": [
+      {
+        "id": "match01",
+        "instruction_ar": "طابق العناصر المناسبة.",
+        "interaction": "two_column_click_match",
+        "left": [
+          {
+            "id": "l1",
+            "text": "Good morning"
+          },
+          {
+            "id": "l2",
+            "text": "Good afternoon"
+          },
+          {
+            "id": "l3",
+            "text": "Good evening"
+          },
+          {
+            "id": "l4",
+            "text": "Good night"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": "morning"
+          },
+          {
+            "id": "r2",
+            "text": "afternoon"
+          },
+          {
+            "id": "r3",
+            "text": "evening"
+          },
+          {
+            "id": "r4",
+            "text": "night"
+          }
+        ],
+        "pairs": [
+          {
+            "left_id": "l1",
+            "right_id": "r1"
+          },
+          {
+            "left_id": "l2",
+            "right_id": "r2"
+          },
+          {
+            "left_id": "l3",
+            "right_id": "r3"
+          },
+          {
+            "left_id": "l4",
+            "right_id": "r4"
+          }
+        ],
+        "shuffle_right": true,
+        "draw_lines": true,
+        "lock_correct_pair": true
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "listen01",
+        "instruction_ar": "استمع ثم اختر.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Good morning",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "Good morning",
+          "Hello!",
+          "Hi!"
+        ],
+        "answer": "Good morning"
+      },
+      {
+        "id": "listen02",
+        "instruction_ar": "استمع ثم اختر.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Nice to meet you",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "Nice to meet you",
+          "Hello!",
+          "Hi!"
+        ],
+        "answer": "Nice to meet you"
+      },
+      {
+        "id": "listen03",
+        "instruction_ar": "استمع ثم اختر.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Goodbye",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "Goodbye",
+          "Hello!",
+          "Hi!"
+        ],
+        "answer": "Goodbye"
+      }
+    ]
+  },
+  "audio_policy": {
+    "rule": "Any listening activity must render an enabled play button.",
+    "fallback": "browser_tts",
+    "lang": "en-US",
+    "rate": 0.85
+  }
+}

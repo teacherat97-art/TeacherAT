@@ -1,0 +1,140 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "curriculum": "Algerian Second Generation",
+  "term": 1,
+  "unit_id": "u1",
+  "unit_order": 1,
+  "unit_title_en": "Jobs, Occupations and Hobbies",
+  "unit_title_ar": "المهن والوظائف والهوايات",
+  "sequence_title_en": "Sequence One",
+  "interface_language": "ar",
+  "target_language": "en",
+  "lesson_id": "u1_l7",
+  "lesson_order": 7,
+  "lesson_title_en": "I Learn to Write",
+  "lesson_title_ar": "أتعلم الكتابة",
+  "source": {
+    "type": "official_textbook",
+    "pages": [
+      22,
+      23
+    ]
+  },
+  "content_boundaries": {
+    "starts_at": "7 — I learn to write",
+    "ends_before": "8 — I write"
+  },
+  "objectives_ar": [
+    "ينظم التلميذ معلومات شخص في جدول: صلة القرابة، العمر، المهنة، مكان العمل.",
+    "يحوّل المعلومات الموجودة في جدول إلى جمل صحيحة.",
+    "يرتب كلمات مبعثرة لتكوين جمل عن المهنة والعمر ومكان العمل.",
+    "يكتب فقرة قصيرة اعتمادًا على جدول معلومات."
+  ],
+  "task1": {
+    "type": "picture_job_match",
+    "instruction_en": "Look at the pictures and match.",
+    "labels": [
+      "journalist",
+      "teacher",
+      "engineer"
+    ]
+  },
+  "task2": {
+    "type": "table_to_sentences",
+    "instruction_en": "Use the information in the table to complete the sentences.",
+    "table": {
+      "Family Relation": "Ahmed's aunt",
+      "Age": "43",
+      "Job": "journalist",
+      "Workplace": "TV channel"
+    },
+    "sentence_frames": [
+      {
+        "prompt": "Ahmed's aunt is a ________.",
+        "answer": "journalist"
+      },
+      {
+        "prompt": "She is ________.",
+        "answer": "43"
+      },
+      {
+        "prompt": "She works for a ________.",
+        "answer": "TV channel"
+      }
+    ]
+  },
+  "task3": {
+    "type": "sentence_order",
+    "instruction_en": "Order the words to get correct sentences.",
+    "rounds": [
+      {
+        "tokens": [
+          "My father",
+          "is",
+          "a teacher",
+          "."
+        ],
+        "answer": "My father is a teacher."
+      },
+      {
+        "tokens": [
+          "He",
+          "is",
+          "56",
+          "."
+        ],
+        "answer": "He is 56."
+      },
+      {
+        "tokens": [
+          "He",
+          "works",
+          "at",
+          "a",
+          "primary school",
+          "."
+        ],
+        "answer": "He works at a primary school."
+      }
+    ]
+  },
+  "written_production": {
+    "instruction_en": "Use the information in the table and write a short paragraph.",
+    "table": {
+      "Family Relation": "My father",
+      "Age": "47",
+      "Job": "an engineer",
+      "Workplace": "an office"
+    },
+    "model_en": "My father is 47. He is an engineer. He works in an office."
+  },
+  "structures": [
+    {
+      "en": "She is a journalist.",
+      "ar": "هي صحفية."
+    },
+    {
+      "en": "She is 43.",
+      "ar": "عمرها 43 سنة."
+    },
+    {
+      "en": "She works for a TV channel.",
+      "ar": "تعمل لصالح قناة تلفزيونية."
+    },
+    {
+      "en": "My father is 47.",
+      "ar": "عمر والدي 47 سنة."
+    },
+    {
+      "en": "He is an engineer.",
+      "ar": "هو مهندس."
+    },
+    {
+      "en": "He works in an office.",
+      "ar": "يعمل في مكتب."
+    }
+  ],
+  "games_link": "games/TeacherAT_5AP_U1_L07_I_Learn_to_Write_games.json"
+}

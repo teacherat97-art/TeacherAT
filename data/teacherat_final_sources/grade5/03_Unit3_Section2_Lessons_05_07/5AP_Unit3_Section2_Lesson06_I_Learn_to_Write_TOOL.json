@@ -1,0 +1,85 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 3,
+  "unit_id": "u3",
+  "unit_order": 3,
+  "unit_title_en": "Holidays and Travelling",
+  "unit_title_ar": "العطل والسفر",
+  "section_id": "u3_s2",
+  "section_order": 2,
+  "section_title_en": "Travelling",
+  "section_title_ar": "السفر",
+  "lesson_id": "u3_s2_l6",
+  "lesson_order_in_section": 6,
+  "lesson_title_en": "I Learn to Write",
+  "lesson_focus_en": "Guided writing about holiday destination, transport, season, weather and activity",
+  "lesson_focus_ar": "الكتابة الموجهة عن الوجهة ووسيلة النقل والفصل والطقس والنشاط",
+  "objectives_ar": [
+    "يقرأ التلميذ جدول معلومات عن عطلة ويحوّله إلى جمل صحيحة.",
+    "يكتب عن الوجهة ووسيلة النقل والفصل والطقس والنشاط.",
+    "يستعمل تراكيب: It is ... holidays. / The weather is ... / I prefer going to ... by ... / I love to visit ...",
+    "يربط المعلومات في فقرة قصيرة مترابطة.",
+    "يراجع مفردات Tamanrasset, Tissemsilt, plane, bus, autumn, spring, windy, sunny."
+  ],
+  "core_language": {
+    "writing_fields": [
+      "destination",
+      "means of transport",
+      "season",
+      "weather",
+      "activity"
+    ],
+    "guided_examples": [
+      {
+        "destination": "Tamanrasset",
+        "means_of_transport": "plane",
+        "season": "autumn",
+        "weather": "windy",
+        "activity": "visit Tassili",
+        "model": "It is autumn holidays. The weather is windy. I prefer going to Tamanrasset by plane. I love to visit Tassili."
+      },
+      {
+        "destination": "Tissemsilt",
+        "means_of_transport": "bus",
+        "season": "spring",
+        "weather": "sunny",
+        "activity": "visit Theniet El Had National Park",
+        "model": "It is spring holidays. The weather is sunny. I prefer going to Tissemsilt by bus. I love to visit Theniet El Had National Park."
+      }
+    ],
+    "connectors_and_patterns": [
+      "It is ... holidays.",
+      "The weather is ...",
+      "I prefer going to ... by ...",
+      "I love to visit ..."
+    ]
+  },
+  "tool_activities": [
+    {
+      "type": "table_to_sentences",
+      "focus": "guided holiday writing"
+    },
+    {
+      "type": "sentence_frame",
+      "focus": "It is ... holidays."
+    },
+    {
+      "type": "sentence_frame",
+      "focus": "The weather is ..."
+    },
+    {
+      "type": "sentence_frame",
+      "focus": "I prefer going to ... by ..."
+    },
+    {
+      "type": "sentence_frame",
+      "focus": "I love to visit ..."
+    },
+    {
+      "type": "paragraph_builder",
+      "focus": "combine four sentences coherently"
+    }
+  ]
+}

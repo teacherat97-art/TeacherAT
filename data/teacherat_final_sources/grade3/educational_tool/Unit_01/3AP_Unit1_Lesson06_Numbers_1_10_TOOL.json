@@ -1,0 +1,671 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 1,
+  "unit": {
+    "unit_id": "u1",
+    "unit_order": 1,
+    "title_en": "Me, My Family and My Friends",
+    "title_ar": "أنا، عائلتي وأصدقائي"
+  },
+  "lesson": {
+    "lesson_id": "u1_l6",
+    "lesson_order": 6,
+    "title_en": "Numbers 1–10",
+    "title_ar": "الأعداد من 1 إلى 10",
+    "source": {
+      "type": "official_textbook",
+      "verified_from_uploaded_pages": true
+    }
+  },
+  "objectives_ar": [
+    "يتعرف التلميذ على الأعداد من 1 إلى 10 رقمًا وكتابةً.",
+    "ينطق كلمات الأعداد من one إلى ten.",
+    "يربط الرقم بالكلمة الإنجليزية الصحيحة.",
+    "يعد عناصر بسيطة ويختار العدد المناسب.",
+    "يرتب الأعداد من 1 إلى 10 ويكمل العدد الناقص."
+  ],
+  "numbers": [
+    {
+      "id": "u1_l6_num_01",
+      "number": 1,
+      "word_en": "one",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "one",
+        "lang": "en-US",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l6_num_02",
+      "number": 2,
+      "word_en": "two",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "two",
+        "lang": "en-US",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l6_num_03",
+      "number": 3,
+      "word_en": "three",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "three",
+        "lang": "en-US",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l6_num_04",
+      "number": 4,
+      "word_en": "four",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "four",
+        "lang": "en-US",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l6_num_05",
+      "number": 5,
+      "word_en": "five",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "five",
+        "lang": "en-US",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l6_num_06",
+      "number": 6,
+      "word_en": "six",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "six",
+        "lang": "en-US",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l6_num_07",
+      "number": 7,
+      "word_en": "seven",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "seven",
+        "lang": "en-US",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l6_num_08",
+      "number": 8,
+      "word_en": "eight",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "eight",
+        "lang": "en-US",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l6_num_09",
+      "number": 9,
+      "word_en": "nine",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "nine",
+        "lang": "en-US",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l6_num_10",
+      "number": 10,
+      "word_en": "ten",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "ten",
+        "lang": "en-US",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    }
+  ],
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "learn",
+      "title_ar": "تعلّم الأعداد",
+      "show_audio_button": true
+    },
+    {
+      "stage": 2,
+      "type": "number_word_match",
+      "title_ar": "اربط الرقم بالكلمة"
+    },
+    {
+      "stage": 3,
+      "type": "count",
+      "title_ar": "عُدّ واختر"
+    },
+    {
+      "stage": 4,
+      "type": "sequence",
+      "title_ar": "رتب وأكمل"
+    },
+    {
+      "stage": 5,
+      "type": "listen",
+      "title_ar": "استمع واختر",
+      "audio_required": true
+    },
+    {
+      "stage": 6,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "number_word_matching": [
+      {
+        "id": "u1_l6_match_001",
+        "instruction_ar": "طابق كل رقم بالكلمة الصحيحة.",
+        "interaction": "two_column_click_match",
+        "left": [
+          {
+            "id": "n1",
+            "text": "1"
+          },
+          {
+            "id": "n2",
+            "text": "2"
+          },
+          {
+            "id": "n3",
+            "text": "3"
+          },
+          {
+            "id": "n4",
+            "text": "4"
+          },
+          {
+            "id": "n5",
+            "text": "5"
+          },
+          {
+            "id": "n6",
+            "text": "6"
+          },
+          {
+            "id": "n7",
+            "text": "7"
+          },
+          {
+            "id": "n8",
+            "text": "8"
+          },
+          {
+            "id": "n9",
+            "text": "9"
+          },
+          {
+            "id": "n10",
+            "text": "10"
+          }
+        ],
+        "right": [
+          {
+            "id": "w1",
+            "text": "one"
+          },
+          {
+            "id": "w2",
+            "text": "two"
+          },
+          {
+            "id": "w3",
+            "text": "three"
+          },
+          {
+            "id": "w4",
+            "text": "four"
+          },
+          {
+            "id": "w5",
+            "text": "five"
+          },
+          {
+            "id": "w6",
+            "text": "six"
+          },
+          {
+            "id": "w7",
+            "text": "seven"
+          },
+          {
+            "id": "w8",
+            "text": "eight"
+          },
+          {
+            "id": "w9",
+            "text": "nine"
+          },
+          {
+            "id": "w10",
+            "text": "ten"
+          }
+        ],
+        "pairs": [
+          {
+            "left_id": "n1",
+            "right_id": "w1"
+          },
+          {
+            "left_id": "n2",
+            "right_id": "w2"
+          },
+          {
+            "left_id": "n3",
+            "right_id": "w3"
+          },
+          {
+            "left_id": "n4",
+            "right_id": "w4"
+          },
+          {
+            "left_id": "n5",
+            "right_id": "w5"
+          },
+          {
+            "left_id": "n6",
+            "right_id": "w6"
+          },
+          {
+            "left_id": "n7",
+            "right_id": "w7"
+          },
+          {
+            "left_id": "n8",
+            "right_id": "w8"
+          },
+          {
+            "left_id": "n9",
+            "right_id": "w9"
+          },
+          {
+            "left_id": "n10",
+            "right_id": "w10"
+          }
+        ],
+        "shuffle_right": true,
+        "draw_lines": true,
+        "lock_correct_pair": true
+      }
+    ],
+    "multiple_choice": [
+      {
+        "id": "u1_l6_mcq_001",
+        "question_ar": "اختر كلمة العدد 3.",
+        "options": [
+          "three",
+          "five",
+          "eight"
+        ],
+        "answer": "three",
+        "points": 1
+      },
+      {
+        "id": "u1_l6_mcq_002",
+        "question_ar": "اختر كلمة العدد 7.",
+        "options": [
+          "six",
+          "seven",
+          "ten"
+        ],
+        "answer": "seven",
+        "points": 1
+      },
+      {
+        "id": "u1_l6_mcq_003",
+        "question_ar": "أي رقم يعني nine؟",
+        "options": [
+          "6",
+          "9",
+          "10"
+        ],
+        "answer": "9",
+        "points": 1
+      },
+      {
+        "id": "u1_l6_mcq_004",
+        "question_ar": "أي رقم يعني four؟",
+        "options": [
+          "4",
+          "5",
+          "8"
+        ],
+        "answer": "4",
+        "points": 1
+      }
+    ],
+    "count_and_choose": [
+      {
+        "id": "u1_l6_count_001",
+        "instruction_ar": "عُدّ النجوم ثم اختر العدد.",
+        "items": [
+          "★",
+          "★",
+          "★"
+        ],
+        "options": [
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": "3",
+        "points": 1
+      },
+      {
+        "id": "u1_l6_count_002",
+        "instruction_ar": "عُدّ الدوائر ثم اختر العدد.",
+        "items": [
+          "●",
+          "●",
+          "●",
+          "●",
+          "●"
+        ],
+        "options": [
+          "4",
+          "5",
+          "6"
+        ],
+        "answer": "5",
+        "points": 1
+      },
+      {
+        "id": "u1_l6_count_003",
+        "instruction_ar": "عُدّ المربعات ثم اختر العدد.",
+        "items": [
+          "■",
+          "■",
+          "■",
+          "■",
+          "■",
+          "■",
+          "■",
+          "■"
+        ],
+        "options": [
+          "7",
+          "8",
+          "9"
+        ],
+        "answer": "8",
+        "points": 1
+      },
+      {
+        "id": "u1_l6_count_004",
+        "instruction_ar": "عُدّ النقاط ثم اختر العدد.",
+        "items": [
+          "●",
+          "●",
+          "●",
+          "●",
+          "●",
+          "●",
+          "●",
+          "●",
+          "●",
+          "●"
+        ],
+        "options": [
+          "8",
+          "9",
+          "10"
+        ],
+        "answer": "10",
+        "points": 1
+      }
+    ],
+    "missing_numbers": [
+      {
+        "id": "u1_l6_missing_001",
+        "sequence": [
+          "1",
+          "2",
+          "__",
+          "4",
+          "5"
+        ],
+        "answer": "3",
+        "points": 1
+      },
+      {
+        "id": "u1_l6_missing_002",
+        "sequence": [
+          "5",
+          "6",
+          "__",
+          "8",
+          "9",
+          "10"
+        ],
+        "answer": "7",
+        "points": 1
+      },
+      {
+        "id": "u1_l6_missing_003",
+        "sequence": [
+          "7",
+          "8",
+          "9",
+          "__"
+        ],
+        "answer": "10",
+        "points": 1
+      }
+    ],
+    "word_order": [
+      {
+        "id": "u1_l6_order_001",
+        "instruction_ar": "رتب كلمات الأعداد.",
+        "tokens": [
+          "three",
+          "one",
+          "two"
+        ],
+        "answer": [
+          "one",
+          "two",
+          "three"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u1_l6_order_002",
+        "instruction_ar": "رتب كلمات الأعداد.",
+        "tokens": [
+          "six",
+          "four",
+          "five"
+        ],
+        "answer": [
+          "four",
+          "five",
+          "six"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u1_l6_order_003",
+        "instruction_ar": "رتب كلمات الأعداد.",
+        "tokens": [
+          "ten",
+          "eight",
+          "nine",
+          "seven"
+        ],
+        "answer": [
+          "seven",
+          "eight",
+          "nine",
+          "ten"
+        ],
+        "points": 1
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "u1_l6_listen_001",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر الرقم.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "two",
+          "lang": "en-US",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "2",
+          "3",
+          "5"
+        ],
+        "answer": "2",
+        "points": 1
+      },
+      {
+        "id": "u1_l6_listen_002",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر الرقم.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "four",
+          "lang": "en-US",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "1",
+          "4",
+          "7"
+        ],
+        "answer": "4",
+        "points": 1
+      },
+      {
+        "id": "u1_l6_listen_003",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر الرقم.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "six",
+          "lang": "en-US",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "6",
+          "8",
+          "9"
+        ],
+        "answer": "6",
+        "points": 1
+      },
+      {
+        "id": "u1_l6_listen_004",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر الرقم.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "eight",
+          "lang": "en-US",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "5",
+          "8",
+          "10"
+        ],
+        "answer": "8",
+        "points": 1
+      },
+      {
+        "id": "u1_l6_listen_005",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر الرقم.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "ten",
+          "lang": "en-US",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "7",
+          "9",
+          "10"
+        ],
+        "answer": "10",
+        "points": 1
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u1_l6_quiz_001",
+    "title_ar": "اختبر نفسك – Numbers 1–10",
+    "question_count": 10,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "sources": [
+      "number_word_matching",
+      "multiple_choice",
+      "count_and_choose",
+      "missing_numbers",
+      "word_order",
+      "listen_and_choose"
+    ],
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "audio_policy": {
+    "enabled": true,
+    "rule": "أي نشاط استماع يجب أن يحتوي زر تشغيل صوت فعّال.",
+    "fallback": "browser_tts",
+    "lang": "en-US",
+    "allow_replay": true
+  },
+  "curriculum_guard": {
+    "note_ar": "يقتصر المحتوى العددي الأساسي على 1–10 كما في الدرس، والإثراء مخصص للتدريب على نفس الهدف فقط."
+  }
+}

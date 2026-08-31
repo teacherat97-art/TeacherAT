@@ -1,0 +1,590 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 1,
+  "unit": {
+    "unit_id": "u2",
+    "unit_order": 2,
+    "title_en": "My School",
+    "title_ar": "مدرستي"
+  },
+  "lesson": {
+    "lesson_id": "u2_l2",
+    "lesson_order": 2,
+    "title_en": "Classroom Furniture",
+    "title_ar": "أثاث وأشياء القسم",
+    "source": {
+      "type": "official_textbook",
+      "verified_from_uploaded_pages": true
+    }
+  },
+  "objectives_ar": [
+    "يتعرف التلميذ على أثاث وأشياء القسم الأساسية.",
+    "يربط الكلمات بالصور والمعاني المناسبة.",
+    "يكمل الكلمات الناقصة المرتبطة بالمدرسة والقسم.",
+    "يميز مفردات Classroom Furniture عن كلمات من موضوعات أخرى.",
+    "يوظف مفردات المدرسة السابقة مع مفردات هذا الدرس في نص بسيط."
+  ],
+  "core_language": {
+    "vocabulary": [
+      {
+        "word_en": "desk",
+        "meaning_ar": "مكتب"
+      },
+      {
+        "word_en": "chair",
+        "meaning_ar": "كرسي"
+      },
+      {
+        "word_en": "bin",
+        "meaning_ar": "سلة المهملات"
+      },
+      {
+        "word_en": "table",
+        "meaning_ar": "طاولة"
+      },
+      {
+        "word_en": "eraser",
+        "meaning_ar": "ممحاة"
+      },
+      {
+        "word_en": "marker",
+        "meaning_ar": "قلم سبورة"
+      },
+      {
+        "word_en": "board",
+        "meaning_ar": "سبورة"
+      },
+      {
+        "word_en": "door",
+        "meaning_ar": "باب"
+      },
+      {
+        "word_en": "window",
+        "meaning_ar": "نافذة"
+      }
+    ],
+    "recycled_school_words": [
+      "school",
+      "garden",
+      "playground",
+      "canteen",
+      "classroom"
+    ],
+    "text_pattern": [
+      "This is my school.",
+      "There are: a garden, a playground, a canteen, and many classrooms."
+    ]
+  },
+  "audio_items": [
+    {
+      "id": "u2_l2_audio_001",
+      "text_en": "desk",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "desk",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l2_audio_002",
+      "text_en": "chair",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "chair",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l2_audio_003",
+      "text_en": "bin",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "bin",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l2_audio_004",
+      "text_en": "table",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "table",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l2_audio_005",
+      "text_en": "eraser",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "eraser",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l2_audio_006",
+      "text_en": "marker",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "marker",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l2_audio_007",
+      "text_en": "board",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "board",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l2_audio_008",
+      "text_en": "door",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "door",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l2_audio_009",
+      "text_en": "window",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "window",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    }
+  ],
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "learn",
+      "title_ar": "تعلّم أثاث وأشياء القسم",
+      "show_audio_button": true
+    },
+    {
+      "stage": 2,
+      "type": "picture_word_match",
+      "title_ar": "طابق الصورة بالكلمة"
+    },
+    {
+      "stage": 3,
+      "type": "missing_letters",
+      "title_ar": "أكمل الحروف الناقصة"
+    },
+    {
+      "stage": 4,
+      "type": "category_choice",
+      "title_ar": "اختر كلمات أثاث وأشياء القسم"
+    },
+    {
+      "stage": 5,
+      "type": "complete_text",
+      "title_ar": "أكمل النص عن مدرستي"
+    },
+    {
+      "stage": 6,
+      "type": "listen_choose",
+      "title_ar": "استمع واختر",
+      "audio_required": true
+    },
+    {
+      "stage": 7,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "missing_letters": [
+      {
+        "id": "u2_l2_missing_001",
+        "display": "D _ S K",
+        "answer": "DESK"
+      },
+      {
+        "id": "u2_l2_missing_002",
+        "display": "C H _ I R",
+        "answer": "CHAIR"
+      },
+      {
+        "id": "u2_l2_missing_003",
+        "display": "T A B _ E",
+        "answer": "TABLE"
+      },
+      {
+        "id": "u2_l2_missing_004",
+        "display": "B O A _ D",
+        "answer": "BOARD"
+      },
+      {
+        "id": "u2_l2_missing_005",
+        "display": "W I N D _ W",
+        "answer": "WINDOW"
+      },
+      {
+        "id": "u2_l2_missing_006",
+        "display": "E R A S _ R",
+        "answer": "ERASER"
+      }
+    ],
+    "classroom_furniture_selection": [
+      {
+        "id": "u2_l2_select_001",
+        "instruction_ar": "اختر الكلمات التي تنتمي إلى أثاث وأشياء القسم.",
+        "words": [
+          "eraser",
+          "brother",
+          "school",
+          "garden",
+          "table",
+          "chair",
+          "bin",
+          "desk",
+          "family",
+          "board",
+          "father",
+          "friend"
+        ],
+        "answers": [
+          "eraser",
+          "table",
+          "chair",
+          "bin",
+          "desk",
+          "board"
+        ],
+        "interaction": "multi_select"
+      }
+    ],
+    "complete_text": [
+      {
+        "id": "u2_l2_text_001",
+        "instruction_ar": "أكمل النص بالكلمات المناسبة.",
+        "template": "This is my _____. There are: a _____, a _____, a _____, and many _____.",
+        "word_bank": [
+          "school",
+          "garden",
+          "playground",
+          "canteen",
+          "classrooms"
+        ],
+        "answers": [
+          "school",
+          "garden",
+          "playground",
+          "canteen",
+          "classrooms"
+        ],
+        "points": 5
+      }
+    ],
+    "matching": [
+      {
+        "id": "u2_l2_match_001",
+        "instruction_ar": "طابق الكلمة بمعناها.",
+        "interaction": "two_column_click_match",
+        "left": [
+          {
+            "id": "l1",
+            "text": "desk"
+          },
+          {
+            "id": "l2",
+            "text": "chair"
+          },
+          {
+            "id": "l3",
+            "text": "bin"
+          },
+          {
+            "id": "l4",
+            "text": "table"
+          },
+          {
+            "id": "l5",
+            "text": "eraser"
+          },
+          {
+            "id": "l6",
+            "text": "marker"
+          },
+          {
+            "id": "l7",
+            "text": "board"
+          },
+          {
+            "id": "l8",
+            "text": "door"
+          },
+          {
+            "id": "l9",
+            "text": "window"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": "مكتب"
+          },
+          {
+            "id": "r2",
+            "text": "كرسي"
+          },
+          {
+            "id": "r3",
+            "text": "سلة المهملات"
+          },
+          {
+            "id": "r4",
+            "text": "طاولة"
+          },
+          {
+            "id": "r5",
+            "text": "ممحاة"
+          },
+          {
+            "id": "r6",
+            "text": "قلم سبورة"
+          },
+          {
+            "id": "r7",
+            "text": "سبورة"
+          },
+          {
+            "id": "r8",
+            "text": "باب"
+          },
+          {
+            "id": "r9",
+            "text": "نافذة"
+          }
+        ],
+        "pairs": [
+          {
+            "left_id": "l1",
+            "right_id": "r1"
+          },
+          {
+            "left_id": "l2",
+            "right_id": "r2"
+          },
+          {
+            "left_id": "l3",
+            "right_id": "r3"
+          },
+          {
+            "left_id": "l4",
+            "right_id": "r4"
+          },
+          {
+            "left_id": "l5",
+            "right_id": "r5"
+          },
+          {
+            "left_id": "l6",
+            "right_id": "r6"
+          },
+          {
+            "left_id": "l7",
+            "right_id": "r7"
+          },
+          {
+            "left_id": "l8",
+            "right_id": "r8"
+          },
+          {
+            "left_id": "l9",
+            "right_id": "r9"
+          }
+        ],
+        "shuffle_right": true,
+        "draw_lines": true,
+        "lock_correct_pair": true
+      }
+    ],
+    "multiple_choice": [
+      {
+        "id": "u2_l2_mcq_001",
+        "question_ar": "ما معنى desk؟",
+        "options": [
+          "مكتب",
+          "نافذة",
+          "كرسي"
+        ],
+        "answer": "مكتب",
+        "points": 1
+      },
+      {
+        "id": "u2_l2_mcq_002",
+        "question_ar": "اختر كلمة «سبورة».",
+        "options": [
+          "board",
+          "door",
+          "bin"
+        ],
+        "answer": "board",
+        "points": 1
+      },
+      {
+        "id": "u2_l2_mcq_003",
+        "question_ar": "ما معنى eraser؟",
+        "options": [
+          "ممحاة",
+          "طاولة",
+          "باب"
+        ],
+        "answer": "ممحاة",
+        "points": 1
+      },
+      {
+        "id": "u2_l2_mcq_004",
+        "question_ar": "اختر كلمة «نافذة».",
+        "options": [
+          "window",
+          "marker",
+          "chair"
+        ],
+        "answer": "window",
+        "points": 1
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "u2_l2_listen_001",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "desk",
+          "lang": "en-US",
+          "rate": 0.84,
+          "show_play_button": true
+        },
+        "options": [
+          "desk",
+          "chair",
+          "door"
+        ],
+        "answer": "desk",
+        "points": 1
+      },
+      {
+        "id": "u2_l2_listen_002",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "eraser",
+          "lang": "en-US",
+          "rate": 0.84,
+          "show_play_button": true
+        },
+        "options": [
+          "marker",
+          "eraser",
+          "bin"
+        ],
+        "answer": "eraser",
+        "points": 1
+      },
+      {
+        "id": "u2_l2_listen_003",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "window",
+          "lang": "en-US",
+          "rate": 0.84,
+          "show_play_button": true
+        },
+        "options": [
+          "board",
+          "table",
+          "window"
+        ],
+        "answer": "window",
+        "points": 1
+      },
+      {
+        "id": "u2_l2_listen_004",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "chair",
+          "lang": "en-US",
+          "rate": 0.84,
+          "show_play_button": true
+        },
+        "options": [
+          "chair",
+          "desk",
+          "board"
+        ],
+        "answer": "chair",
+        "points": 1
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u2_l2_quiz_001",
+    "title_ar": "اختبر نفسك – Classroom Furniture",
+    "question_count": 10,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "sources": [
+      "missing_letters",
+      "classroom_furniture_selection",
+      "complete_text",
+      "matching",
+      "multiple_choice",
+      "listen_and_choose"
+    ],
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "audio_policy": {
+    "enabled": true,
+    "rule": "أي نشاط استماع يجب أن يحتوي زر تشغيل صوت فعّال.",
+    "fallback": "browser_tts",
+    "lang": "en-US",
+    "allow_replay": true
+  },
+  "curriculum_guard": {
+    "note_ar": "المفردات الجديدة مقيدة بما يظهر في صفحات الدرس: desk, chair, bin, table, eraser, marker, board, door, window. ويعاد توظيف مفردات المدرسة من الدرس السابق فقط في نشاط النص."
+  }
+}

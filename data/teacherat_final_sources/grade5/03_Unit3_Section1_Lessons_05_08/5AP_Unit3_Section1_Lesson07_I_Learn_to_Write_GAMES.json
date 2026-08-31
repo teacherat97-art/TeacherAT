@@ -1,0 +1,75 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 3,
+  "unit_id": "u3",
+  "unit_order": 3,
+  "unit_title_en": "Holidays and Travelling",
+  "unit_title_ar": "العطل والسفر",
+  "section_id": "u3_s1",
+  "section_order": 1,
+  "section_title_en": "Holidays",
+  "section_title_ar": "العطل",
+  "lesson_id": "u3_s1_l7",
+  "lesson_order_in_section": 7,
+  "lesson_title_en": "I Learn to Write",
+  "games": [
+    {
+      "game_id": "u3_s1_l7_game_001",
+      "type": "table_to_sentence",
+      "title_ar": "حوّل الجدول إلى جمل",
+      "data": {
+        "season": "winter",
+        "weather": "snowy",
+        "destination": "Bouira",
+        "activities": [
+          "skiing",
+          "playing with snow"
+        ]
+      }
+    },
+    {
+      "game_id": "u3_s1_l7_game_002",
+      "type": "sentence_completion",
+      "title_ar": "أكمل الجمل",
+      "questions": [
+        {
+          "prompt": "It is ___ holidays.",
+          "answer": "winter"
+        },
+        {
+          "prompt": "The weather is ___.",
+          "answer": "snowy"
+        },
+        {
+          "prompt": "I am going to ___.",
+          "answer": "Bouira"
+        },
+        {
+          "prompt": "I enjoy ___ and ___.",
+          "answer_any": [
+            "skiing and playing with snow"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "u3_s1_l7_game_003",
+      "type": "paragraph_order",
+      "title_ar": "رتب الفقرة",
+      "sentences": [
+        "I am going to Bouira.",
+        "It is winter holidays.",
+        "I enjoy skiing and playing with snow.",
+        "The weather is snowy."
+      ],
+      "answer_order": [
+        "It is winter holidays.",
+        "The weather is snowy.",
+        "I am going to Bouira.",
+        "I enjoy skiing and playing with snow."
+      ]
+    }
+  ]
+}

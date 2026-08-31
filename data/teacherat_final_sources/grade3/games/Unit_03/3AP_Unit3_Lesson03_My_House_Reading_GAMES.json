@@ -1,0 +1,182 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u3",
+  "lesson_id": "u3_l3",
+  "lesson_title_en": "I Read and Do – My House",
+  "games": [
+    {
+      "game_id": "u3_l3_game_001",
+      "type": "reading_detective",
+      "title_ar": "محقق النص",
+      "skill": "reading_comprehension",
+      "rounds": [
+        {
+          "question": "Where does Adam live?",
+          "options": [
+            "London",
+            "Paris",
+            "Algiers"
+          ],
+          "answer": "London"
+        },
+        {
+          "question": "What colour is Adam's house?",
+          "options": [
+            "white",
+            "blue",
+            "red"
+          ],
+          "answer": "white"
+        },
+        {
+          "question": "How many bedrooms are there?",
+          "options": [
+            "two",
+            "three",
+            "four"
+          ],
+          "answer": "three"
+        }
+      ]
+    },
+    {
+      "game_id": "u3_l3_game_002",
+      "type": "true_false_race",
+      "title_ar": "سباق Yes / No",
+      "skill": "reading_accuracy",
+      "rounds": [
+        {
+          "statement": "There are three bedrooms.",
+          "answer": "Yes"
+        },
+        {
+          "statement": "There are two bathrooms.",
+          "answer": "No"
+        },
+        {
+          "statement": "Adam lives in a blue house.",
+          "answer": "No"
+        },
+        {
+          "statement": "The parents' bedroom is next to the bathroom.",
+          "answer": "Yes"
+        }
+      ]
+    },
+    {
+      "game_id": "u3_l3_game_003",
+      "type": "room_position",
+      "title_ar": "أين الغرفة؟",
+      "skill": "next_to_opposite",
+      "rounds": [
+        {
+          "sentence": "Adam's bedroom is ___ the kitchen.",
+          "options": [
+            "next to",
+            "opposite"
+          ],
+          "answer": "next to"
+        },
+        {
+          "sentence": "His sister's bedroom is ___ the living room.",
+          "options": [
+            "next to",
+            "opposite"
+          ],
+          "answer": "opposite"
+        },
+        {
+          "sentence": "His parents' bedroom is ___ the bathroom.",
+          "options": [
+            "next to",
+            "opposite"
+          ],
+          "answer": "next to"
+        }
+      ]
+    },
+    {
+      "game_id": "u3_l3_game_004",
+      "type": "listen_and_find",
+      "title_ar": "استمع وابحث",
+      "skill": "listening",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "London",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "London",
+            "Paris",
+            "Algiers"
+          ],
+          "answer": "London"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "living room",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "living room",
+            "dining room",
+            "bathroom"
+          ],
+          "answer": "living room"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "opposite",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "opposite",
+            "next to",
+            "under"
+          ],
+          "answer": "opposite"
+        }
+      ]
+    },
+    {
+      "game_id": "u3_l3_game_005",
+      "type": "complete_house_map",
+      "title_ar": "أكمل منزل Adam",
+      "skill": "text_to_visual",
+      "labels": [
+        "parents' bedroom",
+        "kitchen",
+        "Adam's room",
+        "living room",
+        "bathroom",
+        "sister's bedroom"
+      ],
+      "shuffle": true
+    }
+  ],
+  "game_policy": {
+    "use_only_lesson_content": true,
+    "immediate_feedback": true,
+    "shuffle": true
+  }
+}

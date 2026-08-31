@@ -1,0 +1,43 @@
+{
+  "schema_version": "teacherat_package_manifest_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 3,
+  "unit_id": "u3",
+  "unit_order": 3,
+  "unit_title_en": "Holidays and Travelling",
+  "unit_title_ar": "العطل والسفر",
+  "section_id": "u3_s1",
+  "section_order": 1,
+  "section_title_en": "Holidays",
+  "section_title_ar": "العطل",
+  "package_scope": "Unit 3 – Section 1 – Lessons 1 to 4",
+  "section_status": "in_progress",
+  "pedagogical_policy_ar": "كل درس مهيأ في ملف للأداة التعليمية وملف للألعاب التعليمية. المحتوى لا ينسخ أنشطة الكتاب حرفيًا، بل يحافظ على الأهداف التعليمية، المفردات، التراكيب، مهارات الفهم والقراءة، والقواعد/الصوتيات حيث توجد.",
+  "lessons": [
+    {
+      "lesson_order": 1,
+      "title_en": "I Get Ready",
+      "tool_file": "5AP_Unit3_Section1_Lesson01_I_Get_Ready_TOOL.json",
+      "games_file": "5AP_Unit3_Section1_Lesson01_I_Get_Ready_GAMES.json"
+    },
+    {
+      "lesson_order": 2,
+      "title_en": "I Read and Interact",
+      "tool_file": "5AP_Unit3_Section1_Lesson02_I_Read_and_Interact_TOOL.json",
+      "games_file": "5AP_Unit3_Section1_Lesson02_I_Read_and_Interact_GAMES.json"
+    },
+    {
+      "lesson_order": 3,
+      "title_en": "I Read and Discover",
+      "tool_file": "5AP_Unit3_Section1_Lesson03_I_Read_and_Discover_TOOL.json",
+      "games_file": "5AP_Unit3_Section1_Lesson03_I_Read_and_Discover_GAMES.json"
+    },
+    {
+      "lesson_order": 4,
+      "title_en": "I Read and Understand",
+      "tool_file": "5AP_Unit3_Section1_Lesson04_I_Read_and_Understand_TOOL.json",
+      "games_file": "5AP_Unit3_Section1_Lesson04_I_Read_and_Understand_GAMES.json"
+    }
+  ]
+}

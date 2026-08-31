@@ -1,0 +1,76 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Two",
+  "unit": "Unit 2",
+  "section": "Section One",
+  "theme": "School",
+  "language": "English",
+  "design_principle": "Each lesson must independently power both the educational tool and the educational games.",
+  "lesson_number": 5,
+  "lesson_title": "Personal Pronouns",
+  "purpose": "Educational games content definition",
+  "learning_targets": [
+    "Recognize and use the personal pronouns I, you, he, she, it, we and they.",
+    "Replace names, people, animals and things with the correct subject pronoun.",
+    "Distinguish singular pronouns from plural pronouns.",
+    "Choose pronouns according to person, gender, number and whether the referent is a thing."
+  ],
+  "allowed_vocabulary": [
+    "I",
+    "you",
+    "he",
+    "she",
+    "it",
+    "we",
+    "they",
+    "friend",
+    "school",
+    "flowers",
+    "garden"
+  ],
+  "allowed_language_patterns": [
+    "Mohamed and I are friends. We love school.",
+    "Flowers are in the garden. They are pink and red.",
+    "This is my school. It is big.",
+    "He is a boy.",
+    "She is a girl.",
+    "They are books.",
+    "It is a bag.",
+    "We are friends."
+  ],
+  "games": [
+    {
+      "type": "pronoun_picture_choice",
+      "title": "Who Is It?",
+      "instruction": "Choose the correct personal pronoun for each picture."
+    },
+    {
+      "type": "noun_to_pronoun",
+      "title": "Replace the Noun",
+      "instruction": "Replace the highlighted name or noun phrase with the correct pronoun."
+    },
+    {
+      "type": "pronoun_sort",
+      "title": "Singular or Plural?",
+      "instruction": "Sort the pronouns into singular and plural groups."
+    },
+    {
+      "type": "sentence_complete",
+      "title": "Complete the Sentence",
+      "instruction": "Choose the pronoun that completes each short sentence."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "recognition and direct matching",
+    "medium": "sorting, completion or sentence choice",
+    "hard": "sentence construction, spelling accuracy or short reading comprehension"
+  },
+  "generation_rules": [
+    "Use only this lesson's declared content plus previously learned prerequisite language.",
+    "Do not introduce future core content.",
+    "Each game item must have one clear expected answer.",
+    "Give corrective feedback after errors.",
+    "For handwriting content, games reinforce spelling, order, capitalization and recognition; they do not replace actual handwriting practice."
+  ]
+}

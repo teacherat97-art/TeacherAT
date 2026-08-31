@@ -1,0 +1,140 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit_id": "u2",
+  "section_id": "u2_s1",
+  "lesson_id": "u2_s1_l4",
+  "lesson_order_in_section": 4,
+  "lesson_order_in_unit": 4,
+  "lesson_title_en": "I Read and Repeat",
+  "games": [
+    {
+      "game_id": "u2_s1_l4_game_001",
+      "type": "quick_choice",
+      "title_ar": "There is أم There are؟",
+      "skill": "there_is_there_are",
+      "levels": [
+        {
+          "level": "easy",
+          "questions": [
+            {
+              "prompt_ar": "___ a hospital in my hometown.",
+              "options": [
+                "There is",
+                "There are"
+              ],
+              "answer": "There is"
+            },
+            {
+              "prompt_ar": "___ many shops in my hometown.",
+              "options": [
+                "There are",
+                "There is"
+              ],
+              "answer": "There are"
+            }
+          ]
+        },
+        {
+          "level": "medium",
+          "questions": [
+            {
+              "prompt_ar": "___ an airport and a hotel.",
+              "options": [
+                "There are",
+                "There is"
+              ],
+              "answer": "There are"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s1_l4_game_002",
+      "type": "memory_match",
+      "title_ar": "مرافق مدينتي",
+      "skill": "amenities_vocabulary",
+      "pairs": [
+        {
+          "left": "university",
+          "right": "جامعة"
+        },
+        {
+          "left": "airport",
+          "right": "مطار"
+        },
+        {
+          "left": "hotel",
+          "right": "فندق"
+        },
+        {
+          "left": "mall",
+          "right": "مركز تجاري"
+        },
+        {
+          "left": "mosque",
+          "right": "مسجد"
+        },
+        {
+          "left": "restaurants",
+          "right": "مطاعم"
+        }
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u2_s1_l4_game_003",
+      "type": "dialogue_builder",
+      "title_ar": "ابنِ حواراً عن مسقط الرأس",
+      "skill": "hometown_dialogue",
+      "rounds": [
+        {
+          "turns": [
+            "What is there in your hometown?",
+            "There are many amenities: a university, an airport, a hotel, and a big mall.",
+            "Fantastic!"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s1_l4_game_004",
+      "type": "sentence_builder",
+      "title_ar": "كوّن جملة عن المرافق",
+      "skill": "sentence_production",
+      "rounds": [
+        {
+          "tokens": [
+            "There",
+            "is",
+            "a",
+            "bookshop."
+          ],
+          "answer": "There is a bookshop."
+        },
+        {
+          "tokens": [
+            "There",
+            "are",
+            "many",
+            "schools."
+          ],
+          "answer": "There are many schools."
+        },
+        {
+          "tokens": [
+            "There",
+            "are",
+            "restaurants",
+            "and",
+            "shops."
+          ],
+          "answer": "There are restaurants and shops."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence One: Family and Friends",
+  "unit": "Unit 1",
+  "section": "Section One: Family",
+  "language": "English",
+  "design_principle": "Each lesson is self-contained and can power both the educational tool and educational games independently.",
+  "lesson_number": 12,
+  "lesson_title": "My Handwriting",
+  "source_label": "Lesson Twelve",
+  "purpose": "Educational games content definition",
+  "learning_targets": [
+    "Copy complete sentences accurately using clear, legible handwriting.",
+    "Consolidate sentence patterns from Section One: family members, occupations, names and job actions.",
+    "Respect capitalization, spacing and full stops while copying.",
+    "Reinforce he/his and she/her through meaningful model sentences."
+  ],
+  "allowed_vocabulary": [
+    "mother",
+    "father",
+    "uncle",
+    "aunt",
+    "cousin",
+    "teacher",
+    "dentist",
+    "cook",
+    "nurse",
+    "carpenter",
+    "name",
+    "food",
+    "injections",
+    "tables",
+    "chairs"
+  ],
+  "allowed_language_patterns": [
+    "My mother is a teacher.",
+    "Her name is Amel.",
+    "My father is a dentist.",
+    "His name is Mohamed.",
+    "My uncle is a cook.",
+    "He cooks delicious food.",
+    "My aunt is a nurse.",
+    "She gives injections.",
+    "My cousin is a carpenter.",
+    "He makes tables and chairs."
+  ],
+  "games": [
+    {
+      "type": "sentence_order",
+      "title": "Put It in Order",
+      "instruction": "Arrange the words to rebuild the handwriting sentence.",
+      "skill": "sentence reconstruction"
+    },
+    {
+      "type": "capitalization_check",
+      "title": "Fix the Capital Letter",
+      "instruction": "Choose the correctly capitalized sentence.",
+      "skill": "writing conventions"
+    },
+    {
+      "type": "punctuation_check",
+      "title": "Finish the Sentence",
+      "instruction": "Choose the sentence with correct punctuation.",
+      "skill": "writing conventions"
+    },
+    {
+      "type": "copy_ready",
+      "title": "Read Then Copy",
+      "instruction": "Select the correct model sentence, then copy it in the educational tool handwriting area.",
+      "skill": "accurate copying"
+    }
+  ],
+  "question_generation_rules": [
+    "Generate content only from this lesson's declared vocabulary and language patterns.",
+    "Do not introduce later-lesson grammar or vocabulary.",
+    "Use one clearly correct answer unless the activity explicitly supports more.",
+    "Use varied names and contexts only when they preserve the same target.",
+    "Give immediate corrective feedback after wrong answers."
+  ],
+  "difficulty_levels": {
+    "easy": "direct recognition, matching or copying",
+    "medium": "short completion, true/false or ordering",
+    "hard": "information extraction, sentence reconstruction or error correction"
+  },
+  "handwriting_mode": {
+    "primary_goal": "copying_and_letter_formation_in_context",
+    "rules": [
+      "Preserve exact sentence meaning from the lesson models.",
+      "Keep sentences short and suitable for 4AP handwriting practice.",
+      "Focus on neat copying, spacing, capital letters and punctuation.",
+      "Do not turn the handwriting lesson into a new grammar lesson.",
+      "Educational games should reinforce recognition, ordering and accurate sentence reconstruction rather than free writing."
+    ]
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "schema_version": "teacherat_interactive_lesson_v3",
+  "grade_id": "4AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "unit_1",
+  "unit_order": 1,
+  "unit_title_en": "Sequence One: Family and Friends",
+  "unit_title_ar": "المقطع الأول: العائلة والأصدقاء",
+  "section_id": "section_1",
+  "section_order": 1,
+  "section_title_en": "Family",
+  "section_title_ar": "العائلة",
+  "lessons": [
+    {
+      "lesson_id": "u1_s1_l2",
+      "lesson_order": 2,
+      "lesson_title_en": "My Family Tree",
+      "lesson_title_ar": "شجرة عائلتي",
+      "source": {
+        "type": "official_textbook",
+        "pages": [
+          12,
+          13
+        ]
+      },
+      "objectives_ar": [
+        "يوسع التلميذ مفردات القرابة لتشمل أفراد العائلة الممتدة.",
+        "يفهم العلاقات بين uncle, aunt, cousin, nephew, niece, grandfather, grandmother.",
+        "يقرأ فقرة قصيرة ويستخرج أعمار بعض أفراد العائلة.",
+        "يميز بين cousin وnephew وniece حسب العلاقة العائلية.",
+        "يكمل شجرة عائلة ويطابق الأشخاص بعلاقاتهم."
+      ],
+      "core_explanation": [
+        {
+          "en": "uncle / aunt",
+          "ar": "العم أو الخال / العمة أو الخالة بحسب السياق."
+        },
+        {
+          "en": "cousin",
+          "ar": "ابن أو بنت العم/الخال/العمة/الخالة."
+        },
+        {
+          "en": "nephew / niece",
+          "ar": "ابن الأخ أو الأخت / بنت الأخ أو الأخت."
+        },
+        {
+          "en": "grandfather / grandmother",
+          "ar": "الجد / الجدة."
+        },
+        {
+          "en": "He is my uncle. She is my niece.",
+          "ar": "نماذج للتعبير عن صلة القرابة."
+        }
+      ],
+      "reading_text": {
+        "title_en": "Ahmed's Family",
+        "text_en": "Hi, this is my uncle. My twin brother is Ahmed and this is his wife, Lina. His son, Ryadh, is 15, and his daughter, Marwa, is 12. They are my cousins. This is my aunt, Khadidja, my mum's sister. This is my father's brother, uncle Kamel. Nadhir is his son. He is 19, and Selma is his daughter. She is 14. Lina is my father's nephew's wife. Marwa and Selma are his nieces."
+      },
+      "vocabulary": [
+        {
+          "id": "vocab_001",
+          "key": "uncle",
+          "word_en": "uncle",
+          "meaning_ar": "عم / خال",
+          "example_en": "Kamel is my uncle.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "uncle",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_002",
+          "key": "aunt",
+          "word_en": "aunt",
+          "meaning_ar": "عمة / خالة",
+          "example_en": "Khadidja is my aunt.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "aunt",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_003",
+          "key": "cousin",
+          "word_en": "cousin",
+          "meaning_ar": "ابن/بنت العم أو الخال",
+          "example_en": "Ryadh is my cousin.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "cousin",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_004",
+          "key": "nephew",
+          "word_en": "nephew",
+          "meaning_ar": "ابن الأخ أو الأخت",
+          "example_en": "He is my nephew.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "nephew",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_005",
+          "key": "niece",
+          "word_en": "niece",
+          "meaning_ar": "بنت الأخ أو الأخت",
+          "example_en": "She is my niece.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "niece",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_006",
+          "key": "grandfather",
+          "word_en": "grandfather",
+          "meaning_ar": "جد",
+          "example_en": "This is my grandfather.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "grandfather",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_007",
+          "key": "grandmother",
+          "word_en": "grandmother",
+          "meaning_ar": "جدة",
+          "example_en": "This is my grandmother.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "grandmother",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_008",
+          "key": "wife",
+          "word_en": "wife",
+          "meaning_ar": "زوجة",
+          "example_en": "Lina is his wife.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "wife",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_009",
+          "key": "son",
+          "word_en": "son",
+          "meaning_ar": "ابن",
+          "example_en": "Nadhir is his son.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "son",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_010",
+          "key": "daughter",
+          "word_en": "daughter",
+          "meaning_ar": "ابنة",
+          "example_en": "Selma is his daughter.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "daughter",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        }
+      ],
+      "exercises": {
+        "types": [
+          "family_tree_completion",
+          "relation_choice",
+          "age_table",
+          "matching",
+          "true_false",
+          "listen_and_choose"
+        ],
+        "notes_ar": "تستعمل شجرة العائلة لفهم العلاقات، ويمكن تغيير الأسماء مع الحفاظ على نفس القيمة التعليمية."
+      },
+      "games": {
+        "enabled": true,
+        "recommended": [
+          "family_tree_builder",
+          "relation_match",
+          "who_is_who",
+          "age_match"
+        ]
+      },
+      "quiz": {
+        "enabled": true,
+        "question_count": 10,
+        "pass_score_percent": 70
+      },
+      "audio_policy": {
+        "rule": "Any listening activity must render an enabled play button.",
+        "fallback": "browser_tts",
+        "lang": "en-US",
+        "rate": 0.85
+      }
+    }
+  ]
+}

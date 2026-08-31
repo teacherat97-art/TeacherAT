@@ -1,0 +1,361 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "curriculum": "Algerian Second Generation",
+  "term": 1,
+  "unit_id": "u1",
+  "unit_order": 1,
+  "unit_title_en": "Jobs, Occupations and Hobbies",
+  "unit_title_ar": "المهن والوظائف والهوايات",
+  "sequence_title_en": "Sequence One",
+  "interface_language": "ar",
+  "target_language": "en",
+  "lesson_id": "u1_l6",
+  "lesson_order": 6,
+  "lesson_title_en": "I Learn and Enjoy",
+  "lesson_title_ar": "أتعلم وأستمتع",
+  "source": {
+    "type": "official_textbook",
+    "pages": [
+      20,
+      21,
+      22
+    ]
+  },
+  "content_boundaries": {
+    "starts_at": "6 — I learn and enjoy",
+    "ends_before": "7 — I learn to write"
+  },
+  "objectives_ar": [
+    "يثبت التلميذ مفردات المهن وأماكن العمل بطريقة ألعاب تعليمية.",
+    "يرتب الحروف المبعثرة لاستخراج أسماء مهن.",
+    "يربط العامل بمكان العمل الصحيح.",
+    "يختار am / are / is لإكمال أسماء أو عبارات مرتبطة بالمهن.",
+    "يتعرف على علامات الترقيم الأساسية ويستعملها في جمل قصيرة."
+  ],
+  "job_words": [
+    {
+      "word_en": "doctor",
+      "meaning_ar": "طبيب",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "doctor",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "teacher",
+      "meaning_ar": "معلم",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "teacher",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "electrician",
+      "meaning_ar": "كهربائي",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "electrician",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "painter",
+      "meaning_ar": "دهان / رسام",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "painter",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "dentist",
+      "meaning_ar": "طبيب أسنان",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "dentist",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "musician",
+      "meaning_ar": "موسيقي",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "musician",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "journalist",
+      "meaning_ar": "صحفي",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "journalist",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "engineer",
+      "meaning_ar": "مهندس",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "engineer",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    }
+  ],
+  "workplaces": [
+    {
+      "word_en": "hospital",
+      "meaning_ar": "مستشفى",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "hospital",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "garage",
+      "meaning_ar": "مرأب / ورشة سيارات",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "garage",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "office",
+      "meaning_ar": "مكتب",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "office",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "word_en": "barber's shop",
+      "meaning_ar": "محل الحلاق",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "barber's shop",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    }
+  ],
+  "punctuation": [
+    {
+      "mark": ",",
+      "name_en": "Comma",
+      "meaning_ar": "فاصلة"
+    },
+    {
+      "mark": "!",
+      "name_en": "Exclamation Mark",
+      "meaning_ar": "علامة تعجب"
+    },
+    {
+      "mark": "?",
+      "name_en": "Question Mark",
+      "meaning_ar": "علامة استفهام"
+    },
+    {
+      "mark": ".",
+      "name_en": "Full stop",
+      "meaning_ar": "نقطة"
+    }
+  ],
+  "games_and_tasks": [
+    {
+      "id": "game1",
+      "type": "unscramble_job",
+      "instruction_en": "Order the letters and find the name of the job.",
+      "items": [
+        {
+          "letters": [
+            "a",
+            "i",
+            "t",
+            "n",
+            "e",
+            "r",
+            "p"
+          ],
+          "answer": "painter"
+        },
+        {
+          "letters": [
+            "a",
+            "e",
+            "t",
+            "c",
+            "e",
+            "r",
+            "h"
+          ],
+          "answer": "teacher"
+        },
+        {
+          "letters": [
+            "r",
+            "b",
+            "e",
+            "a",
+            "k"
+          ],
+          "answer": "baker"
+        },
+        {
+          "letters": [
+            "o",
+            "u",
+            "r",
+            "n",
+            "a",
+            "l",
+            "s",
+            "t",
+            "j"
+          ],
+          "answer": "journalist"
+        }
+      ]
+    },
+    {
+      "id": "game2",
+      "type": "job_workplace_match",
+      "instruction_en": "Where do they work?",
+      "workplaces": [
+        "hospital",
+        "garage",
+        "office",
+        "barber's shop"
+      ]
+    },
+    {
+      "id": "game3",
+      "type": "complete_job_word",
+      "instruction_en": "Choose 'am', 'er', 'or' or 'ist' and complete the words.",
+      "items": [
+        {
+          "stem": "doct___",
+          "answer": "or",
+          "word": "doctor"
+        },
+        {
+          "stem": "dent___",
+          "answer": "ist",
+          "word": "dentist"
+        },
+        {
+          "stem": "music___",
+          "answer": "ian",
+          "word": "musician",
+          "note_ar": "الكلمة الكاملة musician؛ يحفظها النشاط ضمن مفردات المهن."
+        },
+        {
+          "stem": "teach___",
+          "answer": "er",
+          "word": "teacher"
+        },
+        {
+          "stem": "electric___",
+          "answer": "ian",
+          "word": "electrician",
+          "note_ar": "الكلمة الكاملة electrician."
+        },
+        {
+          "stem": "paint___",
+          "answer": "er",
+          "word": "painter"
+        }
+      ]
+    },
+    {
+      "id": "game4",
+      "type": "punctuation_match",
+      "instruction_en": "Read and match.",
+      "pairs": [
+        [
+          "Comma",
+          ","
+        ],
+        [
+          "Exclamation Mark",
+          "!"
+        ],
+        [
+          "Question Mark",
+          "?"
+        ],
+        [
+          "Full stop",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "game5",
+      "type": "add_punctuation",
+      "instruction_en": "Read and add the missing punctuation marks.",
+      "items": [
+        {
+          "text": "Hello I am Omar",
+          "answer_example": "Hello, I am Omar."
+        },
+        {
+          "text": "He is a butcher",
+          "answer_example": "He is a butcher."
+        },
+        {
+          "text": "Great",
+          "answer_example": "Great!"
+        },
+        {
+          "text": "What is your job",
+          "answer_example": "What is your job?"
+        }
+      ]
+    }
+  ],
+  "games_link": "games/TeacherAT_5AP_U1_L06_I_Learn_and_Enjoy_games.json"
+}

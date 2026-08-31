@@ -1,0 +1,75 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 3,
+  "unit_id": "u3",
+  "unit_order": 3,
+  "unit_title_en": "Holidays and Travelling",
+  "unit_title_ar": "العطل والسفر",
+  "section_id": "u3_s2",
+  "section_order": 2,
+  "section_title_en": "Travelling",
+  "section_title_ar": "السفر",
+  "lesson_id": "u3_s2_l4",
+  "lesson_order_in_section": 4,
+  "lesson_title_en": "I Read and Discover",
+  "lesson_focus_en": "Expressing travel preferences: love, like, enjoy, prefer",
+  "lesson_focus_ar": "التعبير عن تفضيلات السفر باستعمال love / like / enjoy / prefer",
+  "objectives_ar": [
+    "يفهم التلميذ أسئلة وأجوبة عن وجهة العطلة ووسيلة السفر.",
+    "يستعمل love, like, enjoy, prefer للتعبير عن التفضيل.",
+    "يبني جملًا من النمط: Subject + preference verb + travelling to + place + by + transport.",
+    "يميز بين أسماء الأشخاص والوجهات ووسائل النقل.",
+    "ينتج جملًا جديدة اعتمادًا على بطاقات أو صور."
+  ],
+  "core_language": {
+    "questions": [
+      "Where are you going for holidays?",
+      "How do you like to travel?"
+    ],
+    "answers": [
+      "I am going to Ghardaia.",
+      "I enjoy travelling by bus."
+    ],
+    "preference_verbs": [
+      "love",
+      "like",
+      "enjoy",
+      "prefer"
+    ],
+    "model_sentences": [
+      "Mustapha loves travelling to Annaba by car.",
+      "Salim likes travelling to Oran by boat.",
+      "Fatima enjoys travelling to Bejaia by bus.",
+      "Nadia prefers travelling to Tamanrasset by plane."
+    ],
+    "grammar_focus": {
+      "first_person": "I love/like/enjoy/prefer travelling ...",
+      "third_person": "He/She loves/likes/enjoys/prefers travelling ...",
+      "pattern": "subject + preference verb + travelling to + destination + by + transport"
+    }
+  },
+  "tool_activities": [
+    {
+      "type": "dialogue_match",
+      "focus": "holiday destination and transport"
+    },
+    {
+      "type": "verb_choice",
+      "focus": "love/like/enjoy/prefer"
+    },
+    {
+      "type": "sentence_builder",
+      "focus": "person + destination + transport"
+    },
+    {
+      "type": "third_person_practice",
+      "focus": "likes/loves/enjoys/prefers"
+    },
+    {
+      "type": "guided_production",
+      "focus": "create travel preference sentences"
+    }
+  ]
+}

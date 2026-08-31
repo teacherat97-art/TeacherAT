@@ -1,0 +1,83 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 3,
+  "unit_id": "u3",
+  "unit_order": 3,
+  "unit_title_en": "Holidays and Travelling",
+  "unit_title_ar": "العطل والسفر",
+  "section_id": "u3_s1",
+  "section_order": 1,
+  "section_title_en": "Holidays",
+  "section_title_ar": "العطل",
+  "lesson_id": "u3_s1_l8",
+  "lesson_order_in_section": 8,
+  "lesson_title_en": "I Write",
+  "games": [
+    {
+      "game_id": "u3_s1_l8_game_001",
+      "type": "writing_builder",
+      "title_ar": "ابنِ فقرة العطلة",
+      "data": {
+        "season": "summer",
+        "weather": "sunny",
+        "destination": "Jijel",
+        "activity": "camping"
+      },
+      "expected": [
+        "It is summer holidays.",
+        "The weather is sunny.",
+        "I am going to Jijel.",
+        "I enjoy camping."
+      ]
+    },
+    {
+      "game_id": "u3_s1_l8_game_002",
+      "type": "sentence_builder",
+      "title_ar": "رتب الجمل",
+      "rounds": [
+        {
+          "tokens": [
+            "It",
+            "is",
+            "summer",
+            "holidays",
+            "."
+          ],
+          "answer": "It is summer holidays."
+        },
+        {
+          "tokens": [
+            "I",
+            "am",
+            "going",
+            "to",
+            "Jijel",
+            "."
+          ],
+          "answer": "I am going to Jijel."
+        },
+        {
+          "tokens": [
+            "I",
+            "enjoy",
+            "camping",
+            "."
+          ],
+          "answer": "I enjoy camping."
+        }
+      ]
+    },
+    {
+      "game_id": "u3_s1_l8_game_003",
+      "type": "writing_check",
+      "title_ar": "صحح الكتابة",
+      "checks": [
+        "capital_letter",
+        "full_stop",
+        "correct_word_order"
+      ]
+    }
+  ]
+}

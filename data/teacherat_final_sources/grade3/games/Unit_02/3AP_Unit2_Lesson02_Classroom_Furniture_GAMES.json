@@ -1,0 +1,250 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u2",
+  "lesson_id": "u2_l2",
+  "lesson_title_en": "Classroom Furniture",
+  "games": [
+    {
+      "game_id": "u2_l2_game_001",
+      "type": "memory_match",
+      "title_ar": "ذاكرة أثاث القسم",
+      "pairs": [
+        {
+          "left": "desk",
+          "right": "مكتب"
+        },
+        {
+          "left": "chair",
+          "right": "كرسي"
+        },
+        {
+          "left": "bin",
+          "right": "سلة المهملات"
+        },
+        {
+          "left": "table",
+          "right": "طاولة"
+        },
+        {
+          "left": "eraser",
+          "right": "ممحاة"
+        },
+        {
+          "left": "marker",
+          "right": "قلم سبورة"
+        },
+        {
+          "left": "board",
+          "right": "سبورة"
+        },
+        {
+          "left": "door",
+          "right": "باب"
+        },
+        {
+          "left": "window",
+          "right": "نافذة"
+        }
+      ],
+      "shuffle": true,
+      "levels": {
+        "easy": 4,
+        "medium": 6,
+        "hard": 9
+      }
+    },
+    {
+      "game_id": "u2_l2_game_002",
+      "type": "missing_letter_race",
+      "title_ar": "سباق الحرف الناقص",
+      "rounds": [
+        {
+          "display": "D _ S K",
+          "options": [
+            "E",
+            "A",
+            "I"
+          ],
+          "answer": "E"
+        },
+        {
+          "display": "C H _ I R",
+          "options": [
+            "A",
+            "O",
+            "E"
+          ],
+          "answer": "A"
+        },
+        {
+          "display": "B O A _ D",
+          "options": [
+            "R",
+            "L",
+            "N"
+          ],
+          "answer": "R"
+        },
+        {
+          "display": "W I N D _ W",
+          "options": [
+            "O",
+            "A",
+            "E"
+          ],
+          "answer": "O"
+        },
+        {
+          "display": "E R A S _ R",
+          "options": [
+            "E",
+            "I",
+            "O"
+          ],
+          "answer": "E"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l2_game_003",
+      "type": "listen_and_catch",
+      "title_ar": "استمع والتقط الكلمة",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "chair",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "chair",
+            "desk",
+            "bin"
+          ],
+          "answer": "chair"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "marker",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "eraser",
+            "marker",
+            "door"
+          ],
+          "answer": "marker"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "table",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "board",
+            "window",
+            "table"
+          ],
+          "answer": "table"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "bin",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "bin",
+            "chair",
+            "desk"
+          ],
+          "answer": "bin"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l2_game_004",
+      "type": "category_sort",
+      "title_ar": "هل هي من أثاث وأشياء القسم؟",
+      "categories": [
+        "classroom",
+        "not_classroom"
+      ],
+      "items": [
+        {
+          "text": "desk",
+          "category": "classroom"
+        },
+        {
+          "text": "chair",
+          "category": "classroom"
+        },
+        {
+          "text": "brother",
+          "category": "not_classroom"
+        },
+        {
+          "text": "garden",
+          "category": "not_classroom"
+        },
+        {
+          "text": "eraser",
+          "category": "classroom"
+        },
+        {
+          "text": "family",
+          "category": "not_classroom"
+        },
+        {
+          "text": "board",
+          "category": "classroom"
+        },
+        {
+          "text": "friend",
+          "category": "not_classroom"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l2_game_005",
+      "type": "school_text_builder",
+      "title_ar": "أكمل وصف المدرسة",
+      "prompt": "This is my _____. There are: a _____, a _____, a _____, and many _____.",
+      "word_bank": [
+        "school",
+        "garden",
+        "playground",
+        "canteen",
+        "classrooms"
+      ],
+      "answer": [
+        "school",
+        "garden",
+        "playground",
+        "canteen",
+        "classrooms"
+      ]
+    }
+  ],
+  "game_policy": {
+    "use_only_lesson_content": true,
+    "immediate_feedback": true,
+    "shuffle": true,
+    "progressive_difficulty": true,
+    "audio_rule": "أي لعبة استماع يجب أن تحتوي زر صوت فعّال."
+  }
+}

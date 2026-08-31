@@ -1,0 +1,209 @@
+{
+  "schema_version": "teacherat_interactive_lesson_v3",
+  "grade_id": "4AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "unit_1",
+  "unit_order": 1,
+  "unit_title_en": "Sequence One: Family and Friends",
+  "unit_title_ar": "المقطع الأول: العائلة والأصدقاء",
+  "section_id": "section_1",
+  "section_order": 1,
+  "section_title_en": "Family",
+  "section_title_ar": "العائلة",
+  "lessons": [
+    {
+      "lesson_id": "u1_s1_l1",
+      "lesson_order": 1,
+      "lesson_title_en": "My Family",
+      "lesson_title_ar": "عائلتي",
+      "source": {
+        "type": "official_textbook",
+        "pages": [
+          11
+        ]
+      },
+      "objectives_ar": [
+        "يفهم التلميذ نصًا قصيرًا يعرّف بعائلة بسيطة.",
+        "يتعرف على أفراد الأسرة الأساسيين: father, mother, sister, brother.",
+        "يربط أسماء الأشخاص بعلاقتهم العائلية.",
+        "يستخرج العمر وعدد أفراد الأسرة من نص قصير.",
+        "يكمل مخطط عائلة اعتمادًا على نص."
+      ],
+      "core_explanation": [
+        {
+          "en": "This is my family.",
+          "ar": "جملة للتعريف بالعائلة."
+        },
+        {
+          "en": "There are five members in my family.",
+          "ar": "نموذج للتعبير عن عدد أفراد الأسرة."
+        },
+        {
+          "en": "my dad / my mum / my sister / my little brother",
+          "ar": "مفردات أساسية لوصف أفراد الأسرة."
+        },
+        {
+          "en": "I am 9 years old.",
+          "ar": "نموذج للتعبير عن العمر."
+        }
+      ],
+      "reading_text": {
+        "title_en": "Lina's Family",
+        "text_en": "Hello, welcome to my home! My name is Lina. I am 9 years old, and this is my lovely family. There are five members in my family: my dad Mohamed, my mum Amina, my sister Maria, my little brother Ali, and me."
+      },
+      "vocabulary": [
+        {
+          "id": "vocab_001",
+          "key": "family",
+          "word_en": "family",
+          "meaning_ar": "عائلة",
+          "example_en": "This is my family.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "family",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_002",
+          "key": "father",
+          "word_en": "father / dad",
+          "meaning_ar": "أب",
+          "example_en": "Mohamed is Lina's father.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "father / dad",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_003",
+          "key": "mother",
+          "word_en": "mother / mum",
+          "meaning_ar": "أم",
+          "example_en": "Amina is Lina's mother.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "mother / mum",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_004",
+          "key": "sister",
+          "word_en": "sister",
+          "meaning_ar": "أخت",
+          "example_en": "Maria is Lina's sister.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "sister",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_005",
+          "key": "brother",
+          "word_en": "brother",
+          "meaning_ar": "أخ",
+          "example_en": "Ali is Lina's little brother.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "brother",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_006",
+          "key": "member",
+          "word_en": "member",
+          "meaning_ar": "فرد",
+          "example_en": "There are five members in the family.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "member",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_007",
+          "key": "home",
+          "word_en": "home",
+          "meaning_ar": "منزل",
+          "example_en": "Welcome to my home.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "home",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_008",
+          "key": "years_old",
+          "word_en": "years old",
+          "meaning_ar": "سنة من العمر",
+          "example_en": "Lina is 9 years old.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "years old",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        }
+      ],
+      "exercises": {
+        "types": [
+          "reading_comprehension",
+          "name_relation_matching",
+          "multiple_choice",
+          "family_tree_completion",
+          "listen_and_choose"
+        ],
+        "notes_ar": "الأسئلة تركز على النص والعلاقات العائلية الأساسية دون إدخال قرابة ممتدة من الدرس التالي."
+      },
+      "games": {
+        "enabled": true,
+        "recommended": [
+          "family_match",
+          "who_is_who",
+          "reading_quiz",
+          "memory_match"
+        ]
+      },
+      "quiz": {
+        "enabled": true,
+        "question_count": 10,
+        "pass_score_percent": 70
+      },
+      "audio_policy": {
+        "rule": "Any listening activity must render an enabled play button.",
+        "fallback": "browser_tts",
+        "lang": "en-US",
+        "rate": 0.85
+      }
+    }
+  ]
+}

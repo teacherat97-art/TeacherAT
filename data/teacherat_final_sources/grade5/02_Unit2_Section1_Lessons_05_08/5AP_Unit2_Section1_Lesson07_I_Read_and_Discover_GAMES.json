@@ -1,0 +1,88 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit_id": "u2",
+  "section_id": "u2_s1",
+  "lesson_id": "u2_s1_l7",
+  "lesson_order_in_section": 7,
+  "lesson_order_in_unit": 7,
+  "lesson_title_en": "I Read and Discover",
+  "games": [
+    {
+      "game_id": "u2_s1_l7_game_001",
+      "type": "route_navigation",
+      "title_ar": "اتبع الطريق",
+      "skill": "directions",
+      "commands": [
+        "Go straight ahead.",
+        "Turn left.",
+        "Turn right."
+      ]
+    },
+    {
+      "game_id": "u2_s1_l7_game_002",
+      "type": "quick_choice",
+      "title_ar": "اختر الاتجاه الصحيح",
+      "skill": "left_right_straight",
+      "questions": [
+        {
+          "prompt": "اذهب مباشرة.",
+          "options": [
+            "Go straight ahead.",
+            "Turn left.",
+            "Turn right."
+          ],
+          "answer": "Go straight ahead."
+        },
+        {
+          "prompt": "انعطف يميناً.",
+          "options": [
+            "Turn right.",
+            "Turn left.",
+            "Go back."
+          ],
+          "answer": "Turn right."
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s1_l7_game_003",
+      "type": "map_location",
+      "title_ar": "أين المرفق؟",
+      "skill": "prepositions_of_place",
+      "prepositions": [
+        "next to",
+        "between",
+        "opposite",
+        "behind",
+        "in front of"
+      ],
+      "amenities": [
+        "bank",
+        "library",
+        "town hall",
+        "hotel",
+        "school",
+        "supermarket"
+      ]
+    },
+    {
+      "game_id": "u2_s1_l7_game_004",
+      "type": "sequence_builder",
+      "title_ar": "رتّب الطريق",
+      "skill": "route_sequence",
+      "rounds": [
+        {
+          "steps": [
+            "Go straight ahead.",
+            "Take the first turn on the right.",
+            "The bank is next to the library."
+          ],
+          "ordered": true
+        }
+      ]
+    }
+  ]
+}

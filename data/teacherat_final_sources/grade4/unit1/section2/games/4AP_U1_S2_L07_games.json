@@ -1,0 +1,83 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence One: Family and Friends",
+  "unit": "Unit 1",
+  "section": "Section Two: Friends",
+  "language": "English",
+  "design_principle": "Each lesson must independently power both the educational tool and the educational games.",
+  "lesson_number": 7,
+  "lesson_title": "My Handwriting – Countries, Nationalities and Languages",
+  "purpose": "Educational games content definition",
+  "learning_targets": [
+    "Practise neat handwriting using familiar vocabulary from Section Two.",
+    "Copy short sentences with correct spacing, capitalization and punctuation.",
+    "Consolidate the spelling of countries, nationalities and languages already learned.",
+    "Maintain correct letter formation while copying words and sentences."
+  ],
+  "allowed_vocabulary": [
+    "Algeria",
+    "Algerian",
+    "Britain",
+    "British",
+    "France",
+    "French",
+    "China",
+    "Chinese",
+    "Arabic",
+    "English",
+    "French",
+    "German",
+    "Spanish",
+    "Portuguese",
+    "languages"
+  ],
+  "allowed_language_patterns": [
+    "I am from Algeria.",
+    "I am Algerian.",
+    "I love languages.",
+    "I speak Arabic.",
+    "Britain — British",
+    "France — French",
+    "China — Chinese",
+    "English",
+    "French",
+    "German",
+    "Spanish",
+    "Portuguese"
+  ],
+  "games": [
+    {
+      "type": "copy_check",
+      "title": "Copy It Correctly",
+      "instruction": "Choose the version that matches the handwriting model exactly."
+    },
+    {
+      "type": "letter_order",
+      "title": "Spell the Word",
+      "instruction": "Order the letters to form the correct country, nationality or language."
+    },
+    {
+      "type": "pair_match",
+      "title": "Country and Nationality",
+      "instruction": "Match the familiar country with its nationality."
+    },
+    {
+      "type": "capitalization",
+      "title": "Capital Letter Check",
+      "instruction": "Choose the correctly written form with proper capitalization and punctuation."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "recognition and direct matching",
+    "medium": "completion, classification or short response",
+    "hard": "question/sentence construction or information extraction"
+  },
+  "generation_rules": [
+    "Use only this lesson's declared content plus previously learned prerequisite language.",
+    "Do not introduce future core content.",
+    "Each game item must have one clear expected answer.",
+    "Give corrective feedback after errors.",
+    "For handwriting, game mechanics must reinforce spelling, capitalization, spacing and copying accuracy."
+  ]
+}

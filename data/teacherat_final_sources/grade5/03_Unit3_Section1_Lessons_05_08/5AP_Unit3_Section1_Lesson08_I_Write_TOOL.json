@@ -1,0 +1,59 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 3,
+  "unit_id": "u3",
+  "unit_order": 3,
+  "unit_title_en": "Holidays and Travelling",
+  "unit_title_ar": "العطل والسفر",
+  "section_id": "u3_s1",
+  "section_order": 1,
+  "section_title_en": "Holidays",
+  "section_title_ar": "العطل",
+  "lesson_id": "u3_s1_l8",
+  "lesson_order_in_section": 8,
+  "lesson_title_en": "I Write",
+  "lesson_focus_en": "Independent short paragraph about holidays",
+  "lesson_focus_ar": "كتابة فقرة قصيرة مستقلة عن العطلة",
+  "numbering_note_ar": "الكتاب يطبع الرقم 7 هنا، لكن الترتيب الصحيح هو الدرس 8.",
+  "objectives_ar": [
+    "يكتب التلميذ فقرة قصيرة اعتمادًا على بيانات معطاة.",
+    "ينظم المعلومات بترتيب منطقي: season, weather, destination, activity.",
+    "يستعمل جملًا صحيحة عن العطلة دون اعتماد كامل على نموذج جاهز.",
+    "يراجع علامات الترقيم والحرف الكبير في بداية الجملة."
+  ],
+  "core_language": {
+    "model_data": {
+      "season": "summer",
+      "weather": "sunny",
+      "destination": "Jijel",
+      "activity": "camping"
+    },
+    "writing_frames": [
+      "It is ___ holidays.",
+      "The weather is ___.",
+      "I am going to ___.",
+      "I enjoy ___."
+    ],
+    "model_paragraph": "It is summer holidays. The weather is sunny. I am going to Jijel. I enjoy camping."
+  },
+  "tool_activities": [
+    {
+      "type": "independent_writing",
+      "focus": "holiday paragraph"
+    },
+    {
+      "type": "sentence_ordering",
+      "focus": "logical paragraph sequence"
+    },
+    {
+      "type": "self_check",
+      "focus": "capital letter/full stop"
+    },
+    {
+      "type": "rewrite_with_new_data",
+      "focus": "transfer skill"
+    }
+  ]
+}

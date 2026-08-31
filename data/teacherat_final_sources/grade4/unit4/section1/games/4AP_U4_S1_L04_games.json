@@ -1,0 +1,89 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Four",
+  "unit": "Unit 4",
+  "section": "Section One",
+  "section_title": "Healthy Food",
+  "language": "English",
+  "design_principle": "Each lesson independently supports the educational tool and the educational games system.",
+  "pedagogical_rule": "Preserve the learning objectives, vocabulary, phonics and grammar value of the textbook while creating original digital activities rather than reproducing textbook pages verbatim.",
+  "lesson_number": 4,
+  "lesson_title": "Unhealthy Food",
+  "purpose": "Educational games lesson definition",
+  "learning_targets": [
+    "Read and understand a short conversation about unhealthy food.",
+    "Identify foods that may cause stomachache or toothache.",
+    "Use simple cause-and-effect sentences with causes.",
+    "Understand basic advice about avoiding unhealthy food."
+  ],
+  "allowed_vocabulary": [
+    "unhealthy food",
+    "soda",
+    "cake",
+    "chocolate",
+    "stomachache",
+    "toothache",
+    "meal",
+    "brush your teeth",
+    "cause",
+    "healthy food"
+  ],
+  "allowed_language_focus": [
+    "Soda causes toothache.",
+    "Cake causes stomachache.",
+    "Chocolate causes stomachache.",
+    "Stop eating unhealthy food.",
+    "Brush your teeth after each meal."
+  ],
+  "model_language": [
+    "Soda can cause toothache.",
+    "Too much cake can cause stomachache.",
+    "Unhealthy food is not good for your health.",
+    "Brush your teeth after each meal."
+  ],
+  "games": [
+    {
+      "type": "reading_true_false",
+      "title": "Unhealthy Food Check",
+      "instruction": "Read a short conversation and decide if statements are true or false."
+    },
+    {
+      "type": "cause_effect_match",
+      "title": "Food and Effect",
+      "instruction": "Match unhealthy food with a possible health problem."
+    },
+    {
+      "type": "healthy_advice",
+      "title": "Choose the Good Advice",
+      "instruction": "Choose the healthier advice in short situations."
+    },
+    {
+      "type": "sentence_completion",
+      "title": "Complete the Cause",
+      "instruction": "Complete simple cause-and-effect sentences."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "picture recognition, direct matching and simple classification",
+    "medium": "true/false, completion, sound sorting and sentence building",
+    "hard": "short reading comprehension, cause/effect, question formation and controlled production"
+  },
+  "generation_rules": [
+    "Stay within this lesson's core vocabulary and learning targets.",
+    "Use previously learned language only as support.",
+    "Do not introduce later lessons as new content.",
+    "Use original digital examples rather than copying textbook tasks verbatim.",
+    "For phonics, ensure all activities can work visually without audio.",
+    "For handwriting, keep actual copying in the educational tool and use spelling/order reinforcement in games."
+  ],
+  "constraints": [
+    "Do not introduce core vocabulary or grammar from later lessons.",
+    "Use short, age-appropriate English for 4AP pupils.",
+    "All auto-marked activities must have one clear expected answer.",
+    "Give immediate corrective feedback for wrong answers.",
+    "Phonics tasks must also work without audio through written discrimination and teacher-led pronunciation.",
+    "Reuse previously learned language only as support.",
+    "For handwriting, preserve copying and spelling practice in the educational tool and use spelling/order games in the games file."
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "u1",
+  "unit_order": 1,
+  "section_id": "section_2",
+  "section_order": 2,
+  "lesson_id": "u1_s2_l1",
+  "lesson_order_in_section": 1,
+  "lesson_order_in_unit": 9,
+  "lesson_title_en": "I Read and Interact",
+  "paired_tool_file": "tool/TeacherAT_5AP_U1_S2_L01_I_Read_and_Interact_tool.json",
+  "rules": {
+    "shuffle": true,
+    "immediate_feedback": true,
+    "save_best_score": true,
+    "no_out_of_lesson_content": true
+  },
+  "game_sets": [
+    {
+      "game_id": "hobby_picture_choice",
+      "game_type": "picture_choice",
+      "items": [
+        "colouring",
+        "playing the violin",
+        "watching cartoons",
+        "fishing",
+        "painting",
+        "jogging",
+        "playing with dolls",
+        "drawing",
+        "horse-riding",
+        "playing chess",
+        "reading books",
+        "camping"
+      ]
+    },
+    {
+      "game_id": "person_hobby_match",
+      "game_type": "memory_match",
+      "pairs": [
+        [
+          "Fatima",
+          "making puppets"
+        ],
+        [
+          "Meriem",
+          "reading books"
+        ]
+      ]
+    },
+    {
+      "game_id": "question_order",
+      "game_type": "sentence_order",
+      "rounds": [
+        {
+          "tokens": [
+            "What",
+            "is",
+            "your",
+            "favourite",
+            "hobby",
+            "?"
+          ],
+          "answer": "What is your favourite hobby?"
+        }
+      ]
+    },
+    {
+      "game_id": "hobby_response",
+      "game_type": "guided_response",
+      "rounds": [
+        {
+          "prompt": "What's your favourite hobby?",
+          "clue": "enjoy horse-riding",
+          "answer": "I enjoy horse-riding."
+        },
+        {
+          "prompt": "What's your favourite hobby?",
+          "clue": "love playing football",
+          "answer": "I love playing football."
+        }
+      ]
+    }
+  ]
+}

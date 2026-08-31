@@ -1,0 +1,88 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Four",
+  "unit": "Unit 4",
+  "section": "Section Two",
+  "section_title": "Health",
+  "language": "English",
+  "design_principle": "Each lesson independently supports both the educational tool and the educational games system.",
+  "pedagogical_rule": "Preserve the textbook learning objectives, vocabulary, phonics and grammar value while creating original digital activities rather than copying the textbook tasks verbatim.",
+  "lesson_number": 3,
+  "lesson_title": "My Phonics – th Sound in Health",
+  "purpose": "Educational games lesson definition",
+  "learning_targets": [
+    "Recognize the target 'th' sound as in 'health'.",
+    "Identify words that contain the same target sound.",
+    "Differentiate target-sound words from distractors.",
+    "Read familiar health-related words containing 'th'."
+  ],
+  "allowed_vocabulary": [
+    "health",
+    "healthy",
+    "unhealthy",
+    "three",
+    "tooth",
+    "mouth",
+    "bath",
+    "mother",
+    "brother"
+  ],
+  "allowed_language_focus": [
+    "target th sound as in 'health'",
+    "same-sound discrimination",
+    "visual recognition of th spelling"
+  ],
+  "model_language": [
+    "health",
+    "healthy",
+    "three",
+    "tooth",
+    "mouth",
+    "bath"
+  ],
+  "games": [
+    {
+      "type": "same_sound_choice",
+      "title": "Same Sound as Health",
+      "instruction": "Choose words with the same target th sound as 'health'."
+    },
+    {
+      "type": "phonics_sort",
+      "title": "TH Sound Sort",
+      "instruction": "Sort target-sound words from distractors such as mother and brother."
+    },
+    {
+      "type": "missing_letters",
+      "title": "Complete the TH Word",
+      "instruction": "Fill in missing letters to rebuild target words."
+    },
+    {
+      "type": "picture_word_match",
+      "title": "TH Picture Match",
+      "instruction": "Match target words to the correct pictures."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "picture recognition, direct matching and simple word identification",
+    "medium": "yes/no questions, sorting, true/false and sentence completion",
+    "hard": "short dialogue comprehension, word ordering and controlled problem-treatment production"
+  },
+  "generation_rules": [
+    "Stay within this lesson's learning targets and vocabulary.",
+    "Use previously learned language only as support.",
+    "Do not introduce later lessons as new content.",
+    "Create original digital activities rather than copying textbook exercises verbatim.",
+    "For phonics, keep the game usable visually without audio.",
+    "Medical content must remain at the textbook's simple educational level."
+  ],
+  "constraints": [
+    "Do not introduce core vocabulary or grammar from later lessons.",
+    "Use short, age-appropriate English for 4AP pupils.",
+    "All auto-marked activities must have a clear expected answer.",
+    "Give immediate corrective feedback for wrong answers.",
+    "Use previously learned language only as support.",
+    "Phonics activities must remain usable without audio through visual/written discrimination.",
+    "Keep medical content strictly elementary and educational; do not turn it into real-world diagnosis or treatment advice."
+  ]
+}

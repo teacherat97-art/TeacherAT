@@ -1,0 +1,143 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "curriculum": "Algerian Second Generation",
+  "term": 1,
+  "unit_id": "u1",
+  "unit_order": 1,
+  "unit_title_en": "Jobs, Occupations and Hobbies",
+  "lesson_id": "u1_l3",
+  "lesson_order": 3,
+  "lesson_title_en": "I Read and Discover",
+  "content_source": "paired_tool_file",
+  "rules": {
+    "shuffle": true,
+    "immediate_feedback": true,
+    "save_best_score": true,
+    "no_out_of_lesson_content": true
+  },
+  "paired_tool_file": "tool/TeacherAT_5AP_U1_L03_I_Read_and_Discover_tool.json",
+  "game_sets": [
+    {
+      "game_id": "u1_l3_reading_quiz",
+      "game_type": "multiple_choice",
+      "questions": [
+        {
+          "q": "Who is Djawad?",
+          "options": [
+            "Djamila's uncle",
+            "Djamila's father",
+            "Djamila's brother"
+          ],
+          "answer": "Djamila's uncle"
+        },
+        {
+          "q": "What is Djawad's job?",
+          "options": [
+            "journalist",
+            "surgeon",
+            "carpenter"
+          ],
+          "answer": "journalist"
+        },
+        {
+          "q": "Where does he work?",
+          "options": [
+            "TV station",
+            "hospital",
+            "workshop"
+          ],
+          "answer": "TV station"
+        },
+        {
+          "q": "Does he love his job?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l3_sound_sort",
+      "game_type": "category_sort",
+      "title_ar": "صنّف الكلمات حسب الصوت المستهدف في الدرس",
+      "categories": [
+        "same_sound_as_job",
+        "different_sound"
+      ],
+      "items": [
+        {
+          "text": "Djawad",
+          "category": "same_sound_as_job"
+        },
+        {
+          "text": "Djamila",
+          "category": "same_sound_as_job"
+        },
+        {
+          "text": "journalist",
+          "category": "same_sound_as_job"
+        },
+        {
+          "text": "job",
+          "category": "same_sound_as_job"
+        },
+        {
+          "text": "fridge",
+          "category": "same_sound_as_job"
+        },
+        {
+          "text": "surgeon",
+          "category": "same_sound_as_job"
+        },
+        {
+          "text": "orange",
+          "category": "same_sound_as_job"
+        },
+        {
+          "text": "gift",
+          "category": "different_sound"
+        },
+        {
+          "text": "girl",
+          "category": "different_sound"
+        },
+        {
+          "text": "green",
+          "category": "different_sound"
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l3_sentence_builder",
+      "game_type": "sentence_order",
+      "rounds": [
+        {
+          "tokens": [
+            "He",
+            "is",
+            "a",
+            "journalist",
+            "."
+          ],
+          "answer": "He is a journalist."
+        },
+        {
+          "tokens": [
+            "He",
+            "works",
+            "at",
+            "a",
+            "TV",
+            "station",
+            "."
+          ],
+          "answer": "He works at a TV station."
+        }
+      ]
+    }
+  ]
+}

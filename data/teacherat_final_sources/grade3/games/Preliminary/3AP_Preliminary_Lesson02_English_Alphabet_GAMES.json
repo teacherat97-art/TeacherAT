@@ -1,0 +1,89 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "preliminary",
+  "unit_order": 0,
+  "unit_title_en": "Preliminary Lessons",
+  "unit_title_ar": "دروس تمهيدية",
+  "lesson_id": "pre_l2",
+  "lesson_order": 2,
+  "lesson_title_en": "The English Alphabet",
+  "lesson_title_ar": "الحروف الإنجليزية",
+  "games": {
+    "enabled": true,
+    "source": "lesson_content",
+    "recommended": [
+      {
+        "game": "alphabet_order_race",
+        "data_source": "alphabet",
+        "levels": [
+          "A-F",
+          "G-L",
+          "M-R",
+          "S-Z",
+          "A-Z"
+        ]
+      },
+      {
+        "game": "capital_small_memory",
+        "data_source": "alphabet",
+        "levels": [
+          "easy",
+          "medium",
+          "full"
+        ]
+      },
+      {
+        "game": "listen_and_catch_letter",
+        "data_source": "alphabet.letter_audio",
+        "audio_required": true,
+        "show_play_button": true
+      },
+      {
+        "game": "missing_letter_train",
+        "data_source": "exercises.missing_letters",
+        "levels": [
+          "easy",
+          "medium",
+          "hard"
+        ]
+      },
+      {
+        "game": "vowel_consonant_baskets",
+        "data_source": "classification",
+        "levels": [
+          "easy",
+          "medium",
+          "full"
+        ]
+      },
+      {
+        "game": "letter_word_match",
+        "data_source": "alphabet.examples",
+        "levels": [
+          "easy",
+          "medium",
+          "hard"
+        ]
+      },
+      {
+        "game": "alphabet_speed_quiz",
+        "data_source": "alphabet",
+        "levels": [
+          "easy",
+          "medium",
+          "hard"
+        ]
+      }
+    ],
+    "rules": {
+      "shuffle": true,
+      "immediate_feedback": true,
+      "allow_replay_audio": true,
+      "progressive_difficulty": true
+    }
+  },
+  "source_original_file": "TeacherAT_3AP_Preliminary_Lesson02_English_Alphabet_v3.json"
+}

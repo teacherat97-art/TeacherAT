@@ -1,0 +1,32 @@
+{
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit": {
+    "unit_id": "u2",
+    "title_en": "Home Town – City / Village: Amenities, Directions and Signs"
+  },
+  "section": {
+    "section_id": "u2_s1",
+    "title_en": "Amenities"
+  },
+  "section_status": "complete_after_this_package",
+  "lessons_in_package": [
+    {
+      "lesson": 9,
+      "title": "I Learn to Write"
+    },
+    {
+      "lesson": 10,
+      "title": "I Write"
+    }
+  ],
+  "design_principle_ar": "المحتوى يحافظ على الأهداف التعليمية والمفردات والقواعد والمهارات الكتابية دون نسخ تمارين الكتاب حرفياً.",
+  "file_pair_rule": "Each lesson has one TOOL JSON and one GAMES JSON.",
+  "files": [
+    "5AP_Unit2_Section1_Lesson09_I_Learn_to_Write_TOOL.json",
+    "5AP_Unit2_Section1_Lesson09_I_Learn_to_Write_GAMES.json",
+    "5AP_Unit2_Section1_Lesson10_I_Write_TOOL.json",
+    "5AP_Unit2_Section1_Lesson10_I_Write_GAMES.json"
+  ]
+}

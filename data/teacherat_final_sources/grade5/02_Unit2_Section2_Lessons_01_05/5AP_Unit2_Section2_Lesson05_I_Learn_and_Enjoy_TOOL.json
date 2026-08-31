@@ -1,0 +1,71 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit_id": "u2",
+  "unit_order": 2,
+  "unit_title_en": "Home Town – City / Village: Amenities, Directions and Signs",
+  "unit_title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+  "section_id": "u2_s2",
+  "section_order": 2,
+  "section_title_en": "Directions and Signs",
+  "section_title_ar": "الاتجاهات والإشارات",
+  "lesson_id": "u2_s2_l5",
+  "lesson_order_in_section": 5,
+  "lesson_title_en": "I Learn and Enjoy",
+  "lesson_focus_en": "Review game: amenities and directions",
+  "lesson_focus_ar": "مراجعة تفاعلية للمرافق والاتجاهات",
+  "objectives_ar": [
+    "يراجع التلميذ مفردات المرافق الأساسية.",
+    "يميز بين كلمة تدل على مرفق وعبارة تدل على اتجاه.",
+    "يرتب الكلمات لتكوين أسئلة طلب الطريق.",
+    "يقرأ خريطة صغيرة ويحدد المسار الصحيح.",
+    "يستعمل Where is ...? و Can you show me the way to ...?",
+    "يثبت go straight ahead و turn left و turn right."
+  ],
+  "core_language": {
+    "amenities": [
+      "supermarket",
+      "toy store",
+      "post office",
+      "mosque",
+      "butcher's",
+      "library",
+      "school",
+      "café",
+      "restaurant"
+    ],
+    "directions": [
+      "go straight ahead",
+      "turn left",
+      "turn right"
+    ],
+    "questions": [
+      "Where is the bookshop?",
+      "Can you show me the way to the library?"
+    ]
+  },
+  "tool_activities": [
+    {
+      "type": "category_sort",
+      "focus": "Amenities vs Directions"
+    },
+    {
+      "type": "question_builder",
+      "focus": "Where is / Can you show me the way"
+    },
+    {
+      "type": "map_route_completion",
+      "focus": "follow directions"
+    },
+    {
+      "type": "review_quiz",
+      "focus": "all section vocabulary"
+    },
+    {
+      "type": "adaptive_practice",
+      "focus": "repeat missed vocabulary"
+    }
+  ]
+}

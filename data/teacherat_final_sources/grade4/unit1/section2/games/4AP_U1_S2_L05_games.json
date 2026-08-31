@@ -1,0 +1,77 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence One: Family and Friends",
+  "unit": "Unit 1",
+  "section": "Section Two: Friends",
+  "language": "English",
+  "design_principle": "Each lesson must independently power both the educational tool and the educational games.",
+  "lesson_number": 5,
+  "lesson_title": "Yes / No Questions",
+  "purpose": "Educational games content definition",
+  "learning_targets": [
+    "Ask and answer simple Yes/No questions about identity, family, nationality, language and jobs.",
+    "Distinguish questions beginning with am/is/are from questions beginning with do/does.",
+    "Use short affirmative and negative answers accurately.",
+    "Match questions to logically correct answers and build complete responses."
+  ],
+  "allowed_vocabulary": [
+    "dentist",
+    "doctor",
+    "farmer",
+    "pupil",
+    "nurse",
+    "father",
+    "China",
+    "Chinese",
+    "Algeria",
+    "Tunisian",
+    "Egyptian",
+    "clinic",
+    "restaurant",
+    "English",
+    "Arabic"
+  ],
+  "allowed_language_patterns": [
+    "Are you a dentist? — Yes, I am. / No, I am not.",
+    "Is he your father? — Yes, he is. / No, he is not.",
+    "Is she from China? — Yes, she is.",
+    "Do you speak English? — Yes, I do. / No, I do not.",
+    "Does he speak Arabic? — Yes, he does. / No, he does not.",
+    "Does he work in a clinic? — No, he does not. He works in a restaurant."
+  ],
+  "games": [
+    {
+      "type": "yes_no_choice",
+      "title": "Yes or No?",
+      "instruction": "Read the question and choose the correct short answer."
+    },
+    {
+      "type": "auxiliary_sort",
+      "title": "Am / Is / Are / Do / Does",
+      "instruction": "Choose the correct word to begin each question."
+    },
+    {
+      "type": "question_answer_match",
+      "title": "Match the Question",
+      "instruction": "Match each Yes/No question with its correct answer."
+    },
+    {
+      "type": "sentence_order",
+      "title": "Build the Answer",
+      "instruction": "Order the words to form a correct full answer."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "recognition and direct matching",
+    "medium": "completion, classification or short response",
+    "hard": "question/sentence construction or information extraction"
+  },
+  "generation_rules": [
+    "Use only this lesson's declared content plus previously learned prerequisite language.",
+    "Do not introduce future core content.",
+    "Each game item must have one clear expected answer.",
+    "Give corrective feedback after errors.",
+    "For handwriting, game mechanics must reinforce spelling, capitalization, spacing and copying accuracy."
+  ]
+}

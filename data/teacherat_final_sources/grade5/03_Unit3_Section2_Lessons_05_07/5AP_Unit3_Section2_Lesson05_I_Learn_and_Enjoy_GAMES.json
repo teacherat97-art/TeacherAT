@@ -1,0 +1,115 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 3,
+  "unit_id": "u3",
+  "unit_order": 3,
+  "unit_title_en": "Holidays and Travelling",
+  "unit_title_ar": "العطل والسفر",
+  "section_id": "u3_s2",
+  "section_order": 2,
+  "section_title_en": "Travelling",
+  "section_title_ar": "السفر",
+  "lesson_id": "u3_s2_l5",
+  "lesson_order_in_section": 5,
+  "lesson_title_en": "I Learn and Enjoy",
+  "games": [
+    {
+      "game_id": "u3_s2_l5_game_001",
+      "type": "category_sort",
+      "title_ar": "صنّف وسائل النقل",
+      "categories": {
+        "Air Transport": [
+          "plane"
+        ],
+        "Land Transport": [
+          "car",
+          "train",
+          "bike",
+          "bus"
+        ],
+        "Water Transport": [
+          "boat"
+        ]
+      }
+    },
+    {
+      "game_id": "u3_s2_l5_game_002",
+      "type": "crossword",
+      "title_ar": "كلمات متقاطعة: وسائل النقل",
+      "answers": [
+        "boat",
+        "car",
+        "bike",
+        "train",
+        "bus",
+        "plane"
+      ]
+    },
+    {
+      "game_id": "u3_s2_l5_game_003",
+      "type": "sentence_builder",
+      "title_ar": "رتب الجملة",
+      "rounds": [
+        {
+          "tokens": [
+            "I",
+            "love",
+            "travelling",
+            "by",
+            "car",
+            "."
+          ],
+          "answer": "I love travelling by car."
+        },
+        {
+          "tokens": [
+            "I",
+            "enjoy",
+            "travelling",
+            "by",
+            "boat",
+            "."
+          ],
+          "answer": "I enjoy travelling by boat."
+        },
+        {
+          "tokens": [
+            "I",
+            "prefer",
+            "travelling",
+            "by",
+            "plane",
+            "."
+          ],
+          "answer": "I prefer travelling by plane."
+        },
+        {
+          "tokens": [
+            "I",
+            "like",
+            "travelling",
+            "by",
+            "bus",
+            "."
+          ],
+          "answer": "I like travelling by bus."
+        }
+      ]
+    },
+    {
+      "game_id": "u3_s2_l5_game_004",
+      "type": "picture_match",
+      "title_ar": "طابق الصورة بالكلمة",
+      "items": [
+        "plane",
+        "boat",
+        "car",
+        "train",
+        "bike",
+        "bus"
+      ]
+    }
+  ]
+}

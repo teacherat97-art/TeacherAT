@@ -1,0 +1,89 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Four",
+  "unit": "Unit 4",
+  "section": "Section Two",
+  "section_title": "Health",
+  "language": "English",
+  "design_principle": "Each lesson independently supports both the educational tool and the educational games system.",
+  "pedagogical_rule": "Preserve the textbook learning objectives, vocabulary, phonics and grammar value while creating original digital activities rather than copying the textbook tasks verbatim.",
+  "lesson_number": 4,
+  "lesson_title": "Medical Treatment",
+  "purpose": "Educational games lesson definition",
+  "learning_targets": [
+    "Match common health problems with simple textbook treatment/advice.",
+    "Understand short advice sentences related to health problems.",
+    "Use elementary problem-treatment pairs in controlled practice."
+  ],
+  "allowed_vocabulary": [
+    "toothache",
+    "stomachache",
+    "headache",
+    "sore throat",
+    "healthy food",
+    "soda",
+    "aspirin",
+    "medicine",
+    "water",
+    "sweets",
+    "brush your teeth"
+  ],
+  "allowed_language_focus": [
+    "I have a ...",
+    "Take ...",
+    "Drink ...",
+    "Don't ...",
+    "Brush your teeth after each meal."
+  ],
+  "model_language": [
+    "I have a toothache. Don't eat sweets. Brush your teeth after each meal.",
+    "I have a stomachache. Take medicine and drink water.",
+    "I have a headache. Take an aspirin and stay in bed.",
+    "I have a sore throat. Drink water."
+  ],
+  "games": [
+    {
+      "type": "problem_treatment_match",
+      "title": "Match the Treatment",
+      "instruction": "Match each textbook health problem with its classroom treatment/advice."
+    },
+    {
+      "type": "advice_choice",
+      "title": "Choose the Advice",
+      "instruction": "Choose the suitable advice from two simple options."
+    },
+    {
+      "type": "sentence_completion",
+      "title": "Complete the Treatment Sentence",
+      "instruction": "Fill the missing word in a simple advice sentence."
+    },
+    {
+      "type": "problem_sort",
+      "title": "Problem or Treatment?",
+      "instruction": "Sort cards into health problems and treatments/advice."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "picture recognition, direct matching and simple word identification",
+    "medium": "yes/no questions, sorting, true/false and sentence completion",
+    "hard": "short dialogue comprehension, word ordering and controlled problem-treatment production"
+  },
+  "generation_rules": [
+    "Stay within this lesson's learning targets and vocabulary.",
+    "Use previously learned language only as support.",
+    "Do not introduce later lessons as new content.",
+    "Create original digital activities rather than copying textbook exercises verbatim.",
+    "For phonics, keep the game usable visually without audio.",
+    "Medical content must remain at the textbook's simple educational level."
+  ],
+  "constraints": [
+    "Do not introduce core vocabulary or grammar from later lessons.",
+    "Use short, age-appropriate English for 4AP pupils.",
+    "All auto-marked activities must have a clear expected answer.",
+    "Give immediate corrective feedback for wrong answers.",
+    "Use previously learned language only as support.",
+    "Phonics activities must remain usable without audio through visual/written discrimination.",
+    "Keep medical content strictly elementary and educational; do not turn it into real-world diagnosis or treatment advice."
+  ]
+}

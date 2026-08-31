@@ -1,0 +1,281 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u3",
+  "lesson_id": "u3_l2",
+  "lesson_title_en": "My House",
+  "games": [
+    {
+      "game_id": "u3_l2_game_001",
+      "type": "house_detective",
+      "title_ar": "محقق المنزل",
+      "skill": "count_and_verify",
+      "rounds": [
+        {
+          "statement": "There are four bedrooms in the house.",
+          "answer": "Yes"
+        },
+        {
+          "statement": "There are six bedrooms in the house.",
+          "answer": "No"
+        },
+        {
+          "statement": "There is one garden in the house.",
+          "answer": "Yes"
+        },
+        {
+          "statement": "There are two bathrooms in the house.",
+          "answer": "No"
+        },
+        {
+          "statement": "There is one living room in the house.",
+          "answer": "Yes"
+        }
+      ]
+    },
+    {
+      "game_id": "u3_l2_game_002",
+      "type": "bedroom_number_match",
+      "title_ar": "لمن هذه الغرفة؟",
+      "skill": "room_identification",
+      "pairs": [
+        [
+          "grandparents' bedroom",
+          "1"
+        ],
+        [
+          "Riyad's bedroom",
+          "2"
+        ],
+        [
+          "Maria's bedroom",
+          "3"
+        ],
+        [
+          "parents' bedroom",
+          "4"
+        ]
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u3_l2_game_003",
+      "type": "next_to_or_opposite",
+      "title_ar": "بجانب أم مقابل؟",
+      "skill": "position_words",
+      "rounds": [
+        {
+          "context": "two pupils side by side",
+          "options": [
+            "next to",
+            "opposite"
+          ],
+          "answer": "next to"
+        },
+        {
+          "context": "two pupils facing each other",
+          "options": [
+            "next to",
+            "opposite"
+          ],
+          "answer": "opposite"
+        }
+      ]
+    },
+    {
+      "game_id": "u3_l2_game_004",
+      "type": "where_is_character",
+      "title_ar": "أين هو؟ أين هي؟",
+      "skill": "functional_language",
+      "rounds": [
+        {
+          "context": "girl in bedroom",
+          "question": "Where's she?",
+          "options": [
+            "She's in the bedroom.",
+            "She's in the kitchen.",
+            "He's in the bedroom."
+          ],
+          "answer": "She's in the bedroom."
+        },
+        {
+          "context": "boy in bathroom",
+          "question": "Where's he?",
+          "options": [
+            "He's in the bathroom.",
+            "He's in the bedroom.",
+            "She's in the bathroom."
+          ],
+          "answer": "He's in the bathroom."
+        },
+        {
+          "context": "girl in kitchen",
+          "question": "Where's she?",
+          "options": [
+            "She's in the kitchen.",
+            "She's in the living room.",
+            "He's in the kitchen."
+          ],
+          "answer": "She's in the kitchen."
+        }
+      ]
+    },
+    {
+      "game_id": "u3_l2_game_005",
+      "type": "room_word_builder",
+      "title_ar": "ابنِ اسم الغرفة",
+      "skill": "spelling",
+      "rounds": [
+        {
+          "letters": [
+            "d",
+            "e",
+            "b",
+            "r",
+            "o",
+            "o",
+            "m"
+          ],
+          "answer": "bedroom"
+        },
+        {
+          "letters": [
+            "t",
+            "h",
+            "a",
+            "b",
+            "r",
+            "o",
+            "o",
+            "m"
+          ],
+          "answer": "bathroom"
+        },
+        {
+          "letters": [
+            "v",
+            "i",
+            "l",
+            "i",
+            "n",
+            "g",
+            "r",
+            "o",
+            "o",
+            "m"
+          ],
+          "answer": "living room"
+        },
+        {
+          "letters": [
+            "n",
+            "i",
+            "d",
+            "i",
+            "n",
+            "g",
+            "r",
+            "o",
+            "o",
+            "m"
+          ],
+          "answer": "dining room"
+        }
+      ],
+      "shuffle_letters": true
+    },
+    {
+      "game_id": "u3_l2_game_006",
+      "type": "secret_code",
+      "title_ar": "شفرة المنزل",
+      "skill": "decoding",
+      "code": {
+        "1": "a",
+        "2": "e",
+        "3": "f",
+        "4": "h",
+        "5": "l",
+        "6": "o",
+        "7": "s",
+        "8": "t",
+        "9": "u"
+      },
+      "rounds": [
+        {
+          "code_sequence": "3518",
+          "answer": "flat"
+        },
+        {
+          "code_sequence": "46972",
+          "answer": "house"
+        }
+      ]
+    },
+    {
+      "game_id": "u3_l2_game_007",
+      "type": "listen_and_catch",
+      "title_ar": "استمع واختر",
+      "skill": "listening",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "next to",
+            "lang": "en-GB",
+            "rate": 0.78,
+            "show_play_button": true
+          },
+          "options": [
+            "next to",
+            "opposite",
+            "in"
+          ],
+          "answer": "next to"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "opposite",
+            "lang": "en-GB",
+            "rate": 0.78,
+            "show_play_button": true
+          },
+          "options": [
+            "next to",
+            "opposite",
+            "under"
+          ],
+          "answer": "opposite"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "flat",
+            "lang": "en-GB",
+            "rate": 0.78,
+            "show_play_button": true
+          },
+          "options": [
+            "flat",
+            "house",
+            "bedroom"
+          ],
+          "answer": "flat"
+        }
+      ]
+    }
+  ],
+  "game_policy": {
+    "use_only_lesson_content": true,
+    "immediate_feedback": true,
+    "shuffle": true,
+    "progressive_difficulty": true,
+    "audio_rule": "أي لعبة استماع يجب أن تحتوي زر صوت فعّال."
+  }
+}

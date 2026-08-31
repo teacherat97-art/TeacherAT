@@ -1,0 +1,90 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit": {
+    "unit_id": "u2",
+    "unit_order": 2,
+    "title_en": "Home Town – City / Village: Amenities, Directions and Signs",
+    "title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+    "section": {
+      "section_id": "u2_s1",
+      "section_order": 1,
+      "title_en": "Amenities",
+      "title_ar": "المرافق"
+    }
+  },
+  "lesson": {
+    "lesson_id": "u2_s1_l6",
+    "lesson_order_in_section": 6,
+    "lesson_order_in_unit": 6,
+    "title_en": "I Read and Understand",
+    "title_ar": "أقرأ وأفهم",
+    "source": {
+      "type": "official_textbook",
+      "verified_from_uploaded_pages": true
+    }
+  },
+  "pedagogical_note_ar": "المحتوى يعيد بناء قيمة الدرس التعليمية بدل نسخ الصفحة حرفياً.",
+  "objectives_ar": [
+    "يقرأ التلميذ فقرة قصيرة عن مسقط رأس شخص ويفهم المعلومات الأساسية.",
+    "يستخرج اسم البلد والمدينة أو البلدة والمرافق المذكورة.",
+    "يميز بين town وvillage في سياق بسيط.",
+    "يفهم ويستعمل There is / There are عند وصف المرافق.",
+    "يحدد موقع مرفق باستعمال next to.",
+    "يجيب عن أسئلة فهم مباشرة من النص."
+  ],
+  "reading_text_adapted": {
+    "title_en": "Oliver's Hometown",
+    "text_en": "Oliver is a boy from England. He lives in York. His hometown is a small town, not a village. There is a library, a bank and a school. The school is next to the library."
+  },
+  "core_language": {
+    "places": [
+      "England",
+      "York"
+    ],
+    "settlement_words": [
+      "town",
+      "village",
+      "hometown"
+    ],
+    "amenities": [
+      "library",
+      "bank",
+      "school",
+      "hotel"
+    ],
+    "structures": [
+      "He lives in ...",
+      "There is a ...",
+      "There are ...",
+      "The school is next to the library."
+    ]
+  },
+  "comprehension_targets": [
+    "Where is Oliver from?",
+    "Where does he live?",
+    "Is York a town or a village?",
+    "What amenities are there in his hometown?",
+    "Where is the school?"
+  ],
+  "tool_activities": [
+    {
+      "type": "read_and_highlight",
+      "focus": "country / hometown / amenities"
+    },
+    {
+      "type": "true_false",
+      "focus": "reading comprehension"
+    },
+    {
+      "type": "short_answer",
+      "focus": "extracting facts"
+    },
+    {
+      "type": "map_or_scene_location",
+      "focus": "next to"
+    }
+  ]
+}

@@ -1,0 +1,886 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 1,
+  "unit": {
+    "unit_id": "u1",
+    "unit_order": 1,
+    "title_en": "Me, My Family and My Friends",
+    "title_ar": "أنا، عائلتي وأصدقائي"
+  },
+  "lesson": {
+    "lesson_id": "u1_l7",
+    "lesson_order": 7,
+    "title_en": "My Family",
+    "title_ar": "عائلتي",
+    "source": {
+      "type": "official_textbook",
+      "pages": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "verified_from_uploaded_pages": true
+    }
+  },
+  "objectives_ar": [
+    "يتعرف التلميذ على أفراد العائلة الأساسيين.",
+    "يسأل عن الشخص باستعمال: Who is he? / Who is she? / Who's this man? / Who's this woman?",
+    "يجيب باستعمال: He's my ... / She's my ... / This is my ...",
+    "يميّز بين he و she ويربطهما بالشخص المناسب.",
+    "يتعرف على الكلمات: man, woman, boy, girl.",
+    "يراجع I و you مع he و she بوصفها personal pronouns كما يعرض الكتاب.",
+    "يرتب حروف كلمات أفراد العائلة ويكمل جملًا بسيطة."
+  ],
+  "core_language": {
+    "family_vocabulary": [
+      {
+        "word_en": "grandfather",
+        "alternate_en": "grandpa",
+        "meaning_ar": "الجد"
+      },
+      {
+        "word_en": "grandmother",
+        "alternate_en": "grandma",
+        "meaning_ar": "الجدة"
+      },
+      {
+        "word_en": "father",
+        "alternate_en": "dad",
+        "meaning_ar": "الأب"
+      },
+      {
+        "word_en": "mother",
+        "alternate_en": "mum",
+        "meaning_ar": "الأم"
+      },
+      {
+        "word_en": "son",
+        "meaning_ar": "الابن"
+      },
+      {
+        "word_en": "daughter",
+        "meaning_ar": "الابنة"
+      },
+      {
+        "word_en": "brother",
+        "meaning_ar": "الأخ"
+      },
+      {
+        "word_en": "sister",
+        "meaning_ar": "الأخت"
+      }
+    ],
+    "people_words": [
+      {
+        "word_en": "man",
+        "meaning_ar": "رجل"
+      },
+      {
+        "word_en": "woman",
+        "meaning_ar": "امرأة"
+      },
+      {
+        "word_en": "boy",
+        "meaning_ar": "ولد"
+      },
+      {
+        "word_en": "girl",
+        "meaning_ar": "بنت"
+      }
+    ],
+    "pronouns": [
+      {
+        "word_en": "I",
+        "meaning_ar": "أنا"
+      },
+      {
+        "word_en": "you",
+        "meaning_ar": "أنت / أنتم"
+      },
+      {
+        "word_en": "he",
+        "meaning_ar": "هو"
+      },
+      {
+        "word_en": "she",
+        "meaning_ar": "هي"
+      }
+    ],
+    "questions": [
+      "Who's this woman?",
+      "Who's this man?",
+      "Who's this girl?",
+      "Who is he?",
+      "Who is she?"
+    ],
+    "answer_patterns": [
+      "This is my mother.",
+      "He's my father.",
+      "She's my sister.",
+      "He's my brother.",
+      "She's my mother."
+    ],
+    "book_note_en": "The words I, you, he and she are called personal pronouns."
+  },
+  "audio_items": [
+    {
+      "id": "u1_l7_audio_001",
+      "text_en": "grandfather",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "grandfather",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l7_audio_002",
+      "text_en": "grandmother",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "grandmother",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l7_audio_003",
+      "text_en": "father",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "father",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l7_audio_004",
+      "text_en": "mother",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "mother",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l7_audio_005",
+      "text_en": "son",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "son",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l7_audio_006",
+      "text_en": "daughter",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "daughter",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l7_audio_007",
+      "text_en": "brother",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "brother",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l7_audio_008",
+      "text_en": "sister",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "sister",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l7_audio_009",
+      "text_en": "man",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "man",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l7_audio_010",
+      "text_en": "woman",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "woman",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l7_audio_011",
+      "text_en": "boy",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "boy",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l7_audio_012",
+      "text_en": "girl",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "girl",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l7_audio_013",
+      "text_en": "Who is he?",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Who is he?",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l7_audio_014",
+      "text_en": "Who is she?",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Who is she?",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l7_audio_015",
+      "text_en": "He's my father.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "He's my father.",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l7_audio_016",
+      "text_en": "She's my mother.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "She's my mother.",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "u1_l7_dialogue_001",
+      "turns": [
+        {
+          "speaker": "Ahmed",
+          "text_en": "Who's this woman?"
+        },
+        {
+          "speaker": "Omar",
+          "text_en": "This is my mother."
+        },
+        {
+          "speaker": "Ahmed",
+          "text_en": "Who's this man?"
+        },
+        {
+          "speaker": "Omar",
+          "text_en": "He's my father."
+        },
+        {
+          "speaker": "Ahmed",
+          "text_en": "Who's this girl?"
+        },
+        {
+          "speaker": "Omar",
+          "text_en": "She is my sister."
+        },
+        {
+          "speaker": "Ahmed",
+          "text_en": "This boy?"
+        },
+        {
+          "speaker": "Omar",
+          "text_en": "He's my brother."
+        }
+      ]
+    }
+  ],
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "learn",
+      "title_ar": "تعلّم أفراد العائلة",
+      "show_audio_button": true
+    },
+    {
+      "stage": 2,
+      "type": "people_words",
+      "title_ar": "man / woman / boy / girl"
+    },
+    {
+      "stage": 3,
+      "type": "pronouns",
+      "title_ar": "I / you / he / she"
+    },
+    {
+      "stage": 4,
+      "type": "dialogue",
+      "title_ar": "من هذا؟ من هذه؟",
+      "audio_required": true
+    },
+    {
+      "stage": 5,
+      "type": "practice",
+      "title_ar": "تدرّب"
+    },
+    {
+      "stage": 6,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "u1_l7_mcq_001",
+        "question_ar": "ما معنى father؟",
+        "options": [
+          "الأب",
+          "الأم",
+          "الأخ"
+        ],
+        "answer": "الأب",
+        "points": 1
+      },
+      {
+        "id": "u1_l7_mcq_002",
+        "question_ar": "ما معنى sister؟",
+        "options": [
+          "الأخت",
+          "الجدة",
+          "الابنة"
+        ],
+        "answer": "الأخت",
+        "points": 1
+      },
+      {
+        "id": "u1_l7_mcq_003",
+        "question_ar": "أي ضمير نستعمل للرجل أو الولد؟",
+        "options": [
+          "he",
+          "she",
+          "I"
+        ],
+        "answer": "he",
+        "points": 1
+      },
+      {
+        "id": "u1_l7_mcq_004",
+        "question_ar": "أي ضمير نستعمل للمرأة أو البنت؟",
+        "options": [
+          "she",
+          "he",
+          "you"
+        ],
+        "answer": "she",
+        "points": 1
+      },
+      {
+        "id": "u1_l7_mcq_005",
+        "question_ar": "اختر الإجابة المناسبة: Who is he?",
+        "options": [
+          "He's my father.",
+          "She's my mother.",
+          "I'm 8."
+        ],
+        "answer": "He's my father.",
+        "points": 1
+      },
+      {
+        "id": "u1_l7_mcq_006",
+        "question_ar": "اختر الإجابة المناسبة: Who is she?",
+        "options": [
+          "She's my mother.",
+          "He's my brother.",
+          "I'm fine."
+        ],
+        "answer": "She's my mother.",
+        "points": 1
+      }
+    ],
+    "matching": [
+      {
+        "id": "u1_l7_match_001",
+        "instruction_ar": "طابق فرد العائلة بمعناه.",
+        "interaction": "two_column_click_match",
+        "left": [
+          {
+            "id": "f_father",
+            "text": "father"
+          },
+          {
+            "id": "f_mother",
+            "text": "mother"
+          },
+          {
+            "id": "f_brother",
+            "text": "brother"
+          },
+          {
+            "id": "f_sister",
+            "text": "sister"
+          },
+          {
+            "id": "f_grandfather",
+            "text": "grandfather"
+          },
+          {
+            "id": "f_grandmother",
+            "text": "grandmother"
+          }
+        ],
+        "right": [
+          {
+            "id": "m_father",
+            "text": "الأب"
+          },
+          {
+            "id": "m_mother",
+            "text": "الأم"
+          },
+          {
+            "id": "m_brother",
+            "text": "الأخ"
+          },
+          {
+            "id": "m_sister",
+            "text": "الأخت"
+          },
+          {
+            "id": "m_grandfather",
+            "text": "الجد"
+          },
+          {
+            "id": "m_grandmother",
+            "text": "الجدة"
+          }
+        ],
+        "pairs": [
+          {
+            "left_id": "f_father",
+            "right_id": "m_father"
+          },
+          {
+            "left_id": "f_mother",
+            "right_id": "m_mother"
+          },
+          {
+            "left_id": "f_brother",
+            "right_id": "m_brother"
+          },
+          {
+            "left_id": "f_sister",
+            "right_id": "m_sister"
+          },
+          {
+            "left_id": "f_grandfather",
+            "right_id": "m_grandfather"
+          },
+          {
+            "left_id": "f_grandmother",
+            "right_id": "m_grandmother"
+          }
+        ],
+        "shuffle_right": true,
+        "draw_lines": true,
+        "lock_correct_pair": true
+      },
+      {
+        "id": "u1_l7_match_002",
+        "instruction_ar": "طابق الشخص بالضمير المناسب.",
+        "interaction": "two_column_click_match",
+        "left": [
+          {
+            "id": "p_man",
+            "text": "man"
+          },
+          {
+            "id": "p_woman",
+            "text": "woman"
+          },
+          {
+            "id": "p_boy",
+            "text": "boy"
+          },
+          {
+            "id": "p_girl",
+            "text": "girl"
+          }
+        ],
+        "right": [
+          {
+            "id": "pr_he1",
+            "text": "he"
+          },
+          {
+            "id": "pr_she1",
+            "text": "she"
+          },
+          {
+            "id": "pr_he2",
+            "text": "he"
+          },
+          {
+            "id": "pr_she2",
+            "text": "she"
+          }
+        ],
+        "pairs": [
+          {
+            "left_id": "p_man",
+            "right_id": "pr_he1"
+          },
+          {
+            "left_id": "p_woman",
+            "right_id": "pr_she1"
+          },
+          {
+            "left_id": "p_boy",
+            "right_id": "pr_he2"
+          },
+          {
+            "left_id": "p_girl",
+            "right_id": "pr_she2"
+          }
+        ],
+        "shuffle_right": true,
+        "draw_lines": true,
+        "lock_correct_pair": true,
+        "note_ar": "تُعرض نسختان مستقلتان من he ونسختان من she حتى تكون المطابقة غير ملتبسة."
+      }
+    ],
+    "letter_order": [
+      {
+        "id": "u1_l7_letters_001",
+        "instruction_ar": "رتب الحروف لتكوين الكلمة.",
+        "letters": [
+          "m",
+          "o",
+          "g",
+          "a",
+          "t",
+          "h",
+          "r",
+          "r",
+          "e",
+          "n",
+          "d"
+        ],
+        "answer": "grandmother",
+        "points": 1
+      },
+      {
+        "id": "u1_l7_letters_002",
+        "instruction_ar": "رتب الحروف لتكوين الكلمة.",
+        "letters": [
+          "t",
+          "f",
+          "a",
+          "h",
+          "e",
+          "r"
+        ],
+        "answer": "father",
+        "points": 1
+      },
+      {
+        "id": "u1_l7_letters_003",
+        "instruction_ar": "رتب الحروف لتكوين الكلمة.",
+        "letters": [
+          "s",
+          "t",
+          "e",
+          "r",
+          "i",
+          "s"
+        ],
+        "answer": "sister",
+        "points": 1
+      },
+      {
+        "id": "u1_l7_letters_004",
+        "instruction_ar": "رتب الحروف لتكوين الكلمة.",
+        "letters": [
+          "r",
+          "r",
+          "h",
+          "t",
+          "b",
+          "e",
+          "o"
+        ],
+        "answer": "brother",
+        "points": 1
+      },
+      {
+        "id": "u1_l7_letters_005",
+        "instruction_ar": "رتب الحروف لتكوين الكلمة.",
+        "letters": [
+          "t",
+          "m",
+          "o",
+          "e",
+          "h",
+          "r"
+        ],
+        "answer": "mother",
+        "points": 1
+      },
+      {
+        "id": "u1_l7_letters_006",
+        "instruction_ar": "رتب الحروف لتكوين الكلمة.",
+        "letters": [
+          "f",
+          "a",
+          "g",
+          "a",
+          "t",
+          "h",
+          "r",
+          "r",
+          "e",
+          "n",
+          "d"
+        ],
+        "answer": "grandfather",
+        "points": 1
+      }
+    ],
+    "fill_blanks": [
+      {
+        "id": "u1_l7_fill_001",
+        "instruction_ar": "أكمل بالضمير المناسب.",
+        "sentence_en": "Who is he? ___'s my grandpa.",
+        "answer": "He",
+        "accepted_answers": [
+          "He",
+          "he"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u1_l7_fill_002",
+        "instruction_ar": "أكمل بالضمير المناسب.",
+        "sentence_en": "How old are you? ___'m 10.",
+        "answer": "I",
+        "accepted_answers": [
+          "I"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u1_l7_fill_003",
+        "instruction_ar": "أكمل بالضمير المناسب.",
+        "sentence_en": "How old is she? ___'s 5.",
+        "answer": "She",
+        "accepted_answers": [
+          "She",
+          "she"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u1_l7_fill_004",
+        "instruction_ar": "أكمل بالضمير المناسب.",
+        "sentence_en": "Who is he? ___'s my dad.",
+        "answer": "He",
+        "accepted_answers": [
+          "He",
+          "he"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u1_l7_fill_005",
+        "instruction_ar": "أكمل بالضمير المناسب.",
+        "sentence_en": "Who is she? ___'s my mum.",
+        "answer": "She",
+        "accepted_answers": [
+          "She",
+          "she"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u1_l7_fill_006",
+        "instruction_ar": "أكمل بالضمير المناسب.",
+        "sentence_en": "How old are ___? I'm 5.",
+        "answer": "you",
+        "accepted_answers": [
+          "you",
+          "You"
+        ],
+        "points": 1
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "u1_l7_listen_001",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر فرد العائلة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "father",
+          "lang": "en-US",
+          "rate": 0.84,
+          "show_play_button": true
+        },
+        "options": [
+          "father",
+          "mother",
+          "brother"
+        ],
+        "answer": "father",
+        "points": 1
+      },
+      {
+        "id": "u1_l7_listen_002",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر فرد العائلة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "grandmother",
+          "lang": "en-US",
+          "rate": 0.84,
+          "show_play_button": true
+        },
+        "options": [
+          "grandfather",
+          "grandmother",
+          "sister"
+        ],
+        "answer": "grandmother",
+        "points": 1
+      },
+      {
+        "id": "u1_l7_listen_003",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر الجملة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Who is she?",
+          "lang": "en-US",
+          "rate": 0.84,
+          "show_play_button": true
+        },
+        "options": [
+          "Who is she?",
+          "Who is he?",
+          "How old are you?"
+        ],
+        "answer": "Who is she?",
+        "points": 1
+      },
+      {
+        "id": "u1_l7_listen_004",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر الجملة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "He's my brother.",
+          "lang": "en-US",
+          "rate": 0.84,
+          "show_play_button": true
+        },
+        "options": [
+          "He's my brother.",
+          "She's my sister.",
+          "He's my father."
+        ],
+        "answer": "He's my brother.",
+        "points": 1
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u1_l7_quiz_001",
+    "title_ar": "اختبر نفسك – My Family",
+    "question_count": 10,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "sources": [
+      "multiple_choice",
+      "matching",
+      "letter_order",
+      "fill_blanks",
+      "listen_and_choose"
+    ],
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "audio_policy": {
+    "enabled": true,
+    "rule": "أي نشاط استماع يجب أن يحتوي زر تشغيل صوت فعّال.",
+    "fallback": "browser_tts",
+    "lang": "en-US",
+    "allow_replay": true
+  },
+  "curriculum_guard": {
+    "note_ar": "حُفظت مفردات وتراكيب الكتاب كما هي، والإثراء يقتصر على التدريب على نفس الأهداف دون إدخال قواعد إضافية متقدمة."
+  }
+}

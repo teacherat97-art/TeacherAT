@@ -1,0 +1,78 @@
+{
+  "grade": "4AP",
+  "sequence": "Sequence One: Family and Friends",
+  "unit": "Unit 1",
+  "section": "Section One: Family",
+  "language": "English",
+  "project": "TeacherAT",
+  "design_principle": "Each lesson file is self-contained and usable independently by the educational tool or educational games engine.",
+  "lesson_number": 7,
+  "lesson_title": "A / An with Occupations",
+  "source_label": "Lesson Seven",
+  "purpose": "Educational games content definition",
+  "learning_targets": [
+    "Use a before a singular job noun beginning with a consonant sound.",
+    "Use an before a singular job noun beginning with a vowel sound.",
+    "Classify occupation nouns according to a/an.",
+    "Read and produce short nominal sentences about jobs."
+  ],
+  "allowed_vocabulary": [
+    "miner",
+    "teacher",
+    "astronaut",
+    "athlete",
+    "dentist",
+    "cook",
+    "architect"
+  ],
+  "allowed_language_patterns": [
+    "a + consonant sound",
+    "an + vowel sound",
+    "a miner",
+    "a teacher",
+    "a dentist",
+    "a cook",
+    "an astronaut",
+    "an athlete",
+    "an architect"
+  ],
+  "games": [
+    {
+      "type": "a_an_sort",
+      "title": "A or An?",
+      "instruction": "Put each occupation under a or an.",
+      "skill": "grammar"
+    },
+    {
+      "type": "multiple_choice",
+      "title": "Choose the Article",
+      "instruction": "Choose a or an to complete the phrase.",
+      "skill": "grammar"
+    },
+    {
+      "type": "sentence_builder",
+      "title": "Build the Sentence",
+      "instruction": "Build a sentence such as He is a teacher / She is an architect.",
+      "skill": "sentence formation"
+    },
+    {
+      "type": "speed_round",
+      "title": "Article Race",
+      "instruction": "Answer quickly: a or an?",
+      "skill": "automaticity"
+    }
+  ],
+  "question_generation_rules": [
+    "Generate questions only from the lesson's declared vocabulary and language focus.",
+    "Use one clear correct answer unless the game type explicitly supports multiple answers.",
+    "Keep distractors plausible but unambiguous.",
+    "Avoid introducing vocabulary or grammar from later lessons.",
+    "Rotate names and contexts while preserving the same learning target.",
+    "Provide immediate corrective feedback after wrong answers."
+  ],
+  "difficulty_levels": {
+    "easy": "picture/word recognition and direct matching",
+    "medium": "short sentence completion and categorisation",
+    "hard": "sentence building, error correction, or short contextual clues"
+  }
+}

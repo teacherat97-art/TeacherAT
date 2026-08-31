@@ -1,0 +1,228 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u1",
+  "lesson_id": "u1_l9",
+  "lesson_title_en": "My Phonics",
+  "focus": "short i /ɪ/",
+  "games": [
+    {
+      "game_id": "u1_l9_game_001",
+      "type": "sound_hunt",
+      "title_ar": "اصطد حرف i",
+      "skill": "letter_sound_recognition",
+      "target_letter": "i",
+      "rounds": [
+        {
+          "word": "six",
+          "answer_positions": [
+            1
+          ]
+        },
+        {
+          "word": "listen",
+          "answer_positions": [
+            1
+          ]
+        },
+        {
+          "word": "sister",
+          "answer_positions": [
+            1
+          ]
+        },
+        {
+          "word": "English",
+          "answer_positions": [
+            4
+          ]
+        }
+      ],
+      "case_insensitive": true
+    },
+    {
+      "game_id": "u1_l9_game_002",
+      "type": "missing_letter",
+      "title_ar": "أكمل حرف i",
+      "skill": "word_completion",
+      "rounds": [
+        {
+          "prompt": "s_x",
+          "answer": "i",
+          "result": "six"
+        },
+        {
+          "prompt": "l_sten",
+          "answer": "i",
+          "result": "listen"
+        },
+        {
+          "prompt": "s_ster",
+          "answer": "i",
+          "result": "sister"
+        },
+        {
+          "prompt": "Engl_sh",
+          "answer": "i",
+          "result": "English"
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l9_game_003",
+      "type": "listen_and_catch",
+      "title_ar": "استمع والتقط الكلمة",
+      "skill": "phonemic_listening",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "six",
+            "lang": "en-US",
+            "rate": 0.7,
+            "show_play_button": true
+          },
+          "options": [
+            "six",
+            "listen",
+            "sister",
+            "English"
+          ],
+          "answer": "six"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "listen",
+            "lang": "en-US",
+            "rate": 0.7,
+            "show_play_button": true
+          },
+          "options": [
+            "six",
+            "listen",
+            "sister",
+            "English"
+          ],
+          "answer": "listen"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "sister",
+            "lang": "en-US",
+            "rate": 0.7,
+            "show_play_button": true
+          },
+          "options": [
+            "six",
+            "listen",
+            "sister",
+            "English"
+          ],
+          "answer": "sister"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "English",
+            "lang": "en-US",
+            "rate": 0.7,
+            "show_play_button": true
+          },
+          "options": [
+            "six",
+            "listen",
+            "sister",
+            "English"
+          ],
+          "answer": "English"
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l9_game_004",
+      "type": "word_memory",
+      "title_ar": "ذاكرة الكلمات",
+      "skill": "word_recognition",
+      "pairs": [
+        {
+          "left": "six",
+          "right": "s-i-x"
+        },
+        {
+          "left": "listen",
+          "right": "l-i-s-t-e-n"
+        },
+        {
+          "left": "sister",
+          "right": "s-i-s-t-e-r"
+        },
+        {
+          "left": "English",
+          "right": "E-n-g-l-i-s-h"
+        }
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u1_l9_game_005",
+      "type": "rapid_choice",
+      "title_ar": "اختيار سريع",
+      "skill": "visual_discrimination",
+      "rounds": [
+        {
+          "prompt": "s_x",
+          "options": [
+            "i",
+            "e",
+            "a"
+          ],
+          "answer": "i"
+        },
+        {
+          "prompt": "l_sten",
+          "options": [
+            "i",
+            "o",
+            "u"
+          ],
+          "answer": "i"
+        },
+        {
+          "prompt": "s_ster",
+          "options": [
+            "e",
+            "i",
+            "a"
+          ],
+          "answer": "i"
+        },
+        {
+          "prompt": "Engl_sh",
+          "options": [
+            "i",
+            "e",
+            "o"
+          ],
+          "answer": "i"
+        }
+      ]
+    }
+  ],
+  "game_policy": {
+    "use_only_lesson_content": true,
+    "target_sound_only": "/ɪ/",
+    "immediate_feedback": true,
+    "shuffle": true,
+    "progressive_difficulty": true,
+    "audio_rule": "كل لعبة استماع تحتوي زر صوت فعّال وقابل لإعادة التشغيل."
+  }
+}

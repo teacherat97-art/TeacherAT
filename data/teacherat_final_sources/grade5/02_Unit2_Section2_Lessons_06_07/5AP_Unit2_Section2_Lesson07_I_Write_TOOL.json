@@ -1,0 +1,77 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit_id": "u2",
+  "unit_order": 2,
+  "unit_title_en": "Home Town – City / Village: Amenities, Directions and Signs",
+  "unit_title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+  "section_id": "u2_s2",
+  "section_order": 2,
+  "section_title_en": "Directions and Signs",
+  "section_title_ar": "الاتجاهات والإشارات",
+  "lesson_id": "u2_s2_l7",
+  "lesson_order_in_section": 7,
+  "lesson_title_en": "I Write",
+  "lesson_focus_en": "Independent short paragraph: showing the way to a destination",
+  "lesson_focus_ar": "كتابة مستقلة قصيرة: وصف الطريق إلى وجهة",
+  "source_note_ar": "في الصفحة يظهر الرقم 6 مرة أخرى بالخطأ؛ يعامل هذا الدرس على أنه الدرس 7 والأخير في Section Two.",
+  "objectives_ar": [
+    "يكتب التلميذ فقرة قصيرة مستقلة لشرح الطريق إلى مكان محدد.",
+    "يحوّل بيانات الجدول إلى نص مترابط بدل جمل منفصلة فقط.",
+    "يوظف go straight ahead و turn left بترتيب صحيح.",
+    "يوظف opposite لتحديد الموقع النهائي.",
+    "يستعمل علامات الترقيم والحرف الكبير في بداية الجملة.",
+    "يراجع كتابة أسماء المرافق والاتجاهات التي دُرست في Section Two."
+  ],
+  "core_language": {
+    "destination": "hotel",
+    "route": [
+      "go straight ahead",
+      "turn left",
+      "opposite the post office"
+    ],
+    "model_paragraph": "Excuse me. To go to the hotel, go straight ahead. Then turn left. The hotel is opposite the post office.",
+    "vocabulary_review": [
+      "hotel",
+      "post office",
+      "go straight ahead",
+      "turn left",
+      "opposite"
+    ]
+  },
+  "writing_skill": {
+    "stage": "independent",
+    "expected_output": "3-4 sentence paragraph",
+    "success_criteria": [
+      "mentions the destination",
+      "gives route steps in order",
+      "uses a correct location expression",
+      "starts sentences with capital letters",
+      "uses full stops correctly"
+    ]
+  },
+  "tool_activities": [
+    {
+      "type": "planning_table",
+      "focus": "destination + ordered route"
+    },
+    {
+      "type": "paragraph_scaffold",
+      "focus": "first / then / final location"
+    },
+    {
+      "type": "independent_writing",
+      "focus": "short paragraph"
+    },
+    {
+      "type": "self_check",
+      "focus": "capitalization, punctuation, route order"
+    },
+    {
+      "type": "section_review",
+      "focus": "directions and amenities"
+    }
+  ]
+}

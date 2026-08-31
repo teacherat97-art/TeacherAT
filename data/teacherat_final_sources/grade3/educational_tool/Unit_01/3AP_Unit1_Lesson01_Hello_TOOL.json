@@ -1,0 +1,325 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 1,
+  "unit": {
+    "unit_id": "u1",
+    "unit_order": 1,
+    "title_en": "Me, My Family and My Friends",
+    "title_ar": "أنا، عائلتي وأصدقائي"
+  },
+  "lesson": {
+    "lesson_id": "u1_l1",
+    "lesson_order": 1,
+    "title_en": "Hello!",
+    "title_ar": "مرحبًا!",
+    "source": {
+      "type": "official_textbook",
+      "pages": [
+        11,
+        12
+      ]
+    }
+  },
+  "objectives_ar": [
+    "يفهم التلميذ استعمال Hello للتحية.",
+    "يستعمل Hello في بداية تواصل قصير.",
+    "يقدّم نفسه بالنمط: Hello, I'm ...",
+    "يفهم نموذج تقديم المعلمة لنفسها كما ورد في الكتاب."
+  ],
+  "core_language": {
+    "vocabulary": [
+      {
+        "id": "u1_l1_vocab_001",
+        "word_en": "Hello",
+        "meaning_ar": "مرحبًا",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Hello",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        }
+      }
+    ],
+    "structures": [
+      {
+        "id": "u1_l1_str_001",
+        "sentence_en": "Hello, I'm Miss Sara.",
+        "meaning_ar": "مرحبًا، أنا الآنسة سارة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Hello, I'm Miss Sara.",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        }
+      },
+      {
+        "id": "u1_l1_str_002",
+        "sentence_en": "I'm your teacher of English.",
+        "meaning_ar": "أنا معلمتك للغة الإنجليزية.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "I'm your teacher of English.",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        }
+      },
+      {
+        "id": "u1_l1_str_003",
+        "sentence_en": "Hello, Miss Sara.",
+        "meaning_ar": "مرحبًا، آنسة سارة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Hello, Miss Sara.",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        }
+      },
+      {
+        "id": "u1_l1_str_004",
+        "sentence_en": "Hello, I'm Lina.",
+        "meaning_ar": "مرحبًا، أنا لينا.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Hello, I'm Lina.",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        }
+      },
+      {
+        "id": "u1_l1_str_005",
+        "sentence_en": "Hello, I'm Maria.",
+        "meaning_ar": "مرحبًا، أنا ماريا.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Hello, I'm Maria.",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        }
+      }
+    ]
+  },
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "learn",
+      "title_ar": "تعلّم",
+      "items": [
+        "u1_l1_vocab_001",
+        "u1_l1_str_001",
+        "u1_l1_str_003"
+      ]
+    },
+    {
+      "stage": 2,
+      "type": "listen_repeat",
+      "title_ar": "استمع وردّد",
+      "audio_required": true,
+      "items": [
+        "u1_l1_str_004",
+        "u1_l1_str_005"
+      ]
+    },
+    {
+      "stage": 3,
+      "type": "practice",
+      "title_ar": "تدرّب"
+    },
+    {
+      "stage": 4,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "u1_l1_mcq_001",
+        "instruction_ar": "اختر التحية الصحيحة.",
+        "question_ar": "كيف نقول «مرحبًا» بالإنجليزية؟",
+        "options": [
+          "Hello",
+          "Goodbye",
+          "Thank you"
+        ],
+        "answer": "Hello",
+        "points": 1
+      },
+      {
+        "id": "u1_l1_mcq_002",
+        "instruction_ar": "اختر الجملة الصحيحة.",
+        "question_ar": "كيف تقدم لينا نفسها؟",
+        "options": [
+          "Hello, I'm Lina.",
+          "Hello, I'm Maria.",
+          "Hello, Miss Sara."
+        ],
+        "answer": "Hello, I'm Lina.",
+        "points": 1
+      },
+      {
+        "id": "u1_l1_mcq_003",
+        "instruction_ar": "اختر الجملة الصحيحة.",
+        "question_ar": "أي جملة تقولها المعلمة في الكتاب؟",
+        "options": [
+          "I'm your teacher of English.",
+          "I'm your friend.",
+          "I'm eight."
+        ],
+        "answer": "I'm your teacher of English.",
+        "points": 1
+      }
+    ],
+    "matching": [
+      {
+        "id": "u1_l1_match_001",
+        "instruction_ar": "طابق كل شخصية بالجملة التي تقولها.",
+        "interaction": "two_column_click_match",
+        "left": [
+          {
+            "id": "person_sara",
+            "text": "Miss Sara"
+          },
+          {
+            "id": "person_lina",
+            "text": "Lina"
+          },
+          {
+            "id": "person_maria",
+            "text": "Maria"
+          }
+        ],
+        "right": [
+          {
+            "id": "line_sara",
+            "text": "Hello, I'm Miss Sara."
+          },
+          {
+            "id": "line_lina",
+            "text": "Hello, I'm Lina."
+          },
+          {
+            "id": "line_maria",
+            "text": "Hello, I'm Maria."
+          }
+        ],
+        "pairs": [
+          {
+            "left_id": "person_sara",
+            "right_id": "line_sara"
+          },
+          {
+            "left_id": "person_lina",
+            "right_id": "line_lina"
+          },
+          {
+            "left_id": "person_maria",
+            "right_id": "line_maria"
+          }
+        ],
+        "shuffle_right": true,
+        "draw_lines": true,
+        "lock_correct_pair": true
+      }
+    ],
+    "fill_blanks": [
+      {
+        "id": "u1_l1_fill_001",
+        "instruction_ar": "أكمل الجملة.",
+        "sentence_en": "Hello, I'm ____.",
+        "answer": "Lina",
+        "accepted_answers": [
+          "Lina",
+          "lina"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u1_l1_fill_002",
+        "instruction_ar": "أكمل الجملة.",
+        "sentence_en": "Hello, I'm ____.",
+        "answer": "Maria",
+        "accepted_answers": [
+          "Maria",
+          "maria"
+        ],
+        "points": 1
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "u1_l1_listen_001",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر الجملة التي سمعتها.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Hello, I'm Lina.",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "Hello, I'm Lina.",
+          "Hello, I'm Maria.",
+          "Hello, Miss Sara."
+        ],
+        "answer": "Hello, I'm Lina.",
+        "points": 1
+      },
+      {
+        "id": "u1_l1_listen_002",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر الجملة التي سمعتها.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Hello, I'm Maria.",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "Hello, I'm Maria.",
+          "Hello, I'm Lina.",
+          "Hello, Miss Sara."
+        ],
+        "answer": "Hello, I'm Maria.",
+        "points": 1
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u1_l1_quiz_001",
+    "title_ar": "اختبر نفسك – Hello!",
+    "question_count": 6,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "sources": [
+      "multiple_choice",
+      "fill_blanks",
+      "listen_and_choose"
+    ],
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "audio_policy": {
+    "enabled": true,
+    "rule": "أي نشاط يطلب الاستماع يجب أن يعرض زر تشغيل صوت فعّال.",
+    "fallback": "browser_tts",
+    "lang": "en-US",
+    "allow_replay": true
+  }
+}

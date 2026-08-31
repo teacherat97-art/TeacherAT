@@ -1,0 +1,550 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 3,
+  "unit": {
+    "unit_id": "u5",
+    "unit_order": 5,
+    "title_en": "My Pets",
+    "title_ar": "حيواناتي الأليفة"
+  },
+  "lesson": {
+    "lesson_id": "u5_l2",
+    "lesson_order": 2,
+    "title_en": "I Have Got a Pet",
+    "title_ar": "لدي حيوان أليف",
+    "source": {
+      "type": "official_textbook",
+      "verified_from_uploaded_pages": true,
+      "pages": [
+        67,
+        68,
+        69
+      ]
+    }
+  },
+  "objectives_ar": [
+    "يسأل التلميذ: Have you got a pet?",
+    "يجيب: Yes, I have. / No, I have not.",
+    "يستعمل have got مع I / you / we / they.",
+    "يستعمل has got مع he / she / it والأسماء المفردة.",
+    "يسأل عن الحيوان وصفاته: What is it? / What colour is it?",
+    "يستعمل مفردات أجزاء الحيوان: fin, tail, bill.",
+    "يصف الحيوان باستعمال: big, small, long, short والألوان.",
+    "يميز بين have got / has got و am / is في الجمل البسيطة."
+  ],
+  "core_language": {
+    "questions_answers": [
+      {
+        "q": "Have you got a pet?",
+        "a": [
+          "Yes, I have.",
+          "No, I have not."
+        ],
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Have you got a pet?",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        }
+      },
+      {
+        "q": "What is it?",
+        "a": [
+          "It's a cat.",
+          "It's a dog.",
+          "It's a rabbit.",
+          "It's a goldfish.",
+          "It's a canary."
+        ],
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "What is it?",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        }
+      },
+      {
+        "q": "What colour is it?",
+        "a": [
+          "It's white.",
+          "It's brown.",
+          "It's black.",
+          "It's yellow."
+        ],
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "What colour is it?",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        }
+      }
+    ],
+    "have_got": {
+      "I": "have got",
+      "you": "have got",
+      "we": "have got",
+      "they": "have got",
+      "he": "has got",
+      "she": "has got",
+      "it": "has got"
+    },
+    "short_forms": {
+      "I have": "I've",
+      "you have": "you've",
+      "he has": "he's",
+      "she has": "she's",
+      "it has": "it's",
+      "we have": "we've",
+      "they have": "they've"
+    }
+  },
+  "vocabulary": {
+    "animal_parts": [
+      {
+        "word": "fin",
+        "ar": "زعنفة",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "fin",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        }
+      },
+      {
+        "word": "tail",
+        "ar": "ذيل",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "tail",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        }
+      },
+      {
+        "word": "bill",
+        "ar": "منقار",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "bill",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        }
+      }
+    ],
+    "describing_words": [
+      {
+        "word": "small",
+        "ar": "صغير",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "small",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        }
+      },
+      {
+        "word": "big",
+        "ar": "كبير",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "big",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        }
+      },
+      {
+        "word": "long",
+        "ar": "طويل",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "long",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        }
+      },
+      {
+        "word": "short",
+        "ar": "قصير",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "short",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        }
+      },
+      {
+        "word": "brown",
+        "ar": "بني",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "brown",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        }
+      },
+      {
+        "word": "white",
+        "ar": "أبيض",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "white",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        }
+      }
+    ]
+  },
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "dialogue",
+      "title_ar": "استمع إلى الحوار",
+      "audio_required": true
+    },
+    {
+      "stage": 2,
+      "type": "picture_word_match",
+      "title_ar": "طابق أجزاء الحيوان"
+    },
+    {
+      "stage": 3,
+      "type": "fill_blank",
+      "title_ar": "أكمل الجمل"
+    },
+    {
+      "stage": 4,
+      "type": "question_answer_match",
+      "title_ar": "طابق السؤال بالإجابة"
+    },
+    {
+      "stage": 5,
+      "type": "grammar_choice",
+      "title_ar": "اختر have got / has got / am / is"
+    },
+    {
+      "stage": 6,
+      "type": "picture_true_false_correction",
+      "title_ar": "انظر وصحح"
+    },
+    {
+      "stage": 7,
+      "type": "complete_text",
+      "title_ar": "أكمل النص"
+    },
+    {
+      "stage": 8,
+      "type": "listen_choose",
+      "title_ar": "استمع واختر",
+      "audio_required": true
+    },
+    {
+      "stage": 9,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "parts_match": {
+      "interaction": "two_column_click_match",
+      "left": [
+        "fin",
+        "tail",
+        "bill"
+      ],
+      "right": [
+        "picture:tail",
+        "picture:bill",
+        "picture:fin"
+      ],
+      "answers": {
+        "fin": "picture:fin",
+        "tail": "picture:tail",
+        "bill": "picture:bill"
+      },
+      "shuffle_right": true,
+      "draw_lines": true,
+      "lock_correct_pair": true
+    },
+    "complete_sentences": [
+      {
+        "text": "A canary has got a short ____.",
+        "options": [
+          "tail",
+          "bill",
+          "small",
+          "long"
+        ],
+        "answer": "bill"
+      },
+      {
+        "text": "A rabbit has got a short ____.",
+        "options": [
+          "tail",
+          "bill",
+          "small",
+          "long"
+        ],
+        "answer": "tail"
+      },
+      {
+        "text": "A cat has a ____ tail.",
+        "options": [
+          "tail",
+          "small",
+          "long",
+          "bill"
+        ],
+        "answer": "long"
+      },
+      {
+        "text": "A goldfish is ____.",
+        "options": [
+          "tail",
+          "small",
+          "long",
+          "bill"
+        ],
+        "answer": "small"
+      }
+    ],
+    "qa_match": [
+      {
+        "question": "Have you got a pet?",
+        "answer": "Yes, I have a pet."
+      },
+      {
+        "question": "Has the rabbit got a long tail?",
+        "answer": "No, it has not."
+      },
+      {
+        "question": "Has the goldfish got a fin?",
+        "answer": "Yes, it has."
+      },
+      {
+        "question": "Have you got a big dog?",
+        "answer": "No, I have not."
+      }
+    ],
+    "grammar_choice": [
+      {
+        "sentence": "I (have got / am) a pet.",
+        "answer": "have got"
+      },
+      {
+        "sentence": "Wassim (has got / is) 10.",
+        "answer": "is"
+      },
+      {
+        "sentence": "Lina (have got / has got) a cat.",
+        "answer": "has got"
+      },
+      {
+        "sentence": "A rabbit (has got / is) a short tail.",
+        "answer": "has got"
+      },
+      {
+        "sentence": "A snake (have got / is) long.",
+        "answer": "is"
+      },
+      {
+        "sentence": "Riyad (has got / have got) a small dog.",
+        "answer": "has got"
+      }
+    ],
+    "picture_correction": [
+      {
+        "statement": "Aissem has got a cat.",
+        "picture": "boy_with_dog",
+        "answer": "No, he has not. He has a dog."
+      },
+      {
+        "statement": "Aissem has a small dog.",
+        "picture": "boy_with_small_dog",
+        "answer": "Yes, he has."
+      },
+      {
+        "statement": "The dog has got a long tail.",
+        "picture": "dog_short_tail",
+        "answer": "No, it has not. It has a short tail."
+      },
+      {
+        "statement": "The dog is brown.",
+        "picture": "brown_dog",
+        "answer": "Yes, it is."
+      }
+    ],
+    "complete_text": {
+      "word_bank": [
+        "has got",
+        "have got",
+        "am",
+        "am",
+        "brown"
+      ],
+      "text": "Hello, I ____ Ilef. I ____ 10. I ____ a small cat. My cat is ____. It ____ a long tail.",
+      "answers": [
+        "am",
+        "am",
+        "have got",
+        "brown",
+        "has got"
+      ]
+    },
+    "listen_choose": [
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Have you got a pet?",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "Have you got a pet?",
+          "What colour is it?",
+          "What is it?"
+        ],
+        "answer": "Have you got a pet?"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "What is it?",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "What is it?",
+          "Has it got a tail?",
+          "What colour is it?"
+        ],
+        "answer": "What is it?"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "What colour is it?",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "What colour is it?",
+          "Have you got a pet?",
+          "What is it?"
+        ],
+        "answer": "What colour is it?"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Yes, I have.",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "Yes, I have.",
+          "No, I have not.",
+          "Yes, it has."
+        ],
+        "answer": "Yes, I have."
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "No, I have not.",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "No, it has not.",
+          "No, I have not.",
+          "Yes, I have."
+        ],
+        "answer": "No, I have not."
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u5_l2_quiz_001",
+    "title_ar": "اختبر نفسك – I Have Got a Pet",
+    "question_count": 10,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "show_corrections_after_submit": true,
+    "save_best_score": true,
+    "sources": [
+      "parts_match",
+      "complete_sentences",
+      "qa_match",
+      "grammar_choice",
+      "picture_correction",
+      "complete_text",
+      "listen_choose"
+    ]
+  },
+  "audio_policy": {
+    "enabled": true,
+    "fallback": "browser_tts",
+    "lang": "en-GB",
+    "allow_replay": true,
+    "rule": "كل نشاط استماع يحتوي على زر تشغيل وإعادة تشغيل فعّال."
+  },
+  "curriculum_guard": {
+    "strict_to_uploaded_textbook_content": true,
+    "avoid_adding_unseen_grammar": true,
+    "focus": "have got / has got + pet description"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "u1",
+  "unit_order": 1,
+  "unit_title_en": "Jobs, Occupations and Hobbies",
+  "lesson_id": "u1_l6",
+  "lesson_order": 6,
+  "lesson_title_en": "I Learn and Enjoy",
+  "paired_tool_file": "tool/TeacherAT_5AP_U1_L06_I_Learn_and_Enjoy_tool.json",
+  "rules": {
+    "shuffle": true,
+    "immediate_feedback": true,
+    "save_best_score": true,
+    "no_out_of_lesson_content": true
+  },
+  "game_sets": [
+    {
+      "game_id": "l6_unscramble",
+      "game_type": "word_unscramble",
+      "words": [
+        "painter",
+        "teacher",
+        "baker",
+        "journalist"
+      ]
+    },
+    {
+      "game_id": "l6_where_work",
+      "game_type": "memory_match",
+      "pairs": [
+        [
+          "doctor",
+          "hospital"
+        ],
+        [
+          "mechanic",
+          "garage"
+        ],
+        [
+          "engineer",
+          "office"
+        ],
+        [
+          "barber",
+          "barber's shop"
+        ]
+      ]
+    },
+    {
+      "game_id": "l6_complete_jobs",
+      "game_type": "word_completion",
+      "items": [
+        {
+          "stem": "doct__",
+          "answer": "or"
+        },
+        {
+          "stem": "dent___",
+          "answer": "ist"
+        },
+        {
+          "stem": "teach__",
+          "answer": "er"
+        },
+        {
+          "stem": "paint__",
+          "answer": "er"
+        },
+        {
+          "stem": "music___",
+          "answer": "ian"
+        },
+        {
+          "stem": "electric___",
+          "answer": "ian"
+        }
+      ]
+    },
+    {
+      "game_id": "l6_punctuation_match",
+      "game_type": "memory_match",
+      "pairs": [
+        [
+          "Comma",
+          ","
+        ],
+        [
+          "Exclamation Mark",
+          "!"
+        ],
+        [
+          "Question Mark",
+          "?"
+        ],
+        [
+          "Full stop",
+          "."
+        ]
+      ]
+    },
+    {
+      "game_id": "l6_punctuation_fix",
+      "game_type": "punctuation",
+      "items": [
+        {
+          "text": "Hello I am Omar",
+          "answer": "Hello, I am Omar."
+        },
+        {
+          "text": "He is a butcher",
+          "answer": "He is a butcher."
+        },
+        {
+          "text": "Great",
+          "answer": "Great!"
+        },
+        {
+          "text": "What is your job",
+          "answer": "What is your job?"
+        }
+      ]
+    }
+  ]
+}

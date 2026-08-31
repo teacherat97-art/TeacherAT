@@ -1,0 +1,109 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit": {
+    "unit_id": "u2",
+    "unit_order": 2,
+    "title_en": "Home Town – City / Village: Amenities, Directions and Signs",
+    "title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+    "section": {
+      "section_id": "u2_s1",
+      "section_order": 1,
+      "title_en": "Amenities",
+      "title_ar": "المرافق"
+    }
+  },
+  "lesson": {
+    "lesson_id": "u2_s1_l9",
+    "lesson_order_in_section": 9,
+    "lesson_order_in_unit": 9,
+    "title_en": "I Learn to Write",
+    "title_ar": "أتعلم الكتابة",
+    "source": {
+      "type": "official_textbook",
+      "verified_from_uploaded_pages": true
+    }
+  },
+  "pedagogical_note_ar": "الدرس يعيد بناء مهارات الكتابة المطلوبة في الكتاب: ترتيب الكلمات، استعمال الحرف الكبير وعلامات الترقيم، ثم تحويل معلومات جدول إلى جمل صحيحة.",
+  "objectives_ar": [
+    "يرتب التلميذ الكلمات لتكوين جمل صحيحة نحوياً.",
+    "يستعمل الحرف الكبير في بداية الجملة والأسماء الخاصة مثل Adiel وOran.",
+    "يستعمل النقطة والفاصلة عند الحاجة.",
+    "يكتب جملة أو أكثر عن شخص، صلة القرابة، مسقط الرأس والمرافق الموجودة فيه.",
+    "يوظف There is وThere are في الكتابة.",
+    "يراجع مفردات hometown وamenities في سياق كتابي."
+  ],
+  "core_language": {
+    "sentence_models": [
+      "Adiel is Omar's brother.",
+      "He lives in Oran.",
+      "There is a hospital, a mosque and a school."
+    ],
+    "writing_rules": [
+      "Start a sentence with a capital letter.",
+      "Use capital letters for names and cities.",
+      "End a complete sentence with a full stop.",
+      "Use commas in a list of three or more items."
+    ],
+    "target_structures": [
+      "X is Y's cousin/aunt/brother/sister.",
+      "He/She lives in ...",
+      "There is a ...",
+      "There are ..."
+    ],
+    "vocabulary": [
+      "cousin",
+      "brother",
+      "aunt",
+      "hometown",
+      "hospital",
+      "mosque",
+      "school",
+      "port",
+      "stadium",
+      "market"
+    ]
+  },
+  "guided_writing": {
+    "table_example": {
+      "name": "Khaled",
+      "family_relation": "Rania's cousin",
+      "hometown": "Oran",
+      "amenities": [
+        "big port",
+        "stadium",
+        "markets"
+      ]
+    },
+    "model_output": [
+      "Khaled is Rania's cousin.",
+      "He lives in Oran.",
+      "There is a big port in his hometown.",
+      "There are a stadium and markets in his hometown."
+    ]
+  },
+  "tool_activities": [
+    {
+      "type": "sentence_reordering",
+      "focus": "word order"
+    },
+    {
+      "type": "capitalization_fix",
+      "focus": "names and sentence beginnings"
+    },
+    {
+      "type": "punctuation_fix",
+      "focus": "full stop and comma"
+    },
+    {
+      "type": "table_to_sentences",
+      "focus": "guided writing"
+    },
+    {
+      "type": "instant_feedback_quiz",
+      "focus": "There is / There are"
+    }
+  ]
+}

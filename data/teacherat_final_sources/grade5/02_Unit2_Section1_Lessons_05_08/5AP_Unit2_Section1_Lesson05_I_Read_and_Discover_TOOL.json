@@ -1,0 +1,104 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit": {
+    "unit_id": "u2",
+    "unit_order": 2,
+    "title_en": "Home Town – City / Village: Amenities, Directions and Signs",
+    "title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+    "section": {
+      "section_id": "u2_s1",
+      "section_order": 1,
+      "title_en": "Amenities",
+      "title_ar": "المرافق"
+    }
+  },
+  "lesson": {
+    "lesson_id": "u2_s1_l5",
+    "lesson_order_in_section": 5,
+    "lesson_order_in_unit": 5,
+    "title_en": "I Read and Discover",
+    "title_ar": "أقرأ وأكتشف",
+    "source": {
+      "type": "official_textbook",
+      "verified_from_uploaded_pages": true
+    }
+  },
+  "pedagogical_note_ar": "الملف لا ينسخ تمارين الكتاب حرفياً؛ يحافظ على نفس الأهداف والقيمة التعليمية والمفردات والقواعد ليستعمل في الأداة التعليمية.",
+  "objectives_ar": [
+    "يفهم التلميذ حواراً قصيراً عن السؤال عن وجود مرفق في مسقط الرأس.",
+    "يستعمل Is there ...? للسؤال عن وجود مرفق مفرد.",
+    "يجيب بـ Yes, there is. أو No, there isn't.",
+    "يستعمل تراكيب تحديد الموقع مثل next to وbetween وbehind وopposite وin front of.",
+    "يربط أسماء المرافق بمواقعها على خريطة بسيطة."
+  ],
+  "core_language": {
+    "question_patterns": [
+      "Is there a hotel in your hometown?",
+      "Where is it?"
+    ],
+    "answer_patterns": [
+      "Yes, there is.",
+      "No, there isn't.",
+      "It is next to the library.",
+      "It is between the bank and the town hall."
+    ],
+    "position_words": [
+      "next to",
+      "between",
+      "behind",
+      "opposite",
+      "in front of"
+    ],
+    "amenities": [
+      "hotel",
+      "library",
+      "bank",
+      "town hall",
+      "school",
+      "supermarket",
+      "bakery",
+      "stadium",
+      "police station"
+    ]
+  },
+  "micro_lessons": [
+    {
+      "title_ar": "السؤال عن وجود مرفق",
+      "explanation_ar": "نستعمل Is there + a/an + اسم مرفق؟ للسؤال هل يوجد مرفق واحد.",
+      "examples": [
+        "Is there a hotel in your hometown? — Yes, there is.",
+        "Is there a cinema in your hometown? — No, there isn't."
+      ]
+    },
+    {
+      "title_ar": "تحديد المكان",
+      "explanation_ar": "بعد السؤال Where is it? نصف موقع المكان باستعمال حروف وتراكيب المكان.",
+      "examples": [
+        "The hotel is next to the library.",
+        "The bank is between the hotel and the town hall.",
+        "The school is opposite the supermarket."
+      ]
+    }
+  ],
+  "tool_activities": [
+    {
+      "type": "guided_dialogue",
+      "focus": "Is there...? / Where is it?"
+    },
+    {
+      "type": "map_hotspots",
+      "focus": "amenities + position words"
+    },
+    {
+      "type": "sentence_completion",
+      "focus": "next to / between / behind / opposite / in front of"
+    },
+    {
+      "type": "instant_feedback_quiz",
+      "focus": "singular amenity existence and location"
+    }
+  ]
+}

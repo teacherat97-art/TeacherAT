@@ -1,0 +1,97 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Four",
+  "unit": "Unit 4",
+  "section": "Section One",
+  "section_title": "Healthy Food",
+  "language": "English",
+  "design_principle": "Each lesson independently supports the educational tool and the educational games system.",
+  "pedagogical_rule": "Preserve the learning objectives, vocabulary, phonics and grammar value of the textbook while creating original digital activities rather than reproducing textbook pages verbatim.",
+  "lesson_number": 1,
+  "lesson_title": "Kinds of Food",
+  "purpose": "Educational games lesson definition",
+  "learning_targets": [
+    "Recognize and name common food and drink items.",
+    "Classify food into simple categories such as fruit, vegetables, meat and snacks.",
+    "Read a shopping list and match words to pictures.",
+    "Build a basic healthy-food vocabulary bank."
+  ],
+  "allowed_vocabulary": [
+    "tomatoes",
+    "onions",
+    "oranges",
+    "chicken",
+    "cheese",
+    "fish",
+    "water",
+    "lamb",
+    "lettuce",
+    "chips",
+    "bananas",
+    "chocolate",
+    "strawberry",
+    "soda",
+    "apple",
+    "potatoes",
+    "fruit",
+    "vegetables",
+    "meat",
+    "snacks"
+  ],
+  "allowed_language_focus": [
+    "food categories",
+    "This is ... / These are ...",
+    "It is fruit / It is a vegetable / It is meat / It is a snack."
+  ],
+  "model_language": [
+    "An apple is fruit.",
+    "Lettuce is a vegetable.",
+    "Chicken is meat.",
+    "Chocolate is a snack."
+  ],
+  "games": [
+    {
+      "type": "picture_word_match",
+      "title": "Food Picture Match",
+      "instruction": "Match food words with the correct pictures."
+    },
+    {
+      "type": "food_sort",
+      "title": "Sort the Food",
+      "instruction": "Sort items into fruit, vegetables, meat and snacks."
+    },
+    {
+      "type": "shopping_list",
+      "title": "Shopping Basket",
+      "instruction": "Choose the correct foods from a simple shopping list."
+    },
+    {
+      "type": "odd_one_out",
+      "title": "Which One Is Different?",
+      "instruction": "Choose the item that does not belong to the category."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "picture recognition, direct matching and simple classification",
+    "medium": "true/false, completion, sound sorting and sentence building",
+    "hard": "short reading comprehension, cause/effect, question formation and controlled production"
+  },
+  "generation_rules": [
+    "Stay within this lesson's core vocabulary and learning targets.",
+    "Use previously learned language only as support.",
+    "Do not introduce later lessons as new content.",
+    "Use original digital examples rather than copying textbook tasks verbatim.",
+    "For phonics, ensure all activities can work visually without audio.",
+    "For handwriting, keep actual copying in the educational tool and use spelling/order reinforcement in games."
+  ],
+  "constraints": [
+    "Do not introduce core vocabulary or grammar from later lessons.",
+    "Use short, age-appropriate English for 4AP pupils.",
+    "All auto-marked activities must have one clear expected answer.",
+    "Give immediate corrective feedback for wrong answers.",
+    "Phonics tasks must also work without audio through written discrimination and teacher-led pronunciation.",
+    "Reuse previously learned language only as support.",
+    "For handwriting, preserve copying and spelling practice in the educational tool and use spelling/order games in the games file."
+  ]
+}

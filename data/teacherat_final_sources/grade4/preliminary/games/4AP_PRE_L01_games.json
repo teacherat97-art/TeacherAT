@@ -1,0 +1,277 @@
+{
+  "schema_version": "teacherat_games_v1",
+  "grade_id": "4AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "preliminary",
+  "unit_order": 0,
+  "lesson_id": "pre_l1",
+  "lesson_order": 1,
+  "lesson_title_en": "Class Instructions",
+  "lesson_title_ar": "تعليمات القسم",
+  "games": {
+    "source": "lesson_content",
+    "enabled": true,
+    "recommended": [
+      {
+        "game": "instruction_action_match",
+        "data_source": "vocabulary",
+        "round_size": 8
+      },
+      {
+        "game": "memory_match",
+        "data_source": "vocabulary",
+        "round_size": 8
+      },
+      {
+        "game": "speed_choice",
+        "data_source": "vocabulary",
+        "round_size": 10
+      },
+      {
+        "game": "listen_and_catch",
+        "data_source": "vocabulary",
+        "audio_required": true,
+        "show_play_button": true,
+        "round_size": 8
+      }
+    ],
+    "rules": {
+      "shuffle": true,
+      "immediate_feedback": true,
+      "allow_replay_audio": true
+    }
+  },
+  "exercise_sources": {
+    "multiple_choice": [
+      {
+        "id": "mcq01",
+        "question_en": "Which instruction means 'اكتب'?",
+        "options": [
+          "Write",
+          "Read",
+          "Listen"
+        ],
+        "answer": "Write"
+      },
+      {
+        "id": "mcq02",
+        "question_en": "Choose the instruction for finding something.",
+        "options": [
+          "Find",
+          "Say",
+          "Repeat"
+        ],
+        "answer": "Find"
+      },
+      {
+        "id": "mcq03",
+        "question_en": "Which instruction means 'ضع دائرة حول'?",
+        "options": [
+          "Circle",
+          "Underline",
+          "Match"
+        ],
+        "answer": "Circle"
+      },
+      {
+        "id": "mcq04",
+        "question_en": "The teacher says: 'Listen.' What should you do?",
+        "options": [
+          "Listen carefully",
+          "Write",
+          "Match"
+        ],
+        "answer": "Listen carefully"
+      }
+    ],
+    "fill_blanks": [
+      {
+        "id": "fill01",
+        "sentence_en": "_____ the word under the picture.",
+        "answer": "Write",
+        "accepted": [
+          "write",
+          "Write"
+        ]
+      },
+      {
+        "id": "fill02",
+        "sentence_en": "_____ the correct answer.",
+        "answer": "Circle",
+        "accepted": [
+          "circle",
+          "Circle"
+        ]
+      },
+      {
+        "id": "fill03",
+        "sentence_en": "_____ after me.",
+        "answer": "Repeat",
+        "accepted": [
+          "repeat",
+          "Repeat"
+        ]
+      },
+      {
+        "id": "fill04",
+        "sentence_en": "_____ the words.",
+        "answer": "Match",
+        "accepted": [
+          "match",
+          "Match"
+        ]
+      }
+    ],
+    "matching": [
+      {
+        "id": "match01",
+        "instruction_ar": "طابق العناصر المناسبة.",
+        "interaction": "two_column_click_match",
+        "left": [
+          {
+            "id": "l1",
+            "text": "Look"
+          },
+          {
+            "id": "l2",
+            "text": "Read"
+          },
+          {
+            "id": "l3",
+            "text": "Write"
+          },
+          {
+            "id": "l4",
+            "text": "Listen"
+          },
+          {
+            "id": "l5",
+            "text": "Match"
+          },
+          {
+            "id": "l6",
+            "text": "Repeat"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": "انظر"
+          },
+          {
+            "id": "r2",
+            "text": "اقرأ"
+          },
+          {
+            "id": "r3",
+            "text": "اكتب"
+          },
+          {
+            "id": "r4",
+            "text": "استمع"
+          },
+          {
+            "id": "r5",
+            "text": "طابق"
+          },
+          {
+            "id": "r6",
+            "text": "كرر"
+          }
+        ],
+        "pairs": [
+          {
+            "left_id": "l1",
+            "right_id": "r1"
+          },
+          {
+            "left_id": "l2",
+            "right_id": "r2"
+          },
+          {
+            "left_id": "l3",
+            "right_id": "r3"
+          },
+          {
+            "left_id": "l4",
+            "right_id": "r4"
+          },
+          {
+            "left_id": "l5",
+            "right_id": "r5"
+          },
+          {
+            "left_id": "l6",
+            "right_id": "r6"
+          }
+        ],
+        "shuffle_right": true,
+        "draw_lines": true,
+        "lock_correct_pair": true
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "listen01",
+        "instruction_ar": "استمع ثم اختر.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Look",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "Look",
+          "Read",
+          "Find"
+        ],
+        "answer": "Look"
+      },
+      {
+        "id": "listen02",
+        "instruction_ar": "استمع ثم اختر.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Write",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "Write",
+          "Look",
+          "Read"
+        ],
+        "answer": "Write"
+      },
+      {
+        "id": "listen03",
+        "instruction_ar": "استمع ثم اختر.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Listen",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "Listen",
+          "Look",
+          "Read"
+        ],
+        "answer": "Listen"
+      }
+    ]
+  },
+  "audio_policy": {
+    "rule": "Any listening activity must render an enabled play button.",
+    "fallback": "browser_tts",
+    "lang": "en-US",
+    "rate": 0.85
+  }
+}

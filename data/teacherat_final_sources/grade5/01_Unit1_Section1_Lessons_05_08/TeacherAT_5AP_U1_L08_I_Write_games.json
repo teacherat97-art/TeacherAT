@@ -1,0 +1,90 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "u1",
+  "unit_order": 1,
+  "unit_title_en": "Jobs, Occupations and Hobbies",
+  "lesson_id": "u1_l8",
+  "lesson_order": 8,
+  "lesson_title_en": "I Write",
+  "paired_tool_file": "tool/TeacherAT_5AP_U1_L08_I_Write_tool.json",
+  "rules": {
+    "shuffle": true,
+    "immediate_feedback": true,
+    "save_best_score": true,
+    "no_out_of_lesson_content": true
+  },
+  "game_sets": [
+    {
+      "game_id": "l8_sentence_builder",
+      "game_type": "sentence_order",
+      "rounds": [
+        {
+          "tokens": [
+            "My grandfather",
+            "is",
+            "74",
+            "."
+          ],
+          "answer": "My grandfather is 74."
+        },
+        {
+          "tokens": [
+            "He",
+            "is",
+            "a farmer",
+            "."
+          ],
+          "answer": "He is a farmer."
+        },
+        {
+          "tokens": [
+            "He",
+            "works",
+            "on",
+            "a farm",
+            "."
+          ],
+          "answer": "He works on a farm."
+        }
+      ]
+    },
+    {
+      "game_id": "l8_guided_writing",
+      "game_type": "guided_writing",
+      "data": {
+        "Family Relation": "my grandfather",
+        "Age": "74",
+        "Job": "a farmer",
+        "Workplace": "farm"
+      },
+      "required_facts": [
+        "relation",
+        "age",
+        "job",
+        "workplace"
+      ],
+      "model": "My grandfather is 74. He is a farmer. He works on a farm."
+    },
+    {
+      "game_id": "l8_writing_check",
+      "game_type": "checklist",
+      "items": [
+        {
+          "prompt_ar": "هل بدأت الجملة بحرف كبير؟",
+          "answer": true
+        },
+        {
+          "prompt_ar": "هل وضعت نقطة في النهاية؟",
+          "answer": true
+        },
+        {
+          "prompt_ar": "هل ذكرت العمر والمهنة ومكان العمل؟",
+          "answer": true
+        }
+      ]
+    }
+  ]
+}

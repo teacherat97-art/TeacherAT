@@ -1,0 +1,623 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 3,
+  "unit": {
+    "unit_id": "u6",
+    "unit_order": 6,
+    "title_en": "My Fancy Birthday",
+    "title_ar": "عيد ميلادي المميز"
+  },
+  "lesson": {
+    "lesson_id": "u6_l2",
+    "lesson_order": 2,
+    "title_en": "My Birthday Party",
+    "title_ar": "حفلة عيد ميلادي",
+    "source": {
+      "type": "official_textbook",
+      "verified_from_uploaded_pages": true,
+      "pages": [
+        72,
+        73,
+        74,
+        75
+      ]
+    }
+  },
+  "objectives_ar": [
+    "يفهم حوارًا بسيطًا حول حفلة عيد الميلاد.",
+    "يسأل ويجيب عن يوم ووقت حفلة عيد الميلاد.",
+    "يستعمل on مع اليوم وat مع الوقت.",
+    "يميز استعمال a وan قبل الكلمات.",
+    "يتعرف على مفردات أجزاء الوجه الظاهرة في الدرس.",
+    "يستعمل عبارات بسيطة لتقديم الطعام أو الشراب والشكر."
+  ],
+  "core_dialogue": [
+    {
+      "speaker": "Rassim",
+      "text": "I'm happy. My birthday party is on Saturday.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "I'm happy. My birthday party is on Saturday.",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "speaker": "Aissem",
+      "text": "Happy birthday, Rassim!",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Happy birthday, Rassim!",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "speaker": "Rassim",
+      "text": "Thanks, Aissem.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Thanks, Aissem.",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "speaker": "Aissem",
+      "text": "What time is the party?",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "What time is the party?",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "speaker": "Rassim",
+      "text": "It's at three.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "It's at three.",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "speaker": "Child",
+      "text": "Have a sweet, please!",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Have a sweet, please!",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "speaker": "Friend",
+      "text": "Thanks.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Thanks.",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    }
+  ],
+  "language_focus": {
+    "time_prepositions": {
+      "rules": [
+        {
+          "pattern": "on + day",
+          "examples": [
+            "on Saturday",
+            "on Monday"
+          ]
+        },
+        {
+          "pattern": "at + time",
+          "examples": [
+            "at three",
+            "at five"
+          ]
+        }
+      ]
+    },
+    "articles": {
+      "rules": [
+        {
+          "article": "a",
+          "use": "before a word beginning with a consonant sound",
+          "examples": [
+            "a mouth",
+            "a nose",
+            "a soda",
+            "a biscuit"
+          ]
+        },
+        {
+          "article": "an",
+          "use": "before a word beginning with a vowel sound",
+          "examples": [
+            "an eye",
+            "an ear",
+            "an apple",
+            "an ice cream"
+          ]
+        }
+      ]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "mouth",
+      "ar": "فم",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "mouth",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "eye",
+      "ar": "عين",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "eye",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "nose",
+      "ar": "أنف",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "nose",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "ear",
+      "ar": "أذن",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "ear",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "cheek",
+      "ar": "خد",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "cheek",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "lip",
+      "ar": "شفة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "lip",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "soda",
+      "ar": "مشروب غازي",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "soda",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "apple",
+      "ar": "تفاحة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "apple",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "biscuit",
+      "ar": "بسكويت",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "biscuit",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "ice cream",
+      "ar": "مثلجات",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "ice cream",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "happy",
+      "ar": "سعيد",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "happy",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "birthday",
+      "ar": "عيد ميلاد",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "birthday",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "party",
+      "ar": "حفلة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "party",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "Saturday",
+      "ar": "السبت",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Saturday",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    }
+  ],
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "dialogue",
+      "title_ar": "استمع إلى الحوار واقرأه",
+      "audio_required": true
+    },
+    {
+      "stage": 2,
+      "type": "comprehension_mcq",
+      "title_ar": "افهم الحوار واختر"
+    },
+    {
+      "stage": 3,
+      "type": "rule_cards",
+      "title_ar": "on مع اليوم و at مع الوقت"
+    },
+    {
+      "stage": 4,
+      "type": "picture_vocabulary",
+      "title_ar": "أجزاء الوجه"
+    },
+    {
+      "stage": 5,
+      "type": "article_choice",
+      "title_ar": "اختر a أو an"
+    },
+    {
+      "stage": 6,
+      "type": "offer_response",
+      "title_ar": "قدّم شيئًا لصديقك"
+    },
+    {
+      "stage": 7,
+      "type": "odd_one_out",
+      "title_ar": "ابحث عن الكلمة الدخيلة"
+    },
+    {
+      "stage": 8,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "comprehension_mcq": [
+      {
+        "question": "Rassim's birthday is on ...",
+        "options": [
+          "Monday",
+          "Saturday"
+        ],
+        "answer": "Saturday"
+      },
+      {
+        "question": "Rassim is ...",
+        "options": [
+          "happy",
+          "sad"
+        ],
+        "answer": "happy"
+      },
+      {
+        "question": "Rassim's birthday party is at ...",
+        "options": [
+          "three",
+          "five"
+        ],
+        "answer": "three"
+      }
+    ],
+    "preposition_choice": [
+      {
+        "sentence": "My birthday is ___ Saturday.",
+        "options": [
+          "on",
+          "at"
+        ],
+        "answer": "on"
+      },
+      {
+        "sentence": "It's ___ three.",
+        "options": [
+          "on",
+          "at"
+        ],
+        "answer": "at"
+      },
+      {
+        "sentence": "The party is ___ Monday.",
+        "options": [
+          "on",
+          "at"
+        ],
+        "answer": "on"
+      },
+      {
+        "sentence": "The party is ___ five.",
+        "options": [
+          "on",
+          "at"
+        ],
+        "answer": "at"
+      }
+    ],
+    "article_choice": [
+      {
+        "item": "mouth",
+        "options": [
+          "a",
+          "an"
+        ],
+        "answer": "a"
+      },
+      {
+        "item": "eye",
+        "options": [
+          "a",
+          "an"
+        ],
+        "answer": "an"
+      },
+      {
+        "item": "nose",
+        "options": [
+          "a",
+          "an"
+        ],
+        "answer": "a"
+      },
+      {
+        "item": "ear",
+        "options": [
+          "a",
+          "an"
+        ],
+        "answer": "an"
+      },
+      {
+        "item": "soda",
+        "options": [
+          "a",
+          "an"
+        ],
+        "answer": "a"
+      },
+      {
+        "item": "apple",
+        "options": [
+          "a",
+          "an"
+        ],
+        "answer": "an"
+      },
+      {
+        "item": "biscuit",
+        "options": [
+          "a",
+          "an"
+        ],
+        "answer": "a"
+      },
+      {
+        "item": "ice cream",
+        "options": [
+          "a",
+          "an"
+        ],
+        "answer": "an"
+      }
+    ],
+    "offer_response": [
+      {
+        "prompt": "Have a soda.",
+        "answer": "Thanks.",
+        "follow_up": "My pleasure."
+      },
+      {
+        "prompt": "Have an apple.",
+        "answer": "Thanks.",
+        "follow_up": "My pleasure."
+      },
+      {
+        "prompt": "Have a biscuit.",
+        "answer": "Thanks.",
+        "follow_up": "My pleasure."
+      },
+      {
+        "prompt": "Have an ice cream.",
+        "answer": "Thanks.",
+        "follow_up": "My pleasure."
+      }
+    ],
+    "odd_one_out": [
+      {
+        "items": [
+          "white",
+          "black",
+          "yellow",
+          "car"
+        ],
+        "answer": "car"
+      },
+      {
+        "items": [
+          "fork",
+          "knife",
+          "doll",
+          "plate"
+        ],
+        "answer": "doll"
+      },
+      {
+        "items": [
+          "Monday",
+          "birthday",
+          "Saturday",
+          "Friday"
+        ],
+        "answer": "birthday"
+      },
+      {
+        "items": [
+          "friend",
+          "mother",
+          "brother",
+          "father"
+        ],
+        "answer": "friend"
+      },
+      {
+        "items": [
+          "bedroom",
+          "kitchen",
+          "classroom",
+          "dining room"
+        ],
+        "answer": "classroom"
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u6_l2_quiz_001",
+    "question_count": 12,
+    "score_out_of": 12,
+    "passing_score": 7,
+    "randomize": true,
+    "show_corrections_after_submit": true,
+    "save_best_score": true,
+    "sources": [
+      "comprehension_mcq",
+      "preposition_choice",
+      "article_choice",
+      "offer_response",
+      "odd_one_out"
+    ]
+  },
+  "audio_policy": {
+    "enabled": true,
+    "fallback": "browser_tts",
+    "lang": "en-GB",
+    "allow_replay": true
+  },
+  "curriculum_guard": {
+    "strict_to_uploaded_textbook_content": true,
+    "avoid_adding_unseen_grammar": true
+  }
+}

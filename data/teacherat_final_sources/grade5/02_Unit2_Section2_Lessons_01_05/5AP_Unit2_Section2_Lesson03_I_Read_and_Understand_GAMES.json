@@ -1,0 +1,84 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit_id": "u2",
+  "unit_order": 2,
+  "unit_title_en": "Home Town – City / Village: Amenities, Directions and Signs",
+  "unit_title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+  "section_id": "u2_s2",
+  "section_order": 2,
+  "section_title_en": "Directions and Signs",
+  "section_title_ar": "الاتجاهات والإشارات",
+  "lesson_id": "u2_s2_l3",
+  "lesson_order_in_section": 3,
+  "lesson_title_en": "I Read and Understand",
+  "games": [
+    {
+      "game_id": "u2_s2_l3_game_001",
+      "type": "route_sequence",
+      "title_ar": "رتّب الطريق",
+      "correct_order": [
+        "Go straight ahead.",
+        "Stop at the traffic lights.",
+        "Cross at the zebra crossing when the light is green.",
+        "Turn left.",
+        "The supermarket is opposite the mosque."
+      ]
+    },
+    {
+      "game_id": "u2_s2_l3_game_002",
+      "type": "find_the_mistake",
+      "title_ar": "اكتشف الخطأ",
+      "items": [
+        {
+          "incorrect": "Go strait ahead.",
+          "correct": "Go straight ahead."
+        },
+        {
+          "incorrect": "Turn write.",
+          "correct": "Turn right."
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s2_l3_game_003",
+      "type": "safe_crossing",
+      "title_ar": "اعبر بأمان",
+      "questions": [
+        {
+          "prompt": "When do you cross?",
+          "options": [
+            "At the green light",
+            "At the red light"
+          ],
+          "answer": "At the green light"
+        },
+        {
+          "prompt": "Where do you cross?",
+          "options": [
+            "At the zebra crossing",
+            "Anywhere"
+          ],
+          "answer": "At the zebra crossing"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s2_l3_game_004",
+      "type": "where_is_it",
+      "title_ar": "أين يوجد؟",
+      "questions": [
+        {
+          "prompt": "The supermarket is ___ the mosque.",
+          "options": [
+            "opposite",
+            "behind"
+          ],
+          "answer": "opposite"
+        }
+      ]
+    }
+  ]
+}

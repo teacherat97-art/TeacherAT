@@ -1,0 +1,316 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u5",
+  "lesson_id": "u5_l1",
+  "lesson_title_en": "Pets – Describing Pets",
+  "games": [
+    {
+      "game_id": "u5_l1_game_001",
+      "type": "picture_word_match",
+      "title_ar": "من أنا؟",
+      "items": [
+        "goldfish",
+        "chick",
+        "dog",
+        "cat",
+        "hamster",
+        "rabbit",
+        "canary"
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u5_l1_game_002",
+      "type": "listen_and_tap",
+      "title_ar": "استمع واضغط على الحيوان",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "goldfish",
+            "lang": "en-GB",
+            "rate": 0.78,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "goldfish",
+            "chick",
+            "dog",
+            "cat",
+            "hamster",
+            "rabbit",
+            "canary"
+          ],
+          "answer": "goldfish"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "chick",
+            "lang": "en-GB",
+            "rate": 0.78,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "goldfish",
+            "chick",
+            "dog",
+            "cat",
+            "hamster",
+            "rabbit",
+            "canary"
+          ],
+          "answer": "chick"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "dog",
+            "lang": "en-GB",
+            "rate": 0.78,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "goldfish",
+            "chick",
+            "dog",
+            "cat",
+            "hamster",
+            "rabbit",
+            "canary"
+          ],
+          "answer": "dog"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "cat",
+            "lang": "en-GB",
+            "rate": 0.78,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "goldfish",
+            "chick",
+            "dog",
+            "cat",
+            "hamster",
+            "rabbit",
+            "canary"
+          ],
+          "answer": "cat"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "hamster",
+            "lang": "en-GB",
+            "rate": 0.78,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "goldfish",
+            "chick",
+            "dog",
+            "cat",
+            "hamster",
+            "rabbit",
+            "canary"
+          ],
+          "answer": "hamster"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "rabbit",
+            "lang": "en-GB",
+            "rate": 0.78,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "goldfish",
+            "chick",
+            "dog",
+            "cat",
+            "hamster",
+            "rabbit",
+            "canary"
+          ],
+          "answer": "rabbit"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "canary",
+            "lang": "en-GB",
+            "rate": 0.78,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "goldfish",
+            "chick",
+            "dog",
+            "cat",
+            "hamster",
+            "rabbit",
+            "canary"
+          ],
+          "answer": "canary"
+        }
+      ]
+    },
+    {
+      "game_id": "u5_l1_game_003",
+      "type": "category_sort",
+      "title_ar": "كبير أم صغير؟",
+      "buckets": [
+        "big",
+        "small"
+      ],
+      "rounds": [
+        {
+          "visual": "big_cat",
+          "answer": "big"
+        },
+        {
+          "visual": "small_cat",
+          "answer": "small"
+        },
+        {
+          "visual": "big_dog",
+          "answer": "big"
+        },
+        {
+          "visual": "small_dog",
+          "answer": "small"
+        }
+      ]
+    },
+    {
+      "game_id": "u5_l1_game_004",
+      "type": "category_sort",
+      "title_ar": "ذيل طويل أم قصير؟",
+      "buckets": [
+        "long tail",
+        "short tail"
+      ],
+      "rounds": [
+        {
+          "visual": "animal_long_tail_1",
+          "answer": "long tail"
+        },
+        {
+          "visual": "animal_short_tail_1",
+          "answer": "short tail"
+        },
+        {
+          "visual": "animal_long_tail_2",
+          "answer": "long tail"
+        },
+        {
+          "visual": "animal_short_tail_2",
+          "answer": "short tail"
+        }
+      ]
+    },
+    {
+      "game_id": "u5_l1_game_005",
+      "type": "memory_pairs",
+      "title_ar": "ذاكرة الحيوانات",
+      "pairs": [
+        [
+          "goldfish",
+          "img_goldfish"
+        ],
+        [
+          "chick",
+          "img_chick"
+        ],
+        [
+          "dog",
+          "img_dog"
+        ],
+        [
+          "cat",
+          "img_cat"
+        ],
+        [
+          "hamster",
+          "img_hamster"
+        ],
+        [
+          "rabbit",
+          "img_rabbit"
+        ],
+        [
+          "canary",
+          "img_canary"
+        ]
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u5_l1_game_006",
+      "type": "quick_choice",
+      "title_ar": "اختر بسرعة",
+      "rounds": [
+        {
+          "prompt": "big",
+          "visual_options": [
+            "large_pet",
+            "small_pet"
+          ],
+          "answer": "large_pet"
+        },
+        {
+          "prompt": "small",
+          "visual_options": [
+            "large_pet",
+            "small_pet"
+          ],
+          "answer": "small_pet"
+        },
+        {
+          "prompt": "long",
+          "visual_options": [
+            "long_tail",
+            "short_tail"
+          ],
+          "answer": "long_tail"
+        },
+        {
+          "prompt": "short",
+          "visual_options": [
+            "long_tail",
+            "short_tail"
+          ],
+          "answer": "short_tail"
+        }
+      ]
+    }
+  ],
+  "game_policy": {
+    "strict_to_lesson": true,
+    "immediate_feedback": true,
+    "shuffle_where_possible": true,
+    "audio_replay": true
+  }
+}

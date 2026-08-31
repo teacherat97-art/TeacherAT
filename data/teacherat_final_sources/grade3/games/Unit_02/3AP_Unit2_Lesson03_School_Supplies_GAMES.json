@@ -1,0 +1,308 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u2",
+  "lesson_id": "u2_l3",
+  "lesson_title_en": "School Supplies",
+  "games": [
+    {
+      "game_id": "u2_l3_game_001",
+      "type": "school_supplies_memory",
+      "title_ar": "ذاكرة الأدوات المدرسية",
+      "skill": "vocabulary",
+      "pairs": [
+        {
+          "left": "school bag",
+          "right": "حقيبة مدرسية"
+        },
+        {
+          "left": "pencil",
+          "right": "قلم رصاص"
+        },
+        {
+          "left": "pen",
+          "right": "قلم حبر"
+        },
+        {
+          "left": "ruler",
+          "right": "مسطرة"
+        },
+        {
+          "left": "rubber",
+          "right": "ممحاة"
+        },
+        {
+          "left": "sharpener",
+          "right": "مبراة"
+        },
+        {
+          "left": "book",
+          "right": "كتاب"
+        },
+        {
+          "left": "pencil case",
+          "right": "مقلمة"
+        }
+      ],
+      "levels": {
+        "easy": 4,
+        "medium": 6,
+        "hard": 8
+      },
+      "shuffle": true
+    },
+    {
+      "game_id": "u2_l3_game_002",
+      "type": "bag_inventory_match",
+      "title_ar": "ماذا في الحقيبة؟",
+      "skill": "ive_got_and_counting",
+      "rounds": [
+        {
+          "sentence": "I've got three books, two pencils and pens.",
+          "inventory": {
+            "books": 3,
+            "pencils": 2,
+            "pens": 2
+          },
+          "answer_rule": "exact_inventory"
+        },
+        {
+          "sentence": "I've got two books, an eraser and two pens.",
+          "inventory": {
+            "books": 2,
+            "rubbers": 1,
+            "pens": 2
+          },
+          "answer_rule": "exact_inventory"
+        },
+        {
+          "sentence": "I've got two pens, two books and a ruler.",
+          "inventory": {
+            "pens": 2,
+            "books": 2,
+            "rulers": 1
+          },
+          "answer_rule": "exact_inventory"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l3_game_003",
+      "type": "what_is_this_quiz",
+      "title_ar": "What's this?",
+      "skill": "question_answer",
+      "rounds": [
+        {
+          "visual_label": "book",
+          "prompt": "What's this?",
+          "options": [
+            "It's a book.",
+            "It's a pen.",
+            "It's a ruler."
+          ],
+          "answer": "It's a book."
+        },
+        {
+          "visual_label": "pencil",
+          "prompt": "What's this?",
+          "options": [
+            "It's a pencil.",
+            "It's a rubber.",
+            "It's a school bag."
+          ],
+          "answer": "It's a pencil."
+        },
+        {
+          "visual_label": "rubber",
+          "prompt": "What's this?",
+          "options": [
+            "It's a rubber.",
+            "It's a pen.",
+            "It's a sharpener."
+          ],
+          "answer": "It's a rubber."
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l3_game_004",
+      "type": "listen_and_catch",
+      "title_ar": "استمع والتقط الأداة",
+      "skill": "listening",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "ruler",
+            "lang": "en-GB",
+            "show_play_button": true
+          },
+          "options": [
+            "ruler",
+            "pencil",
+            "pen"
+          ],
+          "answer": "ruler"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "sharpener",
+            "lang": "en-GB",
+            "show_play_button": true
+          },
+          "options": [
+            "rubber",
+            "sharpener",
+            "glue"
+          ],
+          "answer": "sharpener"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "compass",
+            "lang": "en-GB",
+            "show_play_button": true
+          },
+          "options": [
+            "compass",
+            "scissors",
+            "calculator"
+          ],
+          "answer": "compass"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "copybook",
+            "lang": "en-GB",
+            "show_play_button": true
+          },
+          "options": [
+            "copybook",
+            "notebook",
+            "book"
+          ],
+          "answer": "copybook"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l3_game_005",
+      "type": "supply_word_builder",
+      "title_ar": "كوّن اسم الأداة",
+      "skill": "spelling",
+      "rounds": [
+        {
+          "letters": [
+            "p",
+            "e",
+            "n"
+          ],
+          "answer": "pen"
+        },
+        {
+          "letters": [
+            "b",
+            "o",
+            "o",
+            "k"
+          ],
+          "answer": "book"
+        },
+        {
+          "letters": [
+            "r",
+            "u",
+            "l",
+            "e",
+            "r"
+          ],
+          "answer": "ruler"
+        },
+        {
+          "letters": [
+            "p",
+            "e",
+            "n",
+            "c",
+            "i",
+            "l"
+          ],
+          "answer": "pencil"
+        },
+        {
+          "letters": [
+            "r",
+            "u",
+            "b",
+            "b",
+            "e",
+            "r"
+          ],
+          "answer": "rubber"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l3_game_006",
+      "type": "speed_choice",
+      "title_ar": "تحدي الأدوات المدرسية",
+      "skill": "rapid_recognition",
+      "time_limit_seconds": 45,
+      "questions": [
+        {
+          "prompt_ar": "اختر «مقلمة».",
+          "options": [
+            "pencil case",
+            "school bag",
+            "copybook"
+          ],
+          "answer": "pencil case"
+        },
+        {
+          "prompt_ar": "اختر «مبراة».",
+          "options": [
+            "sharpener",
+            "rubber",
+            "glue"
+          ],
+          "answer": "sharpener"
+        },
+        {
+          "prompt_ar": "اختر «مقص».",
+          "options": [
+            "scissors",
+            "compass",
+            "ruler"
+          ],
+          "answer": "scissors"
+        },
+        {
+          "prompt_ar": "اختر «آلة حاسبة».",
+          "options": [
+            "calculator",
+            "notebook",
+            "papers"
+          ],
+          "answer": "calculator"
+        }
+      ]
+    }
+  ],
+  "game_policy": {
+    "use_only_lesson_content": true,
+    "immediate_feedback": true,
+    "shuffle": true,
+    "progressive_difficulty": true,
+    "audio_rule": "أي لعبة استماع يجب أن تحتوي زر صوت فعّال."
+  }
+}

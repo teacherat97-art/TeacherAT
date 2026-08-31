@@ -1,0 +1,110 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 3,
+  "unit_id": "u3",
+  "unit_order": 3,
+  "unit_title_en": "Holidays and Travelling",
+  "unit_title_ar": "العطل والسفر",
+  "section_id": "u3_s2",
+  "section_order": 2,
+  "section_title_en": "Travelling",
+  "section_title_ar": "السفر",
+  "lesson_id": "u3_s2_l6",
+  "lesson_order_in_section": 6,
+  "lesson_title_en": "I Learn to Write",
+  "games": [
+    {
+      "game_id": "u3_s2_l6_game_001",
+      "type": "table_match",
+      "title_ar": "اربط المعلومة بخانتها",
+      "items": {
+        "destination": [
+          "Tamanrasset",
+          "Tissemsilt"
+        ],
+        "means_of_transport": [
+          "plane",
+          "bus"
+        ],
+        "season": [
+          "autumn",
+          "spring"
+        ],
+        "weather": [
+          "windy",
+          "sunny"
+        ],
+        "activity": [
+          "visit Tassili",
+          "visit Theniet El Had National Park"
+        ]
+      }
+    },
+    {
+      "game_id": "u3_s2_l6_game_002",
+      "type": "fill_blank",
+      "title_ar": "أكمل الفقرة",
+      "questions": [
+        {
+          "prompt": "It is ___ holidays.",
+          "answer": "autumn"
+        },
+        {
+          "prompt": "The weather is ___.",
+          "answer": "windy"
+        },
+        {
+          "prompt": "I prefer going to Tamanrasset by ___.",
+          "answer": "plane"
+        },
+        {
+          "prompt": "I love to visit ___.",
+          "answer": "Tassili"
+        }
+      ]
+    },
+    {
+      "game_id": "u3_s2_l6_game_003",
+      "type": "sentence_builder",
+      "title_ar": "رتب جملة الكتابة",
+      "rounds": [
+        {
+          "tokens": [
+            "I",
+            "prefer",
+            "going",
+            "to",
+            "Tissemsilt",
+            "by",
+            "bus",
+            "."
+          ],
+          "answer": "I prefer going to Tissemsilt by bus."
+        },
+        {
+          "tokens": [
+            "The",
+            "weather",
+            "is",
+            "sunny",
+            "."
+          ],
+          "answer": "The weather is sunny."
+        }
+      ]
+    },
+    {
+      "game_id": "u3_s2_l6_game_004",
+      "type": "paragraph_order",
+      "title_ar": "رتب الفقرة",
+      "sentences": [
+        "It is spring holidays.",
+        "The weather is sunny.",
+        "I prefer going to Tissemsilt by bus.",
+        "I love to visit Theniet El Had National Park."
+      ]
+    }
+  ]
+}

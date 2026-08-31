@@ -1,0 +1,75 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 3,
+  "unit_id": "u3",
+  "unit_order": 3,
+  "unit_title_en": "Holidays and Travelling",
+  "unit_title_ar": "العطل والسفر",
+  "section_id": "u3_s1",
+  "section_order": 1,
+  "section_title_en": "Holidays",
+  "section_title_ar": "العطل",
+  "lesson_id": "u3_s1_l5",
+  "lesson_order_in_section": 5,
+  "lesson_title_en": "I Read and Discover",
+  "lesson_focus_en": "Asking and answering about holiday destinations using be going to",
+  "lesson_focus_ar": "السؤال والجواب عن وجهات العطلة باستعمال be going to",
+  "objectives_ar": [
+    "يفهم التلميذ حوارًا قصيرًا حول وجهة العطلة.",
+    "يصوغ سؤالًا صحيحًا باستعمال Where are you going for holidays?",
+    "يجيب باستعمال I am going to + place.",
+    "يميز بين am / is / are مع الضمائر المناسبة.",
+    "يرتب كلمات مبعثرة لتكوين أسئلة وجمل صحيحة."
+  ],
+  "core_language": {
+    "question_models": [
+      "Are you going to the beach?",
+      "Where are you going for holidays?"
+    ],
+    "answer_models": [
+      "No, I am not. I am going to the leisure park.",
+      "I am going to Oran."
+    ],
+    "grammar_focus": {
+      "structure": "subject + am/is/are + going to + destination",
+      "questions": "Are you going to ...? / Where are you going for holidays?",
+      "agreement": {
+        "I": "am",
+        "he_she_it": "is",
+        "we_you_they": "are"
+      }
+    },
+    "key_vocabulary": [
+      "beach",
+      "leisure park",
+      "holidays",
+      "Oran",
+      "pictures",
+      "monuments"
+    ]
+  },
+  "tool_activities": [
+    {
+      "type": "dialogue_reading",
+      "focus": "holiday destination"
+    },
+    {
+      "type": "word_order",
+      "focus": "build Where are you going for holidays?"
+    },
+    {
+      "type": "grammar_choice",
+      "focus": "am/is/are"
+    },
+    {
+      "type": "question_answer_match",
+      "focus": "Are you going...? / I am going..."
+    },
+    {
+      "type": "guided_speaking",
+      "focus": "destination questions"
+    }
+  ]
+}

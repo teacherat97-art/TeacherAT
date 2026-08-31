@@ -1,0 +1,173 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u1",
+  "lesson_id": "u1_l1",
+  "lesson_title_en": "Hello!",
+  "games": [
+    {
+      "game_id": "u1_l1_game_001",
+      "type": "quick_choice",
+      "title_ar": "اختر التحية",
+      "skill": "greeting_recognition",
+      "levels": [
+        {
+          "level": "easy",
+          "questions": [
+            {
+              "prompt_ar": "اختر كلمة «مرحبًا».",
+              "options": [
+                "Hello",
+                "Goodbye"
+              ],
+              "answer": "Hello"
+            }
+          ]
+        },
+        {
+          "level": "medium",
+          "questions": [
+            {
+              "prompt_ar": "اختر الجملة الصحيحة لتقديم لينا.",
+              "options": [
+                "Hello, I'm Lina.",
+                "Hello, I'm Maria.",
+                "Hello, Miss Sara."
+              ],
+              "answer": "Hello, I'm Lina."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l1_game_002",
+      "type": "memory_match",
+      "title_ar": "لعبة الذاكرة",
+      "skill": "speaker_sentence_matching",
+      "pairs": [
+        {
+          "left": "Miss Sara",
+          "right": "Hello, I'm Miss Sara."
+        },
+        {
+          "left": "Lina",
+          "right": "Hello, I'm Lina."
+        },
+        {
+          "left": "Maria",
+          "right": "Hello, I'm Maria."
+        }
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u1_l1_game_003",
+      "type": "listen_and_catch",
+      "title_ar": "استمع واختر",
+      "skill": "listening",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Hello",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "Hello",
+            "Goodbye",
+            "Thank you"
+          ],
+          "answer": "Hello"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Hello, I'm Lina.",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "Hello, I'm Lina.",
+            "Hello, I'm Maria.",
+            "Hello, Miss Sara."
+          ],
+          "answer": "Hello, I'm Lina."
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l1_game_004",
+      "type": "dialogue_builder",
+      "title_ar": "ابنِ الحوار",
+      "skill": "simple_dialogue",
+      "rounds": [
+        {
+          "prompt_ar": "رتب الكلمات لتكوين الجملة.",
+          "tokens": [
+            "I'm",
+            "Hello,",
+            "Lina."
+          ],
+          "answer": [
+            "Hello,",
+            "I'm",
+            "Lina."
+          ]
+        },
+        {
+          "prompt_ar": "رتب الكلمات لتكوين الجملة.",
+          "tokens": [
+            "Maria.",
+            "I'm",
+            "Hello,"
+          ],
+          "answer": [
+            "Hello,",
+            "I'm",
+            "Maria."
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l1_game_005",
+      "type": "speed_choice",
+      "title_ar": "تحدي السرعة",
+      "skill": "recognition",
+      "time_limit_seconds": 30,
+      "questions": [
+        {
+          "prompt_ar": "من يقول: Hello, I'm Miss Sara.؟",
+          "options": [
+            "Miss Sara",
+            "Lina",
+            "Maria"
+          ],
+          "answer": "Miss Sara"
+        },
+        {
+          "prompt_ar": "من يقول: Hello, I'm Maria.؟",
+          "options": [
+            "Lina",
+            "Maria",
+            "Miss Sara"
+          ],
+          "answer": "Maria"
+        }
+      ]
+    }
+  ],
+  "game_policy": {
+    "use_only_lesson_content": true,
+    "immediate_feedback": true,
+    "shuffle": true,
+    "audio_rule": "أي لعبة استماع يجب أن تحتوي زر صوت فعّال."
+  }
+}

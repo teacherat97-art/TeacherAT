@@ -1,0 +1,684 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 1,
+  "unit": {
+    "unit_id": "u1",
+    "unit_order": 1,
+    "title_en": "Me, My Family and My Friends",
+    "title_ar": "أنا، عائلتي وأصدقائي"
+  },
+  "lesson": {
+    "lesson_id": "u1_l8",
+    "lesson_order": 8,
+    "title_en": "My Friend and I",
+    "title_ar": "صديقي وأنا",
+    "source": {
+      "type": "official_textbook",
+      "pages": [
+        28,
+        29
+      ],
+      "verified_from_uploaded_pages": true
+    }
+  },
+  "objectives_ar": [
+    "يقدّم التلميذ نفسه بمعلومات بسيطة: الاسم، العمر، مكان السكن واللغات التي يتحدثها.",
+    "يقدّم صديقًا باستعمال: This is my friend, ...",
+    "يستعمل I live / You live مع I و you.",
+    "يستعمل He lives / She lives مع he و she.",
+    "يستعمل I speak و He speaks في جمل بسيطة.",
+    "يميّز بين friend و friends.",
+    "يفهم نموذجي الكتاب الخاصين بـ Walid و Peter."
+  ],
+  "core_language": {
+    "self_introduction": [
+      "Hi, I'm Walid.",
+      "I'm ten.",
+      "I live in Algiers.",
+      "I speak Arabic, English and French."
+    ],
+    "friend_introduction": [
+      "This is my friend, Peter.",
+      "He lives in London.",
+      "He speaks English."
+    ],
+    "grammar_patterns": {
+      "live": [
+        {
+          "subject": "I",
+          "form": "live",
+          "example": "I live in Algiers."
+        },
+        {
+          "subject": "you",
+          "form": "live",
+          "example": "You live in Algiers."
+        },
+        {
+          "subject": "he",
+          "form": "lives",
+          "example": "He lives in London."
+        },
+        {
+          "subject": "she",
+          "form": "lives",
+          "example": "She lives in London."
+        }
+      ],
+      "speak": [
+        {
+          "subject": "I",
+          "form": "speak",
+          "example": "I speak English."
+        },
+        {
+          "subject": "he",
+          "form": "speaks",
+          "example": "He speaks English."
+        }
+      ]
+    },
+    "vocabulary": [
+      {
+        "word_en": "friend",
+        "meaning_ar": "صديق"
+      },
+      {
+        "word_en": "friends",
+        "meaning_ar": "أصدقاء"
+      },
+      {
+        "word_en": "live",
+        "meaning_ar": "يعيش / أسكن"
+      },
+      {
+        "word_en": "lives",
+        "meaning_ar": "يعيش / يسكن"
+      },
+      {
+        "word_en": "speak",
+        "meaning_ar": "أتحدث / يتحدث بصيغة I"
+      },
+      {
+        "word_en": "speaks",
+        "meaning_ar": "يتحدث بصيغة he/she"
+      },
+      {
+        "word_en": "Algiers",
+        "meaning_ar": "الجزائر العاصمة"
+      },
+      {
+        "word_en": "London",
+        "meaning_ar": "لندن"
+      },
+      {
+        "word_en": "Arabic",
+        "meaning_ar": "العربية"
+      },
+      {
+        "word_en": "English",
+        "meaning_ar": "الإنجليزية"
+      },
+      {
+        "word_en": "French",
+        "meaning_ar": "الفرنسية"
+      }
+    ]
+  },
+  "audio_items": [
+    {
+      "id": "u1_l8_audio_001",
+      "text_en": "Hi, I'm Walid.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Hi, I'm Walid.",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l8_audio_002",
+      "text_en": "I'm ten.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "I'm ten.",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l8_audio_003",
+      "text_en": "I live in Algiers.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "I live in Algiers.",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l8_audio_004",
+      "text_en": "I speak Arabic, English and French.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "I speak Arabic, English and French.",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l8_audio_005",
+      "text_en": "This is my friend, Peter.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "This is my friend, Peter.",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l8_audio_006",
+      "text_en": "He lives in London.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "He lives in London.",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l8_audio_007",
+      "text_en": "He speaks English.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "He speaks English.",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l8_audio_008",
+      "text_en": "My friend",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "My friend",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l8_audio_009",
+      "text_en": "My friends",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "My friends",
+        "lang": "en-US",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    }
+  ],
+  "reading": {
+    "id": "u1_l8_reading_001",
+    "title_ar": "اقرأ وتعرّف على وليد وصديقه",
+    "text_en": "Hi, I'm Walid. I'm ten. I live in Algiers. I speak Arabic, English and French. This is my friend, Peter. He lives in London. He speaks English.",
+    "audio": {
+      "enabled": true,
+      "mode": "tts",
+      "text_en": "Hi, I'm Walid. I'm ten. I live in Algiers. I speak Arabic, English and French. This is my friend, Peter. He lives in London. He speaks English.",
+      "lang": "en-US",
+      "rate": 0.82,
+      "show_play_button": true
+    }
+  },
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "read_listen",
+      "title_ar": "وليد يعرّف بنفسه",
+      "audio_required": true
+    },
+    {
+      "stage": 2,
+      "type": "learn",
+      "title_ar": "قدّم صديقك"
+    },
+    {
+      "stage": 3,
+      "type": "grammar",
+      "title_ar": "live / lives و speak / speaks"
+    },
+    {
+      "stage": 4,
+      "type": "singular_plural",
+      "title_ar": "My friend / My friends"
+    },
+    {
+      "stage": 5,
+      "type": "practice",
+      "title_ar": "تدرّب"
+    },
+    {
+      "stage": 6,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "u1_l8_mcq_001",
+        "question_ar": "ما اسم الطفل في النص؟",
+        "options": [
+          "Walid",
+          "Amine",
+          "Peter"
+        ],
+        "answer": "Walid",
+        "points": 1
+      },
+      {
+        "id": "u1_l8_mcq_002",
+        "question_ar": "اختر الجملة الصحيحة.",
+        "options": [
+          "I live in Algiers.",
+          "I lives in Algiers.",
+          "I living in Algiers."
+        ],
+        "answer": "I live in Algiers.",
+        "points": 1
+      },
+      {
+        "id": "u1_l8_mcq_003",
+        "question_ar": "اختر الكلمة الصحيحة كما في الكتاب.",
+        "options": [
+          "Arabic",
+          "arabic",
+          "ArAbic"
+        ],
+        "answer": "Arabic",
+        "points": 1
+      },
+      {
+        "id": "u1_l8_mcq_004",
+        "question_ar": "أين يعيش Peter؟",
+        "options": [
+          "London",
+          "Algiers",
+          "Paris"
+        ],
+        "answer": "London",
+        "points": 1
+      },
+      {
+        "id": "u1_l8_mcq_005",
+        "question_ar": "ماذا يتحدث Peter؟",
+        "options": [
+          "English",
+          "French",
+          "Arabic"
+        ],
+        "answer": "English",
+        "points": 1
+      },
+      {
+        "id": "u1_l8_mcq_006",
+        "question_ar": "أي صيغة صحيحة مع he؟",
+        "options": [
+          "He lives",
+          "He live",
+          "He living"
+        ],
+        "answer": "He lives",
+        "points": 1
+      }
+    ],
+    "matching": [
+      {
+        "id": "u1_l8_match_001",
+        "instruction_ar": "طابق بداية الجملة بنهايتها الصحيحة.",
+        "interaction": "two_column_click_match",
+        "left": [
+          {
+            "id": "l1",
+            "text": "Peter"
+          },
+          {
+            "id": "l2",
+            "text": "He"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": "lives in London."
+          },
+          {
+            "id": "r2",
+            "text": "speaks English."
+          }
+        ],
+        "pairs": [
+          {
+            "left_id": "l1",
+            "right_id": "r1"
+          },
+          {
+            "left_id": "l2",
+            "right_id": "r2"
+          }
+        ],
+        "shuffle_right": true,
+        "draw_lines": true,
+        "lock_correct_pair": true,
+        "note_ar": "المطابقة مبنية على جمل كاملة لتجنب الغموض الموجود في الربط البصري المختصر."
+      },
+      {
+        "id": "u1_l8_match_002",
+        "instruction_ar": "طابق الضمير بالفعل الصحيح.",
+        "interaction": "two_column_click_match",
+        "left": [
+          {
+            "id": "s1",
+            "text": "I"
+          },
+          {
+            "id": "s2",
+            "text": "You"
+          },
+          {
+            "id": "s3",
+            "text": "He"
+          },
+          {
+            "id": "s4",
+            "text": "She"
+          }
+        ],
+        "right": [
+          {
+            "id": "v1",
+            "text": "live"
+          },
+          {
+            "id": "v2",
+            "text": "live"
+          },
+          {
+            "id": "v3",
+            "text": "lives"
+          },
+          {
+            "id": "v4",
+            "text": "lives"
+          }
+        ],
+        "pairs": [
+          {
+            "left_id": "s1",
+            "right_id": "v1"
+          },
+          {
+            "left_id": "s2",
+            "right_id": "v2"
+          },
+          {
+            "left_id": "s3",
+            "right_id": "v3"
+          },
+          {
+            "left_id": "s4",
+            "right_id": "v4"
+          }
+        ],
+        "shuffle_right": true,
+        "draw_lines": true,
+        "lock_correct_pair": true
+      }
+    ],
+    "fill_blanks": [
+      {
+        "id": "u1_l8_fill_001",
+        "instruction_ar": "أكمل بالفعل الصحيح.",
+        "sentence_en": "I ___ in Algiers.",
+        "answer": "live",
+        "accepted_answers": [
+          "live",
+          "Live"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u1_l8_fill_002",
+        "instruction_ar": "أكمل بالفعل الصحيح.",
+        "sentence_en": "He ___ in London.",
+        "answer": "lives",
+        "accepted_answers": [
+          "lives",
+          "Lives"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u1_l8_fill_003",
+        "instruction_ar": "أكمل بالفعل الصحيح.",
+        "sentence_en": "I ___ English.",
+        "answer": "speak",
+        "accepted_answers": [
+          "speak",
+          "Speak"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u1_l8_fill_004",
+        "instruction_ar": "أكمل بالفعل الصحيح.",
+        "sentence_en": "He ___ English.",
+        "answer": "speaks",
+        "accepted_answers": [
+          "speaks",
+          "Speaks"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u1_l8_fill_005",
+        "instruction_ar": "أكمل الكلمة.",
+        "sentence_en": "This is my ___.",
+        "answer": "friend",
+        "accepted_answers": [
+          "friend",
+          "Friend"
+        ],
+        "points": 1
+      }
+    ],
+    "true_false": [
+      {
+        "id": "u1_l8_tf_001",
+        "sentence_en": "Walid lives in Algiers.",
+        "answer": true,
+        "points": 1
+      },
+      {
+        "id": "u1_l8_tf_002",
+        "sentence_en": "Walid speaks only English.",
+        "answer": false,
+        "points": 1
+      },
+      {
+        "id": "u1_l8_tf_003",
+        "sentence_en": "Peter lives in London.",
+        "answer": true,
+        "points": 1
+      },
+      {
+        "id": "u1_l8_tf_004",
+        "sentence_en": "Peter speaks French.",
+        "answer": false,
+        "points": 1
+      }
+    ],
+    "sentence_order": [
+      {
+        "id": "u1_l8_order_001",
+        "instruction_ar": "رتب الكلمات.",
+        "tokens": [
+          "Algiers.",
+          "in",
+          "live",
+          "I"
+        ],
+        "answer": [
+          "I",
+          "live",
+          "in",
+          "Algiers."
+        ],
+        "points": 1
+      },
+      {
+        "id": "u1_l8_order_002",
+        "instruction_ar": "رتب الكلمات.",
+        "tokens": [
+          "London.",
+          "in",
+          "lives",
+          "He"
+        ],
+        "answer": [
+          "He",
+          "lives",
+          "in",
+          "London."
+        ],
+        "points": 1
+      },
+      {
+        "id": "u1_l8_order_003",
+        "instruction_ar": "رتب الكلمات.",
+        "tokens": [
+          "friend,",
+          "my",
+          "is",
+          "This",
+          "Peter."
+        ],
+        "answer": [
+          "This",
+          "is",
+          "my",
+          "friend,",
+          "Peter."
+        ],
+        "points": 1
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "u1_l8_listen_001",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر الجملة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "I live in Algiers.",
+          "lang": "en-US",
+          "rate": 0.84,
+          "show_play_button": true
+        },
+        "options": [
+          "I live in Algiers.",
+          "He lives in London.",
+          "I speak French."
+        ],
+        "answer": "I live in Algiers.",
+        "points": 1
+      },
+      {
+        "id": "u1_l8_listen_002",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر الجملة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "He lives in London.",
+          "lang": "en-US",
+          "rate": 0.84,
+          "show_play_button": true
+        },
+        "options": [
+          "He lives in London.",
+          "I live in Algiers.",
+          "He speaks French."
+        ],
+        "answer": "He lives in London.",
+        "points": 1
+      },
+      {
+        "id": "u1_l8_listen_003",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر الجملة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "He speaks English.",
+          "lang": "en-US",
+          "rate": 0.84,
+          "show_play_button": true
+        },
+        "options": [
+          "He speaks English.",
+          "I speak Arabic.",
+          "He lives in London."
+        ],
+        "answer": "He speaks English.",
+        "points": 1
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u1_l8_quiz_001",
+    "title_ar": "اختبر نفسك – My Friend and I",
+    "question_count": 10,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "sources": [
+      "multiple_choice",
+      "matching",
+      "fill_blanks",
+      "true_false",
+      "sentence_order",
+      "listen_and_choose"
+    ],
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "audio_policy": {
+    "enabled": true,
+    "rule": "أي نشاط استماع يجب أن يحتوي زر تشغيل صوت فعّال.",
+    "fallback": "browser_tts",
+    "lang": "en-US",
+    "allow_replay": true
+  },
+  "curriculum_guard": {
+    "note_ar": "لم تُضف بلدان أو لغات جديدة خارج أمثلة الكتاب. جزء Let's sing استُخدمت عباراته كتدريب قراءة ونطق فقط دون موسيقى."
+  }
+}

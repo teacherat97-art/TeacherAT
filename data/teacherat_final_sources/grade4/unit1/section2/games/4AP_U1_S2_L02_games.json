@@ -1,0 +1,66 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence One: Family and Friends",
+  "unit": "Unit 1",
+  "section": "Section Two: Friends",
+  "language": "English",
+  "design_principle": "Each lesson independently supports the educational tool and educational games.",
+  "lesson_number": 2,
+  "lesson_title": "Countries and Nationalities",
+  "purpose": "Educational games content definition",
+  "learning_targets": [
+    "Recognize selected countries and flags.",
+    "Use the matching nationality adjectives.",
+    "Answer Where are you from?",
+    "Notice nationality forms such as -ian, -ese and -ish."
+  ],
+  "allowed_vocabulary": [
+    "Algeria",
+    "Britain",
+    "Egypt",
+    "The U.S.A",
+    "China",
+    "France",
+    "Algerian",
+    "British",
+    "Egyptian",
+    "American",
+    "Chinese",
+    "French"
+  ],
+  "allowed_language_patterns": [
+    "Where are you from?",
+    "I am from Algeria.",
+    "I am Algerian.",
+    "Algeria → Algerian",
+    "Britain → British",
+    "France → French",
+    "China → Chinese",
+    "Egypt → Egyptian",
+    "The U.S.A → American"
+  ],
+  "games": [
+    {
+      "title": "Match the Flag",
+      "rule": "Generate a short interactive activity using only this lesson's declared content and previously learned prerequisites."
+    },
+    {
+      "title": "Country to Nationality",
+      "rule": "Generate a short interactive activity using only this lesson's declared content and previously learned prerequisites."
+    },
+    {
+      "title": "Build the Nationality",
+      "rule": "Generate a short interactive activity using only this lesson's declared content and previously learned prerequisites."
+    },
+    {
+      "title": "Where Are You From?",
+      "rule": "Generate a short interactive activity using only this lesson's declared content and previously learned prerequisites."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "recognition/matching",
+    "medium": "completion/sorting",
+    "hard": "sentence reconstruction/information extraction"
+  }
+}

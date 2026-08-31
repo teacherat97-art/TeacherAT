@@ -1,0 +1,110 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit_id": "u2",
+  "section_id": "u2_s1",
+  "lesson_id": "u2_s1_l5",
+  "lesson_order_in_section": 5,
+  "lesson_order_in_unit": 5,
+  "lesson_title_en": "I Read and Discover",
+  "games": [
+    {
+      "game_id": "u2_s1_l5_game_001",
+      "type": "quick_choice",
+      "title_ar": "هل يوجد؟",
+      "skill": "is_there",
+      "questions": [
+        {
+          "prompt": "___ a hotel in your hometown?",
+          "options": [
+            "Is there",
+            "Are there",
+            "There is"
+          ],
+          "answer": "Is there"
+        },
+        {
+          "prompt": "Is there a library? — ___",
+          "options": [
+            "Yes, there is.",
+            "Yes, there are.",
+            "Yes, it is."
+          ],
+          "answer": "Yes, there is."
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s1_l5_game_002",
+      "type": "memory_match",
+      "title_ar": "مرافق ومواقع",
+      "skill": "amenities_positions",
+      "pairs": [
+        {
+          "left": "hotel",
+          "right": "فندق"
+        },
+        {
+          "left": "library",
+          "right": "مكتبة"
+        },
+        {
+          "left": "bank",
+          "right": "بنك"
+        },
+        {
+          "left": "town hall",
+          "right": "دار البلدية"
+        },
+        {
+          "left": "police station",
+          "right": "مركز الشرطة"
+        }
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u2_s1_l5_game_003",
+      "type": "position_choice",
+      "title_ar": "أين المكان؟",
+      "skill": "prepositions_of_place",
+      "vocabulary": [
+        "next to",
+        "between",
+        "behind",
+        "opposite",
+        "in front of"
+      ]
+    },
+    {
+      "game_id": "u2_s1_l5_game_004",
+      "type": "sentence_builder",
+      "title_ar": "كوّن جملة مكان",
+      "skill": "location_sentence",
+      "rounds": [
+        {
+          "tokens": [
+            "The hotel",
+            "is",
+            "next to",
+            "the library."
+          ],
+          "answer": "The hotel is next to the library."
+        },
+        {
+          "tokens": [
+            "The bank",
+            "is",
+            "between",
+            "the school",
+            "and",
+            "the mall."
+          ],
+          "answer": "The bank is between the school and the mall."
+        }
+      ]
+    }
+  ]
+}

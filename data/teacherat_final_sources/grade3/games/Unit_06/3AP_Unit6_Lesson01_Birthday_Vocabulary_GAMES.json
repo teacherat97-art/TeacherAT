@@ -1,0 +1,392 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u6",
+  "lesson_id": "u6_l1",
+  "lesson_title_en": "Birthday Vocabulary",
+  "games": [
+    {
+      "game_id": "u6_l1_game_001",
+      "type": "picture_word_match",
+      "title_ar": "صورة وكلمة",
+      "pairs": [
+        [
+          "plate",
+          "img_plate"
+        ],
+        [
+          "spoon",
+          "img_spoon"
+        ],
+        [
+          "fork",
+          "img_fork"
+        ],
+        [
+          "cake",
+          "img_cake"
+        ],
+        [
+          "sweet",
+          "img_sweet"
+        ],
+        [
+          "candles",
+          "img_candles"
+        ],
+        [
+          "knife",
+          "img_knife"
+        ],
+        [
+          "glass",
+          "img_glass"
+        ]
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u6_l1_game_002",
+      "type": "listen_and_tap",
+      "title_ar": "استمع واضغط",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "plate",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "plate",
+            "spoon",
+            "fork",
+            "cake",
+            "sweet",
+            "candles",
+            "knife",
+            "glass"
+          ],
+          "answer": "plate"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "spoon",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "plate",
+            "spoon",
+            "fork",
+            "cake",
+            "sweet",
+            "candles",
+            "knife",
+            "glass"
+          ],
+          "answer": "spoon"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "fork",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "plate",
+            "spoon",
+            "fork",
+            "cake",
+            "sweet",
+            "candles",
+            "knife",
+            "glass"
+          ],
+          "answer": "fork"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "cake",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "plate",
+            "spoon",
+            "fork",
+            "cake",
+            "sweet",
+            "candles",
+            "knife",
+            "glass"
+          ],
+          "answer": "cake"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "sweet",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "plate",
+            "spoon",
+            "fork",
+            "cake",
+            "sweet",
+            "candles",
+            "knife",
+            "glass"
+          ],
+          "answer": "sweet"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "candles",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "plate",
+            "spoon",
+            "fork",
+            "cake",
+            "sweet",
+            "candles",
+            "knife",
+            "glass"
+          ],
+          "answer": "candles"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "knife",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "plate",
+            "spoon",
+            "fork",
+            "cake",
+            "sweet",
+            "candles",
+            "knife",
+            "glass"
+          ],
+          "answer": "knife"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "glass",
+            "lang": "en-GB",
+            "rate": 0.76,
+            "show_play_button": true,
+            "allow_replay": true
+          },
+          "options": [
+            "plate",
+            "spoon",
+            "fork",
+            "cake",
+            "sweet",
+            "candles",
+            "knife",
+            "glass"
+          ],
+          "answer": "glass"
+        }
+      ]
+    },
+    {
+      "game_id": "u6_l1_game_003",
+      "type": "category_sort",
+      "title_ar": "أدوات المائدة أم أشياء عيد الميلاد؟",
+      "buckets": [
+        "tableware",
+        "birthday_items"
+      ],
+      "items": [
+        "plate",
+        "spoon",
+        "fork",
+        "knife",
+        "glass",
+        "cake",
+        "sweet",
+        "candles"
+      ],
+      "answers": {
+        "plate": "tableware",
+        "spoon": "tableware",
+        "fork": "tableware",
+        "knife": "tableware",
+        "glass": "tableware",
+        "cake": "birthday_items",
+        "sweet": "birthday_items",
+        "candles": "birthday_items"
+      }
+    },
+    {
+      "game_id": "u6_l1_game_004",
+      "type": "memory_pairs",
+      "title_ar": "ذاكرة عيد الميلاد",
+      "pairs": [
+        [
+          "plate",
+          "img_plate"
+        ],
+        [
+          "spoon",
+          "img_spoon"
+        ],
+        [
+          "fork",
+          "img_fork"
+        ],
+        [
+          "cake",
+          "img_cake"
+        ],
+        [
+          "sweet",
+          "img_sweet"
+        ],
+        [
+          "candles",
+          "img_candles"
+        ],
+        [
+          "knife",
+          "img_knife"
+        ],
+        [
+          "glass",
+          "img_glass"
+        ]
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u6_l1_game_005",
+      "type": "missing_letter",
+      "title_ar": "الحرف الناقص",
+      "rounds": [
+        {
+          "prompt": "pl_te",
+          "answer": "a"
+        },
+        {
+          "prompt": "sp_on",
+          "answer": "o"
+        },
+        {
+          "prompt": "f_rk",
+          "answer": "o"
+        },
+        {
+          "prompt": "c_ke",
+          "answer": "a"
+        },
+        {
+          "prompt": "sw_et",
+          "answer": "e"
+        },
+        {
+          "prompt": "cand_es",
+          "answer": "l"
+        },
+        {
+          "prompt": "kn_fe",
+          "answer": "i"
+        },
+        {
+          "prompt": "gl_ss",
+          "answer": "a"
+        }
+      ]
+    },
+    {
+      "game_id": "u6_l1_game_006",
+      "type": "quick_choice",
+      "title_ar": "اختر بسرعة",
+      "rounds": [
+        {
+          "prompt_ar": "اختر الكعكة",
+          "options": [
+            "cake",
+            "plate",
+            "glass"
+          ],
+          "answer": "cake"
+        },
+        {
+          "prompt_ar": "اختر الشموع",
+          "options": [
+            "candles",
+            "knife",
+            "fork"
+          ],
+          "answer": "candles"
+        },
+        {
+          "prompt_ar": "اختر الملعقة",
+          "options": [
+            "spoon",
+            "sweet",
+            "glass"
+          ],
+          "answer": "spoon"
+        },
+        {
+          "prompt_ar": "اختر الكأس",
+          "options": [
+            "glass",
+            "plate",
+            "knife"
+          ],
+          "answer": "glass"
+        }
+      ]
+    }
+  ],
+  "game_policy": {
+    "strict_to_lesson": true,
+    "immediate_feedback": true,
+    "shuffle_where_possible": true,
+    "audio_replay": true
+  }
+}

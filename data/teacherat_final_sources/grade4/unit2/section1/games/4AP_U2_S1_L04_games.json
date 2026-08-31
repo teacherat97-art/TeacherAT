@@ -1,0 +1,73 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Two",
+  "unit": "Unit 2",
+  "section": "Section One",
+  "theme": "School",
+  "language": "English",
+  "design_principle": "Each lesson must independently power both the educational tool and the educational games.",
+  "lesson_number": 4,
+  "lesson_title": "School Furniture",
+  "purpose": "Educational games content definition",
+  "learning_targets": [
+    "Identify and name common school furniture and classroom equipment.",
+    "Match school furniture to the correct school place.",
+    "Differentiate objects used in the classroom, computer room and headmaster's office.",
+    "Use the target vocabulary accurately in short identification tasks."
+  ],
+  "allowed_vocabulary": [
+    "desk and chair",
+    "desk",
+    "map",
+    "board",
+    "computer",
+    "bookcase",
+    "lockers",
+    "classroom",
+    "computer room",
+    "headmaster's office"
+  ],
+  "allowed_language_patterns": [
+    "This is a computer.",
+    "This is a desk.",
+    "These are lockers.",
+    "The board is in the classroom.",
+    "The computer is in the computer room.",
+    "The desk is in the headmaster's office."
+  ],
+  "games": [
+    {
+      "type": "picture_label",
+      "title": "Name the Furniture",
+      "instruction": "Choose the correct school-furniture word."
+    },
+    {
+      "type": "place_match",
+      "title": "Where Does It Belong?",
+      "instruction": "Match each furniture item with the correct school place."
+    },
+    {
+      "type": "category_sort",
+      "title": "Classroom or Office?",
+      "instruction": "Sort furniture into classroom, computer room or headmaster's office."
+    },
+    {
+      "type": "word_picture_memory",
+      "title": "Furniture Memory",
+      "instruction": "Match each word with its correct picture."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "recognition and direct matching",
+    "medium": "sorting, completion or sentence choice",
+    "hard": "sentence construction or short reading comprehension"
+  },
+  "generation_rules": [
+    "Use only this lesson's declared content plus previously learned prerequisite language.",
+    "Do not introduce future core content.",
+    "Each game item must have one clear expected answer.",
+    "Give corrective feedback after errors.",
+    "For phonics, judge by sound category rather than spelling similarity."
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "schema_version": "teacherat_games_v1",
+  "grade_id": "4AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "unit_1",
+  "unit_order": 1,
+  "section_id": "section_1",
+  "section_order": 1,
+  "lesson_id": "u1_s1_l1",
+  "lesson_order": 1,
+  "lesson_title_en": "My Family",
+  "lesson_title_ar": "عائلتي",
+  "games": {
+    "enabled": true,
+    "recommended": [
+      "family_match",
+      "who_is_who",
+      "reading_quiz",
+      "memory_match"
+    ],
+    "rules": {
+      "shuffle": true,
+      "immediate_feedback": true,
+      "allow_replay_audio": true
+    }
+  },
+  "exercise_sources": {
+    "multiple_choice": [
+      {
+        "id": "mcq01",
+        "question_en": "How old is Lina?",
+        "options": [
+          "9",
+          "8",
+          "10"
+        ],
+        "answer": "9"
+      },
+      {
+        "id": "mcq02",
+        "question_en": "How many members are in Lina's family?",
+        "options": [
+          "5",
+          "4",
+          "6"
+        ],
+        "answer": "5"
+      },
+      {
+        "id": "mcq03",
+        "question_en": "Who is Lina's mother?",
+        "options": [
+          "Amina",
+          "Maria",
+          "Ali"
+        ],
+        "answer": "Amina"
+      },
+      {
+        "id": "mcq04",
+        "question_en": "Who is Lina's brother?",
+        "options": [
+          "Ali",
+          "Mohamed",
+          "Maria"
+        ],
+        "answer": "Ali"
+      }
+    ],
+    "matching": [
+      {
+        "id": "match01",
+        "instruction_ar": "طابق العناصر المناسبة.",
+        "interaction": "two_column_click_match",
+        "left": [
+          {
+            "id": "l1",
+            "text": "Mohamed"
+          },
+          {
+            "id": "l2",
+            "text": "Amina"
+          },
+          {
+            "id": "l3",
+            "text": "Maria"
+          },
+          {
+            "id": "l4",
+            "text": "Ali"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": "father"
+          },
+          {
+            "id": "r2",
+            "text": "mother"
+          },
+          {
+            "id": "r3",
+            "text": "sister"
+          },
+          {
+            "id": "r4",
+            "text": "brother"
+          }
+        ],
+        "pairs": [
+          {
+            "left_id": "l1",
+            "right_id": "r1"
+          },
+          {
+            "left_id": "l2",
+            "right_id": "r2"
+          },
+          {
+            "left_id": "l3",
+            "right_id": "r3"
+          },
+          {
+            "left_id": "l4",
+            "right_id": "r4"
+          }
+        ],
+        "shuffle_right": true,
+        "draw_lines": true,
+        "lock_correct_pair": true
+      }
+    ],
+    "fill_blanks": [
+      {
+        "id": "fill01",
+        "sentence_en": "Lina is _____ years old.",
+        "answer": "9",
+        "accepted": [
+          "9"
+        ]
+      },
+      {
+        "id": "fill02",
+        "sentence_en": "There are _____ members in the family.",
+        "answer": "5",
+        "accepted": [
+          "5"
+        ]
+      },
+      {
+        "id": "fill03",
+        "sentence_en": "Maria is Lina's _____.",
+        "answer": "sister",
+        "accepted": [
+          "sister"
+        ]
+      },
+      {
+        "id": "fill04",
+        "sentence_en": "Ali is Lina's little _____.",
+        "answer": "brother",
+        "accepted": [
+          "brother"
+        ]
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "listen01",
+        "instruction_ar": "استمع ثم اختر الكلمة الصحيحة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "family",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "family",
+          "father / dad",
+          "mother / mum"
+        ],
+        "answer": "family"
+      },
+      {
+        "id": "listen02",
+        "instruction_ar": "استمع ثم اختر الكلمة الصحيحة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "father / dad",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "father / dad",
+          "family",
+          "mother / mum"
+        ],
+        "answer": "father / dad"
+      },
+      {
+        "id": "listen03",
+        "instruction_ar": "استمع ثم اختر الكلمة الصحيحة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "mother / mum",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "mother / mum",
+          "family",
+          "father / dad"
+        ],
+        "answer": "mother / mum"
+      }
+    ]
+  },
+  "audio_policy": {
+    "rule": "Any listening activity must render an enabled play button.",
+    "fallback": "browser_tts",
+    "lang": "en-US",
+    "rate": 0.85
+  }
+}

@@ -1,0 +1,577 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 1,
+  "unit": {
+    "unit_id": "u2",
+    "unit_order": 2,
+    "title_en": "My School",
+    "title_ar": "مدرستي"
+  },
+  "lesson": {
+    "lesson_id": "u2_l7",
+    "lesson_order": 7,
+    "title_en": "School Subjects",
+    "title_ar": "المواد الدراسية",
+    "source": {
+      "type": "official_textbook",
+      "pages": [
+        43,
+        44,
+        45
+      ],
+      "verified_from_uploaded_pages": true
+    }
+  },
+  "objectives_ar": [
+    "يتعرف التلميذ على أسماء المواد الدراسية الواردة في الدرس.",
+    "يسأل عن يوم دراسة مادة باستعمال: When do you have ...?",
+    "يجيب باستعمال: I have ... on ... .",
+    "يميز استعمال on مع أيام الأسبوع وin مع المدن.",
+    "يراجع التراكيب I am / I have / I live.",
+    "يقرأ جدولا مدرسيا بسيطا ويستخرج منه المادة واليوم."
+  ],
+  "core_vocabulary": [
+    {
+      "id": "u2_l7_subject_001",
+      "word_en": "Arabic",
+      "meaning_ar": "العربية",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Arabic",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l7_subject_002",
+      "word_en": "maths",
+      "meaning_ar": "الرياضيات",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "maths",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l7_subject_003",
+      "word_en": "science and technology",
+      "meaning_ar": "العلوم والتكنولوجيا",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "science and technology",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l7_subject_004",
+      "word_en": "French",
+      "meaning_ar": "الفرنسية",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "French",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l7_subject_005",
+      "word_en": "English",
+      "meaning_ar": "الإنجليزية",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "English",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l7_subject_006",
+      "word_en": "Islamic education",
+      "meaning_ar": "التربية الإسلامية",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Islamic education",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l7_subject_007",
+      "word_en": "civics",
+      "meaning_ar": "التربية المدنية",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "civics",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l7_subject_008",
+      "word_en": "arts",
+      "meaning_ar": "الفنون",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "arts",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l7_subject_009",
+      "word_en": "physical education",
+      "meaning_ar": "التربية البدنية",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "physical education",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l7_subject_010",
+      "word_en": "history and geography",
+      "meaning_ar": "التاريخ والجغرافيا",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "history and geography",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    }
+  ],
+  "grammar": {
+    "question_pattern": "When do you have {subject}?",
+    "answer_pattern": "I have {subject} on {day}.",
+    "examples": [
+      {
+        "q": "When do you have English?",
+        "a": "I have English on Monday."
+      },
+      {
+        "q": "When do you have maths?",
+        "a": "I have maths on Sunday."
+      },
+      {
+        "q": "When do you have arts?",
+        "a": "I have arts on Thursday."
+      }
+    ],
+    "review_patterns": [
+      "I am Sami.",
+      "I have Arabic and French on Monday.",
+      "I live in Oran."
+    ],
+    "prepositions": {
+      "days": "on",
+      "cities": "in"
+    }
+  },
+  "timetable_from_book": {
+    "Sunday": [
+      "English",
+      "maths",
+      "French"
+    ],
+    "Monday": [
+      "history and geography",
+      "science and technology",
+      "Islamic education"
+    ],
+    "Tuesday": [
+      "Arabic",
+      "French",
+      "arts"
+    ],
+    "Wednesday": [
+      "science and technology",
+      "Arabic",
+      "civics"
+    ],
+    "Thursday": [
+      "maths",
+      "history and geography",
+      "physical education"
+    ]
+  },
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "learn",
+      "title_ar": "تعلّم المواد الدراسية",
+      "audio": true
+    },
+    {
+      "stage": 2,
+      "type": "dialogue",
+      "title_ar": "اسأل وأجب عن المواد والأيام"
+    },
+    {
+      "stage": 3,
+      "type": "sentence_builder",
+      "title_ar": "كوّن الجملة الصحيحة"
+    },
+    {
+      "stage": 4,
+      "type": "choose_correct",
+      "title_ar": "اختر الإجابة الصحيحة"
+    },
+    {
+      "stage": 5,
+      "type": "timetable",
+      "title_ar": "اقرأ الجدول المدرسي"
+    },
+    {
+      "stage": 6,
+      "type": "listen_choose",
+      "title_ar": "استمع واختر",
+      "audio_required": true
+    },
+    {
+      "stage": 7,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "sentence_builder": [
+      {
+        "id": "u2_l7_build_001",
+        "parts": [
+          "I",
+          "am",
+          "Sami."
+        ],
+        "answer": "I am Sami.",
+        "points": 1
+      },
+      {
+        "id": "u2_l7_build_002",
+        "parts": [
+          "I",
+          "have",
+          "Arabic and French",
+          "on Monday."
+        ],
+        "answer": "I have Arabic and French on Monday.",
+        "points": 1
+      },
+      {
+        "id": "u2_l7_build_003",
+        "parts": [
+          "I",
+          "live",
+          "in Oran."
+        ],
+        "answer": "I live in Oran.",
+        "points": 1
+      }
+    ],
+    "choose_correct": [
+      {
+        "id": "u2_l7_choose_001",
+        "prompt": "Maria lives ___ Bejaia.",
+        "options": [
+          "in",
+          "on"
+        ],
+        "answer": "in",
+        "points": 1
+      },
+      {
+        "id": "u2_l7_choose_002",
+        "prompt": "I have Islamic education ___ Sunday.",
+        "options": [
+          "in",
+          "on"
+        ],
+        "answer": "on",
+        "points": 1
+      },
+      {
+        "id": "u2_l7_choose_003",
+        "prompt": "I ___ physical education on Thursday.",
+        "options": [
+          "have",
+          "am"
+        ],
+        "answer": "have",
+        "points": 1
+      },
+      {
+        "id": "u2_l7_choose_004",
+        "prompt": "I have ___ on Monday.",
+        "options": [
+          "english",
+          "English"
+        ],
+        "answer": "English",
+        "points": 1
+      }
+    ],
+    "timetable_questions": [
+      {
+        "id": "u2_l7_tt_001",
+        "question": "When do you have English?",
+        "answer": "I have English on Sunday.",
+        "points": 1
+      },
+      {
+        "id": "u2_l7_tt_002",
+        "question": "When do you have science and technology?",
+        "accepted_answers": [
+          "I have science and technology on Monday.",
+          "I have science and technology on Wednesday."
+        ],
+        "points": 1
+      },
+      {
+        "id": "u2_l7_tt_003",
+        "question": "When do you have maths?",
+        "accepted_answers": [
+          "I have maths on Sunday.",
+          "I have maths on Thursday."
+        ],
+        "points": 1
+      },
+      {
+        "id": "u2_l7_tt_004",
+        "question": "When do you have arts?",
+        "answer": "I have arts on Tuesday.",
+        "points": 1
+      },
+      {
+        "id": "u2_l7_tt_005",
+        "question": "When do you have physical education?",
+        "answer": "I have physical education on Thursday.",
+        "points": 1
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "u2_l7_listen_001",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Arabic",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "Arabic",
+          "maths",
+          "English"
+        ],
+        "answer": "Arabic",
+        "points": 1
+      },
+      {
+        "id": "u2_l7_listen_002",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "maths",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "maths",
+          "science and technology",
+          "Islamic education"
+        ],
+        "answer": "maths",
+        "points": 1
+      },
+      {
+        "id": "u2_l7_listen_003",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "science and technology",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "science and technology",
+          "French",
+          "civics"
+        ],
+        "answer": "science and technology",
+        "points": 1
+      },
+      {
+        "id": "u2_l7_listen_004",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "French",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "French",
+          "English",
+          "arts"
+        ],
+        "answer": "French",
+        "points": 1
+      },
+      {
+        "id": "u2_l7_listen_005",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "English",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "English",
+          "Islamic education",
+          "physical education"
+        ],
+        "answer": "English",
+        "points": 1
+      },
+      {
+        "id": "u2_l7_listen_006",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Islamic education",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "Islamic education",
+          "civics",
+          "history and geography"
+        ],
+        "answer": "Islamic education",
+        "points": 1
+      },
+      {
+        "id": "u2_l7_listen_007",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "civics",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "civics",
+          "arts",
+          "Arabic"
+        ],
+        "answer": "civics",
+        "points": 1
+      },
+      {
+        "id": "u2_l7_listen_008",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "arts",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "arts",
+          "physical education",
+          "maths"
+        ],
+        "answer": "arts",
+        "points": 1
+      },
+      {
+        "id": "u2_l7_listen_009",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "physical education",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "physical education",
+          "history and geography",
+          "science and technology"
+        ],
+        "answer": "physical education",
+        "points": 1
+      },
+      {
+        "id": "u2_l7_listen_010",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "history and geography",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "history and geography",
+          "Arabic",
+          "French"
+        ],
+        "answer": "history and geography",
+        "points": 1
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u2_l7_quiz_001",
+    "title_ar": "اختبر نفسك – School Subjects",
+    "question_count": 10,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "audio_policy": {
+    "enabled": true,
+    "fallback": "browser_tts",
+    "lang": "en-GB",
+    "allow_replay": true
+  },
+  "curriculum_guard": {
+    "use_uploaded_textbook_content": true,
+    "note_ar": "المحتوى مبني على الصفحات 43–45 المرفقة، مع إدراج history and geography لأنه ظاهر في جدول الحصص في الصفحة 45."
+  }
+}

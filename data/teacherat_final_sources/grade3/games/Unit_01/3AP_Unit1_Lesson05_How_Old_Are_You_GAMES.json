@@ -1,0 +1,196 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u1",
+  "lesson_id": "u1_l5",
+  "lesson_title_en": "How Old Are You?",
+  "games": [
+    {
+      "game_id": "u1_l5_game_001",
+      "type": "question_answer_match",
+      "title_ar": "سؤال وجواب",
+      "skill": "age_question_answer",
+      "pairs": [
+        {
+          "left": "How old are you?",
+          "right": "I'm 6."
+        },
+        {
+          "left": "How old are you?",
+          "right": "I'm 8."
+        }
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u1_l5_game_002",
+      "type": "word_order",
+      "title_ar": "رتب سؤال العمر",
+      "skill": "sentence_structure",
+      "rounds": [
+        {
+          "tokens": [
+            "you",
+            "old",
+            "How",
+            "are",
+            "?"
+          ],
+          "answer": [
+            "How",
+            "old",
+            "are",
+            "you",
+            "?"
+          ]
+        },
+        {
+          "tokens": [
+            "6.",
+            "I'm"
+          ],
+          "answer": [
+            "I'm",
+            "6."
+          ]
+        },
+        {
+          "tokens": [
+            "8.",
+            "I'm"
+          ],
+          "answer": [
+            "I'm",
+            "8."
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l5_game_003",
+      "type": "listen_and_catch",
+      "title_ar": "استمع واختر العمر",
+      "skill": "listening",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "I'm six.",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "6",
+            "8",
+            "9"
+          ],
+          "answer": "6"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "I'm eight.",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "7",
+            "8",
+            "10"
+          ],
+          "answer": "8"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "How old are you?",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "How old are you?",
+            "How are you?",
+            "What's your name?"
+          ],
+          "answer": "How old are you?"
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l5_game_004",
+      "type": "dialogue_builder",
+      "title_ar": "ابنِ حوار العمر",
+      "skill": "dialogue",
+      "rounds": [
+        {
+          "cards": [
+            "I'm 8.",
+            "How old are you?"
+          ],
+          "answer": [
+            "How old are you?",
+            "I'm 8."
+          ]
+        },
+        {
+          "cards": [
+            "I'm 6.",
+            "How old are you?"
+          ],
+          "answer": [
+            "How old are you?",
+            "I'm 6."
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l5_game_005",
+      "type": "speed_choice",
+      "title_ar": "تحدي العمر",
+      "skill": "rapid_recognition",
+      "time_limit_seconds": 30,
+      "questions": [
+        {
+          "prompt_ar": "اختر سؤال العمر.",
+          "options": [
+            "How old are you?",
+            "How are you?",
+            "What's your name?"
+          ],
+          "answer": "How old are you?"
+        },
+        {
+          "prompt_ar": "اختر جواب العمر.",
+          "options": [
+            "I'm 8.",
+            "I'm fine.",
+            "I'm Lina."
+          ],
+          "answer": "I'm 8."
+        },
+        {
+          "prompt_ar": "اختر جواب العمر.",
+          "options": [
+            "I'm sad.",
+            "I'm 6.",
+            "Hello."
+          ],
+          "answer": "I'm 6."
+        }
+      ]
+    }
+  ],
+  "game_policy": {
+    "use_only_lesson_content": true,
+    "immediate_feedback": true,
+    "shuffle": true,
+    "audio_rule": "أي لعبة استماع يجب أن تحتوي زر صوت فعّال."
+  }
+}

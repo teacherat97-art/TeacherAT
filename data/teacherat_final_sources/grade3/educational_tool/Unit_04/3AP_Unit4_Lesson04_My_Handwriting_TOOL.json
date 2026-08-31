@@ -1,0 +1,602 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 2,
+  "unit": {
+    "unit_id": "u4",
+    "unit_order": 4,
+    "title_en": "My Playtime",
+    "title_ar": "وقت اللعب"
+  },
+  "lesson": {
+    "lesson_id": "u4_l4",
+    "lesson_order": 4,
+    "title_en": "My Handwriting – c, a, d, e, g",
+    "title_ar": "الكتابة – الحروف c, a, d, e, g",
+    "source": {
+      "type": "official_textbook",
+      "verified_from_uploaded_page": true
+    }
+  },
+  "objectives_ar": [
+    "يتعرف التلميذ على أشكال الحروف c و a و d و e و g.",
+    "يميز بين الحروف الصغيرة c, a, d, e, g والحروف الكبيرة C, A, D, E, G.",
+    "يتدرب بصرياً على اتجاه وشكل كتابة الحروف.",
+    "يطابق الحرف الصغير مع نظيره الكبير.",
+    "يميز الحروف المتقاربة بصرياً.",
+    "يحاكي التدريب على الكتابة اليدوية رقمياً مع الحفاظ على هدف الدرس الأصلي."
+  ],
+  "handwriting_focus": {
+    "lowercase": [
+      "c",
+      "a",
+      "d",
+      "e",
+      "g"
+    ],
+    "uppercase": [
+      "C",
+      "A",
+      "D",
+      "E",
+      "G"
+    ],
+    "pairs": [
+      [
+        "c",
+        "C"
+      ],
+      [
+        "a",
+        "A"
+      ],
+      [
+        "d",
+        "D"
+      ],
+      [
+        "e",
+        "E"
+      ],
+      [
+        "g",
+        "G"
+      ]
+    ],
+    "air_writing": true,
+    "digital_trace": true,
+    "note_ar": "الموقع يحاكي أهداف handwriting بالتتبع البصري والإصبع/المؤشر، مع بقاء التدريب بالقلم والورق ضرورياً."
+  },
+  "letter_cards": [
+    {
+      "lower": "c",
+      "upper": "C",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "C",
+        "lang": "en-GB",
+        "rate": 0.75,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "lower": "a",
+      "upper": "A",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "A",
+        "lang": "en-GB",
+        "rate": 0.75,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "lower": "d",
+      "upper": "D",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "D",
+        "lang": "en-GB",
+        "rate": 0.75,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "lower": "e",
+      "upper": "E",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "E",
+        "lang": "en-GB",
+        "rate": 0.75,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "lower": "g",
+      "upper": "G",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "G",
+        "lang": "en-GB",
+        "rate": 0.75,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    }
+  ],
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "letter_intro",
+      "title_ar": "تعرّف على الحروف",
+      "letters": [
+        "c",
+        "a",
+        "d",
+        "e",
+        "g"
+      ]
+    },
+    {
+      "stage": 2,
+      "type": "air_write",
+      "title_ar": "اكتب الحروف بإصبعك في الهواء",
+      "letters": [
+        "c",
+        "a",
+        "d",
+        "e",
+        "g"
+      ]
+    },
+    {
+      "stage": 3,
+      "type": "visual_trace",
+      "title_ar": "تتبّع الحروف الصغيرة",
+      "letters": [
+        "c",
+        "a",
+        "d",
+        "e",
+        "g"
+      ]
+    },
+    {
+      "stage": 4,
+      "type": "visual_trace",
+      "title_ar": "تتبّع الحروف الكبيرة",
+      "letters": [
+        "C",
+        "A",
+        "D",
+        "E",
+        "G"
+      ]
+    },
+    {
+      "stage": 5,
+      "type": "case_match",
+      "title_ar": "طابق الصغير مع الكبير"
+    },
+    {
+      "stage": 6,
+      "type": "recognition",
+      "title_ar": "اختر الحرف الصحيح"
+    },
+    {
+      "stage": 7,
+      "type": "listen_choose",
+      "title_ar": "استمع واختر",
+      "audio_required": true
+    },
+    {
+      "stage": 8,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "match_cases": {
+      "interaction": "two_column_click_match",
+      "left": [
+        "c",
+        "a",
+        "d",
+        "e",
+        "g"
+      ],
+      "right": [
+        "G",
+        "C",
+        "E",
+        "A",
+        "D"
+      ],
+      "answers": {
+        "c": "C",
+        "a": "A",
+        "d": "D",
+        "e": "E",
+        "g": "G"
+      },
+      "shuffle_right": true,
+      "draw_lines": true,
+      "lock_correct_pair": true
+    },
+    "choose_lowercase": [
+      {
+        "prompt": "C",
+        "options": [
+          "c",
+          "e",
+          "g"
+        ],
+        "answer": "c"
+      },
+      {
+        "prompt": "A",
+        "options": [
+          "a",
+          "d",
+          "c"
+        ],
+        "answer": "a"
+      },
+      {
+        "prompt": "D",
+        "options": [
+          "d",
+          "a",
+          "g"
+        ],
+        "answer": "d"
+      },
+      {
+        "prompt": "E",
+        "options": [
+          "e",
+          "c",
+          "a"
+        ],
+        "answer": "e"
+      },
+      {
+        "prompt": "G",
+        "options": [
+          "g",
+          "e",
+          "d"
+        ],
+        "answer": "g"
+      }
+    ],
+    "choose_uppercase": [
+      {
+        "prompt": "c",
+        "options": [
+          "C",
+          "G",
+          "E"
+        ],
+        "answer": "C"
+      },
+      {
+        "prompt": "a",
+        "options": [
+          "A",
+          "D",
+          "C"
+        ],
+        "answer": "A"
+      },
+      {
+        "prompt": "d",
+        "options": [
+          "D",
+          "A",
+          "G"
+        ],
+        "answer": "D"
+      },
+      {
+        "prompt": "e",
+        "options": [
+          "E",
+          "C",
+          "A"
+        ],
+        "answer": "E"
+      },
+      {
+        "prompt": "g",
+        "options": [
+          "G",
+          "E",
+          "D"
+        ],
+        "answer": "G"
+      }
+    ],
+    "copy_pattern": [
+      {
+        "pattern": [
+          "c",
+          "c",
+          "?"
+        ],
+        "options": [
+          "c",
+          "a",
+          "e"
+        ],
+        "answer": "c"
+      },
+      {
+        "pattern": [
+          "a",
+          "a",
+          "?"
+        ],
+        "options": [
+          "d",
+          "a",
+          "g"
+        ],
+        "answer": "a"
+      },
+      {
+        "pattern": [
+          "d",
+          "d",
+          "?"
+        ],
+        "options": [
+          "d",
+          "g",
+          "a"
+        ],
+        "answer": "d"
+      },
+      {
+        "pattern": [
+          "e",
+          "e",
+          "?"
+        ],
+        "options": [
+          "c",
+          "e",
+          "g"
+        ],
+        "answer": "e"
+      },
+      {
+        "pattern": [
+          "g",
+          "g",
+          "?"
+        ],
+        "options": [
+          "a",
+          "d",
+          "g"
+        ],
+        "answer": "g"
+      },
+      {
+        "pattern": [
+          "C",
+          "C",
+          "?"
+        ],
+        "options": [
+          "C",
+          "A",
+          "G"
+        ],
+        "answer": "C"
+      },
+      {
+        "pattern": [
+          "A",
+          "A",
+          "?"
+        ],
+        "options": [
+          "D",
+          "A",
+          "E"
+        ],
+        "answer": "A"
+      },
+      {
+        "pattern": [
+          "D",
+          "D",
+          "?"
+        ],
+        "options": [
+          "G",
+          "D",
+          "C"
+        ],
+        "answer": "D"
+      },
+      {
+        "pattern": [
+          "E",
+          "E",
+          "?"
+        ],
+        "options": [
+          "E",
+          "C",
+          "A"
+        ],
+        "answer": "E"
+      },
+      {
+        "pattern": [
+          "G",
+          "G",
+          "?"
+        ],
+        "options": [
+          "D",
+          "A",
+          "G"
+        ],
+        "answer": "G"
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "C",
+          "lang": "en-GB",
+          "rate": 0.75,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "C",
+          "A",
+          "D",
+          "E",
+          "G"
+        ],
+        "answer": "C"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "A",
+          "lang": "en-GB",
+          "rate": 0.75,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "C",
+          "A",
+          "D",
+          "E",
+          "G"
+        ],
+        "answer": "A"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "D",
+          "lang": "en-GB",
+          "rate": 0.75,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "C",
+          "A",
+          "D",
+          "E",
+          "G"
+        ],
+        "answer": "D"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "E",
+          "lang": "en-GB",
+          "rate": 0.75,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "C",
+          "A",
+          "D",
+          "E",
+          "G"
+        ],
+        "answer": "E"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "G",
+          "lang": "en-GB",
+          "rate": 0.75,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "C",
+          "A",
+          "D",
+          "E",
+          "G"
+        ],
+        "answer": "G"
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u4_l4_quiz_001",
+    "title_ar": "اختبر نفسك – My Handwriting",
+    "question_count": 10,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "sources": [
+      "match_cases",
+      "choose_lowercase",
+      "choose_uppercase",
+      "copy_pattern",
+      "listen_and_choose"
+    ],
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "audio_policy": {
+    "enabled": true,
+    "fallback": "browser_tts",
+    "lang": "en-GB",
+    "allow_replay": true,
+    "rule": "لكل حرف في نشاط الاستماع زر تشغيل وإعادة تشغيل فعّال."
+  },
+  "curriculum_guard": {
+    "strict_to_uploaded_textbook_content": true,
+    "target_letters": [
+      "c",
+      "a",
+      "d",
+      "e",
+      "g",
+      "C",
+      "A",
+      "D",
+      "E",
+      "G"
+    ],
+    "avoid_unrelated_vocabulary": true,
+    "keep_handwriting_focus": true
+  }
+}

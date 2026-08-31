@@ -1,0 +1,95 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 3,
+  "unit_id": "u3",
+  "unit_order": 3,
+  "unit_title_en": "Holidays and Travelling",
+  "unit_title_ar": "العطل والسفر",
+  "section_id": "u3_s2",
+  "section_order": 2,
+  "section_title_en": "Travelling",
+  "section_title_ar": "السفر",
+  "lesson_id": "u3_s2_l3",
+  "lesson_order_in_section": 3,
+  "lesson_title_en": "I Read and Understand",
+  "games": [
+    {
+      "game_id": "u3_s2_l3_game_001",
+      "type": "multiple_choice",
+      "title_ar": "اختر المعلومة الصحيحة",
+      "questions": [
+        {
+          "prompt": "Lina prefers travelling by ...",
+          "options": [
+            "bus",
+            "car",
+            "train"
+          ],
+          "answer": "car"
+        },
+        {
+          "prompt": "The weather is ...",
+          "options": [
+            "warm and sunny",
+            "cold and snowy",
+            "windy and rainy"
+          ],
+          "answer": "warm and sunny"
+        }
+      ]
+    },
+    {
+      "game_id": "u3_s2_l3_game_002",
+      "type": "information_table",
+      "title_ar": "استخرج المعلومات",
+      "answers": {
+        "season": "summer",
+        "weather": "warm and sunny",
+        "destination": "Mostaganem",
+        "means_of_transport": "car",
+        "activity": "taking photos"
+      }
+    },
+    {
+      "game_id": "u3_s2_l3_game_003",
+      "type": "true_false",
+      "title_ar": "صح أم خطأ",
+      "questions": [
+        {
+          "prompt": "Lina goes to Mostaganem.",
+          "answer": true
+        },
+        {
+          "prompt": "She travels by train.",
+          "answer": false
+        },
+        {
+          "prompt": "She enjoys taking photos.",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "game_id": "u3_s2_l3_game_004",
+      "type": "word_category",
+      "title_ar": "صنّف الكلمات",
+      "categories": {
+        "place": [
+          "Mostaganem"
+        ],
+        "weather": [
+          "warm",
+          "sunny"
+        ],
+        "transport": [
+          "car"
+        ],
+        "activity": [
+          "taking photos"
+        ]
+      }
+    }
+  ]
+}

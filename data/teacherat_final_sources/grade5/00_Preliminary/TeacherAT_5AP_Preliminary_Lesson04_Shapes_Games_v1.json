@@ -1,0 +1,271 @@
+{
+  "schema_version": "teacherat_games_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "preliminary",
+  "unit_order": 0,
+  "lesson_id": "pre_l4",
+  "lesson_order": 4,
+  "lesson_title_en": "Shapes",
+  "lesson_title_ar": "الأشكال",
+  "games": {
+    "source": "lesson_content",
+    "enabled": true,
+    "recommended": [
+      {
+        "game": "shape_match",
+        "data_source": "vocabulary",
+        "round_size": 8
+      },
+      {
+        "game": "memory_match",
+        "data_source": "vocabulary",
+        "round_size": 8
+      },
+      {
+        "game": "speed_choice",
+        "data_source": "vocabulary",
+        "round_size": 10
+      },
+      {
+        "game": "listen_and_catch",
+        "data_source": "vocabulary",
+        "audio_required": true,
+        "round_size": 8
+      }
+    ],
+    "rules": {
+      "shuffle": true,
+      "immediate_feedback": true,
+      "allow_replay_audio": true
+    }
+  },
+  "exercise_sources": {
+    "multiple_choice": [
+      {
+        "id": "mcq01",
+        "question_en": "Which shape is round?",
+        "options": [
+          "circle",
+          "square",
+          "triangle"
+        ],
+        "answer": "circle"
+      },
+      {
+        "id": "mcq02",
+        "question_en": "Which shape has three sides?",
+        "options": [
+          "triangle",
+          "rectangle",
+          "oval"
+        ],
+        "answer": "triangle"
+      },
+      {
+        "id": "mcq03",
+        "question_en": "Which shape is in the Algerian flag?",
+        "options": [
+          "crescent",
+          "heart",
+          "oval"
+        ],
+        "answer": "crescent"
+      }
+    ],
+    "matching": [
+      {
+        "id": "match01",
+        "instruction_ar": "طابق اسم الشكل مع معناه.",
+        "interaction": "two_column_click_match",
+        "left": [
+          {
+            "id": "l1",
+            "text": "Square"
+          },
+          {
+            "id": "l2",
+            "text": "Oval"
+          },
+          {
+            "id": "l3",
+            "text": "Crescent"
+          },
+          {
+            "id": "l4",
+            "text": "Heart"
+          },
+          {
+            "id": "l5",
+            "text": "Triangle"
+          },
+          {
+            "id": "l6",
+            "text": "Circle"
+          },
+          {
+            "id": "l7",
+            "text": "Rectangle"
+          },
+          {
+            "id": "l8",
+            "text": "Star"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": "مربع"
+          },
+          {
+            "id": "r2",
+            "text": "بيضاوي"
+          },
+          {
+            "id": "r3",
+            "text": "هلال"
+          },
+          {
+            "id": "r4",
+            "text": "قلب"
+          },
+          {
+            "id": "r5",
+            "text": "مثلث"
+          },
+          {
+            "id": "r6",
+            "text": "دائرة"
+          },
+          {
+            "id": "r7",
+            "text": "مستطيل"
+          },
+          {
+            "id": "r8",
+            "text": "نجمة"
+          }
+        ],
+        "pairs": [
+          {
+            "left_id": "l1",
+            "right_id": "r1"
+          },
+          {
+            "left_id": "l2",
+            "right_id": "r2"
+          },
+          {
+            "left_id": "l3",
+            "right_id": "r3"
+          },
+          {
+            "left_id": "l4",
+            "right_id": "r4"
+          },
+          {
+            "left_id": "l5",
+            "right_id": "r5"
+          },
+          {
+            "left_id": "l6",
+            "right_id": "r6"
+          },
+          {
+            "left_id": "l7",
+            "right_id": "r7"
+          },
+          {
+            "left_id": "l8",
+            "right_id": "r8"
+          }
+        ],
+        "shuffle_right": true,
+        "draw_lines": true,
+        "lock_correct_pair": true
+      }
+    ],
+    "fill_blanks": [
+      {
+        "id": "fill01",
+        "sentence_en": "A _____ has three sides.",
+        "answer": "triangle",
+        "accepted": [
+          "triangle"
+        ]
+      },
+      {
+        "id": "fill02",
+        "sentence_en": "The moon shape is a _____.",
+        "answer": "crescent",
+        "accepted": [
+          "crescent"
+        ]
+      },
+      {
+        "id": "fill03",
+        "sentence_en": "A door can look like a _____.",
+        "answer": "rectangle",
+        "accepted": [
+          "rectangle"
+        ]
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "listen01",
+        "instruction_ar": "استمع ثم اختر الشكل.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "rectangle",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "rectangle",
+          "circle",
+          "heart"
+        ],
+        "answer": "rectangle"
+      },
+      {
+        "id": "listen02",
+        "instruction_ar": "استمع ثم اختر الشكل.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "star",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "oval",
+          "star",
+          "square"
+        ],
+        "answer": "star"
+      }
+    ],
+    "visual_tasks": [
+      {
+        "id": "vis01",
+        "instruction_en": "Name the shapes in the Algerian flag.",
+        "answers": [
+          "rectangle",
+          "crescent",
+          "star"
+        ]
+      }
+    ]
+  },
+  "audio_policy": {
+    "rule": "Any listening activity must render an enabled play button.",
+    "fallback": "browser_tts",
+    "lang": "en-US",
+    "rate": 0.85
+  }
+}

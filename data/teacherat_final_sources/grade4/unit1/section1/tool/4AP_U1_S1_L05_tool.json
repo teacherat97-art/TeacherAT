@@ -1,0 +1,290 @@
+{
+  "schema_version": "teacherat_interactive_lesson_v3",
+  "grade_id": "4AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "unit_1",
+  "unit_order": 1,
+  "unit_title_en": "Sequence One: Family and Friends",
+  "unit_title_ar": "المقطع الأول: العائلة والأصدقاء",
+  "section_id": "section_1",
+  "section_order": 1,
+  "section_title_en": "Family",
+  "section_title_ar": "العائلة",
+  "lessons": [
+    {
+      "lesson_id": "u1_s1_l5",
+      "lesson_order": 5,
+      "lesson_title_en": "He and She",
+      "lesson_title_ar": "الضميران He و She",
+      "source": {
+        "type": "official_textbook",
+        "pages": [
+          17
+        ]
+      },
+      "objectives_ar": [
+        "يميز التلميذ بين He وShe حسب الشخص المقصود.",
+        "يستعمل She للإشارة إلى امرأة أو فتاة، وHe للإشارة إلى رجل أو ولد.",
+        "يربط أفراد العائلة بالضمير الصحيح.",
+        "يستعمل He/She في جمل بسيطة عن المهن.",
+        "يكتب جملًا قصيرة مثل He is a cook. She is a nurse."
+      ],
+      "grammar": {
+        "target": "subject_pronouns_he_she",
+        "rules_ar": [
+          "He يستعمل للإشارة إلى رجل أو ولد.",
+          "She تستعمل للإشارة إلى امرأة أو فتاة."
+        ],
+        "examples": [
+          "This is my mother. She is a dentist.",
+          "This is my father. He is a doctor.",
+          "My grandfather is a cook. He cooks delicious food.",
+          "My aunt is a nurse. She is 24 years old."
+        ]
+      },
+      "vocabulary": [
+        {
+          "id": "vocab_001",
+          "key": "he",
+          "word_en": "He",
+          "meaning_ar": "هو",
+          "example_en": "He is a doctor.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "He",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_002",
+          "key": "she",
+          "word_en": "She",
+          "meaning_ar": "هي",
+          "example_en": "She is a nurse.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "She",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_003",
+          "key": "mother",
+          "word_en": "mother",
+          "meaning_ar": "أم",
+          "example_en": "She is my mother.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "mother",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_004",
+          "key": "father",
+          "word_en": "father",
+          "meaning_ar": "أب",
+          "example_en": "He is my father.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "father",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_005",
+          "key": "niece",
+          "word_en": "niece",
+          "meaning_ar": "بنت الأخ أو الأخت",
+          "example_en": "She is my niece.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "niece",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_006",
+          "key": "nephew",
+          "word_en": "nephew",
+          "meaning_ar": "ابن الأخ أو الأخت",
+          "example_en": "He is my nephew.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "nephew",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_007",
+          "key": "aunt",
+          "word_en": "aunt",
+          "meaning_ar": "عمة / خالة",
+          "example_en": "She is my aunt.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "aunt",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_008",
+          "key": "uncle",
+          "word_en": "uncle",
+          "meaning_ar": "عم / خال",
+          "example_en": "He is my uncle.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "uncle",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_009",
+          "key": "sister",
+          "word_en": "sister",
+          "meaning_ar": "أخت",
+          "example_en": "She is my sister.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "sister",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_010",
+          "key": "brother",
+          "word_en": "brother",
+          "meaning_ar": "أخ",
+          "example_en": "He is my brother.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "brother",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_011",
+          "key": "cook",
+          "word_en": "cook",
+          "meaning_ar": "طباخ",
+          "example_en": "He is a cook.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "cook",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_012",
+          "key": "nurse",
+          "word_en": "nurse",
+          "meaning_ar": "ممرض/ممرضة",
+          "example_en": "She is a nurse.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "nurse",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_013",
+          "key": "doctor",
+          "word_en": "doctor",
+          "meaning_ar": "طبيب",
+          "example_en": "He is a doctor.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "doctor",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_014",
+          "key": "dentist",
+          "word_en": "dentist",
+          "meaning_ar": "طبيب أسنان",
+          "example_en": "She is a dentist.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "dentist",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        }
+      ],
+      "exercises": {
+        "types": [
+          "he_she_choice",
+          "family_pronoun_sort",
+          "sentence_completion",
+          "job_sentence_builder",
+          "picture_choice"
+        ],
+        "notes_ar": "لا تُدرّس ضمائر أخرى بوصفها هدفًا أساسيًا؛ التركيز على He وShe."
+      },
+      "games": {
+        "enabled": true,
+        "recommended": [
+          "he_or_she",
+          "pronoun_sort",
+          "sentence_builder",
+          "who_is_it"
+        ]
+      },
+      "quiz": {
+        "enabled": true,
+        "question_count": 10,
+        "pass_score_percent": 70
+      },
+      "audio_policy": {
+        "rule": "Any listening activity must render an enabled play button.",
+        "fallback": "browser_tts",
+        "lang": "en-US",
+        "rate": 0.85
+      }
+    }
+  ]
+}

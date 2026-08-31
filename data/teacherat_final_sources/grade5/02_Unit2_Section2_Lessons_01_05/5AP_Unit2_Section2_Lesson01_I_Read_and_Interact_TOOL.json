@@ -1,0 +1,90 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit_id": "u2",
+  "unit_order": 2,
+  "unit_title_en": "Home Town – City / Village: Amenities, Directions and Signs",
+  "unit_title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+  "section_id": "u2_s2",
+  "section_order": 2,
+  "section_title_en": "Directions and Signs",
+  "section_title_ar": "الاتجاهات والإشارات",
+  "lesson_id": "u2_s2_l1",
+  "lesson_order_in_section": 1,
+  "lesson_title_en": "I Read and Interact",
+  "lesson_focus_en": "Asking for and giving simple directions",
+  "lesson_focus_ar": "السؤال عن الطريق وإعطاء اتجاهات بسيطة",
+  "objectives_ar": [
+    "يفهم التلميذ سؤال طلب الطريق إلى مرفق في المدينة.",
+    "يستعمل عبارات الاتجاه الأساسية في حوار قصير.",
+    "يربط بين الاتجاه اللفظي والتمثيل البصري للطريق.",
+    "يوظف أسماء بعض المرافق ضمن مواقف تواصلية.",
+    "يميز بين go straight ahead و turn right و turn left."
+  ],
+  "core_language": {
+    "questions": [
+      "Excuse me. Can you show me the way to the library, please?",
+      "Can you show me the way to the ...?"
+    ],
+    "responses": [
+      "Certainly.",
+      "Go straight ahead.",
+      "Take the first turn on the right.",
+      "Turn left.",
+      "It is next to the town hall."
+    ],
+    "vocabulary": [
+      "library",
+      "town hall",
+      "mosque",
+      "supermarket",
+      "go straight ahead",
+      "turn right",
+      "turn left",
+      "first turn",
+      "next to"
+    ]
+  },
+  "concepts": [
+    {
+      "concept": "go straight ahead",
+      "meaning_ar": "اذهب مباشرة إلى الأمام"
+    },
+    {
+      "concept": "turn right",
+      "meaning_ar": "انعطف يمينًا"
+    },
+    {
+      "concept": "turn left",
+      "meaning_ar": "انعطف يسارًا"
+    },
+    {
+      "concept": "next to",
+      "meaning_ar": "بجانب"
+    }
+  ],
+  "tool_activities": [
+    {
+      "type": "dialogue_completion",
+      "focus": "missing direction words"
+    },
+    {
+      "type": "visual_direction_choice",
+      "focus": "right / left / straight"
+    },
+    {
+      "type": "guided_speaking",
+      "focus": "Can you show me the way to ...?"
+    },
+    {
+      "type": "route_sequence",
+      "focus": "put directions in order"
+    },
+    {
+      "type": "instant_feedback",
+      "focus": "meaning of direction commands"
+    }
+  ]
+}

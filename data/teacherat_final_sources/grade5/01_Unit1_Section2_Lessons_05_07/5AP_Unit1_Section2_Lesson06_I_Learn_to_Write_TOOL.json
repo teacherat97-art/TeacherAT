@@ -1,0 +1,110 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 1,
+  "unit": {
+    "unit_id": "u1",
+    "unit_order": 1,
+    "title_en": "Jobs, Occupations and Hobbies",
+    "title_ar": "المهن والهوايات",
+    "section": {
+      "section_id": "u1_s2",
+      "section_order": 2,
+      "title_en": "Hobbies",
+      "title_ar": "الهوايات"
+    }
+  },
+  "lesson": {
+    "lesson_id": "u1_s2_l6",
+    "lesson_order_in_section": 6,
+    "lesson_order_in_unit": 14,
+    "title_en": "I Learn to Write",
+    "title_ar": "أتعلم الكتابة",
+    "source": {
+      "type": "official_textbook",
+      "pages": [
+        32
+      ],
+      "verified_from_uploaded_page": true
+    }
+  },
+  "objectives_ar": [
+    "يكوّن التلميذ جملاً صحيحة عن الهوايات باستعمال عناصر معطاة.",
+    "يختار الفعل المناسب مع الفاعل: love/loves, like/likes, enjoy/enjoys, prefer/prefers.",
+    "يستعمل in و at و on في السياقات المحددة في الدرس.",
+    "يربط الهواية باليوم أو الوقت المناسب.",
+    "يراعي المطابقة بين الفاعل والفعل في المضارع البسيط."
+  ],
+  "writing_framework": {
+    "subjects": [
+      "I",
+      "my friend",
+      "my father",
+      "my mother",
+      "my brother",
+      "my sister"
+    ],
+    "verbs": [
+      {
+        "base": "love",
+        "third_person": "loves"
+      },
+      {
+        "base": "like",
+        "third_person": "likes"
+      },
+      {
+        "base": "enjoy",
+        "third_person": "enjoys"
+      },
+      {
+        "base": "prefer",
+        "third_person": "prefers"
+      }
+    ],
+    "hobbies": [
+      "playing football",
+      "skiing",
+      "biking",
+      "making cakes",
+      "reading books",
+      "playing tennis",
+      "drawing",
+      "painting"
+    ],
+    "prepositions": [
+      "in",
+      "at",
+      "on"
+    ],
+    "time_expressions": [
+      "weekends",
+      "Sundays",
+      "nights",
+      "Mondays",
+      "Tuesdays",
+      "Wednesdays",
+      "Thursdays",
+      "Fridays",
+      "Saturdays",
+      "free time"
+    ],
+    "book_example": "I love reading books in my free time."
+  },
+  "grammar_focus": {
+    "subject_verb_agreement": [
+      "I / you / we / they + love, like, enjoy, prefer",
+      "he / she / singular person + loves, likes, enjoys, prefers"
+    ],
+    "preposition_patterns": [
+      "on + day(s)",
+      "at + night",
+      "in + my free time"
+    ]
+  },
+  "guided_writing": {
+    "instruction_en": "Choose one word from each box to make correct sentences.",
+    "minimum_sentences": 3
+  }
+}

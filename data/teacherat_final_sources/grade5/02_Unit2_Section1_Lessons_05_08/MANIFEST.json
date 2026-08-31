@@ -1,0 +1,43 @@
+{
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit": {
+    "unit_id": "u2",
+    "title_en": "Home Town – City / Village: Amenities, Directions and Signs"
+  },
+  "section": {
+    "section_id": "u2_s1",
+    "title_en": "Amenities"
+  },
+  "lesson_package": [
+    {
+      "lesson": 5,
+      "title": "I Read and Discover"
+    },
+    {
+      "lesson": 6,
+      "title": "I Read and Understand"
+    },
+    {
+      "lesson": 7,
+      "title": "I Read and Discover"
+    },
+    {
+      "lesson": 8,
+      "title": "I Learn and Enjoy"
+    }
+  ],
+  "design_principle_ar": "كل درس يعاد بناؤه لتحقيق نفس الأهداف والقيمة التعليمية والمفردات والقواعد، دون اشتراط نسخ تمارين الكتاب حرفياً.",
+  "file_pair_rule": "Each lesson has one TOOL JSON and one GAMES JSON.",
+  "files": [
+    "5AP_Unit2_Section1_Lesson05_I_Read_and_Discover_TOOL.json",
+    "5AP_Unit2_Section1_Lesson05_I_Read_and_Discover_GAMES.json",
+    "5AP_Unit2_Section1_Lesson06_I_Read_and_Understand_TOOL.json",
+    "5AP_Unit2_Section1_Lesson06_I_Read_and_Understand_GAMES.json",
+    "5AP_Unit2_Section1_Lesson07_I_Read_and_Discover_TOOL.json",
+    "5AP_Unit2_Section1_Lesson07_I_Read_and_Discover_GAMES.json",
+    "5AP_Unit2_Section1_Lesson08_I_Learn_and_Enjoy_TOOL.json",
+    "5AP_Unit2_Section1_Lesson08_I_Learn_and_Enjoy_GAMES.json"
+  ]
+}

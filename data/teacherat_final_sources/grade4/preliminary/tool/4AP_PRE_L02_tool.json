@@ -1,0 +1,304 @@
+{
+  "schema_version": "teacherat_interactive_lesson_v3",
+  "grade_id": "4AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "preliminary",
+  "unit_order": 0,
+  "unit_title_en": "Pre-sequence",
+  "unit_title_ar": "الدروس التمهيدية",
+  "lessons": [
+    {
+      "lesson_id": "pre_l2",
+      "lesson_order": 2,
+      "lesson_title_en": "Greetings and Introductions",
+      "lesson_title_ar": "التحيات والتعارف",
+      "source": {
+        "type": "official_textbook",
+        "pages": [
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "objectives_ar": [
+        "يحيّي التلميذ الآخرين باستعمال Hello وHi.",
+        "يختار التحية المناسبة حسب وقت اليوم: Good morning, Good afternoon, Good evening.",
+        "يستعمل Good night وGoodbye وBye عند الوداع حسب السياق.",
+        "يسأل عن الاسم باستعمال What’s your name? ويجيب My name is …",
+        "يستعمل Nice to meet you / Nice to meet you, too في التعارف."
+      ],
+      "core_explanation": [
+        {
+          "en": "Hello / Hi",
+          "ar": "تحية عامة عند اللقاء."
+        },
+        {
+          "en": "Good morning / Good afternoon / Good evening",
+          "ar": "تحيات مرتبطة بوقت اليوم."
+        },
+        {
+          "en": "Good night / Goodbye / Bye",
+          "ar": "عبارات تستعمل عند نهاية اللقاء أو نهاية اليوم."
+        },
+        {
+          "en": "What’s your name? — My name is Sami.",
+          "ar": "للسؤال عن الاسم والإجابة عنه."
+        },
+        {
+          "en": "Nice to meet you. — Nice to meet you, too.",
+          "ar": "عبارات تعارف مهذبة."
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "vocab_001",
+          "key": "hello",
+          "word_en": "Hello!",
+          "meaning_ar": "مرحبًا!",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Hello!",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Hello!"
+        },
+        {
+          "id": "vocab_002",
+          "key": "hi",
+          "word_en": "Hi!",
+          "meaning_ar": "مرحبًا!",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Hi!",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Hi!"
+        },
+        {
+          "id": "vocab_003",
+          "key": "good_morning",
+          "word_en": "Good morning",
+          "meaning_ar": "صباح الخير",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Good morning",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Good morning!"
+        },
+        {
+          "id": "vocab_004",
+          "key": "good_afternoon",
+          "word_en": "Good afternoon",
+          "meaning_ar": "تحية بعد الظهر",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Good afternoon",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Good afternoon!"
+        },
+        {
+          "id": "vocab_005",
+          "key": "good_evening",
+          "word_en": "Good evening",
+          "meaning_ar": "مساء الخير",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Good evening",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Good evening!"
+        },
+        {
+          "id": "vocab_006",
+          "key": "good_night",
+          "word_en": "Good night",
+          "meaning_ar": "تصبح على خير",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Good night",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Good night!"
+        },
+        {
+          "id": "vocab_007",
+          "key": "goodbye",
+          "word_en": "Goodbye",
+          "meaning_ar": "إلى اللقاء",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Goodbye",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Goodbye!"
+        },
+        {
+          "id": "vocab_008",
+          "key": "bye",
+          "word_en": "Bye",
+          "meaning_ar": "إلى اللقاء",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Bye",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Bye!"
+        },
+        {
+          "id": "vocab_009",
+          "key": "nice_to_meet_you",
+          "word_en": "Nice to meet you",
+          "meaning_ar": "سعيد بلقائك",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Nice to meet you",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Nice to meet you."
+        },
+        {
+          "id": "vocab_010",
+          "key": "nice_to_meet_you_too",
+          "word_en": "Nice to meet you, too",
+          "meaning_ar": "وأنا سعيد بلقائك أيضًا",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Nice to meet you, too",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "Nice to meet you, too."
+        },
+        {
+          "id": "vocab_011",
+          "key": "whats_your_name",
+          "word_en": "What’s your name?",
+          "meaning_ar": "ما اسمك؟",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "What’s your name?",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "What’s your name?"
+        },
+        {
+          "id": "vocab_012",
+          "key": "my_name_is",
+          "word_en": "My name is …",
+          "meaning_ar": "اسمي هو...",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "My name is Sami",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          },
+          "example_en": "My name is Sami."
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dialogue_01",
+          "lines": [
+            {
+              "speaker": "Sami",
+              "text_en": "Hi! What’s your name?"
+            },
+            {
+              "speaker": "Amir",
+              "text_en": "My name is Amir."
+            },
+            {
+              "speaker": "Sami",
+              "text_en": "Nice to meet you."
+            },
+            {
+              "speaker": "Amir",
+              "text_en": "Nice to meet you, too."
+            }
+          ]
+        },
+        {
+          "id": "dialogue_02",
+          "lines": [
+            {
+              "speaker": "Pupil A",
+              "text_en": "Good morning!"
+            },
+            {
+              "speaker": "Pupil B",
+              "text_en": "Good morning!"
+            }
+          ]
+        }
+      ],
+      "exercises": {
+        "types": [
+          "greeting_context_choice",
+          "dialogue_completion",
+          "matching",
+          "time_of_day_choice",
+          "listen_and_choose"
+        ],
+        "notes_ar": "تُقاس قدرة التلميذ على اختيار التحية أو عبارة الوداع المناسبة للسياق."
+      },
+      "games": {
+        "enabled": true,
+        "recommended": [
+          "memory_match",
+          "dialogue_builder",
+          "speed_choice",
+          "listen_and_catch"
+        ]
+      },
+      "quiz": {
+        "enabled": true,
+        "question_count": 10,
+        "pass_score_percent": 70
+      },
+      "audio_policy": {
+        "rule": "Any listening activity must render an enabled play button.",
+        "fallback": "browser_tts",
+        "lang": "en-US",
+        "rate": 0.85
+      }
+    }
+  ]
+}

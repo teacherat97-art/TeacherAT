@@ -1,0 +1,462 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 3,
+  "unit": {
+    "unit_id": "u6",
+    "unit_order": 6,
+    "title_en": "My Fancy Birthday",
+    "title_ar": "عيد ميلادي المميز"
+  },
+  "lesson": {
+    "lesson_id": "u6_l1",
+    "lesson_order": 1,
+    "title_en": "Birthday Vocabulary",
+    "title_ar": "مفردات عيد الميلاد",
+    "source": {
+      "type": "official_textbook",
+      "verified_from_uploaded_pages": true,
+      "pages": [
+        71,
+        72
+      ]
+    }
+  },
+  "objectives_ar": [
+    "يتعرف التلميذ على المفردات الأساسية المرتبطة بعيد الميلاد.",
+    "يربط الكلمة بالصورة المناسبة.",
+    "ينطق الكلمات الجديدة نطقًا صحيحًا.",
+    "يميز بين أدوات المائدة وأشياء عيد الميلاد.",
+    "يستعمل الكلمات المستهدفة في أنشطة اختيار ومطابقة واستماع بسيطة."
+  ],
+  "vocabulary": [
+    {
+      "word": "plate",
+      "ar": "صحن",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "plate",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "spoon",
+      "ar": "ملعقة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "spoon",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "fork",
+      "ar": "شوكة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "fork",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "cake",
+      "ar": "كعكة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "cake",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "sweet",
+      "ar": "حلوى",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "sweet",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "candles",
+      "ar": "شموع",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "candles",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "knife",
+      "ar": "سكين",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "knife",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "glass",
+      "ar": "كأس",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "glass",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    }
+  ],
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "picture_vocabulary",
+      "title_ar": "تعلّم مفردات عيد الميلاد",
+      "items": [
+        "plate",
+        "spoon",
+        "fork",
+        "cake",
+        "sweet",
+        "candles",
+        "knife",
+        "glass"
+      ]
+    },
+    {
+      "stage": 2,
+      "type": "listen_repeat",
+      "title_ar": "استمع وكرر",
+      "audio_required": true
+    },
+    {
+      "stage": 3,
+      "type": "picture_word_match",
+      "title_ar": "طابق الكلمة بالصورة"
+    },
+    {
+      "stage": 4,
+      "type": "category_sort",
+      "title_ar": "صنّف الكلمات"
+    },
+    {
+      "stage": 5,
+      "type": "listen_choose",
+      "title_ar": "استمع واختر",
+      "audio_required": true
+    },
+    {
+      "stage": 6,
+      "type": "missing_letters",
+      "title_ar": "أكمل الحروف الناقصة"
+    },
+    {
+      "stage": 7,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "picture_word_match": {
+      "interaction": "two_column_click_match",
+      "words": [
+        "plate",
+        "spoon",
+        "fork",
+        "cake",
+        "sweet",
+        "candles",
+        "knife",
+        "glass"
+      ],
+      "image_keys": [
+        "img_cake",
+        "img_spoon",
+        "img_glass",
+        "img_plate",
+        "img_candles",
+        "img_fork",
+        "img_knife",
+        "img_sweet"
+      ],
+      "answers": {
+        "plate": "img_plate",
+        "spoon": "img_spoon",
+        "fork": "img_fork",
+        "cake": "img_cake",
+        "sweet": "img_sweet",
+        "candles": "img_candles",
+        "knife": "img_knife",
+        "glass": "img_glass"
+      },
+      "shuffle_images": true,
+      "draw_lines": true,
+      "lock_correct_pair": true
+    },
+    "category_sort": {
+      "interaction": "drag_sort",
+      "buckets": [
+        "tableware",
+        "birthday_items"
+      ],
+      "items": [
+        "plate",
+        "spoon",
+        "fork",
+        "knife",
+        "glass",
+        "cake",
+        "sweet",
+        "candles"
+      ],
+      "answers": {
+        "plate": "tableware",
+        "spoon": "tableware",
+        "fork": "tableware",
+        "knife": "tableware",
+        "glass": "tableware",
+        "cake": "birthday_items",
+        "sweet": "birthday_items",
+        "candles": "birthday_items"
+      }
+    },
+    "listen_choose": [
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "plate",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "plate",
+          "cake",
+          "fork"
+        ],
+        "answer": "plate"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "spoon",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "spoon",
+          "knife",
+          "glass"
+        ],
+        "answer": "spoon"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "fork",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "fork",
+          "spoon",
+          "sweet"
+        ],
+        "answer": "fork"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "cake",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "cake",
+          "candles",
+          "plate"
+        ],
+        "answer": "cake"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "sweet",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "sweet",
+          "glass",
+          "cake"
+        ],
+        "answer": "sweet"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "candles",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "candles",
+          "fork",
+          "knife"
+        ],
+        "answer": "candles"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "knife",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "knife",
+          "spoon",
+          "plate"
+        ],
+        "answer": "knife"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "glass",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "glass",
+          "cake",
+          "fork"
+        ],
+        "answer": "glass"
+      }
+    ],
+    "missing_letters": [
+      {
+        "prompt": "pl_te",
+        "answer": "a"
+      },
+      {
+        "prompt": "sp_on",
+        "answer": "o"
+      },
+      {
+        "prompt": "f_rk",
+        "answer": "o"
+      },
+      {
+        "prompt": "c_ke",
+        "answer": "a"
+      },
+      {
+        "prompt": "sw_et",
+        "answer": "e"
+      },
+      {
+        "prompt": "cand_es",
+        "answer": "l"
+      },
+      {
+        "prompt": "kn_fe",
+        "answer": "i"
+      },
+      {
+        "prompt": "gl_ss",
+        "answer": "a"
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u6_l1_quiz_001",
+    "title_ar": "اختبر نفسك – Birthday Vocabulary",
+    "question_count": 10,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "show_corrections_after_submit": true,
+    "save_best_score": true,
+    "sources": [
+      "picture_word_match",
+      "category_sort",
+      "listen_choose",
+      "missing_letters"
+    ]
+  },
+  "audio_policy": {
+    "enabled": true,
+    "fallback": "browser_tts",
+    "lang": "en-GB",
+    "allow_replay": true,
+    "rule": "كل كلمة مستهدفة لها زر نطق، وكل نشاط استماع يسمح بإعادة التشغيل."
+  },
+  "curriculum_guard": {
+    "strict_to_uploaded_textbook_content": true,
+    "avoid_adding_unseen_grammar": true,
+    "core_vocabulary": [
+      "plate",
+      "spoon",
+      "fork",
+      "cake",
+      "sweet",
+      "candles",
+      "knife",
+      "glass"
+    ]
+  }
+}

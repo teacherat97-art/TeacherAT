@@ -1,0 +1,135 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "curriculum": "Algerian Second Generation",
+  "term": 1,
+  "unit_id": "u1",
+  "unit_order": 1,
+  "unit_title_en": "Jobs, Occupations and Hobbies",
+  "unit_title_ar": "المهن والوظائف والهوايات",
+  "section_id": "section_2",
+  "section_order": 2,
+  "section_title_en": "Hobbies",
+  "section_title_ar": "الهوايات",
+  "interface_language": "ar",
+  "target_language": "en",
+  "lesson_id": "u1_s2_l3",
+  "lesson_order_in_section": 3,
+  "lesson_order_in_unit": 11,
+  "lesson_title_en": "I Read and Understand",
+  "lesson_title_ar": "أقرأ وأفهم",
+  "content_boundaries": {
+    "starts_at": "3 I read and understand",
+    "ends_before": "4 I read and discover"
+  },
+  "objectives_ar": [
+    "يقرأ التلميذ نصًا قصيرًا عن هوايات أفراد الأسرة ويفهمه.",
+    "يستخرج هواية كل فرد من أفراد الأسرة.",
+    "يربط الفعل أو النشاط بالمكمل المناسب مثل watching TV و reading books.",
+    "يربط like / love / enjoy / prefer بهوايات وردت في النص."
+  ],
+  "reading": {
+    "title_en": "My Family's Hobbies",
+    "text_en": "On weekends, my mother likes making cakes and watching TV. My father loves listening to the radio. My sister enjoys reading books, and my brother prefers riding his bike.",
+    "audio": {
+      "enabled": true,
+      "mode": "tts",
+      "text_en": "On weekends, my mother likes making cakes and watching TV. My father loves listening to the radio. My sister enjoys reading books, and my brother prefers riding his bike.",
+      "lang": "en-GB",
+      "rate": 0.8,
+      "show_play_button": true
+    }
+  },
+  "family_hobbies": [
+    {
+      "family_member": "Mother",
+      "hobbies": [
+        "making cakes",
+        "watching TV"
+      ]
+    },
+    {
+      "family_member": "Father",
+      "hobbies": [
+        "listening to the radio"
+      ]
+    },
+    {
+      "family_member": "Sister",
+      "hobbies": [
+        "reading books"
+      ]
+    },
+    {
+      "family_member": "Brother",
+      "hobbies": [
+        "riding his bike"
+      ]
+    }
+  ],
+  "grammar_focus": {
+    "point": "third_person_preference_verbs",
+    "rule_ar": "مع he / she أو اسم مفرد نضيف s إلى الفعل: likes, loves, enjoys, prefers.",
+    "examples": [
+      "My mother likes making cakes.",
+      "My father loves listening to the radio.",
+      "My sister enjoys reading books.",
+      "My brother prefers riding his bike."
+    ]
+  },
+  "tasks": [
+    {
+      "id": "task1",
+      "type": "reading_table",
+      "instruction_en": "Read the text and complete the table.",
+      "columns": [
+        "Frequency",
+        "Family members",
+        "Hobbies"
+      ],
+      "frequency": "on weekends"
+    },
+    {
+      "id": "task2",
+      "type": "matching",
+      "instruction_en": "Read the text and match the pairs.",
+      "pairs": [
+        [
+          "watching",
+          "TV"
+        ],
+        [
+          "reading",
+          "books"
+        ],
+        [
+          "listening",
+          "to the radio"
+        ],
+        [
+          "riding",
+          "a bike"
+        ]
+      ]
+    },
+    {
+      "id": "task3",
+      "type": "verb_hobby_match",
+      "instruction_en": "Read the text and match.",
+      "verbs": [
+        "like",
+        "love",
+        "enjoy",
+        "prefer"
+      ],
+      "hobby_phrases": [
+        "watching TV",
+        "listening to the radio",
+        "reading books",
+        "riding a bike"
+      ]
+    }
+  ],
+  "games_link": "games/TeacherAT_5AP_U1_S2_L03_I_Read_and_Understand_games.json"
+}

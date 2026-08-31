@@ -1,0 +1,204 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u1",
+  "lesson_id": "u1_l4",
+  "lesson_title_en": "How Are You?",
+  "games": [
+    {
+      "game_id": "u1_l4_game_001",
+      "type": "feeling_match",
+      "title_ar": "طابق الحالة",
+      "skill": "feeling_vocabulary",
+      "pairs": [
+        {
+          "left": "fine",
+          "right": "بخير"
+        },
+        {
+          "left": "good",
+          "right": "جيد"
+        },
+        {
+          "left": "okay",
+          "right": "لا بأس"
+        },
+        {
+          "left": "bad",
+          "right": "بحال سيئة"
+        },
+        {
+          "left": "sad",
+          "right": "حزين"
+        },
+        {
+          "left": "sick",
+          "right": "مريض"
+        }
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u1_l4_game_002",
+      "type": "dialogue_builder",
+      "title_ar": "ابنِ الحوار",
+      "skill": "question_answer",
+      "rounds": [
+        {
+          "cards": [
+            "I'm fine, thank you.",
+            "How are you?"
+          ],
+          "answer": [
+            "How are you?",
+            "I'm fine, thank you."
+          ]
+        },
+        {
+          "cards": [
+            "I'm good.",
+            "I'm fine. How are you?",
+            "How are you?"
+          ],
+          "answer": [
+            "How are you?",
+            "I'm fine. How are you?",
+            "I'm good."
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l4_game_003",
+      "type": "listen_and_catch",
+      "title_ar": "استمع واختر الحالة",
+      "skill": "listening",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "I'm fine.",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "fine",
+            "sad",
+            "sick"
+          ],
+          "answer": "fine"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "I'm sad.",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "good",
+            "sad",
+            "okay"
+          ],
+          "answer": "sad"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "I'm sick.",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "sick",
+            "fine",
+            "bad"
+          ],
+          "answer": "sick"
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l4_game_004",
+      "type": "memory_match",
+      "title_ar": "ذاكرة الحالات",
+      "skill": "meaning_recognition",
+      "pairs": [
+        {
+          "left": "sad",
+          "right": "حزين"
+        },
+        {
+          "left": "sick",
+          "right": "مريض"
+        },
+        {
+          "left": "fine",
+          "right": "بخير"
+        },
+        {
+          "left": "okay",
+          "right": "لا بأس"
+        }
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u1_l4_game_005",
+      "type": "speed_choice",
+      "title_ar": "تحدي How are you?",
+      "skill": "rapid_recognition",
+      "time_limit_seconds": 35,
+      "questions": [
+        {
+          "prompt_ar": "اختر سؤال الحال.",
+          "options": [
+            "How are you?",
+            "What's your name?",
+            "How old are you?"
+          ],
+          "answer": "How are you?"
+        },
+        {
+          "prompt_ar": "اختر «حزين».",
+          "options": [
+            "sad",
+            "sick",
+            "good"
+          ],
+          "answer": "sad"
+        },
+        {
+          "prompt_ar": "اختر «مريض».",
+          "options": [
+            "okay",
+            "fine",
+            "sick"
+          ],
+          "answer": "sick"
+        },
+        {
+          "prompt_ar": "اختر إجابة مناسبة.",
+          "options": [
+            "I'm fine.",
+            "I'm Lina.",
+            "I'm eight."
+          ],
+          "answer": "I'm fine."
+        }
+      ]
+    }
+  ],
+  "game_policy": {
+    "use_only_lesson_content": true,
+    "immediate_feedback": true,
+    "shuffle": true,
+    "audio_rule": "أي لعبة استماع يجب أن تحتوي زر صوت فعّال."
+  }
+}

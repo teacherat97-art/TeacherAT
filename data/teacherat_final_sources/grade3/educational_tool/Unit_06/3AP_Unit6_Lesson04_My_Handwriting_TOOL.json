@@ -1,0 +1,501 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 3,
+  "unit": {
+    "unit_id": "u6",
+    "unit_order": 6,
+    "title_en": "My Fancy Birthday",
+    "title_ar": "عيد ميلادي المميز"
+  },
+  "lesson": {
+    "lesson_id": "u6_l4",
+    "lesson_order": 4,
+    "title_en": "My Handwriting",
+    "title_ar": "خطّي",
+    "is_unit_final_lesson": true,
+    "is_course_final_lesson": true,
+    "source": {
+      "type": "official_textbook",
+      "verified_from_uploaded_page": true,
+      "focus_letters": [
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ]
+    }
+  },
+  "objectives_ar": [
+    "يتعرف على الحروف v و w و x و y و z بصيغتيها الصغيرة والكبيرة.",
+    "يميز بين الحرف الصغير والحرف الكبير لكل حرف.",
+    "يتعرف على اسم كل حرف ونطقه.",
+    "يتدرب على ترتيب الحروف من v إلى z.",
+    "يتدرب رقميًا على التتبع البصري والاختيار والتمييز، مع إبقاء الكتابة اليدوية الفعلية للنشاط الورقي."
+  ],
+  "handwriting_policy": {
+    "online_goal": "visual recognition and guided letter practice",
+    "paper_goal": "actual handwriting practice",
+    "do_not_fake_freehand_handwriting": true,
+    "use_digital_alternatives": [
+      "air-writing prompt",
+      "uppercase/lowercase matching",
+      "trace-path style recognition",
+      "letter ordering",
+      "missing-letter completion",
+      "listen-and-choose"
+    ]
+  },
+  "letters": [
+    {
+      "lower": "v",
+      "upper": "V",
+      "name": "vee",
+      "sound_hint": "/v/",
+      "audio_letter_name": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "vee",
+        "lang": "en-GB",
+        "rate": 0.7,
+        "show_play_button": true,
+        "allow_replay": true
+      },
+      "audio_letter_sound": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "/v/",
+        "lang": "en-GB",
+        "rate": 0.7,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "lower": "w",
+      "upper": "W",
+      "name": "double u",
+      "sound_hint": "/w/",
+      "audio_letter_name": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "double u",
+        "lang": "en-GB",
+        "rate": 0.7,
+        "show_play_button": true,
+        "allow_replay": true
+      },
+      "audio_letter_sound": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "/w/",
+        "lang": "en-GB",
+        "rate": 0.7,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "lower": "x",
+      "upper": "X",
+      "name": "ex",
+      "sound_hint": "/ks/",
+      "audio_letter_name": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "ex",
+        "lang": "en-GB",
+        "rate": 0.7,
+        "show_play_button": true,
+        "allow_replay": true
+      },
+      "audio_letter_sound": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "/ks/",
+        "lang": "en-GB",
+        "rate": 0.7,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "lower": "y",
+      "upper": "Y",
+      "name": "why",
+      "sound_hint": "/j/",
+      "audio_letter_name": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "why",
+        "lang": "en-GB",
+        "rate": 0.7,
+        "show_play_button": true,
+        "allow_replay": true
+      },
+      "audio_letter_sound": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "/j/",
+        "lang": "en-GB",
+        "rate": 0.7,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "lower": "z",
+      "upper": "Z",
+      "name": "zed",
+      "sound_hint": "/z/",
+      "audio_letter_name": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "zed",
+        "lang": "en-GB",
+        "rate": 0.7,
+        "show_play_button": true,
+        "allow_replay": true
+      },
+      "audio_letter_sound": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "/z/",
+        "lang": "en-GB",
+        "rate": 0.7,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    }
+  ],
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "intro",
+      "title_ar": "تعرف على الحروف",
+      "items": [
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ]
+    },
+    {
+      "stage": 2,
+      "type": "listen_repeat",
+      "title_ar": "استمع وردد أسماء الحروف",
+      "audio_required": true
+    },
+    {
+      "stage": 3,
+      "type": "air_write",
+      "title_ar": "اكتب الحروف بإصبعك في الهواء",
+      "instruction_en": "Look and write the letters with your fingers in the air."
+    },
+    {
+      "stage": 4,
+      "type": "uppercase_lowercase_match",
+      "title_ar": "طابق الحرف الصغير مع الكبير"
+    },
+    {
+      "stage": 5,
+      "type": "letter_order",
+      "title_ar": "رتب الحروف من v إلى z"
+    },
+    {
+      "stage": 6,
+      "type": "missing_letter",
+      "title_ar": "أكمل الحرف الناقص"
+    },
+    {
+      "stage": 7,
+      "type": "case_choice",
+      "title_ar": "اختر الحرف الكبير أو الصغير الصحيح"
+    },
+    {
+      "stage": 8,
+      "type": "listen_choose",
+      "title_ar": "استمع واختر الحرف",
+      "audio_required": true
+    },
+    {
+      "stage": 9,
+      "type": "final_course_quiz",
+      "title_ar": "اختبار ختامي قصير"
+    }
+  ],
+  "exercises": {
+    "match_cases": [
+      {
+        "lower": "v",
+        "answer": "V",
+        "options": [
+          "V",
+          "W",
+          "Y"
+        ]
+      },
+      {
+        "lower": "w",
+        "answer": "W",
+        "options": [
+          "W",
+          "X",
+          "V"
+        ]
+      },
+      {
+        "lower": "x",
+        "answer": "X",
+        "options": [
+          "X",
+          "Y",
+          "Z"
+        ]
+      },
+      {
+        "lower": "y",
+        "answer": "Y",
+        "options": [
+          "Y",
+          "V",
+          "X"
+        ]
+      },
+      {
+        "lower": "z",
+        "answer": "Z",
+        "options": [
+          "Z",
+          "W",
+          "Y"
+        ]
+      }
+    ],
+    "letter_order": [
+      {
+        "items": [
+          "x",
+          "v",
+          "w",
+          "z",
+          "y"
+        ],
+        "answer": [
+          "v",
+          "w",
+          "x",
+          "y",
+          "z"
+        ]
+      },
+      {
+        "items": [
+          "Y",
+          "W",
+          "Z",
+          "V",
+          "X"
+        ],
+        "answer": [
+          "V",
+          "W",
+          "X",
+          "Y",
+          "Z"
+        ]
+      }
+    ],
+    "missing_letter": [
+      {
+        "prompt": "v, w, __, y, z",
+        "answer": "x"
+      },
+      {
+        "prompt": "V, __, X, Y, Z",
+        "answer": "W"
+      },
+      {
+        "prompt": "v, w, x, __, z",
+        "answer": "y"
+      },
+      {
+        "prompt": "__, W, X, Y, Z",
+        "answer": "V"
+      },
+      {
+        "prompt": "v, w, x, y, __",
+        "answer": "z"
+      }
+    ],
+    "case_choice": [
+      {
+        "prompt": "Choose the big letter for v.",
+        "options": [
+          "V",
+          "v",
+          "W"
+        ],
+        "answer": "V"
+      },
+      {
+        "prompt": "Choose the small letter for W.",
+        "options": [
+          "w",
+          "W",
+          "x"
+        ],
+        "answer": "w"
+      },
+      {
+        "prompt": "Choose the big letter for x.",
+        "options": [
+          "X",
+          "x",
+          "Y"
+        ],
+        "answer": "X"
+      },
+      {
+        "prompt": "Choose the small letter for Y.",
+        "options": [
+          "y",
+          "Y",
+          "v"
+        ],
+        "answer": "y"
+      },
+      {
+        "prompt": "Choose the big letter for z.",
+        "options": [
+          "Z",
+          "z",
+          "X"
+        ],
+        "answer": "Z"
+      }
+    ],
+    "listen_choose": [
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "vee",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "v",
+          "w",
+          "z"
+        ],
+        "answer": "v"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "double u",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "w",
+          "x",
+          "v"
+        ],
+        "answer": "w"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "ex",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "x",
+          "y",
+          "z"
+        ],
+        "answer": "x"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "why",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "y",
+          "v",
+          "w"
+        ],
+        "answer": "y"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "zed",
+          "lang": "en-GB",
+          "rate": 0.7,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "z",
+          "x",
+          "y"
+        ],
+        "answer": "z"
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u6_l4_final_course_quiz",
+    "question_count": 12,
+    "score_out_of": 12,
+    "passing_score": 7,
+    "randomize": true,
+    "show_corrections_after_submit": true,
+    "save_best_score": true,
+    "sources": [
+      "match_cases",
+      "letter_order",
+      "missing_letter",
+      "case_choice",
+      "listen_choose"
+    ]
+  },
+  "completion": {
+    "unit_completion_message_en": "Great job! You completed Unit 6.",
+    "course_completion_message_en": "Well done! You completed the Grade 3 English course.",
+    "course_completion_message_ar": "أحسنت! لقد أكملت مقرر الإنجليزية للسنة الثالثة ابتدائي."
+  },
+  "audio_policy": {
+    "enabled": true,
+    "fallback": "browser_tts",
+    "lang": "en-GB",
+    "allow_replay": true
+  },
+  "curriculum_guard": {
+    "strict_to_uploaded_textbook_content": true,
+    "focus_only_on_v_to_z": true,
+    "avoid_unseen_grammar": true
+  }
+}

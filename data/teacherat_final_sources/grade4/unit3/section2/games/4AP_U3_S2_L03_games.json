@@ -1,0 +1,89 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Three",
+  "unit": "Unit 3",
+  "section": "Section Two",
+  "section_title": "Games and Favourite Sports",
+  "language": "English",
+  "design_principle": "Each lesson must independently support both the educational tool and the educational games system.",
+  "pedagogical_rule": "Preserve the learning objectives, vocabulary, phonics and grammar value of the textbook while creating original digital learning activities rather than reproducing the page verbatim.",
+  "lesson_number": 3,
+  "lesson_title": "Favourite Games",
+  "purpose": "Educational games lesson definition",
+  "learning_targets": [
+    "Recognize and name favourite sports and games.",
+    "Use like, love and prefer to express preferences.",
+    "Use the correct subject form with preference verbs.",
+    "Read and respond to simple questions about favourite games."
+  ],
+  "allowed_vocabulary": [
+    "swimming",
+    "skiing",
+    "handball",
+    "football",
+    "basketball",
+    "karate",
+    "hopscotch",
+    "hide-and-seek",
+    "rope skipping",
+    "swing"
+  ],
+  "allowed_language_focus": [
+    "I like / love / prefer ...",
+    "He likes / loves / prefers ...",
+    "She likes / loves / prefers ...",
+    "We like / love / prefer ...",
+    "They like / love / prefer ..."
+  ],
+  "model_language": [
+    "I love skiing in winter.",
+    "Ahmed loves swimming in summer.",
+    "Maria loves playing handball at weekends.",
+    "They love to play hopscotch.",
+    "She prefers to play football."
+  ],
+  "games": [
+    {
+      "type": "picture_word_match",
+      "title": "Name the Game",
+      "instruction": "Match each sport or game with its picture."
+    },
+    {
+      "type": "subject_verb_choice",
+      "title": "Like or Likes?",
+      "instruction": "Choose the correct preference verb form for the subject."
+    },
+    {
+      "type": "dialogue_match",
+      "title": "Question and Answer",
+      "instruction": "Match questions about favourite games with suitable answers."
+    },
+    {
+      "type": "sentence_unscramble",
+      "title": "Build the Preference",
+      "instruction": "Reorder words to make correct game-preference sentences."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "recognition, picture matching and direct choice",
+    "medium": "completion, sorting, true/false and sentence building",
+    "hard": "short reading comprehension, profile extraction and controlled production"
+  },
+  "generation_rules": [
+    "Stay within this lesson's core vocabulary and language targets.",
+    "Use previously learned language only as support.",
+    "Do not introduce later lessons as new content.",
+    "Use original digital examples rather than copying textbook tasks verbatim.",
+    "For phonics, include visual/written discrimination so no audio is required.",
+    "For handwriting, games reinforce spelling and sentence order while the educational tool keeps copying practice."
+  ],
+  "constraints": [
+    "Do not introduce core vocabulary or grammar from later lessons.",
+    "Use short, age-appropriate 4AP English.",
+    "All auto-marked activities must have one clear expected answer.",
+    "Give immediate corrective feedback for wrong answers.",
+    "Phonics activities must also work without audio through written discrimination and teacher-led pronunciation.",
+    "Reuse previously learned vocabulary only as support."
+  ]
+}

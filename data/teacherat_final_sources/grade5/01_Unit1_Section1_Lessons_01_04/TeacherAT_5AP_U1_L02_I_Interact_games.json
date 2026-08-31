@@ -1,0 +1,112 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "curriculum": "Algerian Second Generation",
+  "term": 1,
+  "unit_id": "u1",
+  "unit_order": 1,
+  "unit_title_en": "Jobs, Occupations and Hobbies",
+  "lesson_id": "u1_l2",
+  "lesson_order": 2,
+  "lesson_title_en": "I Interact",
+  "content_source": "paired_tool_file",
+  "rules": {
+    "shuffle": true,
+    "immediate_feedback": true,
+    "save_best_score": true,
+    "no_out_of_lesson_content": true
+  },
+  "paired_tool_file": "tool/TeacherAT_5AP_U1_L02_I_Interact_tool.json",
+  "game_sets": [
+    {
+      "game_id": "u1_l2_job_picture",
+      "game_type": "picture_choice",
+      "title_ar": "اختر المهنة",
+      "items": [
+        "surgeon",
+        "barber",
+        "builder",
+        "teacher",
+        "gardener",
+        "doctor",
+        "mechanic",
+        "engineer",
+        "baker",
+        "painter",
+        "potter"
+      ]
+    },
+    {
+      "game_id": "u1_l2_job_workplace",
+      "game_type": "memory_match",
+      "title_ar": "المهنة ومكان العمل",
+      "pairs": [
+        [
+          "teacher",
+          "primary school"
+        ],
+        [
+          "dentist",
+          "clinic"
+        ],
+        [
+          "barber",
+          "barber's shop"
+        ],
+        [
+          "doctor",
+          "hospital"
+        ],
+        [
+          "journalist",
+          "TV station"
+        ],
+        [
+          "mechanic",
+          "garage"
+        ]
+      ]
+    },
+    {
+      "game_id": "u1_l2_what_where",
+      "game_type": "multiple_choice",
+      "questions": [
+        {
+          "q": "_____ is your father's job?",
+          "options": [
+            "What",
+            "Where"
+          ],
+          "answer": "What"
+        },
+        {
+          "q": "_____ does he work?",
+          "options": [
+            "What",
+            "Where"
+          ],
+          "answer": "Where"
+        },
+        {
+          "q": "He _____ at the hospital.",
+          "options": [
+            "work",
+            "works"
+          ],
+          "answer": "works"
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l2_dialogue_builder",
+      "game_type": "dialogue_order",
+      "turns": [
+        "What's your father's job?",
+        "He is a doctor.",
+        "Where does he work?",
+        "He works at the hospital."
+      ]
+    }
+  ]
+}

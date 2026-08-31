@@ -1,0 +1,94 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit_id": "u2",
+  "unit_order": 2,
+  "unit_title_en": "Home Town – City / Village: Amenities, Directions and Signs",
+  "unit_title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+  "section_id": "u2_s2",
+  "section_order": 2,
+  "section_title_en": "Directions and Signs",
+  "section_title_ar": "الاتجاهات والإشارات",
+  "lesson_id": "u2_s2_l6",
+  "lesson_order_in_section": 6,
+  "lesson_title_en": "I Learn to Write",
+  "lesson_focus_en": "Guided writing: describing a route from a table and a map",
+  "lesson_focus_ar": "الكتابة الموجّهة: وصف طريق اعتمادًا على جدول وخريطة",
+  "source_note_ar": "الدرس المطبوع بالرقم 6 في الكتاب.",
+  "objectives_ar": [
+    "يحوّل التلميذ معلومات جدول بسيط إلى جمل صحيحة عن الطريق.",
+    "يكتب وجهة ثم يصف خطوات الوصول إليها بترتيب منطقي.",
+    "يوظف go straight ahead و go along this street و turn left و turn right.",
+    "يوظف next to و between لتحديد موقع المرفق.",
+    "يقرأ خريطة مبسطة ويربط بين المسار المكتوب والمكان على الخريطة.",
+    "يبني فقرة قصيرة مترابطة لشرح الطريق."
+  ],
+  "core_language": {
+    "destinations": [
+      "mosque",
+      "bookshop"
+    ],
+    "amenities_used": [
+      "library",
+      "town hall",
+      "bookshop",
+      "mosque"
+    ],
+    "route_expressions": [
+      "go straight ahead",
+      "go along this street",
+      "turn left",
+      "turn right"
+    ],
+    "location_expressions": [
+      "next to the library",
+      "between the library and the town hall"
+    ],
+    "sentence_frames": [
+      "To go to the mosque, go straight ahead.",
+      "Turn left.",
+      "The mosque is next to the library.",
+      "To go to the bookshop, go along this street.",
+      "Turn right.",
+      "The bookshop is between the library and the town hall."
+    ]
+  },
+  "writing_skill": {
+    "stage": "guided",
+    "sequence": [
+      "destination",
+      "movement 1",
+      "movement 2",
+      "final location"
+    ],
+    "connectors_optional": [
+      "Then",
+      "Next",
+      "Finally"
+    ]
+  },
+  "tool_activities": [
+    {
+      "type": "table_to_sentence",
+      "focus": "convert route table into full sentences"
+    },
+    {
+      "type": "gap_fill",
+      "focus": "destination / movement / location words"
+    },
+    {
+      "type": "map_trace",
+      "focus": "draw or follow the route on a simple map"
+    },
+    {
+      "type": "sentence_ordering",
+      "focus": "logical sequence of route instructions"
+    },
+    {
+      "type": "guided_paragraph_builder",
+      "focus": "combine 3-4 route sentences"
+    }
+  ]
+}

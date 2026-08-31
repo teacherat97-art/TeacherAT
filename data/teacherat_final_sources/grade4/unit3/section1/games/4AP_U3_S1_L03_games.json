@@ -1,0 +1,88 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Three",
+  "unit": "Unit 3",
+  "section": "Section One",
+  "section_title": "Fun Time Activities",
+  "language": "English",
+  "design_principle": "Each lesson is independently usable by both the educational tool and the educational games system.",
+  "pedagogical_rule": "Preserve the textbook's learning objectives, vocabulary and grammar value while using original digital activities rather than copying the textbook page word for word.",
+  "lesson_number": 3,
+  "lesson_title": "My Favourite Fun Time Activities",
+  "purpose": "Educational games lesson definition",
+  "learning_targets": [
+    "Recognize and name a wider range of fun-time activities.",
+    "Choose favourite activities from pictures.",
+    "Use simple preference language to talk about favourite activities.",
+    "Differentiate indoor, outdoor and playground activities through context."
+  ],
+  "allowed_vocabulary": [
+    "playing hopscotch",
+    "playing hide-and-seek",
+    "playing chess",
+    "playing video games",
+    "playing sudoku",
+    "playing on the seesaw",
+    "rope skipping",
+    "playing on the slide",
+    "playing on the swing",
+    "watching cartoons",
+    "drawing",
+    "water-balloon fighting"
+  ],
+  "allowed_language_focus": [
+    "My favourite fun time activity is ...",
+    "I like ...",
+    "I love ...",
+    "I prefer ..."
+  ],
+  "model_language": [
+    "I like playing chess.",
+    "I love watching cartoons.",
+    "I prefer playing hide-and-seek.",
+    "My favourite fun time activity is drawing."
+  ],
+  "games": [
+    {
+      "type": "picture_word_match",
+      "title": "Name the Activity",
+      "instruction": "Match each fun-time activity picture with its name."
+    },
+    {
+      "type": "favourite_three",
+      "title": "Pick Your Three",
+      "instruction": "Choose three favourite activities and build preference sentences."
+    },
+    {
+      "type": "activity_category",
+      "title": "Indoor or Outdoor?",
+      "instruction": "Classify familiar activities by context."
+    },
+    {
+      "type": "activity_sentence_match",
+      "title": "Match the Sentence",
+      "instruction": "Match preference sentences with the correct activity."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "recognition, picture matching and direct choice",
+    "medium": "sorting, completion, true/false and controlled sentence building",
+    "hard": "short reading comprehension, preference production and spelling reconstruction"
+  },
+  "generation_rules": [
+    "Use only this lesson's declared core content plus previously learned support language.",
+    "Do not teach core content from later lessons.",
+    "Generate original items rather than copying textbook tasks verbatim.",
+    "For phonics, include written discrimination so the game works even without audio.",
+    "For handwriting, digital games reinforce spelling and order while the educational tool preserves copying practice."
+  ],
+  "constraints": [
+    "Do not introduce core vocabulary or grammar from later lessons.",
+    "Use only age-appropriate 4AP English and short concrete examples.",
+    "All automatically marked activities must have one unambiguous expected answer.",
+    "Provide immediate feedback and a short explanation after an incorrect answer.",
+    "Do not make any lesson depend only on audio; phonics must also be usable through written words and teacher-led pronunciation.",
+    "Reuse previously learned language only as support, not as new lesson content."
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u2",
+  "lesson_id": "u2_l5",
+  "lesson_title_en": "Days of the Week",
+  "games": [
+    {
+      "game_id": "u2_l5_game_001",
+      "type": "day_order",
+      "title_ar": "رتّب الأسبوع",
+      "skill": "sequence",
+      "items": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "shuffle": true,
+      "answer": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ]
+    },
+    {
+      "game_id": "u2_l5_game_002",
+      "type": "day_number_match",
+      "title_ar": "رقم اليوم",
+      "skill": "day_number_association",
+      "rounds": [
+        {
+          "day_number": 1,
+          "options": [
+            "Sunday",
+            "Monday",
+            "Wednesday"
+          ],
+          "answer": "Sunday"
+        },
+        {
+          "day_number": 2,
+          "options": [
+            "Monday",
+            "Tuesday",
+            "Thursday"
+          ],
+          "answer": "Monday"
+        },
+        {
+          "day_number": 3,
+          "options": [
+            "Tuesday",
+            "Wednesday",
+            "Friday"
+          ],
+          "answer": "Tuesday"
+        },
+        {
+          "day_number": 4,
+          "options": [
+            "Wednesday",
+            "Thursday",
+            "Saturday"
+          ],
+          "answer": "Wednesday"
+        },
+        {
+          "day_number": 5,
+          "options": [
+            "Thursday",
+            "Friday",
+            "Sunday"
+          ],
+          "answer": "Thursday"
+        },
+        {
+          "day_number": 6,
+          "options": [
+            "Friday",
+            "Saturday",
+            "Monday"
+          ],
+          "answer": "Friday"
+        },
+        {
+          "day_number": 7,
+          "options": [
+            "Saturday",
+            "Sunday",
+            "Tuesday"
+          ],
+          "answer": "Saturday"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l5_game_003",
+      "type": "build_the_day",
+      "title_ar": "ابنِ اسم اليوم",
+      "skill": "spelling",
+      "rounds": [
+        {
+          "stem": "Sun",
+          "piece": "day",
+          "answer": "Sunday"
+        },
+        {
+          "stem": "Mon",
+          "piece": "day",
+          "answer": "Monday"
+        },
+        {
+          "stem": "Tues",
+          "piece": "day",
+          "answer": "Tuesday"
+        },
+        {
+          "stem": "Wednes",
+          "piece": "day",
+          "answer": "Wednesday"
+        },
+        {
+          "stem": "Thurs",
+          "piece": "day",
+          "answer": "Thursday"
+        },
+        {
+          "stem": "Fri",
+          "piece": "day",
+          "answer": "Friday"
+        },
+        {
+          "stem": "Satur",
+          "piece": "day",
+          "answer": "Saturday"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l5_game_004",
+      "type": "missing_letters",
+      "title_ar": "أنقذ الكلمة",
+      "skill": "spelling",
+      "rounds": [
+        {
+          "prompt": "S__day",
+          "answer": "Sunday"
+        },
+        {
+          "prompt": "M__day",
+          "answer": "Monday"
+        },
+        {
+          "prompt": "Tu__day",
+          "answer": "Tuesday"
+        },
+        {
+          "prompt": "Wed__sday",
+          "answer": "Wednesday"
+        },
+        {
+          "prompt": "Thurs__y",
+          "answer": "Thursday"
+        },
+        {
+          "prompt": "Fri__y",
+          "answer": "Friday"
+        },
+        {
+          "prompt": "Satur__y",
+          "answer": "Saturday"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l5_game_005",
+      "type": "listen_and_catch",
+      "title_ar": "استمع والتقط اليوم",
+      "skill": "listening",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Sunday",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "Sunday",
+            "Monday",
+            "Tuesday"
+          ],
+          "answer": "Sunday"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Monday",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "Monday",
+            "Tuesday",
+            "Wednesday"
+          ],
+          "answer": "Monday"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Tuesday",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+          ],
+          "answer": "Tuesday"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Wednesday",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "answer": "Wednesday"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Thursday",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "answer": "Thursday"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Friday",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "answer": "Friday"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Saturday",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "Saturday",
+            "Sunday",
+            "Monday"
+          ],
+          "answer": "Saturday"
+        }
+      ]
+    }
+  ],
+  "game_policy": {
+    "use_only_lesson_content": true,
+    "allowed_vocabulary": [
+      "Sunday",
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "immediate_feedback": true,
+    "shuffle": true,
+    "progressive_difficulty": true,
+    "audio_rule": "أي لعبة استماع يجب أن تحتوي زر صوت فعّال."
+  }
+}

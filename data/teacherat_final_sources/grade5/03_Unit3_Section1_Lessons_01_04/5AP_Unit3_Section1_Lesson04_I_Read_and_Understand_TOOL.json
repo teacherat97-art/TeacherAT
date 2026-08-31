@@ -1,0 +1,78 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 3,
+  "unit_id": "u3",
+  "unit_order": 3,
+  "unit_title_en": "Holidays and Travelling",
+  "unit_title_ar": "العطل والسفر",
+  "section_id": "u3_s1",
+  "section_order": 1,
+  "section_title_en": "Holidays",
+  "section_title_ar": "العطل",
+  "lesson_id": "u3_s1_l4",
+  "lesson_order_in_section": 4,
+  "lesson_title_en": "I Read and Understand",
+  "lesson_focus_en": "Reading comprehension: Summer Holidays",
+  "lesson_focus_ar": "فهم المقروء: العطلة الصيفية",
+  "objectives_ar": [
+    "يقرأ التلميذ نصًا قصيرًا عن عطلة صيفية ويفهم معناه العام.",
+    "يحدد الفصل والطقس والوجهة والأنشطة من النص.",
+    "يجيب بـ Yes أو No عن معلومات صريحة في النص.",
+    "يكمل جدول فهم مقروء اعتمادًا على النص.",
+    "يراجع مفردات الصيف والبحر والأنشطة السياحية."
+  ],
+  "core_language": {
+    "reading_text": "Summer Holidays. It is summer! We are on vacation. It is hot and sunny. We are going to Tipaza. It is a lovely seaside city. We love swimming and building sandcastles on the beach.",
+    "key_vocabulary": [
+      "summer",
+      "holidays",
+      "vacation",
+      "hot",
+      "sunny",
+      "Tipaza",
+      "seaside city",
+      "swimming",
+      "building sandcastles",
+      "beach"
+    ],
+    "information_categories": [
+      "season",
+      "weather",
+      "destination",
+      "activities"
+    ],
+    "expected_extraction": {
+      "season": "summer",
+      "weather": "hot and sunny",
+      "destination": "Tipaza",
+      "activities": [
+        "swimming",
+        "building sandcastles"
+      ]
+    }
+  },
+  "tool_activities": [
+    {
+      "type": "guided_reading",
+      "focus": "Summer Holidays text"
+    },
+    {
+      "type": "yes_no",
+      "focus": "literal comprehension"
+    },
+    {
+      "type": "information_table",
+      "focus": "season/weather/destination/activities"
+    },
+    {
+      "type": "vocabulary_picture_match",
+      "focus": "beach, sandcastle, swimming"
+    },
+    {
+      "type": "short_answer",
+      "focus": "Where are they going? / What do they do?"
+    }
+  ]
+}

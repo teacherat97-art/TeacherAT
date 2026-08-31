@@ -1,0 +1,125 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit": {
+    "unit_id": "u2",
+    "unit_order": 2,
+    "title_en": "Home Town – City / Village: Amenities, Directions and Signs",
+    "title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+    "section": {
+      "section_id": "u2_s1",
+      "section_order": 1,
+      "title_en": "Amenities",
+      "title_ar": "المرافق"
+    }
+  },
+  "lesson": {
+    "lesson_id": "u2_s1_l3",
+    "lesson_order_in_section": 3,
+    "lesson_order_in_unit": 3,
+    "title_en": "I Read and Interact",
+    "title_ar": "أقرأ وأتفاعل",
+    "source": {
+      "type": "official_textbook",
+      "pages": [
+        36
+      ],
+      "verified_from_uploaded_page": true
+    }
+  },
+  "objectives_ar": [
+    "يميز التلميذ بين city و town و village من خلال الصور.",
+    "يتعرف على أسماء المرافق الأساسية في مسقط الرأس.",
+    "يقرأ تراكيب There is a ... لوصف وجود مرفق واحد.",
+    "يربط اسم المرفق بالصورة المناسبة.",
+    "يوظف مفردات المرافق في وصف بسيط للمدينة أو القرية."
+  ],
+  "core_language": {
+    "settlement_types": [
+      {
+        "word": "city",
+        "ar": "مدينة كبيرة"
+      },
+      {
+        "word": "town",
+        "ar": "مدينة / بلدة"
+      },
+      {
+        "word": "village",
+        "ar": "قرية"
+      }
+    ],
+    "amenities": [
+      "school",
+      "hospital",
+      "bank",
+      "stadium",
+      "pharmacy",
+      "post office",
+      "library",
+      "café",
+      "airport",
+      "restaurant",
+      "supermarket",
+      "bookshop"
+    ],
+    "sentence_pattern": "There is a/an + amenity.",
+    "book_examples": [
+      "There is a school.",
+      "There is a hospital.",
+      "There is a bank.",
+      "There is a stadium.",
+      "There is a pharmacy.",
+      "There is a post office.",
+      "There is a library.",
+      "There is a café.",
+      "There is an airport.",
+      "There is a restaurant.",
+      "There is a supermarket.",
+      "There is a bookshop."
+    ]
+  },
+  "learning_activities": [
+    {
+      "id": "u2_s1_l3_act_01",
+      "type": "classification",
+      "title_en": "City, town or village?",
+      "items": [
+        "city",
+        "town",
+        "village"
+      ]
+    },
+    {
+      "id": "u2_s1_l3_act_02",
+      "type": "picture_word_matching",
+      "title_en": "Amenities in my hometown",
+      "items": [
+        "school",
+        "hospital",
+        "bank",
+        "stadium",
+        "pharmacy",
+        "post office",
+        "library",
+        "café",
+        "airport",
+        "restaurant",
+        "supermarket",
+        "bookshop"
+      ]
+    },
+    {
+      "id": "u2_s1_l3_act_03",
+      "type": "sentence_completion",
+      "title_en": "There is a / an ...",
+      "grammar_focus": [
+        "a",
+        "an",
+        "there is"
+      ]
+    }
+  ]
+}

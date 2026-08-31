@@ -1,0 +1,95 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Three",
+  "unit": "Unit 3",
+  "section": "Section Two",
+  "section_title": "Games and Favourite Sports",
+  "language": "English",
+  "design_principle": "Each lesson must independently support both the educational tool and the educational games system.",
+  "pedagogical_rule": "Preserve the learning objectives, vocabulary, phonics and grammar value of the textbook while creating original digital learning activities rather than reproducing the page verbatim.",
+  "lesson_number": 5,
+  "lesson_title": "My Handwriting – Sports and Games",
+  "purpose": "Educational games lesson definition",
+  "learning_targets": [
+    "Copy familiar sports and game vocabulary accurately.",
+    "Practise letter formation, spacing, capitalization and punctuation.",
+    "Reinforce spelling of Section Two vocabulary.",
+    "Copy short preference sentences correctly."
+  ],
+  "allowed_vocabulary": [
+    "Nadjib loves playing hide-and-seek.",
+    "Football",
+    "Handball",
+    "Lina prefers to play rope skipping.",
+    "Basketball",
+    "Rope skipping",
+    "Running",
+    "Swimming",
+    "Seesaw",
+    "Swing",
+    "Hopscotch",
+    "Hide-and-seek",
+    "Video games"
+  ],
+  "allowed_language_focus": [
+    "accurate copying",
+    "word spacing",
+    "capitalization",
+    "full stop",
+    "hyphenation in hide-and-seek",
+    "spelling of sport and game words"
+  ],
+  "model_language": [
+    "Nadjib loves playing hide-and-seek.",
+    "Lina prefers to play rope skipping.",
+    "Football",
+    "Handball",
+    "Basketball",
+    "Running",
+    "Swimming"
+  ],
+  "games": [
+    {
+      "type": "missing_letters",
+      "title": "Complete the Sport Word",
+      "instruction": "Fill in missing letters in Section Two vocabulary."
+    },
+    {
+      "type": "spelling_choice",
+      "title": "Choose the Correct Spelling",
+      "instruction": "Select the correctly spelled sport or game."
+    },
+    {
+      "type": "word_order",
+      "title": "Build the Sentence",
+      "instruction": "Arrange chunks into a correct preference sentence."
+    },
+    {
+      "type": "capitalization_punctuation",
+      "title": "Write It Correctly",
+      "instruction": "Choose the correctly capitalized and punctuated sentence."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "recognition, picture matching and direct choice",
+    "medium": "completion, sorting, true/false and sentence building",
+    "hard": "short reading comprehension, profile extraction and controlled production"
+  },
+  "generation_rules": [
+    "Stay within this lesson's core vocabulary and language targets.",
+    "Use previously learned language only as support.",
+    "Do not introduce later lessons as new content.",
+    "Use original digital examples rather than copying textbook tasks verbatim.",
+    "For phonics, include visual/written discrimination so no audio is required.",
+    "For handwriting, games reinforce spelling and sentence order while the educational tool keeps copying practice."
+  ],
+  "constraints": [
+    "Do not introduce core vocabulary or grammar from later lessons.",
+    "Use short, age-appropriate 4AP English.",
+    "All auto-marked activities must have one clear expected answer.",
+    "Give immediate corrective feedback for wrong answers.",
+    "Phonics activities must also work without audio through written discrimination and teacher-led pronunciation.",
+    "Reuse previously learned vocabulary only as support."
+  ]
+}

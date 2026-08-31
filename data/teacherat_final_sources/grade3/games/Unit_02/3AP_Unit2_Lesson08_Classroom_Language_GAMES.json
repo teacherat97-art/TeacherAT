@@ -1,0 +1,264 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u2",
+  "lesson_id": "u2_l8",
+  "lesson_title_en": "Classroom Language",
+  "games": [
+    {
+      "game_id": "u2_l8_game_001",
+      "type": "command_action_match",
+      "title_ar": "نفّذ الأمر",
+      "skill": "classroom_commands",
+      "rounds": [
+        {
+          "prompt": "Sit down",
+          "action": "sit"
+        },
+        {
+          "prompt": "Stand up",
+          "action": "stand"
+        },
+        {
+          "prompt": "Open the window",
+          "action": "open_window"
+        },
+        {
+          "prompt": "Close the door",
+          "action": "close_door"
+        },
+        {
+          "prompt": "Write on the board",
+          "action": "write_board"
+        },
+        {
+          "prompt": "Erase the board",
+          "action": "erase_board"
+        }
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u2_l8_game_002",
+      "type": "classroom_situation",
+      "title_ar": "ماذا تقول؟",
+      "skill": "functional_language",
+      "rounds": [
+        {
+          "situation_ar": "لم تفهم الدرس.",
+          "options": [
+            "I don't understand",
+            "I'm sorry",
+            "Yes, sure."
+          ],
+          "answer": "I don't understand"
+        },
+        {
+          "situation_ar": "تريد الدخول إلى القسم.",
+          "options": [
+            "May I come in?",
+            "Can I borrow your pen?",
+            "Sit down"
+          ],
+          "answer": "May I come in?"
+        },
+        {
+          "situation_ar": "تريد استعارة قلم زميلك.",
+          "options": [
+            "Can I borrow your pen?",
+            "Can I go to the toilet?",
+            "Be quiet!"
+          ],
+          "answer": "Can I borrow your pen?"
+        },
+        {
+          "situation_ar": "تريد من شخص أن يساعدك.",
+          "options": [
+            "Can you help me, please?",
+            "Open the window",
+            "Draw"
+          ],
+          "answer": "Can you help me, please?"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l8_game_003",
+      "type": "listen_and_do",
+      "title_ar": "استمع ونفّذ",
+      "skill": "listening",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Stand up",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "Stand up",
+            "Sit down",
+            "Read"
+          ],
+          "answer": "Stand up"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Look at the board.",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "Look at the board.",
+            "Open the window",
+            "Draw"
+          ],
+          "answer": "Look at the board."
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Raise your hands",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "Raise your hands",
+            "Be quiet!",
+            "Erase the board"
+          ],
+          "answer": "Raise your hands"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Do the activity",
+            "lang": "en-GB",
+            "rate": 0.82,
+            "show_play_button": true
+          },
+          "options": [
+            "Do the activity",
+            "Write on the board",
+            "Close the door"
+          ],
+          "answer": "Do the activity"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l8_game_004",
+      "type": "sentence_builder",
+      "title_ar": "كوّن عبارة القسم",
+      "skill": "sentence_order",
+      "rounds": [
+        {
+          "tokens": [
+            "down",
+            "Sit"
+          ],
+          "answer": [
+            "Sit",
+            "down"
+          ]
+        },
+        {
+          "tokens": [
+            "the",
+            "board",
+            "Look",
+            "at"
+          ],
+          "answer": [
+            "Look",
+            "at",
+            "the",
+            "board"
+          ]
+        },
+        {
+          "tokens": [
+            "come",
+            "May",
+            "in?",
+            "I"
+          ],
+          "answer": [
+            "May",
+            "I",
+            "come",
+            "in?"
+          ]
+        },
+        {
+          "tokens": [
+            "my",
+            "Can",
+            "pencil?",
+            "I",
+            "sharpen"
+          ],
+          "answer": [
+            "Can",
+            "I",
+            "sharpen",
+            "my",
+            "pencil?"
+          ]
+        }
+      ],
+      "shuffle_tokens": true
+    },
+    {
+      "game_id": "u2_l8_game_005",
+      "type": "memory_pairs",
+      "title_ar": "ذاكرة لغة القسم",
+      "skill": "phrase_meaning",
+      "pairs": [
+        {
+          "left": "Sit down",
+          "right": "اجلس"
+        },
+        {
+          "left": "Stand up",
+          "right": "قف"
+        },
+        {
+          "left": "Read",
+          "right": "اقرأ"
+        },
+        {
+          "left": "Draw",
+          "right": "ارسم"
+        },
+        {
+          "left": "Be quiet!",
+          "right": "الزم الهدوء"
+        },
+        {
+          "left": "I'm sorry",
+          "right": "أنا آسف"
+        }
+      ],
+      "shuffle": true
+    }
+  ],
+  "game_policy": {
+    "use_only_lesson_content": true,
+    "immediate_feedback": true,
+    "shuffle": true,
+    "progressive_difficulty": true,
+    "audio_rule": "أي لعبة استماع يجب أن تحتوي زر صوت فعّال."
+  }
+}

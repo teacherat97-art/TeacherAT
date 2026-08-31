@@ -1,0 +1,271 @@
+{
+  "schema_version": "teacherat_games_v1",
+  "grade_id": "4AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "preliminary",
+  "unit_order": 0,
+  "lesson_id": "pre_l3",
+  "lesson_order": 3,
+  "lesson_title_en": "Family Members and Colours",
+  "lesson_title_ar": "أفراد الأسرة والألوان",
+  "games": {
+    "source": "lesson_content",
+    "enabled": true,
+    "recommended": [
+      {
+        "game": "family_match",
+        "data_source": "vocabulary",
+        "round_size": 4
+      },
+      {
+        "game": "colour_match",
+        "data_source": "vocabulary",
+        "round_size": 4
+      },
+      {
+        "game": "memory_match",
+        "data_source": "vocabulary",
+        "round_size": 8
+      },
+      {
+        "game": "speed_choice",
+        "data_source": "vocabulary",
+        "round_size": 8
+      }
+    ],
+    "rules": {
+      "shuffle": true,
+      "immediate_feedback": true,
+      "allow_replay_audio": true
+    }
+  },
+  "exercise_sources": {
+    "multiple_choice": [
+      {
+        "id": "mcq01",
+        "question_en": "Which word means 'أم'?",
+        "options": [
+          "mother",
+          "father",
+          "sister"
+        ],
+        "answer": "mother"
+      },
+      {
+        "id": "mcq02",
+        "question_en": "Which word means 'أخ'?",
+        "options": [
+          "brother",
+          "sister",
+          "mother"
+        ],
+        "answer": "brother"
+      },
+      {
+        "id": "mcq03",
+        "question_en": "Choose the colour: أخضر",
+        "options": [
+          "green",
+          "red",
+          "yellow"
+        ],
+        "answer": "green"
+      },
+      {
+        "id": "mcq04",
+        "question_en": "Choose the colour: أزرق",
+        "options": [
+          "blue",
+          "green",
+          "red"
+        ],
+        "answer": "blue"
+      }
+    ],
+    "fill_blanks": [
+      {
+        "id": "fill01",
+        "sentence_en": "This is my _____.",
+        "answer": "father",
+        "accepted": [
+          "father"
+        ]
+      },
+      {
+        "id": "fill02",
+        "sentence_en": "This is my _____.",
+        "answer": "sister",
+        "accepted": [
+          "sister"
+        ]
+      },
+      {
+        "id": "fill03",
+        "sentence_en": "It is _____.",
+        "answer": "red",
+        "accepted": [
+          "red"
+        ]
+      },
+      {
+        "id": "fill04",
+        "sentence_en": "It is _____.",
+        "answer": "yellow",
+        "accepted": [
+          "yellow"
+        ]
+      }
+    ],
+    "matching": [
+      {
+        "id": "match01",
+        "instruction_ar": "طابق العناصر المناسبة.",
+        "interaction": "two_column_click_match",
+        "left": [
+          {
+            "id": "l1",
+            "text": "father"
+          },
+          {
+            "id": "l2",
+            "text": "mother"
+          },
+          {
+            "id": "l3",
+            "text": "brother"
+          },
+          {
+            "id": "l4",
+            "text": "sister"
+          },
+          {
+            "id": "l5",
+            "text": "green"
+          },
+          {
+            "id": "l6",
+            "text": "yellow"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": "أب"
+          },
+          {
+            "id": "r2",
+            "text": "أم"
+          },
+          {
+            "id": "r3",
+            "text": "أخ"
+          },
+          {
+            "id": "r4",
+            "text": "أخت"
+          },
+          {
+            "id": "r5",
+            "text": "أخضر"
+          },
+          {
+            "id": "r6",
+            "text": "أصفر"
+          }
+        ],
+        "pairs": [
+          {
+            "left_id": "l1",
+            "right_id": "r1"
+          },
+          {
+            "left_id": "l2",
+            "right_id": "r2"
+          },
+          {
+            "left_id": "l3",
+            "right_id": "r3"
+          },
+          {
+            "left_id": "l4",
+            "right_id": "r4"
+          },
+          {
+            "left_id": "l5",
+            "right_id": "r5"
+          },
+          {
+            "left_id": "l6",
+            "right_id": "r6"
+          }
+        ],
+        "shuffle_right": true,
+        "draw_lines": true,
+        "lock_correct_pair": true
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "listen01",
+        "instruction_ar": "استمع ثم اختر.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "father",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "father",
+          "mother",
+          "brother"
+        ],
+        "answer": "father"
+      },
+      {
+        "id": "listen02",
+        "instruction_ar": "استمع ثم اختر.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "green",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "green",
+          "father",
+          "mother"
+        ],
+        "answer": "green"
+      },
+      {
+        "id": "listen03",
+        "instruction_ar": "استمع ثم اختر.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "sister",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "sister",
+          "father",
+          "mother"
+        ],
+        "answer": "sister"
+      }
+    ]
+  },
+  "audio_policy": {
+    "rule": "Any listening activity must render an enabled play button.",
+    "fallback": "browser_tts",
+    "lang": "en-US",
+    "rate": 0.85
+  }
+}

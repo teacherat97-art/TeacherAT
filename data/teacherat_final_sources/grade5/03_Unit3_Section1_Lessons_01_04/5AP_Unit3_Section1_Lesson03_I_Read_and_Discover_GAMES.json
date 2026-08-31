@@ -1,0 +1,106 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 3,
+  "unit_id": "u3",
+  "unit_order": 3,
+  "unit_title_en": "Holidays and Travelling",
+  "unit_title_ar": "العطل والسفر",
+  "section_id": "u3_s1",
+  "section_order": 1,
+  "section_title_en": "Holidays",
+  "section_title_ar": "العطل",
+  "lesson_id": "u3_s1_l3",
+  "lesson_order_in_section": 3,
+  "lesson_title_en": "I Read and Discover",
+  "games": [
+    {
+      "game_id": "u3_s1_l3_game_001",
+      "type": "find_ing",
+      "title_ar": "ابحث عن -ing",
+      "words": [
+        "going",
+        "summer",
+        "camping",
+        "eating",
+        "holidays",
+        "meeting",
+        "playing"
+      ],
+      "answers": [
+        "going",
+        "camping",
+        "eating",
+        "meeting",
+        "playing"
+      ]
+    },
+    {
+      "game_id": "u3_s1_l3_game_002",
+      "type": "plan_sentence_choice",
+      "title_ar": "اختر جملة الخطة",
+      "questions": [
+        {
+          "prompt": "I ___ going to Tamanrasset.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": "am"
+        },
+        {
+          "prompt": "___ you going to Bouira?",
+          "options": [
+            "Are",
+            "Is",
+            "Am"
+          ],
+          "answer": "Are"
+        }
+      ]
+    },
+    {
+      "game_id": "u3_s1_l3_game_003",
+      "type": "activity_destination",
+      "title_ar": "نشاط ووجهة",
+      "pairs": [
+        [
+          "skiing",
+          "snowy mountains"
+        ],
+        [
+          "camping",
+          "mountains / desert"
+        ],
+        [
+          "playing with snow",
+          "winter destination"
+        ]
+      ]
+    },
+    {
+      "game_id": "u3_s1_l3_game_004",
+      "type": "word_family",
+      "title_ar": "عائلة الكلمات",
+      "target_ending": "ing",
+      "items": [
+        "playing",
+        "camping",
+        "meeting",
+        "seeing",
+        "car",
+        "winter",
+        "taking"
+      ],
+      "answers": [
+        "playing",
+        "camping",
+        "meeting",
+        "seeing",
+        "taking"
+      ]
+    }
+  ]
+}

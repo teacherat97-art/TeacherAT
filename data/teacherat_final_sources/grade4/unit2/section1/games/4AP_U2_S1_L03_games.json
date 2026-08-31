@@ -1,0 +1,77 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Two",
+  "unit": "Unit 2",
+  "section": "Section One",
+  "theme": "School",
+  "language": "English",
+  "design_principle": "Each lesson must independently power both the educational tool and the educational games.",
+  "lesson_number": 3,
+  "lesson_title": "There is / There are",
+  "purpose": "Educational games content definition",
+  "learning_targets": [
+    "Use There is with one person, place or object.",
+    "Use There are with more than one person, place or object.",
+    "Form simple affirmative and negative statements about the school.",
+    "Answer simple existence questions with Yes, there is/are or No, there is not/are not."
+  ],
+  "allowed_vocabulary": [
+    "tree",
+    "trees",
+    "yard",
+    "flowers",
+    "garden",
+    "tap",
+    "toilet",
+    "library",
+    "computer",
+    "computer room",
+    "staffroom",
+    "books"
+  ],
+  "allowed_language_patterns": [
+    "There is a tree in the yard.",
+    "There are three trees in the yard.",
+    "There are flowers in the garden.",
+    "There is a tap in the toilet.",
+    "There is a library in my school.",
+    "There are computers in the computer room.",
+    "Are there flowers in the schoolyard? — Yes, there are. / No, there are not.",
+    "Is there a staffroom in your school? — Yes, there is. / No, there is not."
+  ],
+  "games": [
+    {
+      "type": "singular_plural_choice",
+      "title": "There Is or There Are?",
+      "instruction": "Choose the correct structure for each picture or noun phrase."
+    },
+    {
+      "type": "sentence_builder",
+      "title": "Build the School Sentence",
+      "instruction": "Order the words to make a correct There is/There are sentence."
+    },
+    {
+      "type": "yes_no_existence",
+      "title": "Is There? Are There?",
+      "instruction": "Answer the question using a correct short answer."
+    },
+    {
+      "type": "picture_description",
+      "title": "What Is in the School?",
+      "instruction": "Choose the sentence that correctly describes the picture."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "recognition and direct matching",
+    "medium": "sorting, completion or sentence choice",
+    "hard": "sentence construction or short reading comprehension"
+  },
+  "generation_rules": [
+    "Use only this lesson's declared content plus previously learned prerequisite language.",
+    "Do not introduce future core content.",
+    "Each game item must have one clear expected answer.",
+    "Give corrective feedback after errors.",
+    "For phonics, judge by sound category rather than spelling similarity."
+  ]
+}

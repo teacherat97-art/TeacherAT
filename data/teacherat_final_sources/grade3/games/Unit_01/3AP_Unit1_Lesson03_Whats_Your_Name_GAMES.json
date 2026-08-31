@@ -1,0 +1,165 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u1",
+  "lesson_id": "u1_l3",
+  "lesson_title_en": "What's Your Name?",
+  "games": [
+    {
+      "game_id": "u1_l3_game_001",
+      "type": "dialogue_builder",
+      "title_ar": "ابنِ حوار التعارف",
+      "skill": "dialogue_sequence",
+      "rounds": [
+        {
+          "prompt_ar": "رتب الحوار.",
+          "cards": [
+            "I'm Lina.",
+            "Hello.",
+            "What's your name?",
+            "Hi."
+          ],
+          "answer": [
+            "Hello.",
+            "Hi.",
+            "What's your name?",
+            "I'm Lina."
+          ]
+        },
+        {
+          "prompt_ar": "رتب الحوار.",
+          "cards": [
+            "Nice to meet you.",
+            "My name is Lina.",
+            "What's your name?"
+          ],
+          "answer": [
+            "What's your name?",
+            "My name is Lina.",
+            "Nice to meet you."
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l3_game_002",
+      "type": "memory_match",
+      "title_ar": "ذاكرة السؤال والجواب",
+      "skill": "question_answer_matching",
+      "pairs": [
+        {
+          "left": "What's your name?",
+          "right": "I'm Lina."
+        },
+        {
+          "left": "Hello.",
+          "right": "Hi."
+        },
+        {
+          "left": "Nice to meet you.",
+          "right": "Nice to meet you, too."
+        }
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u1_l3_game_003",
+      "type": "listen_and_catch",
+      "title_ar": "استمع واختر",
+      "skill": "listening",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "What's your name?",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "What's your name?",
+            "How are you?",
+            "How old are you?"
+          ],
+          "answer": "What's your name?"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "I'm Lina.",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "I'm Lina.",
+            "I'm fine.",
+            "I'm eight."
+          ],
+          "answer": "I'm Lina."
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l3_game_004",
+      "type": "contraction_match",
+      "title_ar": "طابق الصيغة المختصرة",
+      "skill": "contractions",
+      "pairs": [
+        {
+          "full": "I am",
+          "short": "I'm"
+        },
+        {
+          "full": "What is",
+          "short": "What's"
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l3_game_005",
+      "type": "speed_choice",
+      "title_ar": "تحدي التعارف",
+      "skill": "recognition",
+      "time_limit_seconds": 35,
+      "questions": [
+        {
+          "prompt_ar": "اختر سؤال الاسم.",
+          "options": [
+            "What's your name?",
+            "How are you?",
+            "How old are you?"
+          ],
+          "answer": "What's your name?"
+        },
+        {
+          "prompt_ar": "اختر جوابًا عن الاسم.",
+          "options": [
+            "My name is Lina.",
+            "I'm fine.",
+            "Good night."
+          ],
+          "answer": "My name is Lina."
+        },
+        {
+          "prompt_ar": "اختر الصيغة المختصرة لـ I am.",
+          "options": [
+            "I'm",
+            "What's",
+            "My"
+          ],
+          "answer": "I'm"
+        }
+      ]
+    }
+  ],
+  "game_policy": {
+    "use_only_lesson_content": true,
+    "immediate_feedback": true,
+    "shuffle": true,
+    "audio_rule": "أي لعبة استماع يجب أن تحتوي زر صوت فعّال."
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 3,
+  "unit": {
+    "unit_id": "u5",
+    "unit_order": 5,
+    "title_en": "My Pets",
+    "title_ar": "حيواناتي الأليفة"
+  },
+  "lesson": {
+    "lesson_id": "u5_l3",
+    "lesson_order": 3,
+    "title_en": "My Phonics",
+    "title_ar": "الصوتيات",
+    "source": {
+      "type": "official_textbook",
+      "verified_from_uploaded_page": true,
+      "page": 70
+    }
+  },
+  "objectives_ar": [
+    "يستمع التلميذ إلى الكلمات وينطقها نطقًا صحيحًا.",
+    "يتعرف بصريًا وسمعيًا على الكلمات: long hair, doll, box, fox, frog.",
+    "يربط الكلمة بالصورة المناسبة.",
+    "يميّز الحروف والأصوات داخل الكلمات المستهدفة.",
+    "يهجئ الكلمات البسيطة الواردة في الدرس."
+  ],
+  "target_words": [
+    {
+      "word": "long hair",
+      "ar": "شعر طويل",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "long hair",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "doll",
+      "ar": "دمية",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "doll",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "box",
+      "ar": "صندوق",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "box",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "fox",
+      "ar": "ثعلب",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "fox",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    },
+    {
+      "word": "frog",
+      "ar": "ضفدع",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "frog",
+        "lang": "en-GB",
+        "rate": 0.76,
+        "show_play_button": true,
+        "allow_replay": true
+      }
+    }
+  ],
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "listen_repeat",
+      "title_ar": "استمع وردد",
+      "audio_required": true
+    },
+    {
+      "stage": 2,
+      "type": "picture_word_match",
+      "title_ar": "طابق الكلمة بالصورة"
+    },
+    {
+      "stage": 3,
+      "type": "listen_choose",
+      "title_ar": "استمع واختر الكلمة",
+      "audio_required": true
+    },
+    {
+      "stage": 4,
+      "type": "missing_letters",
+      "title_ar": "أكمل الحروف الناقصة"
+    },
+    {
+      "stage": 5,
+      "type": "word_builder",
+      "title_ar": "رتب الحروف لتكوين الكلمة"
+    },
+    {
+      "stage": 6,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "picture_word_match": {
+      "interaction": "two_column_click_match",
+      "words": [
+        "long hair",
+        "doll",
+        "box",
+        "fox",
+        "frog"
+      ],
+      "pictures": [
+        "picture:fox",
+        "picture:box",
+        "picture:frog",
+        "picture:doll",
+        "picture:long_hair"
+      ],
+      "answers": {
+        "long hair": "picture:long_hair",
+        "doll": "picture:doll",
+        "box": "picture:box",
+        "fox": "picture:fox",
+        "frog": "picture:frog"
+      },
+      "shuffle_right": true,
+      "draw_lines": true,
+      "lock_correct_pair": true
+    },
+    "listen_choose": [
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "doll",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "doll",
+          "fox",
+          "box"
+        ],
+        "answer": "doll"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "box",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "frog",
+          "box",
+          "doll"
+        ],
+        "answer": "box"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "fox",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "fox",
+          "box",
+          "frog"
+        ],
+        "answer": "fox"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "frog",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "doll",
+          "frog",
+          "fox"
+        ],
+        "answer": "frog"
+      },
+      {
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "long hair",
+          "lang": "en-GB",
+          "rate": 0.76,
+          "show_play_button": true,
+          "allow_replay": true
+        },
+        "options": [
+          "long hair",
+          "frog",
+          "box"
+        ],
+        "answer": "long hair"
+      }
+    ],
+    "missing_letters": [
+      {
+        "prompt": "d _ l l",
+        "answer": "o"
+      },
+      {
+        "prompt": "b _ x",
+        "answer": "o"
+      },
+      {
+        "prompt": "f _ x",
+        "answer": "o"
+      },
+      {
+        "prompt": "fr _ g",
+        "answer": "o"
+      },
+      {
+        "prompt": "l _ ng hair",
+        "answer": "o"
+      }
+    ],
+    "word_builder": [
+      {
+        "letters": [
+          "l",
+          "l",
+          "o",
+          "d"
+        ],
+        "answer": "doll"
+      },
+      {
+        "letters": [
+          "x",
+          "b",
+          "o"
+        ],
+        "answer": "box"
+      },
+      {
+        "letters": [
+          "x",
+          "o",
+          "f"
+        ],
+        "answer": "fox"
+      },
+      {
+        "letters": [
+          "g",
+          "f",
+          "r",
+          "o"
+        ],
+        "answer": "frog"
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u5_l3_quiz_001",
+    "question_count": 10,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "audio_policy": {
+    "enabled": true,
+    "fallback": "browser_tts",
+    "lang": "en-GB",
+    "allow_replay": true
+  },
+  "curriculum_guard": {
+    "strict_to_uploaded_textbook_content": true,
+    "page": 70
+  }
+}

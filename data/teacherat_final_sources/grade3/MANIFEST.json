@@ -1,0 +1,91 @@
+{
+  "package": "TeacherAT 3AP Complete Curriculum JSON",
+  "grade": "3AP",
+  "content": {
+    "preliminary_lessons": 2,
+    "unit_lessons": 37,
+    "total_lessons": 39,
+    "tool_files": 39,
+    "game_files": 39,
+    "preliminary_original_combined_files_preserved": 2
+  },
+  "units": {
+    "Unit 1": {
+      "expected_lessons": 10,
+      "packaged_regular_lessons": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "Unit 2": {
+      "expected_lessons": 10,
+      "packaged_regular_lessons": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "Unit 3": {
+      "expected_lessons": 5,
+      "packaged_regular_lessons": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "Unit 4": {
+      "expected_lessons": 4,
+      "packaged_regular_lessons": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "Unit 5": {
+      "expected_lessons": 4,
+      "packaged_regular_lessons": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "Unit 6": {
+      "expected_lessons": 4,
+      "packaged_regular_lessons": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "validation": {
+    "all_json_valid": true,
+    "errors": []
+  },
+  "notes_ar": [
+    "مجلد educational_tool يحتوي ملفات الأداة التعليمية.",
+    "مجلد games يحتوي ملفات الألعاب.",
+    "الدرسان التمهيديان كانا محفوظين أصلاً كملفين مدمجين، لذلك تم إنشاء نسخ TOOL وGAMES منفصلة ووضع الأصلين في _preliminary_originals للحفاظ عليهما.",
+    "لم يتم تضمين الملفات القديمة أو المكررة غير النهائية."
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit_id": "u2",
+  "section_id": "u2_s1",
+  "lesson_id": "u2_s1_l2",
+  "lesson_order_in_section": 2,
+  "lesson_order_in_unit": 2,
+  "lesson_title_en": "Reading",
+  "games": [
+    {
+      "game_id": "u2_s1_l2_game_001",
+      "type": "quick_choice",
+      "title_ar": "فهم المقروء",
+      "skill": "reading_comprehension",
+      "levels": [
+        {
+          "level": "easy",
+          "questions": [
+            {
+              "prompt_ar": "أين توجد المكتبة التجارية bookshop؟",
+              "options": [
+                "between the primary school and the cybercafé",
+                "next to the park",
+                "opposite the hotel"
+              ],
+              "answer": "between the primary school and the cybercafé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s1_l2_game_002",
+      "type": "memory_match",
+      "title_ar": "طابق المكان بترجمته",
+      "skill": "amenities_vocabulary",
+      "pairs": [
+        {
+          "left": "bookshop",
+          "right": "مكتبة لبيع الكتب"
+        },
+        {
+          "left": "toy shop",
+          "right": "متجر ألعاب"
+        },
+        {
+          "left": "library",
+          "right": "مكتبة"
+        },
+        {
+          "left": "garden",
+          "right": "حديقة"
+        },
+        {
+          "left": "primary school",
+          "right": "مدرسة ابتدائية"
+        }
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u2_s1_l2_game_003",
+      "type": "sentence_builder",
+      "title_ar": "ابنِ جملة الاتجاه",
+      "skill": "directions_and_location",
+      "rounds": [
+        {
+          "tokens": [
+            "Go",
+            "along",
+            "the main road."
+          ],
+          "answer": "Go along the main road."
+        },
+        {
+          "tokens": [
+            "The bookshop",
+            "is",
+            "between",
+            "the primary school",
+            "and",
+            "the cybercafé."
+          ],
+          "answer": "The bookshop is between the primary school and the cybercafé."
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s1_l2_game_004",
+      "type": "dialogue_builder",
+      "title_ar": "أكمل حوار الاتجاه",
+      "skill": "functional_dialogue",
+      "rounds": [
+        {
+          "prompt_ar": "رتب الحوار القصير.",
+          "turns": [
+            "Excuse me! Where is the toy shop, please?",
+            "Go straight ahead. It's next to the library.",
+            "Thanks!",
+            "You're welcome!"
+          ]
+        }
+      ]
+    }
+  ]
+}

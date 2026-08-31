@@ -1,0 +1,503 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 1,
+  "unit": {
+    "unit_id": "u1",
+    "unit_order": 1,
+    "title_en": "Me, My Family and My Friends",
+    "title_ar": "أنا، عائلتي وأصدقائي"
+  },
+  "lesson": {
+    "lesson_id": "u1_l3",
+    "lesson_order": 3,
+    "title_en": "What's Your Name?",
+    "title_ar": "ما اسمك؟",
+    "source": {
+      "type": "official_textbook",
+      "verified_from_uploaded_pages": true
+    }
+  },
+  "objectives_ar": [
+    "يسأل التلميذ عن الاسم باستعمال: What's your name? و What is your name?",
+    "يجيب عن السؤال باستعمال: I'm ... / I am ... / My name is ...",
+    "يفهم العلاقة بين الصيغة الكاملة والمختصرة: I am → I'm و What is → What's.",
+    "يستعمل Hello وHi في بداية حوار تعارف بسيط.",
+    "يفهم ويستعمل العبارة: Nice to meet you."
+  ],
+  "core_language": {
+    "questions": [
+      {
+        "id": "u1_l3_q_001",
+        "sentence_en": "What's your name?",
+        "full_form_en": "What is your name?",
+        "meaning_ar": "ما اسمك؟"
+      }
+    ],
+    "answers": [
+      {
+        "id": "u1_l3_a_001",
+        "sentence_en": "I'm Lina.",
+        "meaning_ar": "أنا لينا."
+      },
+      {
+        "id": "u1_l3_a_002",
+        "sentence_en": "I am Lina.",
+        "meaning_ar": "أنا لينا."
+      },
+      {
+        "id": "u1_l3_a_003",
+        "sentence_en": "My name is Lina.",
+        "meaning_ar": "اسمي لينا."
+      }
+    ],
+    "greeting_support": [
+      "Hello",
+      "Hi"
+    ],
+    "social_expression": [
+      {
+        "sentence_en": "Nice to meet you.",
+        "meaning_ar": "سعيد بلقائك / تشرفت بمعرفتك."
+      }
+    ],
+    "contractions": [
+      {
+        "full": "I am",
+        "short": "I'm"
+      },
+      {
+        "full": "What is",
+        "short": "What's"
+      }
+    ]
+  },
+  "audio_items": [
+    {
+      "id": "u1_l3_audio_001",
+      "text_en": "What's your name?",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "What's your name?",
+        "lang": "en-US",
+        "rate": 0.85,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l3_audio_002",
+      "text_en": "What is your name?",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "What is your name?",
+        "lang": "en-US",
+        "rate": 0.85,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l3_audio_003",
+      "text_en": "I'm Lina.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "I'm Lina.",
+        "lang": "en-US",
+        "rate": 0.85,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l3_audio_004",
+      "text_en": "My name is Lina.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "My name is Lina.",
+        "lang": "en-US",
+        "rate": 0.85,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l3_audio_005",
+      "text_en": "Hello.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Hello.",
+        "lang": "en-US",
+        "rate": 0.85,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l3_audio_006",
+      "text_en": "Hi.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Hi.",
+        "lang": "en-US",
+        "rate": 0.85,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l3_audio_007",
+      "text_en": "Nice to meet you.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Nice to meet you.",
+        "lang": "en-US",
+        "rate": 0.85,
+        "show_play_button": true
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "u1_l3_dialogue_001",
+      "turns": [
+        {
+          "speaker": "A",
+          "text_en": "Hello."
+        },
+        {
+          "speaker": "B",
+          "text_en": "Hi."
+        },
+        {
+          "speaker": "A",
+          "text_en": "What's your name?"
+        },
+        {
+          "speaker": "B",
+          "text_en": "I'm Lina."
+        },
+        {
+          "speaker": "A",
+          "text_en": "Nice to meet you."
+        }
+      ]
+    }
+  ],
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "learn",
+      "title_ar": "اسأل عن الاسم"
+    },
+    {
+      "stage": 2,
+      "type": "learn",
+      "title_ar": "أجب عن الاسم"
+    },
+    {
+      "stage": 3,
+      "type": "contractions",
+      "title_ar": "الصيغة الكاملة والمختصرة"
+    },
+    {
+      "stage": 4,
+      "type": "dialogue",
+      "title_ar": "حوار قصير",
+      "audio_required": true
+    },
+    {
+      "stage": 5,
+      "type": "practice",
+      "title_ar": "تدرّب"
+    },
+    {
+      "stage": 6,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "u1_l3_mcq_001",
+        "question_ar": "كيف نسأل شخصًا عن اسمه؟",
+        "options": [
+          "What's your name?",
+          "How are you?",
+          "How old are you?"
+        ],
+        "answer": "What's your name?",
+        "points": 1
+      },
+      {
+        "id": "u1_l3_mcq_002",
+        "question_ar": "اختر إجابة صحيحة عن السؤال: What's your name?",
+        "options": [
+          "I'm Lina.",
+          "I'm fine.",
+          "I'm eight."
+        ],
+        "answer": "I'm Lina.",
+        "points": 1
+      },
+      {
+        "id": "u1_l3_mcq_003",
+        "question_ar": "ما الصيغة المختصرة لـ I am؟",
+        "options": [
+          "I'm",
+          "What's",
+          "My"
+        ],
+        "answer": "I'm",
+        "points": 1
+      },
+      {
+        "id": "u1_l3_mcq_004",
+        "question_ar": "ما الصيغة المختصرة لـ What is؟",
+        "options": [
+          "What's",
+          "I'm",
+          "It's"
+        ],
+        "answer": "What's",
+        "points": 1
+      },
+      {
+        "id": "u1_l3_mcq_005",
+        "question_ar": "أي عبارة تناسب نهاية تعارف قصير؟",
+        "options": [
+          "Nice to meet you.",
+          "Good night.",
+          "I'm sick."
+        ],
+        "answer": "Nice to meet you.",
+        "points": 1
+      }
+    ],
+    "matching": [
+      {
+        "id": "u1_l3_match_001",
+        "instruction_ar": "طابق السؤال أو العبارة بالإجابة المناسبة.",
+        "interaction": "two_column_click_match",
+        "left": [
+          {
+            "id": "l1",
+            "text": "What's your name?"
+          },
+          {
+            "id": "l2",
+            "text": "Hello."
+          },
+          {
+            "id": "l3",
+            "text": "Nice to meet you."
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": "I'm Lina."
+          },
+          {
+            "id": "r2",
+            "text": "Hi."
+          },
+          {
+            "id": "r3",
+            "text": "Nice to meet you, too."
+          }
+        ],
+        "pairs": [
+          {
+            "left_id": "l1",
+            "right_id": "r1"
+          },
+          {
+            "left_id": "l2",
+            "right_id": "r2"
+          },
+          {
+            "left_id": "l3",
+            "right_id": "r3"
+          }
+        ],
+        "shuffle_right": true,
+        "draw_lines": true,
+        "lock_correct_pair": true
+      }
+    ],
+    "fill_blanks": [
+      {
+        "id": "u1_l3_fill_001",
+        "instruction_ar": "أكمل بالكلمة المناسبة.",
+        "sentence_en": "What's ____ name?",
+        "answer": "your",
+        "accepted_answers": [
+          "your",
+          "Your"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u1_l3_fill_002",
+        "instruction_ar": "أكمل بالكلمة المناسبة.",
+        "sentence_en": "My name ____ Lina.",
+        "answer": "is",
+        "accepted_answers": [
+          "is",
+          "Is"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u1_l3_fill_003",
+        "instruction_ar": "أكمل بالكلمة المناسبة.",
+        "sentence_en": "____ Lina.",
+        "hint_ar": "أنا لينا.",
+        "answer": "I'm",
+        "accepted_answers": [
+          "I'm",
+          "I’m",
+          "I am"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u1_l3_fill_004",
+        "instruction_ar": "أكمل بالكلمة المناسبة.",
+        "sentence_en": "Nice to meet ____.",
+        "answer": "you",
+        "accepted_answers": [
+          "you",
+          "You"
+        ],
+        "points": 1
+      }
+    ],
+    "sentence_order": [
+      {
+        "id": "u1_l3_order_001",
+        "instruction_ar": "رتب الكلمات.",
+        "tokens": [
+          "name",
+          "your",
+          "What's",
+          "?"
+        ],
+        "answer": [
+          "What's",
+          "your",
+          "name",
+          "?"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u1_l3_order_002",
+        "instruction_ar": "رتب الكلمات.",
+        "tokens": [
+          "is",
+          "My",
+          "Lina.",
+          "name"
+        ],
+        "answer": [
+          "My",
+          "name",
+          "is",
+          "Lina."
+        ],
+        "points": 1
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "u1_l3_listen_001",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر ما سمعت.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "What's your name?",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "What's your name?",
+          "How are you?",
+          "How old are you?"
+        ],
+        "answer": "What's your name?",
+        "points": 1
+      },
+      {
+        "id": "u1_l3_listen_002",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر ما سمعت.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "My name is Lina.",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "My name is Lina.",
+          "I'm fine.",
+          "Hello, Maria."
+        ],
+        "answer": "My name is Lina.",
+        "points": 1
+      },
+      {
+        "id": "u1_l3_listen_003",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر ما سمعت.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "Nice to meet you.",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "Nice to meet you.",
+          "See you.",
+          "Good morning."
+        ],
+        "answer": "Nice to meet you.",
+        "points": 1
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u1_l3_quiz_001",
+    "title_ar": "اختبر نفسك – What's Your Name?",
+    "question_count": 10,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "sources": [
+      "multiple_choice",
+      "matching",
+      "fill_blanks",
+      "sentence_order",
+      "listen_and_choose"
+    ],
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "audio_policy": {
+    "enabled": true,
+    "rule": "أي نشاط استماع يجب أن يحتوي زر تشغيل صوت فعّال.",
+    "fallback": "browser_tts",
+    "lang": "en-US",
+    "allow_replay": true
+  },
+  "curriculum_guard": {
+    "note_ar": "جزء The Hello Song لا يُقدَّم كموسيقى. استُفيد فقط من اللغة الوظيفية في الحوار والتكرار."
+  }
+}

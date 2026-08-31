@@ -1,0 +1,96 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit_id": "u2",
+  "unit_order": 2,
+  "unit_title_en": "Home Town – City / Village: Amenities, Directions and Signs",
+  "unit_title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+  "section_id": "u2_s2",
+  "section_order": 2,
+  "section_title_en": "Directions and Signs",
+  "section_title_ar": "الاتجاهات والإشارات",
+  "lesson_id": "u2_s2_l4",
+  "lesson_order_in_section": 4,
+  "lesson_title_en": "I Read and Discover",
+  "games": [
+    {
+      "game_id": "u2_s2_l4_game_001",
+      "type": "traffic_light_game",
+      "title_ar": "إشارة المرور",
+      "items": [
+        {
+          "color": "red",
+          "answer": "stop"
+        },
+        {
+          "color": "yellow",
+          "answer": "wait"
+        },
+        {
+          "color": "green",
+          "answer": "go"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s2_l4_game_002",
+      "type": "route_order",
+      "title_ar": "الطريق إلى المدرسة",
+      "steps": [
+        "Walk on the pavement.",
+        "Go straight on the main road.",
+        "Take the second turn on the left.",
+        "Cross at the zebra crossing when the light is green.",
+        "The school is opposite the police station."
+      ]
+    },
+    {
+      "game_id": "u2_s2_l4_game_003",
+      "type": "safety_choice",
+      "title_ar": "اختر السلوك الآمن",
+      "questions": [
+        {
+          "prompt": "Where should you walk?",
+          "options": [
+            "on the pavement",
+            "in the middle of the road"
+          ],
+          "answer": "on the pavement"
+        },
+        {
+          "prompt": "Where should you cross?",
+          "options": [
+            "at the zebra crossing",
+            "between cars"
+          ],
+          "answer": "at the zebra crossing"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s2_l4_game_004",
+      "type": "complete_the_direction",
+      "title_ar": "أكمل التعليمات",
+      "questions": [
+        {
+          "prompt": "Take the second turn on the ___.",
+          "options": [
+            "left",
+            "right"
+          ],
+          "answer": "left"
+        },
+        {
+          "prompt": "The school is ___ the police station.",
+          "options": [
+            "opposite",
+            "inside"
+          ],
+          "answer": "opposite"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u3",
+  "lesson_id": "u3_l1",
+  "lesson_title_en": "Parts of the House",
+  "games": [
+    {
+      "game_id": "u3_l1_game_001",
+      "type": "picture_word_match",
+      "title_ar": "غرفتي الصحيحة",
+      "items": [
+        "house",
+        "bedroom",
+        "living room",
+        "kitchen",
+        "bathroom",
+        "dining room",
+        "garage",
+        "garden",
+        "hallway",
+        "stairs",
+        "toilet",
+        "study room"
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u3_l1_game_002",
+      "type": "furniture_room_sort",
+      "title_ar": "ضع الأثاث في مكانه",
+      "items": [
+        {
+          "item": "bed",
+          "room": "bedroom"
+        },
+        {
+          "item": "sofa",
+          "room": "living room"
+        },
+        {
+          "item": "fridge",
+          "room": "kitchen"
+        },
+        {
+          "item": "bookcase",
+          "room": "study room"
+        }
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u3_l1_game_003",
+      "type": "activity_room_choice",
+      "title_ar": "أين أفعل ذلك؟",
+      "rounds": [
+        {
+          "activity": "eat food",
+          "options": [
+            "dining room",
+            "bedroom",
+            "garage"
+          ],
+          "answer": "dining room"
+        },
+        {
+          "activity": "do my homework",
+          "options": [
+            "study room",
+            "garden",
+            "bathroom"
+          ],
+          "answer": "study room"
+        },
+        {
+          "activity": "wash my face",
+          "options": [
+            "bathroom",
+            "living room",
+            "garage"
+          ],
+          "answer": "bathroom"
+        },
+        {
+          "activity": "cook dinner",
+          "options": [
+            "kitchen",
+            "hallway",
+            "bedroom"
+          ],
+          "answer": "kitchen"
+        }
+      ]
+    },
+    {
+      "game_id": "u3_l1_game_004",
+      "type": "grammar_sort",
+      "title_ar": "There is أم There are؟",
+      "buckets": [
+        "There is",
+        "There are"
+      ],
+      "items": [
+        "one kitchen",
+        "two bedrooms",
+        "one living room",
+        "two garages",
+        "three toilets"
+      ],
+      "answers": {
+        "one kitchen": "There is",
+        "two bedrooms": "There are",
+        "one living room": "There is",
+        "two garages": "There are",
+        "three toilets": "There are"
+      }
+    },
+    {
+      "game_id": "u3_l1_game_005",
+      "type": "memory_pairs",
+      "title_ar": "لعبة ذاكرة المنزل",
+      "pairs": [
+        [
+          "bed",
+          "bedroom"
+        ],
+        [
+          "sofa",
+          "living room"
+        ],
+        [
+          "fridge",
+          "kitchen"
+        ],
+        [
+          "bookcase",
+          "study room"
+        ]
+      ],
+      "shuffle": true
+    }
+  ],
+  "game_policy": {
+    "immediate_feedback": true,
+    "shuffle_where_possible": true,
+    "strict_to_lesson": true
+  }
+}

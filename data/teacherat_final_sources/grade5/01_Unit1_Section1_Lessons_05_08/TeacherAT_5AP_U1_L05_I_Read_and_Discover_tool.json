@@ -1,0 +1,346 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "curriculum": "Algerian Second Generation",
+  "term": 1,
+  "unit_id": "u1",
+  "unit_order": 1,
+  "unit_title_en": "Jobs, Occupations and Hobbies",
+  "unit_title_ar": "المهن والوظائف والهوايات",
+  "sequence_title_en": "Sequence One",
+  "interface_language": "ar",
+  "target_language": "en",
+  "lesson_id": "u1_l5",
+  "lesson_order": 5,
+  "lesson_title_en": "I Read and Discover",
+  "lesson_title_ar": "أقرأ وأكتشف",
+  "source": {
+    "type": "official_textbook",
+    "pages": [
+      19
+    ]
+  },
+  "content_boundaries": {
+    "starts_at": "5 — I read and discover",
+    "ends_before": "6 — I learn and enjoy"
+  },
+  "objectives_ar": [
+    "يقرأ التلميذ نصًا قصيرًا عن العالم الجزائري بلقاسم حبة ويفهم معلوماته الأساسية.",
+    "يختار الصيغة الصحيحة للفعل مع الغائب المفرد: is و makes.",
+    "يميز بين in و on و at في تراكيب مرتبطة بأماكن العمل.",
+    "يربط المهنة بمكان العمل المناسب ضمن أمثلة الدرس."
+  ],
+  "reading": {
+    "title_en": "Belgacem Haba",
+    "text_en": "Belgacem Haba is a scientist. He makes inventions in his lab. He is clever and kind. He loves his job.",
+    "audio": {
+      "enabled": true,
+      "mode": "tts",
+      "text_en": "Belgacem Haba is a scientist. He makes inventions in his lab. He is clever and kind. He loves his job.",
+      "lang": "en-GB",
+      "rate": 0.8,
+      "show_play_button": true
+    }
+  },
+  "vocabulary": [
+    {
+      "id": "u1_l5_v01",
+      "word_en": "scientist",
+      "meaning_ar": "عالِم",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "scientist",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l5_v02",
+      "word_en": "invention",
+      "meaning_ar": "اختراع",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "invention",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l5_v03",
+      "word_en": "inventions",
+      "meaning_ar": "اختراعات",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "inventions",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l5_v04",
+      "word_en": "lab",
+      "meaning_ar": "مخبر / مختبر",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "lab",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l5_v05",
+      "word_en": "clever",
+      "meaning_ar": "ذكي",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "clever",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l5_v06",
+      "word_en": "kind",
+      "meaning_ar": "طيب / لطيف",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "kind",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l5_v07",
+      "word_en": "firefighter",
+      "meaning_ar": "رجل إطفاء",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "firefighter",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l5_v08",
+      "word_en": "fire station",
+      "meaning_ar": "محطة الإطفاء",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "fire station",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l5_v09",
+      "word_en": "carpenter",
+      "meaning_ar": "نجار",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "carpenter",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l5_v10",
+      "word_en": "workshop",
+      "meaning_ar": "ورشة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "workshop",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l5_v11",
+      "word_en": "teacher",
+      "meaning_ar": "معلم",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "teacher",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l5_v12",
+      "word_en": "school",
+      "meaning_ar": "مدرسة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "school",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l5_v13",
+      "word_en": "pilot",
+      "meaning_ar": "طيار",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "pilot",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l5_v14",
+      "word_en": "plane",
+      "meaning_ar": "طائرة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "plane",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l5_v15",
+      "word_en": "farmer",
+      "meaning_ar": "فلاح",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "farmer",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l5_v16",
+      "word_en": "farm",
+      "meaning_ar": "مزرعة",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "farm",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    }
+  ],
+  "grammar_focus": [
+    {
+      "point": "be_third_person",
+      "rule_ar": "مع الاسم المفرد أو he نستعمل is.",
+      "examples": [
+        "Belgacem Haba is a scientist.",
+        "He is clever and kind."
+      ]
+    },
+    {
+      "point": "present_simple_third_person_s",
+      "rule_ar": "مع he / she / اسم مفرد نضيف s إلى الفعل في المضارع البسيط.",
+      "examples": [
+        "He makes inventions.",
+        "He loves his job."
+      ]
+    },
+    {
+      "point": "prepositions_place",
+      "rule_ar": "يستعمل الدرس حروف الجر in / on / at مع أماكن العمل حسب التركيب.",
+      "examples": [
+        "He makes inventions in his lab.",
+        "The firefighter is at the fire station.",
+        "A carpenter works in a workshop.",
+        "The teacher is at school.",
+        "The pilot is on the plane.",
+        "A farmer works on a farm."
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task1",
+      "type": "circle_correct_answer",
+      "items": [
+        {
+          "sentence": "Belgacem Haba ___ a scientist.",
+          "options": [
+            "am",
+            "is"
+          ],
+          "answer": "is"
+        },
+        {
+          "sentence": "He ___ inventions.",
+          "options": [
+            "make",
+            "makes"
+          ],
+          "answer": "makes"
+        },
+        {
+          "sentence": "He works ___ his lab.",
+          "options": [
+            "in",
+            "at"
+          ],
+          "answer": "in"
+        }
+      ]
+    },
+    {
+      "id": "task2",
+      "type": "preposition_fill",
+      "instruction_en": "Complete with: in, on or at.",
+      "items": [
+        {
+          "sentence": "The firefighter is ___ the fire station.",
+          "answer": "at"
+        },
+        {
+          "sentence": "A carpenter works ___ a workshop.",
+          "answer": "in"
+        },
+        {
+          "sentence": "The teacher is ___ school.",
+          "answer": "at"
+        },
+        {
+          "sentence": "The pilot is ___ the plane.",
+          "answer": "on"
+        },
+        {
+          "sentence": "A farmer works ___ a farm.",
+          "answer": "on"
+        }
+      ]
+    }
+  ],
+  "games_link": "games/TeacherAT_5AP_U1_L05_I_Read_and_Discover_games.json"
+}

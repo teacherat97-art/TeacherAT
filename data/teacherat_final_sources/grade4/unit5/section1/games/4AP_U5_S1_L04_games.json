@@ -1,0 +1,100 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Five",
+  "unit": "Unit 5",
+  "section": "Section One",
+  "section_title": "Farm Animals",
+  "language": "English",
+  "design_principle": "Each lesson must power both the educational tool and the educational games system.",
+  "pedagogical_rule": "Preserve the lesson objectives, vocabulary, grammar and phonics value from the textbook, while creating original digital learning activities rather than copying the printed tasks verbatim.",
+  "lesson_number": 4,
+  "lesson_title": "I Read and Do – On the Farm",
+  "purpose": "Educational games lesson definition",
+  "learning_targets": [
+    "Read and understand a short text about animals on a farm.",
+    "Identify animals, their babies, locations and food from a short text.",
+    "Answer quantity questions such as 'How many cows are there?'.",
+    "Use demonstratives 'this' and 'these' with singular and plural animals.",
+    "Decide whether simple statements about a farm text are true or false."
+  ],
+  "allowed_vocabulary": [
+    "farm",
+    "cow",
+    "calf",
+    "chicks",
+    "hen",
+    "sheep",
+    "lambs",
+    "horse",
+    "foal",
+    "barn",
+    "grass",
+    "grains",
+    "small",
+    "cute"
+  ],
+  "allowed_language_focus": [
+    "There is ...",
+    "There are ...",
+    "How many ... are there?",
+    "This is ...",
+    "These are ..."
+  ],
+  "model_language": [
+    "There is a cow with her calf.",
+    "There are three chicks around a hen.",
+    "The sheep and the lambs are eating grass.",
+    "The horse is in the barn with the foal.",
+    "This is a cow.",
+    "These are three chicks."
+  ],
+  "games": [
+    {
+      "type": "reading_true_false",
+      "title": "Farm Facts",
+      "instruction": "Read a short farm text and decide whether each statement is true or false."
+    },
+    {
+      "type": "quantity_choice",
+      "title": "How Many?",
+      "instruction": "Choose the correct number of animals shown or mentioned."
+    },
+    {
+      "type": "this_these_choice",
+      "title": "This or These?",
+      "instruction": "Choose 'this' for one animal and 'these' for more than one."
+    },
+    {
+      "type": "place_animal_match",
+      "title": "Where Is the Animal?",
+      "instruction": "Match the animal with its place on the farm."
+    },
+    {
+      "type": "text_table",
+      "title": "Farm Information Table",
+      "instruction": "Complete a table with place, animals, babies and food from the text."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "picture recognition and direct matching",
+    "medium": "sorting, true/false, sound discrimination and sentence completion",
+    "hard": "short reading comprehension, sentence building, animal-family and this/these application"
+  },
+  "generation_rules": [
+    "Stay within this lesson's learning targets and vocabulary.",
+    "Do not introduce later lessons as new content.",
+    "Use previously learned language only as support.",
+    "Create original digital activities rather than copying textbook exercises verbatim.",
+    "For phonics, keep the game fully usable visually without audio."
+  ],
+  "constraints": [
+    "Use short, age-appropriate English suitable for 4AP pupils.",
+    "Do not introduce core vocabulary or grammar from later lessons.",
+    "Previously learned language may be reused only as support.",
+    "Every auto-marked activity must have a clear expected answer.",
+    "Provide immediate corrective feedback in the educational tool.",
+    "Phonics tasks must remain usable without audio through written and visual discrimination.",
+    "Keep animal and farm content concrete, visual and child-friendly."
+  ]
+}

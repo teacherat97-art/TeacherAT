@@ -1,0 +1,255 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u2",
+  "lesson_id": "u2_l1",
+  "lesson_title_en": "Places in the School",
+  "games": [
+    {
+      "game_id": "u2_l1_game_001",
+      "type": "place_memory",
+      "title_ar": "ذاكرة أماكن المدرسة",
+      "skill": "place_vocabulary",
+      "pairs": [
+        {
+          "left": "school",
+          "right": "مدرسة"
+        },
+        {
+          "left": "classroom",
+          "right": "القسم"
+        },
+        {
+          "left": "playground",
+          "right": "ساحة اللعب"
+        },
+        {
+          "left": "garden",
+          "right": "حديقة"
+        },
+        {
+          "left": "canteen",
+          "right": "المقصف"
+        },
+        {
+          "left": "toilets",
+          "right": "دورات المياه"
+        }
+      ],
+      "levels": {
+        "easy": 4,
+        "medium": 5,
+        "hard": 6
+      },
+      "shuffle": true
+    },
+    {
+      "game_id": "u2_l1_game_002",
+      "type": "listen_and_catch",
+      "title_ar": "استمع والتقط المكان",
+      "skill": "listening",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "school",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "school",
+            "garden",
+            "canteen"
+          ],
+          "answer": "school"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "classroom",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "playground",
+            "classroom",
+            "toilets"
+          ],
+          "answer": "classroom"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "garden",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "garden",
+            "school",
+            "classroom"
+          ],
+          "answer": "garden"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "canteen",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "toilets",
+            "canteen",
+            "playground"
+          ],
+          "answer": "canteen"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l1_game_003",
+      "type": "sentence_builder",
+      "title_ar": "ابنِ الجملة",
+      "skill": "simple_sentence_order",
+      "rounds": [
+        {
+          "tokens": [
+            "school.",
+            "the",
+            "This",
+            "is"
+          ],
+          "answer": [
+            "This",
+            "is",
+            "the",
+            "school."
+          ]
+        },
+        {
+          "tokens": [
+            "classroom.",
+            "is",
+            "the",
+            "This"
+          ],
+          "answer": [
+            "This",
+            "is",
+            "the",
+            "classroom."
+          ]
+        },
+        {
+          "tokens": [
+            "garden.",
+            "the",
+            "is",
+            "This"
+          ],
+          "answer": [
+            "This",
+            "is",
+            "the",
+            "garden."
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l1_game_004",
+      "type": "speed_choice",
+      "title_ar": "تحدي أماكن المدرسة",
+      "skill": "rapid_recognition",
+      "time_limit_seconds": 40,
+      "questions": [
+        {
+          "prompt_ar": "اختر «القسم».",
+          "options": [
+            "classroom",
+            "garden",
+            "school"
+          ],
+          "answer": "classroom"
+        },
+        {
+          "prompt_ar": "اختر «ساحة اللعب».",
+          "options": [
+            "canteen",
+            "playground",
+            "toilets"
+          ],
+          "answer": "playground"
+        },
+        {
+          "prompt_ar": "اختر «المقصف».",
+          "options": [
+            "canteen",
+            "classroom",
+            "garden"
+          ],
+          "answer": "canteen"
+        },
+        {
+          "prompt_ar": "اختر «دورات المياه».",
+          "options": [
+            "toilets",
+            "school",
+            "playground"
+          ],
+          "answer": "toilets"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_l1_game_005",
+      "type": "place_sort",
+      "title_ar": "اختر المكان الصحيح",
+      "skill": "context_recognition",
+      "rounds": [
+        {
+          "context_ar": "مكان نتعلم فيه داخل القسم.",
+          "options": [
+            "classroom",
+            "garden",
+            "toilets"
+          ],
+          "answer": "classroom"
+        },
+        {
+          "context_ar": "مكان نلعب فيه.",
+          "options": [
+            "playground",
+            "canteen",
+            "classroom"
+          ],
+          "answer": "playground"
+        },
+        {
+          "context_ar": "مكان فيه نباتات وأشجار.",
+          "options": [
+            "garden",
+            "school",
+            "toilets"
+          ],
+          "answer": "garden"
+        }
+      ]
+    }
+  ],
+  "game_policy": {
+    "use_only_lesson_content": true,
+    "immediate_feedback": true,
+    "shuffle": true,
+    "progressive_difficulty": true,
+    "audio_rule": "أي لعبة استماع يجب أن تحتوي زر صوت فعّال."
+  }
+}

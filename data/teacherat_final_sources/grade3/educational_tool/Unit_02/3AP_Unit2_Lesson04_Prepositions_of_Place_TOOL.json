@@ -1,0 +1,547 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 1,
+  "unit": {
+    "unit_id": "u2",
+    "unit_order": 2,
+    "title_en": "My School",
+    "title_ar": "مدرستي"
+  },
+  "lesson": {
+    "lesson_id": "u2_l4",
+    "lesson_order": 4,
+    "title_en": "Prepositions of Place",
+    "title_ar": "حروف الجر للمكان",
+    "source": {
+      "type": "official_textbook",
+      "pages": [
+        37,
+        38
+      ],
+      "verified_from_uploaded_pages": true
+    }
+  },
+  "objectives_ar": [
+    "يتعرف التلميذ على حروف الجر للمكان: on, under, in.",
+    "يفهم سؤال المكان: Where is it?",
+    "يصف مكان أداة مدرسية باستعمال: The ... is on/under/in ...",
+    "يميز بين الجمل الصحيحة والخاطئة بحسب الصورة.",
+    "يعيد توظيف مفردات الأدوات المدرسية وأثاث القسم في وصف المكان."
+  ],
+  "core_language": {
+    "prepositions": [
+      {
+        "word_en": "on",
+        "meaning_ar": "على"
+      },
+      {
+        "word_en": "under",
+        "meaning_ar": "تحت"
+      },
+      {
+        "word_en": "in",
+        "meaning_ar": "في / داخل"
+      }
+    ],
+    "question": {
+      "sentence_en": "Where is it?",
+      "meaning_ar": "أين هو؟ / أين هي؟"
+    },
+    "patterns": [
+      "The pencil is on the table.",
+      "The pencil is under the table.",
+      "The book is on the chair.",
+      "The books are in the schoolbag.",
+      "The rubber is on the table."
+    ],
+    "recycled_vocabulary": [
+      "pencil",
+      "book",
+      "books",
+      "rubber",
+      "table",
+      "chair",
+      "schoolbag"
+    ]
+  },
+  "audio_items": [
+    {
+      "id": "u2_l4_audio_001",
+      "text_en": "on",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "on",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l4_audio_002",
+      "text_en": "under",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "under",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l4_audio_003",
+      "text_en": "in",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "in",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l4_audio_004",
+      "text_en": "Where is it?",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "Where is it?",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l4_audio_005",
+      "text_en": "The pencil is under the table.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "The pencil is under the table.",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l4_audio_006",
+      "text_en": "The book is on the chair.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "The book is on the chair.",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l4_audio_007",
+      "text_en": "The books are in the schoolbag.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "The books are in the schoolbag.",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l4_audio_008",
+      "text_en": "The rubber is on the table.",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "The rubber is on the table.",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    }
+  ],
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "learn",
+      "title_ar": "تعلّم on / under / in",
+      "show_audio_button": true
+    },
+    {
+      "stage": 2,
+      "type": "visual_examples",
+      "title_ar": "لاحظ مكان الأشياء"
+    },
+    {
+      "stage": 3,
+      "type": "yes_no",
+      "title_ar": "Yes or No"
+    },
+    {
+      "stage": 4,
+      "type": "where_is_it",
+      "title_ar": "Where is it?"
+    },
+    {
+      "stage": 5,
+      "type": "fill_preposition",
+      "title_ar": "أكمل بحرف الجر الصحيح"
+    },
+    {
+      "stage": 6,
+      "type": "listen_choose",
+      "title_ar": "استمع واختر",
+      "audio_required": true
+    },
+    {
+      "stage": 7,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "yes_no": [
+      {
+        "id": "u2_l4_yesno_001",
+        "scene": {
+          "pencil": "on table",
+          "rubber": "on table",
+          "book": "under table",
+          "book_colour": "brown"
+        },
+        "sentence_en": "The pencil is on the table.",
+        "answer": "Yes",
+        "points": 1
+      },
+      {
+        "id": "u2_l4_yesno_002",
+        "scene_ref": "u2_l4_yesno_001",
+        "sentence_en": "The book is blue.",
+        "answer": "No",
+        "points": 1
+      },
+      {
+        "id": "u2_l4_yesno_003",
+        "scene_ref": "u2_l4_yesno_001",
+        "sentence_en": "The rubber is on the table.",
+        "answer": "Yes",
+        "points": 1
+      },
+      {
+        "id": "u2_l4_yesno_004",
+        "scene_ref": "u2_l4_yesno_001",
+        "sentence_en": "The book is under the table.",
+        "answer": "Yes",
+        "points": 1
+      }
+    ],
+    "fill_preposition": [
+      {
+        "id": "u2_l4_fill_001",
+        "instruction_ar": "أكمل بحرف الجر الصحيح.",
+        "sentence_en": "The pencil is ___ the table.",
+        "context": "pencil below table",
+        "options": [
+          "on",
+          "under",
+          "in"
+        ],
+        "answer": "under",
+        "points": 1
+      },
+      {
+        "id": "u2_l4_fill_002",
+        "instruction_ar": "أكمل بحرف الجر الصحيح.",
+        "sentence_en": "The book is ___ the chair.",
+        "context": "book on chair seat",
+        "options": [
+          "on",
+          "under",
+          "in"
+        ],
+        "answer": "on",
+        "points": 1
+      },
+      {
+        "id": "u2_l4_fill_003",
+        "instruction_ar": "أكمل بحرف الجر الصحيح.",
+        "sentence_en": "The books are ___ the schoolbag.",
+        "context": "books inside schoolbag",
+        "options": [
+          "on",
+          "under",
+          "in"
+        ],
+        "answer": "in",
+        "points": 1
+      },
+      {
+        "id": "u2_l4_fill_004",
+        "instruction_ar": "أكمل بحرف الجر الصحيح.",
+        "sentence_en": "The rubber is ___ the table.",
+        "context": "rubber on tabletop",
+        "options": [
+          "on",
+          "under",
+          "in"
+        ],
+        "answer": "on",
+        "points": 1
+      }
+    ],
+    "multiple_choice": [
+      {
+        "id": "u2_l4_mcq_001",
+        "question_ar": "ما معنى under؟",
+        "options": [
+          "تحت",
+          "على",
+          "داخل"
+        ],
+        "answer": "تحت",
+        "points": 1
+      },
+      {
+        "id": "u2_l4_mcq_002",
+        "question_ar": "ما معنى in؟",
+        "options": [
+          "داخل",
+          "تحت",
+          "على"
+        ],
+        "answer": "داخل",
+        "points": 1
+      },
+      {
+        "id": "u2_l4_mcq_003",
+        "question_ar": "إذا كان الكتاب فوق الكرسي، نختار:",
+        "options": [
+          "on",
+          "under",
+          "in"
+        ],
+        "answer": "on",
+        "points": 1
+      },
+      {
+        "id": "u2_l4_mcq_004",
+        "question_ar": "إذا كانت الكتب داخل الحقيبة، نختار:",
+        "options": [
+          "in",
+          "on",
+          "under"
+        ],
+        "answer": "in",
+        "points": 1
+      }
+    ],
+    "matching": [
+      {
+        "id": "u2_l4_match_001",
+        "instruction_ar": "طابق حرف الجر بمعناه.",
+        "interaction": "two_column_click_match",
+        "left": [
+          {
+            "id": "p_on",
+            "text": "on"
+          },
+          {
+            "id": "p_under",
+            "text": "under"
+          },
+          {
+            "id": "p_in",
+            "text": "in"
+          }
+        ],
+        "right": [
+          {
+            "id": "m_on",
+            "text": "على"
+          },
+          {
+            "id": "m_under",
+            "text": "تحت"
+          },
+          {
+            "id": "m_in",
+            "text": "داخل"
+          }
+        ],
+        "pairs": [
+          {
+            "left_id": "p_on",
+            "right_id": "m_on"
+          },
+          {
+            "left_id": "p_under",
+            "right_id": "m_under"
+          },
+          {
+            "left_id": "p_in",
+            "right_id": "m_in"
+          }
+        ],
+        "shuffle_right": true,
+        "draw_lines": true,
+        "lock_correct_pair": true
+      }
+    ],
+    "sentence_order": [
+      {
+        "id": "u2_l4_order_001",
+        "instruction_ar": "رتب الكلمات.",
+        "tokens": [
+          "is",
+          "The",
+          "table.",
+          "pencil",
+          "the",
+          "under"
+        ],
+        "answer": [
+          "The",
+          "pencil",
+          "is",
+          "under",
+          "the",
+          "table."
+        ],
+        "points": 1
+      },
+      {
+        "id": "u2_l4_order_002",
+        "instruction_ar": "رتب الكلمات.",
+        "tokens": [
+          "book",
+          "The",
+          "chair.",
+          "on",
+          "is",
+          "the"
+        ],
+        "answer": [
+          "The",
+          "book",
+          "is",
+          "on",
+          "the",
+          "chair."
+        ],
+        "points": 1
+      },
+      {
+        "id": "u2_l4_order_003",
+        "instruction_ar": "رتب الكلمات.",
+        "tokens": [
+          "schoolbag.",
+          "books",
+          "in",
+          "The",
+          "are",
+          "the"
+        ],
+        "answer": [
+          "The",
+          "books",
+          "are",
+          "in",
+          "the",
+          "schoolbag."
+        ],
+        "points": 1
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "u2_l4_listen_001",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر حرف الجر.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "The pencil is under the table.",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "under",
+          "on",
+          "in"
+        ],
+        "answer": "under",
+        "points": 1
+      },
+      {
+        "id": "u2_l4_listen_002",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر حرف الجر.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "The book is on the chair.",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "on",
+          "under",
+          "in"
+        ],
+        "answer": "on",
+        "points": 1
+      },
+      {
+        "id": "u2_l4_listen_003",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر حرف الجر.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "The books are in the schoolbag.",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "in",
+          "on",
+          "under"
+        ],
+        "answer": "in",
+        "points": 1
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u2_l4_quiz_001",
+    "title_ar": "اختبر نفسك – Prepositions of Place",
+    "question_count": 10,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "sources": [
+      "yes_no",
+      "fill_preposition",
+      "multiple_choice",
+      "matching",
+      "sentence_order",
+      "listen_and_choose"
+    ],
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "audio_policy": {
+    "enabled": true,
+    "rule": "أي نشاط استماع يجب أن يحتوي زر تشغيل صوت فعّال.",
+    "fallback": "browser_tts",
+    "lang": "en-GB",
+    "allow_replay": true
+  },
+  "curriculum_guard": {
+    "note_ar": "الدرس مقيد بحروف الجر الثلاثة الظاهرة في الكتاب: on, under, in. لم تُضف beside أو behind أو in front of."
+  }
+}

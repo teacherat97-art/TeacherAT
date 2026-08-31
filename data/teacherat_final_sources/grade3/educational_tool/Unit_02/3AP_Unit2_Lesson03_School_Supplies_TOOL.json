@@ -1,0 +1,854 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 1,
+  "unit": {
+    "unit_id": "u2",
+    "unit_order": 2,
+    "title_en": "My School",
+    "title_ar": "مدرستي"
+  },
+  "lesson": {
+    "lesson_id": "u2_l3",
+    "lesson_order": 3,
+    "title_en": "School Supplies",
+    "title_ar": "الأدوات المدرسية",
+    "source": {
+      "type": "official_textbook",
+      "pages": [
+        35,
+        36,
+        37
+      ],
+      "verified_from_uploaded_pages": true
+    }
+  },
+  "objectives_ar": [
+    "يتعرف التلميذ على الأدوات المدرسية الواردة في الكتاب.",
+    "يربط اسم الأداة بالصورة المناسبة.",
+    "يستعمل I've got للتعبير عما يملكه من أدوات مدرسية.",
+    "يفهم السؤال What's this? ويجيب بالنمط It's a ...",
+    "يعد الأدوات ويطابق الجملة مع الصورة المناسبة.",
+    "يكتب أسماء بعض الأدوات المدرسية الأساسية."
+  ],
+  "core_language": {
+    "vocabulary": [
+      {
+        "word_en": "school bag",
+        "meaning_ar": "حقيبة مدرسية"
+      },
+      {
+        "word_en": "copybook",
+        "meaning_ar": "كراس"
+      },
+      {
+        "word_en": "notebook",
+        "meaning_ar": "دفتر ملاحظات"
+      },
+      {
+        "word_en": "calculator",
+        "meaning_ar": "آلة حاسبة"
+      },
+      {
+        "word_en": "book",
+        "meaning_ar": "كتاب"
+      },
+      {
+        "word_en": "papers",
+        "meaning_ar": "أوراق"
+      },
+      {
+        "word_en": "pencil case",
+        "meaning_ar": "مقلمة"
+      },
+      {
+        "word_en": "glue",
+        "meaning_ar": "غراء"
+      },
+      {
+        "word_en": "pen",
+        "meaning_ar": "قلم حبر"
+      },
+      {
+        "word_en": "pencil",
+        "meaning_ar": "قلم رصاص"
+      },
+      {
+        "word_en": "ruler",
+        "meaning_ar": "مسطرة"
+      },
+      {
+        "word_en": "scissors",
+        "meaning_ar": "مقص"
+      },
+      {
+        "word_en": "rubber",
+        "meaning_ar": "ممحاة"
+      },
+      {
+        "word_en": "scotch tape",
+        "meaning_ar": "شريط لاصق"
+      },
+      {
+        "word_en": "sharpener",
+        "meaning_ar": "مبراة"
+      },
+      {
+        "word_en": "colouring pencils",
+        "meaning_ar": "أقلام تلوين"
+      },
+      {
+        "word_en": "compass",
+        "meaning_ar": "فرجار"
+      }
+    ],
+    "structures": [
+      {
+        "pattern_en": "I've got + school supplies.",
+        "meaning_ar": "لديّ / أملك أدوات مدرسية.",
+        "book_examples": [
+          "I've got three books, two pencils and pens.",
+          "I've got two books, an eraser and two pens.",
+          "I've got two pens, two books and a ruler.",
+          "I've got three books, two rubbers and a pen.",
+          "I've got a pencil, two books and a ruler."
+        ]
+      },
+      {
+        "question_en": "What's this?",
+        "answer_pattern_en": "It's a + school supply.",
+        "examples": [
+          "It's a book.",
+          "It's a school bag.",
+          "It's a pencil.",
+          "It's a pen.",
+          "It's a rubber."
+        ]
+      }
+    ]
+  },
+  "audio_items": [
+    {
+      "id": "u2_l3_audio_001",
+      "text_en": "school bag",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "school bag",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l3_audio_002",
+      "text_en": "copybook",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "copybook",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l3_audio_003",
+      "text_en": "notebook",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "notebook",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l3_audio_004",
+      "text_en": "calculator",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "calculator",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l3_audio_005",
+      "text_en": "book",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "book",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l3_audio_006",
+      "text_en": "papers",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "papers",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l3_audio_007",
+      "text_en": "pencil case",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "pencil case",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l3_audio_008",
+      "text_en": "glue",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "glue",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l3_audio_009",
+      "text_en": "pen",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "pen",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l3_audio_010",
+      "text_en": "pencil",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "pencil",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l3_audio_011",
+      "text_en": "ruler",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "ruler",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l3_audio_012",
+      "text_en": "scissors",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "scissors",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l3_audio_013",
+      "text_en": "rubber",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "rubber",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l3_audio_014",
+      "text_en": "scotch tape",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "scotch tape",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l3_audio_015",
+      "text_en": "sharpener",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "sharpener",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l3_audio_016",
+      "text_en": "colouring pencils",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "colouring pencils",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l3_audio_017",
+      "text_en": "compass",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "compass",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    }
+  ],
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "learn",
+      "title_ar": "تعلّم الأدوات المدرسية",
+      "show_audio_button": true
+    },
+    {
+      "stage": 2,
+      "type": "match",
+      "title_ar": "طابق الكلمة بالصورة"
+    },
+    {
+      "stage": 3,
+      "type": "have_got",
+      "title_ar": "I've got ..."
+    },
+    {
+      "stage": 4,
+      "type": "what_is_this",
+      "title_ar": "What's this? – It's a ..."
+    },
+    {
+      "stage": 5,
+      "type": "count_match",
+      "title_ar": "عُدّ وطابق"
+    },
+    {
+      "stage": 6,
+      "type": "listen_choose",
+      "title_ar": "استمع واختر",
+      "audio_required": true
+    },
+    {
+      "stage": 7,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "u2_l3_mcq_001",
+        "question_ar": "ما معنى school bag؟",
+        "options": [
+          "حقيبة مدرسية",
+          "مسطرة",
+          "كتاب"
+        ],
+        "answer": "حقيبة مدرسية",
+        "points": 1
+      },
+      {
+        "id": "u2_l3_mcq_002",
+        "question_ar": "اختر كلمة «مبراة».",
+        "options": [
+          "sharpener",
+          "rubber",
+          "ruler"
+        ],
+        "answer": "sharpener",
+        "points": 1
+      },
+      {
+        "id": "u2_l3_mcq_003",
+        "question_ar": "اختر كلمة «مقص».",
+        "options": [
+          "scissors",
+          "compass",
+          "papers"
+        ],
+        "answer": "scissors",
+        "points": 1
+      },
+      {
+        "id": "u2_l3_mcq_004",
+        "question_ar": "ما الأداة التي تعني rubber في الكتاب؟",
+        "options": [
+          "ممحاة",
+          "غراء",
+          "قلم رصاص"
+        ],
+        "answer": "ممحاة",
+        "points": 1
+      },
+      {
+        "id": "u2_l3_mcq_005",
+        "question_ar": "اختر الإجابة المناسبة: What's this?",
+        "options": [
+          "It's a book.",
+          "I've got two books.",
+          "This is my school."
+        ],
+        "answer": "It's a book.",
+        "points": 1
+      }
+    ],
+    "matching": [
+      {
+        "id": "u2_l3_match_001",
+        "instruction_ar": "طابق الأداة بمعناها.",
+        "interaction": "two_column_click_match",
+        "left": [
+          {
+            "id": "s1",
+            "text": "school bag"
+          },
+          {
+            "id": "s2",
+            "text": "pencil"
+          },
+          {
+            "id": "s3",
+            "text": "rubber"
+          },
+          {
+            "id": "s4",
+            "text": "pencil case"
+          },
+          {
+            "id": "s5",
+            "text": "ruler"
+          },
+          {
+            "id": "s6",
+            "text": "pen"
+          }
+        ],
+        "right": [
+          {
+            "id": "m1",
+            "text": "حقيبة مدرسية"
+          },
+          {
+            "id": "m2",
+            "text": "قلم رصاص"
+          },
+          {
+            "id": "m3",
+            "text": "ممحاة"
+          },
+          {
+            "id": "m4",
+            "text": "مقلمة"
+          },
+          {
+            "id": "m5",
+            "text": "مسطرة"
+          },
+          {
+            "id": "m6",
+            "text": "قلم حبر"
+          }
+        ],
+        "pairs": [
+          {
+            "left_id": "s1",
+            "right_id": "m1"
+          },
+          {
+            "left_id": "s2",
+            "right_id": "m2"
+          },
+          {
+            "left_id": "s3",
+            "right_id": "m3"
+          },
+          {
+            "left_id": "s4",
+            "right_id": "m4"
+          },
+          {
+            "left_id": "s5",
+            "right_id": "m5"
+          },
+          {
+            "left_id": "s6",
+            "right_id": "m6"
+          }
+        ],
+        "shuffle_right": true,
+        "draw_lines": true,
+        "lock_correct_pair": true
+      }
+    ],
+    "have_got_matching": [
+      {
+        "id": "u2_l3_have_001",
+        "instruction_ar": "طابق الجملة مع مجموعة الأدوات المناسبة.",
+        "interaction": "structured_quantity_match",
+        "sentences": [
+          {
+            "id": "h1",
+            "text": "I've got three books, two pencils and pens.",
+            "inventory": {
+              "books": 3,
+              "pencils": 2,
+              "pens": 2
+            }
+          },
+          {
+            "id": "h2",
+            "text": "I've got two books, an eraser and two pens.",
+            "inventory": {
+              "books": 2,
+              "rubbers": 1,
+              "pens": 2
+            }
+          },
+          {
+            "id": "h3",
+            "text": "I've got two pens, two books and a ruler.",
+            "inventory": {
+              "pens": 2,
+              "books": 2,
+              "rulers": 1
+            }
+          },
+          {
+            "id": "h4",
+            "text": "I've got three books, two rubbers and a pen.",
+            "inventory": {
+              "books": 3,
+              "rubbers": 2,
+              "pens": 1
+            }
+          },
+          {
+            "id": "h5",
+            "text": "I've got a pencil, two books and a ruler.",
+            "inventory": {
+              "pencils": 1,
+              "books": 2,
+              "rulers": 1
+            }
+          }
+        ],
+        "matching_rule": "match_by_exact_inventory",
+        "shuffle_targets": true
+      }
+    ],
+    "write_supply_names": [
+      {
+        "id": "u2_l3_write_001",
+        "prompt_ar": "اكتب اسم الأداة.",
+        "visual_label": "school bag",
+        "answer": "school bag"
+      },
+      {
+        "id": "u2_l3_write_002",
+        "prompt_ar": "اكتب اسم الأداة.",
+        "visual_label": "pencil",
+        "answer": "pencil"
+      },
+      {
+        "id": "u2_l3_write_003",
+        "prompt_ar": "اكتب اسم الأداة.",
+        "visual_label": "rubber",
+        "answer": "rubber"
+      },
+      {
+        "id": "u2_l3_write_004",
+        "prompt_ar": "اكتب اسم الأداة.",
+        "visual_label": "pencil case",
+        "answer": "pencil case"
+      },
+      {
+        "id": "u2_l3_write_005",
+        "prompt_ar": "اكتب اسم الأداة.",
+        "visual_label": "ruler",
+        "answer": "ruler"
+      },
+      {
+        "id": "u2_l3_write_006",
+        "prompt_ar": "اكتب اسم الأداة.",
+        "visual_label": "pen",
+        "answer": "pen"
+      }
+    ],
+    "what_is_this": [
+      {
+        "id": "u2_l3_what_001",
+        "question_en": "What's this?",
+        "visual_label": "book",
+        "sentence_en": "It's a ____.",
+        "answer": "book",
+        "accepted_answers": [
+          "book",
+          "Book"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u2_l3_what_002",
+        "question_en": "What's this?",
+        "visual_label": "school bag",
+        "sentence_en": "It's a ____.",
+        "answer": "school bag",
+        "accepted_answers": [
+          "school bag",
+          "School bag"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u2_l3_what_003",
+        "question_en": "What's this?",
+        "visual_label": "pencil",
+        "sentence_en": "It's a ____.",
+        "answer": "pencil",
+        "accepted_answers": [
+          "pencil",
+          "Pencil"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u2_l3_what_004",
+        "question_en": "What's this?",
+        "visual_label": "pen",
+        "sentence_en": "It's a ____.",
+        "answer": "pen",
+        "accepted_answers": [
+          "pen",
+          "Pen"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u2_l3_what_005",
+        "question_en": "What's this?",
+        "visual_label": "rubber",
+        "sentence_en": "It's a ____.",
+        "answer": "rubber",
+        "accepted_answers": [
+          "rubber",
+          "Rubber"
+        ],
+        "points": 1
+      }
+    ],
+    "sentence_order": [
+      {
+        "id": "u2_l3_order_001",
+        "instruction_ar": "رتب الكلمات.",
+        "tokens": [
+          "got",
+          "I've",
+          "a",
+          "pencil."
+        ],
+        "answer": [
+          "I've",
+          "got",
+          "a",
+          "pencil."
+        ],
+        "points": 1
+      },
+      {
+        "id": "u2_l3_order_002",
+        "instruction_ar": "رتب الكلمات.",
+        "tokens": [
+          "this",
+          "What's",
+          "?"
+        ],
+        "answer": [
+          "What's",
+          "this",
+          "?"
+        ],
+        "points": 1
+      },
+      {
+        "id": "u2_l3_order_003",
+        "instruction_ar": "رتب الكلمات.",
+        "tokens": [
+          "a",
+          "book.",
+          "It's"
+        ],
+        "answer": [
+          "It's",
+          "a",
+          "book."
+        ],
+        "points": 1
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "u2_l3_listen_001",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر الأداة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "school bag",
+          "lang": "en-GB",
+          "rate": 0.84,
+          "show_play_button": true
+        },
+        "options": [
+          "school bag",
+          "book",
+          "pencil case"
+        ],
+        "answer": "school bag",
+        "points": 1
+      },
+      {
+        "id": "u2_l3_listen_002",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر الأداة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "pencil",
+          "lang": "en-GB",
+          "rate": 0.84,
+          "show_play_button": true
+        },
+        "options": [
+          "pen",
+          "pencil",
+          "ruler"
+        ],
+        "answer": "pencil",
+        "points": 1
+      },
+      {
+        "id": "u2_l3_listen_003",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر الأداة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "rubber",
+          "lang": "en-GB",
+          "rate": 0.84,
+          "show_play_button": true
+        },
+        "options": [
+          "rubber",
+          "sharpener",
+          "glue"
+        ],
+        "answer": "rubber",
+        "points": 1
+      },
+      {
+        "id": "u2_l3_listen_004",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر الأداة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "scissors",
+          "lang": "en-GB",
+          "rate": 0.84,
+          "show_play_button": true
+        },
+        "options": [
+          "compass",
+          "scissors",
+          "ruler"
+        ],
+        "answer": "scissors",
+        "points": 1
+      },
+      {
+        "id": "u2_l3_listen_005",
+        "instruction_ar": "اضغط زر الصوت، استمع، ثم اختر الأداة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "calculator",
+          "lang": "en-GB",
+          "rate": 0.84,
+          "show_play_button": true
+        },
+        "options": [
+          "calculator",
+          "notebook",
+          "copybook"
+        ],
+        "answer": "calculator",
+        "points": 1
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u2_l3_quiz_001",
+    "title_ar": "اختبر نفسك – School Supplies",
+    "question_count": 10,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "sources": [
+      "multiple_choice",
+      "matching",
+      "have_got_matching",
+      "write_supply_names",
+      "what_is_this",
+      "sentence_order",
+      "listen_and_choose"
+    ],
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "audio_policy": {
+    "enabled": true,
+    "rule": "أي نشاط استماع يجب أن يحتوي زر تشغيل صوت فعّال.",
+    "fallback": "browser_tts",
+    "lang": "en-GB",
+    "allow_replay": true
+  },
+  "curriculum_guard": {
+    "note_ar": "حُفظت مفردات الكتاب كما هي، بما في ذلك British English: rubber و colouring pencils. استعملت eraser فقط داخل جملة الكتاب الأصلية الظاهرة في نشاط المطابقة، دون تحويلها إلى المفردة الأساسية للدرس."
+  }
+}

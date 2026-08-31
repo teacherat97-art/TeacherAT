@@ -1,0 +1,79 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence One: Family and Friends",
+  "unit": "Unit 1",
+  "section": "Section Two: Friends",
+  "language": "English",
+  "design_principle": "Each lesson must independently power both the educational tool and the educational games.",
+  "lesson_number": 6,
+  "lesson_title": "I Read and Do – A Friend's Profile",
+  "purpose": "Educational games content definition",
+  "learning_targets": [
+    "Read a short profile about a friend and extract personal information.",
+    "Identify country, nationality, language, age and family/job information.",
+    "Answer true/false and multiple-choice comprehension questions.",
+    "Complete an information table and form simple questions from prompts."
+  ],
+  "allowed_vocabulary": [
+    "friend",
+    "Roberto",
+    "Brazil",
+    "Brazilian",
+    "Portuguese",
+    "father",
+    "mother",
+    "painter",
+    "housewife",
+    "cousin",
+    "country",
+    "nationality",
+    "language",
+    "age"
+  ],
+  "allowed_language_patterns": [
+    "This is my friend Roberto.",
+    "He is 11 years old.",
+    "He is from Brazil.",
+    "He is Brazilian.",
+    "He speaks Portuguese.",
+    "His father is a painter.",
+    "His mother is a housewife.",
+    "Where are you from?",
+    "How old are you?"
+  ],
+  "games": [
+    {
+      "type": "profile_reading",
+      "title": "Read Roberto's Profile",
+      "instruction": "Read the short profile and answer the comprehension question."
+    },
+    {
+      "type": "true_false",
+      "title": "True or False",
+      "instruction": "Decide whether each statement matches the profile."
+    },
+    {
+      "type": "table_fill",
+      "title": "Complete the Profile Card",
+      "instruction": "Fill Country, Nationality and Language from the text."
+    },
+    {
+      "type": "question_builder",
+      "title": "Build the Question",
+      "instruction": "Order the words to make Where are you from? or How old are you?"
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "recognition and direct matching",
+    "medium": "completion, classification or short response",
+    "hard": "question/sentence construction or information extraction"
+  },
+  "generation_rules": [
+    "Use only this lesson's declared content plus previously learned prerequisite language.",
+    "Do not introduce future core content.",
+    "Each game item must have one clear expected answer.",
+    "Give corrective feedback after errors.",
+    "For handwriting, game mechanics must reinforce spelling, capitalization, spacing and copying accuracy."
+  ]
+}

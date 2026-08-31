@@ -1,0 +1,225 @@
+{
+  "schema_version": "teacherat_interactive_lesson_v3",
+  "grade_id": "4AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "unit_1",
+  "unit_order": 1,
+  "unit_title_en": "Sequence One: Family and Friends",
+  "unit_title_ar": "المقطع الأول: العائلة والأصدقاء",
+  "section_id": "section_1",
+  "section_order": 1,
+  "section_title_en": "Family",
+  "section_title_ar": "العائلة",
+  "lessons": [
+    {
+      "lesson_id": "u1_s1_l3",
+      "lesson_order": 3,
+      "lesson_title_en": "My Family Tree – Reading and Relations",
+      "lesson_title_ar": "شجرة عائلتي: القراءة وصلة القرابة",
+      "source": {
+        "type": "official_textbook",
+        "pages": [
+          14,
+          15
+        ]
+      },
+      "objectives_ar": [
+        "يقرأ التلميذ نصًا قصيرًا عن أفراد عائلة وأعمارهم.",
+        "يستخرج عدد أفراد الأسرة والأعمار من النص.",
+        "يكمل معلومات ناقصة باستعمال كلمات أو أعداد من النص.",
+        "يربط grandfather, grandmother, mother, father بألفاظ Dad, Mum, Grandpa, Grandma.",
+        "ينظم أفراد العائلة في شجرة عائلة."
+      ],
+      "core_explanation": [
+        {
+          "en": "There are six members in my family.",
+          "ar": "للتعبير عن عدد أفراد العائلة."
+        },
+        {
+          "en": "My brother is 24. My sister is 15.",
+          "ar": "للتعبير عن العمر."
+        },
+        {
+          "en": "Grandfather = Grandpa / Grandmother = Grandma",
+          "ar": "ألفاظ القرابة الرسمية والمألوفة."
+        },
+        {
+          "en": "Father = Dad / Mother = Mum",
+          "ar": "صيغ بديلة شائعة لنفس العلاقة."
+        }
+      ],
+      "reading_text": {
+        "title_en": "Fatima's Family Tree",
+        "text_en": "Hi, I am Fatima. I am 9 years old. There are six members in my family. I have one brother and two sisters. My brother is 24. My sister is 15, and Selma is three."
+      },
+      "vocabulary": [
+        {
+          "id": "vocab_001",
+          "key": "family_tree",
+          "word_en": "family tree",
+          "meaning_ar": "شجرة العائلة",
+          "example_en": "This is my family tree.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "family tree",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_002",
+          "key": "member",
+          "word_en": "member",
+          "meaning_ar": "فرد",
+          "example_en": "There are six members.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "member",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_003",
+          "key": "grandfather",
+          "word_en": "grandfather / grandpa",
+          "meaning_ar": "الجد",
+          "example_en": "Grandpa is my grandfather.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "grandfather / grandpa",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_004",
+          "key": "grandmother",
+          "word_en": "grandmother / grandma",
+          "meaning_ar": "الجدة",
+          "example_en": "Grandma is my grandmother.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "grandmother / grandma",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_005",
+          "key": "father",
+          "word_en": "father / dad",
+          "meaning_ar": "الأب",
+          "example_en": "Dad is my father.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "father / dad",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_006",
+          "key": "mother",
+          "word_en": "mother / mum",
+          "meaning_ar": "الأم",
+          "example_en": "Mum is my mother.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "mother / mum",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_007",
+          "key": "brother",
+          "word_en": "brother",
+          "meaning_ar": "أخ",
+          "example_en": "I have one brother.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "brother",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_008",
+          "key": "sister",
+          "word_en": "sister",
+          "meaning_ar": "أخت",
+          "example_en": "I have two sisters.",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "sister",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        },
+        {
+          "id": "vocab_009",
+          "key": "age",
+          "word_en": "age",
+          "meaning_ar": "العمر",
+          "example_en": "What is her age?",
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "age",
+            "lang": "en-US",
+            "rate": 0.85,
+            "show_play_button": true
+          }
+        }
+      ],
+      "exercises": {
+        "types": [
+          "reading_comprehension",
+          "fill_from_text",
+          "number_age_match",
+          "relation_matching",
+          "family_tree_builder"
+        ],
+        "notes_ar": "يستهدف الدرس القراءة والفهم وتنظيم العلاقات أكثر من تقديم مفردات قرابة جديدة."
+      },
+      "games": {
+        "enabled": true,
+        "recommended": [
+          "family_fact_quiz",
+          "age_match",
+          "relation_pairs",
+          "family_tree_builder"
+        ]
+      },
+      "quiz": {
+        "enabled": true,
+        "question_count": 10,
+        "pass_score_percent": 70
+      },
+      "audio_policy": {
+        "rule": "Any listening activity must render an enabled play button.",
+        "fallback": "browser_tts",
+        "lang": "en-US",
+        "rate": 0.85
+      }
+    }
+  ]
+}

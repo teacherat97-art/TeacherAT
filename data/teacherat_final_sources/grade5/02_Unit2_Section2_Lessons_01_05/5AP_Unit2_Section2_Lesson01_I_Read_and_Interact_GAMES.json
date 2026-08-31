@@ -1,0 +1,93 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit_id": "u2",
+  "unit_order": 2,
+  "unit_title_en": "Home Town – City / Village: Amenities, Directions and Signs",
+  "unit_title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+  "section_id": "u2_s2",
+  "section_order": 2,
+  "section_title_en": "Directions and Signs",
+  "section_title_ar": "الاتجاهات والإشارات",
+  "lesson_id": "u2_s2_l1",
+  "lesson_order_in_section": 1,
+  "lesson_title_en": "I Read and Interact",
+  "games": [
+    {
+      "game_id": "u2_s2_l1_game_001",
+      "type": "direction_match",
+      "title_ar": "طابق الاتجاه",
+      "items": [
+        {
+          "command": "Go straight ahead.",
+          "target": "straight"
+        },
+        {
+          "command": "Turn right.",
+          "target": "right"
+        },
+        {
+          "command": "Turn left.",
+          "target": "left"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s2_l1_game_002",
+      "type": "dialogue_builder",
+      "title_ar": "ابنِ الحوار",
+      "prompt": "Excuse me. Can you show me the way to the library, please?",
+      "answer_sequence": [
+        "Certainly.",
+        "Go straight ahead.",
+        "Take the first turn on the right.",
+        "It is next to the town hall."
+      ]
+    },
+    {
+      "game_id": "u2_s2_l1_game_003",
+      "type": "choose_direction",
+      "title_ar": "اختر الاتجاه الصحيح",
+      "questions": [
+        {
+          "prompt": "↗ Turn ___",
+          "options": [
+            "right",
+            "left"
+          ],
+          "answer": "right"
+        },
+        {
+          "prompt": "↖ Turn ___",
+          "options": [
+            "right",
+            "left"
+          ],
+          "answer": "left"
+        },
+        {
+          "prompt": "↑ Go ___",
+          "options": [
+            "straight ahead",
+            "back"
+          ],
+          "answer": "straight ahead"
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s2_l1_game_004",
+      "type": "amenity_route",
+      "title_ar": "أوصل إلى المرفق",
+      "amenities": [
+        "library",
+        "mosque",
+        "supermarket",
+        "town hall"
+      ],
+      "skill": "follow a 2-3 step route"
+    }
+  ]
+}

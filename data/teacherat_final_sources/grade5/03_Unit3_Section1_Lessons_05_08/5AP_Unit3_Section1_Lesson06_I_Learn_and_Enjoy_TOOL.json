@@ -1,0 +1,88 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 3,
+  "unit_id": "u3",
+  "unit_order": 3,
+  "unit_title_en": "Holidays and Travelling",
+  "unit_title_ar": "العطل والسفر",
+  "section_id": "u3_s1",
+  "section_order": 1,
+  "section_title_en": "Holidays",
+  "section_title_ar": "العطل",
+  "lesson_id": "u3_s1_l6",
+  "lesson_order_in_section": 6,
+  "lesson_title_en": "I Learn and Enjoy",
+  "lesson_focus_en": "Seasons, weather and holiday vocabulary review",
+  "lesson_focus_ar": "مراجعة الفصول والطقس ومفردات العطلة",
+  "objectives_ar": [
+    "يراجع التلميذ أسماء فصول السنة الأربعة.",
+    "يربط أوصاف الطقس بالصور المناسبة.",
+    "يسترجع مفردات سبق تعلمها في الوحدة.",
+    "يكمل كلمات ناقصة الحروف اعتمادًا على الصورة والسياق.",
+    "يميز العلاقة بين الفصل والطقس والنشاط."
+  ],
+  "core_language": {
+    "seasons": [
+      "autumn",
+      "winter",
+      "spring",
+      "summer"
+    ],
+    "weather": [
+      "windy",
+      "rainy",
+      "snowy",
+      "sunny"
+    ],
+    "review_words": [
+      "water",
+      "journalist",
+      "bridge",
+      "jeans",
+      "swimming",
+      "winter"
+    ],
+    "season_weather_links": {
+      "winter": [
+        "snowy",
+        "cold"
+      ],
+      "summer": [
+        "sunny",
+        "hot"
+      ],
+      "autumn": [
+        "windy",
+        "rainy"
+      ],
+      "spring": [
+        "mild",
+        "sunny"
+      ]
+    }
+  },
+  "tool_activities": [
+    {
+      "type": "crossword",
+      "focus": "four seasons"
+    },
+    {
+      "type": "picture_match",
+      "focus": "windy/rainy/snowy/sunny"
+    },
+    {
+      "type": "missing_letters",
+      "focus": "unit vocabulary"
+    },
+    {
+      "type": "sorting",
+      "focus": "season vs weather"
+    },
+    {
+      "type": "quick_review",
+      "focus": "holiday vocabulary"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+TeacherAT interactive update
+
+Added:
+- data/grade3/english/term1/unit0.json: preliminary unit with Book Instructions.
+- Generic lesson-driven English game engine for 3AP/4AP/5AP.
+- Lesson vocabulary audio buttons (browser TTS).
+- Optional interactive activity rendering for JSON sections.
+
+Modified only where required:
+- app.py
+- templates/games/english.html
+- templates/lesson.html
+- templates/quiz.html
+
+Important: Future lesson JSON automatically feeds the games through vocabulary, matching, multiple_choice and listening_prompts. No per-lesson game code is needed.

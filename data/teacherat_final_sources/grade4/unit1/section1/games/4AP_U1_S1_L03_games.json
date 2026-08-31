@@ -1,0 +1,232 @@
+{
+  "schema_version": "teacherat_games_v1",
+  "grade_id": "4AP",
+  "subject": "english",
+  "term": 1,
+  "unit_id": "unit_1",
+  "unit_order": 1,
+  "section_id": "section_1",
+  "section_order": 1,
+  "lesson_id": "u1_s1_l3",
+  "lesson_order": 3,
+  "lesson_title_en": "Family Tree – Reading and Relations",
+  "lesson_title_ar": "شجرة العائلة: القراءة وصلة القرابة",
+  "games": {
+    "enabled": true,
+    "recommended": [
+      "family_fact_quiz",
+      "age_match",
+      "relation_pairs",
+      "family_tree_builder"
+    ],
+    "rules": {
+      "shuffle": true,
+      "immediate_feedback": true,
+      "allow_replay_audio": true
+    }
+  },
+  "exercise_sources": {
+    "multiple_choice": [
+      {
+        "id": "mcq01",
+        "question_en": "Fatima is _____ years old.",
+        "options": [
+          "9",
+          "15",
+          "24"
+        ],
+        "answer": "9"
+      },
+      {
+        "id": "mcq02",
+        "question_en": "Fatima has _____ brother.",
+        "options": [
+          "one",
+          "two",
+          "three"
+        ],
+        "answer": "one"
+      },
+      {
+        "id": "mcq03",
+        "question_en": "Fatima has _____ sisters.",
+        "options": [
+          "two",
+          "one",
+          "three"
+        ],
+        "answer": "two"
+      },
+      {
+        "id": "mcq04",
+        "question_en": "Grandpa means _____.",
+        "options": [
+          "grandfather",
+          "father",
+          "brother"
+        ],
+        "answer": "grandfather"
+      }
+    ],
+    "matching": [
+      {
+        "id": "match01",
+        "instruction_ar": "طابق العناصر المناسبة.",
+        "interaction": "two_column_click_match",
+        "left": [
+          {
+            "id": "l1",
+            "text": "Grandfather"
+          },
+          {
+            "id": "l2",
+            "text": "Grandmother"
+          },
+          {
+            "id": "l3",
+            "text": "Father"
+          },
+          {
+            "id": "l4",
+            "text": "Mother"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": "Grandpa"
+          },
+          {
+            "id": "r2",
+            "text": "Grandma"
+          },
+          {
+            "id": "r3",
+            "text": "Dad"
+          },
+          {
+            "id": "r4",
+            "text": "Mum"
+          }
+        ],
+        "pairs": [
+          {
+            "left_id": "l1",
+            "right_id": "r1"
+          },
+          {
+            "left_id": "l2",
+            "right_id": "r2"
+          },
+          {
+            "left_id": "l3",
+            "right_id": "r3"
+          },
+          {
+            "left_id": "l4",
+            "right_id": "r4"
+          }
+        ],
+        "shuffle_right": true,
+        "draw_lines": true,
+        "lock_correct_pair": true
+      }
+    ],
+    "fill_blanks": [
+      {
+        "id": "fill01",
+        "sentence_en": "There are _____ members in Fatima's family.",
+        "answer": "six",
+        "accepted": [
+          "six"
+        ]
+      },
+      {
+        "id": "fill02",
+        "sentence_en": "Her brother is _____ years old.",
+        "answer": "24",
+        "accepted": [
+          "24"
+        ]
+      },
+      {
+        "id": "fill03",
+        "sentence_en": "Her sister is _____ years old.",
+        "answer": "15",
+        "accepted": [
+          "15"
+        ]
+      },
+      {
+        "id": "fill04",
+        "sentence_en": "Father = _____.",
+        "answer": "Dad",
+        "accepted": [
+          "Dad"
+        ]
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "listen01",
+        "instruction_ar": "استمع ثم اختر الكلمة الصحيحة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "family tree",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "family tree",
+          "member",
+          "grandfather / grandpa"
+        ],
+        "answer": "family tree"
+      },
+      {
+        "id": "listen02",
+        "instruction_ar": "استمع ثم اختر الكلمة الصحيحة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "member",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "member",
+          "family tree",
+          "grandfather / grandpa"
+        ],
+        "answer": "member"
+      },
+      {
+        "id": "listen03",
+        "instruction_ar": "استمع ثم اختر الكلمة الصحيحة.",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "grandfather / grandpa",
+          "lang": "en-US",
+          "rate": 0.85,
+          "show_play_button": true
+        },
+        "options": [
+          "grandfather / grandpa",
+          "family tree",
+          "member"
+        ],
+        "answer": "grandfather / grandpa"
+      }
+    ]
+  },
+  "audio_policy": {
+    "rule": "Any listening activity must render an enabled play button.",
+    "fallback": "browser_tts",
+    "lang": "en-US",
+    "rate": 0.85
+  }
+}

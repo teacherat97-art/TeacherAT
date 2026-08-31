@@ -1,0 +1,244 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u1",
+  "lesson_id": "u1_l8",
+  "lesson_title_en": "My Friend and I",
+  "games": [
+    {
+      "game_id": "u1_l8_game_001",
+      "type": "profile_builder",
+      "title_ar": "ابنِ بطاقة وليد",
+      "skill": "reading_comprehension",
+      "fields": [
+        {
+          "label": "Name",
+          "options": [
+            "Walid",
+            "Peter",
+            "Amine"
+          ],
+          "answer": "Walid"
+        },
+        {
+          "label": "Age",
+          "options": [
+            "8",
+            "9",
+            "10"
+          ],
+          "answer": "10"
+        },
+        {
+          "label": "City",
+          "options": [
+            "Algiers",
+            "London",
+            "Paris"
+          ],
+          "answer": "Algiers"
+        },
+        {
+          "label": "Languages",
+          "options": [
+            "Arabic, English and French",
+            "English only",
+            "Arabic only"
+          ],
+          "answer": "Arabic, English and French"
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l8_game_002",
+      "type": "live_lives_sort",
+      "title_ar": "live أم lives؟",
+      "skill": "subject_verb_agreement",
+      "items": [
+        "I",
+        "you",
+        "he",
+        "she"
+      ],
+      "baskets": [
+        {
+          "label": "live",
+          "accept": [
+            "I",
+            "you"
+          ]
+        },
+        {
+          "label": "lives",
+          "accept": [
+            "he",
+            "she"
+          ]
+        }
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u1_l8_game_003",
+      "type": "speak_speaks_choice",
+      "title_ar": "speak أم speaks؟",
+      "skill": "subject_verb_agreement",
+      "rounds": [
+        {
+          "prompt": "I ___ English.",
+          "options": [
+            "speak",
+            "speaks"
+          ],
+          "answer": "speak"
+        },
+        {
+          "prompt": "He ___ English.",
+          "options": [
+            "speak",
+            "speaks"
+          ],
+          "answer": "speaks"
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l8_game_004",
+      "type": "memory_match",
+      "title_ar": "ذاكرة الصديق",
+      "skill": "fact_matching",
+      "pairs": [
+        {
+          "left": "Walid",
+          "right": "Algiers"
+        },
+        {
+          "left": "Peter",
+          "right": "London"
+        },
+        {
+          "left": "Walid",
+          "right": "Arabic, English and French"
+        },
+        {
+          "left": "Peter",
+          "right": "English"
+        }
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u1_l8_game_005",
+      "type": "listen_and_catch",
+      "title_ar": "استمع واختر",
+      "skill": "listening",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "I live in Algiers.",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "I live in Algiers.",
+            "He lives in London.",
+            "I speak English."
+          ],
+          "answer": "I live in Algiers."
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "This is my friend, Peter.",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "This is my friend, Peter.",
+            "I'm Walid.",
+            "He speaks English."
+          ],
+          "answer": "This is my friend, Peter."
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "He speaks English.",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "He speaks English.",
+            "He lives in London.",
+            "I speak French."
+          ],
+          "answer": "He speaks English."
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l8_game_006",
+      "type": "sentence_race",
+      "title_ar": "سباق الجملة",
+      "skill": "sentence_order",
+      "rounds": [
+        {
+          "tokens": [
+            "in",
+            "Algiers.",
+            "I",
+            "live"
+          ],
+          "answer": [
+            "I",
+            "live",
+            "in",
+            "Algiers."
+          ]
+        },
+        {
+          "tokens": [
+            "English.",
+            "speaks",
+            "He"
+          ],
+          "answer": [
+            "He",
+            "speaks",
+            "English."
+          ]
+        },
+        {
+          "tokens": [
+            "friend,",
+            "This",
+            "my",
+            "Peter.",
+            "is"
+          ],
+          "answer": [
+            "This",
+            "is",
+            "my",
+            "friend,",
+            "Peter."
+          ]
+        }
+      ]
+    }
+  ],
+  "game_policy": {
+    "use_only_lesson_content": true,
+    "immediate_feedback": true,
+    "shuffle": true,
+    "progressive_difficulty": true,
+    "audio_rule": "أي لعبة استماع يجب أن تحتوي زر صوت فعّال."
+  }
+}

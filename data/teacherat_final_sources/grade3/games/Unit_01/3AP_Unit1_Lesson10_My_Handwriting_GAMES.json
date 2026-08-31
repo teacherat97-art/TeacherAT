@@ -1,0 +1,236 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u1",
+  "lesson_id": "u1_l10",
+  "lesson_title_en": "My Handwriting",
+  "games": [
+    {
+      "game_id": "u1_l10_game_001",
+      "type": "capital_small_memory",
+      "title_ar": "ذاكرة الكبير والصغير",
+      "skill": "uppercase_lowercase_matching",
+      "pairs": [
+        {
+          "left": "I",
+          "right": "i"
+        },
+        {
+          "left": "J",
+          "right": "j"
+        },
+        {
+          "left": "L",
+          "right": "l"
+        },
+        {
+          "left": "T",
+          "right": "t"
+        },
+        {
+          "left": "U",
+          "right": "u"
+        }
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u1_l10_game_002",
+      "type": "case_sort",
+      "title_ar": "Big أم Small؟",
+      "skill": "letter_case_recognition",
+      "items": [
+        "I",
+        "j",
+        "L",
+        "t",
+        "u",
+        "J",
+        "i",
+        "T",
+        "U",
+        "l"
+      ],
+      "baskets": [
+        {
+          "label": "Big letters",
+          "accept": [
+            "I",
+            "J",
+            "L",
+            "T",
+            "U"
+          ]
+        },
+        {
+          "label": "Small letters",
+          "accept": [
+            "i",
+            "j",
+            "l",
+            "t",
+            "u"
+          ]
+        }
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u1_l10_game_003",
+      "type": "letter_order_race",
+      "title_ar": "سباق ترتيب الحروف",
+      "skill": "visual_sequence",
+      "rounds": [
+        {
+          "tokens": [
+            "u",
+            "i",
+            "t",
+            "j",
+            "l"
+          ],
+          "answer": [
+            "i",
+            "j",
+            "l",
+            "t",
+            "u"
+          ]
+        },
+        {
+          "tokens": [
+            "T",
+            "U",
+            "I",
+            "L",
+            "J"
+          ],
+          "answer": [
+            "I",
+            "J",
+            "L",
+            "T",
+            "U"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l10_game_004",
+      "type": "listen_and_catch",
+      "title_ar": "استمع والتقط الحرف",
+      "skill": "letter_name_listening",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "I",
+            "lang": "en-US",
+            "rate": 0.75,
+            "show_play_button": true
+          },
+          "options": [
+            "I",
+            "J",
+            "L"
+          ],
+          "answer": "I"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "J",
+            "lang": "en-US",
+            "rate": 0.75,
+            "show_play_button": true
+          },
+          "options": [
+            "J",
+            "T",
+            "U"
+          ],
+          "answer": "J"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "L",
+            "lang": "en-US",
+            "rate": 0.75,
+            "show_play_button": true
+          },
+          "options": [
+            "L",
+            "I",
+            "T"
+          ],
+          "answer": "L"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "T",
+            "lang": "en-US",
+            "rate": 0.75,
+            "show_play_button": true
+          },
+          "options": [
+            "T",
+            "U",
+            "J"
+          ],
+          "answer": "T"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "U",
+            "lang": "en-US",
+            "rate": 0.75,
+            "show_play_button": true
+          },
+          "options": [
+            "U",
+            "L",
+            "I"
+          ],
+          "answer": "U"
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l10_game_005",
+      "type": "visual_trace_path",
+      "title_ar": "تتبّع شكل الحرف",
+      "skill": "pre_handwriting_visual_motor",
+      "letters": [
+        "i",
+        "j",
+        "l",
+        "t",
+        "u",
+        "I",
+        "J",
+        "L",
+        "T",
+        "U"
+      ],
+      "note_ar": "اللعبة للتتبع البصري/بالإصبع فقط، ولا تدّعي تقييم جودة الخط اليدوي."
+    }
+  ],
+  "game_policy": {
+    "use_only_lesson_content": true,
+    "immediate_feedback": true,
+    "shuffle": true,
+    "audio_rule": "أي لعبة استماع يجب أن تحتوي زر صوت فعّال.",
+    "handwriting_rule": "لا تُمنح درجة لجودة الخط اليدوي؛ التقييم الرقمي يقتصر على التعرف والمطابقة والترتيب والتتبّع."
+  }
+}

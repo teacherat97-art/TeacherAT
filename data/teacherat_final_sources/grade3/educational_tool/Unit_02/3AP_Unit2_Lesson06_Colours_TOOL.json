@@ -1,0 +1,642 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "term": 1,
+  "unit": {
+    "unit_id": "u2",
+    "unit_order": 2,
+    "title_en": "My School",
+    "title_ar": "مدرستي"
+  },
+  "lesson": {
+    "lesson_id": "u2_l6",
+    "lesson_order": 6,
+    "title_en": "Colours",
+    "title_ar": "الألوان",
+    "source": {
+      "type": "official_textbook",
+      "pages": [
+        40
+      ],
+      "verified_from_uploaded_page": true
+    }
+  },
+  "objectives_ar": [
+    "يتعرف التلميذ على أسماء الألوان الواردة في الدرس.",
+    "يربط اسم اللون باللون الصحيح.",
+    "يقرأ أسماء الألوان ويختار اللون الموافق.",
+    "يكمل الحروف الناقصة في أسماء الألوان.",
+    "يستمع إلى اسم اللون ويميزه."
+  ],
+  "core_vocabulary": [
+    {
+      "id": "u2_l6_colour_001",
+      "word_en": "red",
+      "meaning_ar": "أحمر",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "red",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l6_colour_002",
+      "word_en": "pink",
+      "meaning_ar": "وردي",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "pink",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l6_colour_003",
+      "word_en": "yellow",
+      "meaning_ar": "أصفر",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "yellow",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l6_colour_004",
+      "word_en": "orange",
+      "meaning_ar": "برتقالي",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "orange",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l6_colour_005",
+      "word_en": "black",
+      "meaning_ar": "أسود",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "black",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l6_colour_006",
+      "word_en": "grey",
+      "meaning_ar": "رمادي",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "grey",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l6_colour_007",
+      "word_en": "white",
+      "meaning_ar": "أبيض",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "white",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l6_colour_008",
+      "word_en": "brown",
+      "meaning_ar": "بني",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "brown",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l6_colour_009",
+      "word_en": "purple",
+      "meaning_ar": "بنفسجي",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "purple",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l6_colour_010",
+      "word_en": "blue",
+      "meaning_ar": "أزرق",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "blue",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u2_l6_colour_011",
+      "word_en": "green",
+      "meaning_ar": "أخضر",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "green",
+        "lang": "en-GB",
+        "rate": 0.82,
+        "show_play_button": true
+      }
+    }
+  ],
+  "lesson_flow": [
+    {
+      "stage": 1,
+      "type": "learn",
+      "title_ar": "تعلّم الألوان",
+      "show_audio_button": true
+    },
+    {
+      "stage": 2,
+      "type": "colour_identification",
+      "title_ar": "اختر اسم اللون"
+    },
+    {
+      "stage": 3,
+      "type": "word_to_colour",
+      "title_ar": "اختر اللون الصحيح"
+    },
+    {
+      "stage": 4,
+      "type": "missing_letters",
+      "title_ar": "أكمل اسم اللون"
+    },
+    {
+      "stage": 5,
+      "type": "listen_choose",
+      "title_ar": "استمع واختر",
+      "audio_required": true
+    },
+    {
+      "stage": 6,
+      "type": "quiz",
+      "title_ar": "اختبر نفسك"
+    }
+  ],
+  "exercises": {
+    "choose_name": [
+      {
+        "id": "u2_l6_choose_001",
+        "target_colour": "red",
+        "options": [
+          "red",
+          "pink",
+          "black"
+        ],
+        "answer": "red",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_choose_002",
+        "target_colour": "pink",
+        "options": [
+          "pink",
+          "yellow",
+          "grey"
+        ],
+        "answer": "pink",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_choose_003",
+        "target_colour": "yellow",
+        "options": [
+          "yellow",
+          "orange",
+          "white"
+        ],
+        "answer": "yellow",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_choose_004",
+        "target_colour": "orange",
+        "options": [
+          "orange",
+          "black",
+          "brown"
+        ],
+        "answer": "orange",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_choose_005",
+        "target_colour": "black",
+        "options": [
+          "black",
+          "grey",
+          "purple"
+        ],
+        "answer": "black",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_choose_006",
+        "target_colour": "grey",
+        "options": [
+          "grey",
+          "white",
+          "blue"
+        ],
+        "answer": "grey",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_choose_007",
+        "target_colour": "white",
+        "options": [
+          "white",
+          "brown",
+          "green"
+        ],
+        "answer": "white",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_choose_008",
+        "target_colour": "brown",
+        "options": [
+          "brown",
+          "purple",
+          "red"
+        ],
+        "answer": "brown",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_choose_009",
+        "target_colour": "purple",
+        "options": [
+          "purple",
+          "blue",
+          "pink"
+        ],
+        "answer": "purple",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_choose_010",
+        "target_colour": "blue",
+        "options": [
+          "blue",
+          "green",
+          "yellow"
+        ],
+        "answer": "blue",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_choose_011",
+        "target_colour": "green",
+        "options": [
+          "green",
+          "red",
+          "orange"
+        ],
+        "answer": "green",
+        "points": 1
+      }
+    ],
+    "missing_letters": [
+      {
+        "id": "u2_l6_missing_001",
+        "prompt": "r_d",
+        "answer": "red",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_missing_002",
+        "prompt": "p_nk",
+        "answer": "pink",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_missing_003",
+        "prompt": "y_llow",
+        "answer": "yellow",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_missing_004",
+        "prompt": "or_nge",
+        "answer": "orange",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_missing_005",
+        "prompt": "bl_ck",
+        "answer": "black",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_missing_006",
+        "prompt": "gr_y",
+        "answer": "grey",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_missing_007",
+        "prompt": "wh_te",
+        "answer": "white",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_missing_008",
+        "prompt": "br_wn",
+        "answer": "brown",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_missing_009",
+        "prompt": "pur_le",
+        "answer": "purple",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_missing_010",
+        "prompt": "bl_e",
+        "answer": "blue",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_missing_011",
+        "prompt": "gr_en",
+        "answer": "green",
+        "points": 1
+      }
+    ],
+    "listen_and_choose": [
+      {
+        "id": "u2_l6_listen_001",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "red",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "red",
+          "pink",
+          "orange"
+        ],
+        "answer": "red",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_listen_002",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "pink",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "pink",
+          "yellow",
+          "black"
+        ],
+        "answer": "pink",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_listen_003",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "yellow",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "yellow",
+          "orange",
+          "grey"
+        ],
+        "answer": "yellow",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_listen_004",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "orange",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "orange",
+          "black",
+          "white"
+        ],
+        "answer": "orange",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_listen_005",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "black",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "black",
+          "grey",
+          "brown"
+        ],
+        "answer": "black",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_listen_006",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "grey",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "grey",
+          "white",
+          "purple"
+        ],
+        "answer": "grey",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_listen_007",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "white",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "white",
+          "brown",
+          "blue"
+        ],
+        "answer": "white",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_listen_008",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "brown",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "brown",
+          "purple",
+          "green"
+        ],
+        "answer": "brown",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_listen_009",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "purple",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "purple",
+          "blue",
+          "red"
+        ],
+        "answer": "purple",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_listen_010",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "blue",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "blue",
+          "green",
+          "pink"
+        ],
+        "answer": "blue",
+        "points": 1
+      },
+      {
+        "id": "u2_l6_listen_011",
+        "audio": {
+          "enabled": true,
+          "mode": "tts",
+          "text_en": "green",
+          "lang": "en-GB",
+          "rate": 0.82,
+          "show_play_button": true
+        },
+        "options": [
+          "green",
+          "red",
+          "yellow"
+        ],
+        "answer": "green",
+        "points": 1
+      }
+    ]
+  },
+  "quiz": {
+    "id": "u2_l6_quiz_001",
+    "title_ar": "اختبر نفسك – Colours",
+    "question_count": 10,
+    "score_out_of": 10,
+    "passing_score": 6,
+    "randomize": true,
+    "sources": [
+      "choose_name",
+      "missing_letters",
+      "listen_and_choose"
+    ],
+    "show_corrections_after_submit": true,
+    "save_best_score": true
+  },
+  "audio_policy": {
+    "enabled": true,
+    "rule": "كل لون في قسم التعلم والاستماع يدعم زر تشغيل صوت فعّال.",
+    "fallback": "browser_tts",
+    "lang": "en-GB",
+    "allow_replay": true
+  },
+  "curriculum_guard": {
+    "allowed_colours": [
+      "red",
+      "pink",
+      "yellow",
+      "orange",
+      "black",
+      "grey",
+      "white",
+      "brown",
+      "purple",
+      "blue",
+      "green"
+    ],
+    "note_ar": "لا تُضاف ألوان خارج الألوان الأحد عشر الظاهرة في صفحة الكتاب المرفقة."
+  }
+}

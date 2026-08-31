@@ -1,0 +1,213 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "3AP",
+  "subject": "english",
+  "unit_id": "u1",
+  "lesson_id": "u1_l2",
+  "lesson_title_en": "Greetings and Farewells",
+  "games": [
+    {
+      "game_id": "u1_l2_game_001",
+      "type": "time_greeting_challenge",
+      "title_ar": "تحية الوقت",
+      "skill": "time_context",
+      "rounds": [
+        {
+          "context": "morning",
+          "options": [
+            "Good morning",
+            "Good evening",
+            "Good night"
+          ],
+          "answer": "Good morning"
+        },
+        {
+          "context": "afternoon",
+          "options": [
+            "Good afternoon",
+            "Good morning",
+            "Bye"
+          ],
+          "answer": "Good afternoon"
+        },
+        {
+          "context": "evening",
+          "options": [
+            "Good evening",
+            "Good afternoon",
+            "See you"
+          ],
+          "answer": "Good evening"
+        },
+        {
+          "context": "night",
+          "options": [
+            "Good night",
+            "Good evening",
+            "Hello"
+          ],
+          "answer": "Good night"
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l2_game_002",
+      "type": "basket_sort",
+      "title_ar": "Greeting أم Farewell؟",
+      "skill": "classification",
+      "items": [
+        "Hello",
+        "Hi",
+        "Good morning",
+        "Goodbye",
+        "Bye",
+        "See you",
+        "Good evening",
+        "Good night"
+      ],
+      "baskets": [
+        {
+          "label": "Greetings",
+          "accept": [
+            "Hello",
+            "Hi",
+            "Good morning",
+            "Good evening"
+          ]
+        },
+        {
+          "label": "Farewells",
+          "accept": [
+            "Goodbye",
+            "Bye",
+            "See you",
+            "Good night"
+          ]
+        }
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u1_l2_game_003",
+      "type": "memory_match",
+      "title_ar": "ذاكرة التحيات",
+      "skill": "meaning_and_context",
+      "pairs": [
+        {
+          "left": "morning",
+          "right": "Good morning"
+        },
+        {
+          "left": "afternoon",
+          "right": "Good afternoon"
+        },
+        {
+          "left": "evening",
+          "right": "Good evening"
+        },
+        {
+          "left": "night",
+          "right": "Good night"
+        }
+      ],
+      "shuffle": true
+    },
+    {
+      "game_id": "u1_l2_game_004",
+      "type": "listen_and_catch",
+      "title_ar": "استمع والتقط",
+      "skill": "listening",
+      "audio_required": true,
+      "allow_replay": true,
+      "rounds": [
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Hello",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "Hello",
+            "Goodbye",
+            "Good night"
+          ],
+          "answer": "Hello"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "Good afternoon",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "Good morning",
+            "Good afternoon",
+            "Good evening"
+          ],
+          "answer": "Good afternoon"
+        },
+        {
+          "audio": {
+            "enabled": true,
+            "mode": "tts",
+            "text_en": "See you",
+            "lang": "en-US",
+            "show_play_button": true
+          },
+          "options": [
+            "See you",
+            "Hi",
+            "Good evening"
+          ],
+          "answer": "See you"
+        }
+      ]
+    },
+    {
+      "game_id": "u1_l2_game_005",
+      "type": "speed_choice",
+      "title_ar": "تحدي السرعة",
+      "skill": "recognition",
+      "time_limit_seconds": 35,
+      "questions": [
+        {
+          "prompt_ar": "اختر تحية.",
+          "options": [
+            "Hello",
+            "Goodbye",
+            "See you"
+          ],
+          "answer": "Hello"
+        },
+        {
+          "prompt_ar": "اختر وداعًا.",
+          "options": [
+            "Hi",
+            "Bye",
+            "Good morning"
+          ],
+          "answer": "Bye"
+        },
+        {
+          "prompt_ar": "اختر عبارة المساء.",
+          "options": [
+            "Good evening",
+            "Good morning",
+            "Good night"
+          ],
+          "answer": "Good evening"
+        }
+      ]
+    }
+  ],
+  "game_policy": {
+    "use_only_lesson_content": true,
+    "immediate_feedback": true,
+    "shuffle": true,
+    "audio_rule": "أي لعبة استماع يجب أن تحتوي زر صوت فعّال."
+  }
+}

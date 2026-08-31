@@ -1,0 +1,102 @@
+{
+  "schema_version": "teacherat_games_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit_id": "u2",
+  "section_id": "u2_s1",
+  "lesson_id": "u2_s1_l9",
+  "lesson_order_in_section": 9,
+  "lesson_order_in_unit": 9,
+  "lesson_title_en": "I Learn to Write",
+  "games": [
+    {
+      "game_id": "u2_s1_l9_game_001",
+      "type": "sentence_builder",
+      "title_ar": "رتّب الجملة",
+      "skill": "word_order",
+      "rounds": [
+        {
+          "tokens": [
+            "Adiel",
+            "is",
+            "Omar's brother",
+            "."
+          ],
+          "answer": "Adiel is Omar's brother."
+        },
+        {
+          "tokens": [
+            "He",
+            "lives",
+            "in",
+            "Oran",
+            "."
+          ],
+          "answer": "He lives in Oran."
+        },
+        {
+          "tokens": [
+            "There",
+            "is",
+            "a mosque",
+            "."
+          ],
+          "answer": "There is a mosque."
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s1_l9_game_002",
+      "type": "fix_the_sentence",
+      "title_ar": "صحّح الكتابة",
+      "skill": "capitalization_punctuation",
+      "items": [
+        {
+          "incorrect": "haithem is my cousin he lives in constantine there is a hotel a university and an airport",
+          "correct": "Haithem is my cousin. He lives in Constantine. There is a hotel, a university and an airport."
+        }
+      ]
+    },
+    {
+      "game_id": "u2_s1_l9_game_003",
+      "type": "table_to_sentence",
+      "title_ar": "من الجدول إلى جمل",
+      "skill": "guided_writing",
+      "data": {
+        "name": "Khaled",
+        "family_relation": "Rania's cousin",
+        "hometown": "Oran",
+        "amenities": [
+          "big port",
+          "stadium",
+          "markets"
+        ]
+      }
+    },
+    {
+      "game_id": "u2_s1_l9_game_004",
+      "type": "quick_choice",
+      "title_ar": "There is أم There are؟",
+      "skill": "there_is_there_are",
+      "questions": [
+        {
+          "prompt": "___ a big port in Oran.",
+          "options": [
+            "There is",
+            "There are"
+          ],
+          "answer": "There is"
+        },
+        {
+          "prompt": "___ markets in the town.",
+          "options": [
+            "There is",
+            "There are"
+          ],
+          "answer": "There are"
+        }
+      ]
+    }
+  ]
+}

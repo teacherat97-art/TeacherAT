@@ -1,0 +1,346 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "curriculum": "Algerian Second Generation",
+  "term": 1,
+  "unit_id": "u1",
+  "unit_order": 1,
+  "unit_title_en": "Jobs, Occupations and Hobbies",
+  "unit_title_ar": "المهن والوظائف والهوايات",
+  "sequence_title_en": "Sequence One",
+  "interface_language": "ar",
+  "target_language": "en",
+  "lesson_id": "u1_l2",
+  "lesson_order": 2,
+  "lesson_title_en": "I Interact",
+  "lesson_title_ar": "أتفاعل",
+  "source": {
+    "type": "official_textbook",
+    "pages": [
+      14,
+      15
+    ]
+  },
+  "content_boundaries": {
+    "starts_at": "2 — I Interact",
+    "ends_before": "3 — I Read and Discover",
+    "note_ar": "يركز هذا الدرس على المهن وأماكن العمل والتفاعل الشفهي بالسؤال والجواب."
+  },
+  "objectives_ar": [
+    "يتعرف التلميذ على مجموعة من المهن والوظائف المرتبطة بصور الكتاب.",
+    "يربط كل مهنة بمكان العمل المناسب.",
+    "يسأل عن مهنة شخص ومكان عمله ويجيب باستعمال تراكيب صحيحة.",
+    "يستعمل What للسؤال عن المهنة وWhere للسؤال عن مكان العمل.",
+    "يفهم محادثات قصيرة عن الوظائف وأماكن العمل."
+  ],
+  "vocabulary": [
+    {
+      "id": "u1_l2_v01",
+      "word_en": "surgeon",
+      "meaning_ar": "جرّاح",
+      "workplace": "hospital",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "surgeon",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l2_v02",
+      "word_en": "barber",
+      "meaning_ar": "حلاق",
+      "workplace": "barber's shop",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "barber",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l2_v03",
+      "word_en": "builder",
+      "meaning_ar": "بنّاء",
+      "workplace": "building site",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "builder",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l2_v04",
+      "word_en": "teacher",
+      "meaning_ar": "معلم",
+      "workplace": "primary school",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "teacher",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l2_v05",
+      "word_en": "gardener",
+      "meaning_ar": "بستاني",
+      "workplace": "garden",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "gardener",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l2_v06",
+      "word_en": "doctor",
+      "meaning_ar": "طبيب",
+      "workplace": "clinic / hospital",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "doctor",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l2_v07",
+      "word_en": "mechanic",
+      "meaning_ar": "ميكانيكي",
+      "workplace": "garage",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "mechanic",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l2_v08",
+      "word_en": "engineer",
+      "meaning_ar": "مهندس",
+      "workplace": "office",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "engineer",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l2_v09",
+      "word_en": "baker",
+      "meaning_ar": "خباز",
+      "workplace": "bakery",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "baker",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l2_v10",
+      "word_en": "painter",
+      "meaning_ar": "دهّان / رسام",
+      "workplace": "varies",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "painter",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l2_v11",
+      "word_en": "potter",
+      "meaning_ar": "خزّاف",
+      "workplace": "workshop",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "potter",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l2_v12",
+      "word_en": "dentist",
+      "meaning_ar": "طبيب أسنان",
+      "workplace": "clinic",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "dentist",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    },
+    {
+      "id": "u1_l2_v13",
+      "word_en": "journalist",
+      "meaning_ar": "صحفي",
+      "workplace": "TV station",
+      "audio": {
+        "enabled": true,
+        "mode": "tts",
+        "text_en": "journalist",
+        "lang": "en-GB",
+        "rate": 0.84,
+        "show_play_button": true
+      }
+    }
+  ],
+  "structures": [
+    {
+      "en": "What's your father's job?",
+      "ar": "ما مهنة والدك؟"
+    },
+    {
+      "en": "He is a doctor.",
+      "ar": "هو طبيب."
+    },
+    {
+      "en": "Where does he work?",
+      "ar": "أين يعمل؟"
+    },
+    {
+      "en": "He works at the hospital.",
+      "ar": "هو يعمل في المستشفى."
+    },
+    {
+      "en": "What's your uncle's job?",
+      "ar": "ما مهنة عمك / خالك؟"
+    },
+    {
+      "en": "He / She is a ...",
+      "ar": "هو / هي ..."
+    },
+    {
+      "en": "He / She works at / in ...",
+      "ar": "هو / هي يعمل / تعمل في ..."
+    }
+  ],
+  "grammar_focus": [
+    {
+      "point": "question_word_what",
+      "rule_ar": "نستعمل What للسؤال عن المهنة.",
+      "example_en": "What's your father's job?"
+    },
+    {
+      "point": "question_word_where",
+      "rule_ar": "نستعمل Where للسؤال عن مكان العمل.",
+      "example_en": "Where does he work?"
+    },
+    {
+      "point": "third_person_work",
+      "rule_ar": "مع he / she نستعمل works.",
+      "example_en": "He works at the hospital."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "dlg1",
+      "turns": [
+        {
+          "speaker": "A",
+          "text_en": "What's your father's job?"
+        },
+        {
+          "speaker": "B",
+          "text_en": "He is a doctor."
+        },
+        {
+          "speaker": "A",
+          "text_en": "Where does he work?"
+        },
+        {
+          "speaker": "B",
+          "text_en": "He works at the hospital."
+        }
+      ]
+    }
+  ],
+  "activities": {
+    "identify_job_from_picture": [
+      "surgeon",
+      "barber",
+      "builder",
+      "teacher",
+      "gardener",
+      "doctor",
+      "mechanic",
+      "engineer",
+      "baker",
+      "painter",
+      "potter"
+    ],
+    "match_job_workplace": [
+      [
+        "teacher",
+        "primary school"
+      ],
+      [
+        "dentist",
+        "clinic"
+      ],
+      [
+        "barber",
+        "barber's shop"
+      ],
+      [
+        "doctor",
+        "hospital"
+      ],
+      [
+        "journalist",
+        "TV station"
+      ]
+    ],
+    "conversation_completion": [
+      {
+        "prompt": "What's your ______ job?",
+        "answers": [
+          "father's",
+          "uncle's"
+        ]
+      },
+      {
+        "prompt": "He / She is a ______.",
+        "answer_type": "job"
+      },
+      {
+        "prompt": "Where does he / she work?",
+        "answer_type": "workplace"
+      }
+    ]
+  },
+  "games_link": "games/TeacherAT_5AP_U1_L02_I_Interact_games.json"
+}

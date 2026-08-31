@@ -1,0 +1,115 @@
+{
+  "schema_version": "teacherat_tool_lesson_v1",
+  "grade_id": "5AP",
+  "subject": "english",
+  "term": 2,
+  "unit": {
+    "unit_id": "u2",
+    "unit_order": 2,
+    "title_en": "Home Town – City / Village: Amenities, Directions and Signs",
+    "title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+    "section": {
+      "section_id": "u2_s1",
+      "section_order": 1,
+      "title_en": "Amenities",
+      "title_ar": "المرافق"
+    }
+  },
+  "lesson": {
+    "lesson_id": "u2_s1_l4",
+    "lesson_order_in_section": 4,
+    "lesson_order_in_unit": 4,
+    "title_en": "I Read and Repeat",
+    "title_ar": "أقرأ وأكرر",
+    "source": {
+      "type": "official_textbook",
+      "pages": [
+        37
+      ],
+      "verified_from_uploaded_page": true
+    }
+  },
+  "objectives_ar": [
+    "يسأل التلميذ عن المرافق الموجودة في مسقط الرأس باستعمال: What is there in your hometown?",
+    "يجيب باستعمال There is و There are.",
+    "يتعرف على مفردات: university, airport, hotel, mall, bookshop, schools, mosque, shops, hospital, restaurants.",
+    "يميز بين There is للمفرد و There are للجمع.",
+    "يكمل حواراً بسيطاً عن مرافق المدينة.",
+    "يؤلف جملاً ويشارك في لعب أدوار اعتماداً على كلمات مساعدة."
+  ],
+  "core_language": {
+    "question": "What is there in your hometown?",
+    "answer_pattern_singular": "There is a/an + singular amenity.",
+    "answer_pattern_plural": "There are + plural amenities.",
+    "key_amenities": [
+      "university",
+      "airport",
+      "hotel",
+      "mall",
+      "bookshop",
+      "schools",
+      "mosque",
+      "shops",
+      "hospital",
+      "restaurants"
+    ],
+    "model_dialogue": [
+      {
+        "speaker": "A",
+        "text_en": "What is there in your hometown?"
+      },
+      {
+        "speaker": "B",
+        "text_en": "There are many amenities: a university, an airport, a hotel, and a big mall."
+      },
+      {
+        "speaker": "A",
+        "text_en": "Fantastic!"
+      }
+    ],
+    "grammar_focus": {
+      "there_is": "one singular amenity",
+      "there_are": "more than one / plural amenities",
+      "articles": [
+        "a",
+        "an"
+      ]
+    }
+  },
+  "learning_activities": [
+    {
+      "id": "u2_s1_l4_act_01",
+      "type": "picture_naming",
+      "title_en": "Write the names of the amenities",
+      "items": [
+        "airport",
+        "university",
+        "hotel",
+        "mall"
+      ]
+    },
+    {
+      "id": "u2_s1_l4_act_02",
+      "type": "dialogue_completion",
+      "title_en": "Complete the conversation",
+      "target_patterns": [
+        "What is there in your hometown?",
+        "There are many amenities: ...",
+        "Fantastic!"
+      ]
+    },
+    {
+      "id": "u2_s1_l4_act_03",
+      "type": "role_play",
+      "title_en": "Make sentences and play the roles",
+      "clues": [
+        "bookshop",
+        "schools",
+        "mosque",
+        "shops",
+        "hospital",
+        "restaurants"
+      ]
+    }
+  ]
+}

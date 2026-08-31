@@ -1,0 +1,92 @@
+{
+  "project": "TeacherAT",
+  "grade": "4AP",
+  "sequence": "Sequence Five",
+  "unit": "Unit 5",
+  "section": "Section Two",
+  "section_title": "Zoo Animals",
+  "language": "English",
+  "design_principle": "Each lesson must power both the educational tool and the educational games system.",
+  "pedagogical_rule": "Preserve the learning objectives, vocabulary, grammar, reading value and phonics value of the textbook while creating original digital activities rather than copying printed tasks verbatim.",
+  "lesson_number": 1,
+  "lesson_title": "At the Zoo",
+  "purpose": "Educational games lesson definition",
+  "learning_targets": [
+    "Understand a short conversation at the zoo.",
+    "Name common zoo animals introduced in context.",
+    "Express favourite zoo animals.",
+    "Describe simple animal appearance and ability."
+  ],
+  "allowed_vocabulary": [
+    "zoo",
+    "zebra",
+    "lion",
+    "stripes",
+    "black",
+    "white",
+    "brown",
+    "big",
+    "beautiful",
+    "fast",
+    "favourite"
+  ],
+  "allowed_language_focus": [
+    "My favourite one is the ...",
+    "I love the ...",
+    "It has ...",
+    "It is ...",
+    "It runs very fast."
+  ],
+  "model_language": [
+    "My favourite one is the zebra.",
+    "It has black and white stripes.",
+    "I love the lion.",
+    "It is big.",
+    "It has a beautiful brown colour.",
+    "It runs very fast."
+  ],
+  "games": [
+    {
+      "type": "dialogue_comprehension",
+      "title": "At the Zoo",
+      "instruction": "Read a short zoo conversation and choose the correct answers."
+    },
+    {
+      "type": "animal_description_match",
+      "title": "Who Am I?",
+      "instruction": "Match a zoo animal to a simple description."
+    },
+    {
+      "type": "favourite_sentence_builder",
+      "title": "My Favourite Animal",
+      "instruction": "Arrange word cards to build a sentence about a favourite zoo animal."
+    },
+    {
+      "type": "feature_sort",
+      "title": "Animal Features",
+      "instruction": "Sort descriptions such as stripes, colour, size and speed under the correct animal."
+    }
+  ],
+  "difficulty_levels": {
+    "easy": "picture recognition, direct matching and simple multiple choice",
+    "medium": "habitat/food matching, sentence building, true/false and demonstrative choice",
+    "hard": "short reading comprehension, fact-card completion, synonym matching and text-information extraction"
+  },
+  "generation_rules": [
+    "Stay within this lesson's learning targets and vocabulary.",
+    "Do not introduce later lessons as new content.",
+    "Use previously learned language only as support.",
+    "Create original digital activities rather than copying textbook exercises verbatim.",
+    "Keep reading passages short, self-contained and appropriate for 4AP."
+  ],
+  "constraints": [
+    "Use short, age-appropriate English suitable for 4AP pupils.",
+    "Do not introduce core vocabulary or grammar from later lessons.",
+    "Previously learned language may be reused only as support.",
+    "Every auto-marked activity must have a clear expected answer.",
+    "Provide immediate corrective feedback in the educational tool.",
+    "Keep animal content concrete, visual and child-friendly.",
+    "Reading tasks must be self-contained and understandable without the original textbook.",
+    "Do not depend on audio unless an optional audio layer is later added."
+  ]
+}
