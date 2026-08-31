@@ -16,6 +16,7 @@ import logging
 import smtplib
 import ssl
 from email.message import EmailMessage
+from dotenv import load_dotenv
 from werkzeug.utils import secure_filename
 from sqlalchemy import text, or_
 from itsdangerous import URLSafeTimedSerializer, BadSignature, SignatureExpired
@@ -39,6 +40,10 @@ from google_meet_service import (
 )
 
 app = Flask(__name__)
+BASE_DIR = Path(__file__).resolve().parent
+PROJECT_ROOT = BASE_DIR.parent
+load_dotenv(PROJECT_ROOT / ".env")
+load_dotenv()
 
 app.config["SQLALCHEMY_DATABASE_URI"] = database_uri()
 app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
@@ -58,12 +63,12 @@ app.config["SECRET_KEY"] = _secret_key
 app.config["MAX_CONTENT_LENGTH"] = int(os.getenv("MAX_UPLOAD_BYTES", str(4 * 1024 * 1024)))
 app.config["SQLALCHEMY_ENGINE_OPTIONS"] = {"pool_pre_ping": True}
 
-BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "data"
 CONFIG_DIR = BASE_DIR / "config"
 CATALOG_FILE = DATA_DIR / "catalog.json"
 SETTINGS_FILE = CONFIG_DIR / "settings.json"
 ADMIN_EMAIL_INTERNAL = os.getenv("ADMIN_EMAIL", "teacherat97@gmail.com").strip().lower()
+GEMINI_API_KEY = (os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY") or "").strip()
 
 CONTENT_SUBSCRIPTION_PRICE_DZD = 1000
 LIVE_SUBSCRIPTION_PRICE_DZD = 2000
@@ -82,6 +87,58 @@ db.init_app(app)
 configure_security(app)
 logging.basicConfig(level=os.getenv("LOG_LEVEL", "INFO"))
 logger = logging.getLogger("teacherat")
+
+
+def get_gemini_client():
+    key = (os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY") or "").strip()
+    if not key:
+        return None
+    try:
+        from google import genai
+        return genai.Client(api_key=key)
+    except Exception:
+        logger.exception("Failed to initialize Google GenAI client")
+        return None
+
+
+def enhance_lesson_builder_with_gemini(payload: Dict[str, Any]) -> Dict[str, Any]:
+    if not isinstance(payload, dict):
+        return payload
+    if not (os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")):
+        return payload
+
+    lesson_payload = payload.get("lesson") if isinstance(payload.get("lesson"), dict) else {}
+    lesson_text = (
+        lesson_payload.get("summary")
+        or lesson_payload.get("content")
+        or payload.get("lesson_text")
+        or payload.get("raw_text")
+        or ""
+    )
+    if not lesson_text:
+        return payload
+
+    client = get_gemini_client()
+    if client is None:
+        return payload
+
+    prompt = (
+        "You are helping generate a lesson in English for a TeacherAT curriculum. "
+        "Improve and structure the lesson below. Return a compact JSON object with keys: "
+        "lesson_title, objectives, vocabulary, content, activities. Keep the output valid JSON only.\n\n"
+        f"Lesson input:\n{lesson_text}"
+    )
+
+    try:
+        response = client.models.generate_content(model="gemini-2.0-flash", contents=prompt)
+        text = getattr(response, "text", None) or getattr(response, "output_text", None) or str(response)
+        payload.setdefault("lesson", {})
+        payload["lesson"]["ai_generated_summary"] = text.strip()
+        payload["lesson"]["ai_enabled"] = True
+        return payload
+    except Exception:
+        logger.exception("Gemini enrichment failed for lesson builder")
+        return payload
 
 
 def ensure_database_schema_compatibility() -> None:
