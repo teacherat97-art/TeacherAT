@@ -2536,13 +2536,21 @@ def admin_lesson_builder_save():
         return jsonify({"ok": False, "error": "بيانات الدرس غير صالحة."}), 400
 
     try:
+        print("[LessonBuilder] Incoming payload keys:", sorted(payload.keys()))
+        if isinstance(payload.get("lesson"), dict):
+            print("[LessonBuilder] lesson keys:", sorted(payload["lesson"].keys()))
+        payload = enhance_lesson_builder_with_gemini(payload)
         result = persist_lesson_builder_payload(payload)
+        print("[LessonBuilder] Save result:", result)
         if result.get("status") == "error":
+            print("[LessonBuilder] Save error payload:", repr(result))
+            print(traceback.format_exc())
             return jsonify({"ok": False, "status": "error", "error": result.get("error", "فشل حفظ الدرس."), **result}), 500
         return jsonify({"ok": True, "status": "success", "message": "تم حفظ الدرس في السيرفر مباشرة وتحديثه في المنصة.", **result})
     except Exception as exc:  # pragma: no cover - safety fallback for runtime storage errors
         logger.exception("Lesson Builder server-side save failed")
         traceback.print_exc()
+        print("[LessonBuilder] Exception details:", exc)
         return jsonify({"ok": False, "status": "error", "error": str(exc)}), 500
 
 

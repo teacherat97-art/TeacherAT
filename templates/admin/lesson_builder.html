@@ -396,6 +396,7 @@
     form.addEventListener('submit', function (event) {
       event.preventDefault();
       const payload = buildPayload();
+      console.log('[LessonBuilder] Sending payload to save:', payload);
       const csrfToken = form.querySelector('input[name="csrf_token"]').value;
       setSaveStatus('جارٍ حفظ الدرس مباشرة على السيرفر...');
 
@@ -409,14 +410,17 @@
       })
       .then(async function (response) {
         const data = await response.json().catch(function () { return {}; });
+        console.log('[LessonBuilder] Response status:', response.status, 'body:', data);
         const isSuccess = response.ok && (data.ok || data.status === 'success');
         if (!isSuccess) {
-          throw new Error(data.error || 'فشل حفظ الدرس على السيرفر.');
+          console.error('[LessonBuilder] Save failed with server response:', data);
+          throw new Error(data.error || data.message || 'فشل حفظ الدرس على السيرفر.');
         }
         updatePreview();
         setSaveStatus('تم حفظ الدرس بنجاح على السيرفر، وسيظهر فورًا في العرض داخل المنصة.');
       })
       .catch(function (error) {
+        console.error('[LessonBuilder] Save request exception:', error);
         setSaveStatus(error.message || 'حدثت مشكلة أثناء الحفظ.', true);
       });
     });
