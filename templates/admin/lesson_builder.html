@@ -34,6 +34,15 @@
     gap: 0.75rem;
     flex-wrap: wrap;
     margin-top: 1rem;
+    align-items: center;
+  }
+
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
+
+  .spinner.hidden {
+    display: none !important;
   }
 </style>
 
@@ -128,6 +137,10 @@
 
       <div class="toolbar-row">
         <button class="btn primary" type="submit">حفظ الدرس مباشرة على السيرفر</button>
+        <button class="btn ghost" type="button" id="generate-ai-btn">
+          <span class="ai-btn-text">إنشاء درس بالذكاء الاصطناعي</span>
+          <span id="ai-spinner" class="spinner hidden" style="display: inline-block; width: 14px; height: 14px; border: 2px solid rgba(255,255,255,0.5); border-top-color: #fff; border-radius: 50%; animation: spin 0.8s linear infinite; margin-right: 0.5rem; vertical-align: middle;"></span>
+        </button>
         <button class="btn ghost" type="button" id="preview-json-btn">معاينة JSON</button>
       </div>
       <p id="save-status" class="lesson-save-status" aria-live="polite" style="margin-top: 0.75rem; color: #d9d0b3; min-height: 1.5em;"></p>
@@ -163,6 +176,8 @@
     const streamField = document.getElementById('stream');
     const preview = document.getElementById('json-preview');
     const previewBtn = document.getElementById('preview-json-btn');
+    const generateAiBtn = document.getElementById('generate-ai-btn');
+    const aiSpinner = document.getElementById('ai-spinner');
     const contentInput = document.getElementById('lesson-content');
 
     function updateStreamVisibility() {
@@ -383,6 +398,59 @@
       preview.textContent = JSON.stringify(payload, null, 2);
     }
 
+    function setAiLoading(isLoading) {
+      if (!generateAiBtn || !aiSpinner) return;
+      generateAiBtn.disabled = isLoading;
+      aiSpinner.classList.toggle('hidden', !isLoading);
+      const text = generateAiBtn.querySelector('.ai-btn-text');
+      if (text) {
+        text.textContent = isLoading ? 'جارٍ إنشاء الدرس...' : 'إنشاء درس بالذكاء الاصطناعي';
+      }
+    }
+
+    function applyGeneratedLesson(data) {
+      if (!data) return;
+      if (data.lesson_title) {
+        document.getElementById('lesson_title').value = data.lesson_title;
+      }
+      if (Array.isArray(data.objectives) && data.objectives.length) {
+        const objectivesText = data.objectives.join('\n');
+        const rawText = normalizeText(contentInput.value || '') || 'عنوان: ' + (data.lesson_title || 'درس جديد') + '\n';
+        const combined = rawText + '\nأهداف:\n' + objectivesText + '\n';
+        contentInput.value = combined;
+      }
+      if (Array.isArray(data.vocabulary) && data.vocabulary.length) {
+        const vocabText = data.vocabulary.join(', ');
+        const rawText = normalizeText(contentInput.value || '');
+        if (!/مفردات|vocabulary/i.test(rawText)) {
+          contentInput.value = (rawText ? rawText + '\n' : '') + 'مفردات: ' + vocabText + '\n';
+        }
+      }
+      if (Array.isArray(data.content) && data.content.length) {
+        const contentText = data.content.join('\n\n');
+        const rawText = normalizeText(contentInput.value || '');
+        if (!/محتوى|content/i.test(rawText)) {
+          contentInput.value = (rawText ? rawText + '\n' : '') + 'محتوى:\n' + contentText + '\n';
+        }
+      }
+      if (Array.isArray(data.activities) && data.activities.length) {
+        const activityText = data.activities.map(function (item) {
+          if (item && item.type === 'quiz') {
+            return 'تمارين: ' + (item.question || 'اسأل') + '\n' + (item.options || []).map(function (opt, idx) { return (idx + 1) + '. ' + opt; }).join('\n');
+          }
+          if (item && item.type === 'matching') {
+            return 'تمارين: مطابقة بين الكلمات والمعاني.';
+          }
+          return 'تمارين: نشاط تفاعلي.';
+        }).join('\n\n');
+        const rawText = normalizeText(contentInput.value || '');
+        if (!/تمارين|exercises/i.test(rawText)) {
+          contentInput.value = (rawText ? rawText + '\n' : '') + activityText;
+        }
+      }
+      updatePreview();
+    }
+
     function setSaveStatus(message, isError) {
       const status = document.getElementById('save-status');
       if (!status) return;
@@ -393,6 +461,49 @@
     stageField.addEventListener('change', updateStreamVisibility);
     stageField.addEventListener('input', updateStreamVisibility);
     contentInput.addEventListener('input', updatePreview);
+
+    generateAiBtn.addEventListener('click', function () {
+      const payload = {
+        stage: stageField.value || 'primary',
+        grade: document.getElementById('grade').value || '3AP',
+        subject: document.getElementById('subject').value || 'english',
+        term: document.getElementById('term').value || 'term1',
+        stream: streamField.value || null,
+        unit_number: Number(document.getElementById('unit_number').value) || 1,
+        lesson_title: normalizeText(document.getElementById('lesson_title').value) || 'درس جديد',
+        notes: normalizeText(contentInput.value)
+      };
+
+      setAiLoading(true);
+      setSaveStatus('جارٍ إنشاء الدرس عبر Gemini...');
+
+      fetch('/admin/lesson-builder/generate-ai', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'X-CSRFToken': form.querySelector('input[name="csrf_token"]').value
+        },
+        body: JSON.stringify(payload)
+      })
+      .then(async function (response) {
+        const data = await response.json().catch(function () { return {}; });
+        console.log('[LessonBuilder] AI generation response:', data);
+        if (!response.ok || !(data.ok || data.status === 'success')) {
+          throw new Error(data.error || 'فشل إنشاء الدرس بالذكاء الاصطناعي.');
+        }
+        const generated = data.data || {};
+        applyGeneratedLesson(generated);
+        setSaveStatus('تم إنشاء محتوى الدرس بنجاح بواسطة Gemini.', false);
+      })
+      .catch(function (error) {
+        console.error('[LessonBuilder] AI generation failed:', error);
+        setSaveStatus(error.message || 'حدثت مشكلة أثناء إنشاء الدرس.', true);
+      })
+      .finally(function () {
+        setAiLoading(false);
+      });
+    });
+
     form.addEventListener('submit', function (event) {
       event.preventDefault();
       const payload = buildPayload();

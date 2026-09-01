@@ -141,6 +141,123 @@ def enhance_lesson_builder_with_gemini(payload: Dict[str, Any]) -> Dict[str, Any
         return payload
 
 
+def build_gemini_lesson_generation_prompt(input_data: Dict[str, Any]) -> str:
+    grade = str(input_data.get("grade") or input_data.get("grade_id") or "3AP")
+    subject = str(input_data.get("subject") or input_data.get("subject_id") or "english")
+    unit_number = input_data.get("unit_number") or 1
+    lesson_title = str(input_data.get("lesson_title") or "Lesson").strip() or "Lesson"
+    stage = str(input_data.get("stage") or "primary")
+    term = str(input_data.get("term") or "term1")
+    stream = input_data.get("stream")
+    notes = str(input_data.get("notes") or "").strip()
+
+    stream_text = f"\nالشعبة: {stream}" if stream else ""
+    notes_text = f"\nملاحظات المعلم: {notes}" if notes else ""
+
+    return (
+        "أنت معلم ومنهجي جزائري متخصص في المناهج الرسمية. "
+        "أنشئ درسًا مطابقًا للمناهج الجزائرية الرسمية للجيل الثاني 2026. "
+        "يجب أن تكون النتيجة JSON فقط، بدون markdown ولا شرح إضافي.\n\n"
+        "القواعد:\n"
+        "1) استخدم عنوان الدرس العربي أو الإنجليزي حسب الطلب.\n"
+        "2) اجعل الأهداف (objectives) قائمة من جمل قصيرة وواضحة.\n"
+        "3) اجعل المفردات (vocabulary) قائمة كلمات مناسبة للمستوى.\n"
+        "4) اجعل المحتوى (content) قائمة من فقرات قصيرة ومتماسكة.\n"
+        "5) أضف أنشطة (activities) مناسبة من نوع quiz أو matching أو comprehension حسب المستوى.\n"
+        "6) لا تستخدم أي نص خارج JSON.\n\n"
+        f"المرحلة: {stage}\n"
+        f"المستوى: {grade}\n"
+        f"المادة: {subject}\n"
+        f"الوحدة: {unit_number}\n"
+        f"الفصل: {term}{stream_text}{notes_text}\n"
+        f"عنوان الدرس المقترح: {lesson_title}\n\n"
+        "الإخراج المطلوب: {\n"
+        "  \"lesson_title\": \"...\",\n"
+        "  \"objectives\": [\"...\"],\n"
+        "  \"vocabulary\": [\"...\"],\n"
+        "  \"content\": [\"...\"],\n"
+        "  \"activities\": [{\n"
+        "    \"type\": \"quiz\",\n"
+        "    \"question\": \"...\",\n"
+        "    \"options\": [\"...\"],\n"
+        "    \"answer\": \"...\"\n"
+        "  }]\n"
+        "}\n"
+    )
+
+
+def normalize_generated_ai_lesson(raw: Any) -> Dict[str, Any]:
+    fallback = {
+        "lesson_title": "درس جديد",
+        "objectives": ["تطوير مهارات القراءة والفهم.", "تطبيق المفردات في جمل صحيحة."],
+        "vocabulary": ["lesson", "topic", "practice"],
+        "content": ["شرح الدرس بشكل واضح ومبسط."],
+        "activities": [{"type": "quiz", "question": "اختر الإجابة الصحيحة.", "options": ["الخيار الأول", "الخيار الثاني", "الخيار الثالث"], "answer": "الخيار الأول"}],
+    }
+
+    if not isinstance(raw, dict):
+        return fallback
+
+    title = str(raw.get("lesson_title") or raw.get("title") or "درس جديد").strip() or fallback["lesson_title"]
+    objectives = raw.get("objectives")
+    vocabulary = raw.get("vocabulary")
+    content = raw.get("content")
+    activities = raw.get("activities")
+
+    if not isinstance(objectives, list) or not objectives:
+        objectives = fallback["objectives"]
+    if not isinstance(vocabulary, list) or not vocabulary:
+        vocabulary = fallback["vocabulary"]
+    if not isinstance(content, list) or not content:
+        content = fallback["content"]
+    if not isinstance(activities, list) or not activities:
+        activities = fallback["activities"]
+
+    return {
+        "lesson_title": title,
+        "objectives": [str(item).strip() for item in objectives if str(item).strip()],
+        "vocabulary": [str(item).strip() for item in vocabulary if str(item).strip()],
+        "content": [str(item).strip() for item in content if str(item).strip()],
+        "activities": activities,
+    }
+
+
+def generate_lesson_with_gemini(request_data: Dict[str, Any]) -> Dict[str, Any]:
+    key = (os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY") or "").strip()
+    if not key:
+        raise RuntimeError("مفتاح Gemini غير موجود. أضف GEMINI_API_KEY إلى ملف .env قبل استخدام إنشاء الدرس بالذكاء الاصطناعي.")
+
+    try:
+        from google import genai
+        client = genai.Client(api_key=key)
+    except Exception as exc:
+        logger.exception("Gemini client initialization failed")
+        raise RuntimeError(f"فشل تهيئة عميل Gemini: {exc}") from exc
+
+    prompt = build_gemini_lesson_generation_prompt(request_data)
+    try:
+        response = client.models.generate_content(
+            model="gemini-2.0-flash",
+            contents=prompt,
+            config={"response_mime_type": "application/json"},
+        )
+        text = getattr(response, "text", None) or getattr(response, "output_text", None) or str(response)
+        cleaned = text.strip()
+        if cleaned.startswith("```"):
+            cleaned = cleaned.strip("` ")
+            if cleaned.lower().startswith("json"):
+                cleaned = cleaned[4:].strip()
+        payload = json.loads(cleaned)
+        result = normalize_generated_ai_lesson(payload)
+        return result
+    except json.JSONDecodeError:
+        logger.exception("Gemini lesson generation returned invalid JSON")
+        raise RuntimeError("استجاب النموذج بتنسيق JSON غير صالح. حاول مرة أخرى.")
+    except Exception as exc:
+        logger.exception("Gemini lesson generation request failed")
+        raise RuntimeError(f"فشل إنشاء الدرس عبر Gemini: {exc}") from exc
+
+
 def ensure_database_schema_compatibility() -> None:
     """Backfill missing columns in pre-existing SQLite databases.
 
@@ -2551,6 +2668,25 @@ def admin_lesson_builder_save():
         logger.exception("Lesson Builder server-side save failed")
         traceback.print_exc()
         print("[LessonBuilder] Exception details:", exc)
+        return jsonify({"ok": False, "status": "error", "error": str(exc)}), 500
+
+
+@app.route("/admin/lesson-builder/generate-ai", methods=["POST"])
+@login_required
+def admin_lesson_builder_generate_ai():
+    if not admin_required():
+        return jsonify({"ok": False, "error": "هذه الصفحة خاصة بالمدير فقط."}), 403
+
+    payload = request.get_json(silent=True) or {}
+    if not isinstance(payload, dict):
+        return jsonify({"ok": False, "error": "بيانات الدرس غير صالحة."}), 400
+
+    try:
+        ai_result = generate_lesson_with_gemini(payload)
+        return jsonify({"ok": True, "status": "success", "data": ai_result})
+    except Exception as exc:
+        logger.exception("Gemini lesson generation failed")
+        traceback.print_exc()
         return jsonify({"ok": False, "status": "error", "error": str(exc)}), 500
 
 
