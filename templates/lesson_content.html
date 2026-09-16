@@ -9,6 +9,54 @@
 </style>
 <section class="page-hero"><div><div class="lc-meta"><span class="lesson-label">{{ cur.level }}</span><span class="lesson-label">{{ ('Sequence' if cur.level.endswith('MS') else 'Unit') }} {{ cur.sequence_or_unit.order }}</span>{% if cur.section and (cur.section.title_ar or cur.section.title_en) %}<span class="lesson-label">{{ cur.section.title_ar or cur.section.title_en }}</span>{% endif %}</div><h1>{{ lesson.title_ar or lesson.title }}</h1>{% if lesson.title and lesson.title_ar %}<p dir="ltr" class="lc-speak" data-speak="{{ lesson.title }}">{{ lesson.title }} 🔊</p>{% endif %}</div></section>
 <section class="section"><div class="lc-shell">
+{% if lesson_content.student_notebook %}
+  <div class="panel">
+    <h2>{{ lesson_content.student_notebook.title or 'درس في كراسة التلميذ' }}</h2>
+    {% if lesson_content.student_notebook.format %}<p><strong>الصيغة:</strong> {{ lesson_content.student_notebook.format }}</p>{% endif %}
+    {% set nb = lesson_content.student_notebook.detailed_explanation %}
+    {% if nb and nb.sections %}
+      {% for s in nb.sections %}
+        <div class="language-line">
+          <h3>{{ s.heading }}</h3>
+          {% if s.text %}<p>{{ s.text }}</p>{% endif %}
+          {% if s.items %}
+            <ul>
+              {% for item in s.items %}<li>{{ item }}</li>{% endfor %}
+            </ul>
+          {% endif %}
+        </div>
+      {% endfor %}
+    {% endif %}
+    {% if lesson_content.student_notebook.tasks %}
+      <h3>المهام</h3>
+      {% for task in lesson_content.student_notebook.tasks %}
+        <div class="lc-practice-card">
+          <strong>{{ task.task_id }}: {{ task.title }}</strong>
+          {% if task.instructions %}<p>{{ task.instructions }}</p>{% endif %}
+          {% if task.items %}
+            <ol>
+              {% for item in task.items %}
+                <li>
+                  <p>{{ item.question }}</p>
+                  {% if item.options %}
+                    <ul>
+                      {% for option in item.options %}<li>{{ option }}</li>{% endfor %}
+                    </ul>
+                  {% endif %}
+                  {% if item.answer %}<small>الإجابة: {{ item.answer }}</small>{% endif %}
+                </li>
+              {% endfor %}
+            </ol>
+          {% elif task.examples %}
+            <ul>
+              {% for example in task.examples %}<li>{{ example }}</li>{% endfor %}
+            </ul>
+          {% endif %}
+        </div>
+      {% endfor %}
+    {% endif %}
+  </div>
+{% endif %}
 {% if lesson_content.objectives %}<div class="panel"><h2>أهداف الدرس</h2>{% for x in lesson_content.objectives %}<div class="language-line"><p>{{ x }}</p></div>{% endfor %}</div>{% endif %}
 {% for b in lesson_content.content_blocks or [] %}
   {% if b.type == 'introduction' %}<div class="panel"><h2>{{ b.title_ar or b.title_en }}</h2>{% if b.text_ar %}<p>{{ b.text_ar }}</p>{% endif %}{% if b.text_en %}<p dir="ltr" class="lc-speak" data-speak="{{ b.text_en }}">{{ b.text_en }} 🔊</p>{% endif %}</div>

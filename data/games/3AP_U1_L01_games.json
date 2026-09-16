@@ -1,0 +1,67 @@
+{
+  "lesson_id": "3AP_U1_L01",
+  "lesson_title": "أهلاً بالعالم المدرسي",
+  "level": "السنة الثالثة ابتدائي",
+  "subject": "اللغة الإنجليزية",
+  "game_type": "mixed_activities",
+  "games": [
+    {
+      "game_id": "3AP_U1_L01_mcq_1",
+      "type": "multiple_choice",
+      "question": "What do you say when you meet your teacher in the morning?",
+      "options": [
+        "Good night",
+        "Good morning",
+        "Bye",
+        "See you later"
+      ],
+      "correct_answer": "Good morning",
+      "explanation": "عند اللقاء في الصباح نستخدم Good morning."
+    },
+    {
+      "game_id": "3AP_U1_L01_mcq_2",
+      "type": "multiple_choice",
+      "question": "Which sentence is correct for introducing yourself?",
+      "options": [
+        "My name is Sara.",
+        "I am in the book.",
+        "This is a desk.",
+        "Good night."
+      ],
+      "correct_answer": "My name is Sara.",
+      "explanation": "تُستخدم جملة My name is ... لتقديم النفس."
+    },
+    {
+      "game_id": "3AP_U1_L01_matching_1",
+      "type": "matching",
+      "pairs": [
+        {"left": "hello", "right": "مرحباً"},
+        {"left": "school", "right": "مدرسة"},
+        {"left": "teacher", "right": "معلم/معلمة"},
+        {"left": "book", "right": "كتاب"},
+        {"left": "pencil", "right": "قلم رصاص"}
+      ]
+    },
+    {
+      "game_id": "3AP_U1_L01_order_1",
+      "type": "sentence_order",
+      "prompt": "رتب الجملة الصحيحة:",
+      "tokens": [
+        "My",
+        "name",
+        "is",
+        "Nadia",
+        "."
+      ],
+      "correct_answer": "My name is Nadia.",
+      "explanation": "الجملة الصحيحة للتعريف بالنفس هي My name is Nadia."
+    },
+    {
+      "game_id": "3AP_U1_L01_true_false_1",
+      "type": "true_false",
+      "statement": "The classroom is a place where students learn.",
+      "correct_answer": true,
+      "explanation": "الصف الدراسي هو مكان التعلم داخل المدرسة."
+    }
+  ]
+}

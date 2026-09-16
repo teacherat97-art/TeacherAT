@@ -1,0 +1,30 @@
+{
+  "lesson_id": "3AP_U1_L01",
+  "tool_name": "أداة ترتيب البطاقات المدرسية",
+  "tool_type": "classification_and_ordering",
+  "subject": "اللغة الإنجليزية",
+  "level": "السنة الثالثة ابتدائي",
+  "description": "أداة تفاعلية تساعد التلميذ على تصنيف المفردات المرتبطة بالمدرسة وتوظيفها في جمل قصيرة مناسبة للحياة اليومية داخل المدرسة.",
+  "learning_goal": "أن يتعرّف التلميذ على المفردات الأساسية للمدرسة، ويستعملها في كلامه اليومي مع التحية والتعريف بالنفس.",
+  "activity_steps": [
+    "1. يقرأ التلميذ البطاقة الأولى ويحدد إذا كانت الكلمة مرتبطة بالمدرسة أم بالتحية أم بالتعريف بالنفس.",
+    "2. يضع كل كلمة في الفئة المناسبة: greetings, self-introduction, school objects.",
+    "3. يختار جملة مناسبة لكل بطاقة من خلال الربط بين الصورة أو الكلمة والجملة الصحيحة.",
+    "4. يكرر الجمل بصوتٍ عالٍ مع المعلم أو بصوتِه الخاص لتثبيت النطق.",
+    "5. يختبر نفسه بنشاط سريع يطلب من التلميذ تكوين ثلاث جمل بسيطة من الكلمات المختارة."
+  ],
+  "cards": [
+    {"id": "card_1", "word": "hello", "category": "greetings", "sentence": "Hello! I am Sara."},
+    {"id": "card_2", "word": "good morning", "category": "greetings", "sentence": "Good morning, teacher!"},
+    {"id": "card_3", "word": "my name is", "category": "self_introduction", "sentence": "My name is Yasmine."},
+    {"id": "card_4", "word": "school", "category": "school", "sentence": "I go to school."},
+    {"id": "card_5", "word": "teacher", "category": "school", "sentence": "The teacher is kind."},
+    {"id": "card_6", "word": "book", "category": "school", "sentence": "This is my book."},
+    {"id": "card_7", "word": "desk", "category": "school", "sentence": "The desk is near the window."},
+    {"id": "card_8", "word": "friend", "category": "school", "sentence": "My friend is in the classroom."}
+  ],
+  "output_requirements": {
+    "success_criterion": "يُنجز التلميذ الترتيب الصحيح لكل بطاقة مع بناء جمل قصيرة صحيحة لغوياً.",
+    "teacher_observation": "يُلاحظ المعلم قدرة التلميذ على التمييز بين عبارات التحية والتعريف بالنفس ومفردات المدرسة في السياق الصحيح."
+  }
+}
