@@ -17,6 +17,7 @@
     <nav class="nav" id="main-navigation">
       <a href="{{ url_for('home') }}">الرئيسية</a>
       <a href="{{ url_for('tool') }}">الأداة التعليمية</a>
+      <a href="{{ url_for('teacher_at') }}">كراسة الدروس TeacherAT</a>
       {% if current_user.is_authenticated and current_user.role in ["admin","teacher"] %}<a href="{{ url_for('courses') }}">الدروس والدورات</a>{% endif %}
       <a href="{{ url_for('free_lessons') }}">تجارب مجانية</a>
       <a href="{{ url_for('educational_games') }}">الألعاب التعليمية</a>
@@ -50,7 +51,7 @@
     </nav>
   </header>
   <main>{% block content %}{% endblock %}</main>
-  <a class="whatsapp-float" href="https://wa.me/213559462344" target="_blank" aria-label="WhatsApp">واتساب</a>
+  <aside class="whatsapp-float" aria-label="التواصل عبر واتساب"><a href="https://wa.me/213559462344" target="_blank" rel="noopener">واتساب</a></aside>
   <footer class="footer">
     <div><strong>TeacherAT</strong><p>{{ settings.app.slogan }}</p></div>
     <div><span>للتواصل:</span> <a href="mailto:Abdelbassetbachiri@gmail.com">Abdelbassetbachiri@gmail.com</a></div>

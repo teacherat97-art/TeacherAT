@@ -1,0 +1,382 @@
+{% extends "base.html" %}
+{% set title = "كراسة الدروس TeacherAT | إصدارات Windows" %}
+{% set student_default = teacher_at_student_releases[0] %}
+{% set teacher_default = teacher_at_teacher_releases[0] %}
+
+{% block content %}
+<div class="teacher-at-page" data-teacher-at data-student-key="{{ student_default.key }}" data-teacher-key="{{ teacher_default.key }}">
+  <section class="ta-hero" aria-labelledby="teacher-at-title">
+    <div class="ta-hero-copy">
+      <span class="ta-eyebrow">كراسة الإنجليزية التفاعلية · Windows</span>
+      <h1 id="teacher-at-title">كراسة الدروس <span>TeacherAT</span></h1>
+      <p class="ta-hero-subtitle">كراسة اللغة الإنجليزية التفاعلية للكمبيوتر</p>
+      <p class="ta-hero-description">
+        دروس + نطق + ترجمة + تدريبات + حلول + أدوات تعليمية + إمكانية الطباعة حسب إمكانات الإصدار.
+        اختر النسخة المناسبة لمستواك أو لاستخدامك كأستاذ على نظام Windows.
+      </p>
+
+      <fieldset class="ta-edition-switcher" aria-describedby="ta-edition-help">
+        <legend>اختر نوع النسخة</legend>
+        <label class="ta-edition-option is-selected" data-ta-edition-label>
+          <input type="radio" name="teacher-at-audience" value="student" checked data-ta-edition>
+          <span>
+            <strong>نسخة التلميذ</strong>
+            <small>للدروس والتمارين والمتابعة الفردية</small>
+          </span>
+        </label>
+        <label class="ta-edition-option" data-ta-edition-label>
+          <input type="radio" name="teacher-at-audience" value="teacher" data-ta-edition>
+          <span>
+            <strong>نسخة الأستاذ</strong>
+            <small>للاستخدام التعليمي مع مستويات القسم</small>
+          </span>
+        </label>
+      </fieldset>
+      <p class="ta-helper-text" id="ta-edition-help">يمكنك تغيير الاختيار في أي وقت لعرض ملف التثبيت المناسب.</p>
+
+      <div class="ta-hero-actions">
+        <a class="btn primary" data-ta-hero-download href="{{ student_default.download_url }}" data-student-url="{{ student_default.download_url }}" data-teacher-url="{{ teacher_default.download_url }}" target="_blank" rel="noopener">
+          تحميل النسخة المناسبة
+        </a>
+        <a class="btn ghost" href="#ta-downloads">اكتشف الإصدارات</a>
+        <a class="btn ghost" href="#ta-pricing">الأسعار</a>
+        <a class="btn ghost" href="#ta-activation">طريقة التفعيل</a>
+      </div>
+    </div>
+
+    <div class="ta-manifest panel" data-ta-manifest aria-live="polite">
+      <div class="ta-manifest-heading">
+        <span class="ta-manifest-icon" aria-hidden="true">⌄</span>
+        <span>Windows download</span>
+      </div>
+      <div class="ta-manifest-main">
+        <span class="ta-manifest-kicker">الإصدار المختار</span>
+        <h2 data-ta-value="label"
+            data-student-value="{{ student_default.label_ar }}"
+            data-teacher-value="{{ teacher_default.label_ar }}">{{ student_default.label_ar }}</h2>
+        <p data-ta-value="description"
+           data-student-value="{{ student_default.description }}"
+           data-teacher-value="{{ teacher_default.description }}">{{ student_default.description }}</p>
+      </div>
+      <dl class="ta-manifest-meta">
+        <div>
+          <dt>الملف</dt>
+          <dd dir="ltr" data-ta-value="filename"
+              data-student-value="{{ student_default.filename }}"
+              data-teacher-value="{{ teacher_default.filename }}">{{ student_default.filename }}</dd>
+        </div>
+        <div>
+          <dt>الإصدار</dt>
+          <dd dir="ltr" data-ta-value="version"
+              data-student-value="{{ student_default.version }}"
+              data-teacher-value="{{ teacher_default.version }}">{{ student_default.version }}</dd>
+        </div>
+        <div>
+          <dt>النوع</dt>
+          <dd dir="ltr">EXE</dd>
+        </div>
+        <div>
+          <dt>الحجم</dt>
+          <dd dir="ltr" data-ta-value="size"
+              data-student-value="{{ student_default.file_size }}"
+              data-teacher-value="{{ teacher_default.file_size }}">{{ student_default.file_size }}</dd>
+        </div>
+      </dl>
+      <details class="ta-requirements">
+        <summary>متطلبات التشغيل والملاحظات</summary>
+        <p>التثبيت مخصص لأجهزة Windows. يحتاج التفعيل إلى Machine ID وإثبات الدفع.</p>
+      </details>
+      <a class="btn primary ta-manifest-download" data-ta-manifest-download href="{{ student_default.download_url }}" data-student-url="{{ student_default.download_url }}" data-teacher-url="{{ teacher_default.download_url }}" target="_blank" rel="noopener">تحميل البرنامج</a>
+      <a class="ta-text-link" href="#ta-downloads">عرض تفاصيل الإصدارات</a>
+      <span class="ta-manifest-tab" data-ta-value="tab"
+            data-student-value="Student edition"
+            data-teacher-value="Teacher edition">Student edition</span>
+    </div>
+  </section>
+
+  <nav class="ta-anchor-index" aria-label="أقسام كراسة الدروس">
+    <a href="#ta-downloads">التنزيل</a>
+    <span aria-hidden="true">·</span>
+    <a href="#ta-features">محتوى الدفتر</a>
+    <span aria-hidden="true">·</span>
+    <a href="#ta-activation">التفعيل والدفع</a>
+    <span aria-hidden="true">·</span>
+    <a href="#ta-guidance">متابعة التلميذ</a>
+  </nav>
+
+  <section class="ta-section ta-features-section" id="ta-features" aria-labelledby="ta-features-title">
+    <div class="ta-section-heading">
+      <span class="ta-eyebrow">داخل الكراسة</span>
+      <h2 id="ta-features-title">ماذا تقدم كراسة الدروس TeacherAT؟</h2>
+      <p>محتوى تعليمي واضح للغة الإنجليزية، مع إبقاء كل ميزة مرتبطة بإمكانات الإصدار الفعلية.</p>
+    </div>
+    <div class="ta-feature-grid">
+      {% for feature in teacher_at_features %}
+      <article class="ta-feature-card">
+        <span class="ta-feature-number" aria-hidden="true">{{ "%02d"|format(loop.index) }}</span>
+        <h3>{{ feature.title }}</h3>
+        <p>{{ feature.description }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="ta-section ta-workflow-section" aria-labelledby="ta-workflow-title">
+    <div class="ta-section-heading">
+      <span class="ta-eyebrow">طريقة التعلم</span>
+      <h2 id="ta-workflow-title">من الدرس إلى التطبيق</h2>
+      <p>درس واضح، تدريب مباشر، ثم خطوة تالية ظاهرة للتلميذ.</p>
+    </div>
+    <ol class="ta-workflow-list">
+      {% for item in teacher_at_workflow %}
+      <li class="ta-workflow-item{% if loop.index is even %} ta-workflow-item-offset{% endif %}">
+        <span class="card-number" aria-hidden="true">{{ loop.index }}</span>
+        <div>
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.description }}</p>
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+
+  <section class="ta-section" id="ta-downloads" aria-labelledby="ta-downloads-title">
+    <div class="ta-section-heading">
+      <span class="ta-eyebrow">اختيار الملف</span>
+      <h2 id="ta-downloads-title">إصدارات Windows والتنزيل المباشر</h2>
+      <p>اختر الإصدار المطابق لاستخدامك ومستواك. جميع الأزرار التالية تقود إلى ملفات الإصدار الرسمية.</p>
+    </div>
+
+    <div class="ta-release-group">
+      <div class="ta-subsection-heading">
+        <h3>إصدارات الأساتذة</h3>
+        <span class="lesson-label">نسختان للقسم</span>
+      </div>
+      <div class="ta-release-grid ta-release-grid-teachers">
+        {% for release in teacher_at_teacher_releases %}
+        <article class="ta-release-card" data-release-key="{{ release.key }}">
+          <div class="ta-release-card-top">
+            <span class="ta-release-audience">نسخة الأستاذ</span>
+            <span class="ta-release-version" dir="ltr">{{ release.version }}</span>
+          </div>
+          <h4>{{ release.label_ar }}</h4>
+          <p>{{ release.description }}</p>
+          <dl class="ta-release-meta">
+            <div><dt>المستويات</dt><dd dir="ltr">{{ release.grade_codes|join(" / ") }}</dd></div>
+            <div><dt>نوع الملف</dt><dd dir="ltr">{{ release.file_type }}</dd></div>
+            <div><dt>الحجم</dt><dd dir="ltr">{{ release.file_size }}</dd></div>
+          </dl>
+          <a class="btn primary" href="{{ release.download_url }}" target="_blank" rel="noopener">تحميل البرنامج</a>
+          <code dir="ltr">{{ release.filename }}</code>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+
+    <div class="ta-release-group">
+      <div class="ta-subsection-heading">
+        <h3>إصدارات التلاميذ · الطور الابتدائي</h3>
+        <span class="lesson-label">3AP · 4AP · 5AP</span>
+      </div>
+      <div class="ta-release-grid">
+        {% for release in teacher_at_primary_releases %}
+        <article class="ta-release-card" data-release-key="{{ release.key }}">
+          <div class="ta-release-card-top">
+            <span class="ta-release-audience">نسخة التلميذ</span>
+            <span class="ta-release-version" dir="ltr">{{ release.grade_codes[0] }}</span>
+          </div>
+          <h4>{{ release.label_ar }}</h4>
+          <p>{{ release.description }}</p>
+          <dl class="ta-release-meta">
+            <div><dt>المستوى</dt><dd dir="ltr">{{ release.grade_codes[0] }}</dd></div>
+            <div><dt>نوع الملف</dt><dd dir="ltr">{{ release.file_type }}</dd></div>
+            <div><dt>الحجم</dt><dd dir="ltr">{{ release.file_size }}</dd></div>
+          </dl>
+          <a class="btn primary" href="{{ release.download_url }}" target="_blank" rel="noopener">تحميل البرنامج</a>
+          <code dir="ltr">{{ release.filename }}</code>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+
+    <div class="ta-release-group">
+      <div class="ta-subsection-heading">
+        <h3>إصدارات التلاميذ · الطور المتوسط</h3>
+        <span class="lesson-label">1AM · 2AM · 3AM · 4AM</span>
+      </div>
+      <div class="ta-release-grid">
+        {% for release in teacher_at_middle_releases %}
+        <article class="ta-release-card" data-release-key="{{ release.key }}">
+          <div class="ta-release-card-top">
+            <span class="ta-release-audience">نسخة التلميذ</span>
+            <span class="ta-release-version" dir="ltr">{{ release.grade_codes[0] }}</span>
+          </div>
+          <h4>{{ release.label_ar }}</h4>
+          <p>{{ release.description }}</p>
+          <dl class="ta-release-meta">
+            <div><dt>المستوى</dt><dd dir="ltr">{{ release.grade_codes[0] }}</dd></div>
+            <div><dt>نوع الملف</dt><dd dir="ltr">{{ release.file_type }}</dd></div>
+            <div><dt>الحجم</dt><dd dir="ltr">{{ release.file_size }}</dd></div>
+          </dl>
+          <a class="btn primary" href="{{ release.download_url }}" target="_blank" rel="noopener">تحميل البرنامج</a>
+          <code dir="ltr">{{ release.filename }}</code>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="ta-section ta-pricing-section" id="ta-pricing" aria-labelledby="ta-pricing-title">
+    <div class="ta-section-heading">
+      <span class="ta-eyebrow">خيارات التفعيل</span>
+      <h2 id="ta-pricing-title">الأسعار ومدة التفعيل</h2>
+      <p>التفعيل ليس مدى الحياة؛ يرتبط بالمدة التي يتم اختيارها عند طلب الترخيص.</p>
+    </div>
+    <div class="ta-pricing-grid">
+      <article class="ta-price-card ta-price-card-featured">
+        <div class="ta-price-card-heading">
+          <span class="ta-release-audience">للطلاب</span>
+          <h3>Student Editions</h3>
+          <p>لإصدارات 3AP و4AP و5AP و1AM و2AM و3AM و4AM.</p>
+        </div>
+        <div class="ta-price-list">
+          {% for plan in teacher_at_pricing.student %}
+          <div class="ta-price-row">
+            <span>{{ plan.duration }}</span>
+            <strong>{{ "{:,.0f}".format(plan.price_dzd) }} دج</strong>
+            {% if plan.previous_price_dzd %}<del>{{ "{:,.0f}".format(plan.previous_price_dzd) }} دج</del>{% endif %}
+          </div>
+          {% endfor %}
+        </div>
+      </article>
+      <article class="ta-price-card">
+        <div class="ta-price-card-heading">
+          <span class="ta-release-audience">للأساتذة</span>
+          <h3>Teacher Editions</h3>
+          <p>إصدار Primary Teacher أو Middle Teacher حسب المستويات التي تدرّسها.</p>
+        </div>
+        <div class="ta-price-list">
+          {% for plan in teacher_at_pricing.teacher %}
+          <div class="ta-price-row">
+            <span>{{ plan.duration }}</span>
+            <strong>{{ "{:,.0f}".format(plan.price_dzd) }} دج</strong>
+            {% if plan.previous_price_dzd %}<del>{{ "{:,.0f}".format(plan.previous_price_dzd) }} دج</del>{% endif %}
+          </div>
+          {% endfor %}
+        </div>
+      </article>
+    </div>
+    <div class="ta-duration-alert" role="note">
+      <strong>تنبيه مهم:</strong>
+      التفعيل ليس مدى الحياة. التفعيل مرتبط بالمدة التي تم اختيارها: 90 يومًا أو 180 يومًا أو 12 شهرًا.
+    </div>
+  </section>
+
+  <section class="ta-section ta-activation-section" id="ta-activation" aria-labelledby="ta-activation-title">
+    <div class="ta-section-heading">
+      <span class="ta-eyebrow">من التنزيل إلى التشغيل</span>
+      <h2 id="ta-activation-title">طريقة التفعيل والدفع — 4 خطوات</h2>
+      <p>احتفظ بمعلومات جهازك وأرسلها مع إثبات الدفع حتى يمكن متابعة طلب التفعيل.</p>
+    </div>
+    <div class="ta-activation-layout">
+      <div class="ta-steps-panel panel">
+        <ol class="ta-steps-list">
+          <li>
+            <span class="card-number" aria-hidden="true">1</span>
+            <div><h3>تحميل وتثبيت</h3><p>حمّل وثبّت النسخة المناسبة على Windows.</p></div>
+          </li>
+          <li>
+            <span class="card-number" aria-hidden="true">2</span>
+            <div><h3>نسخ Machine ID</h3><p>شغّل البرنامج وانسخ <span dir="ltr">Machine ID</span> الخاص بالجهاز.</p></div>
+          </li>
+          <li>
+            <span class="card-number" aria-hidden="true">3</span>
+            <div><h3>الدفع عبر بريدي موب</h3><p>أرسل المبلغ حسب المدة المختارة إلى المستفيد الموضح في لوحة الدفع.</p></div>
+          </li>
+          <li>
+            <span class="card-number" aria-hidden="true">4</span>
+            <div><h3>إرسال المعلومات</h3><p>أرسل إثبات الدفع وMachine ID واسم العميل والنسخة المطلوبة عبر WhatsApp.</p></div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="ta-payment-card panel" aria-labelledby="ta-payment-title">
+        <span class="ta-payment-mark" aria-hidden="true">RIP</span>
+        <h3 id="ta-payment-title">بيانات الدفع والتواصل</h3>
+        <dl class="ta-payment-details">
+          <div><dt>المستفيد</dt><dd>{{ TEACHERAT_BENEFICIARY }}</dd></div>
+          <div><dt>RIP</dt><dd class="ta-rip-value" dir="ltr">{{ TEACHERAT_RIP }}</dd></div>
+        </dl>
+        <button class="btn ghost ta-copy-rip" type="button" data-copy-rip="{{ TEACHERAT_RIP }}" aria-describedby="ta-copy-status">نسخ RIP</button>
+        <p class="ta-copy-status" id="ta-copy-status" role="status" aria-live="polite"></p>
+        <p class="ta-payment-note">أرسل إثبات الدفع، Machine ID، اسم العميل، والنسخة المطلوبة حتى تتم مراجعة الطلب.</p>
+        <a class="btn primary" data-ta-whatsapp href="{{ teacher_at_whatsapp_url(edition_key=student_default.key, grade_code=student_default.grade_codes[0]) }}" data-student-whatsapp="{{ teacher_at_whatsapp_url(edition_key=student_default.key, grade_code=student_default.grade_codes[0]) }}" data-teacher-whatsapp="{{ teacher_at_whatsapp_url(edition_key=teacher_default.key, grade_code=teacher_default.grade_codes[0]) }}" target="_blank" rel="noopener">إرسال عبر WhatsApp برسالة جاهزة</a>
+        <a class="ta-text-link" href="{{ url_for('payment_terms') }}">عرض شروط الدفع والاشتراك</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="ta-section ta-guidance-section" id="ta-guidance" aria-labelledby="ta-guidance-title">
+    <div class="ta-section-heading">
+      <span class="ta-eyebrow">توجيه حسب الحساب</span>
+      <h2 id="ta-guidance-title">متابعة التلميذ</h2>
+      <p>التوصية هنا مبنية على المستوى الدراسي المسجل، وليست بديلًا عن لوحة الحساب.</p>
+    </div>
+    <div class="ta-guidance-card panel">
+      {% if current_user.is_authenticated and current_user.role == "student" %}
+        {% if teacher_at_student_release %}
+        <div class="ta-guidance-primary">
+          <span class="ta-guidance-label">ابدأ من إصدار مستواك</span>
+          <h3>مرحبًا {{ current_user.student_profile.full_name }} 👋</h3>
+          <p>حمّل كراسة اللغة الإنجليزية التفاعلية الخاصة بمستواك <span dir="ltr">({{ teacher_at_student_grade_code }})</span>.</p>
+          <a class="btn primary" href="{{ teacher_at_student_release.download_url }}" target="_blank" rel="noopener">تحميل كراسة {{ teacher_at_student_grade_code }}</a>
+        </div>
+        <dl class="ta-guidance-meta">
+          <div><dt>المستوى</dt><dd dir="ltr">{{ teacher_at_student_grade_code }}</dd></div>
+          <div><dt>الإصدار</dt><dd>{{ teacher_at_student_release.label_ar }}</dd></div>
+          <div><dt>النوع</dt><dd dir="ltr">{{ teacher_at_student_release.file_type }}</dd></div>
+        </dl>
+        {% else %}
+        <div class="ta-guidance-primary">
+          <span class="ta-guidance-label">المستوى غير معروف</span>
+          <h3>اختر الإصدار المناسب من الكراسة</h3>
+          <p>لم نتمكن من مطابقة المستوى المسجل بإصدار طلابي محدد.</p>
+          <a class="btn primary" href="{{ url_for('teacher_at') }}#ta-downloads">عرض جميع الإصدارات</a>
+        </div>
+        {% endif %}
+      {% elif current_user.is_authenticated and current_user.role == "teacher" %}
+        <div class="ta-guidance-primary">
+          <span class="ta-guidance-label">للاستخدام التعليمي</span>
+          <h3>اختر إصدار الأستاذ المناسب للمستويات التي تدرّسها.</h3>
+          <p>تتوفر نسخة Primary Teacher وMiddle Teacher ضمن قسم التنزيلات.</p>
+          <a class="btn primary" href="#ta-downloads">عرض إصدارات الأساتذة</a>
+        </div>
+        <div class="ta-guidance-side">
+          <span>متابعة التلاميذ</span>
+          <p>لإدارة الدروس والدورات المعيّنة، انتقل إلى لوحة الأستاذ.</p>
+          <a class="ta-text-link" href="{{ url_for('teacher_dashboard') }}">فتح لوحة الأستاذ</a>
+        </div>
+      {% else %}
+        <div class="ta-guidance-primary">
+          <span class="ta-guidance-label">للبداية</span>
+          <h3>اختر إصدار التلميذ حسب مستواه.</h3>
+          <p>يمكنك تصفح الإصدارات الآن، ثم تسجيل الدخول لحفظ متابعة حسابك.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#ta-downloads">عرض إصدارات التلاميذ</a>
+            <a class="btn ghost" href="{{ url_for('login') }}">تسجيل الدخول</a>
+          </div>
+        </div>
+      {% endif %}
+    </div>
+  </section>
+
+  <section class="ta-final-cta" aria-label="الخطوة التالية">
+    <div>
+      <span class="ta-eyebrow">TeacherAT Windows</span>
+      <h2>اختر النسخة المناسبة وابدأ من مستواك.</h2>
+      <p>التنزيل مباشر، وبيانات التفعيل موضحة في هذه الصفحة خطوة بخطوة.</p>
+    </div>
+    <a class="btn primary" href="#ta-downloads">تحميل النسخة المناسبة</a>
+  </section>
+</div>
+{% endblock %}

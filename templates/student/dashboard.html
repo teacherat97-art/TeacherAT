@@ -1,6 +1,18 @@
 {% extends "base.html" %}{% set title = "لوحة التلميذ" %}{% block content %}
 <section class="page-hero"><div><h1>لوحة التلميذ</h1><p>مرحبًا {{ student.full_name }} — {{ grade_display_name(student.grade) }}</p></div></section>
 <section class="section">
+<div class="panel ta-student-dashboard-card">
+  <span class="ta-eyebrow">كراسة الدروس TeacherAT</span>
+  {% if teacher_at_student_release %}
+    <h2>مرحبًا {{ student.full_name }} 👋</h2>
+    <p>حمّل كراسة اللغة الإنجليزية التفاعلية الخاصة بمستواك <span dir="ltr">({{ teacher_at_student_grade_code }})</span>.</p>
+    <a class="btn primary" href="{{ teacher_at_student_release.download_url }}" target="_blank" rel="noopener">تحميل كراسة {{ teacher_at_student_grade_code }}</a>
+  {% else %}
+    <h2>اختر كراسة اللغة الإنجليزية المناسبة</h2>
+    <p>لم يتم التعرف على مستوى مطابق لإصدار طلابي محدد.</p>
+    <a class="btn primary" href="{{ url_for('teacher_at') }}#ta-downloads">عرض جميع الإصدارات</a>
+  {% endif %}
+</div>
 <div class="panel"><h2>الأدوات التعليمية والألعاب</h2><p><strong>الاشتراك:</strong> 1000 دج / 31 يومًا لمستواك الدراسي فقط. لا يشمل الدروس والدورات الخاصة بالأساتذة.</p>{% if educational_access %}<span class="lesson-label">✅ الاشتراك مفعل</span><div class="hero-actions"><a class="btn primary" href="{{ url_for('tool') }}">الأداة التعليمية</a><a class="btn ghost" href="{{ url_for('educational_games') }}">الألعاب التعليمية</a></div>{% elif educational_pending %}<span class="lesson-label">⏳ طلبك قيد المراجعة</span>{% else %}<a class="btn primary" href="{{ url_for('educational_access_payment', grade_id=student.grade) }}">اشترك بـ1000 دج</a>{% endif %}</div>
 {% if pending_requests or active_requests %}<div class="panel"><h2>اشتراكات قديمة محفوظة</h2><p>تظهر هنا فقط الاشتراكات السابقة أو اشتراكات الحصص المباشرة؛ ولا تُستخدم لدمج صلاحيات الدروس مع الأدوات والألعاب الجديدة.</p>{% for req in pending_requests %}<p>⏳ {{ 'حصص مباشرة' if req.subscription_type == 'live' else 'اشتراك محتوى قديم' }} — قيد المراجعة</p>{% endfor %}{% for req in active_requests %}<p>✅ {{ 'حصص مباشرة' if req.subscription_type == 'live' else 'اشتراك محتوى قديم' }} — مفعل</p>{% endfor %}</div>{% endif %}
 <div class="panel"><h2>الحصص المباشرة</h2>{% if courses %}{% for course in courses %}{% set live_sub = active_subscription(student.id, 'live', course_id=course.id) %}{% set pending_live = pending_subscription(student.id, 'live', course_id=course.id) %}<div class="question-card"><h3>{{ course.title }}</h3><p><strong>الأستاذ:</strong> {{ course.teacher.full_name }}</p><p><strong>المستوى:</strong> {{ grade_display_name(course.grade) }}</p>{% if live_sub %}<span class="lesson-label">✅ اشتراك الحصص مفعل</span>{% elif pending_live %}<span class="lesson-label">⏳ طلب الحصص قيد المراجعة</span>{% else %}<a class="btn ghost" href="{{ url_for('student_course_payment', course_id=course.id, subscription_type='live') }}">اشتراك الحصص المباشرة — 2000 دج</a>{% endif %}</div>{% endfor %}{% else %}<p>لا توجد دورات مباشرة لمستواك حاليًا.</p>{% endif %}</div>

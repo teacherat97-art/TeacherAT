@@ -554,6 +554,8 @@
         <span>•</span>
         <a href="{{ url_for('tool') }}">الأدوات التعليمية الذكية</a>
         <span>•</span>
+        <a href="{{ url_for('teacher_at') }}">كراسة الدروس TeacherAT للكمبيوتر</a>
+        <span>•</span>
         <a href="{{ url_for('login') }}">تسجيل الدخول</a>
         <span>•</span>
         <a href="{{ url_for('login') }}">إنشاء حساب جديد</a>
@@ -578,6 +580,7 @@
 
       <div class="hero-actions">
         <a class="btn primary" href="{{ url_for('home') }}#free-trials">جرّب مجانًا الآن</a>
+        <a class="btn primary" href="{{ url_for('teacher_at') }}">كراسة الدروس TeacherAT</a>
         <a class="btn ghost" href="{{ url_for('tool') }}">الأدوات التعليمية</a>
         <a class="btn ghost" href="{{ url_for('educational_games') }}">الألعاب التعليمية</a>
       </div>
@@ -617,6 +620,15 @@
         </div>
       </a>
     </div>
+  </section>
+
+  <section class="ta-home-promo section-wrap" aria-labelledby="ta-home-promo-title">
+    <div>
+      <span class="hero-badge">TeacherAT Windows</span>
+      <h2 id="ta-home-promo-title">كراسة الدروس TeacherAT</h2>
+      <p>حل تفاعلي للغة الإنجليزية على الكمبيوتر للطلاب والأساتذة، مع إصدارات مرتبطة بالمستوى والمرحلة.</p>
+    </div>
+    <a class="btn primary" href="{{ url_for('teacher_at') }}">اكتشف الإصدارات</a>
   </section>
 
   <section class="section-wrap">
@@ -660,6 +672,24 @@
         <p>تمارين ذكية، تعليم مبني على الفهم، وأدوات داعمة للتعلم اليومي.</p>
         <span class="meta">تجربة الأداة →</span>
       </a>
+    </div>
+  </section>
+
+  <section class="ta-home-levels section-wrap" aria-labelledby="ta-home-levels-title">
+    <div class="section-header">
+      <h2 id="ta-home-levels-title">كراسة الكمبيوتر حسب المستوى</h2>
+      <p>حمّل الإصدار الطلابي المطابق للمستوى الدراسي.</p>
+    </div>
+    <div class="ta-home-level-grid">
+      {% for release in teacher_at_releases %}
+      <a class="ta-home-level-link" href="{{ release.download_url }}" target="_blank" rel="noopener">
+        <span class="ta-home-level-code" dir="ltr">{{ release.grade_codes[0] }}</span>
+        <span>
+          <strong>تحميل كراسة {{ release.grade_codes[0] }}</strong>
+          <small>💻 تحميل كراسة الكمبيوتر لهذا المستوى</small>
+        </span>
+      </a>
+      {% endfor %}
     </div>
   </section>
 

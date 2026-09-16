@@ -16,6 +16,7 @@ import logging
 import smtplib
 import ssl
 from email.message import EmailMessage
+from urllib.parse import quote
 from dotenv import load_dotenv
 from werkzeug.utils import secure_filename
 from sqlalchemy import text, or_
@@ -82,6 +83,163 @@ TEACHERAT_RIP = os.getenv("TEACHERAT_RIP", "00799999002263427694")
 TEACHERAT_WHATSAPP = os.getenv("TEACHERAT_WHATSAPP", "+213559462344")
 TEACHERAT_EMAIL = os.getenv("TEACHERAT_EMAIL", "abdelbassetbachiri@gmail.com")
 ALLOWED_PAYMENT_EXTENSIONS = {"jpg", "jpeg", "png", "pdf"}
+
+# Public TeacherAT Windows notebook catalogue. This is presentation data only;
+# it deliberately does not introduce a product table or alter subscription logic.
+TEACHER_AT_RELEASE_DOWNLOAD_BASE = "https://github.com/teacherat97-art/TeacherAT/releases/download/v1.0.0"
+_TEACHER_AT_RELEASE_SPECS = (
+    {
+        "key": "primary_teacher",
+        "audience": "teacher",
+        "stage": "primary",
+        "grade_codes": ("3AP", "4AP", "5AP"),
+        "label_ar": "نسخة الأستاذ للطور الابتدائي",
+        "label_en": "Primary Teacher",
+        "filename": "TeacherAT_Primary_Teacher_Setup_v1.0.exe",
+        "description": "تشمل مستويات 3AP و4AP و5AP للاستخدام التعليمي على Windows.",
+    },
+    {
+        "key": "middle_teacher",
+        "audience": "teacher",
+        "stage": "middle",
+        "grade_codes": ("1AM", "2AM", "3AM", "4AM"),
+        "label_ar": "نسخة الأستاذ للطور المتوسط",
+        "label_en": "Middle Teacher",
+        "filename": "TeacherAT_Middle_Teacher_Setup_v1.0.exe",
+        "description": "تشمل مستويات 1AM و2AM و3AM و4AM للاستخدام التعليمي على Windows.",
+    },
+    {
+        "key": "student_3ap",
+        "audience": "student",
+        "stage": "primary",
+        "grade_codes": ("3AP",),
+        "label_ar": "كراسة التلميذ — 3AP",
+        "label_en": "Student 3AP",
+        "filename": "TeacherAT_Student_3AP_Setup_v1.0.exe",
+        "description": "كراسة اللغة الإنجليزية التفاعلية لمستوى 3AP.",
+    },
+    {
+        "key": "student_4ap",
+        "audience": "student",
+        "stage": "primary",
+        "grade_codes": ("4AP",),
+        "label_ar": "كراسة التلميذ — 4AP",
+        "label_en": "Student 4AP",
+        "filename": "TeacherAT_Student_4AP_Setup_v1.0.exe",
+        "description": "كراسة اللغة الإنجليزية التفاعلية لمستوى 4AP.",
+    },
+    {
+        "key": "student_5ap",
+        "audience": "student",
+        "stage": "primary",
+        "grade_codes": ("5AP",),
+        "label_ar": "كراسة التلميذ — 5AP",
+        "label_en": "Student 5AP",
+        "filename": "TeacherAT_Student_5AP_Setup_v1.0.exe",
+        "description": "كراسة اللغة الإنجليزية التفاعلية لمستوى 5AP.",
+    },
+    {
+        "key": "student_1am",
+        "audience": "student",
+        "stage": "middle",
+        "grade_codes": ("1AM",),
+        "label_ar": "كراسة التلميذ — 1AM",
+        "label_en": "Student 1AM",
+        "filename": "TeacherAT_Student_1AM_Setup_v1.0.exe",
+        "description": "كراسة اللغة الإنجليزية التفاعلية لمستوى 1AM.",
+    },
+    {
+        "key": "student_2am",
+        "audience": "student",
+        "stage": "middle",
+        "grade_codes": ("2AM",),
+        "label_ar": "كراسة التلميذ — 2AM",
+        "label_en": "Student 2AM",
+        "filename": "TeacherAT_Student_2AM_Setup_v1.0.exe",
+        "description": "كراسة اللغة الإنجليزية التفاعلية لمستوى 2AM.",
+    },
+    {
+        "key": "student_3am",
+        "audience": "student",
+        "stage": "middle",
+        "grade_codes": ("3AM",),
+        "label_ar": "كراسة التلميذ — 3AM",
+        "label_en": "Student 3AM",
+        "filename": "TeacherAT_Student_3AM_Setup_v1.0.exe",
+        "description": "كراسة اللغة الإنجليزية التفاعلية لمستوى 3AM.",
+    },
+    {
+        "key": "student_4am",
+        "audience": "student",
+        "stage": "middle",
+        "grade_codes": ("4AM",),
+        "label_ar": "كراسة التلميذ — 4AM",
+        "label_en": "Student 4AM",
+        "filename": "TeacherAT_Student_4AM_Setup_v1.0.exe",
+        "description": "كراسة اللغة الإنجليزية التفاعلية لمستوى 4AM.",
+    },
+)
+# Verified installer sizes (MB), confirmed against the published release v1.0.0
+# assets. Update these values when publishing a new release; the UI always shows
+# a real verified value, never "unknown".
+TEACHER_AT_RELEASE_FILE_SIZES = {
+    "TeacherAT_Primary_Teacher_Setup_v1.0.exe": 2.41,
+    "TeacherAT_Middle_Teacher_Setup_v1.0.exe": 2.46,
+    "TeacherAT_Student_3AP_Setup_v1.0.exe": 2.37,
+    "TeacherAT_Student_4AP_Setup_v1.0.exe": 2.38,
+    "TeacherAT_Student_5AP_Setup_v1.0.exe": 2.38,
+    "TeacherAT_Student_1AM_Setup_v1.0.exe": 2.37,
+    "TeacherAT_Student_2AM_Setup_v1.0.exe": 2.38,
+    "TeacherAT_Student_3AM_Setup_v1.0.exe": 2.38,
+    "TeacherAT_Student_4AM_Setup_v1.0.exe": 2.39,
+}
+
+
+def _teacher_at_release_file_size(filename):
+    """Return the verified size label, e.g. "2.37 MB". Empty if unlisted."""
+    size_mb = TEACHER_AT_RELEASE_FILE_SIZES.get(filename)
+    if size_mb is None:
+        return ""
+    return f"{size_mb:.2f} MB"
+
+
+TEACHER_AT_RELEASES = tuple(
+    {
+        **spec,
+        "version": "v1.0.0",
+        "file_type": "EXE",
+        "file_size": _teacher_at_release_file_size(spec["filename"]),
+        "download_url": f"{TEACHER_AT_RELEASE_DOWNLOAD_BASE}/{spec['filename']}",
+    }
+    for spec in _TEACHER_AT_RELEASE_SPECS
+)
+TEACHER_AT_PRICING = {
+    "student": (
+        {"duration": "90 يومًا", "days": 90, "price_dzd": 2500},
+        {"duration": "180 يومًا", "days": 180, "price_dzd": 4500},
+        {"duration": "12 شهرًا", "days": 365, "price_dzd": 6000, "previous_price_dzd": 7000},
+    ),
+    "teacher": (
+        {"duration": "90 يومًا", "days": 90, "price_dzd": 3000},
+        {"duration": "180 يومًا", "days": 180, "price_dzd": 5000},
+        {"duration": "12 شهرًا", "days": 365, "price_dzd": 6500, "previous_price_dzd": 7500},
+    ),
+}
+TEACHER_AT_FEATURES = (
+    {"title": "مطابقة المحتوى الدراسي", "description": "محتوى منظم حسب المستوى والمنهج المستهدف."},
+    {"title": "نطق إنجليزي", "description": "مساعدة على الاستماع والنطق من خلال الميزات الصوتية المتاحة في البرنامج."},
+    {"title": "ترجمة", "description": "مساعدة على فهم الكلمات والمصطلحات الإنجليزية بالعربية."},
+    {"title": "تطبيقات وتمارين", "description": "تمارين وأنشطة لتثبيت التعلم."},
+    {"title": "الحلول التفاعلية", "description": "إظهار الحلول عند الحاجة للتصحيح الذاتي."},
+    {"title": "الطباعة", "description": "إتاحة الطباعة عندما تكون مدعومة في النسخة."},
+)
+TEACHER_AT_WORKFLOW = (
+    {"title": "افتح الدرس", "description": "ابدأ من محتوى اللغة الإنجليزية المناسب لمستواك."},
+    {"title": "استمع وكرّر", "description": "استخدم الميزات الصوتية المتاحة للاستماع والتدرب على النطق."},
+    {"title": "أجب داخل النشاط", "description": "طبّق ما تعلمته عبر التطبيقات والتمارين المتاحة."},
+    {"title": "اعرف ما يلي", "description": "انتقل إلى الخطوة التالية بعد مراجعة إجاباتك."},
+)
+
 
 db.init_app(app)
 configure_security(app)
@@ -1109,6 +1267,58 @@ def normalize_student_grade(raw_grade):
     return value
 
 
+def teacher_at_grade_code(raw_grade):
+    """Map stored student-grade values to the notebook's public grade codes."""
+    normalized = str(normalize_student_grade(raw_grade) or "").strip().upper()
+    aliases = {
+        "1MS": "1AM", "2MS": "2AM", "3MS": "3AM", "4MS": "4AM",
+        "MIDDLE_1": "1AM", "MIDDLE_2": "2AM", "MIDDLE_3": "3AM", "MIDDLE_4": "4AM",
+    }
+    code = aliases.get(normalized, normalized)
+    return code if code in {"3AP", "4AP", "5AP", "1AM", "2AM", "3AM", "4AM"} else None
+
+
+def teacher_at_student_releases():
+    return tuple(release for release in TEACHER_AT_RELEASES if release["audience"] == "student")
+
+
+def teacher_at_teacher_releases():
+    return tuple(release for release in TEACHER_AT_RELEASES if release["audience"] == "teacher")
+
+
+def teacher_at_release_for_grade(raw_grade):
+    grade_code = teacher_at_grade_code(raw_grade)
+    if not grade_code:
+        return None
+    return next(
+        (release for release in teacher_at_student_releases() if grade_code in release["grade_codes"]),
+        None,
+    )
+
+
+def teacher_at_release_groups():
+    student_releases = teacher_at_student_releases()
+    return {
+        "teacher": teacher_at_teacher_releases(),
+        "student_primary": tuple(release for release in student_releases if release["stage"] == "primary"),
+        "student_middle": tuple(release for release in student_releases if release["stage"] == "middle"),
+    }
+
+
+def teacher_at_whatsapp_url(edition_key=None, grade_code=None):
+    release = next((item for item in TEACHER_AT_RELEASES if item["key"] == edition_key), None)
+    edition_label = release["label_en"] if release else "TeacherAT Windows notebook"
+    level_label = grade_code or ""
+    message = (
+        "مرحبًا، أريد تفعيل كراسة الدروس TeacherAT.\n"
+        f"النسخة المطلوبة: {edition_label}\n"
+        f"المستوى: {level_label}\n"
+        "سأرسل إثبات الدفع وMachine ID واسم العميل."
+    )
+    whatsapp_number = (TEACHERAT_WHATSAPP or "+213559462344").strip().replace("+", "")
+    return f"https://wa.me/{whatsapp_number}?text={quote(message)}"
+
+
 def normalize_student_stream(raw_grade):
     value = str(raw_grade or "").strip()
     mapping = {
@@ -2040,8 +2250,40 @@ def google_site_verification():
 def home():
     # Public trials contain Educational Tools + Games only; Lesson Content remains private.
     return render_template(
-        "home.html", free_trial_groups=homepage_free_trials(),
-        educational_price=CONTENT_SUBSCRIPTION_PRICE_DZD, alpha_state="welcome"
+        "home.html",
+        free_trial_groups=homepage_free_trials(),
+        educational_price=CONTENT_SUBSCRIPTION_PRICE_DZD,
+        teacher_at_releases=teacher_at_student_releases(),
+        teacher_at_release_groups=teacher_at_release_groups(),
+        alpha_state="welcome",
+    )
+
+
+@app.route("/TeacherAT")
+@app.route("/teacherat")
+def teacher_at():
+    release_groups = teacher_at_release_groups()
+    student_grade_code = None
+    student_release = None
+    if current_user.is_authenticated and current_user.role == "student" and current_user.student_profile:
+        student_grade_code = teacher_at_grade_code(current_user.student_profile.grade)
+        student_release = teacher_at_release_for_grade(current_user.student_profile.grade)
+
+    return render_template(
+        "teacher_at.html",
+        title="كراسة الدروس TeacherAT",
+        alpha_state="guide",
+        teacher_at_releases=TEACHER_AT_RELEASES,
+        teacher_at_student_releases=teacher_at_student_releases(),
+        teacher_at_teacher_releases=release_groups["teacher"],
+        teacher_at_primary_releases=release_groups["student_primary"],
+        teacher_at_middle_releases=release_groups["student_middle"],
+        teacher_at_features=TEACHER_AT_FEATURES,
+        teacher_at_workflow=TEACHER_AT_WORKFLOW,
+        teacher_at_pricing=TEACHER_AT_PRICING,
+        teacher_at_student_grade_code=student_grade_code,
+        teacher_at_student_release=student_release,
+        teacher_at_whatsapp_url=teacher_at_whatsapp_url,
     )
 
 
@@ -5238,6 +5480,8 @@ def student_dashboard():
         pending_subscription=pending_subscription,
         grade_display_name=grade_display_name,
         subject_display_name=subject_display_name,
+        teacher_at_student_grade_code=teacher_at_grade_code(student.grade) if student else None,
+        teacher_at_student_release=teacher_at_release_for_grade(student.grade) if student else None,
         educational_access=active_educational_access(current_user, normalize_student_grade(student.grade)) if student else None,
         educational_pending=pending_educational_access(current_user, normalize_student_grade(student.grade)) if student else None,
         alpha_state="guide"

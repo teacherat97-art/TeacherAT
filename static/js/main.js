@@ -160,3 +160,65 @@ document.addEventListener("click", (event) => {
   if (!/[A-Za-z]/.test(text)) return;
   window.teacherATSpeak(text, { rate: 0.85 });
 });
+
+function setupTeacherATEnhancements() {
+  const root = document.querySelector("[data-teacher-at]");
+  if (!root) return;
+
+  const radios = Array.from(root.querySelectorAll("[data-ta-edition]"));
+  const labels = Array.from(root.querySelectorAll("[data-ta-edition-label]"));
+  const heroDownload = root.querySelector("[data-ta-hero-download]");
+  const manifestDownload = root.querySelector("[data-ta-manifest-download]");
+  const whatsappLink = root.querySelector("[data-ta-whatsapp]");
+
+  const updateEdition = (audience) => {
+    root.dataset.selectedAudience = audience;
+    labels.forEach((label) => {
+      const input = label.querySelector("[data-ta-edition]");
+      label.classList.toggle("is-selected", input && input.value === audience);
+    });
+
+    root.querySelectorAll("[data-ta-value]").forEach((element) => {
+      const value = element.getAttribute(`data-${audience}-value`);
+      if (value !== null) element.textContent = value;
+    });
+
+    const audienceUrl = (element, name = "url") => element && element.getAttribute(`data-${audience}-${name}`);
+    const heroUrl = audienceUrl(heroDownload);
+    const manifestUrl = audienceUrl(manifestDownload);
+    if (heroDownload && heroUrl) heroDownload.href = heroUrl;
+    if (manifestDownload && manifestUrl) manifestDownload.href = manifestUrl;
+    if (whatsappLink) {
+      const whatsappUrl = audienceUrl(whatsappLink, "whatsapp");
+      if (whatsappUrl) whatsappLink.href = whatsappUrl;
+    }
+    if (heroDownload) heroDownload.textContent = audience === "teacher" ? "تحميل نسخة الأستاذ" : "تحميل نسخة التلميذ";
+  };
+
+  radios.forEach((radio) => {
+    radio.addEventListener("change", () => updateEdition(radio.value));
+  });
+  const initial = radios.find((radio) => radio.checked) || radios[0];
+  if (initial) updateEdition(initial.value);
+
+  const copyButton = root.querySelector("[data-copy-rip]");
+  const copyStatus = root.querySelector("#ta-copy-status");
+  if (copyButton && copyStatus) {
+    copyButton.addEventListener("click", async () => {
+      const value = copyButton.getAttribute("data-copy-rip") || "";
+      if (!value) return;
+      copyButton.disabled = true;
+      try {
+        if (!navigator.clipboard || typeof navigator.clipboard.writeText !== "function") throw new Error("Clipboard unavailable");
+        await navigator.clipboard.writeText(value);
+        copyStatus.textContent = "تم نسخ RIP.";
+      } catch (_) {
+        copyStatus.textContent = "تعذر النسخ تلقائيًا؛ حدّد رقم RIP وانسخه يدويًا.";
+      } finally {
+        copyButton.disabled = false;
+      }
+    });
+  }
+}
+
+document.addEventListener("DOMContentLoaded", setupTeacherATEnhancements);
