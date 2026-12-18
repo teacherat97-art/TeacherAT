@@ -78,6 +78,34 @@ with app.app_context():
             body = resp.get_data(as_text=True)
             if "غير محدد" in body:
                 errors.append(f"{path} renders unknown-size text")
+    curriculum_response = client.get("/english-foundation/curriculum", follow_redirects=False)
+    if (
+        curriculum_response.status_code != 302
+        or "/login" not in curriculum_response.headers.get("Location", "")
+    ):
+        errors.append("English foundation curriculum should require login")
+    public_curriculum_response = client.get("/static/english_foundation/teacherat_a0_c2.html")
+    if public_curriculum_response.status_code != 404:
+        errors.append("English foundation curriculum is still publicly served from static")
+    curriculum_view = app.view_functions.get("english_foundation_curriculum")
+    if not curriculum_view or not hasattr(curriculum_view, "__wrapped__"):
+        errors.append("English foundation curriculum route is missing its login guard")
+    else:
+        with app.test_request_context("/english-foundation/curriculum"):
+            curriculum_file_response = curriculum_view.__wrapped__()
+            if curriculum_file_response.status_code != 200:
+                errors.append("English foundation curriculum file did not serve successfully")
+            if curriculum_file_response.headers.get("Cache-Control") != "private, no-store":
+                errors.append("English foundation curriculum response is cacheable")
+            curriculum_file_response.close()
+    with app.test_request_context("/content/foundation"):
+        foundation_page = render_template(
+            "foundation/index.html",
+            levels=[],
+            is_admin=False,
+        )
+    if "url_for" in foundation_page or "120 درسًا" not in foundation_page:
+        errors.append("Foundation page does not link to the 120-lesson curriculum")
     body = client.get("/TeacherAT").get_data(as_text=True)
     for fragment in [
         "كراسة الدروس", "ta-downloads", "2.37 MB", "2.41 MB", "2.46 MB", "ABDELBASSET BACHIRI",

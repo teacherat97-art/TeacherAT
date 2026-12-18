@@ -1,0 +1,1320 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TeacherAT | منهج اللغة الإنجليزية المتكامل (A0 - C2)</title>
+    <!-- تحميل خط Cairo للعربية و Inter للإنجليزية -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- تحميل Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        arabic: ['Cairo', 'sans-serif'],
+                        english: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            850: '#0F1C36',
+                            900: '#0A1324',
+                            950: '#060C18',
+                        },
+                        gold: {
+                            400: '#FBBF24',
+                            500: '#D97706',
+                            600: '#B45309',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            overflow-x: hidden;
+        }
+        .font-en {
+            font-family: 'Inter', sans-serif;
+            direction: ltr;
+            unicode-bidi: isolate;
+        }
+        /* شريط تمرير أنيق */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(156, 163, 175, 0.4);
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(217, 119, 6, 0.7);
+        }
+        /* وضع العرض للتلميذ (Focus Mode) */
+        body.focus-mode #sidebar {
+            display: none !important;
+        }
+        body.focus-mode .teacher-only {
+            display: none !important;
+        }
+        body.focus-mode #main-content {
+            font-size: 1.15rem;
+        }
+        body.focus-mode .focus-scale-text {
+            font-size: 1.35rem !important;
+            line-height: 1.8 !important;
+        }
+        body.focus-mode .focus-scale-title {
+            font-size: 2rem !important;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-navy-950 dark:text-slate-100 transition-colors duration-300 flex flex-col h-screen overflow-hidden">
+
+    <!-- الشريط العلوي ولوحة التحكم السريعة للأستاذ -->
+    <header class="bg-navy-900 text-white border-b border-navy-850 shadow-lg z-30 shrink-0">
+        <div class="max-w-full mx-auto px-3 sm:px-5 py-2.5 flex flex-wrap items-center justify-between gap-2">
+
+            <!-- الشعار والهوية المستقلة -->
+            <div class="flex items-center gap-3">
+                <button id="mobile-menu-btn" onclick="toggleMobileSidebar()" class="lg:hidden p-2 rounded-lg bg-navy-850 hover:bg-slate-800 text-gold-400">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+                <div class="flex items-center gap-2.5">
+                    <!-- شعار TeacherAT الاحترافي -->
+                    <svg class="w-10 h-10 shrink-0" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="48" height="48" rx="12" fill="#1E293B"/>
+                        <rect x="1.5" y="1.5" width="45" height="45" rx="10.5" stroke="#FBBF24" stroke-width="2"/>
+                        <path d="M12 16H26M19 16V33" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+                        <path d="M27 33L32.5 16L38 33M29 27.5H36" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="38" cy="14" r="3" fill="#38BDF8"/>
+                    </svg>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="font-en font-extrabold text-xl tracking-tight text-white">Teacher<span class="text-gold-400">AT</span></span>
+                            <span class="hidden sm:inline-block text-[11px] bg-amber-500/20 text-gold-400 border border-amber-500/30 px-2 py-0.5 rounded-full font-semibold">CEFR A0 → C2</span>
+                        </div>
+                        <p class="text-[11px] text-slate-300 hidden md:block">برنامج اللغة الإنجليزية المتكامل (120 درساً) • مستقل عن تطبيق الكراسة</p>
+                        <a href="/content/foundation" class="text-[11px] text-gold-400 hover:text-amber-300 underline">&#x627;&#x644;&#x639;&#x648;&#x62F;&#x629; &#x625;&#x644;&#x649; &#x642;&#x627;&#x626;&#x645;&#x629; &#x645;&#x633;&#x62A;&#x648;&#x64A;&#x627;&#x62A; TeacherAT</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- أزرار التحكم السريع أثناء مشاركة الشاشة -->
+            <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
+                <!-- التنقل بين الدروس -->
+                <div class="flex items-center bg-navy-850 rounded-xl p-1 border border-slate-700/60">
+                    <button onclick="prevLesson()" title="الدرس السابق" class="px-2.5 py-1.5 rounded-lg hover:bg-slate-700 text-xs sm:text-sm font-semibold flex items-center gap-1 transition">
+                        <span>→</span> <span class="hidden sm:inline">السابق</span>
+                    </button>
+                    <span id="header-lesson-badge" class="px-2.5 py-1 text-xs font-en font-bold text-gold-400">L001</span>
+                    <button onclick="nextLesson()" title="الدرس التالي" class="px-2.5 py-1.5 rounded-lg hover:bg-slate-700 text-xs sm:text-sm font-semibold flex items-center gap-1 transition">
+                        <span class="hidden sm:inline">التالي</span> <span>←</span>
+                    </button>
+                </div>
+
+                <!-- إظهار/إخفاء الترجمة -->
+                <button id="toggle-ar-btn" onclick="toggleArabic()" class="px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-emerald-600/20 border-emerald-500/40 text-emerald-300 hover:bg-emerald-600/30">
+                    <span>ع</span>
+                    <span class="hidden md:inline">الترجمة: ظاهرة</span>
+                </button>
+
+                <!-- إظهار/إخفاء النطق الصوتي العربي -->
+                <button id="toggle-phonetic-btn" onclick="togglePhonetic()" class="px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-sky-600/20 border-sky-500/40 text-sky-300 hover:bg-sky-600/30">
+                    <span>🗣️</span>
+                    <span class="hidden md:inline">النطق العربي: ظاهر</span>
+                </button>
+
+                <!-- كشف/إخفاء جميع الإجابات -->
+                <button id="toggle-answers-btn" onclick="toggleAllAnswers()" class="px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-slate-800 border-slate-600 text-slate-200 hover:bg-slate-700">
+                    <span>👁️</span>
+                    <span class="hidden md:inline">إظهار الإجابات</span>
+                </button>
+
+                <!-- زر وضع العرض للتلميذ (Screen Share Focus Mode) -->
+                <button id="focus-mode-btn" onclick="toggleFocusMode()" class="px-3 py-2 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-l from-amber-500 to-yellow-500 text-navy-950 shadow-md hover:brightness-110 transition flex items-center gap-1.5">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"></path></svg>
+                    <span>وضع العرض للتلميذ</span>
+                </button>
+
+                <!-- زر استيراد ملف JSON خارجي (اختياري) -->
+                <label title="استيراد ملف JSON مخصص للمنهج" class="cursor-pointer p-2 rounded-xl bg-navy-850 hover:bg-slate-700 border border-slate-700 text-slate-300 text-xs flex items-center gap-1">
+                    <span>📂</span>
+                    <input type="file" accept=".json" onchange="handleJsonUpload(event)" class="hidden">
+                </label>
+
+                <!-- التبديل بين الوضع الليلي والنهاري -->
+                <button onclick="toggleDarkMode()" title="تبديل الإضاءة (نهاري / ليلي)" class="p-2 rounded-xl bg-navy-850 hover:bg-slate-700 border border-slate-700 text-gold-400">
+                    <span id="theme-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- الحاوية الرئيسية -->
+    <div class="flex flex-1 overflow-hidden relative">
+
+        <!-- الشريط الجانبي (المستويات الـ 7 والـ 120 درساً) -->
+        <aside id="sidebar" class="w-80 bg-white dark:bg-navy-900 border-l border-slate-200 dark:border-slate-800 flex flex-col shrink-0 z-20 absolute lg:static inset-y-0 right-0 transform translate-x-full lg:translate-x-0 transition-transform duration-300 shadow-2xl lg:shadow-none">
+
+            <!-- شريط البحث والتصفية -->
+            <div class="p-3 border-b border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-navy-950/50 space-y-2">
+                <div class="relative">
+                    <input type="text" id="search-input" oninput="filterLessons()" placeholder="ابحث برقم الدرس (1-120) أو العنوان..." class="w-full pl-3 pr-9 py-2 text-sm rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-navy-850 focus:outline-none focus:ring-2 focus:ring-amber-500">
+                    <span class="absolute right-3 top-2.5 text-slate-400 text-sm">🔍</span>
+                </div>
+                <!-- أزرار تصفية سريعة للمستويات -->
+                <div id="level-pills" class="flex flex-wrap gap-1"></div>
+            </div>
+
+            <!-- قائمة الدروس مقسمة حسب المستويات -->
+            <div id="lessons-list" class="flex-1 overflow-y-auto p-2.5 space-y-3">
+                <!-- يتم التوليد ديناميكياً -->
+            </div>
+
+            <!-- تذييل الشريط الجانبي -->
+            <div class="p-2.5 border-t border-slate-200 dark:border-slate-800 text-center text-[11px] text-slate-500 dark:text-slate-400 bg-slate-50 dark:bg-navy-950">
+                منصة <strong class="text-navy-900 dark:text-gold-400 font-en">TeacherAT</strong> • جميع المستويات (120 درساً)
+            </div>
+        </aside>
+
+        <!-- منطقة عرض الدرس التفاعلي -->
+        <main id="main-content" class="flex-1 overflow-y-auto p-4 sm:p-6 lg:p-8 scroll-smooth">
+            <div id="lesson-container" class="max-w-5xl mx-auto pb-20">
+                <!-- يتم حقن محتوى الدرس هنا -->
+            </div>
+        </main>
+    </div>
+
+    <!-- رسالة تنبيه عائمة (Toast) بدلاً من alert() -->
+    <div id="toast-box" class="fixed bottom-5 left-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none bg-navy-900 text-white border border-gold-400/50 px-4 py-3 rounded-xl shadow-2xl flex items-center gap-2.5 text-sm font-semibold">
+        <span id="toast-icon">✨</span>
+        <span id="toast-msg">تم التحديث</span>
+    </div>
+
+    <script>
+        // ==========================================
+        // 1. التعريف بالمستويات السبعة وفق إطار CEFR
+        // ==========================================
+        const CEFR_LEVELS = [
+            { code: "A0", nameAr: "التمهيدي المطلق", nameEn: "Pre-Beginner / Absolute Starter", range: [1, 15], goalAr: "الحروف، الأصوات الأساسية، التحيات، الأرقام، والتعريف البسيط بالنفس.", color: "bg-emerald-600" },
+            { code: "A1", nameAr: "المبتدئ", nameEn: "Beginner", range: [16, 35], goalAr: "التعامل مع المواقف اليومية البسيطة، الأسرة، الوقت، التسوق، والمضارع البسيط.", color: "bg-teal-600" },
+            { code: "A2", nameAr: "ما قبل المتوسط", nameEn: "Elementary", range: [36, 55], goalAr: "وصف التجارب الماضية، الخطط المستقبلية، السفر، الصحة، والمقارنات.", color: "bg-sky-600" },
+            { code: "B1", nameAr: "المتوسط", nameEn: "Intermediate", range: [56, 75], goalAr: "التعبير عن الآراء، سرد القصص، العمل والدراسة، وحل المشكلات اليومية بثقة.", color: "bg-blue-600" },
+            { code: "B2", nameAr: "فوق المتوسط", nameEn: "Upper-Intermediate", range: [76, 95], goalAr: "النقاش المعمق، الحجج المنطقية، التكنولوجيا، الاقتصاد، والتراكيب الشرطية المتقدمة.", color: "bg-indigo-600" },
+            { code: "C1", nameAr: "المتقدم", nameEn: "Advanced", range: [96, 110], goalAr: "الطلاقة الأكاديمية والمهنية، البلاغة، التعابير الاصطلاحية الدقيقة، وتحليل النصوص المعقدة.", color: "bg-purple-600" },
+            { code: "C2", nameAr: "الإتقان التام", nameEn: "Mastery / Proficiency", range: [111, 120], goalAr: "الإتقان الشبيه بالناطقين الأصليين، الفروق الدلالية الدقيقة، الخطابة، والنقد الفكري والأدبي.", color: "bg-amber-600" }
+        ];
+
+        // ==========================================
+        // 2. الدروس الأساسية المفصلة + المولّد الذكي لاستكمال الـ 120 درساً
+        // ==========================================
+        const CORE_LESSONS = [
+            {
+                id: 1, code: "A0-L01", level: "A0",
+                title_en: "Greetings & Introductions",
+                title_ar: "التحيات والتعريف بالنفس",
+                duration: "45 mins",
+                objectives_ar: [
+                    "القدرة على إلقاء التحية في أوقات اليوم المختلفة باللغة الإنجليزية.",
+                    "السؤال عن الحال والرد بطريقة مهذبة وطبيعية.",
+                    "التعريف بالاسم والبلد بأسلوب بسيط وواضح."
+                ],
+                teacher_note_ar: "ابدأ الحصة بابتسامة ونطق بطيء وواضح. اطلب من التلميذ تكرار كل تحية 3 مرات مع تمثيل الموقف.",
+                warmup_en: "Look at the two people meeting for the first time. How do we say 'Marhaban' in English?",
+                warmup_ar: "انظر إلى شخصين يلتقيان لأول مرة. كيف نقول 'مرحباً' باللغة الإنجليزية؟",
+                dialogue: [
+                    { speaker: "Teacher", text_en: "Hello! Good morning. My name is Adam. What is your name?", phonetic_ar: "هيلو! غود مورنينغ. ماي نيم إز آدم. وات إز يور نيم؟", text_ar: "مرحباً! صباح الخير. اسمي آدم. ما اسمك؟" },
+                    { speaker: "Learner", text_en: "Good morning, Adam! My name is Sara. Nice to meet you.", phonetic_ar: "غود مورنينغ، آدم! ماي نيم إز سارة. نايس تو ميت يو.", text_ar: "صباح الخير يا آدم! اسمي سارة. تشرفت بلقائك." },
+                    { speaker: "Teacher", text_en: "Nice to meet you too, Sara. How are you today?", phonetic_ar: "نايس تو ميت يو تو، سارة. هاو آر يو توداي؟", text_ar: "تشرفت بلقائك أيضاً يا سارة. كيف حالك اليوم؟" },
+                    { speaker: "Learner", text_en: "I am fine, thank you. And you?", phonetic_ar: "آي آم فاين، ثانك يو. آند يو؟", text_ar: "أنا بخير، شكراً لك. وأنت؟" },
+                    { speaker: "Teacher", text_en: "I am great, thanks! Where are you from?", phonetic_ar: "آي آم غريت، ثانكس! وير آر يو فروم؟", text_ar: "أنا رائع، شكراً! من أين أنتِ؟" },
+                    { speaker: "Learner", text_en: "I am from Algeria.", phonetic_ar: "آي آم فروم ألجيريا.", text_ar: "أنا من الجزائر." }
+                ],
+                grammar: {
+                    topic_en: "Verb 'To Be' (am / is / are) & Subject Pronouns",
+                    topic_ar: "فعل الكينونة (يكون) وضمائر الفاعل الأساسية",
+                    explanation_ar: "في اللغة الإنجليزية، نستخدم فعل الكينونة (am / is / are) للتعريف بالاسم والصفة والحالة، لأن الجملة الإنجليزية لا تخلو من فعل.",
+                    table: [
+                        { col1: "I am (I'm)", col2: "I am a student.", col3: "أنا أكون طالباً." },
+                        { col1: "You are (You're)", col2: "You are welcome.", col3: "أنت مرحب بك." },
+                        { col1: "He / She is", col2: "She is from Algiers.", col3: "هي من الجزائر العاصمة." }
+                    ],
+                    phonics_ar: "صوت الحرف H في (Hello / How) يُنطق كالهاء الخفيفة في العربية، بينما (th) في (Thank you) يُنطق كالثاء بإخراج طرف اللسان."
+                },
+                vocabulary: [
+                    { word: "Hello", phonetic_ar: "هيلو", meaning_ar: "مرحباً", example_en: "Hello, my friend!", example_ar: "مرحباً يا صديقي!" },
+                    { word: "Good morning", phonetic_ar: "غود مورنينغ", meaning_ar: "صباح الخير", example_en: "Good morning, teacher.", example_ar: "صباح الخير يا أستاذ." },
+                    { word: "Name", phonetic_ar: "نيم", meaning_ar: "اسم", example_en: "My name is Karim.", example_ar: "اسمي كريم." },
+                    { word: "Nice to meet you", phonetic_ar: "نايس تو ميت يو", meaning_ar: "تشرفت بلقائك", example_en: "Nice to meet you, Omar.", example_ar: "تشرفت بلقائك يا عمر." },
+                    { word: "Thank you", phonetic_ar: "ثانك يو", meaning_ar: "شكراً لك", example_en: "Thank you very much.", example_ar: "شكراً جزيلاً لك." },
+                    { word: "Fine", phonetic_ar: "فاين", meaning_ar: "بخير / جيد", example_en: "I am fine today.", example_ar: "أنا بخير اليوم." }
+                ],
+                reading: {
+                    title_en: "A New Friend at the Language Club",
+                    title_ar: "صديق جديد في نادي اللغات",
+                    passage_en: "Hello! My name is Lina. I am twenty years old. I am from Oran. Today is my first day at the English club. I meet my new teacher, Mr. Sam. He is very kind. I say: 'Good afternoon, Mr. Sam!' He smiles and says: 'Welcome to TeacherAT, Lina!'",
+                    passage_ar: "مرحباً! اسمي لينا. عمري عشرون عاماً. أنا من وهران. اليوم هو أول يوم لي في نادي اللغة الإنجليزية. ألتقي بأستاذي الجديد، السيد سام. إنه لطيف جداً. أقول: 'مساء الخير، سيد سام!' يبتسم ويقول: 'مرحباً بك في TeacherAT يا لينا!'",
+                    questions: [
+                        { q_en: "Where is Lina from?", q_ar: "من أين لينا؟", ans_en: "She is from Oran.", ans_ar: "هي من وهران." },
+                        { q_en: "Who is Lina's new teacher?", q_ar: "من هو أستاذ لينا الجديد؟", ans_en: "Mr. Sam.", ans_ar: "السيد سام." }
+                    ]
+                },
+                exercises: [
+                    {
+                        type: "mcq",
+                        question_en: "Complete: 'Hello! My _____ is Youssef.'",
+                        question_ar: "أكمل الجملة: 'مرحباً! _____ هو يوسف.'",
+                        options: ["name", "fine", "morning", "from"],
+                        answer: "name",
+                        explanation_ar: "نستخدم كلمة (name) بمعنى 'اسم' للتعريف بأنفسنا."
+                    },
+                    {
+                        type: "mcq",
+                        question_en: "Choose the correct verb: 'I _____ from Algeria.'",
+                        question_ar: "اختر الفعل الصحيح: 'أنا _____ من الجزائر.'",
+                        options: ["is", "are", "am", "be"],
+                        answer: "am",
+                        explanation_ar: "الضمير (I) يأخذ دائماً فعل الكينونة (am)."
+                    },
+                    {
+                        type: "fill",
+                        question_en: "How do you reply to 'Nice to meet you'?",
+                        question_ar: "كيف ترد على عبارة 'تشرفت بلقائك'؟",
+                        answer: "Nice to meet you too.",
+                        explanation_ar: "نضيف كلمة (too) في نهاية الجملة بمعنى 'أيضاً'."
+                    }
+                ],
+                homework_ar: "سجّل مقطعاً صوتياً قصيراً (30 ثانية) تُلقي فيه التحية وتُعرّف بنفسك وبلدك باللغة الإنجليزية."
+            },
+            {
+                id: 2, code: "A0-L02", level: "A0",
+                title_en: "The English Alphabet & Spelling",
+                title_ar: "الأبجدية الإنجليزية والتهجئة الصوتية",
+                duration: "45 mins",
+                objectives_ar: [
+                    "نطق حروف الأبجدية الإنجليزية الـ 26 نطقاً صحيحاً.",
+                    "التمييز بين الحروف المتحركة (Vowels) والحروف الساكنة (Consonants).",
+                    "تهجئة الاسم الشخصي بوضوح عند السؤال (How do you spell your name?)."
+                ],
+                teacher_note_ar: "ركّز على الحروف التي يخلط فيها المتعلمون العرب مثل: P/B و V/F و G/J و C/S.",
+                warmup_en: "How many letters are in the English alphabet? Can you name three letters?",
+                warmup_ar: "كم عدد الحروف في الأبجدية الإنجليزية؟ هل يمكنك تسمية ثلاثة حروف؟",
+                dialogue: [
+                    { speaker: "Teacher", text_en: "Welcome back! Today we learn the alphabet. Can you spell your name?", phonetic_ar: "ويلكام باك! توداي وي ليرن ذي ألفابيت. كان يو سبيل يور نيم؟", text_ar: "مرحباً بعودتك! اليوم نتعلم الأبجدية. هل يمكنك تهجئة اسمك؟" },
+                    { speaker: "Learner", text_en: "Yes! My name is Tariq: T - A - R - I - Q.", phonetic_ar: "يس! ماي نيم إز طارق: تي - إي - آر - آي - كيو.", text_ar: "نعم! اسمي طارق: T - A - R - I - Q." },
+                    { speaker: "Teacher", text_en: "Excellent! What about your city?", phonetic_ar: "إكسيلنت! وات أباوت يور سيتي؟", text_ar: "ممتاز! ماذا عن مدينتك؟" },
+                    { speaker: "Learner", text_en: "S - E - T - I - F. Setif!", phonetic_ar: "إس - إي - تي - آي - إف. سطيف!", text_ar: "S - E - T - I - F. سطيف!" }
+                ],
+                grammar: {
+                    topic_en: "Vowels (A, E, I, O, U) & Articles (a / an)",
+                    topic_ar: "الحروف المتحركة وأدوات النكرة (a / an)",
+                    explanation_ar: "تتكون الأبجدية الإنجليزية من 5 حروف متحركة (A, E, I, O, U) و 21 حرفاً ساكناً. نستخدم (an) قبل الكلمة المفردة التي تبدأ بصوت متحرك، و (a) قبل الصوت الساكن.",
+                    table: [
+                        { col1: "Vowels (5)", col2: "A, E, I, O, U", col3: "an apple / an orange" },
+                        { col1: "Consonants (21)", col2: "B, C, D, F, G...", col3: "a book / a pen / a cat" },
+                        { col1: "Spelling Question", col2: "How do you spell it?", col3: "كيف تتهجى هذه الكلمة؟" }
+                    ],
+                    phonics_ar: "الحرف P يُنطق بانفجار هوائي خفيف (Pen) عكس B (Book)، والحرف V يُنطق بملامسة الأسنان العليا للشفة السفلى مع اهتزاز (Very)."
+                },
+                vocabulary: [
+                    { word: "Alphabet", phonetic_ar: "ألفابيت", meaning_ar: "الأبجدية", example_en: "The English alphabet has 26 letters.", example_ar: "الأبجدية الإنجليزية تضم 26 حرفاً." },
+                    { word: "Spell", phonetic_ar: "سبيل", meaning_ar: "يتهجى", example_en: "Please spell your last name.", example_ar: "من فضلك تهجّ اسم عائلتك." },
+                    { word: "Letter", phonetic_ar: "ليتر", meaning_ar: "حرف", example_en: "A is the first letter.", example_ar: "A هو الحرف الأول." },
+                    { word: "Vowel", phonetic_ar: "فاول", meaning_ar: "حرف متحرك", example_en: "E is a vowel.", example_ar: "E هو حرف متحرك." },
+                    { word: "Apple", phonetic_ar: "آبل", meaning_ar: "تفاحة", example_en: "I eat an apple.", example_ar: "أنا آكل تفاحة." },
+                    { word: "Book", phonetic_ar: "بوك", meaning_ar: "كتاب", example_en: "This is a good book.", example_ar: "هذا كتاب جيد." }
+                ],
+                reading: {
+                    title_en: "At the Hotel Reception",
+                    title_ar: "في استقبال الفندق",
+                    passage_en: "A tourist arrives at a hotel in Algiers. The receptionist asks: 'Good evening, sir. What is your name?' The tourist says: 'My name is David Brown.' The receptionist asks: 'How do you spell Brown?' David says: 'B - R - O - W - N.' The receptionist says: 'Thank you, Mr. Brown. Here is your key.'",
+                    passage_ar: "يصل سائح إلى فندق في الجزائر العاصمة. يسأل موظف الاستقبال: 'مساء الخير سيدي. ما اسمك؟' يقول السائح: 'اسمي ديفيد براون.' يسأل الموظف: 'كيف تتهجى براون؟' يقول ديفيد: 'B - R - O - W - N.' يقول الموظف: 'شكراً لك سيد براون. تفضل مفتاحك.'",
+                    questions: [
+                        { q_en: "What is the tourist's last name?", q_ar: "ما هو اسم عائلة السائح؟", ans_en: "Brown.", ans_ar: "براون." },
+                        { q_en: "Where is the hotel?", q_ar: "أين يقع الفندق؟", ans_en: "In Algiers.", ans_ar: "في الجزائر العاصمة." }
+                    ]
+                },
+                exercises: [
+                    {
+                        type: "mcq",
+                        question_en: "Which letter is a VOWEL?",
+                        question_ar: "أي من هذه الحروف هو حرف متحرك (Vowel)؟",
+                        options: ["B", "E", "K", "T"],
+                        answer: "E",
+                        explanation_ar: "الحروف المتحركة الخمسة هي: A, E, I, O, U."
+                    },
+                    {
+                        type: "mcq",
+                        question_en: "Choose the right article: 'It is _____ orange.'",
+                        question_ar: "اختر الأداة الصحيحة: 'إنها _____ برتقالة.'",
+                        options: ["a", "an", "are", "is"],
+                        answer: "an",
+                        explanation_ar: "كلمة (orange) تبدأ بصوت متحرك (O) لذا نستخدم (an)."
+                    }
+                ],
+                homework_ar: "اكتب أسماء 5 أفراد من عائلتك بالحروف الإنجليزية وتدرّب على تهجئتها بصوت مرتفع."
+            }
+        ];
+
+        // قاعدة مواضيع شاملة لتوليد بقية الدروس من 3 إلى 120 ببنية تربوية غنية ومتكاملة
+        const CURRICULUM_TOPICS = [
+            // A0 (3 - 15)
+            { id: 3, level: "A0", en: "Numbers 0 to 20 & Phone Numbers", ar: "الأرقام من 0 إلى 20 وأرقام الهواتف" },
+            { id: 4, level: "A0", en: "Numbers 21 to 100 & Age", ar: "الأرقام من 21 إلى 100 والسؤال عن العمر" },
+            { id: 5, level: "A0", en: "Colors & Basic Shapes", ar: "الألوان والأشكال الأساسية" },
+            { id: 6, level: "A0", en: "Days of the Week & Months", ar: "أيام الأسبوع وأشهر السنة" },
+            { id: 7, level: "A0", en: "Classroom Objects & Demonstratives (This/That)", ar: "أدوات القسم وأسماء الإشارة للقريب والبعيد" },
+            { id: 8, level: "A0", en: "Countries & Nationalities", ar: "البلدان والجنسيات" },
+            { id: 9, level: "A0", en: "Family Members & Possessive Adjectives", ar: "أفراد العائلة وصفات الملكية" },
+            { id: 10, level: "A0", en: "Basic Adjectives & Describing People", ar: "الصفات الأساسية ووصف الأشخاص" },
+            { id: 11, level: "A0", en: "Telling the Time (O'clock & Half Past)", ar: "قراءة الساعة والوقت بدقة" },
+            { id: 12, level: "A0", en: "Food & Drinks Basics", ar: "المأكولات والمشروبات الأساسية" },
+            { id: 13, level: "A0", en: "Parts of the House & Furniture", ar: "أجزاء المنزل والأثاث" },
+            { id: 14, level: "A0", en: "Common Action Verbs & Can/Can't", ar: "الأفعال الحركية والتعبير عن الاستطاعة" },
+            { id: 15, level: "A0", en: "A0 Comprehensive Review & Speaking Milestone", ar: "المراجعة الشاملة للمستوى التمهيدي A0 وتقييم المحادثة" },
+
+            // A1 (16 - 35)
+            { id: 16, level: "A1", en: "Daily Routines & Present Simple (Affirmative)", ar: "الروتين اليومي والمضارع البسيط (الإثبات)" },
+            { id: 17, level: "A1", en: "Daily Routines: Negatives & Questions (Do/Does)", ar: "الروتين اليومي: النفي والسؤال في المضارع البسيط" },
+            { id: 18, level: "A1", en: "Adverbs of Frequency (Always, Usually, Never)", ar: "ظروف التكرار والعادات اليومية" },
+            { id: 19, level: "A1", en: "Jobs, Professions & Workplaces", ar: "المهن والوظائف وأماكن العمل" },
+            { id: 20, level: "A1", en: "Free Time Activities, Hobbies & Sports", ar: "أنشطة وقت الفراغ والهوايات والرياضة" },
+            { id: 21, level: "A1", en: "There is / There are & Places in Town", ar: "وصف الأماكن في المدينة والتعبير عن الوجود" },
+            { id: 22, level: "A1", en: "Prepositions of Place & Giving Directions", ar: "حروف الجر للمكان ووصف الاتجاهات" },
+            { id: 23, level: "A1", en: "Clothes, Fashion & Shopping Phrases", ar: "الملابس والأزياء وعبارات التسوق" },
+            { id: 24, level: "A1", en: "At the Restaurant: Ordering Food Politely", ar: "في المطعم: طلب الطعام بأسلوب مهذب" },
+            { id: 25, level: "A1", en: "Countable & Uncountable Nouns (Some / Any)", ar: "الأسماء المعدودة وغير المعدودة" },
+            { id: 26, level: "A1", en: "How Much & How Many (Quantifiers)", ar: "السؤال عن الكمية والعدد والأسعار" },
+            { id: 27, level: "A1", en: "Present Continuous: Actions Happening Now", ar: "المضارع المستمر: الأفعال الجارية الآن" },
+            { id: 28, level: "A1", en: "Present Simple vs. Present Continuous", ar: "الفرق بين المضارع البسيط والمضارع المستمر" },
+            { id: 29, level: "A1", en: "Weather, Seasons & Climate", ar: "الطقس وفصول السنة والمناخ" },
+            { id: 30, level: "A1", en: "The Human Body & Health Problems", ar: "جسم الإنسان والمشكلات الصحية البسيطة" },
+            { id: 31, level: "A1", en: "Past Simple of 'To Be' (Was / Were)", ar: "الماضي البسيط لفعل الكينونة" },
+            { id: 32, level: "A1", en: "Past Simple: Regular Verbs (-ed)", ar: "الماضي البسيط: الأفعال المنتظمة" },
+            { id: 33, level: "A1", en: "Past Simple: Common Irregular Verbs", ar: "الماضي البسيط: أشهر الأفعال الشاذة" },
+            { id: 34, level: "A1", en: "Transportation & Travel Basics", ar: "وسائل النقل وأساسيات السفر" },
+            { id: 35, level: "A1", en: "A1 Level Mastery Review & Roleplay", ar: "المراجعة الشاملة للمستوى المبتدئ A1 ومحاكاة المواقف" },
+
+            // A2 (36 - 55)
+            { id: 36, level: "A2", en: "Past Simple: Questions & Negatives (Did)", ar: "الماضي البسيط: صيغ السؤال والنفي" },
+            { id: 37, level: "A2", en: "Telling a Story in the Past (Time Connectors)", ar: "سرد قصة في الماضي باستخدام أدوات الربط الزمنية" },
+            { id: 38, level: "A2", en: "Comparative Adjectives (Bigger, More Interesting)", ar: "صفات المقارنة بين شيئين أو شخصين" },
+            { id: 39, level: "A2", en: "Superlative Adjectives (The Best, The Highest)", ar: "صفات التفضيل العليا" },
+            { id: 40, level: "A2", en: "Future Plans with 'Going to'", ar: "التخطيط للمستقبل والنيات المسبقة" },
+            { id: 41, level: "A2", en: "Future Predictions & Promises with 'Will'", ar: "التوقعات والوعود المستقبلية" },
+            { id: 42, level: "A2", en: "Present Continuous for Future Arrangements", ar: "استخدام المضارع المستمر للمواعيد المستقبلية المؤكدة" },
+            { id: 43, level: "A2", en: "Modal Verbs of Obligation (Must / Have to / Should)", ar: "أفعال الإلزام والنصيحة" },
+            { id: 44, level: "A2", en: "At the Airport & Hotel Check-in", ar: "في المطار وإجراءات حجز الفندق" },
+            { id: 45, level: "A2", en: "Present Perfect: Life Experiences (Ever / Never)", ar: "المضارع التام: التجارب والخبرات الحياتية" },
+            { id: 46, level: "A2", en: "Present Perfect with Just, Already & Yet", ar: "المضارع التام مع ظروف الوقت الحديثة" },
+            { id: 47, level: "A2", en: "Present Perfect vs. Past Simple", ar: "الفرق الجوهري بين المضارع التام والماضي البسيط" },
+            { id: 48, level: "A2", en: "Technology, Smartphones & Social Media", ar: "التكنولوجيا والهواتف الذكية ووسائل التواصل" },
+            { id: 49, level: "A2", en: "Past Continuous: Interrupted Actions (While / When)", ar: "الماضي المستمر وتقاطع الأحداث" },
+            { id: 50, level: "A2", en: "First Conditional: Real Possibilities (If + Present)", ar: "الجملة الشرطية الأولى: الاحتمالات الواقعية" },
+            { id: 51, level: "A2", en: "Adverbs of Manner (Quickly, Carefully, Well)", ar: "ظروف الحال وكيفية أداء الأفعال" },
+            { id: 52, level: "A2", en: "Healthy Lifestyle, Diet & Fitness", ar: "نمط الحياة الصحي والغذاء واللياقة" },
+            { id: 53, level: "A2", en: "Pronouns: Something, Anything, Nothing, Everything", ar: "الضمائر غير المحددة" },
+            { id: 54, level: "A2", en: "Describing Art, Movies & Books", ar: "وصف الأفلام والكتب والأعمال الفنية" },
+            { id: 55, level: "A2", en: "A2 Final Consolidation & Fluency Check", ar: "المراجعة النهائية للمستوى A2 وتقييم الطلاقة" },
+
+            // B1 (56 - 75)
+            { id: 56, level: "B1", en: "Present Perfect Continuous (For & Since)", ar: "المضارع التام المستمر وتحديد المدة الزمنية" },
+            { id: 57, level: "B1", en: "Used to & Would: Past Habits & States", ar: "التعبير عن العادات الماضية التي تغيرت" },
+            { id: 58, level: "B1", en: "Second Conditional: Hypothetical Situations", ar: "الجملة الشرطية الثانية: المواقف الافتراضية" },
+            { id: 59, level: "B1", en: "Passive Voice: Present & Past Simple", ar: "المبني للمجهول في المضارع والماضي" },
+            { id: 60, level: "B1", en: "Relative Clauses (Who, Which, That, Where)", ar: "جمل الوصل لتعريف الأشخاص والأشياء والأماكن" },
+            { id: 61, level: "B1", en: "Modal Verbs of Deduction (Must, Might, Can't)", ar: "أفعال الاستنتاج والاحتمال المنطقي" },
+            { id: 62, level: "B1", en: "Job Interviews, CVs & Career Goals", ar: "مقابلات العمل والسيرة الذاتية والأهداف المهنية" },
+            { id: 63, level: "B1", en: "Reported Speech: Statements & Requests", ar: "الكلام المنقول: نقل الجمل والطلبات" },
+            { id: 64, level: "B1", en: "Reported Questions & Reporting Verbs", ar: "نقل الأسئلة وأفعال النقل المتنوعة" },
+            { id: 65, level: "B1", en: "Gerunds vs. Infinitives (Verb + -ing / to)", ar: "المصادر وصيغة الفعل المنتهي بـ ing" },
+            { id: 66, level: "B1", en: "Past Perfect: Sequencing Past Events", ar: "الماضي التام وترتيب الأحداث السابقة" },
+            { id: 67, level: "B1", en: "Environment, Climate Change & Sustainability", ar: "البيئة وتغير المناخ والاستدامة" },
+            { id: 68, level: "B1", en: "Phrasal Verbs in Daily Conversation", ar: "الأفعال المركبة الأكثر شيوعاً في المحادثة" },
+            { id: 69, level: "B1", en: "Expressing Opinions, Agreement & Polite Disagreement", ar: "التعبير عن الرأي والموافقة والاختلاف المهذب" },
+            { id: 70, level: "B1", en: "Education Systems & Lifelong Learning", ar: "أنظمة التعليم والتعلم مدى الحياة" },
+            { id: 71, level: "B1", en: "Tag Questions & Indirect Questions", ar: "الأسئلة المذيلة والأسئلة غير المباشرة المهذبة" },
+            { id: 72, level: "B1", en: "Culture, Traditions & Global Communication", ar: "الثقافة والتقاليد والتواصل العالمي" },
+            { id: 73, level: "B1", en: "Linking Words of Contrast & Cause (Although, Despite)", ar: "أدوات الربط للتناقض والسبب والنتيجة" },
+            { id: 74, level: "B1", en: "Writing Formal Emails & Complaint Letters", ar: "كتابة الرسائل الإلكترونية الرسمية ورسائل الشكوى" },
+            { id: 75, level: "B1", en: "B1 Intermediate Benchmark Review & Debate", ar: "تقييم المستوى المتوسط B1 ومناظرة تفاعلية" },
+
+            // B2 (76 - 95)
+            { id: 76, level: "B2", en: "Third Conditional: Regrets & Past Hypotheticals", ar: "الجملة الشرطية الثالثة: الندم وافتراضات الماضي" },
+            { id: 77, level: "B2", en: "Mixed Conditionals in Complex Arguments", ar: "الجمل الشرطية المختلطة في النقاشات المتقدمة" },
+            { id: 78, level: "B2", en: "Wishes & Regrets (I wish / If only)", ar: "التعبير عن التمني والندم في الحاضر والماضي" },
+            { id: 79, level: "B2", en: "Advanced Passive Structures & Causative (Have/Get sth done)", ar: "التراكيب المتقدمة للمبني للمجهول والسببية" },
+            { id: 80, level: "B2", en: "Future Continuous & Future Perfect", ar: "المستقبل المستمر والمستقبل التام" },
+            { id: 81, level: "B2", en: "Artificial Intelligence, Ethics & Future of Work", ar: "الذكاء الاصطناعي والأخلاقيات ومستقبل العمل" },
+            { id: 82, level: "B2", en: "Participle Clauses for Concise Writing", ar: "جمل اسم الفاعل والمفعول لاختصار الجمل بأناقة" },
+            { id: 83, level: "B2", en: "Modals in the Past (Should have, Could have, Must have)", ar: "الأفعال الناقصة في الماضي لتحليل المواقف" },
+            { id: 84, level: "B2", en: "Business English: Negotiations & Presentations", ar: "الإنجليزية للأعمال: التفاوض وتقديم العروض" },
+            { id: 85, level: "B2", en: "Media Literacy, Fake News & Critical Thinking", ar: "الوعي الإعلامي والأخبار المضللة والتفكير النقدي" },
+            { id: 86, level: "B2", en: "Idiomatic Expressions & Collocations for Fluency", ar: "التعابير الاصطلاحية والمتلازمات اللفظية للطلاقة" },
+            { id: 87, level: "B2", en: "Psychology, Mindset & Emotional Intelligence", ar: "علم النفس والعقلية والذكاء العاطفي" },
+            { id: 88, level: "B2", en: "Inversion for Emphasis (Never have I seen...)", ar: "أسلوب القلب النحوي للتأكيد والبلاغة" },
+            { id: 89, level: "B2", en: "Global Economy, Entrepreneurship & Innovation", ar: "الاقتصاد العالمي وريادة الأعمال والابتكار" },
+            { id: 90, level: "B2", en: "Non-Defining Relative Clauses & Quantifiers", ar: "جمل الوصل غير المحددة ومحددات الكمية المتقدمة" },
+            { id: 91, level: "B2", en: "Urbanization, Smart Cities & Architecture", ar: "التوسع الحضري والمدن الذكية والعمارة" },
+            { id: 92, level: "B2", en: "Subjunctive Mood in Formal Recommendations", ar: "صيغة الالتزام في التوصيات والقرارات الرسمية" },
+            { id: 93, level: "B2", en: "Structuring Persuasive Essays & Reports", ar: "هيكلة المقالات الإقناعية والتقارير الاحترافية" },
+            { id: 94, level: "B2", en: "Cross-Cultural Leadership & Conflict Resolution", ar: "القيادة متعددة الثقافات وحل النزاعات" },
+            { id: 95, level: "B2", en: "B2 Upper-Intermediate Mastery Synthesis", ar: "الخلاصة التقييمية للمستوى فوق المتوسط B2" },
+
+            // C1 (96 - 110)
+            { id: 96, level: "C1", en: "Cleft Sentences for Focus & Rhetorical Impact", ar: "الجمل المنقسمة للتركيز والتأثير البلاغي" },
+            { id: 97, level: "C1", en: "Nuances of Modality & Hedging in Academic Discourse", ar: "دلالات الاحتمال والتحوط اللغوي في الخطاب الأكاديمي" },
+            { id: 98, level: "C1", en: "Advanced Phrasal Verbs & Three-Part Verbs", ar: "الأفعال المركبة المتقدمة والثلاثية" },
+            { id: 99, level: "C1", en: "Geopolitics, Diplomacy & International Relations", ar: "الجيوسياسة والدبلوماسية والعلاقات الدولية" },
+            { id: 100, level: "C1", en: "Ellipsis & Substitution for Natural Cohesion", ar: "الحذف والاستبدال اللغوي لتماسك النص الطبيعي" },
+            { id: 101, level: "C1", en: "Scientific Breakthroughs, Bioethics & Space Exploration", ar: "الاكتشافات العلمية والأخلاقيات الحيوية واستكشاف الفضاء" },
+            { id: 102, level: "C1", en: "Register, Tone & Stylistic Variation", ar: "مستويات الخطاب والنبرة والتنويع الأسلوبي" },
+            { id: 103, level: "C1", en: "Metaphors, Euphemisms & Figurative Language", ar: "الاستعارات والتلطف اللفظي واللغة المجازية" },
+            { id: 104, level: "C1", en: "Law, Justice, Human Rights & Governance", ar: "القانون والعدالة وحقوق الإنسان والحوكمة" },
+            { id: 105, level: "C1", en: "Concessive Clauses & Complex Subordination", ar: "جمل الاستدراك والتبعية النحوية المركبة" },
+            { id: 106, level: "C1", en: "Behavioral Economics & Decision-Making Biases", ar: "الاقتصاد السلوكي وانحيازات اتخاذ القرار" },
+            { id: 107, level: "C1", en: "Distancing & Impersonal Reporting Structures", ar: "التراكيب غير الشخصية لنقل المعلومات بموضوعية" },
+            { id: 108, level: "C1", en: "Art History, Aesthetics & Cultural Criticism", ar: "تاريخ الفن وعلم الجمال والنقد الثقافي" },
+            { id: 109, level: "C1", en: "Executive Communication & Crisis Management", ar: "التواصل القيادي التنفيذي وإدارة الأزمات" },
+            { id: 110, level: "C1", en: "C1 Advanced Proficiency Assessment & Symposium", ar: "التقييم المتقدم للمستوى C1 وندوة نقاشية" },
+
+            // C2 (111 - 120)
+            { id: 111, level: "C2", en: "Lexical Precision, Synonyms & Subtle Connotations", ar: "الدقة المعجمية والفروق الظلالية بين المترادفات" },
+            { id: 112, level: "C2", en: "Rhetorical Devices, Oratory & Persuasive Mastery", ar: "المحسنات البلاغية وفن الخطابة والإقناع" },
+            { id: 113, level: "C2", en: "Philosophy of Mind, Consciousness & Epistemology", ar: "فلسفة العقل والوعي ونظرية المعرفة" },
+            { id: 114, level: "C2", en: "Archaic, Literary & Idiomatic Nuances in Literature", ar: "الدلالات الأدبية والتعابير المتجذرة في الأدب الإنجليزي" },
+            { id: 115, level: "C2", en: "Syntactic Flexibility & Fronting for Stylistic Effect", ar: "المرونة التركيبية والتقديم الأسلوبي" },
+            { id: 116, level: "C2", en: "Sociolinguistics, Dialects & World Englishes", ar: "علم اللغة الاجتماعي واللهجات وتنوعات الإنجليزية العالمية" },
+            { id: 117, level: "C2", en: "High-Stakes Negotiation, Diplomacy & Mediation", ar: "التفاوض رفيع المستوى والدبلوماسية والوساطة" },
+            { id: 118, level: "C2", en: "Deconstructing Complex Academic & Philosophical Texts", ar: "تفكيك وتحليل النصوص الأكاديمية والفلسفية المعقدة" },
+            { id: 119, level: "C2", en: "Humor, Irony, Satire & Pragmatic Competence", ar: "الفكاهة والسخرية الراقية والكفاءة التداولية" },
+            { id: 120, level: "C2", en: "C2 Grand Capstone: Mastery Defense & Graduation", ar: "التتويج النهائي للمنهج (الدرس 120): أطروحة الإتقان التام" }
+        ];
+
+        // دالة بناء الدرس الكامل لأي درس من 1 إلى 120
+        function buildFullCurriculum() {
+            const lessonsMap = new Map();
+            CORE_LESSONS.forEach(l => lessonsMap.set(l.id, l));
+
+            CURRICULUM_TOPICS.forEach(item => {
+                if (!lessonsMap.has(item.id)) {
+                    const code = `${item.level}-L${String(item.id).padStart(2, '0')}`;
+                    const isAdvanced = ['B2', 'C1', 'C2'].includes(item.level);
+                    const isIntermediate = ['A2', 'B1'].includes(item.level);
+
+                    lessonsMap.set(item.id, {
+                        id: item.id,
+                        code: code,
+                        level: item.level,
+                        title_en: item.en,
+                        title_ar: item.ar,
+                        duration: isAdvanced ? "60 mins" : "50 mins",
+                        objectives_ar: [
+                            `فهم واستيعاب المفاهيم الأساسية المتعلقة بموضوع: ${item.ar}.`,
+                            `توظيف التراكيب اللغوية والمفردات الجديدة في سياقات تواصلية واقعية.`,
+                            `تطوير مهارات الاستماع والنطق السليم والطلاقة التفاعلية في مستوى ${item.level}.`
+                        ],
+                        teacher_note_ar: `ملاحظة للأستاذ (${code}): ابدأ بتنشيط المعرفة السابقة للتلميذ حول "${item.ar}"، ثم انتقل إلى الحوار التفاعلي مع التركيز على النبرة الطبيعية وتصحيح الأخطاء بلطف.`,
+                        warmup_en: `Let's explore today's topic: "${item.en}". What ideas or words come to your mind first?`,
+                        warmup_ar: `دعنا نستكشف موضوع اليوم: "${item.ar}". ما الأفكار أو الكلمات التي تتبادر إلى ذهنك أولاً؟`,
+                        dialogue: [
+                            {
+                                speaker: "Teacher",
+                                text_en: `Welcome to lesson ${item.id}! Today we are focusing on ${item.en}. Are you ready to practice?`,
+                                phonetic_ar: `ويلكام تو ليسن ${item.id}! توداي وي آر فوكسينغ أون ذيس توبيك. آر يو ريدي تو براكتيس؟`,
+                                text_ar: `مرحباً بك في الدرس ${item.id}! اليوم نركز على ${item.ar}. هل أنت مستعد للتدرب؟`
+                            },
+                            {
+                                speaker: "Learner",
+                                text_en: `Yes, I am ready! This topic is very practical for improving my ${item.level} English skills.`,
+                                phonetic_ar: `يس، آي آم ريدي! ذيس توبيك إز فيري براكتيكال فور إمبروفينغ ماي إنغليش سكيلز.`,
+                                text_ar: `نعم، أنا مستعد! هذا الموضوع عملي جداً لتطوير مهاراتي في اللغة الإنجليزية لمستوى ${item.level}.`
+                            },
+                            {
+                                speaker: "Teacher",
+                                text_en: isAdvanced
+                                    ? `Precisely. Mastering the subtle nuances here will elevate both your spoken fluency and analytical precision.`
+                                    : `Great attitude! Let's look at clear examples and build your confidence step by step.`,
+                                phonetic_ar: isAdvanced
+                                    ? `بريسايسلي. ماسترينغ ذا ساتل نيوانسز هير ويل إيليفيت يور فلوينسي.`
+                                    : `غريت أتيتيود! ليتس لوك آت كلير إكزامبلز آند بيلد يور كونفيدنس.`,
+                                text_ar: isAdvanced
+                                    ? `بالضبط. إتقان الفروق الدقيقة هنا سيرفع من طلاقتك الشفهية ودقتك التحليلية.`
+                                    : `موقف رائع! دعنا ننظر إلى أمثلة واضحة ونبني ثقتك خطوة بخطوة.`
+                            },
+                            {
+                                speaker: "Learner",
+                                text_en: `Could you give me an example sentence so I can use it naturally in conversation?`,
+                                phonetic_ar: `كود يو غيف مي آن إكزامبل سينتنس سو آي كان يوز إت ناتشورالي؟`,
+                                text_ar: `هل يمكنك إعطائي جملة توضيحية حتى أتمكن من استخدامها بشكل طبيعي في المحادثة؟`
+                            }
+                        ],
+                        grammar: {
+                            topic_en: `Core Structures & Patterns: ${item.en}`,
+                            topic_ar: `التراكيب والقواعد الأساسية: ${item.ar}`,
+                            explanation_ar: `يركز هذا القسم على القاعدة البنائية لدرس (${item.ar}) وكيفية صياغة الجمل بدقة وسلاسة بما يتناسب مع معايير مستوى ${item.level}.`,
+                            table: [
+                                { col1: "Affirmative / Standard", col2: `We apply ${item.en.split(':')[0]} in context.`, col3: "صيغة الإثبات والتوظيف المباشر في السياق." },
+                                { col1: "Question / Inquiry", col2: `How does ${item.en.split(':')[0]} change the meaning?`, col3: "صيغة الاستفهام وطلب التوضيح." },
+                                { col1: "Nuanced / Formal", col2: isAdvanced ? "Had we considered this factor, the outcome would differ." : "It is important to practice this pattern daily.", col3: "التوظيف المتقدم والأسلوب المهني." }
+                            ],
+                            phonics_ar: "انتبه إلى نبر الكلمات (Word Stress) والتنغيم الصوتي (Intonation) عند الربط بين الكلمات في الجملة الواحدة."
+                        },
+                        vocabulary: [
+                            { word: "Context", phonetic_ar: "كونتكست", meaning_ar: "سياق الكلام", example_en: "Always learn new words in context.", example_ar: "تعلّم دائماً الكلمات الجديدة في سياقها." },
+                            { word: "Fluency", phonetic_ar: "فلوينسي", meaning_ar: "الطلاقة اللغوية", example_en: "Consistent speaking builds true fluency.", example_ar: "المحادثة المستمرة تبني الطلاقة الحقيقية." },
+                            { word: "Perspective", phonetic_ar: "بيرسبيكتيف", meaning_ar: "وجهة نظر / منظور", example_en: "That is an interesting perspective.", example_ar: "هذه وجهة نظر مثيرة للاهتمام." },
+                            { word: "Accurate", phonetic_ar: "أكيوريت", meaning_ar: "دقيق / صحيح", example_en: "Try to be accurate with your grammar.", example_ar: "حاول أن تكون دقيقاً في قواعدك." },
+                            { word: "Elaborate", phonetic_ar: "إيلابوريت", meaning_ar: "يشرح بالتفصيل", example_en: "Could you elaborate on that point?", example_ar: "هل يمكنك التوسع في شرح تلك النقطة؟" },
+                            { word: "Milestone", phonetic_ar: "مايلستون", meaning_ar: "محطة إنجاز مهمة", example_en: "Completing this lesson is a great milestone.", example_ar: "إتمام هذا الدرس محطة إنجاز رائعة." }
+                        ],
+                        reading: {
+                            title_en: `Exploring ${item.en}`,
+                            title_ar: `استكشاف: ${item.ar}`,
+                            passage_en: `Language mastery is a progressive journey across the CEFR framework. In lesson ${item.id} (${item.level}), learners engage deeply with "${item.en}". By combining active listening, structured grammar, and authentic dialogue, students bridge the gap between passive knowledge and confident real-world communication.`,
+                            passage_ar: `إتقان اللغة هو رحلة تصاعدية عبر الإطار الأوروبي المرجعي العام للغات (CEFR). في الدرس ${item.id} (${item.level})، يتفاعل المتعلمون بعمق مع موضوع "${item.ar}". ومن خلال الجمع بين الاستماع النشط والقواعد المنظمة والحوار الأصيل، يسد الطلاب الفجوة بين المعرفة النظرية والتواصل الواثق في الحياة الواقعية.`,
+                            questions: [
+                                { q_en: `What is the main focus of Lesson ${item.id}?`, q_ar: `ما هو التركيز الرئيسي للدرس ${item.id}؟`, ans_en: `The main focus is ${item.en}.`, ans_ar: `التركيز الرئيسي هو ${item.ar}.` },
+                                { q_en: "How do students bridge the gap to confident communication?", q_ar: "كيف يسد الطلاب الفجوة للوصول إلى التواصل الواثق؟", ans_en: "By combining active listening, structured grammar, and authentic dialogue.", ans_ar: "من خلال الجمع بين الاستماع النشط والقواعد المنظمة والحوار الأصيل." }
+                            ]
+                        },
+                        exercises: [
+                            {
+                                type: "mcq",
+                                question_en: `Which word means 'the situation or setting in which a word is used'?`,
+                                question_ar: "أي كلمة تعني 'السياق أو الموقف الذي تُستخدم فيه الكلمة'؟",
+                                options: ["Context", "Milestone", "Fluency", "Grammar"],
+                                answer: "Context",
+                                explanation_ar: "كلمة (Context) تعني السياق، وهي أساسية لفهم المعنى الدقيق."
+                            },
+                            {
+                                type: "mcq",
+                                question_en: `What CEFR level does Lesson ${item.id} belong to?`,
+                                question_ar: `إلى أي مستوى من مستويات CEFR ينتمي الدرس ${item.id}؟`,
+                                options: ["A0", "B1", item.level, "C2"].filter((v, i, a) => a.indexOf(v) === i),
+                                answer: item.level,
+                                explanation_ar: `هذا الدرس مصمم خصيصاً لمتعلمي المستوى ${item.level}.`
+                            },
+                            {
+                                type: "fill",
+                                question_en: `Form a meaningful sentence using the word 'Fluency' or 'Perspective'.`,
+                                question_ar: "كوّن جملة مفيدة باستخدام كلمة (Fluency) أو (Perspective).",
+                                answer: "Daily practice improves my English fluency.",
+                                explanation_ar: "نموذج إجابة مقترح: الممارسة اليومية تُحسّن طلاقتي في اللغة الإنجليزية."
+                            }
+                        ],
+                        homework_ar: `اكتب فقرة قصيرة (5 إلى 8 أسطر) باللغة الإنجليزية تطبق فيها قواعد ومفردات درس "${item.ar}"، واستعد لمناقشتها شفهياً في بداية الحصة القادمة.`
+                    });
+                }
+            });
+
+            return Array.from(lessonsMap.values()).sort((a, b) => a.id - b.id);
+        }
+
+        // ==========================================
+        // 3. حالة التطبيق (Application State)
+        // ==========================================
+        let ALL_LESSONS = buildFullCurriculum();
+        const requestedLevel = (new URLSearchParams(window.location.search).get('level') || '').toUpperCase();
+        let selectedLevelFilter = CEFR_LEVELS.some(level => level.code === requestedLevel) ? requestedLevel : 'ALL';
+        let currentLessonId = (ALL_LESSONS.find(lesson => lesson.level === selectedLevelFilter) || ALL_LESSONS[0]).id;
+        let currentTab = 'overview'; // overview, dialogue, grammar, vocab, reading, exercises
+        let showArabic = true;
+        let showPhonetic = true;
+        let revealAllAnswers = false;
+        let isFocusMode = false;
+        let userAnswers = {}; // تخزين إجابات التلميذ التفاعلية
+
+        // ==========================================
+        // 4. ميزة النطق الصوتي المدمج (Web Speech API)
+        // ==========================================
+        function speakText(text, rate = 0.92) {
+            if (!('speechSynthesis' in window)) {
+                showToast("المتصفح لا يدعم النطق الصوتي التلقائي.", "⚠️");
+                return;
+            }
+            window.speechSynthesis.cancel();
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'en-US';
+            utterance.rate = rate;
+
+            // محاولة اختيار صوت إنجليزي واضح
+            const voices = window.speechSynthesis.getVoices();
+            const preferredVoice = voices.find(v => v.lang.includes('en-US') && (v.name.includes('Google') || v.name.includes('Natural') || v.name.includes('Samantha'))) || voices.find(v => v.lang.startsWith('en'));
+            if (preferredVoice) utterance.voice = preferredVoice;
+
+            window.speechSynthesis.speak(utterance);
+            showToast(`جاري النطق: "${text.substring(0, 35)}${text.length > 35 ? '...' : ''}"`, "🔊");
+        }
+
+        // ==========================================
+        // 5. دوال العرض والتنقل
+        // ==========================================
+        function initApp() {
+            renderLevelPills();
+            renderSidebarLessons();
+            renderCurrentLesson();
+        }
+
+        function renderLevelPills() {
+            const container = document.getElementById('level-pills');
+            const pills = [{ code: 'ALL', label: 'الكل (120)' }, ...CEFR_LEVELS.map(l => ({ code: l.code, label: l.code }))];
+            container.innerHTML = pills.map(p => `
+                <button onclick="setLevelFilter('${p.code}')" class="px-2 py-1 rounded-lg text-xs font-bold transition ${selectedLevelFilter === p.code ? 'bg-navy-900 text-gold-400 dark:bg-amber-500 dark:text-navy-950 shadow-sm' : 'bg-slate-200/70 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-300 dark:hover:bg-slate-700'}">
+                    ${p.label}
+                </button>
+            `).join('');
+        }
+
+        function setLevelFilter(code) {
+            selectedLevelFilter = code;
+            renderLevelPills();
+            renderSidebarLessons();
+        }
+
+        function filterLessons() {
+            renderSidebarLessons();
+        }
+
+        function renderSidebarLessons() {
+            const query = document.getElementById('search-input').value.trim().toLowerCase();
+            const listContainer = document.getElementById('lessons-list');
+            let html = '';
+
+            CEFR_LEVELS.forEach(lvl => {
+                if (selectedLevelFilter !== 'ALL' && selectedLevelFilter !== lvl.code) return;
+
+                const levelLessons = ALL_LESSONS.filter(l => {
+                    if (l.level !== lvl.code) return false;
+                    if (!query) return true;
+                    return String(l.id).includes(query) ||
+                           l.code.toLowerCase().includes(query) ||
+                           l.title_en.toLowerCase().includes(query) ||
+                           l.title_ar.includes(query);
+                });
+
+                if (levelLessons.length === 0) return;
+
+                html += `
+                    <div class="space-y-1.5">
+                        <div class="sticky top-0 z-10 bg-slate-100/95 dark:bg-navy-850/95 backdrop-blur px-2.5 py-2 rounded-xl border border-slate-200/80 dark:border-slate-700/80">
+                            <div class="flex items-center justify-between">
+                                <span class="font-bold text-xs text-navy-900 dark:text-gold-400 flex items-center gap-1.5">
+                                    <span class="px-1.5 py-0.5 rounded text-white font-en text-[11px] ${lvl.color}">${lvl.code}</span>
+                                    <span>${lvl.nameAr}</span>
+                                </span>
+                                <span class="text-[10px] font-en text-slate-500 dark:text-slate-400">${lvl.nameEn}</span>
+                            </div>
+                            <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-1 leading-relaxed">${lvl.goalAr}</p>
+                        </div>
+                        <div class="space-y-1 pr-1">
+                            ${levelLessons.map(lesson => {
+                                const isActive = lesson.id === currentLessonId;
+                                return `
+                                    <button onclick="selectLesson(${lesson.id})" class="w-full text-right p-2.5 rounded-xl transition flex items-start gap-2.5 border ${isActive ? 'bg-navy-900 text-white border-gold-400 shadow-md dark:bg-amber-500/15 dark:border-amber-400' : 'bg-white dark:bg-navy-900/60 hover:bg-slate-100 dark:hover:bg-navy-850 border-transparent text-slate-700 dark:text-slate-200'}">
+                                        <span class="font-en text-xs font-bold px-2 py-1 rounded-lg shrink-0 ${isActive ? 'bg-amber-500 text-navy-950' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'}">
+                                            ${String(lesson.id).padStart(2, '0')}
+                                        </span>
+                                        <div class="min-w-0 flex-1">
+                                            <div class="font-en text-xs font-semibold truncate ${isActive ? 'text-gold-400' : 'text-navy-900 dark:text-white'}">${lesson.title_en}</div>
+                                            <div class="text-xs truncate mt-0.5 ${isActive ? 'text-slate-200' : 'text-slate-500 dark:text-slate-400'}">${lesson.title_ar}</div>
+                                        </div>
+                                    </button>
+                                `;
+                            }).join('')}
+                        </div>
+                    </div>
+                `;
+            });
+
+            listContainer.innerHTML = html || `<div class="text-center py-8 text-sm text-slate-400">لا توجد دروس مطابقة للبحث.</div>`;
+        }
+
+        function selectLesson(id) {
+            currentLessonId = id;
+            revealAllAnswers = false;
+            updateAnswersButtonUI();
+            renderSidebarLessons();
+            renderCurrentLesson();
+            document.getElementById('main-content').scrollTop = 0;
+            // إغلاق القائمة الجانبية في الجوال
+            const sidebar = document.getElementById('sidebar');
+            if (!sidebar.classList.contains('translate-x-full') && window.innerWidth < 1024) {
+                sidebar.classList.add('translate-x-full');
+            }
+        }
+
+        function prevLesson() {
+            if (currentLessonId > 1) selectLesson(currentLessonId - 1);
+            else showToast("أنت في الدرس الأول بالفعل.", "ℹ️");
+        }
+
+        function nextLesson() {
+            if (currentLessonId < ALL_LESSONS.length) selectLesson(currentLessonId + 1);
+            else showToast("لقد وصلت إلى نهاية المنهج (الدرس 120)!", "🎉");
+        }
+
+        function setTab(tab) {
+            currentTab = tab;
+            renderCurrentLesson();
+        }
+
+        // ==========================================
+        // 6. بناء واجهة الدرس التفاعلي والتبويبات الـ 6
+        // ==========================================
+        function renderCurrentLesson() {
+            const lesson = ALL_LESSONS.find(l => l.id === currentLessonId) || ALL_LESSONS[0];
+            const lvlInfo = CEFR_LEVELS.find(l => l.code === lesson.level) || CEFR_LEVELS[0];
+            document.getElementById('header-lesson-badge').textContent = lesson.code;
+
+            const tabs = [
+                { id: 'overview', label: '1. نظرة عامة والأهداف', icon: '🎯' },
+                { id: 'dialogue', label: '2. التمهيد والحوار', icon: '💬' },
+                { id: 'grammar', label: '3. القواعد والصوتيات', icon: '📐' },
+                { id: 'vocab', label: '4. المفردات والنطق', icon: '🗂️' },
+                { id: 'reading', label: '5. القراءة والفهم', icon: '📖' },
+                { id: 'exercises', label: '6. التمارين والواجب', icon: '✍️' }
+            ];
+
+            let tabContentHtml = '';
+
+            // التبويب 1: نظرة عامة والأهداف
+            if (currentTab === 'overview') {
+                tabContentHtml = `
+                    <div class="space-y-6 animate-fadeIn">
+                        <!-- ملاحظة الأستاذ (تختفي تلقائياً في وضع العرض للتلميذ) -->
+                        <div class="teacher-only bg-amber-50 dark:bg-amber-950/30 border-r-4 border-amber-500 p-4 rounded-2xl shadow-sm">
+                            <div class="flex items-center gap-2 text-amber-800 dark:text-gold-400 font-bold text-sm mb-1">
+                                <span>👨‍🏫 ملاحظة خاصة بالأستاذ (تُخفى تلقائياً عند تفعيل وضع العرض للتلميذ):</span>
+                            </div>
+                            <p class="text-sm text-amber-900/90 dark:text-amber-100/90 leading-relaxed">${lesson.teacher_note_ar}</p>
+                        </div>
+
+                        <!-- أهداف الدرس -->
+                        <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 shadow-sm">
+                            <h3 class="text-lg font-bold text-navy-900 dark:text-gold-400 mb-4 flex items-center gap-2">
+                                <span>🎯</span>
+                                <span>أهداف الدرس التعليمية (Learning Objectives)</span>
+                            </h3>
+                            <ul class="space-y-3">
+                                ${lesson.objectives_ar.map((obj, idx) => `
+                                    <li class="flex items-start gap-3 p-3 rounded-xl bg-slate-50 dark:bg-navy-850/70 border border-slate-100 dark:border-slate-800">
+                                        <span class="w-7 h-7 rounded-full bg-navy-900 text-gold-400 font-bold text-sm flex items-center justify-center shrink-0">${idx + 1}</span>
+                                        <span class="focus-scale-text text-base font-medium leading-relaxed">${obj}</span>
+                                    </li>
+                                `).join('')}
+                            </ul>
+                        </div>
+
+                        <!-- بطاقة المستوى -->
+                        <div class="bg-gradient-to-l from-navy-900 to-navy-850 text-white rounded-2xl p-5 flex flex-wrap items-center justify-between gap-4 border border-slate-700">
+                            <div>
+                                <span class="text-xs text-gold-400 font-bold">إطار الكفاءة اللغوية للمستوى ${lvlInfo.code} (${lvlInfo.nameAr})</span>
+                                <p class="text-sm text-slate-200 mt-1">${lvlInfo.goalAr}</p>
+                            </div>
+                            <button onclick="setTab('dialogue')" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-950 font-bold text-sm transition shadow-md">
+                                ابدأ الشرح مع التلميذ ←
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }
+
+            // التبويب 2: التمهيد والحوار التفاعلي
+            else if (currentTab === 'dialogue') {
+                tabContentHtml = `
+                    <div class="space-y-6">
+                        <!-- سؤال التمهيد (Warm-up) -->
+                        <div class="bg-sky-50 dark:bg-sky-950/30 border border-sky-200 dark:border-sky-800/60 rounded-2xl p-5">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs font-bold uppercase tracking-wider text-sky-700 dark:text-sky-400">🔥 سؤال التمهيد والتنشيط (Warm-Up)</span>
+                                <button onclick="speakText('${escapeQuotes(lesson.warmup_en)}')" class="px-3 py-1 rounded-lg bg-sky-600 text-white text-xs font-bold hover:bg-sky-500 flex items-center gap-1">
+                                    <span>🔊</span> استمع
+                                </button>
+                            </div>
+                            <p class="font-en text-lg sm:text-xl font-semibold text-navy-900 dark:text-white focus-scale-text">${lesson.warmup_en}</p>
+                            ${showArabic ? `<p class="text-sm text-slate-600 dark:text-slate-300 mt-2 border-t border-sky-200/60 dark:border-sky-800/60 pt-2">${lesson.warmup_ar}</p>` : ''}
+                        </div>
+
+                        <!-- الحوار التفاعلي -->
+                        <div class="bg-white dark:bg-navy-900 rounded-2xl p-5 sm:p-6 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+                            <div class="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-3">
+                                <h3 class="text-lg font-bold text-navy-900 dark:text-gold-400">💬 الحوار التفاعلي المباشر (Interactive Dialogue)</h3>
+                                <span class="text-xs text-slate-500">انقر على أي جملة لسماع النطق الصحيح</span>
+                            </div>
+
+                            <div class="space-y-4">
+                                ${lesson.dialogue.map(line => {
+                                    const isTeacher = line.speaker.toLowerCase() === 'teacher';
+                                    return `
+                                        <div class="flex flex-col ${isTeacher ? 'items-start' : 'items-end'}">
+                                            <div class="max-w-2xl w-full rounded-2xl p-4 border transition hover:shadow-md ${isTeacher ? 'bg-slate-50 dark:bg-navy-850 border-slate-200 dark:border-slate-700 rounded-tr-none' : 'bg-amber-50/70 dark:bg-amber-950/25 border-amber-200 dark:border-amber-800/50 rounded-tl-none'}">
+                                                <div class="flex items-center justify-between mb-1.5">
+                                                    <span class="text-xs font-bold px-2.5 py-0.5 rounded-full ${isTeacher ? 'bg-navy-900 text-gold-400' : 'bg-amber-500 text-navy-950'}">
+                                                        ${isTeacher ? '👨‍🏫 الأستاذ (Teacher)' : '🎓 المتعلم (Learner)'}
+                                                    </span>
+                                                    <div class="flex items-center gap-1.5">
+                                                        <button onclick="speakText('${escapeQuotes(line.text_en)}', 0.72)" title="نطق بطيء للتدريب" class="px-2 py-1 rounded-lg bg-slate-200/80 dark:bg-slate-700 text-xs font-bold hover:bg-amber-400 hover:text-navy-950 transition">
+                                                            🐢 بطيء
+                                                        </button>
+                                                        <button onclick="speakText('${escapeQuotes(line.text_en)}', 0.95)" title="نطق طبيعي" class="px-2.5 py-1 rounded-lg bg-navy-900 text-white dark:bg-amber-500 dark:text-navy-950 text-xs font-bold hover:opacity-90 transition flex items-center gap-1">
+                                                            <span>🔊</span> استمع
+                                                        </button>
+                                                    </div>
+                                                </div>
+                                                <p onclick="speakText('${escapeQuotes(line.text_en)}')" class="font-en text-lg sm:text-xl font-semibold text-navy-900 dark:text-white cursor-pointer hover:text-amber-600 dark:hover:text-gold-400 transition focus-scale-text">
+                                                    ${line.text_en}
+                                                </p>
+                                                ${showPhonetic && line.phonetic_ar ? `<p class="text-xs sm:text-sm text-sky-700 dark:text-sky-300 font-semibold mt-1.5">🗣️ النطق: ${line.phonetic_ar}</p>` : ''}
+                                                ${showArabic ? `<p class="text-sm text-slate-600 dark:text-slate-300 mt-1.5 pt-1.5 border-t border-slate-200/60 dark:border-slate-700/60">${line.text_ar}</p>` : ''}
+                                            </div>
+                                        </div>
+                                    `;
+                                }).join('')}
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+
+            // التبويب 3: القواعد والصوتيات
+            else if (currentTab === 'grammar') {
+                tabContentHtml = `
+                    <div class="space-y-6">
+                        <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
+                            <div>
+                                <span class="text-xs font-bold text-amber-600 dark:text-gold-400">📐 القاعدة النحوية للدرس</span>
+                                <h3 class="font-en text-xl sm:text-2xl font-bold text-navy-900 dark:text-white mt-1">${lesson.grammar.topic_en}</h3>
+                                <p class="text-base font-bold text-slate-600 dark:text-slate-300">${lesson.grammar.topic_ar}</p>
+                            </div>
+
+                            <div class="p-4 rounded-xl bg-slate-50 dark:bg-navy-850 border border-slate-200/70 dark:border-slate-700 leading-relaxed text-base focus-scale-text">
+                                ${lesson.grammar.explanation_ar}
+                            </div>
+
+                            <!-- جدول القاعدة المنظم -->
+                            <div class="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-700">
+                                <table class="w-full text-right border-collapse">
+                                    <thead>
+                                        <tr class="bg-navy-900 text-white text-xs sm:text-sm">
+                                            <th class="p-3.5 font-bold">القاعدة / الصيغة</th>
+                                            <th class="p-3.5 font-bold font-en text-left">Example (Click to Listen)</th>
+                                            <th class="p-3.5 font-bold">المعنى والتوضيح</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="divide-y divide-slate-200 dark:divide-slate-700 text-sm sm:text-base">
+                                        ${lesson.grammar.table.map(row => `
+                                            <tr class="hover:bg-slate-50 dark:hover:bg-navy-850/60 transition">
+                                                <td class="p-3.5 font-bold text-navy-900 dark:text-gold-400 font-en text-left">${row.col1}</td>
+                                                <td class="p-3.5 font-en text-left">
+                                                    <button onclick="speakText('${escapeQuotes(row.col2)}')" class="inline-flex items-center gap-2 text-left font-semibold text-sky-700 dark:text-sky-300 hover:underline focus-scale-text">
+                                                        <span>🔊</span>
+                                                        <span>${row.col2}</span>
+                                                    </button>
+                                                </td>
+                                                <td class="p-3.5 text-slate-700 dark:text-slate-300">${showArabic ? row.col3 : '•••'}</td>
+                                            </tr>
+                                        `).join('')}
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- بطاقة الصوتيات (Phonics & Pronunciation) -->
+                        <div class="bg-purple-50 dark:bg-purple-950/30 border border-purple-200 dark:border-purple-800/60 rounded-2xl p-5">
+                            <h4 class="font-bold text-purple-900 dark:text-purple-300 flex items-center gap-2 mb-2">
+                                <span>🎙️</span>
+                                <span>ملاحظة الصوتيات والنطق السليم (Phonics & Pronunciation)</span>
+                            </h4>
+                            <p class="text-sm sm:text-base text-purple-950/90 dark:text-purple-100/90 leading-relaxed focus-scale-text">
+                                ${lesson.grammar.phonics_ar}
+                            </p>
+                        </div>
+                    </div>
+                `;
+            }
+
+            // التبويب 4: المفردات والنطق
+            else if (currentTab === 'vocab') {
+                tabContentHtml = `
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <h3 class="text-lg font-bold text-navy-900 dark:text-gold-400">🗂️ بطاقات المفردات التفاعلية (Vocabulary Flashcards)</h3>
+                            <span class="text-xs text-slate-500">انقر على البطاقة لسماع نطق الكلمة والمثال</span>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            ${lesson.vocabulary.map(v => `
+                                <div class="bg-white dark:bg-navy-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 shadow-sm hover:border-amber-400 transition flex flex-col justify-between group">
+                                    <div>
+                                        <div class="flex items-center justify-between gap-2 mb-2">
+                                            <h4 onclick="speakText('${escapeQuotes(v.word)}')" class="font-en text-2xl font-extrabold text-navy-900 dark:text-white cursor-pointer group-hover:text-amber-600 dark:group-hover:text-gold-400 transition">
+                                                ${v.word}
+                                            </h4>
+                                            <button onclick="speakText('${escapeQuotes(v.word)}')" class="p-2.5 rounded-xl bg-navy-900 text-gold-400 hover:bg-amber-500 hover:text-navy-950 transition shadow-sm" title="استمع للكلمة">
+                                                🔊
+                                            </button>
+                                        </div>
+                                        <div class="flex flex-wrap items-center gap-2 mb-3">
+                                            ${showPhonetic ? `<span class="px-2.5 py-1 rounded-lg bg-sky-100 dark:bg-sky-900/40 text-sky-800 dark:text-sky-300 text-xs font-bold">🗣️ ${v.phonetic_ar}</span>` : ''}
+                                            ${showArabic ? `<span class="px-2.5 py-1 rounded-lg bg-emerald-100 dark:bg-emerald-900/40 text-emerald-800 dark:text-emerald-300 text-sm font-bold">${v.meaning_ar}</span>` : ''}
+                                        </div>
+                                    </div>
+                                    <div class="pt-3 border-t border-slate-100 dark:border-slate-800">
+                                        <div class="flex items-center justify-between gap-2">
+                                            <p onclick="speakText('${escapeQuotes(v.example_en)}')" class="font-en text-sm sm:text-base font-medium text-slate-700 dark:text-slate-200 cursor-pointer hover:underline focus-scale-text">
+                                                "${v.example_en}"
+                                            </p>
+                                            <button onclick="speakText('${escapeQuotes(v.example_en)}')" class="text-xs text-slate-400 hover:text-amber-500 shrink-0">🔊 مثال</button>
+                                        </div>
+                                        ${showArabic ? `<p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">${v.example_ar}</p>` : ''}
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+            }
+
+            // التبويب 5: نص القراءة والفهم
+            else if (currentTab === 'reading') {
+                tabContentHtml = `
+                    <div class="space-y-6">
+                        <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+                            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 dark:border-slate-800 pb-4">
+                                <div>
+                                    <span class="text-xs font-bold text-amber-600 dark:text-gold-400">📖 نص القراءة الاستيعابية (Reading Passage)</span>
+                                    <h3 class="font-en text-xl sm:text-2xl font-bold text-navy-900 dark:text-white mt-1">${lesson.reading.title_en}</h3>
+                                    ${showArabic ? `<p class="text-sm text-slate-500 dark:text-slate-400">${lesson.reading.title_ar}</p>` : ''}
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <button onclick="speakText('${escapeQuotes(lesson.reading.passage_en)}', 0.78)" class="px-3.5 py-2 rounded-xl bg-slate-100 dark:bg-navy-850 hover:bg-slate-200 dark:hover:bg-slate-700 text-xs font-bold transition">
+                                        🐢 قراءة بطيئة
+                                    </button>
+                                    <button onclick="speakText('${escapeQuotes(lesson.reading.passage_en)}', 0.95)" class="px-4 py-2 rounded-xl bg-navy-900 text-gold-400 hover:bg-amber-500 hover:text-navy-950 text-xs sm:text-sm font-bold transition shadow">
+                                        🔊 استمع للنص كاملاً
+                                    </button>
+                                </div>
+                            </div>
+
+                            <p class="font-en text-lg sm:text-xl leading-loose text-slate-800 dark:text-slate-100 bg-slate-50/80 dark:bg-navy-850/60 p-5 rounded-2xl border border-slate-200/60 dark:border-slate-700/60 focus-scale-text">
+                                ${lesson.reading.passage_en}
+                            </p>
+
+                            ${showArabic ? `
+                                <div class="p-4 rounded-xl bg-emerald-50/60 dark:bg-emerald-950/20 border border-emerald-200/60 dark:border-emerald-800/40">
+                                    <span class="text-xs font-bold text-emerald-700 dark:text-emerald-400 block mb-1">الترجمة العربية للنص:</span>
+                                    <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">${lesson.reading.passage_ar}</p>
+                                </div>
+                            ` : ''}
+                        </div>
+
+                        <!-- أسئلة الفهم -->
+                        <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+                            <h4 class="font-bold text-lg text-navy-900 dark:text-gold-400">❓ أسئلة الفهم والاستيعاب (Comprehension Questions)</h4>
+                            <div class="space-y-3">
+                                ${lesson.reading.questions.map((q, idx) => {
+                                    const qKey = `read-${lesson.id}-${idx}`;
+                                    const isRevealed = revealAllAnswers || userAnswers[qKey];
+                                    return `
+                                        <div class="p-4 rounded-xl bg-slate-50 dark:bg-navy-850 border border-slate-200 dark:border-slate-700">
+                                            <div class="flex items-start justify-between gap-3">
+                                                <div>
+                                                    <p class="font-en font-bold text-base sm:text-lg text-navy-900 dark:text-white focus-scale-text">${idx + 1}. ${q.q_en}</p>
+                                                    ${showArabic ? `<p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">${q.q_ar}</p>` : ''}
+                                                </div>
+                                                <button onclick="revealSingleAnswer('${qKey}')" class="px-3 py-1.5 rounded-lg bg-amber-500/20 text-amber-700 dark:text-gold-400 border border-amber-500/30 text-xs font-bold hover:bg-amber-500 hover:text-navy-950 transition shrink-0">
+                                                    ${isRevealed ? '✓ الإجابة' : 'كشف الإجابة'}
+                                                </button>
+                                            </div>
+                                            ${isRevealed ? `
+                                                <div class="mt-3 pt-3 border-t border-slate-200 dark:border-slate-700 flex items-center justify-between bg-emerald-50 dark:bg-emerald-950/30 p-3 rounded-lg">
+                                                    <div>
+                                                        <p class="font-en font-bold text-emerald-800 dark:text-emerald-300">${q.ans_en}</p>
+                                                        ${showArabic ? `<p class="text-xs text-emerald-700 dark:text-emerald-400 mt-0.5">${q.ans_ar}</p>` : ''}
+                                                    </div>
+                                                    <button onclick="speakText('${escapeQuotes(q.ans_en)}')" class="p-2 rounded-lg bg-emerald-600 text-white text-xs">🔊</button>
+                                                </div>
+                                            ` : ''}
+                                        </div>
+                                    `;
+                                }).join('')}
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+
+            // التبويب 6: التمارين التفاعلية والواجب المنزلي
+            else if (currentTab === 'exercises') {
+                tabContentHtml = `
+                    <div class="space-y-6">
+                        <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
+                            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 dark:border-slate-800 pb-3">
+                                <h3 class="text-lg font-bold text-navy-900 dark:text-gold-400">✍️ التمارين التفاعلية المباشرة (Interactive Exercises)</h3>
+                                <button onclick="toggleAllAnswers()" class="px-3.5 py-1.5 rounded-xl bg-navy-900 text-gold-400 text-xs font-bold hover:opacity-90">
+                                    ${revealAllAnswers ? 'إخفاء جميع الإجابات' : 'كشف جميع الإجابات والشرح'}
+                                </button>
+                            </div>
+
+                            <div class="space-y-5">
+                                ${lesson.exercises.map((ex, idx) => {
+                                    const exKey = `ex-${lesson.id}-${idx}`;
+                                    const selectedOpt = userAnswers[exKey];
+                                    const showResult = revealAllAnswers || selectedOpt !== undefined;
+
+                                    return `
+                                        <div class="p-5 rounded-2xl bg-slate-50 dark:bg-navy-850 border border-slate-200 dark:border-slate-700 space-y-3">
+                                            <div class="flex items-start justify-between gap-2">
+                                                <div>
+                                                    <span class="inline-block px-2 py-0.5 rounded bg-navy-900 text-gold-400 font-en text-xs font-bold mb-1">Exercise ${idx + 1}</span>
+                                                    <p class="font-en text-base sm:text-lg font-bold text-navy-900 dark:text-white focus-scale-text">${ex.question_en}</p>
+                                                    ${showArabic ? `<p class="text-sm text-slate-600 dark:text-slate-300 mt-1">${ex.question_ar}</p>` : ''}
+                                                </div>
+                                                <button onclick="speakText('${escapeQuotes(ex.question_en)}')" class="p-2 rounded-lg bg-slate-200 dark:bg-slate-700 text-xs shrink-0">🔊</button>
+                                            </div>
+
+                                            ${ex.type === 'mcq' ? `
+                                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
+                                                    ${ex.options.map(opt => {
+                                                        let btnStyle = "bg-white dark:bg-navy-900 border-slate-300 dark:border-slate-600 hover:border-amber-500";
+                                                        if (showResult) {
+                                                            if (opt === ex.answer) {
+                                                                btnStyle = "bg-emerald-600 text-white border-emerald-600 font-bold shadow-md";
+                                                            } else if (opt === selectedOpt && opt !== ex.answer) {
+                                                                btnStyle = "bg-rose-600 text-white border-rose-600";
+                                                            }
+                                                        }
+                                                        return `
+                                                            <button onclick="submitMcqAnswer('${exKey}', '${escapeQuotes(opt)}', '${escapeQuotes(ex.answer)}')" class="p-3 rounded-xl border text-left font-en text-base transition flex items-center justify-between ${btnStyle}">
+                                                                <span>${opt}</span>
+                                                                ${showResult && opt === ex.answer ? '<span>✓</span>' : ''}
+                                                                ${showResult && opt === selectedOpt && opt !== ex.answer ? '<span>✕</span>' : ''}
+                                                            </button>
+                                                        `;
+                                                    }).join('')}
+                                                </div>
+                                            ` : `
+                                                <div class="pt-1">
+                                                    <button onclick="revealSingleAnswer('${exKey}')" class="px-4 py-2 rounded-xl bg-amber-500 text-navy-950 font-bold text-xs sm:text-sm hover:bg-amber-400 transition">
+                                                        ${showResult ? '✓ الإجابة النموذجية ظاهرة' : 'اضغط لكشف الإجابة النموذجية'}
+                                                    </button>
+                                                </div>
+                                            `}
+
+                                            ${showResult ? `
+                                                <div class="p-3.5 rounded-xl bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-300 dark:border-emerald-800 text-sm space-y-1">
+                                                    <div class="font-bold text-emerald-800 dark:text-emerald-300 font-en">Correct Answer: ${ex.answer}</div>
+                                                    <div class="text-emerald-900 dark:text-emerald-200">💡 الشرح التربوي: ${ex.explanation_ar}</div>
+                                                </div>
+                                            ` : ''}
+                                        </div>
+                                    `;
+                                }).join('')}
+                            </div>
+                        </div>
+
+                        <!-- قسم الواجب المنزلي (Homework) -->
+                        <div class="bg-gradient-to-l from-navy-900 to-navy-850 text-white rounded-2xl p-6 border border-gold-400/40 shadow-lg">
+                            <div class="flex items-center gap-2.5 text-gold-400 font-bold text-lg mb-2">
+                                <span>🏠</span>
+                                <span>الواجب المنزلي والتطبيق العملي (Homework Assignment)</span>
+                            </div>
+                            <p class="text-slate-100 text-base leading-relaxed focus-scale-text">${lesson.homework_ar}</p>
+                        </div>
+                    </div>
+                `;
+            }
+
+            // تجميع رأس الدرس والتبويبات مع المحتوى
+            document.getElementById('lesson-container').innerHTML = `
+                <!-- بطاقة عنوان الدرس -->
+                <div class="bg-white dark:bg-navy-900 rounded-3xl p-5 sm:p-7 border border-slate-200 dark:border-slate-800 shadow-sm mb-6">
+                    <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+                        <div class="flex items-center gap-2">
+                            <span class="px-3 py-1 rounded-xl text-white font-en font-extrabold text-sm ${lvlInfo.color}">${lesson.code}</span>
+                            <span class="px-3 py-1 rounded-xl bg-slate-100 dark:bg-navy-850 text-slate-700 dark:text-slate-300 text-xs font-bold">
+                                المستوى ${lvlInfo.code}: ${lvlInfo.nameAr}
+                            </span>
+                            <span class="hidden sm:inline-block px-3 py-1 rounded-xl bg-amber-500/15 text-amber-700 dark:text-gold-400 text-xs font-en font-bold">
+                                ⏱️ ${lesson.duration}
+                            </span>
+                        </div>
+                        <button onclick="speakText('${escapeQuotes(lesson.title_en)}')" class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-navy-850 hover:bg-amber-500 hover:text-navy-950 text-xs font-bold transition flex items-center gap-1.5">
+                            <span>🔊</span> نطق عنوان الدرس
+                        </button>
+                    </div>
+                    <h1 class="font-en text-2xl sm:text-3xl font-extrabold text-navy-900 dark:text-white tracking-tight focus-scale-title">
+                        ${lesson.title_en}
+                    </h1>
+                    <h2 class="text-lg sm:text-xl font-bold text-amber-600 dark:text-gold-400 mt-1">
+                        ${lesson.title_ar}
+                    </h2>
+                </div>
+
+                <!-- شريط التبويبات الـ 6 للشرح المنظم -->
+                <div class="flex overflow-x-auto gap-2 pb-2 mb-6 no-scrollbar">
+                    ${tabs.map(t => `
+                        <button onclick="setTab('${t.id}')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition flex items-center gap-2 border ${currentTab === t.id ? 'bg-navy-900 text-gold-400 border-gold-400 shadow-md dark:bg-amber-500 dark:text-navy-950 dark:border-amber-400' : 'bg-white dark:bg-navy-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-navy-850'}">
+                            <span>${t.icon}</span>
+                            <span>${t.label}</span>
+                        </button>
+                    `).join('')}
+                </div>
+
+                <!-- محتوى التبويب النشط -->
+                ${tabContentHtml}
+            `;
+        }
+
+        // ==========================================
+        // 7. دوال التفاعل وأزرار التحكم السريع
+        // ==========================================
+        function submitMcqAnswer(key, chosen, correct) {
+            userAnswers[key] = chosen;
+            if (chosen === correct) {
+                speakText("Excellent! " + correct);
+                showToast("إجابة صحيحة! أحسنت 👏", "✅");
+            } else {
+                showToast("حاول مرة أخرى أو راجع الشرح.", "❌");
+            }
+            renderCurrentLesson();
+        }
+
+        function revealSingleAnswer(key) {
+            userAnswers[key] = !userAnswers[key];
+            renderCurrentLesson();
+        }
+
+        function toggleAllAnswers() {
+            revealAllAnswers = !revealAllAnswers;
+            updateAnswersButtonUI();
+            renderCurrentLesson();
+            showToast(revealAllAnswers ? "تم إظهار جميع الإجابات" : "تم إخفاء الإجابات", "👁️");
+        }
+
+        function updateAnswersButtonUI() {
+            const btn = document.getElementById('toggle-answers-btn');
+            if (revealAllAnswers) {
+                btn.className = "px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-amber-500/20 border-amber-500 text-gold-400";
+                btn.innerHTML = `<span>🙈</span><span class="hidden md:inline">إخفاء الإجابات</span>`;
+            } else {
+                btn.className = "px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-slate-800 border-slate-600 text-slate-200 hover:bg-slate-700";
+                btn.innerHTML = `<span>👁️</span><span class="hidden md:inline">إظهار الإجابات</span>`;
+            }
+        }
+
+        function toggleArabic() {
+            showArabic = !showArabic;
+            const btn = document.getElementById('toggle-ar-btn');
+            if (showArabic) {
+                btn.className = "px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-emerald-600/20 border-emerald-500/40 text-emerald-300 hover:bg-emerald-600/30";
+                btn.innerHTML = `<span>ع</span><span class="hidden md:inline">الترجمة: ظاهرة</span>`;
+            } else {
+                btn.className = "px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-slate-800 border-slate-600 text-slate-400 hover:bg-slate-700";
+                btn.innerHTML = `<span>ع</span><span class="hidden md:inline">الترجمة: مخفية</span>`;
+            }
+            renderCurrentLesson();
+            showToast(showArabic ? "تم إظهار الترجمة العربية" : "تم إخفاء الترجمة لاختبار فهم التلميذ", "🌐");
+        }
+
+        function togglePhonetic() {
+            showPhonetic = !showPhonetic;
+            const btn = document.getElementById('toggle-phonetic-btn');
+            if (showPhonetic) {
+                btn.className = "px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-sky-600/20 border-sky-500/40 text-sky-300 hover:bg-sky-600/30";
+                btn.innerHTML = `<span>🗣️</span><span class="hidden md:inline">النطق العربي: ظاهر</span>`;
+            } else {
+                btn.className = "px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-slate-800 border-slate-600 text-slate-400 hover:bg-slate-700";
+                btn.innerHTML = `<span>🗣️</span><span class="hidden md:inline">النطق العربي: مخفي</span>`;
+            }
+            renderCurrentLesson();
+        }
+
+        function toggleFocusMode() {
+            isFocusMode = !isFocusMode;
+            document.body.classList.toggle('focus-mode', isFocusMode);
+            const btn = document.getElementById('focus-mode-btn');
+            if (isFocusMode) {
+                btn.innerHTML = `<span>🔙</span><span>إنهاء وضع العرض</span>`;
+                btn.className = "px-3 py-2 rounded-xl text-xs sm:text-sm font-bold bg-rose-600 text-white shadow-md hover:bg-rose-500 transition flex items-center gap-1.5";
+                showToast("تم تفعيل وضع العرض للتلميذ: أُخفيت القوائم وملاحظات الأستاذ وكُبّر الخط.", "🖥️");
+            } else {
+                btn.innerHTML = `<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"></path></svg><span>وضع العرض للتلميذ</span>`;
+                btn.className = "px-3 py-2 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-l from-amber-500 to-yellow-500 text-navy-950 shadow-md hover:brightness-110 transition flex items-center gap-1.5";
+                showToast("تمت العودة إلى وضع الأستاذ الكامل.", "👨‍🏫");
+            }
+        }
+
+        function toggleDarkMode() {
+            const isDark = document.documentElement.classList.toggle('dark');
+            document.getElementById('theme-icon').textContent = isDark ? '☀️' : '🌙';
+            showToast(isDark ? "تم تفعيل الوضع الليلي المريح للعين" : "تم تفعيل الوضع النهاري الناصع", isDark ? "🌙" : "☀️");
+        }
+
+        function toggleMobileSidebar() {
+            const sidebar = document.getElementById('sidebar');
+            sidebar.classList.toggle('translate-x-full');
+        }
+
+        // دعم استيراد ملف JSON خارجي إذا رغب الأستاذ بتحديث أو دمج بيانات إضافية
+        function handleJsonUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                try {
+                    const parsed = JSON.parse(e.target.result);
+                    const incomingLessons = Array.isArray(parsed) ? parsed : (parsed.lessons || []);
+                    if (incomingLessons.length > 0) {
+                        const map = new Map(ALL_LESSONS.map(l => [l.id, l]));
+                        incomingLessons.forEach((item, index) => {
+                            const id = item.id || item.lesson_number || (index + 1);
+                            const existing = map.get(id) || {};
+                            map.set(id, { ...existing, ...item, id });
+                        });
+                        ALL_LESSONS = Array.from(map.values()).sort((a, b) => a.id - b.id);
+                        renderSidebarLessons();
+                        renderCurrentLesson();
+                        showToast(`تم دمج ${incomingLessons.length} درس من ملف JSON بنجاح!`, "📂");
+                    } else {
+                        showToast("لم يتم العثور على مصفوفة دروس صالحة في الملف.", "⚠️");
+                    }
+                } catch (err) {
+                    showToast("حدث خطأ أثناء قراءة ملف JSON.", "❌");
+                }
+            };
+            reader.readAsText(file);
+        }
+
+        function escapeQuotes(str) {
+            return String(str || '').replace(/'/g, "\\'").replace(/"/g, '&quot;');
+        }
+
+        let toastTimeout;
+        function showToast(msg, icon = "✨") {
+            const box = document.getElementById('toast-box');
+            document.getElementById('toast-msg').textContent = msg;
+            document.getElementById('toast-icon').textContent = icon;
+            box.classList.remove('translate-y-20', 'opacity-0');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                box.classList.add('translate-y-20', 'opacity-0');
+            }, 3000);
+        }
+
+        // تشغيل التطبيق عند التحميل
+        window.addEventListener('DOMContentLoaded', initApp);
+    </script>
+</body>
+</html>

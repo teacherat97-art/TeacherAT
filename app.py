@@ -6061,6 +6061,19 @@ def english_foundation():
     return redirect(url_for("content_foundation_levels"))
 
 
+@app.route("/english-foundation/curriculum")
+@login_required
+def english_foundation_curriculum():
+    curriculum_path = (
+        Path(app.root_path) / "data" / "english_foundation" / "teacherat_a0_c2.html"
+    )
+    if not curriculum_path.is_file():
+        abort(404)
+    response = send_file(curriculum_path, mimetype="text/html", max_age=0)
+    response.headers["Cache-Control"] = "private, no-store"
+    return response
+
+
 @app.route("/english-foundation/placement-test")
 @login_required
 def english_placement_test():

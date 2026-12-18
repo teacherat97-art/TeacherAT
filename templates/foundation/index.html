@@ -6,6 +6,7 @@
     <h1>الدورة التأسيسية في اللغة الإنجليزية</h1>
     <p>مسار مستقل حسب CEFR من A0 إلى C2. داخل كل مستوى يستطيع المدير إضافة الدروس وتعيين الأستاذ المسؤول.</p>
     <div class="hero-actions">
+      <a class="btn primary" href="{{ url_for('english_foundation_curriculum') }}">فتح المنهج التفاعلي كاملًا (120 درسًا)</a>
       <a class="btn primary" href="{{ url_for('english_placement_test') }}">اختبار تحديد المستوى</a>
       {% if is_admin %}
       <a class="btn ghost" href="{{ url_for('admin_add_grade') }}">+ إضافة مستوى CEFR</a>
