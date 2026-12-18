@@ -1,11 +1,24 @@
 """Offline validation of TeacherAT routes, Jinja templates, and download data."""
 import os, re, sys
+from pathlib import Path
+from flask import render_template
+from markupsafe import escape
 
 sys.path.insert(0, os.path.dirname(__file__))
 os.environ.setdefault("SECRET_KEY", "test-secret")
 os.environ.setdefault("DATABASE_URL", "sqlite://")
 
-from app import app, TEACHER_AT_RELEASES
+from app import (
+    LESSON_CONTENT_GRADES,
+    TEACHER_AT_RELEASES,
+    app,
+    find_lesson_content_for_imported_lesson,
+    find_imported_lesson_location,
+    load_imported_curriculum,
+    load_lesson_content,
+    load_lesson_content_index,
+    lesson_content_matches_imported_index,
+)
 
 EXPECTED_SIZES = {
     "TeacherAT_Primary_Teacher_Setup_v1.0.exe": "2.41 MB",
@@ -57,7 +70,7 @@ for release in TEACHER_AT_RELEASES:
 # 2) Route + template rendering checks
 client = app.test_client()
 with app.app_context():
-    for path in ["/TeacherAT", "/teacherat", "/", "/login", "/payment-terms"]:
+    for path in ["/TeacherAT", "/teacherat", "/", "/login", "/payment-terms", "/lesson-content"]:
         resp = client.get(path)
         if resp.status_code != 200:
             errors.append(f"GET {path} -> {resp.status_code}")
@@ -77,6 +90,56 @@ with app.app_context():
     for price in ["2,500", "4,500", "6,000", "7,000", "3,000", "5,000", "6,500", "7,500"]:
         if price not in body:
             errors.append(f"/TeacherAT missing price {price}")
+
+    base_template = (Path(app.root_path) / "templates" / "base.html").read_text(encoding="utf-8")
+    registered_endpoints = {rule.endpoint for rule in app.url_map.iter_rules()}
+    for endpoint in re.findall(r"url_for\(['\"]([^'\"]+)", base_template):
+        if endpoint not in registered_endpoints:
+            errors.append(f"base.html references missing endpoint: {endpoint}")
+
+    for grade_id in sorted(LESSON_CONTENT_GRADES):
+        index = load_lesson_content_index(grade_id) or {}
+        curriculum = load_imported_curriculum(grade_id)
+        if not index or not curriculum:
+            errors.append(f"{grade_id}: lesson index or imported curriculum is missing")
+            continue
+        for lesson in curriculum["lessons"]:
+            lesson_id = str(lesson.get("lesson_id") or "")
+            location = find_imported_lesson_location(grade_id, lesson_id)
+            if not location:
+                errors.append(f"{grade_id}/{lesson_id}: imported lesson is not linked in index")
+                continue
+            term, unit, indexed_lesson = location
+            payload = load_lesson_content(grade_id, lesson_id)
+            if payload:
+                payload_curriculum = payload.get("curriculum") or {}
+                payload_term = payload_curriculum.get("term") or {}
+                payload_unit = payload_curriculum.get("sequence_or_unit") or {}
+                if (
+                    str(payload_term.get("id")) != str(term.get("term_id"))
+                    or str(payload_unit.get("id")) != str(unit.get("unit_id"))
+                    or not lesson_content_matches_imported_index(payload, indexed_lesson)
+                ):
+                    payload = None
+            if not payload:
+                payload = find_lesson_content_for_imported_lesson(
+                    grade_id, term, unit, indexed_lesson
+                )
+            if payload:
+                if not lesson_content_matches_imported_index(payload, indexed_lesson):
+                    errors.append(f"{grade_id}/{lesson_id}: rich lesson title does not match index")
+            else:
+                with app.test_request_context(
+                    f"/lesson-content/{grade_id}/{term['term_id']}/{unit['unit_id']}/{lesson_id}"
+                ):
+                    rendered = render_template(
+                        "lesson_content_imported.html",
+                        lesson_data=lesson,
+                        grade_id=grade_id,
+                    )
+                title = lesson.get("title_ar") or lesson.get("title_en")
+                if not title or str(escape(title)) not in rendered:
+                    errors.append(f"{grade_id}/{lesson_id}: imported fallback lesson did not render")
 
 body_home = client.get("/").get_data(as_text=True)
 if "url_for" in body_home:

@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% set title = lesson_data.title_ar or lesson_data.title_en %}
+{% macro render_value(value) %}
+  {% if value is mapping %}
+    <div class="imported-data-object">
+      {% for key, child in value.items() %}
+      <div class="imported-data-field"><h4 dir="auto">{{ key.replace('_', ' ') }}</h4>{{ render_value(child) }}</div>
+      {% endfor %}
+    </div>
+  {% elif value is sequence and value is not string %}
+    <ol class="imported-data-list">{% for child in value %}<li>{{ render_value(child) }}</li>{% endfor %}</ol>
+  {% elif value is boolean %}
+    <p>{{ "نعم" if value else "لا" }}</p>
+  {% elif value is not none %}
+    <p dir="auto">{{ value }}</p>
+  {% endif %}
+{% endmacro %}
+{% block content %}
+<style>
+.imported-data-object{display:grid;gap:12px}.imported-data-field{padding:12px;border:1px solid rgba(214,168,43,.2);border-radius:14px}.imported-data-field h4{margin:0 0 7px}.imported-data-field p{margin:4px 0;white-space:pre-wrap;line-height:1.9}.imported-data-list{display:grid;gap:8px;padding-inline-start:28px}.imported-data-list p{margin:0;white-space:pre-wrap;line-height:1.9}
+</style>
+<section class="page-hero"><div><span class="lesson-label">{{ grade_id }} · محتوى المنهج</span><h1 dir="auto">{{ lesson_data.title_ar or lesson_data.title_en }}</h1>{% if lesson_data.title_en and lesson_data.title_ar %}<p dir="ltr">{{ lesson_data.title_en }}</p>{% endif %}</div></section>
+<section class="section">
+  {% set hidden_fields = ['lesson_id', 'grade_id', 'unit_id', 'unit_order', 'unit_title_en', 'unit_title_ar', 'lesson_order', 'title_en', 'title_ar'] %}
+  {% for key, value in lesson_data.items() if key not in hidden_fields %}
+  <div class="panel"><h2>{{ key.replace('_', ' ') }}</h2>{{ render_value(value) }}</div>
+  {% endfor %}
+  <div class="hero-actions"><a class="btn ghost" href="{{ url_for('lesson_content_grade', grade_id=grade_id) }}">العودة إلى قائمة الدروس</a></div>
+</section>
+{% endblock %}

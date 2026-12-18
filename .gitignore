@@ -9,11 +9,22 @@ venv/
 # Python cache
 __pycache__/
 *.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
 # Environment variables and secrets
 .env
 .env.*
 !.env.example
+secrets/
+credentials.json
+credentials-*.json
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
 
 # Vercel local files
 .vercel/
@@ -23,10 +34,23 @@ instance/
 *.db
 *.sqlite
 *.sqlite3
+*.db-*
+*.sqlite-*
+*.wal
+*.shm
 
 # Private user uploads
 # CVs, payment proofs, lesson uploads, etc.
 private_uploads/
+
+# Local archives and backups
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.bak
+*.dump
 
 # Operating system files
 .DS_Store

@@ -1,699 +1,727 @@
 {
-  "schema_version": "teacherat_lesson_content_index_v1",
-  "grade_id": "5AP",
-  "grade_name_ar": "السنة الخامسة ابتدائي",
-  "grade_name_en": "5th Primary",
-  "terms": [
-    {
-      "term_id": "term1",
-      "term_number": 1,
-      "title_ar": "الفصل الأول",
-      "title_en": null,
-      "units": [
-        {
-          "unit_id": "preliminary",
-          "unit_order": 0,
-          "title_ar": "دروس تمهيدية",
-          "title_en": "Preliminary Lessons",
-          "lessons": [
-            {
-              "lesson_id": "pre_l1",
-              "lesson_number": 1,
-              "number_in_section": 1,
-              "section": null,
-              "title": "Greetings and Farewells",
-              "title_ar": "التحيات والوداع"
-            },
-            {
-              "lesson_id": "pre_l2",
-              "lesson_number": 2,
-              "number_in_section": 2,
-              "section": null,
-              "title": "Ordinal Numbers",
-              "title_ar": "الأعداد الترتيبية"
-            },
-            {
-              "lesson_id": "pre_l3",
-              "lesson_number": 3,
-              "number_in_section": 3,
-              "section": null,
-              "title": "Cardinal Numbers",
-              "title_ar": "الأعداد الأصلية"
-            },
-            {
-              "lesson_id": "pre_l4",
-              "lesson_number": 4,
-              "number_in_section": 4,
-              "section": null,
-              "title": "Shapes",
-              "title_ar": "الأشكال"
-            }
-          ]
-        },
-        {
-          "unit_id": "u1",
-          "unit_order": 1,
-          "title_ar": "المهن والوظائف والهوايات",
-          "title_en": "Jobs, Occupations and Hobbies",
-          "lessons": [
-            {
-              "lesson_id": "u1_l1",
-              "lesson_number": 1,
-              "number_in_section": 1,
-              "section": {
-                "id": "u1_s1",
-                "order": 1,
-                "title_en": "Section One"
-              },
-              "title": "I Get Ready",
-              "title_ar": "أستعد"
-            },
-            {
-              "lesson_id": "u1_l2",
-              "lesson_number": 2,
-              "number_in_section": 2,
-              "section": {
-                "id": "u1_s1",
-                "order": 1,
-                "title_en": "Section One"
-              },
-              "title": "I Interact",
-              "title_ar": "أتفاعل"
-            },
-            {
-              "lesson_id": "u1_l3",
-              "lesson_number": 3,
-              "number_in_section": 3,
-              "section": {
-                "id": "u1_s1",
-                "order": 1,
-                "title_en": "Section One"
-              },
-              "title": "I Read and Discover",
-              "title_ar": "أقرأ وأكتشف"
-            },
-            {
-              "lesson_id": "u1_l4",
-              "lesson_number": 4,
-              "number_in_section": 4,
-              "section": {
-                "id": "u1_s1",
-                "order": 1,
-                "title_en": "Section One"
-              },
-              "title": "I Read and Understand",
-              "title_ar": "أقرأ وأفهم"
-            },
-            {
-              "lesson_id": "u1_l5",
-              "lesson_number": 5,
-              "number_in_section": 5,
-              "section": {
-                "id": "u1_s1",
-                "order": 1,
-                "title_en": "Section One"
-              },
-              "title": "I Read and Discover",
-              "title_ar": "أقرأ وأكتشف"
-            },
-            {
-              "lesson_id": "u1_l6",
-              "lesson_number": 6,
-              "number_in_section": 6,
-              "section": {
-                "id": "u1_s1",
-                "order": 1,
-                "title_en": "Section One"
-              },
-              "title": "I Learn and Enjoy",
-              "title_ar": "أتعلم وأستمتع"
-            },
-            {
-              "lesson_id": "u1_l7",
-              "lesson_number": 7,
-              "number_in_section": 7,
-              "section": {
-                "id": "u1_s1",
-                "order": 1,
-                "title_en": "Section One"
-              },
-              "title": "I Learn to Write",
-              "title_ar": "أتعلم الكتابة"
-            },
-            {
-              "lesson_id": "u1_l8",
-              "lesson_number": 8,
-              "number_in_section": 8,
-              "section": {
-                "id": "u1_s1",
-                "order": 1,
-                "title_en": "Section One"
-              },
-              "title": "I Write",
-              "title_ar": "أكتب"
-            },
-            {
-              "lesson_id": "u1_s2_l1",
-              "lesson_number": 9,
-              "number_in_section": 1,
-              "section": {
-                "id": "u1_s2",
-                "order": 2,
-                "title_ar": "الهوايات",
-                "title_en": "Hobbies"
-              },
-              "title": "I Read and Interact",
-              "title_ar": "أقرأ وأتفاعل"
-            },
-            {
-              "lesson_id": "u1_s2_l2",
-              "lesson_number": 10,
-              "number_in_section": 2,
-              "section": {
-                "id": "u1_s2",
-                "order": 2,
-                "title_ar": "الهوايات",
-                "title_en": "Hobbies"
-              },
-              "title": "I Read and Discover",
-              "title_ar": "أقرأ وأكتشف"
-            },
-            {
-              "lesson_id": "u1_s2_l3",
-              "lesson_number": 11,
-              "number_in_section": 3,
-              "section": {
-                "id": "u1_s2",
-                "order": 2,
-                "title_ar": "الهوايات",
-                "title_en": "Hobbies"
-              },
-              "title": "I Read and Understand",
-              "title_ar": "أقرأ وأفهم"
-            },
-            {
-              "lesson_id": "u1_s2_l4",
-              "lesson_number": 12,
-              "number_in_section": 4,
-              "section": {
-                "id": "u1_s2",
-                "order": 2,
-                "title_ar": "الهوايات",
-                "title_en": "Hobbies"
-              },
-              "title": "I Read and Discover",
-              "title_ar": "أقرأ وأكتشف"
-            },
-            {
-              "lesson_id": "u1_s2_l5",
-              "lesson_number": 13,
-              "number_in_section": 5,
-              "section": {
-                "id": "u1_s2",
-                "order": 2,
-                "title_ar": "الهوايات",
-                "title_en": "Hobbies"
-              },
-              "title": "I Learn and Enjoy",
-              "title_ar": "أتعلم وأستمتع"
-            },
-            {
-              "lesson_id": "u1_s2_l6",
-              "lesson_number": 14,
-              "number_in_section": 6,
-              "section": {
-                "id": "u1_s2",
-                "order": 2,
-                "title_ar": "الهوايات",
-                "title_en": "Hobbies"
-              },
-              "title": "I Learn to Write",
-              "title_ar": "أتعلم الكتابة"
-            },
-            {
-              "lesson_id": "u1_s2_l7",
-              "lesson_number": 15,
-              "number_in_section": 7,
-              "section": {
-                "id": "u1_s2",
-                "order": 2,
-                "title_ar": "الهوايات",
-                "title_en": "Hobbies"
-              },
-              "title": "I Write",
-              "title_ar": "أكتب"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "term_id": "term2",
-      "term_number": 2,
-      "title_ar": "الفصل الثاني",
-      "title_en": null,
-      "units": [
-        {
-          "unit_id": "u2",
-          "unit_order": 2,
-          "title_ar": "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
-          "title_en": "Home Town – City / Village: Amenities, Directions and Signs",
-          "lessons": [
-            {
-              "lesson_id": "u2_s1_l1",
-              "lesson_number": 1,
-              "number_in_section": 1,
-              "section": {
-                "id": "u2_s1",
-                "order": 1,
-                "title_ar": "المرافق",
-                "title_en": "Amenities"
-              },
-              "title": "I Get Ready",
-              "title_ar": "أستعد"
-            },
-            {
-              "lesson_id": "u2_s1_l2",
-              "lesson_number": 2,
-              "number_in_section": 2,
-              "section": {
-                "id": "u2_s1",
-                "order": 1,
-                "title_ar": "المرافق",
-                "title_en": "Amenities"
-              },
-              "title": "Reading",
-              "title_ar": "قراءة"
-            },
-            {
-              "lesson_id": "u2_s1_l3",
-              "lesson_number": 3,
-              "number_in_section": 3,
-              "section": {
-                "id": "u2_s1",
-                "order": 1,
-                "title_ar": "المرافق",
-                "title_en": "Amenities"
-              },
-              "title": "I Read and Interact",
-              "title_ar": "أقرأ وأتفاعل"
-            },
-            {
-              "lesson_id": "u2_s1_l4",
-              "lesson_number": 4,
-              "number_in_section": 4,
-              "section": {
-                "id": "u2_s1",
-                "order": 1,
-                "title_ar": "المرافق",
-                "title_en": "Amenities"
-              },
-              "title": "I Read and Repeat",
-              "title_ar": "أقرأ وأكرر"
-            },
-            {
-              "lesson_id": "u2_s1_l5",
-              "lesson_number": 5,
-              "number_in_section": 5,
-              "section": {
-                "id": "u2_s1",
-                "order": 1,
-                "title_ar": "المرافق",
-                "title_en": "Amenities"
-              },
-              "title": "I Read and Discover",
-              "title_ar": "أقرأ وأكتشف"
-            },
-            {
-              "lesson_id": "u2_s1_l6",
-              "lesson_number": 6,
-              "number_in_section": 6,
-              "section": {
-                "id": "u2_s1",
-                "order": 1,
-                "title_ar": "المرافق",
-                "title_en": "Amenities"
-              },
-              "title": "I Read and Understand",
-              "title_ar": "أقرأ وأفهم"
-            },
-            {
-              "lesson_id": "u2_s1_l7",
-              "lesson_number": 7,
-              "number_in_section": 7,
-              "section": {
-                "id": "u2_s1",
-                "order": 1,
-                "title_ar": "المرافق",
-                "title_en": "Amenities"
-              },
-              "title": "I Read and Discover",
-              "title_ar": "أقرأ وأكتشف"
-            },
-            {
-              "lesson_id": "u2_s1_l8",
-              "lesson_number": 8,
-              "number_in_section": 8,
-              "section": {
-                "id": "u2_s1",
-                "order": 1,
-                "title_ar": "المرافق",
-                "title_en": "Amenities"
-              },
-              "title": "I Learn and Enjoy",
-              "title_ar": "أتعلم وأستمتع"
-            },
-            {
-              "lesson_id": "u2_s1_l9",
-              "lesson_number": 9,
-              "number_in_section": 9,
-              "section": {
-                "id": "u2_s1",
-                "order": 1,
-                "title_ar": "المرافق",
-                "title_en": "Amenities"
-              },
-              "title": "I Learn to Write",
-              "title_ar": "أتعلم الكتابة"
-            },
-            {
-              "lesson_id": "u2_s1_l10",
-              "lesson_number": 10,
-              "number_in_section": 10,
-              "section": {
-                "id": "u2_s1",
-                "order": 1,
-                "title_ar": "المرافق",
-                "title_en": "Amenities"
-              },
-              "title": "I Write",
-              "title_ar": "أكتب"
-            },
-            {
-              "lesson_id": "u2_s2_l1",
-              "lesson_number": 11,
-              "number_in_section": 1,
-              "section": {
-                "id": "u2_s2",
-                "order": 2,
-                "title_ar": "الاتجاهات والإشارات",
-                "title_en": "Directions and Signs"
-              },
-              "title": "I Read and Interact",
-              "title_ar": "أقرأ وأتفاعل"
-            },
-            {
-              "lesson_id": "u2_s2_l2",
-              "lesson_number": 12,
-              "number_in_section": 2,
-              "section": {
-                "id": "u2_s2",
-                "order": 2,
-                "title_ar": "الاتجاهات والإشارات",
-                "title_en": "Directions and Signs"
-              },
-              "title": "I Read and Discover",
-              "title_ar": "أقرأ وأكتشف"
-            },
-            {
-              "lesson_id": "u2_s2_l3",
-              "lesson_number": 13,
-              "number_in_section": 3,
-              "section": {
-                "id": "u2_s2",
-                "order": 2,
-                "title_ar": "الاتجاهات والإشارات",
-                "title_en": "Directions and Signs"
-              },
-              "title": "I Read and Understand",
-              "title_ar": "أقرأ وأفهم"
-            },
-            {
-              "lesson_id": "u2_s2_l4",
-              "lesson_number": 14,
-              "number_in_section": 4,
-              "section": {
-                "id": "u2_s2",
-                "order": 2,
-                "title_ar": "الاتجاهات والإشارات",
-                "title_en": "Directions and Signs"
-              },
-              "title": "I Read and Discover",
-              "title_ar": "أقرأ وأكتشف"
-            },
-            {
-              "lesson_id": "u2_s2_l5",
-              "lesson_number": 15,
-              "number_in_section": 5,
-              "section": {
-                "id": "u2_s2",
-                "order": 2,
-                "title_ar": "الاتجاهات والإشارات",
-                "title_en": "Directions and Signs"
-              },
-              "title": "I Learn and Enjoy",
-              "title_ar": "أتعلم وأستمتع"
-            },
-            {
-              "lesson_id": "u2_s2_l6",
-              "lesson_number": 16,
-              "number_in_section": 6,
-              "section": {
-                "id": "u2_s2",
-                "order": 2,
-                "title_ar": "الاتجاهات والإشارات",
-                "title_en": "Directions and Signs"
-              },
-              "title": "I Learn to Write",
-              "title_ar": "أتعلم الكتابة"
-            },
-            {
-              "lesson_id": "u2_s2_l7",
-              "lesson_number": 17,
-              "number_in_section": 7,
-              "section": {
-                "id": "u2_s2",
-                "order": 2,
-                "title_ar": "الاتجاهات والإشارات",
-                "title_en": "Directions and Signs"
-              },
-              "title": "I Write",
-              "title_ar": "أكتب"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "term_id": "term3",
-      "term_number": 3,
-      "title_ar": "الفصل الثالث",
-      "title_en": null,
-      "units": [
-        {
-          "unit_id": "u3",
-          "unit_order": 3,
-          "title_ar": "العطل والسفر",
-          "title_en": "Holidays and Travelling",
-          "lessons": [
-            {
-              "lesson_id": "u3_s1_l1",
-              "lesson_number": 1,
-              "number_in_section": 1,
-              "section": {
-                "id": "u3_s1",
-                "order": 1,
-                "title_ar": "العطل",
-                "title_en": "Holidays"
-              },
-              "title": "I Get Ready",
-              "title_ar": "أستعد"
-            },
-            {
-              "lesson_id": "u3_s1_l2",
-              "lesson_number": 2,
-              "number_in_section": 2,
-              "section": {
-                "id": "u3_s1",
-                "order": 1,
-                "title_ar": "العطل",
-                "title_en": "Holidays"
-              },
-              "title": "I Read and Interact",
-              "title_ar": "أقرأ وأتفاعل"
-            },
-            {
-              "lesson_id": "u3_s1_l3",
-              "lesson_number": 3,
-              "number_in_section": 3,
-              "section": {
-                "id": "u3_s1",
-                "order": 1,
-                "title_ar": "العطل",
-                "title_en": "Holidays"
-              },
-              "title": "I Read and Discover",
-              "title_ar": "أقرأ وأكتشف"
-            },
-            {
-              "lesson_id": "u3_s1_l4",
-              "lesson_number": 4,
-              "number_in_section": 4,
-              "section": {
-                "id": "u3_s1",
-                "order": 1,
-                "title_ar": "العطل",
-                "title_en": "Holidays"
-              },
-              "title": "I Read and Understand",
-              "title_ar": "أقرأ وأفهم"
-            },
-            {
-              "lesson_id": "u3_s1_l5",
-              "lesson_number": 5,
-              "number_in_section": 5,
-              "section": {
-                "id": "u3_s1",
-                "order": 1,
-                "title_ar": "العطل",
-                "title_en": "Holidays"
-              },
-              "title": "I Read and Discover",
-              "title_ar": "أقرأ وأكتشف"
-            },
-            {
-              "lesson_id": "u3_s1_l6",
-              "lesson_number": 6,
-              "number_in_section": 6,
-              "section": {
-                "id": "u3_s1",
-                "order": 1,
-                "title_ar": "العطل",
-                "title_en": "Holidays"
-              },
-              "title": "I Learn and Enjoy",
-              "title_ar": "أتعلم وأستمتع"
-            },
-            {
-              "lesson_id": "u3_s1_l7",
-              "lesson_number": 7,
-              "number_in_section": 7,
-              "section": {
-                "id": "u3_s1",
-                "order": 1,
-                "title_ar": "العطل",
-                "title_en": "Holidays"
-              },
-              "title": "I Learn to Write",
-              "title_ar": "أتعلم الكتابة"
-            },
-            {
-              "lesson_id": "u3_s1_l8",
-              "lesson_number": 8,
-              "number_in_section": 8,
-              "section": {
-                "id": "u3_s1",
-                "order": 1,
-                "title_ar": "العطل",
-                "title_en": "Holidays"
-              },
-              "title": "I Write",
-              "title_ar": "أكتب"
-            },
-            {
-              "lesson_id": "u3_s2_l1",
-              "lesson_number": 9,
-              "number_in_section": 1,
-              "section": {
-                "id": "u3_s2",
-                "order": 2,
-                "title_ar": "السفر",
-                "title_en": "Travelling"
-              },
-              "title": "I Read and Interact",
-              "title_ar": "أقرأ وأتفاعل"
-            },
-            {
-              "lesson_id": "u3_s2_l2",
-              "lesson_number": 10,
-              "number_in_section": 2,
-              "section": {
-                "id": "u3_s2",
-                "order": 2,
-                "title_ar": "السفر",
-                "title_en": "Travelling"
-              },
-              "title": "I Listen and Discover",
-              "title_ar": "أستمع وأكتشف"
-            },
-            {
-              "lesson_id": "u3_s2_l3",
-              "lesson_number": 11,
-              "number_in_section": 3,
-              "section": {
-                "id": "u3_s2",
-                "order": 2,
-                "title_ar": "السفر",
-                "title_en": "Travelling"
-              },
-              "title": "I Read and Understand",
-              "title_ar": "أقرأ وأفهم"
-            },
-            {
-              "lesson_id": "u3_s2_l4",
-              "lesson_number": 12,
-              "number_in_section": 4,
-              "section": {
-                "id": "u3_s2",
-                "order": 2,
-                "title_ar": "السفر",
-                "title_en": "Travelling"
-              },
-              "title": "I Read and Discover",
-              "title_ar": "أقرأ وأكتشف"
-            },
-            {
-              "lesson_id": "u3_s2_l5",
-              "lesson_number": 13,
-              "number_in_section": 5,
-              "section": {
-                "id": "u3_s2",
-                "order": 2,
-                "title_ar": "السفر",
-                "title_en": "Travelling"
-              },
-              "title": "I Learn and Enjoy",
-              "title_ar": "أتعلم وأستمتع"
-            },
-            {
-              "lesson_id": "u3_s2_l6",
-              "lesson_number": 14,
-              "number_in_section": 6,
-              "section": {
-                "id": "u3_s2",
-                "order": 2,
-                "title_ar": "السفر",
-                "title_en": "Travelling"
-              },
-              "title": "I Learn to Write",
-              "title_ar": "أتعلم الكتابة"
-            },
-            {
-              "lesson_id": "u3_s2_l7",
-              "lesson_number": 15,
-              "number_in_section": 7,
-              "section": {
-                "id": "u3_s2",
-                "order": 2,
-                "title_ar": "السفر",
-                "title_en": "Travelling"
-              },
-              "title": "I Write",
-              "title_ar": "أكتب"
-            }
-          ]
-        }
-      ]
-    }
-  ]
+    "schema_version":  "teacherat_lesson_content_index_v1",
+    "grade_id":  "5AP",
+    "grade_name_ar":  "السنة الخامسة ابتدائي",
+    "grade_name_en":  "5th Primary",
+    "terms":  [
+                  {
+                      "term_id":  "term1",
+                      "term_number":  1,
+                      "title_ar":  "الفصل الأول",
+                      "title_en":  null,
+                      "units":  [
+                                    {
+                                        "unit_id":  "preliminary",
+                                        "unit_order":  0,
+                                        "title_ar":  "دروس تمهيدية",
+                                        "title_en":  "Preliminary Lessons",
+                                        "lessons":  [
+                                                        {
+                                                            "lesson_id":  "pre_l1",
+                                                            "lesson_number":  1,
+                                                            "number_in_section":  1,
+                                                            "section":  {
+                                                                            "id":  "preliminary",
+                                                                            "order":  0,
+                                                                            "title_ar":  "التحيات والوداع",
+                                                                            "title_en":  "Greetings \u0026 Farewells"
+                                                                        },
+                                                            "title":  "Greetings and Farewells",
+                                                            "title_ar":  "التحيات والوداع"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "pre_l2",
+                                                            "lesson_number":  2,
+                                                            "number_in_section":  2,
+                                                            "section":  {
+                                                                            "id":  "preliminary",
+                                                                            "order":  0,
+                                                                            "title_ar":  "الأعداد الترتيبية",
+                                                                            "title_en":  "Ordinal Numbers"
+                                                                        },
+                                                            "title":  "Ordinal Numbers",
+                                                            "title_ar":  "الأعداد الترتيبية"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "pre_l3",
+                                                            "lesson_number":  3,
+                                                            "number_in_section":  3,
+                                                            "section":  {
+                                                                            "id":  "preliminary",
+                                                                            "order":  0,
+                                                                            "title_ar":  "الأعداد الأصلية",
+                                                                            "title_en":  "Cardinal Numbers"
+                                                                        },
+                                                            "title":  "Cardinal Numbers",
+                                                            "title_ar":  "الأعداد الأصلية"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "pre_l4",
+                                                            "lesson_number":  4,
+                                                            "number_in_section":  4,
+                                                            "section":  {
+                                                                            "id":  "preliminary",
+                                                                            "order":  0,
+                                                                            "title_ar":  "الأشكال",
+                                                                            "title_en":  "Shapes"
+                                                                        },
+                                                            "title":  "Shapes",
+                                                            "title_ar":  "الأشكال"
+                                                        }
+                                                    ]
+                                    },
+                                    {
+                                        "unit_id":  "u1",
+                                        "unit_order":  1,
+                                        "title_ar":  "المهن والوظائف والهوايات",
+                                        "title_en":  "Jobs, Occupations and Hobbies",
+                                        "lessons":  [
+                                                        {
+                                                            "lesson_id":  "u1_s1_l1",
+                                                            "lesson_number":  1,
+                                                            "number_in_section":  1,
+                                                            "section":  {
+                                                                            "id":  "section_1",
+                                                                            "order":  1,
+                                                                            "title_ar":  "القسم الأول: المهن",
+                                                                            "title_en":  "Section One: Jobs"
+                                                                        },
+                                                            "title":  "I Get Ready",
+                                                            "title_ar":  "أستعد"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u1_s1_l2",
+                                                            "lesson_number":  2,
+                                                            "number_in_section":  2,
+                                                            "section":  {
+                                                                            "id":  "section_1",
+                                                                            "order":  1,
+                                                                            "title_ar":  "القسم الأول: المهن",
+                                                                            "title_en":  "Section One: Jobs"
+                                                                        },
+                                                            "title":  "I Interact",
+                                                            "title_ar":  "أتفاعل"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u1_s1_l3",
+                                                            "lesson_number":  3,
+                                                            "number_in_section":  3,
+                                                            "section":  {
+                                                                            "id":  "section_1",
+                                                                            "order":  1,
+                                                                            "title_ar":  "القسم الأول: المهن",
+                                                                            "title_en":  "Section One: Jobs"
+                                                                        },
+                                                            "title":  "I Read and Discover",
+                                                            "title_ar":  "أقرأ وأكتشف"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u1_s1_l4",
+                                                            "lesson_number":  4,
+                                                            "number_in_section":  4,
+                                                            "section":  {
+                                                                            "id":  "section_1",
+                                                                            "order":  1,
+                                                                            "title_ar":  "القسم الأول: المهن",
+                                                                            "title_en":  "Section One: Jobs"
+                                                                        },
+                                                            "title":  "I Read and Understand",
+                                                            "title_ar":  "أقرأ وأفهم"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u1_s1_l5",
+                                                            "lesson_number":  5,
+                                                            "number_in_section":  5,
+                                                            "section":  {
+                                                                            "id":  "section_1",
+                                                                            "order":  1,
+                                                                            "title_ar":  "القسم الأول: المهن",
+                                                                            "title_en":  "Section One: Jobs"
+                                                                        },
+                                                            "title":  "I Read and Discover",
+                                                            "title_ar":  "أقرأ وأكتشف"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u1_s1_l6",
+                                                            "lesson_number":  6,
+                                                            "number_in_section":  6,
+                                                            "section":  {
+                                                                            "id":  "section_1",
+                                                                            "order":  1,
+                                                                            "title_ar":  "القسم الأول: المهن",
+                                                                            "title_en":  "Section One: Jobs"
+                                                                        },
+                                                            "title":  "I Learn and Enjoy",
+                                                            "title_ar":  "أتعلم وأستمتع"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u1_s1_l7",
+                                                            "lesson_number":  7,
+                                                            "number_in_section":  7,
+                                                            "section":  {
+                                                                            "id":  "section_1",
+                                                                            "order":  1,
+                                                                            "title_ar":  "القسم الأول: المهن",
+                                                                            "title_en":  "Section One: Jobs"
+                                                                        },
+                                                            "title":  "I Learn to Write",
+                                                            "title_ar":  "أتعلم الكتابة"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u1_s1_l8",
+                                                            "lesson_number":  8,
+                                                            "number_in_section":  8,
+                                                            "section":  {
+                                                                            "id":  "section_1",
+                                                                            "order":  1,
+                                                                            "title_ar":  "القسم الأول: المهن",
+                                                                            "title_en":  "Section One: Jobs"
+                                                                        },
+                                                            "title":  "I Write",
+                                                            "title_ar":  "أكتب"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u1_s2_l1",
+                                                            "lesson_number":  1,
+                                                            "number_in_section":  1,
+                                                            "section":  {
+                                                                            "id":  "section_2",
+                                                                            "order":  2,
+                                                                            "title_ar":  "القسم الثاني: الهوايات",
+                                                                            "title_en":  "Section Two: Hobbies"
+                                                                        },
+                                                            "title":  "I Read and Interact",
+                                                            "title_ar":  "أقرأ وأتفاعل"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u1_s2_l2",
+                                                            "lesson_number":  2,
+                                                            "number_in_section":  2,
+                                                            "section":  {
+                                                                            "id":  "section_2",
+                                                                            "order":  2,
+                                                                            "title_ar":  "القسم الثاني: الهوايات",
+                                                                            "title_en":  "Section Two: Hobbies"
+                                                                        },
+                                                            "title":  "I Read and Discover",
+                                                            "title_ar":  "أقرأ وأكتشف"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u1_s2_l3",
+                                                            "lesson_number":  3,
+                                                            "number_in_section":  3,
+                                                            "section":  {
+                                                                            "id":  "section_2",
+                                                                            "order":  2,
+                                                                            "title_ar":  "القسم الثاني: الهوايات",
+                                                                            "title_en":  "Section Two: Hobbies"
+                                                                        },
+                                                            "title":  "I Read and Understand",
+                                                            "title_ar":  "أقرأ وأفهم"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u1_s2_l4",
+                                                            "lesson_number":  4,
+                                                            "number_in_section":  4,
+                                                            "section":  {
+                                                                            "id":  "section_2",
+                                                                            "order":  2,
+                                                                            "title_ar":  "القسم الثاني: الهوايات",
+                                                                            "title_en":  "Section Two: Hobbies"
+                                                                        },
+                                                            "title":  "I Read and Discover",
+                                                            "title_ar":  "أقرأ وأكتشف"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u1_s2_l5",
+                                                            "lesson_number":  5,
+                                                            "number_in_section":  5,
+                                                            "section":  {
+                                                                            "id":  "section_2",
+                                                                            "order":  2,
+                                                                            "title_ar":  "القسم الثاني: الهوايات",
+                                                                            "title_en":  "Section Two: Hobbies"
+                                                                        },
+                                                            "title":  "I Learn and Enjoy",
+                                                            "title_ar":  "أتعلم وأستمتع"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u1_s2_l6",
+                                                            "lesson_number":  6,
+                                                            "number_in_section":  6,
+                                                            "section":  {
+                                                                            "id":  "section_2",
+                                                                            "order":  2,
+                                                                            "title_ar":  "القسم الثاني: الهوايات",
+                                                                            "title_en":  "Section Two: Hobbies"
+                                                                        },
+                                                            "title":  "I Learn to Write",
+                                                            "title_ar":  "أتعلم الكتابة"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u1_s2_l7",
+                                                            "lesson_number":  7,
+                                                            "number_in_section":  7,
+                                                            "section":  {
+                                                                            "id":  "section_2",
+                                                                            "order":  2,
+                                                                            "title_ar":  "القسم الثاني: الهوايات",
+                                                                            "title_en":  "Section Two: Hobbies"
+                                                                        },
+                                                            "title":  "I Write",
+                                                            "title_ar":  "أكتب"
+                                                        }
+                                                    ]
+                                    }
+                                ]
+                  },
+                  {
+                      "term_id":  "term2",
+                      "term_number":  2,
+                      "title_ar":  "الفصل الثاني",
+                      "title_en":  null,
+                      "units":  [
+                                    {
+                                        "unit_id":  "u2",
+                                        "unit_order":  2,
+                                        "title_ar":  "مسقط الرأس: المدينة / القرية – المرافق والاتجاهات والإشارات",
+                                        "title_en":  "Home Town – City / Village: Amenities, Directions and Signs",
+                                        "lessons":  [
+                                                        {
+                                                            "lesson_id":  "u2_s1_l1",
+                                                            "lesson_number":  1,
+                                                            "number_in_section":  1,
+                                                            "section":  {
+                                                                            "id":  "section_1",
+                                                                            "order":  1,
+                                                                            "title_ar":  "القسم الأول: المرافق",
+                                                                            "title_en":  "Section One: Amenities"
+                                                                        },
+                                                            "title":  "I Get Ready",
+                                                            "title_ar":  "أستعد"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u2_s1_l2",
+                                                            "lesson_number":  2,
+                                                            "number_in_section":  2,
+                                                            "section":  {
+                                                                            "id":  "section_1",
+                                                                            "order":  1,
+                                                                            "title_ar":  "القسم الأول: المرافق",
+                                                                            "title_en":  "Section One: Amenities"
+                                                                        },
+                                                            "title":  "Reading",
+                                                            "title_ar":  "قراءة"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u2_s1_l3",
+                                                            "lesson_number":  3,
+                                                            "number_in_section":  3,
+                                                            "section":  {
+                                                                            "id":  "section_1",
+                                                                            "order":  1,
+                                                                            "title_ar":  "القسم الأول: المرافق",
+                                                                            "title_en":  "Section One: Amenities"
+                                                                        },
+                                                            "title":  "I Read and Interact",
+                                                            "title_ar":  "أقرأ وأتفاعل"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u2_s1_l4",
+                                                            "lesson_number":  4,
+                                                            "number_in_section":  4,
+                                                            "section":  {
+                                                                            "id":  "section_1",
+                                                                            "order":  1,
+                                                                            "title_ar":  "القسم الأول: المرافق",
+                                                                            "title_en":  "Section One: Amenities"
+                                                                        },
+                                                            "title":  "I Read and Repeat",
+                                                            "title_ar":  "أقرأ وأكرر"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u2_s1_l5",
+                                                            "lesson_number":  5,
+                                                            "number_in_section":  5,
+                                                            "section":  {
+                                                                            "id":  "section_1",
+                                                                            "order":  1,
+                                                                            "title_ar":  "القسم الأول: المرافق",
+                                                                            "title_en":  "Section One: Amenities"
+                                                                        },
+                                                            "title":  "I Read and Discover",
+                                                            "title_ar":  "أقرأ وأكتشف"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u2_s1_l6",
+                                                            "lesson_number":  6,
+                                                            "number_in_section":  6,
+                                                            "section":  {
+                                                                            "id":  "section_1",
+                                                                            "order":  1,
+                                                                            "title_ar":  "القسم الأول: المرافق",
+                                                                            "title_en":  "Section One: Amenities"
+                                                                        },
+                                                            "title":  "I Read and Understand",
+                                                            "title_ar":  "أقرأ وأفهم"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u2_s1_l7",
+                                                            "lesson_number":  7,
+                                                            "number_in_section":  7,
+                                                            "section":  {
+                                                                            "id":  "section_1",
+                                                                            "order":  1,
+                                                                            "title_ar":  "القسم الأول: المرافق",
+                                                                            "title_en":  "Section One: Amenities"
+                                                                        },
+                                                            "title":  "I Read and Discover",
+                                                            "title_ar":  "أقرأ وأكتشف"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u2_s1_l8",
+                                                            "lesson_number":  8,
+                                                            "number_in_section":  8,
+                                                            "section":  {
+                                                                            "id":  "section_1",
+                                                                            "order":  1,
+                                                                            "title_ar":  "القسم الأول: المرافق",
+                                                                            "title_en":  "Section One: Amenities"
+                                                                        },
+                                                            "title":  "I Learn and Enjoy",
+                                                            "title_ar":  "أتعلم وأستمتع"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u2_s1_l9",
+                                                            "lesson_number":  9,
+                                                            "number_in_section":  9,
+                                                            "section":  {
+                                                                            "id":  "section_1",
+                                                                            "order":  1,
+                                                                            "title_ar":  "القسم الأول: المرافق",
+                                                                            "title_en":  "Section One: Amenities"
+                                                                        },
+                                                            "title":  "I Learn to Write",
+                                                            "title_ar":  "أتعلم الكتابة"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u2_s1_l10",
+                                                            "lesson_number":  10,
+                                                            "number_in_section":  10,
+                                                            "section":  {
+                                                                            "id":  "section_1",
+                                                                            "order":  1,
+                                                                            "title_ar":  "القسم الأول: المرافق",
+                                                                            "title_en":  "Section One: Amenities"
+                                                                        },
+                                                            "title":  "I Write",
+                                                            "title_ar":  "أكتب"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u2_s2_l1",
+                                                            "lesson_number":  1,
+                                                            "number_in_section":  1,
+                                                            "section":  {
+                                                                            "id":  "section_2",
+                                                                            "order":  2,
+                                                                            "title_ar":  "الاتجاهات والإشارات",
+                                                                            "title_en":  "Directions \u0026 Signs"
+                                                                        },
+                                                            "title":  "I Read and Interact",
+                                                            "title_ar":  "أقرأ وأتفاعل"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u2_s2_l2",
+                                                            "lesson_number":  2,
+                                                            "number_in_section":  2,
+                                                            "section":  {
+                                                                            "id":  "section_2",
+                                                                            "order":  2,
+                                                                            "title_ar":  "الاتجاهات والإشارات",
+                                                                            "title_en":  "Directions \u0026 Signs"
+                                                                        },
+                                                            "title":  "I Read and Discover",
+                                                            "title_ar":  "أقرأ وأكتشف"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u2_s2_l3",
+                                                            "lesson_number":  3,
+                                                            "number_in_section":  3,
+                                                            "section":  {
+                                                                            "id":  "section_2",
+                                                                            "order":  2,
+                                                                            "title_ar":  "الاتجاهات والإشارات",
+                                                                            "title_en":  "Directions \u0026 Signs"
+                                                                        },
+                                                            "title":  "I Read and Understand",
+                                                            "title_ar":  "أقرأ وأفهم"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u2_s2_l4",
+                                                            "lesson_number":  4,
+                                                            "number_in_section":  4,
+                                                            "section":  {
+                                                                            "id":  "section_2",
+                                                                            "order":  2,
+                                                                            "title_ar":  "الاتجاهات والإشارات",
+                                                                            "title_en":  "Directions \u0026 Signs"
+                                                                        },
+                                                            "title":  "I Read and Discover",
+                                                            "title_ar":  "أقرأ وأكتشف"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u2_s2_l5",
+                                                            "lesson_number":  5,
+                                                            "number_in_section":  5,
+                                                            "section":  {
+                                                                            "id":  "section_2",
+                                                                            "order":  2,
+                                                                            "title_ar":  "الاتجاهات والإشارات",
+                                                                            "title_en":  "Directions \u0026 Signs"
+                                                                        },
+                                                            "title":  "I Learn and Enjoy",
+                                                            "title_ar":  "أتعلم وأستمتع"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u2_s2_l6",
+                                                            "lesson_number":  6,
+                                                            "number_in_section":  6,
+                                                            "section":  {
+                                                                            "id":  "section_2",
+                                                                            "order":  2,
+                                                                            "title_ar":  "الاتجاهات والإشارات",
+                                                                            "title_en":  "Directions \u0026 Signs"
+                                                                        },
+                                                            "title":  "I Learn to Write",
+                                                            "title_ar":  "أتعلم الكتابة"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u2_s2_l7",
+                                                            "lesson_number":  7,
+                                                            "number_in_section":  7,
+                                                            "section":  {
+                                                                            "id":  "section_2",
+                                                                            "order":  2,
+                                                                            "title_ar":  "الاتجاهات والإشارات",
+                                                                            "title_en":  "Directions \u0026 Signs"
+                                                                        },
+                                                            "title":  "I Write",
+                                                            "title_ar":  "أكتب"
+                                                        }
+                                                    ]
+                                    }
+                                ]
+                  },
+                  {
+                      "term_id":  "term3",
+                      "term_number":  3,
+                      "title_ar":  "الفصل الثالث",
+                      "title_en":  null,
+                      "units":  [
+                                    {
+                                        "unit_id":  "u3",
+                                        "unit_order":  3,
+                                        "title_ar":  "العطل والسفر",
+                                        "title_en":  "Holidays and Travelling",
+                                        "lessons":  [
+                                                        {
+                                                            "lesson_id":  "u3_s1_l1",
+                                                            "lesson_number":  1,
+                                                            "number_in_section":  1,
+                                                            "section":  {
+                                                                            "id":  "section_1",
+                                                                            "order":  1,
+                                                                            "title_ar":  "القسم الأول: العطل",
+                                                                            "title_en":  "Section One: Holidays"
+                                                                        },
+                                                            "title":  "I Get Ready",
+                                                            "title_ar":  "أستعد"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u3_s1_l2",
+                                                            "lesson_number":  2,
+                                                            "number_in_section":  2,
+                                                            "section":  {
+                                                                            "id":  "section_1",
+                                                                            "order":  1,
+                                                                            "title_ar":  "القسم الأول: العطل",
+                                                                            "title_en":  "Section One: Holidays"
+                                                                        },
+                                                            "title":  "I Read and Interact",
+                                                            "title_ar":  "أقرأ وأتفاعل"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u3_s1_l3",
+                                                            "lesson_number":  3,
+                                                            "number_in_section":  3,
+                                                            "section":  {
+                                                                            "id":  "section_1",
+                                                                            "order":  1,
+                                                                            "title_ar":  "القسم الأول: العطل",
+                                                                            "title_en":  "Section One: Holidays"
+                                                                        },
+                                                            "title":  "I Read and Discover",
+                                                            "title_ar":  "أقرأ وأكتشف"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u3_s1_l4",
+                                                            "lesson_number":  4,
+                                                            "number_in_section":  4,
+                                                            "section":  {
+                                                                            "id":  "section_1",
+                                                                            "order":  1,
+                                                                            "title_ar":  "القسم الأول: العطل",
+                                                                            "title_en":  "Section One: Holidays"
+                                                                        },
+                                                            "title":  "I Read and Understand",
+                                                            "title_ar":  "أقرأ وأفهم"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u3_s1_l5",
+                                                            "lesson_number":  5,
+                                                            "number_in_section":  5,
+                                                            "section":  {
+                                                                            "id":  "section_1",
+                                                                            "order":  1,
+                                                                            "title_ar":  "القسم الأول: العطل",
+                                                                            "title_en":  "Section One: Holidays"
+                                                                        },
+                                                            "title":  "I Read and Discover",
+                                                            "title_ar":  "أقرأ وأكتشف"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u3_s1_l6",
+                                                            "lesson_number":  6,
+                                                            "number_in_section":  6,
+                                                            "section":  {
+                                                                            "id":  "section_1",
+                                                                            "order":  1,
+                                                                            "title_ar":  "القسم الأول: العطل",
+                                                                            "title_en":  "Section One: Holidays"
+                                                                        },
+                                                            "title":  "I Learn and Enjoy",
+                                                            "title_ar":  "أتعلم وأستمتع"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u3_s1_l7",
+                                                            "lesson_number":  7,
+                                                            "number_in_section":  7,
+                                                            "section":  {
+                                                                            "id":  "section_1",
+                                                                            "order":  1,
+                                                                            "title_ar":  "القسم الأول: العطل",
+                                                                            "title_en":  "Section One: Holidays"
+                                                                        },
+                                                            "title":  "I Learn to Write",
+                                                            "title_ar":  "أتعلم الكتابة"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u3_s1_l8",
+                                                            "lesson_number":  8,
+                                                            "number_in_section":  8,
+                                                            "section":  {
+                                                                            "id":  "section_1",
+                                                                            "order":  1,
+                                                                            "title_ar":  "القسم الأول: العطل",
+                                                                            "title_en":  "Section One: Holidays"
+                                                                        },
+                                                            "title":  "I Write",
+                                                            "title_ar":  "أكتب"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u3_s2_l1",
+                                                            "lesson_number":  1,
+                                                            "number_in_section":  1,
+                                                            "section":  {
+                                                                            "id":  "section_2",
+                                                                            "order":  2,
+                                                                            "title_ar":  "القسم الثاني: السفر",
+                                                                            "title_en":  "Section Two: Travelling"
+                                                                        },
+                                                            "title":  "I Read and Interact",
+                                                            "title_ar":  "أقرأ وأتفاعل"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u3_s2_l2",
+                                                            "lesson_number":  2,
+                                                            "number_in_section":  2,
+                                                            "section":  {
+                                                                            "id":  "section_2",
+                                                                            "order":  2,
+                                                                            "title_ar":  "القسم الثاني: السفر",
+                                                                            "title_en":  "Section Two: Travelling"
+                                                                        },
+                                                            "title":  "I Listen and Discover",
+                                                            "title_ar":  "أستمع وأكتشف"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u3_s2_l3",
+                                                            "lesson_number":  3,
+                                                            "number_in_section":  3,
+                                                            "section":  {
+                                                                            "id":  "section_2",
+                                                                            "order":  2,
+                                                                            "title_ar":  "القسم الثاني: السفر",
+                                                                            "title_en":  "Section Two: Travelling"
+                                                                        },
+                                                            "title":  "I Read and Understand",
+                                                            "title_ar":  "أقرأ وأفهم"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u3_s2_l4",
+                                                            "lesson_number":  4,
+                                                            "number_in_section":  4,
+                                                            "section":  {
+                                                                            "id":  "section_2",
+                                                                            "order":  2,
+                                                                            "title_ar":  "القسم الثاني: السفر",
+                                                                            "title_en":  "Section Two: Travelling"
+                                                                        },
+                                                            "title":  "I Read and Discover",
+                                                            "title_ar":  "أقرأ وأكتشف"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u3_s2_l5",
+                                                            "lesson_number":  5,
+                                                            "number_in_section":  5,
+                                                            "section":  {
+                                                                            "id":  "section_2",
+                                                                            "order":  2,
+                                                                            "title_ar":  "القسم الثاني: السفر",
+                                                                            "title_en":  "Section Two: Travelling"
+                                                                        },
+                                                            "title":  "I Learn and Enjoy",
+                                                            "title_ar":  "أتعلم وأستمتع"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u3_s2_l6",
+                                                            "lesson_number":  6,
+                                                            "number_in_section":  6,
+                                                            "section":  {
+                                                                            "id":  "section_2",
+                                                                            "order":  2,
+                                                                            "title_ar":  "القسم الثاني: السفر",
+                                                                            "title_en":  "Section Two: Travelling"
+                                                                        },
+                                                            "title":  "I Learn to Write",
+                                                            "title_ar":  "أتعلم الكتابة"
+                                                        },
+                                                        {
+                                                            "lesson_id":  "u3_s2_l7",
+                                                            "lesson_number":  7,
+                                                            "number_in_section":  7,
+                                                            "section":  {
+                                                                            "id":  "section_2",
+                                                                            "order":  2,
+                                                                            "title_ar":  "القسم الثاني: السفر",
+                                                                            "title_en":  "Section Two: Travelling"
+                                                                        },
+                                                            "title":  "I Write",
+                                                            "title_ar":  "أكتب"
+                                                        }
+                                                    ]
+                                    }
+                                ]
+                  }
+              ]
 }

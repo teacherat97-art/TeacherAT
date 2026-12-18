@@ -581,6 +581,7 @@ def read_json(path: Path) -> Dict[str, Any]:
 
 
 LESSON_CONTENT_DIR = DATA_DIR / "lesson_content" / "english"
+IMPORTED_CURRICULUM_DIR = DATA_DIR / "imported_curriculum"
 LESSON_CONTENT_GRADES = {"3AP", "4AP", "5AP", "1MS", "2MS", "3MS", "4MS"}
 
 
@@ -611,6 +612,160 @@ def load_lesson_content(grade_id: str, lesson_id: str) -> Optional[Dict[str, Any
     except (json.JSONDecodeError, OSError):
         return None
     return payload if isinstance(payload, dict) and payload.get("resource_type") == "lesson_content" else None
+
+
+def load_imported_curriculum(grade_id: str) -> Optional[Dict[str, Any]]:
+    normalized_grade = normalize_student_grade(grade_id)
+    if normalized_grade not in LESSON_CONTENT_GRADES:
+        return None
+    path = IMPORTED_CURRICULUM_DIR / f"{normalized_grade}.json"
+    if not path.is_file():
+        return None
+    try:
+        payload = read_json(path)
+    except (json.JSONDecodeError, OSError):
+        logging.getLogger(__name__).exception("Could not read imported curriculum file %s", path)
+        return None
+    return payload if isinstance(payload, dict) and isinstance(payload.get("lessons"), list) else None
+
+
+def load_imported_lesson(grade_id: str, lesson_id: str) -> Optional[Dict[str, Any]]:
+    if not re.fullmatch(r"[A-Za-z0-9_-]+", str(lesson_id or "")):
+        return None
+    curriculum = load_imported_curriculum(grade_id)
+    if not curriculum:
+        return None
+    return next(
+        (lesson for lesson in curriculum["lessons"] if lesson.get("lesson_id") == lesson_id),
+        None,
+    )
+
+
+def find_imported_lesson_location(grade_id: str, lesson_id: str):
+    index = load_lesson_content_index(grade_id) or {}
+    for term in index.get("terms") or []:
+        for unit in term.get("units") or []:
+            lesson = next(
+                (
+                    row
+                    for row in unit.get("lessons") or []
+                    if str(row.get("lesson_id") or "") == lesson_id
+                ),
+                None,
+            )
+            if lesson:
+                return term, unit, lesson
+    return None
+
+
+def find_lesson_content_for_imported_lesson(
+    grade_id: str,
+    term: Dict[str, Any],
+    unit: Dict[str, Any],
+    indexed_lesson: Dict[str, Any],
+) -> Optional[Dict[str, Any]]:
+    lesson_dir = LESSON_CONTENT_DIR / normalize_student_grade(grade_id) / "lessons"
+    expected_title = _norm_title(
+        indexed_lesson.get("title")
+        or indexed_lesson.get("title_en")
+        or indexed_lesson.get("title_ar")
+    )
+    if not expected_title or not lesson_dir.is_dir():
+        return None
+
+    candidates = []
+    for path in sorted(lesson_dir.glob("*.json")):
+        payload = load_lesson_content(grade_id, path.stem)
+        if not payload:
+            continue
+        curriculum = payload.get("curriculum") or {}
+        payload_term = curriculum.get("term") or {}
+        payload_unit = curriculum.get("sequence_or_unit") or {}
+        payload_lesson = curriculum.get("lesson") or {}
+        if (
+            curriculum.get("level") != normalize_student_grade(grade_id)
+            or str(payload_term.get("id")) != str(term.get("term_id"))
+            or str(payload_unit.get("id")) != str(unit.get("unit_id"))
+            or _norm_title(payload_lesson.get("canonical_title") or payload_lesson.get("title"))
+            != expected_title
+        ):
+            continue
+        candidates.append(payload)
+
+    if len(candidates) == 1:
+        return candidates[0]
+
+    expected_numbers = {
+        str(indexed_lesson.get(key))
+        for key in ("lesson_number", "number_in_section")
+        if indexed_lesson.get(key) is not None
+    }
+    numbered_candidates = [
+        payload
+        for payload in candidates
+        if str(
+            ((payload.get("curriculum") or {}).get("lesson") or {}).get(
+                "number_in_section"
+            )
+            or ((payload.get("curriculum") or {}).get("lesson") or {}).get("number")
+        )
+        in expected_numbers
+    ]
+    return numbered_candidates[0] if len(numbered_candidates) == 1 else None
+
+
+def align_lesson_content_with_imported_index(
+    payload: Dict[str, Any],
+    term: Dict[str, Any],
+    unit: Dict[str, Any],
+    indexed_lesson: Dict[str, Any],
+) -> Dict[str, Any]:
+    aligned_payload = dict(payload)
+    curriculum = dict(payload.get("curriculum") or {})
+    curriculum["term"] = {
+        "id": term.get("term_id"),
+        "number": term.get("term_number"),
+        "title_ar": term.get("title_ar"),
+        "title_en": term.get("title_en"),
+    }
+    curriculum["sequence_or_unit"] = {
+        "id": unit.get("unit_id"),
+        "order": unit.get("unit_order"),
+        "title_ar": unit.get("title_ar"),
+        "title_en": unit.get("title_en"),
+    }
+    curriculum["section"] = indexed_lesson.get("section")
+    lesson = dict(curriculum.get("lesson") or {})
+    lesson.update(
+        {
+            "id": indexed_lesson.get("lesson_id"),
+            "number": indexed_lesson.get("lesson_number"),
+            "number_in_section": indexed_lesson.get("number_in_section"),
+            "title": indexed_lesson.get("title") or lesson.get("title"),
+            "title_ar": indexed_lesson.get("title_ar") or lesson.get("title_ar"),
+            "canonical_title": indexed_lesson.get("title")
+            or lesson.get("canonical_title")
+            or lesson.get("title"),
+        }
+    )
+    curriculum["lesson"] = lesson
+    aligned_payload["curriculum"] = curriculum
+    return aligned_payload
+
+
+def lesson_content_matches_imported_index(
+    payload: Dict[str, Any], indexed_lesson: Dict[str, Any]
+) -> bool:
+    payload_lesson = ((payload.get("curriculum") or {}).get("lesson") or {})
+    indexed_titles = {
+        _norm_title(indexed_lesson.get(key))
+        for key in ("title", "title_en", "title_ar")
+    } - {""}
+    payload_titles = {
+        _norm_title(payload_lesson.get(key))
+        for key in ("canonical_title", "title", "title_ar")
+    } - {""}
+    return bool(indexed_titles & payload_titles)
 
 
 def lesson_content_available(grade_id: str) -> bool:
@@ -2227,8 +2382,8 @@ def inject_global_context():
         },
         "alpha_image_for_state": lambda state: "images/alpha/" + {
             "welcome": "alpha_welcome.png",
-            "guide": "alpha_teaching.png",
-            "lesson": "alpha_teaching.png",
+            "guide": "alpha_normal.png",
+            "lesson": "alpha_normal.png",
             "quiz": "alpha_thinking.png",
             "success": "alpha_success.png",
             "try_again": "alpha_try.png",
@@ -4433,6 +4588,18 @@ def lesson_content_grade(grade_id: str):
     return render_template("lesson_content_index.html", index=index, grade_id=normalize_student_grade(grade_id), alpha_state="guide")
 
 
+@app.route("/lesson-content")
+def lesson_content_home():
+    grade_choices = []
+    for grade_id in sorted(LESSON_CONTENT_GRADES):
+        index = load_lesson_content_index(grade_id)
+        if index:
+            grade_choices.append(
+                (grade_id, index.get("grade_name_ar") or index.get("grade_name_en") or grade_id)
+            )
+    return render_template("lesson_content_levels.html", grade_choices=grade_choices)
+
+
 @app.route("/lesson-content/<grade_id>/<term_id>/<unit_id>")
 @login_required
 def lesson_content_unit(grade_id: str, term_id: str, unit_id: str):
@@ -4477,6 +4644,83 @@ def lesson_content_unit(grade_id: str, term_id: str, unit_id: str):
 @app.route("/lesson-content/<grade_id>/<term_id>/<unit_id>/<lesson_id>")
 def lesson_content_page(grade_id: str, term_id: str, unit_id: str, lesson_id: str):
     payload = load_lesson_content(grade_id, lesson_id)
+    imported_lesson = load_imported_lesson(grade_id, lesson_id)
+    imported_location = (
+        find_imported_lesson_location(grade_id, lesson_id) if imported_lesson else None
+    )
+    if imported_lesson and not imported_location:
+        return render_template(
+            "404.html", message="لم يتم العثور على مسار هذا الدرس.", alpha_state="try_again"
+        ), 404
+    if imported_lesson:
+        term, unit, indexed_lesson = imported_location
+        if str(term.get("term_id")) != term_id or str(unit.get("unit_id")) != unit_id:
+            return render_template(
+                "404.html", message="هوية الدرس لا تطابق مسار المنهج.", alpha_state="try_again"
+            ), 404
+        if payload:
+            cur = payload.get("curriculum") or {}
+            payload_term = cur.get("term") or {}
+            payload_unit = cur.get("sequence_or_unit") or {}
+            if (
+                str(payload_term.get("id")) != term_id
+                or str(payload_unit.get("id")) != unit_id
+                or not lesson_content_matches_imported_index(payload, indexed_lesson)
+            ):
+                payload = None
+        if not payload:
+            payload = find_lesson_content_for_imported_lesson(
+                grade_id, term, unit, indexed_lesson
+            )
+        if payload:
+            payload = align_lesson_content_with_imported_index(
+                payload, term, unit, indexed_lesson
+            )
+        else:
+            legacy_lesson = find_db_lesson_for_canonical(
+                normalize_student_grade(grade_id),
+                {
+                    "term": {
+                        "id": term_id,
+                        "number": term.get("term_number"),
+                        "title_ar": term.get("title_ar"),
+                        "title_en": term.get("title_en"),
+                    },
+                    "sequence_or_unit": {
+                        "id": unit_id,
+                        "order": unit.get("unit_order"),
+                        "title_ar": unit.get("title_ar"),
+                        "title_en": unit.get("title_en"),
+                    },
+                    "lesson": {
+                        "id": lesson_id,
+                        "number": indexed_lesson.get("lesson_number"),
+                        "number_in_section": indexed_lesson.get("number_in_section"),
+                        "title": imported_lesson.get("title_en"),
+                        "title_ar": imported_lesson.get("title_ar"),
+                        "canonical_title": imported_lesson.get("title_en"),
+                    },
+                },
+                lesson_id,
+            )
+            allowed, access_reason = can_access_canonical_lesson(
+                grade_id, lesson_id, legacy_lesson
+            )
+            if not allowed:
+                return render_template(
+                    "page.html",
+                    title="هذا الدرس خاص بصاحب المحتوى",
+                    content="الدروس والدورات خاصة بصاحب المحتوى وليست ضمن اشتراك الأدوات والألعاب. يمكنك تجربة أدوات وألعاب مجانية من الصفحة الرئيسية.",
+                    action_url=url_for("home") + "#free-trials",
+                    action_label="العودة إلى التجارب المجانية",
+                    alpha_state="locked",
+                ), 403
+            return render_template(
+                "lesson_content_imported.html",
+                lesson_data=imported_lesson,
+                grade_id=normalize_student_grade(grade_id),
+                alpha_state="lesson",
+            )
     if not payload:
         return render_template("404.html", message="لم يتم العثور على محتوى هذا الدرس.", alpha_state="try_again"), 404
     cur = payload.get("curriculum") or {}

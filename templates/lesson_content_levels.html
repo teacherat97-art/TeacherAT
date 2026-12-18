@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% set title = "دروس السنوات الدراسية | TeacherAT" %}
+{% block content %}
+<section class="page-hero"><div><span class="lesson-label">محتوى المنهج</span><h1>دروس السنوات الدراسية</h1><p>اختر المستوى لعرض الدروس المجانية والمحتوى المتاح بالتفعيل.</p></div></section>
+<section class="section"><div class="cards">
+  {% for grade_id, grade_label in grade_choices %}
+  <a class="card magnetic" href="{{ url_for('lesson_content_grade', grade_id=grade_id) }}"><span class="lesson-label">{{ grade_id }}</span><h2>{{ grade_label }}</h2><p>عرض الفصول والوحدات والدروس.</p></a>
+  {% endfor %}
+</div></section>
+{% endblock %}
