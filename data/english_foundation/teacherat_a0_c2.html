@@ -39,11 +39,131 @@
         body {
             font-family: 'Cairo', sans-serif;
             overflow-x: hidden;
+            direction: rtl;
         }
         .font-en {
             font-family: 'Inter', sans-serif;
             direction: ltr;
             unicode-bidi: isolate;
+            text-align: left;
+        }
+        .course-brand {
+            display: flex;
+            align-items: center;
+            gap: .65rem;
+            min-width: 0;
+        }
+        .course-logo-frame {
+            width: 44px;
+            height: 40px;
+            flex: 0 0 44px;
+            display: grid;
+            place-items: center;
+            overflow: hidden;
+        }
+        .course-logo {
+            display: block;
+            height: 40px;
+            width: auto;
+            max-width: 44px;
+            object-fit: contain;
+            overflow: hidden;
+        }
+        .course-brand-title {
+            display: flex;
+            align-items: center;
+            gap: .35rem;
+            white-space: nowrap;
+            font-size: .95rem;
+            line-height: 1.2;
+        }
+        .course-toolbar {
+            display: grid;
+            gap: .75rem;
+            margin-bottom: 1.25rem;
+            padding: 1rem;
+            border: 1px solid #dbe2ea;
+            border-radius: 1rem;
+            background: #fff;
+            box-shadow: 0 1px 3px rgb(15 23 42 / 7%);
+        }
+        .lesson-navigation {
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            align-items: center;
+            gap: .75rem;
+            padding-bottom: .75rem;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .lesson-navigation button {
+            min-height: 40px;
+        }
+        .lesson-navigation button:last-child {
+            justify-self: end;
+        }
+        .lesson-navigation button:first-child {
+            justify-self: start;
+        }
+        .view-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr));
+            gap: .5rem;
+            align-items: stretch;
+        }
+        .view-options > button,
+        .view-options > details > summary {
+            min-height: 42px;
+            justify-content: center;
+        }
+        .advanced-tools {
+            position: relative;
+        }
+        .advanced-tools[open] {
+            grid-column: 1 / -1;
+        }
+        .advanced-tools-content {
+            padding: .75rem;
+            margin-top: .5rem;
+            border: 1px solid #334155;
+            border-radius: .75rem;
+            background: #0f1c36;
+        }
+        .lesson-tabs {
+            display: flex;
+            gap: .5rem;
+            overflow-x: auto;
+            padding: .25rem .1rem .75rem;
+            margin-bottom: 1rem;
+            scrollbar-width: thin;
+        }
+        .lesson-tab {
+            flex: 0 0 auto;
+            min-height: 44px;
+            white-space: nowrap;
+        }
+        .lesson-card {
+            border-radius: 1rem;
+            break-inside: avoid;
+            page-break-inside: avoid;
+        }
+        .objective-list {
+            padding-inline: 0;
+            list-style: none;
+        }
+        @media (max-width: 640px) {
+            .course-toolbar {
+                padding: .75rem;
+            }
+            .lesson-navigation {
+                gap: .4rem;
+            }
+            .view-options {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .course-brand-title {
+                font-size: .78rem;
+                gap: .2rem;
+            }
         }
         /* شريط تمرير أنيق */
         ::-webkit-scrollbar {
@@ -77,86 +197,124 @@
         body.focus-mode .focus-scale-title {
             font-size: 2rem !important;
         }
+        @page {
+            size: A4;
+            margin: 17mm 14mm 19mm;
+            @top-center {
+                content: "TeacherAT";
+                color: #64748b;
+                font-family: 'Cairo', sans-serif;
+                font-size: 9pt;
+            }
+            @bottom-center {
+                content: counter(page);
+                color: #64748b;
+                font-family: 'Inter', sans-serif;
+                font-size: 9pt;
+            }
+        }
+        @media print {
+            html,
+            body {
+                width: auto !important;
+                height: auto !important;
+                min-height: 0 !important;
+                overflow: visible !important;
+                background: #fff !important;
+                color: #111827 !important;
+                print-color-adjust: exact;
+                -webkit-print-color-adjust: exact;
+            }
+            body {
+                display: block !important;
+            }
+            #course-header,
+            #sidebar,
+            .course-toolbar,
+            .lesson-tabs,
+            #toast-box,
+            .teacher-only,
+            button,
+            input,
+            select,
+            textarea,
+            label[for] {
+                display: none !important;
+            }
+            #course-layout,
+            #main-content {
+                display: block !important;
+                width: auto !important;
+                height: auto !important;
+                min-height: 0 !important;
+                overflow: visible !important;
+                padding: 0 !important;
+                margin: 0 !important;
+            }
+            #lesson-container {
+                width: 100% !important;
+                max-width: none !important;
+                padding: 0 !important;
+                margin: 0 !important;
+            }
+            #lesson-container .lesson-card,
+            #lesson-container [class*="rounded-2xl"],
+            #lesson-container [class*="rounded-3xl"] {
+                color: #111827 !important;
+                background: #fff !important;
+                border-color: #cbd5e1 !important;
+                box-shadow: none !important;
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            #lesson-container .lesson-card * {
+                color: #111827 !important;
+            }
+            #lesson-container .lesson-content-card {
+                padding: 0 !important;
+                border: 0 !important;
+                break-inside: auto !important;
+                page-break-inside: auto !important;
+            }
+            #lesson-container .objective-list li,
+            #lesson-container tr,
+            #lesson-container .lesson-card {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            #lesson-container .font-en,
+            #lesson-container [dir="ltr"] {
+                direction: ltr !important;
+                unicode-bidi: isolate;
+            }
+            #lesson-container [dir="rtl"] {
+                direction: rtl !important;
+            }
+            a {
+                color: inherit !important;
+                text-decoration: none !important;
+            }
+        }
     </style>
 </head>
-<body class="bg-slate-50 text-slate-800 dark:bg-navy-950 dark:text-slate-100 transition-colors duration-300 flex flex-col h-screen overflow-hidden">
+<body dir="rtl" class="bg-slate-50 text-slate-800 dark:bg-navy-950 dark:text-slate-100 transition-colors duration-300 flex flex-col h-screen overflow-hidden">
 
-    <!-- الشريط العلوي ولوحة التحكم السريعة للأستاذ -->
-    <header class="bg-navy-900 text-white border-b border-navy-850 shadow-lg z-30 shrink-0">
-        <div class="max-w-full mx-auto px-3 sm:px-5 py-2.5 flex flex-wrap items-center justify-between gap-2">
-
-            <!-- الشعار والهوية المستقلة -->
-            <div class="flex items-center gap-3">
+    <header id="course-header" class="bg-navy-900 text-white border-b border-navy-850 shadow-lg z-30 shrink-0 no-print">
+        <div class="max-w-full mx-auto px-3 sm:px-5 py-2.5 flex items-center justify-between gap-3">
+            <div class="course-brand">
                 <button id="mobile-menu-btn" onclick="toggleMobileSidebar()" class="lg:hidden p-2 rounded-lg bg-navy-850 hover:bg-slate-800 text-gold-400">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
                 </button>
-                <div class="flex items-center gap-2.5">
-                    <!-- شعار TeacherAT الاحترافي -->
-                    <svg class="w-10 h-10 shrink-0" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <rect width="48" height="48" rx="12" fill="#1E293B"/>
-                        <rect x="1.5" y="1.5" width="45" height="45" rx="10.5" stroke="#FBBF24" stroke-width="2"/>
-                        <path d="M12 16H26M19 16V33" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
-                        <path d="M27 33L32.5 16L38 33M29 27.5H36" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-                        <circle cx="38" cy="14" r="3" fill="#38BDF8"/>
-                    </svg>
-                    <div>
-                        <div class="flex items-center gap-2">
-                            <span class="font-en font-extrabold text-xl tracking-tight text-white">Teacher<span class="text-gold-400">AT</span></span>
-                            <span class="hidden sm:inline-block text-[11px] bg-amber-500/20 text-gold-400 border border-amber-500/30 px-2 py-0.5 rounded-full font-semibold">CEFR A0 → C2</span>
-                        </div>
-                        <p class="text-[11px] text-slate-300 hidden md:block">برنامج اللغة الإنجليزية المتكامل (120 درساً) • مستقل عن تطبيق الكراسة</p>
-                    </div>
+                <span class="course-logo-frame">
+                    <img src="/static/images/logo/teacherat_logo.jpeg" alt="TeacherAT" class="course-logo">
+                </span>
+                <div class="course-brand-title font-en" dir="ltr">
+                    <span>CEFR A0 → C2</span>
+                    <span aria-hidden="true">|</span>
+                    <span>TeacherAT</span>
                 </div>
             </div>
-
-            <!-- أزرار التحكم السريع أثناء مشاركة الشاشة -->
-            <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
-                <!-- التنقل بين الدروس -->
-                <div class="flex items-center bg-navy-850 rounded-xl p-1 border border-slate-700/60">
-                    <button onclick="prevLesson()" title="الدرس السابق" class="px-2.5 py-1.5 rounded-lg hover:bg-slate-700 text-xs sm:text-sm font-semibold flex items-center gap-1 transition">
-                        <span>→</span> <span class="hidden sm:inline">السابق</span>
-                    </button>
-                    <span id="header-lesson-badge" class="px-2.5 py-1 text-xs font-en font-bold text-gold-400">L001</span>
-                    <button onclick="nextLesson()" title="الدرس التالي" class="px-2.5 py-1.5 rounded-lg hover:bg-slate-700 text-xs sm:text-sm font-semibold flex items-center gap-1 transition">
-                        <span class="hidden sm:inline">التالي</span> <span>←</span>
-                    </button>
-                </div>
-
-                <!-- إظهار/إخفاء الترجمة -->
-                <button id="toggle-ar-btn" onclick="toggleArabic()" class="px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-emerald-600/20 border-emerald-500/40 text-emerald-300 hover:bg-emerald-600/30">
-                    <span>ع</span>
-                    <span class="hidden md:inline">الترجمة: ظاهرة</span>
-                </button>
-
-                <!-- إظهار/إخفاء النطق الصوتي العربي -->
-                <button id="toggle-phonetic-btn" onclick="togglePhonetic()" class="px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-sky-600/20 border-sky-500/40 text-sky-300 hover:bg-sky-600/30">
-                    <span>🗣️</span>
-                    <span class="hidden md:inline">النطق العربي: ظاهر</span>
-                </button>
-
-                <!-- كشف/إخفاء جميع الإجابات -->
-                <button id="toggle-answers-btn" onclick="toggleAllAnswers()" class="px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-slate-800 border-slate-600 text-slate-200 hover:bg-slate-700">
-                    <span>👁️</span>
-                    <span class="hidden md:inline">إظهار الإجابات</span>
-                </button>
-
-                <!-- زر وضع العرض للتلميذ (Screen Share Focus Mode) -->
-                <button id="focus-mode-btn" onclick="toggleFocusMode()" class="px-3 py-2 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-l from-amber-500 to-yellow-500 text-navy-950 shadow-md hover:brightness-110 transition flex items-center gap-1.5">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"></path></svg>
-                    <span>وضع العرض للتلميذ</span>
-                </button>
-
-                <!-- زر استيراد ملف JSON خارجي (اختياري) -->
-                <label title="استيراد ملف JSON مخصص للمنهج" class="cursor-pointer p-2 rounded-xl bg-navy-850 hover:bg-slate-700 border border-slate-700 text-slate-300 text-xs flex items-center gap-1">
-                    <span>📂</span>
-                    <input type="file" accept=".json" onchange="handleJsonUpload(event)" class="hidden">
-                </label>
-
-                <!-- التبديل بين الوضع الليلي والنهاري -->
-                <button onclick="toggleDarkMode()" title="تبديل الإضاءة (نهاري / ليلي)" class="p-2 rounded-xl bg-navy-850 hover:bg-slate-700 border border-slate-700 text-gold-400">
-                    <span id="theme-icon">🌙</span>
-                </button>
-            </div>
+            <span class="hidden sm:inline text-xs text-slate-300">120 درسًا تفاعليًا</span>
         </div>
     </header>
 
@@ -188,9 +346,44 @@
         </aside>
 
         <!-- منطقة عرض الدرس التفاعلي -->
-        <main id="main-content" class="flex-1 overflow-y-auto p-4 sm:p-6 lg:p-8 scroll-smooth">
-            <div id="lesson-container" class="max-w-5xl mx-auto pb-20">
+        <main id="main-content" class="flex-1 overflow-y-auto p-4 sm:p-6 lg:p-8 scroll-smooth" dir="rtl">
+            <div class="max-w-5xl mx-auto pb-20">
+                <section class="course-toolbar no-print" aria-label="أدوات الدرس">
+                    <div class="lesson-navigation" role="group" aria-label="التنقل بين الدروس">
+                        <button onclick="prevLesson()" class="px-3 py-2 rounded-lg bg-navy-900 text-white hover:bg-slate-700 text-sm font-bold">→ السابق</button>
+                        <span id="header-lesson-badge" class="font-en font-bold text-amber-700 text-sm" dir="ltr">A0-L01</span>
+                        <button onclick="nextLesson()" class="px-3 py-2 rounded-lg bg-navy-900 text-white hover:bg-slate-700 text-sm font-bold">التالي ←</button>
+                    </div>
+                    <div class="view-options" aria-label="خيارات العرض">
+                        <button id="toggle-ar-btn" onclick="toggleArabic()" class="px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-emerald-600/20 border-emerald-500/40 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-600/30">
+                            <span>ع</span><span>الترجمة: ظاهرة</span>
+                        </button>
+                        <button id="toggle-phonetic-btn" onclick="togglePhonetic()" class="px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-sky-600/20 border-sky-500/40 text-sky-700 dark:text-sky-300 hover:bg-sky-600/30">
+                            <span>🗣️</span><span>النطق العربي: ظاهر</span>
+                        </button>
+                        <button id="toggle-answers-btn" onclick="toggleAllAnswers()" class="px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-slate-800 border-slate-600 text-slate-200 hover:bg-slate-700">
+                            <span>👁️</span><span>إظهار الإجابات</span>
+                        </button>
+                        <button id="focus-mode-btn" onclick="toggleFocusMode()" class="px-3 py-2 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-l from-amber-500 to-yellow-500 text-navy-950 shadow-md hover:brightness-110 transition flex items-center gap-1.5">
+                            <span>وضع العرض للتلميذ</span>
+                        </button>
+                        <button onclick="toggleDarkMode()" title="تبديل الإضاءة (نهاري / ليلي)" class="px-3 py-2 rounded-xl bg-navy-850 hover:bg-slate-700 border border-slate-700 text-gold-400 font-bold">
+                            <span id="theme-icon">🌙</span><span>المظهر</span>
+                        </button>
+                        <details class="advanced-tools teacher-only">
+                            <summary class="cursor-pointer p-2 rounded-xl bg-navy-850 hover:bg-slate-700 border border-slate-700 text-slate-200 text-xs font-bold">أدوات المعلم</summary>
+                            <div class="advanced-tools-content">
+                                <label title="استيراد ملف JSON مخصص للمنهج" class="cursor-pointer block text-xs text-slate-200">
+                                    استيراد ملف JSON للدروس
+                                    <input type="file" accept=".json" onchange="handleJsonUpload(event)" class="block w-full mt-2 text-xs">
+                                </label>
+                            </div>
+                        </details>
+                    </div>
+                </section>
+                <div id="lesson-container" class="pb-20" dir="rtl">
                 <!-- يتم حقن محتوى الدرس هنا -->
+                </div>
             </div>
         </main>
     </div>
@@ -777,12 +970,12 @@
             document.getElementById('header-lesson-badge').textContent = lesson.code;
 
             const tabs = [
-                { id: 'overview', label: '1. نظرة عامة والأهداف', icon: '🎯' },
-                { id: 'dialogue', label: '2. التمهيد والحوار', icon: '💬' },
-                { id: 'grammar', label: '3. القواعد والصوتيات', icon: '📐' },
-                { id: 'vocab', label: '4. المفردات والنطق', icon: '🗂️' },
-                { id: 'reading', label: '5. القراءة والفهم', icon: '📖' },
-                { id: 'exercises', label: '6. التمارين والواجب', icon: '✍️' }
+                { id: 'overview', label: 'نظرة عامة', icon: '🎯' },
+                { id: 'dialogue', label: 'التمهيد والحوار', icon: '💬' },
+                { id: 'grammar', label: 'القواعد والصوتيات', icon: '📐' },
+                { id: 'vocab', label: 'المفردات', icon: '🗂️' },
+                { id: 'reading', label: 'القراءة', icon: '📖' },
+                { id: 'exercises', label: 'التمارين', icon: '✍️' }
             ];
 
             let tabContentHtml = '';
@@ -805,11 +998,11 @@
                                 <span>🎯</span>
                                 <span>أهداف الدرس التعليمية (Learning Objectives)</span>
                             </h3>
-                            <ul class="space-y-3">
+                            <ul class="objective-list space-y-3" dir="rtl">
                                 ${lesson.objectives_ar.map((obj, idx) => `
-                                    <li class="flex items-start gap-3 p-3 rounded-xl bg-slate-50 dark:bg-navy-850/70 border border-slate-100 dark:border-slate-800">
-                                        <span class="w-7 h-7 rounded-full bg-navy-900 text-gold-400 font-bold text-sm flex items-center justify-center shrink-0">${idx + 1}</span>
-                                        <span class="focus-scale-text text-base font-medium leading-relaxed">${obj}</span>
+                                    <li class="lesson-card flex items-start gap-3 p-3 rounded-xl bg-slate-50 dark:bg-navy-850/70 border border-slate-100 dark:border-slate-800" dir="rtl">
+                                        <span class="w-7 h-7 rounded-full bg-navy-900 text-gold-400 font-bold text-sm flex items-center justify-center shrink-0" dir="ltr">${idx + 1}</span>
+                                        <span class="focus-scale-text text-base font-medium leading-relaxed" dir="rtl">${obj}</span>
                                     </li>
                                 `).join('')}
                             </ul>
@@ -818,7 +1011,7 @@
                         <!-- بطاقة المستوى -->
                         <div class="bg-gradient-to-l from-navy-900 to-navy-850 text-white rounded-2xl p-5 flex flex-wrap items-center justify-between gap-4 border border-slate-700">
                             <div>
-                                <span class="text-xs text-gold-400 font-bold">إطار الكفاءة اللغوية للمستوى ${lvlInfo.code} (${lvlInfo.nameAr})</span>
+                                <span class="text-xs text-gold-400 font-bold">إطار الكفاءة اللغوية للمستوى <bdi dir="ltr" class="font-en">${lvlInfo.code}</bdi> (${lvlInfo.nameAr})</span>
                                 <p class="text-sm text-slate-200 mt-1">${lvlInfo.goalAr}</p>
                             </div>
                             <button onclick="setTab('dialogue')" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-950 font-bold text-sm transition shadow-md">
@@ -1137,14 +1330,14 @@
             // تجميع رأس الدرس والتبويبات مع المحتوى
             document.getElementById('lesson-container').innerHTML = `
                 <!-- بطاقة عنوان الدرس -->
-                <div class="bg-white dark:bg-navy-900 rounded-3xl p-5 sm:p-7 border border-slate-200 dark:border-slate-800 shadow-sm mb-6">
+                <section class="lesson-card bg-white dark:bg-navy-900 rounded-3xl p-5 sm:p-7 border border-slate-200 dark:border-slate-800 shadow-sm mb-6" aria-label="رأس الدرس" dir="rtl">
                     <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
                         <div class="flex items-center gap-2">
-                            <span class="px-3 py-1 rounded-xl text-white font-en font-extrabold text-sm ${lvlInfo.color}">${lesson.code}</span>
+                            <span class="px-3 py-1 rounded-xl text-white font-en font-extrabold text-sm ${lvlInfo.color}" dir="ltr">${lesson.code}</span>
                             <span class="px-3 py-1 rounded-xl bg-slate-100 dark:bg-navy-850 text-slate-700 dark:text-slate-300 text-xs font-bold">
-                                المستوى ${lvlInfo.code}: ${lvlInfo.nameAr}
+                                المستوى <bdi dir="ltr" class="font-en">${lvlInfo.code}</bdi>: ${lvlInfo.nameAr}
                             </span>
-                            <span class="hidden sm:inline-block px-3 py-1 rounded-xl bg-amber-500/15 text-amber-700 dark:text-gold-400 text-xs font-en font-bold">
+                            <span class="hidden sm:inline-block px-3 py-1 rounded-xl bg-amber-500/15 text-amber-700 dark:text-gold-400 text-xs font-en font-bold" dir="ltr">
                                 ⏱️ ${lesson.duration}
                             </span>
                         </div>
@@ -1152,26 +1345,26 @@
                             <span>🔊</span> نطق عنوان الدرس
                         </button>
                     </div>
-                    <h1 class="font-en text-2xl sm:text-3xl font-extrabold text-navy-900 dark:text-white tracking-tight focus-scale-title">
+                    <h1 class="font-en text-2xl sm:text-3xl font-extrabold text-navy-900 dark:text-white tracking-tight focus-scale-title" dir="ltr">
                         ${lesson.title_en}
                     </h1>
-                    <h2 class="text-lg sm:text-xl font-bold text-amber-600 dark:text-gold-400 mt-1">
+                    <h2 class="text-lg sm:text-xl font-bold text-amber-600 dark:text-gold-400 mt-1" dir="rtl">
                         ${lesson.title_ar}
                     </h2>
-                </div>
+                </section>
 
-                <!-- شريط التبويبات الـ 6 للشرح المنظم -->
-                <div class="flex overflow-x-auto gap-2 pb-2 mb-6 no-scrollbar">
+                <nav class="lesson-tabs no-print" role="tablist" aria-label="أقسام الدرس">
                     ${tabs.map(t => `
-                        <button onclick="setTab('${t.id}')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition flex items-center gap-2 border ${currentTab === t.id ? 'bg-navy-900 text-gold-400 border-gold-400 shadow-md dark:bg-amber-500 dark:text-navy-950 dark:border-amber-400' : 'bg-white dark:bg-navy-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-navy-850'}">
+                        <button type="button" role="tab" aria-selected="${currentTab === t.id}" onclick="setTab('${t.id}')" class="lesson-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition flex items-center gap-2 border ${currentTab === t.id ? 'bg-navy-900 text-gold-400 border-gold-400 shadow-md dark:bg-amber-500 dark:text-navy-950 dark:border-amber-400' : 'bg-white dark:bg-navy-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-navy-850'}">
                             <span>${t.icon}</span>
                             <span>${t.label}</span>
                         </button>
                     `).join('')}
-                </div>
+                </nav>
 
-                <!-- محتوى التبويب النشط -->
-                ${tabContentHtml}
+                <section class="lesson-content-card lesson-card bg-white dark:bg-navy-900 rounded-2xl p-4 sm:p-6 border border-slate-200 dark:border-slate-800 shadow-sm" role="tabpanel" dir="rtl">
+                    ${tabContentHtml}
+                </section>
             `;
         }
 
