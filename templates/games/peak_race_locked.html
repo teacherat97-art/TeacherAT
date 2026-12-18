@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% set title = "Peak Race — اشتراك مطلوب" %}
+{% block content %}
+<section class="page-hero">
+  <div>
+    <span class="lesson-label">{{ grade_label(grade_id) }}</span>
+    <h1>Peak Race</h1>
+    <p>اللعبة تتطلب اشتراكًا نشطًا لهذا المستوى. الاشتراك 1000 دج لمدة 31 يومًا.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="panel">
+    {% if reason == "register" %}
+    <a class="btn primary" href="{{ url_for('login') }}">سجّل الدخول أولًا</a>
+    {% else %}
+    <a class="btn primary" href="{{ url_for('educational_access_payment', grade_id=grade_id) }}">الاشتراك بـ1000 دج</a>
+    <a class="btn ghost" href="{{ url_for('activate_peak_race_code') }}">لدي كود تفعيل</a>
+    {% endif %}
+  </div>
+</section>
+{% endblock %}

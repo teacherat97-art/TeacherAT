@@ -6,6 +6,7 @@ import json
 import unicodedata
 import os
 import re
+import secrets
 import traceback
 from pathlib import Path
 from typing import Any, Dict, List, Optional
@@ -25,7 +26,7 @@ from itsdangerous import URLSafeTimedSerializer, BadSignature, SignatureExpired
 from flask import Flask, render_template, request, redirect, url_for, send_file, abort, session, jsonify
 from flask_login import LoginManager, current_user, login_required, login_user, logout_user
 
-from models import db, User, StudentProfile, TeacherProfile, Course, Enrollment, ZoomMeeting, SubscriptionRequest, ContentGrade, ContentStream, ContentSubject, ContentTerm, ContentUnit, ContentLesson, LessonFile, ContentDeletionRequest, PasswordResetRequest, BoardItem, AccessRule, AccessUsage, PreservedLessonEntitlement, EducationalAccessRequest
+from models import db, User, StudentProfile, TeacherProfile, Course, Enrollment, ZoomMeeting, SubscriptionRequest, ContentGrade, ContentStream, ContentSubject, ContentTerm, ContentUnit, ContentLesson, LessonFile, ContentDeletionRequest, PasswordResetRequest, BoardItem, AccessRule, AccessUsage, PreservedLessonEntitlement, EducationalAccessRequest, PeakRaceActivationCode
 from db_config import database_uri
 from security_utils import configure_security
 from storage_service import save_private_upload, read_private_reference, delete_private_reference, StorageError, storage_status
@@ -74,6 +75,7 @@ GEMINI_API_KEY = (os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY") or 
 CONTENT_SUBSCRIPTION_PRICE_DZD = 1000
 LIVE_SUBSCRIPTION_PRICE_DZD = 2000
 SUBSCRIPTION_DURATION_DAYS = 31
+FOUNDATION_COURSE_ACCESS_ID = "english_foundation_a0_c2"
 
 CONTENT_PRICE_LABEL = f"{CONTENT_SUBSCRIPTION_PRICE_DZD} دينار شهرياً"
 LIVE_PRICE_LABEL = f"{LIVE_SUBSCRIPTION_PRICE_DZD} دينار شهرياً لكل مادة"
@@ -1277,6 +1279,7 @@ def lesson_content_games_url(payload: Dict[str, Any]) -> Optional[str]:
 
 
 FREE_TRIAL_GRADES = ("3AP", "4AP", "5AP", "1MS", "2MS", "3MS", "4MS")
+PEAK_RACE_GRADE_CODES = ("3AP", "4AP", "5AP", "1AM", "2AM", "3AM", "4AM")
 
 def _canonical_trial_rows(grade_id: str) -> List[Dict[str, Any]]:
     grade_id = normalize_student_grade(grade_id)
@@ -1404,6 +1407,9 @@ def normalize_text(text: str) -> str:
 def normalize_student_grade(raw_grade):
     """Normalize legacy registration values to the canonical TeacherAT grade ids."""
     value = str(raw_grade or "").strip()
+    am_aliases = {"1AM": "1MS", "2AM": "2MS", "3AM": "3MS", "4AM": "4MS"}
+    if value.upper() in am_aliases:
+        return am_aliases[value.upper()]
     direct = {
         "1": "1AP", "2": "2AP", "3": "3AP", "4": "4AP", "5": "5AP",
         "grade1": "1AP", "grade2": "2AP", "grade3": "3AP", "grade4": "4AP", "grade5": "5AP",
@@ -1747,11 +1753,86 @@ def pending_educational_access(user, grade_id):
 
 def user_can_subscribe_grade(user, grade_id):
     grade_id = normalize_student_grade(grade_id)
-    if grade_id not in FREE_TRIAL_GRADES or not user or not getattr(user, "is_authenticated", False):
+    if not user or not getattr(user, "is_authenticated", False):
+        return False
+    if grade_id == FOUNDATION_COURSE_ACCESS_ID:
+        return user.role in {"student", "teacher"}
+    if grade_id not in FREE_TRIAL_GRADES:
         return False
     if user.role == "student":
         return bool(user.student_profile and normalize_student_grade(user.student_profile.grade) == grade_id)
     return user.role == "teacher"
+
+
+def _normalized_peak_race_code(value):
+    normalized = re.sub(r"[\s-]", "", str(value or "")).upper()
+    if normalized.startswith("PR"):
+        normalized = normalized[2:]
+    return normalized if re.fullmatch(r"[A-F0-9]{36}", normalized) else None
+
+
+def issue_peak_race_activation_code(grade_id, created_by_id):
+    normalized_grade = normalize_student_grade(grade_id)
+    if normalized_grade not in FREE_TRIAL_GRADES:
+        raise ValueError("Unsupported Peak Race grade")
+
+    raw_code = secrets.token_hex(18).upper()
+    display_code = "PR-" + "-".join(
+        raw_code[index:index + 4] for index in range(0, len(raw_code), 4)
+    )
+    record = PeakRaceActivationCode(
+        code_digest=hashlib.sha256(raw_code.encode("ascii")).hexdigest(),
+        grade_id=normalized_grade,
+        created_by_id=created_by_id,
+    )
+    db.session.add(record)
+    db.session.commit()
+    return record, display_code
+
+
+def redeem_peak_race_activation_code(user, grade_id, code):
+    normalized_grade = normalize_student_grade(grade_id)
+    normalized_code = _normalized_peak_race_code(code)
+    if (
+        not normalized_code
+        or normalized_grade not in FREE_TRIAL_GRADES
+        or not user_can_subscribe_grade(user, normalized_grade)
+    ):
+        return None, "invalid"
+
+    code_digest = hashlib.sha256(normalized_code.encode("ascii")).hexdigest()
+    record = (
+        PeakRaceActivationCode.query
+        .filter_by(code_digest=code_digest)
+        .with_for_update()
+        .first()
+    )
+    if not record or record.is_redeemed or record.grade_id != normalized_grade:
+        return None, "invalid"
+
+    now = datetime.utcnow()
+    current_access = active_educational_access(user, normalized_grade)
+    if current_access and not getattr(current_access, "expires_at", None):
+        return None, "already_active"
+
+    starts_at = max(now, current_access.expires_at) if current_access else now
+    access_request = EducationalAccessRequest(
+        user_id=user.id,
+        grade_id=normalized_grade,
+        status="active",
+        price_dzd=CONTENT_SUBSCRIPTION_PRICE_DZD,
+        payment_method="activation_code",
+        payment_reference=f"PR-{record.id}",
+        starts_at=starts_at,
+        expires_at=starts_at + timedelta(days=SUBSCRIPTION_DURATION_DAYS),
+    )
+    db.session.add(access_request)
+    db.session.flush()
+    record.redeemed_by_id = user.id
+    record.redeemed_at = now
+    record.access_request_id = access_request.id
+    db.session.commit()
+    return access_request, None
 
 
 def foundation_grade_ids():
@@ -2461,8 +2542,127 @@ def educational_games():
     return render_template(
         "games/index.html",
         student_game_grade=student_game_grade,
+        student_game_grade_code=teacher_at_grade_code(student_game_grade) if student_game_grade else None,
         alpha_state="quiz",
     )
+
+
+@app.route("/games/peak-race/activate", methods=["GET", "POST"])
+@login_required
+def activate_peak_race_code():
+    grade_choices = [
+        {"code": code, "grade_id": normalize_student_grade(code)}
+        for code in PEAK_RACE_GRADE_CODES
+    ]
+    selected_grade = ""
+    error = None
+
+    if current_user.role == "student":
+        profile = current_user.student_profile
+        selected_grade = normalize_student_grade(profile.grade) if profile else ""
+        if selected_grade not in FREE_TRIAL_GRADES:
+            return render_template(
+                "404.html",
+                message="لا يوجد مستوى دراسي مدعوم لهذا الحساب.",
+                alpha_state="locked",
+            ), 403
+    elif current_user.role != "teacher":
+        return render_template(
+            "404.html",
+            message="تفعيل أكواد الاشتراك متاح للتلاميذ والأساتذة فقط.",
+            alpha_state="locked",
+        ), 403
+
+    if request.method == "POST":
+        if current_user.role == "teacher":
+            selected_grade = normalize_student_grade(request.form.get("grade_id"))
+        if selected_grade not in FREE_TRIAL_GRADES:
+            error = "اختر مستوى مدعومًا."
+        else:
+            access_request, error_code = redeem_peak_race_activation_code(
+                current_user,
+                selected_grade,
+                request.form.get("code"),
+            )
+            if access_request:
+                return render_template(
+                    "games/peak_race_activate.html",
+                    grade_choices=grade_choices,
+                    selected_grade=selected_grade,
+                    activated_access=access_request,
+                    error=None,
+                    grade_label=teacher_at_grade_code,
+                    alpha_state="success",
+                )
+            error = (
+                "لديك وصول نشط غير محدد الانتهاء لهذا المستوى؛ لم يُستهلك الرمز."
+                if error_code == "already_active"
+                else "رمز التفعيل غير صالح أو مستخدم أو لا يطابق المستوى."
+            )
+
+    return render_template(
+        "games/peak_race_activate.html",
+        grade_choices=grade_choices,
+        selected_grade=selected_grade,
+        activated_access=None,
+        error=error,
+        grade_label=teacher_at_grade_code,
+        alpha_state="guide",
+    )
+
+
+@app.route(
+    "/games/peak-race/<grade_id>/",
+    defaults={"asset_path": "index.html"},
+)
+@app.route("/games/peak-race/<grade_id>/<path:asset_path>")
+def peak_race_web_asset(grade_id, asset_path):
+    grade_id = normalize_student_grade(grade_id)
+    if grade_id not in FREE_TRIAL_GRADES:
+        return render_template(
+            "404.html",
+            message="هذا المستوى غير متاح في Peak Race.",
+            alpha_state="try_again",
+        ), 404
+
+    allowed, reason = resource_access("game", f"peak_race:{grade_id}", grade_id)
+    if not allowed:
+        return render_template(
+            "games/peak_race_locked.html",
+            grade_id=grade_id,
+            reason=reason,
+            grade_label=teacher_at_grade_code,
+            alpha_state="locked",
+        ), 403
+
+    web_root = (DATA_DIR / "peak_race_web").resolve()
+    asset_path_on_disk = (web_root / asset_path).resolve()
+    if asset_path_on_disk != web_root and web_root not in asset_path_on_disk.parents:
+        abort(404)
+    if not asset_path_on_disk.is_file():
+        if asset_path == "index.html":
+            return render_template(
+                "games/peak_race_unavailable.html",
+                grade_id=grade_id,
+                alpha_state="guide",
+            ), 503
+        abort(404)
+
+    response = send_file(asset_path_on_disk, max_age=0)
+    response.headers["Cache-Control"] = "private, no-store, max-age=0"
+    response.headers["Pragma"] = "no-cache"
+    response.headers["Content-Security-Policy"] = (
+        "default-src 'self' data: blob:; "
+        "img-src 'self' data: blob:; "
+        "style-src 'self' 'unsafe-inline'; "
+        "script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; "
+        "connect-src 'self' data: blob:; "
+        "worker-src 'self' blob:; "
+        "font-src 'self' data:; "
+        "media-src 'self' data: blob:; "
+        "object-src 'none'; base-uri 'self';"
+    )
+    return response
 
 
 @app.route("/games/english/<grade_id>")
@@ -2700,6 +2900,47 @@ def admin_access_offers():
         return redirect(url_for("admin_access_offers"))
     rules = {(r.resource_type, r.resource_key): r for r in AccessRule.query.all()}
     return render_template("admin/access_offers.html", resources=resources, rules=rules, alpha_state="guide")
+
+
+@app.route("/admin/peak-race-codes", methods=["GET", "POST"])
+@login_required
+def admin_peak_race_codes():
+    if not current_user_is_primary_admin():
+        return render_template(
+            "404.html",
+            message="إصدار أكواد Peak Race متاح للمدير الرئيسي فقط.",
+            alpha_state="try_again",
+        ), 403
+
+    issued_code = session.pop("peak_race_issued_code", None)
+    error = None
+    if request.method == "POST":
+        grade_id = normalize_student_grade(request.form.get("grade_id"))
+        if grade_id not in FREE_TRIAL_GRADES:
+            error = "اختر مستوى مدعومًا."
+        else:
+            _, issued_code = issue_peak_race_activation_code(
+                grade_id,
+                current_user.id,
+            )
+            session["peak_race_issued_code"] = issued_code
+            return redirect(url_for("admin_peak_race_codes"))
+
+    codes = (
+        PeakRaceActivationCode.query
+        .order_by(PeakRaceActivationCode.created_at.desc())
+        .limit(100)
+        .all()
+    )
+    return render_template(
+        "admin/peak_race_codes.html",
+        grade_choices=PEAK_RACE_GRADE_CODES,
+        codes=codes,
+        issued_code=issued_code,
+        error=error,
+        grade_label=teacher_at_grade_code,
+        alpha_state="guide",
+    )
 
 
 @app.route("/admin/interactive-board", methods=["GET", "POST"])
@@ -5858,14 +6099,31 @@ def student_course_payment(course_id, subscription_type):
 @login_required
 def educational_access_payment(grade_id):
     grade_id = normalize_student_grade(grade_id)
-    if grade_id not in FREE_TRIAL_GRADES:
+    course_access = grade_id == FOUNDATION_COURSE_ACCESS_ID
+    if grade_id not in FREE_TRIAL_GRADES and not course_access:
         return render_template("404.html", message="هذا المستوى غير متاح للاشتراك.", alpha_state="try_again"), 404
     if current_user.role == "admin":
-        return redirect(url_for("tool"))
+        return redirect(
+            url_for("english_foundation_curriculum") if course_access else url_for("tool")
+        )
     if not user_can_subscribe_grade(current_user, grade_id):
-        return render_template("404.html", message="يمكن للتلميذ الاشتراك في مستواه الدراسي فقط.", alpha_state="locked"), 403
+        message = (
+            "يمكن للأستاذ أو التلميذ الاشتراك في الدورة التأسيسية."
+            if course_access
+            else "يمكن للتلميذ الاشتراك في مستواه الدراسي فقط."
+        )
+        return render_template("404.html", message=message, alpha_state="locked"), 403
     existing_active = active_educational_access(current_user, grade_id)
     if existing_active:
+        if course_access:
+            return render_template(
+                "page.html",
+                title="اشتراك الدورة مفعل",
+                content="دورة اللغة الإنجليزية من A0 إلى C2 مفتوحة في حسابك.",
+                action_url=url_for("english_foundation_curriculum"),
+                action_label="فتح الدورة",
+                alpha_state="success",
+            )
         return render_template("page.html", title="اشتراكك مفعل", content=f"الأدوات التعليمية والألعاب لمستوى {grade_id} مفتوحة في حسابك.", action_url=url_for("tool"), action_label="فتح الأداة التعليمية", alpha_state="success")
     existing_pending = pending_educational_access(current_user, grade_id)
     if request.method == "POST":
@@ -5873,13 +6131,13 @@ def educational_access_payment(grade_id):
         payment_reference = request.form.get("payment_reference", "").strip()
         proof_file = request.files.get("payment_proof")
         if not validate_payment_upload(proof_file):
-            return render_template("payments/educational_access_payment.html", grade_id=grade_id, price=CONTENT_SUBSCRIPTION_PRICE_DZD, error="يرجى رفع وصل دفع حقيقي بصيغة JPG أو PNG أو PDF فقط.", alpha_state="try_again")
+            return render_template("payments/educational_access_payment.html", grade_id=grade_id, course_access=course_access, price=CONTENT_SUBSCRIPTION_PRICE_DZD, error="يرجى رفع وصل دفع حقيقي بصيغة JPG أو PNG أو PDF فقط.", alpha_state="try_again")
         original_name = secure_filename(proof_file.filename) or "payment-proof"
         try:
             proof_reference = save_private_upload(proof_file, "payment_proofs", content_type=trusted_payment_content_type(original_name))
         except StorageError:
             logger.exception("Educational access payment proof upload failed")
-            return render_template("payments/educational_access_payment.html", grade_id=grade_id, price=CONTENT_SUBSCRIPTION_PRICE_DZD, error="تعذر حفظ وصل الدفع. تحقق من إعداد التخزين ثم أعد المحاولة.", alpha_state="try_again"), 503
+            return render_template("payments/educational_access_payment.html", grade_id=grade_id, course_access=course_access, price=CONTENT_SUBSCRIPTION_PRICE_DZD, error="تعذر حفظ وصل الدفع. تحقق من إعداد التخزين ثم أعد المحاولة.", alpha_state="try_again"), 503
         req = existing_pending or EducationalAccessRequest(user_id=current_user.id, grade_id=grade_id)
         req.status = "pending"; req.price_dzd = CONTENT_SUBSCRIPTION_PRICE_DZD
         req.payment_note = payment_note; req.payment_reference = payment_reference
@@ -5887,8 +6145,13 @@ def educational_access_payment(grade_id):
         if not existing_pending:
             db.session.add(req)
         db.session.commit()
-        return render_template("page.html", title="تم إرسال طلب الاشتراك", content=f"ستراجع الإدارة وصل الدفع. بعد الموافقة تُفتح الأدوات التعليمية والألعاب لمستوى {grade_id} لمدة 31 يومًا.", action_url=url_for("home"), action_label="العودة إلى الرئيسية", alpha_state="success")
-    return render_template("payments/educational_access_payment.html", grade_id=grade_id, price=CONTENT_SUBSCRIPTION_PRICE_DZD, pending=existing_pending, alpha_state="guide")
+        content = (
+            "ستراجع الإدارة وصل الدفع. بعد الموافقة تُفتح دورة اللغة الإنجليزية من A0 إلى C2 لمدة 31 يومًا."
+            if course_access
+            else f"ستراجع الإدارة وصل الدفع. بعد الموافقة تُفتح الأدوات التعليمية والألعاب لمستوى {grade_id} لمدة 31 يومًا."
+        )
+        return render_template("page.html", title="تم إرسال طلب الاشتراك", content=content, action_url=url_for("home"), action_label="العودة إلى الرئيسية", alpha_state="success")
+    return render_template("payments/educational_access_payment.html", grade_id=grade_id, course_access=course_access, price=CONTENT_SUBSCRIPTION_PRICE_DZD, pending=existing_pending, alpha_state="guide")
 
 
 @app.route("/admin/educational-payment-proof/<int:request_id>")
@@ -6064,6 +6327,22 @@ def english_foundation():
 @app.route("/english-foundation/curriculum")
 @login_required
 def english_foundation_curriculum():
+    if current_user.role != "admin" and not active_educational_access(
+        current_user,
+        FOUNDATION_COURSE_ACCESS_ID,
+    ):
+        return render_template(
+            "page.html",
+            title="الدورة التأسيسية تحتاج اشتراكًا",
+            content="افتح دورة اللغة الإنجليزية التفاعلية من A0 إلى C2 باشتراك قيمته 1000 دج لمدة 31 يومًا.",
+            action_url=url_for(
+                "educational_access_payment",
+                grade_id=FOUNDATION_COURSE_ACCESS_ID,
+            ),
+            action_label="الاشتراك في الدورة بـ1000 دج شهريًا",
+            alpha_state="locked",
+        ), 403
+
     curriculum_path = (
         Path(app.root_path) / "data" / "english_foundation" / "teacherat_a0_c2.html"
     )

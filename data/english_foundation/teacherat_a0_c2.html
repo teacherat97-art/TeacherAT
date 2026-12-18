@@ -105,7 +105,6 @@
                             <span class="hidden sm:inline-block text-[11px] bg-amber-500/20 text-gold-400 border border-amber-500/30 px-2 py-0.5 rounded-full font-semibold">CEFR A0 → C2</span>
                         </div>
                         <p class="text-[11px] text-slate-300 hidden md:block">برنامج اللغة الإنجليزية المتكامل (120 درساً) • مستقل عن تطبيق الكراسة</p>
-                        <a href="/content/foundation" class="text-[11px] text-gold-400 hover:text-amber-300 underline">&#x627;&#x644;&#x639;&#x648;&#x62F;&#x629; &#x625;&#x644;&#x649; &#x642;&#x627;&#x626;&#x645;&#x629; &#x645;&#x633;&#x62A;&#x648;&#x64A;&#x627;&#x62A; TeacherAT</a>
                     </div>
                 </div>
             </div>
@@ -626,10 +625,9 @@
         // 3. حالة التطبيق (Application State)
         // ==========================================
         let ALL_LESSONS = buildFullCurriculum();
-        const requestedLevel = (new URLSearchParams(window.location.search).get('level') || '').toUpperCase();
-        let selectedLevelFilter = CEFR_LEVELS.some(level => level.code === requestedLevel) ? requestedLevel : 'ALL';
-        let currentLessonId = (ALL_LESSONS.find(lesson => lesson.level === selectedLevelFilter) || ALL_LESSONS[0]).id;
+        let currentLessonId = 1;
         let currentTab = 'overview'; // overview, dialogue, grammar, vocab, reading, exercises
+        let selectedLevelFilter = 'ALL';
         let showArabic = true;
         let showPhonetic = true;
         let revealAllAnswers = false;

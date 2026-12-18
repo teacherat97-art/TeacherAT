@@ -23,8 +23,17 @@
   <a class="btn primary" href="{{ url_for('english_games', grade_id='4MS') }}">4MS</a>
 {% endif %}
 </div></div>
+<div class="game-subject"><h2>Peak Race</h2><p>لعبة تعليمية محمية باشتراك المستوى؛ لا تتاح مجانًا عبر رابط مباشر. نسخة Web بانتظار ملفات التصدير.</p><div class="game-levels">
+{% if student_game_grade %}
+  <a class="btn primary" href="{{ url_for('peak_race_web_asset', grade_id=student_game_grade, asset_path='index.html') }}">Peak Race — {{ student_game_grade_code }}</a>
+{% else %}
+  {% for grade_code in ['3AP','4AP','5AP','1AM','2AM','3AM','4AM'] %}
+  <a class="btn primary" href="{{ url_for('peak_race_web_asset', grade_id=grade_code, asset_path='index.html') }}">{{ grade_code }}</a>
+  {% endfor %}
+{% endif %}
+</div></div>
 <div class="game-subject"><h2>🇫🇷 الفرنسية</h2><p>قسم الألعاب الفرنسية قيد الإعداد.</p><span class="lesson-label">قريباً</span></div>
 <div class="game-subject"><h2>📖 العربية</h2><p>قسم الألعاب العربية قيد الإعداد.</p><span class="lesson-label">قريباً</span></div>
 <div class="game-subject"><h2>➗ الرياضيات</h2><p>قسم ألعاب الحساب والمنطق قيد الإعداد.</p><span class="lesson-label">قريباً</span></div>
-</div></section>
+</div><p style="margin-top:20px"><a class="btn ghost" href="{{ url_for('activate_peak_race_code') }}">لدي كود اشتراك للألعاب — تفعيله</a></p></section>
 {% endblock %}

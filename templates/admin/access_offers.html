@@ -2,6 +2,7 @@
 {% set title = "إدارة الوصول والعروض" %}
 {% block content %}
 <section class="page-hero"><div><span class="lesson-label">للمدير الرئيسي</span><h1>إدارة الوصول والعروض</h1><p>تحكّم في المحتوى المجاني والتجارب المؤقتة دون تغيير نظام الاشتراكات الأساسي.</p></div></section>
+<section class="section"><a class="btn primary" href="{{ url_for('admin_peak_race_codes') }}">إصدار ومتابعة أكواد Peak Race</a></section>
 <section class="section"><div class="cards">
 {% for resource_type,resource_key,grade_id,label in resources %}
 {% set rule = rules.get((resource_type,resource_key)) %}

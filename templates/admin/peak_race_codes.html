@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+{% set title = "أكواد Peak Race" %}
+{% block content %}
+<section class="page-hero">
+  <div>
+    <span class="lesson-label">للمدير الرئيسي</span>
+    <h1>أكواد Peak Race</h1>
+    <p>كل كود يفعّل اشتراك الأدوات والألعاب لمستوى واحد لمدة 31 يومًا بعد الاستخدام.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="panel">
+    <h2>إنشاء كود جديد — 1000 دج</h2>
+    {% if error %}<p class="error-message">{{ error }}</p>{% endif %}
+    {% if issued_code %}
+    <div class="success-message">
+      <p>انسخ الرمز الآن؛ لا يُحفظ نصه في قاعدة البيانات ولا يمكن عرضه مجددًا.</p>
+      <code dir="ltr" style="display:block;overflow-wrap:anywhere;font-size:1.2rem">{{ issued_code }}</code>
+    </div>
+    {% endif %}
+    <form method="POST">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <label for="grade_id">المستوى</label>
+      <select id="grade_id" name="grade_id" required>
+        {% for code in grade_choices %}
+        <option value="{{ code }}">{{ code }}</option>
+        {% endfor %}
+      </select>
+      <button class="btn primary" type="submit">إنشاء كود اشتراك لمدة 31 يومًا</button>
+    </form>
+  </div>
+
+  <div class="panel" style="margin-top:20px">
+    <h2>سجل الأكواد الأخيرة</h2>
+    {% if codes %}
+      {% for code in codes %}
+      <div class="question-card">
+        <strong>{{ grade_label(code.grade_id) }}</strong>
+        <p>الحالة: {{ "مستخدم" if code.is_redeemed else "غير مستخدم" }}</p>
+        <p>أُنشئ: {{ code.created_at.strftime('%d/%m/%Y %H:%M') }}</p>
+        {% if code.redeemed_at %}
+        <p>فُعّل: {{ code.redeemed_at.strftime('%d/%m/%Y %H:%M') }} — الحساب #{{ code.redeemed_by_id }}</p>
+        {% if code.access_request and code.access_request.expires_at %}
+        <p>ينتهي الاشتراك: {{ code.access_request.expires_at.strftime('%d/%m/%Y %H:%M') }}</p>
+        {% endif %}
+        {% endif %}
+      </div>
+      {% endfor %}
+    {% else %}
+      <p>لا توجد أكواد بعد.</p>
+    {% endif %}
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% set title = "Peak Race — نسخة الويب قيد التجهيز" %}
+{% block content %}
+<section class="page-hero">
+  <div>
+    <span class="lesson-label">{{ grade_id }}</span>
+    <h1>Peak Race</h1>
+    <p>حسابك مخوّل لهذه اللعبة، لكن تصدير Web لم يُضف إلى المشروع بعد.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="panel">
+    <p>سيُتاح اللعب بعد إضافة ملفات Web إلى حزمة اللعبة الخاصة بالخادم.</p>
+    <a class="btn primary" href="{{ url_for('educational_games') }}">العودة إلى الألعاب</a>
+  </div>
+</section>
+{% endblock %}

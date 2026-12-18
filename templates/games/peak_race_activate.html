@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% set title = "تفعيل اشتراك Peak Race" %}
+{% block content %}
+<section class="page-hero">
+  <div>
+    <span class="lesson-label">1000 دج / 31 يومًا</span>
+    <h1>تفعيل كود الألعاب التعليمية</h1>
+    <p>يُتحقق من الكود على الخادم، ويُربط بحسابك ومستواك الدراسي.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="panel" style="max-width:720px;margin:auto">
+    {% if activated_access %}
+    <div class="success-message">
+      <h2>تم التفعيل</h2>
+      <p>المستوى: {{ grade_label(activated_access.grade_id) }}</p>
+      <p>ينتهي الاشتراك: {{ activated_access.expires_at.strftime('%d/%m/%Y %H:%M') }}</p>
+      <a class="btn primary" href="{{ url_for('educational_games') }}">العودة إلى الألعاب</a>
+    </div>
+    {% else %}
+    {% if error %}<p class="error-message" role="alert">{{ error }}</p>{% endif %}
+    <form method="POST">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      {% if current_user.role == "teacher" %}
+      <label for="grade_id">المستوى الذي يغطيه الكود</label>
+      <select id="grade_id" name="grade_id" required>
+        {% for item in grade_choices %}
+        <option value="{{ item.code }}" {% if selected_grade == item.grade_id %}selected{% endif %}>{{ item.code }}</option>
+        {% endfor %}
+      </select>
+      {% else %}
+      <p>المستوى: <strong>{{ grade_label(selected_grade) }}</strong></p>
+      {% endif %}
+      <label for="code">كود الاشتراك</label>
+      <input id="code" name="code" class="text-answer" dir="ltr" autocomplete="off" autocapitalize="characters" spellcheck="false" required>
+      <button class="btn primary" type="submit">تحقق وفعّل 31 يومًا</button>
+    </form>
+    {% endif %}
+  </div>
+</section>
+{% endblock %}

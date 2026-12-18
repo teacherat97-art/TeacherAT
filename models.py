@@ -419,6 +419,29 @@ class EducationalAccessRequest(db.Model):
         return self.status == "active"
 
 
+class PeakRaceActivationCode(db.Model):
+    __tablename__ = "peak_race_activation_code"
+
+    id = db.Column(db.Integer, primary_key=True)
+    code_digest = db.Column(db.String(64), nullable=False, unique=True, index=True)
+    grade_id = db.Column(db.String(50), nullable=False, index=True)
+    created_by_id = db.Column(db.Integer, db.ForeignKey("user.id"), nullable=False)
+    redeemed_by_id = db.Column(db.Integer, db.ForeignKey("user.id"), nullable=True)
+    access_request_id = db.Column(
+        db.Integer,
+        db.ForeignKey("educational_access_request.id"),
+        nullable=True,
+    )
+    created_at = db.Column(db.DateTime, default=datetime.utcnow, nullable=False)
+    redeemed_at = db.Column(db.DateTime, nullable=True)
+
+    access_request = db.relationship("EducationalAccessRequest")
+
+    @property
+    def is_redeemed(self):
+        return self.redeemed_at is not None
+
+
 
 
 # ============================================================
