@@ -155,8 +155,18 @@
             line-height: 1.35;
             text-align: center;
         }
-        .view-options > button[aria-pressed="true"] {
+        .view-options > button[aria-pressed="true"]:not(#focus-mode-btn):not(#theme-mode-btn) {
             background: linear-gradient(135deg, #b97816, var(--course-gold), var(--course-gold-bright));
+            color: #17100a;
+            border-color: var(--course-gold-bright);
+        }
+        #focus-mode-btn[aria-pressed="true"] {
+            background: #be123c;
+            color: #fff;
+            border-color: #fb7185;
+        }
+        #theme-mode-btn[aria-pressed="true"] {
+            background: var(--course-gold);
             color: #17100a;
             border-color: var(--course-gold-bright);
         }
@@ -184,11 +194,112 @@
             padding: .25rem .1rem .75rem;
             margin-bottom: 1rem;
             scrollbar-width: thin;
+            scroll-snap-type: x proximity;
+            -webkit-overflow-scrolling: touch;
         }
         .lesson-tab {
             flex: 0 0 auto;
             min-height: 44px;
             white-space: nowrap;
+            scroll-snap-align: start;
+        }
+        .course-toolbar button,
+        #sidebar button,
+        #lesson-container button {
+            min-width: 0;
+            max-width: 100%;
+            font-family: inherit;
+            line-height: 1.4;
+            touch-action: manipulation;
+            transition-property: color, background-color, border-color, box-shadow, transform, opacity;
+            transition-duration: 160ms;
+        }
+        .course-toolbar button:focus-visible,
+        #sidebar button:focus-visible,
+        #lesson-container button:focus-visible,
+        .course-toolbar summary:focus-visible {
+            outline: 3px solid var(--course-gold);
+            outline-offset: 2px;
+        }
+        .course-toolbar button:disabled {
+            cursor: not-allowed;
+            opacity: .48;
+            box-shadow: none;
+        }
+        .lesson-navigation button {
+            min-width: 5.5rem;
+        }
+        .lesson-progress {
+            display: grid;
+            grid-template-columns: auto minmax(5rem, 1fr);
+            gap: .75rem;
+            align-items: center;
+            font-size: .75rem;
+            color: #64748b;
+        }
+        .lesson-progress-track {
+            height: .45rem;
+            overflow: hidden;
+            border-radius: 9999px;
+            background: #e7e5e4;
+        }
+        .lesson-progress-value {
+            height: 100%;
+            width: 0;
+            border-radius: inherit;
+            background: linear-gradient(90deg, var(--course-brown), var(--course-gold-bright));
+            transition: width 180ms ease;
+        }
+        .course-scrim {
+            display: none;
+        }
+        .course-text-action {
+            display: inline;
+            min-height: 0 !important;
+            width: auto;
+            padding: 0;
+            border: 0;
+            border-radius: 0;
+            background: transparent;
+            color: inherit;
+            text-align: inherit;
+        }
+        .course-text-action-block {
+            display: flex;
+            width: 100%;
+            align-items: flex-start;
+            justify-content: flex-start;
+            gap: .45rem;
+            text-align: left;
+        }
+        .course-text-action:hover {
+            color: #a16207;
+            text-decoration: underline;
+        }
+        .fill-answer-input {
+            min-height: 44px;
+            width: 100%;
+            border: 1px solid #cbd5e1;
+            border-radius: .75rem;
+            padding: .65rem .8rem;
+            background: #fff;
+            color: #0f172a;
+        }
+        html.dark .fill-answer-input {
+            border-color: #475569;
+            background: #0f1c36;
+            color: #f8fafc;
+        }
+        .fill-answer-input:focus-visible {
+            outline: 3px solid var(--course-gold);
+            outline-offset: 2px;
+        }
+        .course-page #sidebar button[aria-current="page"] {
+            border-color: var(--course-gold);
+        }
+        .course-page #sidebar .lesson-code {
+            font-size: .65rem;
+            letter-spacing: .01em;
         }
         .lesson-card {
             border-radius: 1rem;
@@ -235,6 +346,30 @@
                 font-size: .78rem;
                 gap: .2rem;
             }
+            .lesson-progress {
+                grid-template-columns: 1fr;
+                gap: .35rem;
+            }
+        }
+        @media (max-width: 1023px) {
+            .course-scrim {
+                position: fixed;
+                inset: 0;
+                z-index: 15;
+                background: rgb(8 7 5 / 48%);
+            }
+            .course-scrim.is-open {
+                display: block;
+            }
+            body.sidebar-open .course-scrim {
+                display: block;
+            }
+            body.sidebar-open #sidebar {
+                transform: translateX(0);
+            }
+            body.sidebar-open {
+                overflow: hidden;
+            }
         }
         /* شريط تمرير أنيق */
         ::-webkit-scrollbar {
@@ -253,6 +388,9 @@
         }
         /* وضع العرض للتلميذ (Focus Mode) */
         body.focus-mode #sidebar {
+            display: none !important;
+        }
+        body.focus-mode #mobile-menu-btn {
             display: none !important;
         }
         body.focus-mode .teacher-only {
@@ -301,6 +439,7 @@
             }
             #course-header,
             #sidebar,
+            #sidebar-scrim,
             .course-toolbar,
             .lesson-tabs,
             #toast-box,
@@ -403,7 +542,7 @@
     <header id="course-header" class="course-header text-white z-30 shrink-0 no-print">
         <div class="max-w-full mx-auto px-3 sm:px-5 py-2.5 flex items-center justify-between gap-3">
             <div class="course-brand">
-                <button id="mobile-menu-btn" onclick="toggleMobileSidebar()" class="lg:hidden p-2 rounded-lg bg-navy-850 hover:bg-slate-800 text-gold-400">
+                <button id="mobile-menu-btn" type="button" aria-controls="sidebar" aria-expanded="false" aria-label="فتح فهرس الدروس" onclick="toggleMobileSidebar()" class="lg:hidden p-2 rounded-lg bg-navy-850 hover:bg-slate-800 text-gold-400">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
                 </button>
                 <span class="course-logo-frame">
@@ -415,12 +554,12 @@
                     <span>TeacherAT</span>
                 </div>
             </div>
-            <span class="hidden sm:inline text-xs text-slate-300">120 درسًا تفاعليًا</span>
+            <span id="course-lesson-count" class="hidden sm:inline text-xs text-slate-300">120 درسًا تفاعليًا</span>
         </div>
     </header>
 
     <!-- الحاوية الرئيسية -->
-    <div class="flex flex-1 overflow-hidden relative">
+    <div id="course-layout" class="flex flex-1 overflow-hidden relative">
 
         <!-- الشريط الجانبي (المستويات الـ 7 والـ 120 درساً) -->
         <aside id="sidebar" class="w-80 bg-white dark:bg-navy-900 border-l border-slate-200 dark:border-slate-800 flex flex-col shrink-0 z-20 absolute lg:static inset-y-0 right-0 transform translate-x-full lg:translate-x-0 transition-transform duration-300 shadow-2xl lg:shadow-none">
@@ -428,11 +567,12 @@
             <!-- شريط البحث والتصفية -->
             <div class="p-3 border-b border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-navy-950/50 space-y-2">
                 <div class="relative">
-                    <input type="text" id="search-input" oninput="filterLessons()" placeholder="ابحث برقم الدرس (1-120) أو العنوان..." class="w-full pl-3 pr-9 py-2 text-sm rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-navy-850 focus:outline-none focus:ring-2 focus:ring-amber-500">
+                    <label class="sr-only" for="search-input">البحث في فهرس الدروس</label>
+                    <input type="search" id="search-input" autocomplete="off" oninput="filterLessons()" placeholder="ابحث برقم الدرس أو العنوان..." class="w-full pl-3 pr-9 py-2 text-sm rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-navy-850 focus:outline-none focus:ring-2 focus:ring-amber-500">
                     <span class="absolute right-3 top-2.5 text-slate-400 text-sm">🔍</span>
                 </div>
                 <!-- أزرار تصفية سريعة للمستويات -->
-                <div id="level-pills" class="flex flex-wrap gap-1"></div>
+                <div id="level-pills" class="flex flex-wrap gap-1" role="group" aria-label="تصفية الدروس حسب المستوى"></div>
             </div>
 
             <!-- قائمة الدروس مقسمة حسب المستويات -->
@@ -445,15 +585,22 @@
                 منصة <strong class="text-navy-900 dark:text-gold-400 font-en">TeacherAT</strong> • جميع المستويات (120 درساً)
             </div>
         </aside>
+        <div id="sidebar-scrim" class="course-scrim lg:hidden" aria-hidden="true" onclick="closeMobileSidebar()"></div>
 
         <!-- منطقة عرض الدرس التفاعلي -->
         <main id="main-content" class="flex-1 overflow-y-auto p-4 sm:p-6 lg:p-8 scroll-smooth" dir="rtl">
             <div class="max-w-5xl mx-auto pb-20">
                 <section class="course-toolbar no-print" aria-label="أدوات الدرس">
                     <div class="lesson-navigation" role="group" aria-label="التنقل بين الدروس">
-                        <button onclick="prevLesson()" class="px-3 py-2 rounded-lg bg-navy-900 text-white hover:bg-slate-700 text-sm font-bold">→ السابق</button>
-                        <span id="header-lesson-badge" class="font-en font-bold text-amber-700 text-sm" dir="ltr">A0-L01</span>
-                        <button onclick="nextLesson()" class="px-3 py-2 rounded-lg bg-navy-900 text-white hover:bg-slate-700 text-sm font-bold">التالي ←</button>
+                        <button id="prev-lesson-btn" type="button" onclick="prevLesson()" aria-label="الانتقال إلى الدرس السابق" class="px-3 py-2 rounded-lg bg-navy-900 text-white hover:bg-slate-700 text-sm font-bold">→ السابق</button>
+                        <span id="header-lesson-badge" class="font-en font-bold text-amber-700 text-sm" dir="ltr" aria-live="polite">A0-L01</span>
+                        <button id="next-lesson-btn" type="button" onclick="nextLesson()" aria-label="الانتقال إلى الدرس التالي" class="px-3 py-2 rounded-lg bg-navy-900 text-white hover:bg-slate-700 text-sm font-bold">التالي ←</button>
+                    </div>
+                    <div class="lesson-progress">
+                        <span id="lesson-progress-label"></span>
+                        <div class="lesson-progress-track" role="progressbar" aria-label="التقدم في المنهج" aria-valuemin="1" aria-valuemax="120" aria-valuenow="1">
+                            <div id="lesson-progress-value" class="lesson-progress-value"></div>
+                        </div>
                     </div>
                     <div class="view-options" aria-label="خيارات العرض">
                         <button id="toggle-ar-btn" type="button" aria-pressed="true" aria-label="تبديل الترجمة العربية" onclick="toggleArabic()" class="px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-emerald-600/20 border-emerald-500/40 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-600/30">
@@ -470,6 +617,9 @@
                         </button>
                         <button id="theme-mode-btn" type="button" aria-pressed="false" onclick="toggleDarkMode()" title="تبديل الإضاءة (نهاري / ليلي)" class="px-3 py-2 rounded-xl bg-navy-850 hover:bg-slate-700 border border-slate-700 text-gold-400 font-bold">
                             <span id="theme-icon">🌙</span><span>المظهر</span>
+                        </button>
+                        <button id="print-lesson-btn" type="button" onclick="window.print()" class="px-3 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-600 text-white font-bold" aria-label="طباعة الدرس أو حفظه بصيغة PDF">
+                            🖨️ طباعة / PDF
                         </button>
                         <details class="advanced-tools teacher-only">
                             <summary class="cursor-pointer p-2 rounded-xl bg-navy-850 hover:bg-slate-700 border border-slate-700 text-slate-200 text-xs font-bold">أدوات المعلم</summary>
@@ -796,6 +946,602 @@
             { id: 120, level: "C2", en: "C2 Grand Capstone: Mastery Defense & Graduation", ar: "التتويج النهائي للمنهج (الدرس 120): أطروحة الإتقان التام" }
         ];
 
+        const TOPIC_VOCABULARY_BANKS = [
+            {
+                match: /number|phone|\bage\b|time|day|month|weather|season/i,
+                words: [
+                    ["date", "ديت", "تاريخ"], ["calendar", "كالِندَر", "تقويم"], ["schedule", "سكِجول", "جدول"], ["minute", "مِنِت", "دقيقة"],
+                    ["forecast", "فوركاست", "توقعات الطقس"], ["temperature", "تِمبرَتشر", "درجة الحرارة"], ["appointment", "أبوينتمِنت", "موعد"], ["duration", "ديوريشن", "مدة"]
+                ]
+            },
+            {
+                match: /family|body|health|diet|fitness|psychology|mindset|emotional/i,
+                words: [
+                    ["relative", "رِلَتِف", "قريب"], ["symptom", "سِمبتَم", "عَرَض"], ["treatment", "تريتمنت", "علاج"], ["nutrition", "نيوتريشن", "تغذية"],
+                    ["habit", "هابِت", "عادة"], ["well-being", "وِل بيينغ", "عافية"], ["confidence", "كونفِدَنس", "ثقة"], ["relationship", "رِليشنشِب", "علاقة"]
+                ]
+            },
+            {
+                match: /food|drink|restaurant|shopping|clothes|fashion|countable|uncountable|much|many/i,
+                words: [
+                    ["menu", "مينيو", "قائمة الطعام"], ["ingredient", "إنغريدينت", "مكوّن"], ["portion", "بورشن", "حصة"], ["price", "برايس", "سعر"],
+                    ["receipt", "رِسيت", "إيصال"], ["size", "سايز", "مقاس"], ["order", "أوردر", "طلب"], ["choice", "تشويس", "اختيار"]
+                ]
+            },
+            {
+                match: /house|furniture|town|direction|travel|airport|hotel|transport|city|architecture/i,
+                words: [
+                    ["destination", "دِستينيشن", "وجهة"], ["luggage", "لَغِج", "أمتعة"], ["reservation", "رِزَرفيشن", "حجز"], ["platform", "بلاتفورم", "رصيف المحطة"],
+                    ["landmark", "لاند مارك", "مَعْلَم"], ["neighborhood", "نيبَرهود", "حيّ"], ["route", "روت", "مسار"], ["accommodation", "أكوموديشن", "إقامة"]
+                ]
+            },
+            {
+                match: /job|profession|workplace|career|interview|cv|business|negotiat|presentation|economy|entrepreneur|leadership|executive/i,
+                words: [
+                    ["applicant", "أبليكنت", "مترشّح"], ["deadline", "دِدلاين", "موعد نهائي"], ["budget", "بَجِت", "ميزانية"], ["proposal", "بروبوزَل", "مقترح"],
+                    ["revenue", "رِفِنيو", "إيرادات"], ["colleague", "كوليغ", "زميل"], ["leadership", "ليدَرشِب", "قيادة"], ["contract", "كونتراكت", "عقد"]
+                ]
+            },
+            {
+                match: /technology|smartphone|social media|artificial intelligence|media literacy|fake news|scientific|bioethics|space exploration|data/i,
+                words: [
+                    ["device", "ديفايس", "جهاز"], ["privacy", "برايفَسي", "خصوصية"], ["source", "سورس", "مصدر"], ["evidence", "إفِدَنس", "دليل"],
+                    ["algorithm", "ألغورِذِم", "خوارزمية"], ["innovation", "إنوفيشن", "ابتكار"], ["reliable", "رِلايَبُل", "موثوق"], ["research", "ريسيرتش", "بحث"]
+                ]
+            },
+            {
+                match: /environment|climate|sustainability|urbanization|smart cities|renewable|global economy|behavioral economics/i,
+                words: [
+                    ["emission", "إميشن", "انبعاث"], ["renewable", "رِنيوَبُل", "متجدد"], ["waste", "ويست", "نفايات"], ["resource", "ريسورس", "مورد"],
+                    ["conservation", "كونسِرفيشن", "حماية الموارد"], ["infrastructure", "إنفراستركتشر", "بنية تحتية"], ["policy", "بولِسي", "سياسة"], ["impact", "إمباكت", "أثر"]
+                ]
+            },
+            {
+                match: /colors|colours|shapes/i,
+                words: [
+                    ["circle", "سيركُل", "دائرة"], ["square", "سكوير", "مربع"], ["bright", "برايت", "زاهٍ"], ["dark", "دارك", "داكن"],
+                    ["corner", "كورنَر", "زاوية"], ["edge", "إدج", "حافة"], ["round", "راوند", "مستدير"], ["yellow", "يِلّو", "أصفر"]
+                ]
+            },
+            {
+                match: /classroom objects|demonstratives/i,
+                words: [
+                    ["board", "بورد", "سبورة"], ["desk", "دِسك", "مكتب"], ["pencil", "بِنسِل", "قلم رصاص"], ["ruler", "رولَر", "مسطرة"],
+                    ["notebook", "نوتبوك", "دفتر"], ["near", "نير", "قريب"], ["far", "فار", "بعيد"], ["object", "أوبجِكت", "شيء"]
+                ]
+            },
+            {
+                match: /countries|nationalities/i,
+                words: [
+                    ["country", "كانتري", "بلد"], ["nationality", "ناشَنالِتي", "جنسية"], ["capital", "كابِتَل", "عاصمة"], ["citizen", "سِتِزَن", "مواطن"],
+                    ["flag", "فلاج", "علم"], ["border", "بوردر", "حدود"], ["origin", "أورِجِن", "أصل"], ["language", "لانغوِج", "لغة"]
+                ]
+            },
+            {
+                match: /basic adjectives|describing people/i,
+                words: [
+                    ["friendly", "فرِندلي", "ودود"], ["patient", "بيشَنت", "صبور"], ["helpful", "هِلبفُل", "متعاون"], ["quiet", "كوايِت", "هادئ"],
+                    ["confident", "كونفِدَنت", "واثق"], ["honest", "أونِست", "صادق"], ["appearance", "أبيرَنس", "مظهر"], ["personality", "بيرسونالِتي", "شخصية"]
+                ]
+            },
+            {
+                match: /action verbs|can\/can't/i,
+                words: [
+                    ["swim", "سوِم", "يسبح"], ["draw", "درو", "يرسم"], ["speak", "سبيك", "يتحدث"], ["ride", "رايد", "يركب"],
+                    ["ability", "أبِلِتي", "قدرة"], ["skill", "سْكِل", "مهارة"], ["practice", "براكتِس", "يتدرب"], ["perform", "بِرفورم", "يؤدي"]
+                ]
+            },
+            {
+                match: /daily routines|adverbs of frequency/i,
+                words: [
+                    ["wake up", "ويك أپ", "يستيقظ"], ["usually", "يوژوالي", "عادةً"], ["breakfast", "بريكفَست", "فطور"], ["commute", "كَميوت", "يتنقل إلى العمل"],
+                    ["schedule", "سكِجول", "جدول يومي"], ["rarely", "ريرلي", "نادراً"], ["routine", "روتين", "روتين"], ["weekday", "ويكداي", "يوم من أيام الأسبوع"]
+                ]
+            },
+            {
+                match: /review|benchmark|assessment|capstone|consolidation|mastery synthesis|speaking milestone/i,
+                words: [
+                    ["objective", "أبجِكتِف", "هدف"], ["progress", "بروغرس", "تقدم"], ["response", "رِسبونس", "إجابة"], ["accuracy", "أكيورَسي", "دقة"],
+                    ["fluency", "فلوِنسي", "طلاقة"], ["revision", "رِڤيجِن", "مراجعة"], ["feedback", "فيدباك", "ملاحظات"], ["confidence", "كونفِدَنس", "ثقة"]
+                ]
+            },
+            {
+                match: /present simple|present continuous|past simple|past continuous|past perfect|used to/i,
+                words: [
+                    ["habit", "هابِت", "عادة"], ["routine", "روتين", "روتين"], ["subject", "سَبجِكت", "فاعل"], ["verb", "ڤِرب", "فعل"],
+                    ["tense", "تِنس", "زمن"], ["signal word", "سِغنَل وِرد", "كلمة دالة"], ["sequence", "سيكوينس", "تسلسل"], ["timeline", "تايملاين", "خط زمني"]
+                ]
+            },
+            {
+                match: /future|going to|will|arrangement|prediction|promise/i,
+                words: [
+                    ["intention", "إنتِنشَن", "نية"], ["plan", "بلان", "خطة"], ["arrangement", "أرينجمِنت", "ترتيب مسبق"], ["prediction", "بريدِكشَن", "توقع"],
+                    ["promise", "برومِس", "وعد"], ["forecast", "فوركاست", "تنبؤ"], ["schedule", "سكِجول", "جدول"], ["deadline", "دِدلاين", "موعد نهائي"]
+                ]
+            },
+            {
+                match: /present perfect|perfect continuous|life experiences/i,
+                words: [
+                    ["experience", "إكسبيرينس", "تجربة"], ["result", "رِزَلت", "نتيجة"], ["duration", "ديوريشن", "مدة"], ["since", "سِنس", "منذ (نقطة بداية)"],
+                    ["for", "فور", "لمدة"], ["already", "أولريدي", "بالفعل"], ["yet", "يِت", "بعد"], ["recently", "ريسَنتلي", "مؤخراً"]
+                ]
+            },
+            {
+                match: /comparative|superlative/i,
+                words: [
+                    ["compare", "كَمبير", "يقارن"], ["than", "ذان", "من (للمقارنة)"], ["adjective", "أدجِكتِف", "صفة"], ["degree", "دِغري", "درجة"],
+                    ["shorter", "شورتر", "أقصر"], ["taller", "تولر", "أطول"], ["the best", "ذَ بِست", "الأفضل"], ["the most", "ذَ موست", "الأكثر"]
+                ]
+            },
+            {
+                match: /modal|must|should|obligation|deduction/i,
+                words: [
+                    ["advice", "أدڤايس", "نصيحة"], ["obligation", "أبليغيشن", "إلزام"], ["ability", "أبِلِتي", "قدرة"], ["possibility", "بوسِبِلِتي", "احتمال"],
+                    ["deduction", "دِدَكشَن", "استنتاج"], ["evidence", "إفِدَنس", "دليل"], ["permission", "بِرمِشَن", "إذن"], ["ought to", "أوت تو", "ينبغي أن"]
+                ]
+            },
+            {
+                match: /passive|causative|conditionals|conditional|wish|regret|relative clause|participle|gerund|infinitive|subjunctive|inversion|ellipsis|cleft|fronting|subordination|reported speech|tag questions/i,
+                words: [
+                    ["clause", "كلوز", "جملة فرعية"], ["condition", "كندِشَن", "شرط"], ["outcome", "آوتكَم", "نتيجة"], ["agent", "إيجَنت", "فاعل الحدث"],
+                    ["object", "أوبجِكت", "مفعول به"], ["reference", "رِفِرَنس", "إحالة"], ["emphasis", "إمفَسِس", "توكيد"], ["structure", "ستركشر", "تركيب"]
+                ]
+            },
+            {
+                match: /pronouns: something|indefinite pronouns/i,
+                words: [
+                    ["something", "سَمثِنغ", "شيء ما"], ["anything", "إنيثِنغ", "أي شيء"], ["nothing", "نَثِنغ", "لا شيء"], ["everything", "إڤريثِنغ", "كل شيء"],
+                    ["anyone", "إني وَن", "أي شخص"], ["someone", "سَموَن", "شخص ما"], ["nowhere", "نووِير", "لا مكان"], ["everywhere", "إڤري وِير", "كل مكان"]
+                ]
+            },
+            {
+                match: /education|learning|academic|essay|report|email|complaint|writing|language|linguistic|phrasal|gerund|grammar|rhetorical|discourse|register|cohesion/i,
+                words: [
+                    ["syllabus", "سِلَبَس", "منهج"], ["assignment", "أساينمِنت", "واجب"], ["feedback", "فيدباك", "تغذية راجعة"], ["thesis", "ثيسِس", "أطروحة"],
+                    ["citation", "سايتيشن", "اقتباس موثق"], ["register", "رِجِستر", "مستوى الخطاب"], ["cohesion", "كوهِيژن", "تماسك"], ["evidence", "إفِدَنس", "دليل"]
+                ]
+            },
+            {
+                match: /culture|tradition|art|movie|book|literature|philosophy|metaphor|satire|humor|irony|law|justice|human rights|governance|geopolitic|diplomacy|mediation|dialect|sociolinguistic/i,
+                words: [
+                    ["heritage", "هِرِتِج", "تراث"], ["perspective", "بِرسبِكتِف", "منظور"], ["justice", "جَستِس", "عدالة"], ["metaphor", "مِتَفور", "استعارة"],
+                    ["irony", "آيرَني", "مفارقة ساخرة"], ["dialect", "دايَلِكت", "لهجة"], ["mediation", "ميديئيشن", "وساطة"], ["interpretation", "إنتِربرِتيشن", "تأويل"]
+                ]
+            },
+            {
+                match: /adverbs of manner/i,
+                words: [
+                    ["carefully", "كيرفُلي", "بعناية"], ["slowly", "سلولي", "ببطء"], ["safely", "سيفلي", "بأمان"], ["clearly", "كليرلي", "بوضوح"],
+                    ["quietly", "كوايتلي", "بهدوء"], ["loudly", "لاودلي", "بصوت مرتفع"], ["politely", "بولايْتلي", "بأدب"], ["accurately", "أكيورَتلي", "بدقة"]
+                ]
+            },
+            {
+                match: /expressing opinions|agreement|disagreement|linking words|contrast|cause|polite disagreement/i,
+                words: [
+                    ["viewpoint", "ڤيو بوينت", "وجهة نظر"], ["agree", "أغري", "يوافق"], ["disagree", "دِس أغري", "يخالف"], ["reason", "ريزَن", "سبب"],
+                    ["example", "إكزامبُل", "مثال"], ["contrast", "كونتراست", "تباين"], ["cause", "كوز", "سبب"], ["result", "رِزَلت", "نتيجة"]
+                ]
+            },
+            {
+                match: /idiomatic|collocations|lexical precision|synonyms|connotations/i,
+                words: [
+                    ["phrase", "فريز", "عبارة"], ["collocation", "كولَكيشن", "تلازم لفظي"], ["connotation", "كونَتيشن", "دلالة إيحائية"], ["synonym", "سينَنِم", "مرادف"],
+                    ["literal", "لِتِرَل", "حرفي"], ["figurative", "فِغيورَتِف", "مجازي"], ["context", "كونتِكست", "سياق"], ["nuance", "نيوانْس", "دلالة دقيقة"]
+                ]
+            },
+            {
+                match: /.*/,
+                words: [
+                    ["purpose", "بِربَس", "هدف"], ["pattern", "باتَرن", "نمط"], ["meaning", "مينِنغ", "معنى"], ["example", "إكزامبُل", "مثال"],
+                    ["evidence", "إفِدَنس", "دليل"], ["emphasis", "إمفَسِس", "تأكيد"], ["clarity", "كلارِتي", "وضوح"], ["inference", "إنفِرَنس", "استنتاج"]
+                ]
+            }
+        ];
+
+        const TOPIC_SCENARIOS = [
+            { match: /food|restaurant|shopping|clothes|diet|nutrition/i, placeEn: "a local market", placeAr: "سوق محلي", detailEn: "A customer compares two choices, asks a clear question, and explains a preference.", detailAr: "يقارن أحد الزبائن بين خيارين، ويسأل سؤالاً واضحاً، ثم يشرح تفضيله." },
+            { match: /travel|airport|hotel|transport|direction|town|city|house|furniture|architecture/i, placeEn: "a travel information desk", placeAr: "مكتب استعلامات السفر", detailEn: "A visitor asks for practical information, checks the details, and confirms the next step.", detailAr: "يطلب زائر معلومات عملية، ويتحقق من التفاصيل، ثم يؤكد الخطوة التالية." },
+            { match: /job|career|business|negotiat|workplace|leadership|executive|economy|entrepreneur/i, placeEn: "a team meeting", placeAr: "اجتماع فريق عمل", detailEn: "Colleagues compare proposals, support a recommendation with reasons, and agree on an action.", detailAr: "يقارن الزملاء بين مقترحات، ويدعمون توصية بالأسباب، ويتفقون على إجراء." },
+            { match: /technology|smartphone|social media|artificial intelligence|media|science|bioethics|space/i, placeEn: "a classroom workshop", placeAr: "ورشة صفية", detailEn: "Learners examine a claim, check its source, and explain what the evidence can and cannot prove.", detailAr: "يفحص المتعلمون ادعاءً، ويتحققون من مصدره، ويوضحون ما يمكن للدليل إثباته وما لا يمكنه إثباته." },
+            { match: /environment|climate|sustainability|urbanization|renewable|global economy/i, placeEn: "a community planning session", placeAr: "جلسة تخطيط مجتمعية", detailEn: "Residents identify a local challenge, compare possible solutions, and justify one practical choice.", detailAr: "يحدد السكان تحدياً محلياً، ويقارنون الحلول الممكنة، ويبررون اختياراً عملياً." },
+            { match: /culture|tradition|art|movie|book|literature|philosophy|history|dialect|humor|satire/i, placeEn: "a museum discussion", placeAr: "نقاش في متحف", detailEn: "Visitors interpret an exhibit, distinguish observation from opinion, and support an interpretation.", detailAr: "يفسر الزوار معروضاً، ويميزون الملاحظة من الرأي، ويدعمون تفسيرهم." },
+            { match: /education|learning|academic|essay|report|email|writing|language|grammar|rhetorical|discourse|register/i, placeEn: "a seminar", placeAr: "ندوة تعليمية", detailEn: "A learner presents an idea, gives a relevant example, and responds to a follow-up question.", detailAr: "يعرض متعلم فكرة، ويقدم مثالاً مناسباً، ثم يجيب عن سؤال متابعة." },
+            { match: /number|phone|\bage\b|color|shape|classroom|family|nationalit|adjective|action verbs|demonstrative|possessive|days|months|calendar/i, placeEn: "a language classroom", placeAr: "قسم لتعلم اللغة", detailEn: "Pairs identify familiar objects, exchange short questions, and use the new words in complete sentences.", detailAr: "يتعرف المتعلمون في أزواج على أشياء مألوفة، ويتبادلون أسئلة قصيرة، ويوظفون الكلمات الجديدة في جمل كاملة." },
+            { match: /daily routine|hobbies|sports|health|fitness|weather|calendar|telling the time|frequency|adverbs of manner/i, placeEn: "a student's everyday routine", placeAr: "روتين متعلم يومي", detailEn: "A learner describes a typical day, explains one choice, and compares it with a healthy or practical alternative.", detailAr: "يصف متعلم يوماً معتاداً، ويوضح أحد خياراته، ثم يقارنه بخيار صحي أو عملي." },
+            { match: /review|benchmark|assessment|capstone|consolidation|mastery/i, placeEn: "a course review workshop", placeAr: "ورشة مراجعة للمنهج", detailEn: "Learners rotate through short tasks, apply skills from the level, and identify one strength and one next step.", detailAr: "ينتقل المتعلمون بين مهام قصيرة، ويوظفون مهارات المستوى، ثم يحددون نقطة قوة وخطوة تالية." },
+            { match: /opinion|agreement|disagreement|linking words|contrast|cause|phrasal|idiomatic|collocation|lexical precision|synonym|connotation/i, placeEn: "a language discussion group", placeAr: "حلقة نقاش لغوية", detailEn: "Participants share a viewpoint, choose precise expressions, and support or politely challenge an idea.", detailAr: "يعرض المشاركون وجهة نظر، ويختارون تعابير دقيقة، ويدعمون فكرة أو يناقشونها بأدب." },
+            { match: /psychology|mindset|emotional intelligence|behavioral economics|decision-making/i, placeEn: "a case-study workshop", placeAr: "ورشة دراسة حالة", detailEn: "Learners examine a short case, distinguish evidence from assumption, and explain a possible decision.", detailAr: "يفحص المتعلمون حالة قصيرة، ويميزون الدليل من الافتراض، ثم يشرحون قراراً محتملاً." },
+            { match: /geopolitics|diplomacy|international relations|law|justice|human rights|governance|mediation/i, placeEn: "a policy forum", placeAr: "منتدى سياسات", detailEn: "Participants compare perspectives, clarify a key term, and present a reasoned recommendation.", detailAr: "يقارن المشاركون وجهات النظر، ويوضحون مصطلحاً أساسياً، ثم يقدمون توصية معللة." },
+            { match: /countable|uncountable|quantifier|how much|how many|present|past|future|perfect|conditional|modal|passive|clause|question|reported|tense|comparative|superlative|gerund|infinitive|subjunctive|inversion|ellipsis|fronting|tag|pronoun|preposition|wish|regret/i, placeEn: "a guided grammar workshop", placeAr: "ورشة تطبيقية للقواعد", detailEn: "Learners compare two sentence patterns, identify the clue in the context, and explain why one form fits.", detailAr: "يقارن المتعلمون بين نمطين للجملة، ويحددون القرينة في السياق، ثم يشرحون سبب ملاءمة إحدى الصيغ." },
+            { match: /./, placeEn: "a guided classroom activity", placeAr: "نشاط صفي موجّه", detailEn: "Learners describe a familiar situation, choose a suitable expression, and explain their choice.", detailAr: "يصف المتعلمون موقفاً مألوفاً، ويختارون تعبيراً مناسباً، ثم يشرحون اختيارهم." }
+        ];
+
+        function getTopicVocabulary(item) {
+            const title = `${item.en} ${item.ar}`;
+            const bank = TOPIC_VOCABULARY_BANKS.find(entry => entry.match.test(title));
+            const start = item.id % bank.words.length;
+
+            return Array.from({ length: 6 }, (_, index) => {
+                const [word, phonetic_ar, meaning_ar] = bank.words[(start + index) % bank.words.length];
+                return {
+                    word,
+                    phonetic_ar,
+                    meaning_ar,
+                    example_en: `Learners use ${word} in the context of ${item.en}.`,
+                    example_ar: `يوظف المتعلمون التعبير «${word}» في سياق ${item.ar}.`
+                };
+            });
+        }
+
+        function getTopicScenario(item) {
+            const title = `${item.en} ${item.ar}`;
+            return TOPIC_SCENARIOS.find(scenario => scenario.match.test(title));
+        }
+
+        function getGrammarPracticeModel(item) {
+            const title = item.en.toLowerCase();
+            if (title.includes('numbers 0 to 20') || title.includes('phone numbers')) {
+                return { topic_en: "Cardinal Numbers and Phone Numbers", topic_ar: "الأعداد الأساسية وأرقام الهواتف", rule_ar: "نستخدم الأعداد الأساسية للعدّ والعمر، ونقرأ رقم الهاتف رقماً رقماً لتجنب الخلط بين الأعداد.", example_en: "My phone number is 055 214 638.", example_ar: "رقم هاتفي هو 055 214 638.", question_en: "The number 15 is written as ___.", question_ar: "يُكتب العدد 15 بالحروف ___.", options: ["fifteen", "fifty", "five", "fifth"], answer: "fifteen", fill_question_en: "Write the number in words: 15 = ___.", fill_question_ar: "اكتب العدد بالحروف الإنجليزية: 15 = ___.", fill_answer: "fifteen", explanation_ar: "العدد 15 هو fifteen، أما fifty فيعني 50." };
+            }
+            if (title.includes('& age')) {
+                return { topic_en: "Asking and Answering about Age", topic_ar: "السؤال عن العمر والإجابة عنه", rule_ar: "نسأل عن العمر بعبارة How old are you? ونجيب باستخدام be ثم العدد وyears old.", example_en: "How old is Adam? He is twelve years old.", example_ar: "كم عمر آدم؟ عمره اثنتا عشرة سنة.", question_en: "Mina is ten years old. She ___ ten.", question_ar: "مينا عمرها عشر سنوات. هي ___ في العاشرة.", options: ["is", "are", "am", "be"], answer: "is", fill_question_en: "Complete: Mina ___ ten years old.", fill_question_ar: "أكمل: مينا ___ في العاشرة.", fill_answer: "is", explanation_ar: "نستخدم is مع الاسم المفرد Mina." };
+            }
+            if (title.includes('colors') || title.includes('colours') || title.includes('shapes')) {
+                return { topic_en: "Colours, Shapes and Describing Objects", topic_ar: "الألوان والأشكال ووصف الأشياء", rule_ar: "تأتي الصفة قبل الاسم في الإنجليزية، مثل a red circle، وتأتي بعد be عند وصف الشيء: The circle is red.", example_en: "The small square is blue.", example_ar: "المربع الصغير أزرق.", question_en: "The sun is usually ___.", question_ar: "تكون الشمس عادةً ___.", options: ["yellow", "triangle", "roundly", "yellowly"], answer: "yellow", fill_question_en: "Complete: The sun is usually ___.", fill_question_ar: "أكمل: تكون الشمس عادةً ___.", fill_answer: "yellow", explanation_ar: "نستخدم صفة اللون yellow بعد is لوصف الشمس." };
+            }
+            if (title.includes('countries') || title.includes('nationalities')) {
+                return { topic_en: "Countries and Nationalities", topic_ar: "البلدان والجنسيات", rule_ar: "نستخدم from مع اسم البلد، وbe مع الجنسية: She is from Japan. She is Japanese.", example_en: "Rania is from Algeria; she is Algerian.", example_ar: "رانيا من الجزائر؛ وهي جزائرية.", question_en: "Ken is from Japan. He is ___.", question_ar: "كين من اليابان. هو ___.", options: ["Japanese", "Japan", "Japanish", "Japanian"], answer: "Japanese", fill_question_en: "Complete: Ken is from Japan. He is ___.", fill_question_ar: "أكمل: كين من اليابان. هو ___.", fill_answer: "Japanese", explanation_ar: "نستخدم اسم الجنسية Japanese، لا اسم البلد Japan." };
+            }
+            if (title.includes('basic adjectives') || title.includes('describing people')) {
+                return { topic_en: "Be and Adjectives for Describing People", topic_ar: "فعل be والصفات في وصف الأشخاص", rule_ar: "نستخدم am/is/are قبل الصفة لوصف الشخص، وتبقى الصفة بصيغتها الأساسية.", example_en: "Sam is kind and helpful.", example_ar: "سام لطيف ومتعاون.", question_en: "My friends ___ very friendly.", question_ar: "أصدقائي ___ ودودون جداً.", options: ["are", "is", "am", "be"], answer: "are", fill_question_en: "Complete: My friends ___ very friendly.", fill_question_ar: "أكمل: أصدقائي ___ ودودون جداً.", fill_answer: "are", explanation_ar: "نستخدم are مع الفاعل الجمع My friends." };
+            }
+            if (title.includes('food & drinks') || title.includes('drinks')) {
+                return { topic_en: "Food, Drinks and Some/Any", topic_ar: "الطعام والشراب واستخدام some وany", rule_ar: "نستخدم some غالباً في الجمل المثبتة مع الكميات غير المحددة، وany في السؤال والنفي.", example_en: "There is some milk and an apple on the table.", example_ar: "يوجد بعض الحليب وتفاحة على الطاولة.", question_en: "There is ___ juice in the glass.", question_ar: "يوجد ___ من العصير في الكأس.", options: ["some", "many", "a", "few"], answer: "some", fill_question_en: "Complete: There is ___ juice in the glass.", fill_question_ar: "أكمل: يوجد ___ من العصير في الكأس.", fill_answer: "some", explanation_ar: "juice اسم غير معدود في جملة مثبتة، لذا تناسبه some." };
+            }
+            if (title.includes('parts of the house') || title.includes('furniture')) {
+                return { topic_en: "Rooms, Furniture and Place Phrases", topic_ar: "غرف المنزل والأثاث وعبارات المكان", rule_ar: "نصف مكان الأثاث باستخدام there is/are وحروف الجر مثل next to وin front of وbetween.", example_en: "There is a lamp next to the bed.", example_ar: "يوجد مصباح بجوار السرير.", question_en: "The chairs are ___ the table.", question_ar: "الكراسي ___ الطاولة.", options: ["around", "during", "because", "quickly"], answer: "around", fill_question_en: "Complete: The chairs are ___ the table.", fill_question_ar: "أكمل: الكراسي ___ الطاولة.", fill_answer: "around", explanation_ar: "around يصف موقع الكراسي حول الطاولة." };
+            }
+            if (title.includes('jobs') || title.includes('professions') || title.includes('workplaces')) {
+                return { topic_en: "Jobs and Workplaces in the Present Simple", topic_ar: "المهن وأماكن العمل في المضارع البسيط", rule_ar: "نصف المهنة ومكان العمل بجملة في المضارع البسيط، ونضيف s للفعل مع he/she/it.", example_en: "A baker works in a bakery.", example_ar: "يعمل الخباز في مخبز.", question_en: "My aunt is a nurse. She ___ at a hospital.", question_ar: "عمتي ممرضة. هي ___ في مستشفى.", options: ["works", "work", "working", "worked"], answer: "works", fill_question_en: "Complete: She ___ at a hospital.", fill_question_ar: "أكمل: هي ___ في مستشفى.", fill_answer: "works", explanation_ar: "الفاعل She مفرد غائب، لذلك نضيف s إلى work." };
+            }
+            if (title.includes('free time') || title.includes('hobbies') || title.includes('sports')) {
+                return { topic_en: "Hobbies and Sports in the Present Simple", topic_ar: "الهوايات والرياضة في المضارع البسيط", rule_ar: "نستخدم المضارع البسيط للأنشطة المعتادة، مع إضافة s إلى الفعل مع he/she/it.", example_en: "I play chess, and Lina swims every weekend.", example_ar: "ألعب الشطرنج، وتسبح لينا كل عطلة نهاية أسبوع.", question_en: "Omar ___ football after school.", question_ar: "يلعب عمر كرة القدم بعد المدرسة.", options: ["plays", "play", "playing", "played"], answer: "plays", fill_question_en: "Complete: Omar ___ football after school.", fill_question_ar: "أكمل: يلعب عمر كرة القدم بعد المدرسة.", fill_answer: "plays", explanation_ar: "Omar مفرد غائب، لذا نضيف s إلى play." };
+            }
+            if (title.includes('clothes') || title.includes('fashion') || title.includes('shopping')) {
+                return { topic_en: "Shopping Questions and Demonstratives", topic_ar: "أسئلة التسوق وأسماء الإشارة", rule_ar: "نستخدم How much للسؤال عن السعر، ونختار this/that للمفرد وthese/those للجمع.", example_en: "How much are these shoes? They are twenty pounds.", example_ar: "كم ثمن هذه الأحذية؟ ثمنها عشرون جنيهاً.", question_en: "How much ___ these shoes?", question_ar: "كم ثمن هذه الأحذية؟", options: ["are", "is", "am", "be"], answer: "are", fill_question_en: "Complete: How much ___ these shoes?", fill_question_ar: "أكمل: كم ثمن هذه الأحذية؟", fill_answer: "are", explanation_ar: "shoes جمع، لذا نستخدم are." };
+            }
+            if (title.includes('restaurant') || title.includes('ordering food')) {
+                return { topic_en: "Polite Requests at a Restaurant", topic_ar: "الطلبات المهذبة في المطعم", rule_ar: "نستخدم Could I have ...? أو I'd like ... لطلب الطعام والشراب بأدب.", example_en: "Could I have a glass of water, please?", example_ar: "هل يمكنني الحصول على كأس ماء من فضلك؟", question_en: "___ I have the menu, please?", question_ar: "___ أحصل على قائمة الطعام من فضلك؟", options: ["Could", "Must", "Did", "Was"], answer: "Could", fill_question_en: "Complete: ___ I have the menu, please?", fill_question_ar: "أكمل: ___ أحصل على قائمة الطعام من فضلك؟", fill_answer: "Could", explanation_ar: "Could I have ...? صيغة مهذبة ومناسبة لطلب شيء." };
+            }
+            if (title.includes('weather') || title.includes('seasons')) {
+                return { topic_en: "Weather and the Verb Be", topic_ar: "الطقس واستخدام فعل be", rule_ar: "نستخدم It is مع وصف الطقس والحرارة، مثل It is sunny أو It is cold.", example_en: "It is warm in spring and cold in winter.", example_ar: "يكون الجو دافئاً في الربيع وبارداً في الشتاء.", question_en: "It ___ rainy today.", question_ar: "الجو ___ ممطر اليوم.", options: ["is", "are", "am", "be"], answer: "is", fill_question_en: "Complete: It ___ rainy today.", fill_question_ar: "أكمل: الجو ___ ممطر اليوم.", fill_answer: "is", explanation_ar: "الفاعل It مفرد، لذا نستخدم is." };
+            }
+            if (title.includes('human body') || title.includes('health problems')) {
+                return { topic_en: "Describing Health Problems with Have", topic_ar: "وصف المشكلات الصحية باستخدام have", rule_ar: "نستخدم have/has مع أسماء الأعراض والأوجاع، ونستخدم should عند تقديم نصيحة صحية.", example_en: "I have a headache, so I should rest.", example_ar: "أعاني من صداع، لذا ينبغي أن أرتاح.", question_en: "Maya ___ a sore throat.", question_ar: "مايا ___ بألم في الحلق.", options: ["has", "have", "is", "does"], answer: "has", fill_question_en: "Complete: Maya ___ a sore throat.", fill_question_ar: "أكمل: مايا ___ بألم في الحلق.", fill_answer: "has", explanation_ar: "Maya مفرد غائب، لذا نستخدم has." };
+            }
+            if (title.includes('transportation') || title.includes('travel basics')) {
+                return { topic_en: "Transport and the Preposition By", topic_ar: "وسائل النقل وحرف الجر by", rule_ar: "نستخدم by قبل وسيلة النقل دون أداة تعريف، مثل by bus وby train وby plane.", example_en: "We travel by train when we visit our grandparents.", example_ar: "نسافر بالقطار عندما نزور أجدادنا.", question_en: "They go to school ___ bus.", question_ar: "يذهبون إلى المدرسة ___ الحافلة.", options: ["by", "on", "at", "in"], answer: "by", fill_question_en: "Complete: They go to school ___ bus.", fill_question_ar: "أكمل: يذهبون إلى المدرسة ___ الحافلة.", fill_answer: "by", explanation_ar: "نستخدم by قبل وسيلة النقل bus." };
+            }
+            if (title.includes('airport') || title.includes('hotel check-in')) {
+                return { topic_en: "Polite Requests at an Airport and Hotel", topic_ar: "الطلبات المهذبة في المطار والفندق", rule_ar: "نستخدم صيغاً مثل Could I ...? وI'd like to ... لطلب خدمة أو إجراء بأدب.", example_en: "I'd like to check in, please. Here is my passport.", example_ar: "أود تسجيل الدخول من فضلك. هذا جواز سفري.", question_en: "___ I see your passport, please?", question_ar: "___ أن أرى جواز سفرك من فضلك؟", options: ["Could", "Must", "Was", "Did"], answer: "Could", fill_question_en: "Complete: ___ I see your passport, please?", fill_question_ar: "أكمل: ___ أن أرى جواز سفرك من فضلك؟", fill_answer: "Could", explanation_ar: "Could I ...? صيغة مهذبة لطلب إجراء في المطار أو الفندق." };
+            }
+            if (title.includes('technology') || title.includes('smartphones') || title.includes('social media')) {
+                return { topic_en: "Giving Advice about Technology", topic_ar: "تقديم النصائح حول التكنولوجيا", rule_ar: "نستخدم should + الفعل الأساسي لتقديم نصيحة عملية، مثل حماية الحسابات وتحديث البرامج.", example_en: "You should use a strong password and update your apps.", example_ar: "ينبغي أن تستخدم كلمة مرور قوية وتحدّث تطبيقاتك.", question_en: "You ___ share your password with strangers.", question_ar: "لا ينبغي أن تشارك كلمة مرورك مع الغرباء.", options: ["shouldn't", "should", "could", "would"], answer: "shouldn't", fill_question_en: "Complete: You ___ share your password with strangers.", fill_question_ar: "أكمل: لا ينبغي أن تشارك كلمة مرورك مع الغرباء.", fill_answer: "shouldn't", explanation_ar: "نستخدم shouldn't للنصيحة بعدم مشاركة كلمة المرور." };
+            }
+            if (title.includes('healthy lifestyle') || title.includes('diet') || title.includes('fitness')) {
+                return { topic_en: "Giving Advice for a Healthy Lifestyle", topic_ar: "تقديم النصائح لنمط حياة صحي", rule_ar: "نستخدم should/shouldn't مع الفعل الأساسي لتقديم نصيحة صحية.", example_en: "You should drink water and shouldn't skip breakfast.", example_ar: "ينبغي أن تشرب الماء وألا تتجاوز وجبة الفطور.", question_en: "For better health, you ___ exercise regularly.", question_ar: "لصحة أفضل، ___ أن تمارس الرياضة بانتظام.", options: ["should", "shouldn't", "are", "have"], answer: "should", fill_question_en: "Complete: You ___ exercise regularly.", fill_question_ar: "أكمل: ___ أن تمارس الرياضة بانتظام.", fill_answer: "should", explanation_ar: "should + الفعل الأساسي تعبر عن نصيحة مناسبة." };
+            }
+            if (title.includes('pronouns: something')) {
+                return { topic_en: "Indefinite Pronouns", topic_ar: "الضمائر غير المحددة", rule_ar: "نستخدم something غالباً في الإثبات، anything في السؤال والنفي، nothing للنفي بمعنى لا شيء، وeverything للكل.", example_en: "There isn't anything in the empty box.", example_ar: "لا يوجد شيء في الصندوق الفارغ.", question_en: "There is ___ in the box; it is completely empty.", question_ar: "لا يوجد ___ في الصندوق؛ إنه فارغ تماماً.", options: ["nothing", "something", "everything", "anything"], answer: "nothing", fill_question_en: "Complete: There is ___ in the box; it is completely empty.", fill_question_ar: "أكمل: لا يوجد ___ في الصندوق؛ إنه فارغ تماماً.", fill_answer: "nothing", explanation_ar: "تأتي nothing في جملة مثبتة لتعني «لا شيء» من دون نفي إضافي." };
+            }
+            if (title.includes('describing art') || title.includes('movies') || title.includes('books')) {
+                return { topic_en: "Comparing Art, Films and Books", topic_ar: "المقارنة بين الأعمال الفنية والأفلام والكتب", rule_ar: "نستخدم صيغة المقارنة لوصف الفرق بين عملين؛ وتأتي more قبل الصفات الطويلة مثل interesting.", example_en: "The book is more detailed than the film.", example_ar: "الكتاب أكثر تفصيلاً من الفيلم.", question_en: "This film is ___ than the last one.", question_ar: "هذا الفيلم ___ من الفيلم السابق.", options: ["more interesting", "most interesting", "interesting", "interestingly"], answer: "more interesting", fill_question_en: "Complete: This film is ___ than the last one.", fill_question_ar: "أكمل: هذا الفيلم ___ من الفيلم السابق.", fill_answer: "more interesting", explanation_ar: "وجود than يدل على المقارنة، والصفة الطويلة interesting تأخذ more." };
+            }
+            if (title.includes('participle clauses')) {
+                return { topic_en: "Participle Clauses", topic_ar: "جمل اسم الفاعل والمفعول", rule_ar: "تختصر جملة المشاركة معلومات إضافية؛ ونستخدم Having + التصريف الثالث لإظهار أن الفعل اكتمل قبل الفعل الرئيسي.", example_en: "Having checked the figures, the analyst wrote the report.", example_ar: "بعد أن تحقق المحلل من الأرقام، كتب التقرير.", question_en: "___ the report, Maya sent it to her manager.", question_ar: "بعد أن ___ التقرير، أرسلته مايا إلى مديرها.", options: ["Having finished", "Has finished", "Finishes", "To finishing"], answer: "Having finished", fill_question_en: "Complete: ___ the report, Maya sent it to her manager.", fill_question_ar: "أكمل: بعد أن ___ التقرير، أرسلته مايا إلى مديرها.", fill_answer: "Having finished", explanation_ar: "يُظهر Having finished أن إنهاء التقرير سبق إرساله." };
+            }
+            if (title.includes('daily routines: negatives')) {
+                return { topic_en: "Do and Does in Questions and Negatives", topic_ar: "السؤال والنفي في المضارع البسيط", rule_ar: "نستخدم do مع I/you/we/they وdoes مع he/she/it؛ وبعدهما يأتي الفعل الأساسي دون s.", example_en: "Does Sam work here? No, he doesn't work here.", example_ar: "هل يعمل سام هنا؟ لا، إنه لا يعمل هنا.", question_en: "___ your sister speak French?", question_ar: "هل ___ أختك الفرنسية؟", options: ["Do", "Does", "Is", "Has"], answer: "Does", fill_question_en: "Complete: ___ your sister speak French?", fill_question_ar: "أكمل: هل ___ أختك الفرنسية؟", fill_answer: "Does", explanation_ar: "sister مفرد غائب، لذا نستخدم Does، ويبقى الفعل speak دون s." };
+            }
+            if (title.includes('present perfect vs. past simple')) {
+                return { topic_en: "Present Perfect vs Past Simple", topic_ar: "الفرق بين المضارع التام والماضي البسيط", rule_ar: "نستخدم الماضي البسيط مع وقت ماضٍ منتهٍ ومحدد، والمضارع التام لتجربة أو نتيجة دون تحديد وقت ماضٍ منتهٍ.", example_en: "I visited Rome in 2022, but I have never visited Madrid.", example_ar: "زرت روما عام 2022، لكنني لم أزر مدريد قط.", question_en: "We ___ that film last night.", question_ar: "شاهدنا ذلك الفيلم الليلة الماضية.", options: ["have seen", "saw", "see", "had seen"], answer: "saw", fill_question_en: "Complete: We ___ that film last night.", fill_question_ar: "أكمل: شاهدنا ذلك الفيلم الليلة الماضية.", fill_answer: "saw", explanation_ar: "last night وقت ماضٍ منتهٍ ومحدد، لذا نستخدم الماضي البسيط saw." };
+            }
+            if (title.includes('life experiences')) {
+                return { topic_en: "Present Perfect for Life Experiences", topic_ar: "المضارع التام للتجارب الحياتية", rule_ar: "نستخدم have/has مع التصريف الثالث للتحدث عن تجربة حدثت في وقت غير محدد؛ وتشيع ever في السؤال وnever في النفي.", example_en: "Have you ever travelled by train? I have never travelled overnight.", example_ar: "هل سافرت بالقطار من قبل؟ لم أسافر طوال الليل قط.", question_en: "Have you ___ eaten sushi?", question_ar: "هل ___ السوشي من قبل؟", options: ["ever", "yet", "since", "for"], answer: "ever", fill_question_en: "Complete: Have you ___ eaten sushi?", fill_question_ar: "أكمل: هل ___ السوشي من قبل؟", fill_answer: "ever", explanation_ar: "تُستخدم ever في أسئلة التجارب الحياتية حتى الآن." };
+            }
+            if (title.includes('just, already')) {
+                return { topic_en: "Present Perfect with Time Adverbs", topic_ar: "المضارع التام مع ظروف الزمن", rule_ar: "نستخدم just لحدث وقع للتو، already لحدث وقع قبل المتوقع، وyet غالباً في السؤال والنفي.", example_en: "She has just arrived, but the meeting hasn't started yet.", example_ar: "وصلت للتو، لكن الاجتماع لم يبدأ بعد.", question_en: "Have you finished your homework ___?", question_ar: "هل أنهيت واجبك ___؟", options: ["yet", "already", "since", "for"], answer: "yet", fill_question_en: "Complete: Have you finished your homework ___?", fill_question_ar: "أكمل: هل أنهيت واجبك ___؟", fill_answer: "yet", explanation_ar: "تأتي yet غالباً في نهاية سؤال المضارع التام للاستفسار عما إذا كان الفعل قد اكتمل." };
+            }
+            if (title.includes('reported questions')) {
+                return { topic_en: "Reported Questions", topic_ar: "نقل الأسئلة", rule_ar: "في السؤال المنقول نستخدم ترتيب الجملة الخبرية، ونحذف do/does/did من داخل السؤال المنقول.", example_en: "“Where does he live?” → She asked where he lived.", example_ar: "«أين يسكن؟» ← سألت أين كان يسكن.", question_en: "“What time is it?” She asked what time it ___.", question_ar: "سألت عن الوقت، وسألت كم الساعة ___.", options: ["was", "is it", "does", "did"], answer: "was", fill_question_en: "Complete: She asked what time it ___.", fill_question_ar: "أكمل: سألت كم الساعة ___.", fill_answer: "was", explanation_ar: "بعد السؤال المنقول نستخدم ترتيب الجملة الخبرية، ويتحول is غالباً إلى was في النقل بالماضي." };
+            }
+            if (title.includes('time connectors')) {
+                return { topic_en: "Sequencing a Story with Time Connectors", topic_ar: "ترتيب أحداث القصة بأدوات الزمن", rule_ar: "تساعد first, then, after that, and finally على توضيح ترتيب أحداث القصة.", example_en: "First, we checked the map; then, we followed the trail.", example_ar: "تحققنا أولاً من الخريطة، ثم اتبعنا المسار.", question_en: "___ we finished dinner, we walked home.", question_ar: "___ أن أنهينا العشاء، مشينا إلى المنزل.", options: ["After", "Because", "Although", "Unless"], answer: "After", fill_question_en: "Complete: ___ we finished dinner, we walked home.", fill_question_ar: "أكمل: ___ أن أنهينا العشاء، مشينا إلى المنزل.", fill_answer: "After", explanation_ar: "تربط after الحدثين بترتيبهما الزمني: أنهينا العشاء أولاً ثم مشينا." };
+            }
+            if (title.includes('adverbs of manner')) {
+                return { topic_en: "Adverbs of Manner", topic_ar: "ظروف الحال", rule_ar: "يصف ظرف الحال كيفية وقوع الفعل؛ وتُشتق كثير من الظروف من الصفة بإضافة -ly، مع وجود استثناءات مثل well.", example_en: "The student answered the question carefully.", example_ar: "أجاب الطالب عن السؤال بعناية.", question_en: "Please speak ___ so everyone can hear you.", question_ar: "تحدث ___ كي يسمعك الجميع.", options: ["clear", "clearly", "clearness", "cleared"], answer: "clearly", fill_question_en: "Complete: Please speak ___ so everyone can hear you.", fill_question_ar: "أكمل: تحدث ___ كي يسمعك الجميع.", fill_answer: "clearly", explanation_ar: "نحتاج ظرفاً يصف الفعل speak، وصيغة الظرف من clear هي clearly." };
+            }
+            if (title.includes('phrasal verbs')) {
+                return { topic_en: "Phrasal Verbs in Context", topic_ar: "الأفعال المركبة في السياق", rule_ar: "يتكون الفعل المركب من فعل وحرف جر أو ظرف، وقد يتغير معناه الاصطلاحي؛ لذا يُتعلم ضمن جملة.", example_en: "Please look up the new word in a dictionary.", example_ar: "من فضلك ابحث عن الكلمة الجديدة في قاموس.", question_en: "Could you ___ the meeting until Friday?", question_ar: "هل يمكنك ___ الاجتماع إلى يوم الجمعة؟", options: ["put off", "look after", "run into", "give up"], answer: "put off", fill_question_en: "Complete: Could you ___ the meeting until Friday?", fill_question_ar: "أكمل: هل يمكنك ___ الاجتماع إلى يوم الجمعة؟", fill_answer: "put off", explanation_ar: "put off تعني تأجيل شيء، وهو المعنى المناسب للجملة." };
+            }
+            if (title.includes('tag questions')) {
+                return { topic_en: "Tag and Indirect Questions", topic_ar: "الأسئلة المذيلة وغير المباشرة", rule_ar: "تستخدم الأسئلة المذيلة فعلاً مساعداً معاكساً للجملة، أما السؤال غير المباشر فيحافظ على ترتيب الجملة الخبرية.", example_en: "You have met Lina, haven't you? Could you tell me where she lives?", example_ar: "لقد قابلت لينا، أليس كذلك؟ هل تخبرني أين تسكن؟", question_en: "They are ready, ___?", question_ar: "إنهم مستعدون، أليس كذلك؟", options: ["aren't they", "are they", "don't they", "isn't it"], answer: "aren't they", fill_question_en: "Complete the tag: They are ready, ___?", fill_question_ar: "أكمل السؤال المذيل: إنهم مستعدون، أليس كذلك؟", fill_answer: "aren't they", explanation_ar: "الجملة مثبتة وبها are، لذا يكون السؤال المذيل منفيّاً: aren't they?" };
+            }
+            if (title.includes('wishes') || title.includes('regrets')) {
+                return { topic_en: "Wishes and Regrets", topic_ar: "التمني والندم", rule_ar: "نستخدم wish مع الماضي البسيط لواقع حاضر نرغب في تغييره، ومع past perfect للندم على الماضي.", example_en: "I wish I had more time to read.", example_ar: "أتمنى لو كان لدي وقت أكثر للقراءة.", question_en: "I wish I ___ the answer, but I don't.", question_ar: "أتمنى لو ___ الإجابة، لكنني لا أعرفها.", options: ["know", "knew", "will know", "have known"], answer: "knew", fill_question_en: "Complete: I wish I ___ the answer, but I don't.", fill_question_ar: "أكمل: أتمنى لو ___ الإجابة، لكنني لا أعرفها.", fill_answer: "knew", explanation_ar: "نستخدم الماضي البسيط بعد wish للتعبير عن رغبة مخالفة للحاضر." };
+            }
+            if (title.includes('causative')) {
+                return { topic_en: "Causative Have and Get", topic_ar: "الصيغة السببية باستخدام have وget", rule_ar: "نستخدم have/get + مفعول به + تصريف ثالث عندما نطلب من شخص آخر تنفيذ خدمة لنا.", example_en: "We had the office painted last month.", example_ar: "جعلنا المكتب يُطلى الشهر الماضي.", question_en: "She had her laptop ___ yesterday.", question_ar: "جعلت حاسوبها المحمول ___ أمس.", options: ["repair", "repaired", "repairs", "repairing"], answer: "repaired", fill_question_en: "Complete: She had her laptop ___ yesterday.", fill_question_ar: "أكمل: جعلت حاسوبها المحمول ___ أمس.", fill_answer: "repaired", explanation_ar: "في الصيغة السببية يأتي التصريف الثالث بعد المفعول به: had + laptop + repaired." };
+            }
+            if (title.includes('future continuous') || title.includes('future perfect')) {
+                return { topic_en: "Future Continuous and Future Perfect", topic_ar: "المستقبل المستمر والمستقبل التام", rule_ar: "نستخدم will be + -ing لحدث مستمر في وقت مستقبلي، وwill have + التصريف الثالث لحدث سيكتمل قبل وقت مستقبلي.", example_en: "By Friday, we will have completed the project.", example_ar: "بحلول يوم الجمعة، سنكون قد أكملنا المشروع.", question_en: "At 8 p.m. tonight, I ___ for my exam.", question_ar: "عند الثامنة مساءً، سأكون ___ لامتحاني.", options: ["will study", "will be studying", "studied", "have studied"], answer: "will be studying", fill_question_en: "Complete: At 8 p.m. tonight, I ___ for my exam.", fill_question_ar: "أكمل: عند الثامنة مساءً، سأكون ___ لامتحاني.", fill_answer: "will be studying", explanation_ar: "تحدد الجملة وقتاً مستقبلياً يكون الفعل جارياً فيه، لذلك نستخدم will be + -ing." };
+            }
+            if (title.includes('non-defining relative')) {
+                return { topic_en: "Non-Defining Relative Clauses", topic_ar: "جمل الوصل غير المحددة", rule_ar: "تضيف جملة الوصل غير المحددة معلومة جانبية عن اسم معروف، وتُحاط بفواصل ولا نستخدم that فيها.", example_en: "Algiers, which is the capital, lies on the coast.", example_ar: "تقع الجزائر العاصمة، وهي العاصمة، على الساحل.", question_en: "My brother, ___ lives in Oran, is visiting us.", question_ar: "أخي، ___ يسكن في وهران، سيزورنا.", options: ["who", "that", "where", "what"], answer: "who", fill_question_en: "Complete: My brother, ___ lives in Oran, is visiting us.", fill_question_ar: "أكمل: أخي، ___ يسكن في وهران، سيزورنا.", fill_answer: "who", explanation_ar: "نستخدم who للإشارة إلى شخص، وتظهر الفواصل أن المعلومة إضافية." };
+            }
+            if (title.includes('subjunctive')) {
+                return { topic_en: "Subjunctive in Formal Recommendations", topic_ar: "صيغة الالتزام في التوصيات الرسمية", rule_ar: "بعد أفعال التوصية والطلب الرسمية مثل recommend وinsist يأتي that + الفاعل + الفعل بصيغته الأساسية.", example_en: "The committee recommends that every member be informed.", example_ar: "توصي اللجنة بأن يُبلَّغ كل عضو.", question_en: "The doctor insisted that he ___ more rest.", question_ar: "أصر الطبيب على أن ___ قسطاً أكبر من الراحة.", options: ["gets", "get", "got", "will get"], answer: "get", fill_question_en: "Complete: The doctor insisted that he ___ more rest.", fill_question_ar: "أكمل: أصر الطبيب على أن ___ قسطاً أكبر من الراحة.", fill_answer: "get", explanation_ar: "بعد insisted that في التوصية الرسمية نستخدم الفعل بصيغته الأساسية دون s." };
+            }
+            if (title.includes('cleft sentences')) {
+                return { topic_en: "Cleft Sentences for Focus", topic_ar: "الجمل المنقسمة للتوكيد", rule_ar: "نستخدم تراكيب مثل It is/was ... that/who لإبراز معلومة محددة في الجملة.", example_en: "It was Sara who organised the event.", example_ar: "كانت سارة هي من نظّم الفعالية.", question_en: "It was the clear evidence ___ changed their minds.", question_ar: "كان الدليل الواضح هو ___ غيّر رأيهم.", options: ["that", "where", "who", "what"], answer: "that", fill_question_en: "Complete: It was the clear evidence ___ changed their minds.", fill_question_ar: "أكمل: كان الدليل الواضح هو ___ غيّر رأيهم.", fill_answer: "that", explanation_ar: "في هذا التركيب نستخدم that لربط العنصر المؤكد ببقية الجملة." };
+            }
+            if (title.includes('hedging') || title.includes('nuances of modality')) {
+                return { topic_en: "Hedging and Academic Modality", topic_ar: "التحوط اللغوي ودلالات الاحتمال الأكاديمية", rule_ar: "تخفف عبارات مثل may, might, appears to وis likely to درجة الجزم، وتناسب الادعاءات التي لا تثبتها الأدلة قطعياً.", example_en: "The findings may suggest a link between sleep and memory.", example_ar: "قد تشير النتائج إلى وجود علاقة بين النوم والذاكرة.", question_en: "The early results ___ indicate a possible trend.", question_ar: "قد ___ النتائج الأولية إلى اتجاه محتمل.", options: ["may", "must", "will", "did"], answer: "may", fill_question_en: "Complete: The early results ___ indicate a possible trend.", fill_question_ar: "أكمل: قد ___ النتائج الأولية إلى اتجاه محتمل.", fill_answer: "may", explanation_ar: "may تصوغ استنتاجاً حذراً لا يقدمه على أنه حقيقة مؤكدة." };
+            }
+            if (title.includes('ellipsis') || title.includes('substitution')) {
+                return { topic_en: "Ellipsis and Substitution", topic_ar: "الحذف والاستبدال لتحقيق التماسك", rule_ar: "نتجنب التكرار بحذف الجزء المفهوم من السياق أو استبداله بكلمات مثل one, do so, neither.", example_en: "I prefer the blue notebook; my sister prefers the red one.", example_ar: "أفضل الدفتر الأزرق، بينما تفضل أختي الأحمر.", question_en: "“Do you enjoy classical music?” “Yes, I ___.”", question_ar: "«هل تستمتع بالموسيقى الكلاسيكية؟» «نعم، ___»", options: ["do", "am", "have", "will"], answer: "do", fill_question_en: "Complete: “Do you enjoy classical music?” “Yes, I ___.”", fill_question_ar: "أكمل: «هل تستمتع بالموسيقى الكلاسيكية؟» «نعم، ___»", fill_answer: "do", explanation_ar: "يستبدل do الفعل enjoy music لتجنب تكرار العبارة كاملة." };
+            }
+            if (title.includes('fronting')) {
+                return { topic_en: "Fronting for Stylistic Emphasis", topic_ar: "التقديم الأسلوبي للتوكيد", rule_ar: "يقدم الكاتب عنصراً إلى بداية الجملة لإبرازه، مع الحفاظ على تركيب نحوي سليم وواضح.", example_en: "This decision, we must examine carefully.", example_ar: "هذا القرار، ينبغي أن نفحصه بعناية.", question_en: "At the end of the road ___ a small village.", question_ar: "في نهاية الطريق ___ قرية صغيرة.", options: ["lies", "lie", "lying", "does lie"], answer: "lies", fill_question_en: "Complete: At the end of the road ___ a small village.", fill_question_ar: "أكمل: في نهاية الطريق ___ قرية صغيرة.", fill_answer: "lies", explanation_ar: "بعد تقديم عبارة المكان، يأتي الفعل lies قبل الفاعل المفرد a small village." };
+            }
+            if (title.includes('future of work')) {
+                return { topic_en: "Discussing the Future of Work", topic_ar: "مناقشة مستقبل العمل", rule_ar: "قدّم رأياً حول تغيرات العمل، ثم ادعمه بدليل أو مثال، وميّز بين التوقع والحقيقة.", example_en: "Automation may change some jobs, but people will still need creative skills.", example_ar: "قد تغير الأتمتة بعض الوظائف، لكن الناس سيظلون بحاجة إلى مهارات إبداعية.", question_en: "Automation ___ affect some routine tasks.", question_ar: "قد ___ الأتمتة بعض المهام الروتينية.", options: ["may", "does", "has", "was"], answer: "may", fill_question_en: "Complete: Automation ___ affect some routine tasks.", fill_question_ar: "أكمل: قد ___ الأتمتة بعض المهام الروتينية.", fill_answer: "may", explanation_ar: "may تعبر عن احتمال مستقبلي، ولا تعرض التوقع كحقيقة مؤكدة." };
+            }
+            if (title.includes('review') || title.includes('benchmark') || title.includes('assessment') || title.includes('capstone') || title.includes('mastery synthesis') || title.includes('speaking milestone') || title.includes('consolidation')) {
+                const reviewModel = ['A0', 'A1'].includes(item.level)
+                    ? { topic_en: "Integrated Review: Basic Sentences", topic_ar: "مراجعة تكاملية: الجمل الأساسية", rule_ar: "راجع الضمائر وفعل be في الجمل البسيطة، ثم تأكد من مطابقة الفعل للفاعل.", example_en: "My name is Lina, and I am a student.", example_ar: "اسمي لينا، وأنا تلميذة.", question_en: "My name ___ Lina.", question_ar: "اسمي ___ لينا.", options: ["is", "am", "are", "be"], answer: "is", fill_question_en: "Complete: My name ___ Lina.", fill_question_ar: "أكمل: اسمي ___ لينا.", fill_answer: "is", explanation_ar: "نستخدم is مع الاسم المفرد My name." }
+                    : item.level === 'A2'
+                        ? { topic_en: "Integrated Review: Past Events", topic_ar: "مراجعة تكاملية: أحداث الماضي", rule_ar: "استخدم الماضي البسيط لحدث انتهى في وقت ماضٍ واضح، وتأكد من اختيار صيغة الفعل المناسبة.", example_en: "Last weekend, we visited the science museum.", example_ar: "زرنا متحف العلوم في عطلة نهاية الأسبوع الماضية.", question_en: "Last weekend, we ___ the science museum.", question_ar: "___ متحف العلوم في عطلة نهاية الأسبوع الماضية.", options: ["visited", "visit", "visits", "visiting"], answer: "visited", fill_question_en: "Complete: Last weekend, we ___ the science museum.", fill_question_ar: "أكمل: ___ متحف العلوم في عطلة نهاية الأسبوع الماضية.", fill_answer: "visited", explanation_ar: "Last weekend يدل على وقت ماضٍ منتهٍ؛ لذلك نستخدم visited." }
+                        : ['B1', 'B2'].includes(item.level)
+                            ? { topic_en: "Integrated Review: Linking Ideas", topic_ar: "مراجعة تكاملية: ربط الأفكار", rule_ar: "في المراجعة، اقرأ معنى الجملة كاملاً ثم اختر البنية التي تناسب الزمن والفاعل والعلاقة بين الأفكار.", example_en: "Although the first attempt was difficult, the learners completed the task successfully.", example_ar: "على الرغم من صعوبة المحاولة الأولى، أنجز المتعلمون المهمة بنجاح.", question_en: "Although the first attempt was difficult, the learners ___ the task successfully.", question_ar: "على الرغم من صعوبة المحاولة الأولى، ___ المتعلمون المهمة بنجاح.", options: ["completed", "completes", "completing", "has completed"], answer: "completed", fill_question_en: "Complete: Although the first attempt was difficult, the learners ___ the task successfully.", fill_question_ar: "أكمل: على الرغم من صعوبة المحاولة الأولى، ___ المتعلمون المهمة بنجاح.", fill_answer: "completed", explanation_ar: "الفاعل جمع، والجملة تصف حدثاً ماضياً منتهياً؛ لذلك نستخدم completed." }
+                            : { topic_en: "Integrated Review: Evaluating Evidence", topic_ar: "مراجعة تكاملية: تقييم الأدلة", rule_ar: "في التحليل المتقدم، صِغ الاستنتاج بدقة وطابق الفعل مع الفاعل، مع التمييز بين الدليل والادعاء.", example_en: "The findings, though limited, indicate a consistent pattern.", example_ar: "تشير النتائج، رغم محدوديتها، إلى نمط متسق.", question_en: "The findings, though limited, ___ a consistent pattern.", question_ar: "___ النتائج، رغم محدوديتها، إلى نمط متسق.", options: ["indicate", "indicates", "indicating", "indicated"], answer: "indicate", fill_question_en: "Complete: The findings, though limited, ___ a consistent pattern.", fill_question_ar: "أكمل: ___ النتائج، رغم محدوديتها، إلى نمط متسق.", fill_answer: "indicate", explanation_ar: "الفاعل findings جمع، لذلك يأتي الفعل بصيغته الأساسية indicate." };
+                return { ...reviewModel, topic_en: `${reviewModel.topic_en}: ${item.en}` };
+            }
+            if (title.includes('job interviews') || title.includes('career goals') || title.includes('business english') || title.includes('negotiation') || title.includes('leadership') || title.includes('diplomacy') || title.includes('executive communication') || title.includes('crisis management')) {
+                return { topic_en: `Professional Communication: ${item.en}`, topic_ar: `التواصل المهني: ${item.ar}`, rule_ar: "في الاجتماعات المهنية نستخدم could أو would لصياغة اقتراح مهذب، ويتبع الفعل الناقص الفعل الأساسي.", example_en: "Could we review the proposal before Friday?", example_ar: "هل يمكننا مراجعة المقترح قبل يوم الجمعة؟", question_en: "Could we ___ the proposal before Friday?", question_ar: "هل يمكننا ___ المقترح قبل يوم الجمعة؟", options: ["review", "reviewing", "reviewed", "to review"], answer: "review", fill_question_en: "Complete: Could we ___ the proposal before Friday?", fill_question_ar: "أكمل: هل يمكننا ___ المقترح قبل يوم الجمعة؟", fill_answer: "review", explanation_ar: "يأتي الفعل الأساسي review دون to أو -ing بعد could." };
+            }
+            if (title.includes('formal emails') || title.includes('complaint letters') || title.includes('expressing opinions') || title.includes('persuasive essays') || title.includes('structuring persuasive') || title.includes('debate') || title.includes('rhetorical devices') || title.includes('oratory')) {
+                return { topic_en: `Supporting an Argument: ${item.en}`, topic_ar: `دعم الحجة: ${item.ar}`, rule_ar: "في الكتابة الإقناعية، اربط الادعاء بدليل، واستخدم روابط مثل however للتباين وtherefore للنتيجة.", example_en: "The evidence is limited; therefore, the claim needs further support.", example_ar: "الأدلة محدودة؛ لذلك يحتاج الادعاء إلى دعم إضافي.", question_en: "The evidence is limited; therefore, the claim ___ further support.", question_ar: "الأدلة محدودة؛ لذلك ___ الادعاء إلى دعم إضافي.", options: ["needs", "need", "needing", "have needed"], answer: "needs", fill_question_en: "Complete: The evidence is limited; therefore, the claim ___ further support.", fill_question_ar: "أكمل: الأدلة محدودة؛ لذلك ___ الادعاء إلى دعم إضافي.", fill_answer: "needs", explanation_ar: "الفاعل claim مفرد، لذلك نستخدم needs في المضارع البسيط." };
+            }
+            if (title.includes('media literacy') || title.includes('fake news') || title.includes('critical thinking') || title.includes('scientific breakthroughs') || title.includes('bioethics') || title.includes('academic texts') || title.includes('deconstructing') || title.includes('impersonal reporting') || title.includes('distancing')) {
+                return { topic_en: `Evaluating Information: ${item.en}`, topic_ar: `تقييم المعلومات: ${item.ar}`, rule_ar: "عند تقييم مصدر أو نتيجة، ميّز بين الحقيقة والاستنتاج، واستخدم may أو appears to عندما تكون الأدلة أولية.", example_en: "The early findings may indicate a pattern, but more evidence is needed.", example_ar: "قد تشير النتائج الأولية إلى نمط، لكن هناك حاجة إلى مزيد من الأدلة.", question_en: "The early findings ___ indicate a pattern; further evidence is needed.", question_ar: "___ النتائج الأولية إلى نمط؛ وهناك حاجة إلى مزيد من الأدلة.", options: ["may", "must", "did", "has"], answer: "may", fill_question_en: "Complete: The early findings ___ indicate a pattern.", fill_question_ar: "أكمل: ___ النتائج الأولية إلى نمط.", fill_answer: "may", explanation_ar: "may تصوغ استنتاجاً حذراً، وهو الأنسب عندما تكون الأدلة أولية." };
+            }
+            if (title.includes('idiomatic') || title.includes('collocations') || title.includes('register') || title.includes('tone') || title.includes('metaphors') || title.includes('euphemisms') || title.includes('lexical precision') || title.includes('literary') || title.includes('sociolinguistics') || title.includes('dialects') || title.includes('world englishes') || title.includes('humor') || title.includes('irony') || title.includes('satire') || title.includes('pragmatic')) {
+                return { topic_en: `Choosing Precise Language: ${item.en}`, topic_ar: `اختيار التعبير الدقيق: ${item.ar}`, rule_ar: "اختيار المفردة يعتمد على معناها وسياقها ونبرتها؛ قارن بين البدائل قبل اعتماد التعبير.", example_en: "The phrase “keep an eye on” means to watch something carefully.", example_ar: "تعني عبارة keep an eye on مراقبة شيء بعناية.", question_en: "The phrase “keep an eye on” means to ___ something carefully.", question_ar: "تعني عبارة keep an eye on أن ___ شيئاً بعناية.", options: ["monitor", "ignore", "decorate", "divide"], answer: "monitor", fill_question_en: "Complete: “Keep an eye on” means to ___ something carefully.", fill_question_ar: "أكمل: تعني عبارة keep an eye on أن ___ شيئاً بعناية.", fill_answer: "monitor", explanation_ar: "monitor تعني يراقب، وهي مرادف مناسب للتعبير keep an eye on." };
+            }
+            if (title.includes('environment') || title.includes('climate change') || title.includes('education systems') || title.includes('lifelong learning') || title.includes('culture') || title.includes('traditions') || title.includes('global economy') || title.includes('entrepreneurship') || title.includes('urbanization') || title.includes('smart cities') || title.includes('psychology') || title.includes('emotional intelligence') || title.includes('geopolitics') || title.includes('international relations') || title.includes('law') || title.includes('justice') || title.includes('human rights') || title.includes('behavioral economics') || title.includes('decision-making') || title.includes('art history') || title.includes('aesthetics') || title.includes('philosophy')) {
+                return { topic_en: `Explaining Causes and Effects: ${item.en}`, topic_ar: `شرح الأسباب والنتائج: ${item.ar}`, rule_ar: "نستخدم because لتقديم السبب وtherefore لتقديم النتيجة، مع التأكد من أن كل رابط يصل بين فكرتين منطقيتين.", example_en: `The effects of ${item.en} matter because they can shape people's decisions.`, example_ar: `تكتسب آثار ${item.ar} أهمية لأنها قد تؤثر في قرارات الناس.`, question_en: `The discussion of ${item.en} matters ___ it can shape people's decisions.`, question_ar: `تكتسب مناقشة ${item.ar} أهمية ___ قد تؤثر في قرارات الناس.`, options: ["because", "although", "unless", "despite"], answer: "because", fill_question_en: `Complete: The discussion of ${item.en} matters ___ it can shape people's decisions.`, fill_question_ar: `أكمل: تكتسب مناقشة ${item.ar} أهمية ___ قد تؤثر في قرارات الناس.`, fill_answer: "because", explanation_ar: "تقدم because سبب أهمية مناقشة الموضوع." };
+            }
+
+            if (title.includes('demonstratives')) {
+                return { topic_en: "This and That", topic_ar: "أسماء الإشارة للقريب والبعيد", rule_ar: "نستخدم this وthese للأشياء القريبة، وthat وthose للأشياء البعيدة؛ ويتحدد الاختيار بالمفرد والجمع.", example_en: "This book is mine, but those books are yours.", example_ar: "هذا الكتاب لي، لكن تلك الكتب لك.", question_en: "___ pencils here are new.", question_ar: "___ الأقلام القريبة جديدة.", options: ["These", "Those", "That", "This"], answer: "These", fill_question_en: "Complete: ___ pencils here are new.", fill_question_ar: "أكمل: ___ الأقلام القريبة جديدة.", fill_answer: "These", explanation_ar: "الأقلام جمع وقريبة، لذا نستخدم These." };
+            }
+            if (title.includes('possessive adjectives')) {
+                return { topic_en: "Possessive Adjectives", topic_ar: "صفات الملكية", rule_ar: "تسبق صفات الملكية الاسم وتوضح صاحبه: my, your, his, her, its, our, their.", example_en: "Sara is with her brother.", example_ar: "سارة مع أخيها.", question_en: "Ali has a new bag. ___ bag is blue.", question_ar: "لدى علي حقيبة جديدة. حقيبته زرقاء.", options: ["His", "Her", "Their", "Our"], answer: "His", fill_question_en: "Complete: Ali has a new bag. ___ bag is blue.", fill_question_ar: "أكمل: حقيبة علي زرقاء.", fill_answer: "His", explanation_ar: "نستخدم his لأن صاحب الحقيبة هو Ali." };
+            }
+            if (title.includes('telling the time') || title.includes('days of the week')) {
+                return { topic_en: "Time and Calendar Prepositions", topic_ar: "حروف الجر مع الوقت والتقويم", rule_ar: "نستخدم at مع الساعة المحددة، on مع أيام الأسبوع والتواريخ، وin مع الأشهر والفصول والسنوات.", example_en: "The class starts at nine on Monday in September.", example_ar: "يبدأ الدرس عند التاسعة يوم الاثنين في سبتمبر.", question_en: "Our meeting is ___ Friday ___ 3 p.m.", question_ar: "موعد اجتماعنا ___ الجمعة ___ الثالثة مساءً.", options: ["on / at", "in / on", "at / in", "on / in"], answer: "on / at", fill_question_en: "Complete: Our meeting is ___ Friday ___ 3 p.m.", fill_question_ar: "أكمل: موعد اجتماعنا ___ الجمعة ___ الثالثة مساءً.", fill_answer: "on / at", explanation_ar: "نستخدم on مع يوم الجمعة وat مع الساعة المحددة." };
+            }
+            if (title.includes('can/can') || title.includes('action verbs')) {
+                return { topic_en: "Can and Can't for Ability", topic_ar: "التعبير عن الاستطاعة وعدمها", rule_ar: "نستخدم can أو can't متبوعاً بالفعل الأساسي دون to للتعبير عن القدرة أو عدمها.", example_en: "She can swim, but she can't dive.", example_ar: "تستطيع السباحة، لكنها لا تستطيع الغوص.", question_en: "My little brother ___ ride a bike yet.", question_ar: "أخي الصغير ___ ركوب الدراجة بعد.", options: ["can't", "doesn't can", "isn't can", "not can"], answer: "can't", fill_question_en: "Complete: My little brother ___ ride a bike yet.", fill_question_ar: "أكمل: أخي الصغير ___ ركوب الدراجة بعد.", fill_answer: "can't", explanation_ar: "نفي can هو can't، ويأتي بعده الفعل الأساسي ride." };
+            }
+            if (title.includes('there is') || title.includes('places in town')) {
+                return { topic_en: "There Is and There Are", topic_ar: "التعبير عن وجود الأشياء", rule_ar: "نستخدم there is مع الاسم المفرد أو غير المعدود، وthere are مع الأسماء المعدودة بصيغة الجمع.", example_en: "There is a bank next to the library.", example_ar: "يوجد مصرف بجوار المكتبة.", question_en: "___ two parks near my house.", question_ar: "___ حديقتان قرب منزلي.", options: ["There is", "There are", "It is", "They is"], answer: "There are", fill_question_en: "Complete: ___ two parks near my house.", fill_question_ar: "أكمل: ___ حديقتان قرب منزلي.", fill_answer: "There are", explanation_ar: "الاسم parks جمع، لذا نستخدم there are." };
+            }
+            if (title.includes('prepositions of place') || title.includes('giving directions')) {
+                return { topic_en: "Prepositions of Place and Directions", topic_ar: "حروف الجر للمكان والاتجاهات", rule_ar: "تصف حروف الجر موقعاً بالنسبة إلى شيء آخر؛ وتوضح عبارات الاتجاهات مسار الوصول إلى المكان.", example_en: "The pharmacy is opposite the post office.", example_ar: "تقع الصيدلية مقابل مكتب البريد.", question_en: "The café is ___ the bank and the library.", question_ar: "يقع المقهى ___ المصرف والمكتبة.", options: ["between", "through", "during", "above"], answer: "between", fill_question_en: "Complete: The café is ___ the bank and the library.", fill_question_ar: "أكمل: يقع المقهى ___ المصرف والمكتبة.", fill_answer: "between", explanation_ar: "نستخدم between لبيان موقع شيء بين مكانين." };
+            }
+            if (title.includes('countable') || title.includes('how much') || title.includes('quantifier')) {
+                return { topic_en: "Countable and Uncountable Nouns", topic_ar: "الأسماء المعدودة وغير المعدودة", rule_ar: "نستخدم many مع الأسماء المعدودة الجمع، وmuch مع غير المعدودة، وsome/any وفق نوع الجملة والسياق.", example_en: "How many apples do we need, and how much milk is left?", example_ar: "كم تفاحة نحتاج، وكمية الحليب المتبقية؟", question_en: "How ___ bottles of water should we buy?", question_ar: "كم ___ زجاجة ماء ينبغي أن نشتري؟", options: ["many", "much", "any", "some"], answer: "many", fill_question_en: "Complete: How ___ bottles of water should we buy?", fill_question_ar: "أكمل: كم ___ زجاجة ماء ينبغي أن نشتري؟", fill_answer: "many", explanation_ar: "bottles اسم معدود جمع، لذلك نستخدم how many." };
+            }
+            if (title.includes('negatives & questions') || title.includes('do/does')) {
+                return { topic_en: "Do and Does in Questions and Negatives", topic_ar: "استخدام do وdoes في السؤال والنفي", rule_ar: "نستخدم do مع I/you/we/they وdoes مع he/she/it؛ وبعدهما يأتي الفعل الأساسي دون s.", example_en: "Does Sam work here? No, he doesn't work here.", example_ar: "هل يعمل سام هنا؟ لا، إنه لا يعمل هنا.", question_en: "___ your sister speak French?", question_ar: "هل ___ أختك الفرنسية؟", options: ["Do", "Does", "Is", "Has"], answer: "Does", fill_question_en: "Complete: ___ your sister speak French?", fill_question_ar: "أكمل: هل ___ أختك الفرنسية؟", fill_answer: "Does", explanation_ar: "sister مفرد غائب، لذا نستخدم Does، ويبقى الفعل speak دون s." };
+            }
+            if (title.includes('adverbs of frequency')) {
+                return { topic_en: "Adverbs of Frequency", topic_ar: "ظروف التكرار", rule_ar: "تأتي ظروف التكرار غالباً قبل الفعل الأساسي، لكنها تأتي بعد فعل be.", example_en: "She usually walks to school and is always on time.", example_ar: "تمشي عادةً إلى المدرسة وتكون دائماً في الموعد.", question_en: "I ___ forget my keys; it happens every day.", question_ar: "___ أنسى مفاتيحي؛ يحدث ذلك كل يوم.", options: ["always", "never", "rarely", "sometimes"], answer: "always", fill_question_en: "Complete: I ___ forget my keys; it happens every day.", fill_question_ar: "أكمل: ___ أنسى مفاتيحي؛ يحدث ذلك كل يوم.", fill_answer: "always", explanation_ar: "every day تدل على التكرار الدائم، لذلك تناسبها always." };
+            }
+            if (title.includes('present simple vs. present continuous')) {
+                return { topic_en: "Present Simple vs Present Continuous", topic_ar: "الفرق بين المضارع البسيط والمستمر", rule_ar: "نستخدم المضارع البسيط للعادات والحقائق، والمضارع المستمر لفعل يحدث الآن أو خلال فترة مؤقتة.", example_en: "She usually walks to work, but today she is taking the bus.", example_ar: "تمشي عادةً إلى العمل، لكنها تستقل الحافلة اليوم.", question_en: "Listen! The children ___ in the garden.", question_ar: "استمع! الأطفال ___ في الحديقة.", options: ["play", "are playing", "plays", "played"], answer: "are playing", fill_question_en: "Complete: Listen! The children ___ in the garden.", fill_question_ar: "أكمل: استمع! الأطفال ___ في الحديقة.", fill_answer: "are playing", explanation_ar: "كلمة Listen! تدل على حدث يقع الآن، لذا نستخدم are + الفعل مع -ing." };
+            }
+            if (title.includes('past simple questions') || title.includes('past simple: questions')) {
+                return { topic_en: "Past Simple Questions and Negatives", topic_ar: "السؤال والنفي في الماضي البسيط", rule_ar: "نستخدم did مع الفعل الأساسي في السؤال والنفي، ولا نضيف علامة الماضي إلى الفعل بعد did.", example_en: "Did you visit the museum? — Yes, I did.", example_ar: "هل زرت المتحف؟ — نعم.", question_en: "Where ___ you go last weekend?", question_ar: "أين ___ في عطلة نهاية الأسبوع الماضية؟", options: ["did", "do", "were", "have"], answer: "did", fill_question_en: "Complete: Where ___ you go last weekend?", fill_question_ar: "أكمل: أين ___ في عطلة نهاية الأسبوع الماضية؟", fill_answer: "did", explanation_ar: "يأتي did قبل الفاعل في سؤال الماضي، ويبقى الفعل go بصيغته الأساسية." };
+            }
+            if (title.includes("past simple of 'to be'")) {
+                return { topic_en: "Past Simple of Be", topic_ar: "الماضي البسيط للفعل be", rule_ar: "نستخدم was مع I/he/she/it وwere مع you/we/they لوصف حالة أو مكان في الماضي.", example_en: "They were at school yesterday.", example_ar: "كانوا في المدرسة أمس.", question_en: "Mona ___ tired after the trip.", question_ar: "كانت منى متعبة بعد الرحلة.", options: ["was", "were", "is", "be"], answer: "was", fill_question_en: "Complete: Mona ___ tired after the trip.", fill_question_ar: "أكمل: كانت منى متعبة بعد الرحلة.", fill_answer: "was", explanation_ar: "Mona مفرد مؤنث، لذلك نستخدم was في الماضي." };
+            }
+            if (title.includes('regular verbs') && !title.includes('irregular')) {
+                return { topic_en: "Past Simple: Regular Verbs", topic_ar: "الماضي البسيط للأفعال المنتظمة", rule_ar: "نضيف -ed عادةً إلى الفعل المنتظم في الإثبات، مع الانتباه إلى قواعد الإملاء والنطق.", example_en: "We visited the old city last Friday.", example_ar: "زرنا المدينة القديمة يوم الجمعة الماضي.", question_en: "Yesterday, Sara ___ her grandmother.", question_ar: "زارت سارة جدتها أمس.", options: ["visit", "visits", "visited", "visiting"], answer: "visited", fill_question_en: "Complete: Yesterday, Sara ___ her grandmother.", fill_question_ar: "أكمل: زارت سارة جدتها أمس.", fill_answer: "visited", explanation_ar: "الفعل المنتظم visit يأخذ -ed في الماضي: visited." };
+            }
+            if (title.includes('irregular verbs')) {
+                return { topic_en: "Past Simple: Irregular Verbs", topic_ar: "الماضي البسيط للأفعال الشاذة", rule_ar: "تتغير صيغة الأفعال الشاذة في الماضي دون قاعدة -ed ثابتة، لذلك نتعلم تصريفاتها ضمن جمل.", example_en: "They went to the library after class.", example_ar: "ذهبوا إلى المكتبة بعد الدرس.", question_en: "Last summer, we ___ to the coast.", question_ar: "ذهبنا إلى الساحل الصيف الماضي.", options: ["go", "goed", "went", "gone"], answer: "went", fill_question_en: "Complete: Last summer, we ___ to the coast.", fill_question_ar: "أكمل: ذهبنا إلى الساحل الصيف الماضي.", fill_answer: "went", explanation_ar: "الماضي من go هو went، وليس goed أو gone." };
+            }
+            if (title.includes('past perfect')) {
+                return { topic_en: "Past Perfect", topic_ar: "الماضي التام", rule_ar: "يتكون الماضي التام من had مع التصريف الثالث، ويبين أن حدثاً وقع قبل حدث آخر في الماضي.", example_en: "The train had left before we reached the station.", example_ar: "كان القطار قد غادر قبل أن نصل إلى المحطة.", question_en: "By the time I arrived, the meeting ___ .", question_ar: "عندما وصلت، كان الاجتماع قد ___.", options: ["starts", "had started", "has started", "will start"], answer: "had started", fill_question_en: "Complete: By the time I arrived, the meeting ___.", fill_question_ar: "أكمل: عندما وصلت، كان الاجتماع قد ___.", fill_answer: "had started", explanation_ar: "الاجتماع بدأ قبل وصول المتحدث، لذا نستخدم had مع التصريف الثالث." };
+            }
+            if (title.includes('past continuous')) {
+                return { topic_en: "Past Continuous", topic_ar: "الماضي المستمر", rule_ar: "يتكون من was/were مع الفعل المنتهي بـ -ing لوصف فعل كان مستمراً عندما وقع حدث آخر.", example_en: "While I was reading, the phone rang.", example_ar: "بينما كنت أقرأ، رن الهاتف.", question_en: "While they ___ dinner, the lights went out.", question_ar: "بينما كانوا ___ العشاء، انطفأت الأضواء.", options: ["had", "were having", "have", "will have"], answer: "were having", fill_question_en: "Complete: While they ___ dinner, the lights went out.", fill_question_ar: "أكمل: بينما كانوا ___ العشاء، انطفأت الأضواء.", fill_answer: "were having", explanation_ar: "نستخدم الماضي المستمر للحدث الجاري الذي قطعه حدث قصير في الماضي البسيط." };
+            }
+            if (title.includes('used to') || title.includes('past habits')) {
+                return { topic_en: "Used to for Past Habits", topic_ar: "التعبير عن العادات الماضية", rule_ar: "نستخدم used to مع الفعل الأساسي لعادات أو حالات كانت صحيحة في الماضي ولم تعد كذلك الآن.", example_en: "I used to walk to school every day.", example_ar: "كنت أذهب إلى المدرسة مشياً كل يوم.", question_en: "My father ___ live in Oran, but now he lives in Algiers.", question_ar: "كان والدي ___ في وهران، لكنه يعيش الآن في الجزائر العاصمة.", options: ["use to", "used to", "is used to", "uses to"], answer: "used to", fill_question_en: "Complete: My father ___ live in Oran, but now he lives in Algiers.", fill_question_ar: "أكمل: كان والدي ___ في وهران، لكنه يعيش الآن في الجزائر العاصمة.", fill_answer: "used to", explanation_ar: "نستخدم used to + الفعل الأساسي للتعبير عن حالة أو عادة ماضية انتهت." };
+            }
+            if (title.includes('present continuous for future')) {
+                return { topic_en: "Present Continuous for Future Arrangements", topic_ar: "المضارع المستمر للمواعيد المستقبلية", rule_ar: "نستخدم المضارع المستمر مع وقت مستقبلي معلوم للتعبير عن ترتيب أو موعد تم الاتفاق عليه.", example_en: "We are meeting the tutor at six tomorrow.", example_ar: "سنلتقي بالمدرس غداً عند السادسة.", question_en: "I ___ the dentist at 10 a.m. tomorrow.", question_ar: "سأقابل طبيب الأسنان غداً عند العاشرة صباحاً.", options: ["see", "am seeing", "saw", "have seen"], answer: "am seeing", fill_question_en: "Complete: I ___ the dentist at 10 a.m. tomorrow.", fill_question_ar: "أكمل: سأقابل طبيب الأسنان غداً عند العاشرة صباحاً.", fill_answer: "am seeing", explanation_ar: "الموعد المتفق عليه مع وقت مستقبلي محدد يناسبه المضارع المستمر: am seeing." };
+            }
+            if (title.includes('present continuous')) {
+                return { topic_en: "Present Continuous", topic_ar: "المضارع المستمر", rule_ar: "يتكون من am/is/are مع الفعل المنتهي بـ -ing لوصف حدث يجري الآن أو وضع مؤقت.", example_en: "The students are discussing the question now.", example_ar: "يناقش الطلاب السؤال الآن.", question_en: "Look! The baby ___ .", question_ar: "انظر! الطفل ___.", options: ["sleeps", "is sleeping", "slept", "sleep"], answer: "is sleeping", fill_question_en: "Complete: Look! The baby ___.", fill_question_ar: "أكمل: انظر! الطفل ___.", fill_answer: "is sleeping", explanation_ar: "Look! تدل على حدث يجري الآن، ونستخدم is مع الفاعل المفرد ثم الفعل مع -ing." };
+            }
+            if (title.includes('present simple') || title.includes('daily routines') || title.includes('adverbs of frequency')) {
+                return { topic_en: "Present Simple and Frequency", topic_ar: "المضارع البسيط وظروف التكرار", rule_ar: "نستخدم المضارع البسيط للعادات والحقائق. نضيف s للفعل مع he/she/it، وتأتي ظروف التكرار غالباً قبل الفعل الأساسي.", example_en: "Maya usually studies English after dinner.", example_ar: "تدرس مايا الإنجليزية عادةً بعد العشاء.", question_en: "Omar ___ the bus to work every morning.", question_ar: "يستقل عمر الحافلة إلى العمل كل صباح.", options: ["take", "takes", "is taking", "took"], answer: "takes", fill_question_en: "Complete: Omar ___ the bus to work every morning.", fill_question_ar: "أكمل: يستقل عمر الحافلة إلى العمل كل صباح.", fill_answer: "takes", explanation_ar: "Omar مفرد غائب، لذلك نضيف s إلى الفعل take في المضارع البسيط." };
+            }
+            if (title.includes('first conditional')) {
+                return { topic_en: "First Conditional", topic_ar: "الشرط الأول: احتمال واقعي في المستقبل", rule_ar: "نستخدم if مع المضارع البسيط في جملة الشرط، ثم will مع الفعل الأساسي للنتيجة المتوقعة.", example_en: "If it rains, we will stay at home.", example_ar: "إذا أمطرت، فسنبقى في المنزل.", question_en: "If it ___ tomorrow, we will stay at home.", question_ar: "إذا ___ غداً، فسنظل في المنزل.", options: ["rains", "will rain", "rained", "would rain"], answer: "rains", fill_question_en: "Complete: If it ___ tomorrow, we will stay at home.", fill_question_ar: "أكمل: إذا ___ غداً، فسنظل في المنزل.", fill_answer: "rains", explanation_ar: "بعد if في الشرط الأول نستخدم المضارع البسيط، حتى عند الحديث عن المستقبل." };
+            }
+            if (title.includes('mixed conditional')) {
+                return { topic_en: "Mixed Conditionals", topic_ar: "الجمل الشرطية المختلطة", rule_ar: "يربط الشرط المختلط سبباً افتراضياً في الماضي بنتيجة مستمرة أو حاضرة، مع توافق الأزمنة في كل جزء.", example_en: "If I had accepted the offer, I would be living abroad now.", example_ar: "لو كنت قد قبلت العرض، لكنت أعيش في الخارج الآن.", question_en: "If she had taken the course, she ___ more confident now.", question_ar: "لو التحقت بالدورة، لكانت ___ ثقة الآن.", options: ["would feel", "will feel", "felt", "would have feel"], answer: "would feel", fill_question_en: "Complete: If she had taken the course, she ___ more confident now.", fill_question_ar: "أكمل: لو التحقت بالدورة، لكانت ___ ثقة الآن.", fill_answer: "would feel", explanation_ar: "الشرط في الماضي (had taken) يقابله أثر حالي بصيغة would مع الفعل الأساسي." };
+            }
+            if (title.includes('third conditional')) {
+                return { topic_en: "Third Conditional", topic_ar: "الشرط الثالث: افتراض ونتيجة في الماضي", rule_ar: "نستخدم if مع الماضي التام، ثم would have مع التصريف الثالث للتعبير عن نتيجة لم تحدث.", example_en: "If we had left earlier, we would have caught the train.", example_ar: "لو غادرنا مبكراً، لكنا لحقنا بالقطار.", question_en: "If he had studied, he ___ the exam.", question_ar: "لو درس، لكان ___ في الامتحان.", options: ["would pass", "would have passed", "will pass", "passed"], answer: "would have passed", fill_question_en: "Complete: If he had studied, he ___ the exam.", fill_question_ar: "أكمل: لو درس، لكان ___ في الامتحان.", fill_answer: "would have passed", explanation_ar: "يتكون جواب الشرط الثالث من would have متبوعاً بالتصريف الثالث." };
+            }
+            if (title.includes('second conditional')) {
+                return { topic_en: "Second Conditional", topic_ar: "الشرط الثاني: موقف افتراضي", rule_ar: "نستخدم الماضي البسيط بعد if، ثم would مع الفعل الأساسي للحديث عن نتيجة افتراضية.", example_en: "If I had more time, I would learn another language.", example_ar: "لو كان لدي وقت أكثر، لتعلمت لغة أخرى.", question_en: "If I ___ more time, I would learn another language.", question_ar: "لو كان لدي وقت أكثر، ___ لغة أخرى.", options: ["have", "had", "will have", "would have"], answer: "had", fill_question_en: "Complete: If I ___ more time, I would learn another language.", fill_question_ar: "أكمل: لو كان لدي وقت أكثر، ___ لغة أخرى.", fill_answer: "had", explanation_ar: "بعد if في الشرط الثاني نستخدم الماضي البسيط، ويأتي would في النتيجة." };
+            }
+            if (title.includes('passive')) {
+                return { topic_en: "Passive Voice", topic_ar: "المبني للمجهول", rule_ar: "يتكون المبني للمجهول من فعل be بالزمن المناسب متبوعاً بالتصريف الثالث، ويُقدَّم المفعول به.", example_en: "The results are published every Friday.", example_ar: "تُنشر النتائج كل يوم جمعة.", question_en: "The report ___ every Friday.", question_ar: "___ التقرير كل يوم جمعة.", options: ["publishes", "is published", "published", "is publishing"], answer: "is published", fill_question_en: "Complete: The report ___ every Friday.", fill_question_ar: "أكمل: ___ التقرير كل يوم جمعة.", fill_answer: "is published", explanation_ar: "الفاعل متلقٍ للفعل؛ لذلك نستخدم is مع التصريف الثالث published." };
+            }
+            if (title.includes('reported speech') || title.includes('reported question')) {
+                return { topic_en: "Reported Speech", topic_ar: "الكلام المنقول", rule_ar: "عند نقل كلام قيل في الماضي، نغيّر الضمائر والزمن بحسب السياق، ونستخدم فعل نقل مناسباً.", example_en: "Maya said, “I need help.” → Maya said that she needed help.", example_ar: "قالت مايا: «أحتاج إلى مساعدة». ← قالت مايا إنها كانت تحتاج إلى مساعدة.", question_en: "“I am ready,” Omar said. Omar said that he ___ ready.", question_ar: "قال عمر: «أنا مستعد». قال عمر إنه ___ مستعداً.", options: ["is", "was", "will be", "has been"], answer: "was", fill_question_en: "Complete: “I am ready,” Omar said. Omar said that he ___ ready.", fill_question_ar: "أكمل: قال عمر إنه ___ مستعداً.", fill_answer: "was", explanation_ar: "عند نقل جملة ماضية، يتحول am/is غالباً إلى was مع مراعاة الضمير." };
+            }
+            if (title.includes('relative clause')) {
+                return { topic_en: "Relative Clauses", topic_ar: "جمل الوصل", rule_ar: "تربط جملة الوصل اسماً بمعلومة تحدده؛ نستخدم who للأشخاص وwhich للأشياء وwhere للأماكن.", example_en: "The teacher who helped me was patient.", example_ar: "كان الأستاذ الذي ساعدني صبوراً.", question_en: "A library is a place ___ people borrow books.", question_ar: "المكتبة مكان ___ يستعير الناس الكتب.", options: ["who", "where", "whose", "when"], answer: "where", fill_question_en: "Complete: A library is a place ___ people borrow books.", fill_question_ar: "أكمل: المكتبة مكان ___ يستعير الناس الكتب.", fill_answer: "where", explanation_ar: "نستخدم where للإشارة إلى المكان الذي يحدث فيه الفعل." };
+            }
+            if (title.includes('gerund') || title.includes('infinitive')) {
+                return { topic_en: "Gerunds and Infinitives", topic_ar: "المصدر وصيغة الفعل مع to", rule_ar: "تتطلب أفعال مختلفة صيغة -ing أو to + الفعل الأساسي؛ يجب تعلم الصيغة مع الفعل المرتبط بها.", example_en: "She enjoys reading and hopes to write a novel.", example_ar: "تستمتع بالقراءة وتأمل أن تكتب رواية.", question_en: "He decided ___ a new skill.", question_ar: "قرر أن ___ مهارة جديدة.", options: ["learning", "to learn", "learned", "learns"], answer: "to learn", fill_question_en: "Complete: He decided ___ a new skill.", fill_question_ar: "أكمل: قرر أن ___ مهارة جديدة.", fill_answer: "to learn", explanation_ar: "يأتي الفعل decide بعده المصدر مع to: decide to learn." };
+            }
+            if (title.includes('comparative')) {
+                return { topic_en: "Comparative Adjectives", topic_ar: "صفات المقارنة", rule_ar: "نقارن بين شيئين باستخدام الصفة المنتهية بـ -er أو more، ثم than.", example_en: "This route is shorter than the old one.", example_ar: "هذا المسار أقصر من المسار القديم.", question_en: "This route is ___ than the old one.", question_ar: "هذا المسار ___ من المسار القديم.", options: ["short", "shorter", "shortest", "more short"], answer: "shorter", fill_question_en: "Complete: This route is ___ than the old one.", fill_question_ar: "أكمل: هذا المسار ___ من المسار القديم.", fill_answer: "shorter", explanation_ar: "نضيف -er إلى الصفة القصيرة short عند المقارنة: shorter than." };
+            }
+            if (title.includes('superlative')) {
+                return { topic_en: "Superlative Adjectives", topic_ar: "صفات التفضيل العليا", rule_ar: "نستخدم the مع الصفة المنتهية بـ -est أو most عند المقارنة بين ثلاثة أشياء أو أكثر.", example_en: "This is the most useful guide in the library.", example_ar: "هذا أكثر دليل فائدة في المكتبة.", question_en: "It is the ___ building in the town.", question_ar: "إنه المبنى ___ في المدينة.", options: ["tall", "taller", "tallest", "more tall"], answer: "tallest", fill_question_en: "Complete: It is the ___ building in the town.", fill_question_ar: "أكمل: إنه المبنى ___ في المدينة.", fill_answer: "tallest", explanation_ar: "نستخدم the tallest بصيغة التفضيل العليا للصفة القصيرة tall." };
+            }
+            if (title.includes('future plans') || title.includes('going to')) {
+                return { topic_en: "Going to for Plans and Intentions", topic_ar: "استخدام going to للخطط والنوايا", rule_ar: "نستخدم am/is/are going to مع الفعل الأساسي للتعبير عن نية أو خطة مستقبلية تقررت مسبقاً.", example_en: "We are going to visit the museum this weekend.", example_ar: "سنزور المتحف في عطلة نهاية الأسبوع هذه.", question_en: "They ___ going to travel in July.", question_ar: "إنهم ___ يسافرون في يوليو.", options: ["are", "is", "was", "be"], answer: "are", fill_question_en: "Complete: They ___ going to travel in July.", fill_question_ar: "أكمل: إنهم ___ يسافرون في يوليو.", fill_answer: "are", explanation_ar: "الفاعل They جمع، لذا نستخدم are قبل going to." };
+            }
+            if (title.includes('future predictions') || title.includes('promises') || title.includes("'will'")) {
+                return { topic_en: "Will for Predictions and Promises", topic_ar: "استخدام will للتوقعات والوعود", rule_ar: "نستخدم will مع الفعل الأساسي للتوقعات والوعود والقرارات التي تُتخذ لحظة الكلام.", example_en: "I think the team will win, and I will call you after the match.", example_ar: "أعتقد أن الفريق سيفوز، وسأتصل بك بعد المباراة.", question_en: "I promise I ___ help you with the project.", question_ar: "أعدك أنني ___ أساعدك في المشروع.", options: ["will", "am", "did", "have"], answer: "will", fill_question_en: "Complete: I promise I ___ help you with the project.", fill_question_ar: "أكمل: أعدك أنني ___ أساعدك في المشروع.", fill_answer: "will", explanation_ar: "نستخدم will للتعبير عن وعد يُقدَّم لحظة الكلام." };
+            }
+            if (title.includes('future')) {
+                return { topic_en: "Talking about the Future", topic_ar: "التعبير عن المستقبل", rule_ar: "نستخدم going to للنية أو الخطة، وwill للتوقع أو القرار اللحظي، والمضارع المستمر لترتيب مؤكد.", example_en: "We are meeting the tutor at six tomorrow.", example_ar: "سنلتقي بالمدرس غداً عند السادسة.", question_en: "Look at those clouds! It ___ rain.", question_ar: "انظر إلى تلك الغيوم! ___ أن تمطر.", options: ["is going to", "did", "has", "would have"], answer: "is going to", fill_question_en: "Complete: Look at those clouds! It ___ rain.", fill_question_ar: "أكمل: انظر إلى تلك الغيوم! ___ أن تمطر.", fill_answer: "is going to", explanation_ar: "تدل الغيوم الحالية على توقع مدعوم بدليل؛ لذلك تناسبها صيغة is going to." };
+            }
+            if (title.includes('present perfect continuous')) {
+                return { topic_en: "Present Perfect Continuous", topic_ar: "المضارع التام المستمر", rule_ar: "يتكون من have/has been مع الفعل المنتهي بـ -ing، ويصف نشاطاً بدأ في الماضي واستمر حتى الآن.", example_en: "They have been studying for two hours.", example_ar: "إنهم يدرسون منذ ساعتين.", question_en: "She ___ here since nine o’clock.", question_ar: "هي ___ هنا منذ الساعة التاسعة.", options: ["has been working", "worked", "is work", "have worked"], answer: "has been working", fill_question_en: "Complete: She ___ here since nine o’clock.", fill_question_ar: "أكمل: هي ___ هنا منذ الساعة التاسعة.", fill_answer: "has been working", explanation_ar: "مع She نستخدم has been ثم الفعل مع -ing، وتناسب since نقطة بداية زمنية." };
+            }
+            if (title.includes('present perfect')) {
+                return { topic_en: "Present Perfect", topic_ar: "المضارع التام", rule_ar: "يتكون من have/has مع التصريف الثالث، ويربط تجربة أو نتيجة ماضية بالحاضر.", example_en: "I have already finished the report.", example_ar: "لقد أنهيت التقرير بالفعل.", question_en: "Have you ___ visited London?", question_ar: "هل ___ لندن من قبل؟", options: ["ever", "yet", "since", "for"], answer: "ever", fill_question_en: "Complete: Have you ___ visited London?", fill_question_ar: "أكمل: هل ___ لندن من قبل؟", fill_answer: "ever", explanation_ar: "تُستخدم ever في الأسئلة عن التجارب الحياتية حتى الآن." };
+            }
+            if (title.includes('modal verbs of deduction') || title.includes('deduction')) {
+                return { topic_en: "Modals of Deduction", topic_ar: "الأفعال الناقصة للاستنتاج", rule_ar: "نستخدم must للاستنتاج القوي، might للاحتمال، وcan't للاستنتاج القوي بالنفي استناداً إلى الأدلة.", example_en: "The lights are off; they must have gone home.", example_ar: "الأضواء مطفأة؛ لا بد أنهم عادوا إلى المنزل.", question_en: "The ground is wet. It ___ have rained.", question_ar: "الأرض مبتلة. لا بد أن المطر ___.", options: ["must", "should", "would", "can"], answer: "must", fill_question_en: "Complete: The ground is wet. It ___ have rained.", fill_question_ar: "أكمل: الأرض مبتلة. لا بد أن المطر ___.", fill_answer: "must", explanation_ar: "بلل الأرض دليل يدعم الاستنتاج القوي باستخدام must have + التصريف الثالث." };
+            }
+            if (title.includes('modals in the past')) {
+                return { topic_en: "Past Modals", topic_ar: "الأفعال الناقصة في الماضي", rule_ar: "يتكون الاستنتاج أو النقد عن الماضي من modal + have + التصريف الثالث، مثل should have أو must have.", example_en: "You should have checked the address before leaving.", example_ar: "كان ينبغي أن تتحقق من العنوان قبل المغادرة.", question_en: "She missed the train. She ___ have left earlier.", question_ar: "فاتها القطار. كان ينبغي أن ___ مبكراً.", options: ["should", "could", "must", "would"], answer: "should", fill_question_en: "Complete: She missed the train. She ___ have left earlier.", fill_question_ar: "أكمل: فاتَها القطار. كان ينبغي أن ___ مبكراً.", fill_answer: "should", explanation_ar: "الصيغة هي should have + التصريف الثالث؛ والكلمة الناقصة هنا هي should." };
+            }
+            if (title.includes('modal') || title.includes('obligation') || title.includes('must') || title.includes('should')) {
+                return { topic_en: "Modal Verbs", topic_ar: "الأفعال الناقصة", rule_ar: "يأتي الفعل الناقص قبل الفعل الأساسي بصيغته المجردة، ويعبّر عن النصيحة أو الإلزام أو الاحتمال بحسب السياق.", example_en: "You should check the source before sharing the news.", example_ar: "ينبغي أن تتحقق من المصدر قبل مشاركة الخبر.", question_en: "You ___ wear a helmet when cycling; it is the law.", question_ar: "___ ارتداء خوذة عند ركوب الدراجة؛ فهذا إلزام قانوني.", options: ["must", "might", "would", "could"], answer: "must", fill_question_en: "Complete: You ___ wear a helmet when cycling; it is the law.", fill_question_ar: "أكمل: ___ ارتداء خوذة عند ركوب الدراجة؛ فهذا إلزام قانوني.", fill_answer: "must", explanation_ar: "وجود إلزام قانوني يجعل must أنسب من أفعال الاحتمال أو القدرة." };
+            }
+            if (title.includes('question') || title.includes('tag') || title.includes('indirect')) {
+                return { topic_en: "Forming Clear and Polite Questions", topic_ar: "صياغة الأسئلة الواضحة والمهذبة", rule_ar: "نستخدم ترتيب الفعل المساعد والفاعل لصياغة السؤال المباشر، ويمكن تقديمه بعبارة مهذبة في السؤال غير المباشر.", example_en: "Could you tell me where the station is?", example_ar: "هل يمكنك أن تخبرني أين تقع المحطة؟", question_en: "Could you tell me where the station ___?", question_ar: "هل يمكنك أن تخبرني أين ___ المحطة؟", options: ["is", "is it", "does", "it does"], answer: "is", fill_question_en: "Complete: Could you tell me where the station ___?", fill_question_ar: "أكمل: هل يمكنك أن تخبرني أين ___ المحطة؟", fill_answer: "is", explanation_ar: "في السؤال غير المباشر نستخدم ترتيب الجملة الخبرية: where the station is، لا where is the station." };
+            }
+            if (title.includes('linking') || title.includes('although') || title.includes('despite') || title.includes('concessive') || title.includes('subordination')) {
+                return { topic_en: "Linking Ideas and Contrast", topic_ar: "ربط الأفكار والتعبير عن التناقض", rule_ar: "تربط أدوات التناقض فكرتين متعارضتين؛ تأتي although قبل جملة كاملة، بينما يأتي despite قبل اسم أو صيغة -ing.", example_en: "Although the task was difficult, the team completed it.", example_ar: "على الرغم من أن المهمة كانت صعبة، أكملها الفريق.", question_en: "___ the heavy rain, the match continued.", question_ar: "___ الأمطار الغزيرة، استمرت المباراة.", options: ["Although", "Despite", "Because", "So"], answer: "Despite", fill_question_en: "Complete: ___ the heavy rain, the match continued.", fill_question_ar: "أكمل: ___ الأمطار الغزيرة، استمرت المباراة.", fill_answer: "Despite", explanation_ar: "يأتي بعد despite اسم أو عبارة اسمية مثل the heavy rain، أما although فيتبعها فاعل وفعل." };
+            }
+            if (title.includes('inversion') || title.includes('cleft') || title.includes('fronting') || title.includes('subjunctive') || title.includes('ellipsis')) {
+                return { topic_en: "Advanced Emphasis and Formal Structures", topic_ar: "التوكيد والتراكيب الرسمية المتقدمة", rule_ar: "تغيّر تراكيب التقديم أو القلب ترتيب الكلمات لإبراز عنصر، ويجب الحفاظ على ترتيب الفعل والفاعل الصحيح بعد التعبير المقدم.", example_en: "Never have I seen such a thoughtful analysis.", example_ar: "لم أرَ قط تحليلاً بهذا العمق.", question_en: "Never ___ I seen such a thoughtful analysis.", question_ar: "لم ___ قط تحليلاً بهذا العمق.", options: ["have", "did", "am", "do"], answer: "have", fill_question_en: "Complete: Never ___ I seen such a thoughtful analysis.", fill_question_ar: "أكمل: لم ___ قط تحليلاً بهذا العمق.", fill_answer: "have", explanation_ar: "بعد Never في بداية الجملة نستخدم القلب: الفعل المساعد have قبل الفاعل I." };
+            }
+
+            return {
+                topic_en: `Useful Language for ${item.en}`,
+                topic_ar: `التعبير الوظيفي لموضوع: ${item.ar}`,
+                rule_ar: `اربط بين الفكرة والسبب أو المثال عند الحديث عن «${item.ar}». استخدم جملة واضحة، ثم أضف تفصيلاً يدعمها.`,
+                example_en: `One important aspect of ${item.en} is its effect on everyday life.`,
+                example_ar: `من الجوانب المهمة في موضوع ${item.ar} أثره في الحياة اليومية.`,
+                question_en: `One important aspect of ${item.en} ___ its effect on everyday life.`,
+                question_ar: `من الجوانب المهمة في موضوع ${item.ar} ___ أثره في الحياة اليومية.`,
+                options: ["is", "are", "be", "were"],
+                answer: "is",
+                fill_question_en: `Complete: One important aspect of ${item.en} ___ its effect on everyday life.`,
+                fill_question_ar: `أكمل: من الجوانب المهمة في موضوع ${item.ar} ___ أثره في الحياة اليومية.`,
+                fill_answer: "is",
+                explanation_ar: "الفاعل الأساسي هو One important aspect، وهو مفرد؛ لذلك نستخدم is."
+            };
+        }
+
+        function createGeneratedLesson(item) {
+            const code = `${item.level}-L${String(item.id).padStart(2, '0')}`;
+            const scenario = getTopicScenario(item);
+            const model = getGrammarPracticeModel(item);
+            const vocabulary = getTopicVocabulary(item);
+
+            return {
+                id: item.id,
+                code,
+                level: item.level,
+                title_en: item.en,
+                title_ar: item.ar,
+                duration: ['B2', 'C1', 'C2'].includes(item.level) ? "60 mins" : "50 mins",
+                objectives_ar: [
+                    `أشرح الفكرة الأساسية في درس «${item.ar}» بكلماتي.`,
+                    `أوظف المثال «${model.example_en}» في موقف تواصلي مناسب.`,
+                    `أستخدم مفردات الدرس لشرح رأيي أو الإجابة عن سؤال متابعة.`
+                ],
+                teacher_note_ar: `ابدأ من موقف «${scenario.placeAr}»، واطلب من المتعلم صياغة المثال «${model.example_en}» ثم تبرير اختياره. صحح البنية والمعنى معاً.`,
+                warmup_en: `${scenario.detailEn} How would you discuss "${item.en}" in this situation?`,
+                warmup_ar: `${scenario.detailAr} كيف تناقش موضوع «${item.ar}» في هذا الموقف؟`,
+                dialogue: [
+                    { speaker: "Teacher", text_en: `Let's discuss ${item.en}. How would you express this idea: "${model.example_en}"?`, text_ar: `لنتحدث عن ${item.ar}. كيف تعبّر عن هذه الفكرة: «${model.example_ar}»؟` },
+                    { speaker: "Learner", text_en: model.example_en, text_ar: model.example_ar },
+                    { speaker: "Teacher", text_en: `Good. Which detail from the situation supports your answer?`, text_ar: "جيد. ما التفصيل في الموقف الذي يدعم إجابتك؟" },
+                    { speaker: "Learner", text_en: `${scenario.detailEn} That is why this example fits the topic.`, text_ar: `${scenario.detailAr} لذلك يناسب هذا المثال موضوع الدرس.` }
+                ],
+                grammar: {
+                    topic_en: model.topic_en,
+                    topic_ar: model.topic_ar,
+                    explanation_ar: model.rule_ar,
+                    table: [
+                        { col1: "النمط", col2: model.example_en, col3: model.example_ar },
+                        { col1: "السؤال", col2: model.question_en, col3: model.question_ar },
+                        { col1: "سياق الدرس", col2: `We are discussing ${item.en}.`, col3: `نناقش موضوع ${item.ar}.` }
+                    ],
+                    phonics_ar: `اقرأ المثال «${model.example_en}» ببطء، ثم أعده بسرعة طبيعية مع نبر الكلمات المهمة ووضوح النهايات.`
+                },
+                vocabulary,
+                reading: {
+                    title_en: `A practical case: ${item.en}`,
+                    title_ar: `موقف تطبيقي: ${item.ar}`,
+                    passage_en: `At ${scenario.placeEn}, ${scenario.detailEn} The learners connect the situation to ${item.en}. They practise the sentence "${model.example_en}" and explain why its structure and meaning fit the context. Each learner then gives one supporting detail and one clear conclusion.`,
+                    passage_ar: `في ${scenario.placeAr}، ${scenario.detailAr} يربط المتعلمون الموقف بموضوع ${item.ar}. ويتدربون على الجملة «${model.example_ar}» ويوضحون ملاءمة تركيبها ومعناها للسياق. ثم يقدم كل متعلم تفصيلاً داعماً وخلاصة واضحة.`,
+                    questions: [
+                        { q_en: "Which sentence do the learners practise?", q_ar: "ما الجملة التي يتدرب عليها المتعلمون؟", ans_en: model.example_en, ans_ar: model.example_ar },
+                        { q_en: "Where does the practical discussion take place?", q_ar: "أين يجري النقاش التطبيقي؟", ans_en: `At ${scenario.placeEn}.`, ans_ar: `في ${scenario.placeAr}.` }
+                    ]
+                },
+                exercises: [
+                    {
+                        type: "mcq",
+                        question_en: model.question_en,
+                        question_ar: model.question_ar,
+                        options: model.options,
+                        answer: model.answer,
+                        explanation_ar: model.explanation_ar
+                    },
+                    {
+                        type: "mcq",
+                        question_en: `Which word means "${vocabulary[0].meaning_ar}"?`,
+                        question_ar: `ما الكلمة التي تعني «${vocabulary[0].meaning_ar}»؟`,
+                        options: vocabulary.slice(0, 4).map(word => word.word),
+                        answer: vocabulary[0].word,
+                        explanation_ar: `كلمة ${vocabulary[0].word} تعني «${vocabulary[0].meaning_ar}».`
+                    },
+                    {
+                        type: "fill",
+                        question_en: model.fill_question_en,
+                        question_ar: model.fill_question_ar,
+                        answer: model.fill_answer,
+                        explanation_ar: model.explanation_ar
+                    }
+                ],
+                homework_ar: `اكتب فقرة من 5 إلى 8 أسطر عن «${item.ar}». استخدم المثال «${model.example_en}» وثلاث كلمات من المفردات، ثم أضف رأياً أو نتيجة تدعمها بتفصيل.`
+            };
+        }
+
         // دالة بناء الدرس الكامل لأي درس من 1 إلى 120
         function buildFullCurriculum() {
             const lessonsMap = new Map();
@@ -803,113 +1549,7 @@
 
             CURRICULUM_TOPICS.forEach(item => {
                 if (!lessonsMap.has(item.id)) {
-                    const code = `${item.level}-L${String(item.id).padStart(2, '0')}`;
-                    const isAdvanced = ['B2', 'C1', 'C2'].includes(item.level);
-                    const isIntermediate = ['A2', 'B1'].includes(item.level);
-
-                    lessonsMap.set(item.id, {
-                        id: item.id,
-                        code: code,
-                        level: item.level,
-                        title_en: item.en,
-                        title_ar: item.ar,
-                        duration: isAdvanced ? "60 mins" : "50 mins",
-                        objectives_ar: [
-                            `فهم واستيعاب المفاهيم الأساسية المتعلقة بموضوع: ${item.ar}.`,
-                            `توظيف التراكيب اللغوية والمفردات الجديدة في سياقات تواصلية واقعية.`,
-                            `تطوير مهارات الاستماع والنطق السليم والطلاقة التفاعلية في مستوى ${item.level}.`
-                        ],
-                        teacher_note_ar: `ملاحظة للأستاذ (${code}): ابدأ بتنشيط المعرفة السابقة للتلميذ حول "${item.ar}"، ثم انتقل إلى الحوار التفاعلي مع التركيز على النبرة الطبيعية وتصحيح الأخطاء بلطف.`,
-                        warmup_en: `Let's explore today's topic: "${item.en}". What ideas or words come to your mind first?`,
-                        warmup_ar: `دعنا نستكشف موضوع اليوم: "${item.ar}". ما الأفكار أو الكلمات التي تتبادر إلى ذهنك أولاً؟`,
-                        dialogue: [
-                            {
-                                speaker: "Teacher",
-                                text_en: `Welcome to lesson ${item.id}! Today we are focusing on ${item.en}. Are you ready to practice?`,
-                                phonetic_ar: `ويلكام تو ليسن ${item.id}! توداي وي آر فوكسينغ أون ذيس توبيك. آر يو ريدي تو براكتيس؟`,
-                                text_ar: `مرحباً بك في الدرس ${item.id}! اليوم نركز على ${item.ar}. هل أنت مستعد للتدرب؟`
-                            },
-                            {
-                                speaker: "Learner",
-                                text_en: `Yes, I am ready! This topic is very practical for improving my ${item.level} English skills.`,
-                                phonetic_ar: `يس، آي آم ريدي! ذيس توبيك إز فيري براكتيكال فور إمبروفينغ ماي إنغليش سكيلز.`,
-                                text_ar: `نعم، أنا مستعد! هذا الموضوع عملي جداً لتطوير مهاراتي في اللغة الإنجليزية لمستوى ${item.level}.`
-                            },
-                            {
-                                speaker: "Teacher",
-                                text_en: isAdvanced
-                                    ? `Precisely. Mastering the subtle nuances here will elevate both your spoken fluency and analytical precision.`
-                                    : `Great attitude! Let's look at clear examples and build your confidence step by step.`,
-                                phonetic_ar: isAdvanced
-                                    ? `بريسايسلي. ماسترينغ ذا ساتل نيوانسز هير ويل إيليفيت يور فلوينسي.`
-                                    : `غريت أتيتيود! ليتس لوك آت كلير إكزامبلز آند بيلد يور كونفيدنس.`,
-                                text_ar: isAdvanced
-                                    ? `بالضبط. إتقان الفروق الدقيقة هنا سيرفع من طلاقتك الشفهية ودقتك التحليلية.`
-                                    : `موقف رائع! دعنا ننظر إلى أمثلة واضحة ونبني ثقتك خطوة بخطوة.`
-                            },
-                            {
-                                speaker: "Learner",
-                                text_en: `Could you give me an example sentence so I can use it naturally in conversation?`,
-                                phonetic_ar: `كود يو غيف مي آن إكزامبل سينتنس سو آي كان يوز إت ناتشورالي؟`,
-                                text_ar: `هل يمكنك إعطائي جملة توضيحية حتى أتمكن من استخدامها بشكل طبيعي في المحادثة؟`
-                            }
-                        ],
-                        grammar: {
-                            topic_en: `Core Structures & Patterns: ${item.en}`,
-                            topic_ar: `التراكيب والقواعد الأساسية: ${item.ar}`,
-                            explanation_ar: `يركز هذا القسم على القاعدة البنائية لدرس (${item.ar}) وكيفية صياغة الجمل بدقة وسلاسة بما يتناسب مع معايير مستوى ${item.level}.`,
-                            table: [
-                                { col1: "Affirmative / Standard", col2: `We apply ${item.en.split(':')[0]} in context.`, col3: "صيغة الإثبات والتوظيف المباشر في السياق." },
-                                { col1: "Question / Inquiry", col2: `How does ${item.en.split(':')[0]} change the meaning?`, col3: "صيغة الاستفهام وطلب التوضيح." },
-                                { col1: "Nuanced / Formal", col2: isAdvanced ? "Had we considered this factor, the outcome would differ." : "It is important to practice this pattern daily.", col3: "التوظيف المتقدم والأسلوب المهني." }
-                            ],
-                            phonics_ar: "انتبه إلى نبر الكلمات (Word Stress) والتنغيم الصوتي (Intonation) عند الربط بين الكلمات في الجملة الواحدة."
-                        },
-                        vocabulary: [
-                            { word: "Context", phonetic_ar: "كونتكست", meaning_ar: "سياق الكلام", example_en: "Always learn new words in context.", example_ar: "تعلّم دائماً الكلمات الجديدة في سياقها." },
-                            { word: "Fluency", phonetic_ar: "فلوينسي", meaning_ar: "الطلاقة اللغوية", example_en: "Consistent speaking builds true fluency.", example_ar: "المحادثة المستمرة تبني الطلاقة الحقيقية." },
-                            { word: "Perspective", phonetic_ar: "بيرسبيكتيف", meaning_ar: "وجهة نظر / منظور", example_en: "That is an interesting perspective.", example_ar: "هذه وجهة نظر مثيرة للاهتمام." },
-                            { word: "Accurate", phonetic_ar: "أكيوريت", meaning_ar: "دقيق / صحيح", example_en: "Try to be accurate with your grammar.", example_ar: "حاول أن تكون دقيقاً في قواعدك." },
-                            { word: "Elaborate", phonetic_ar: "إيلابوريت", meaning_ar: "يشرح بالتفصيل", example_en: "Could you elaborate on that point?", example_ar: "هل يمكنك التوسع في شرح تلك النقطة؟" },
-                            { word: "Milestone", phonetic_ar: "مايلستون", meaning_ar: "محطة إنجاز مهمة", example_en: "Completing this lesson is a great milestone.", example_ar: "إتمام هذا الدرس محطة إنجاز رائعة." }
-                        ],
-                        reading: {
-                            title_en: `Exploring ${item.en}`,
-                            title_ar: `استكشاف: ${item.ar}`,
-                            passage_en: `Language mastery is a progressive journey across the CEFR framework. In lesson ${item.id} (${item.level}), learners engage deeply with "${item.en}". By combining active listening, structured grammar, and authentic dialogue, students bridge the gap between passive knowledge and confident real-world communication.`,
-                            passage_ar: `إتقان اللغة هو رحلة تصاعدية عبر الإطار الأوروبي المرجعي العام للغات (CEFR). في الدرس ${item.id} (${item.level})، يتفاعل المتعلمون بعمق مع موضوع "${item.ar}". ومن خلال الجمع بين الاستماع النشط والقواعد المنظمة والحوار الأصيل، يسد الطلاب الفجوة بين المعرفة النظرية والتواصل الواثق في الحياة الواقعية.`,
-                            questions: [
-                                { q_en: `What is the main focus of Lesson ${item.id}?`, q_ar: `ما هو التركيز الرئيسي للدرس ${item.id}؟`, ans_en: `The main focus is ${item.en}.`, ans_ar: `التركيز الرئيسي هو ${item.ar}.` },
-                                { q_en: "How do students bridge the gap to confident communication?", q_ar: "كيف يسد الطلاب الفجوة للوصول إلى التواصل الواثق؟", ans_en: "By combining active listening, structured grammar, and authentic dialogue.", ans_ar: "من خلال الجمع بين الاستماع النشط والقواعد المنظمة والحوار الأصيل." }
-                            ]
-                        },
-                        exercises: [
-                            {
-                                type: "mcq",
-                                question_en: `Which word means 'the situation or setting in which a word is used'?`,
-                                question_ar: "أي كلمة تعني 'السياق أو الموقف الذي تُستخدم فيه الكلمة'؟",
-                                options: ["Context", "Milestone", "Fluency", "Grammar"],
-                                answer: "Context",
-                                explanation_ar: "كلمة (Context) تعني السياق، وهي أساسية لفهم المعنى الدقيق."
-                            },
-                            {
-                                type: "mcq",
-                                question_en: `What CEFR level does Lesson ${item.id} belong to?`,
-                                question_ar: `إلى أي مستوى من مستويات CEFR ينتمي الدرس ${item.id}؟`,
-                                options: ["A0", "B1", item.level, "C2"].filter((v, i, a) => a.indexOf(v) === i),
-                                answer: item.level,
-                                explanation_ar: `هذا الدرس مصمم خصيصاً لمتعلمي المستوى ${item.level}.`
-                            },
-                            {
-                                type: "fill",
-                                question_en: `Form a meaningful sentence using the word 'Fluency' or 'Perspective'.`,
-                                question_ar: "كوّن جملة مفيدة باستخدام كلمة (Fluency) أو (Perspective).",
-                                answer: "Daily practice improves my English fluency.",
-                                explanation_ar: "نموذج إجابة مقترح: الممارسة اليومية تُحسّن طلاقتي في اللغة الإنجليزية."
-                            }
-                        ],
-                        homework_ar: `اكتب فقرة قصيرة (5 إلى 8 أسطر) باللغة الإنجليزية تطبق فيها قواعد ومفردات درس "${item.ar}"، واستعد لمناقشتها شفهياً في بداية الحصة القادمة.`
-                    });
+                    lessonsMap.set(item.id, createGeneratedLesson(item));
                 }
             });
 
@@ -928,6 +1568,7 @@
         let revealAllAnswers = false;
         let isFocusMode = false;
         let userAnswers = {}; // تخزين إجابات التلميذ التفاعلية
+        let fillDrafts = {};
 
         // ==========================================
         // 4. ميزة النطق الصوتي المدمج (Web Speech API)
@@ -957,14 +1598,22 @@
         function initApp() {
             renderLevelPills();
             renderSidebarLessons();
+            updateLessonNavigation();
             renderCurrentLesson();
+            document.getElementById('lesson-container').addEventListener('keydown', handleLessonTabKeys);
         }
 
         function renderLevelPills() {
             const container = document.getElementById('level-pills');
-            const pills = [{ code: 'ALL', label: 'الكل (120)' }, ...CEFR_LEVELS.map(l => ({ code: l.code, label: l.code }))];
+            const pills = [
+                { code: 'ALL', label: `الكل (${ALL_LESSONS.length})` },
+                ...CEFR_LEVELS.map(level => ({
+                    code: level.code,
+                    label: `${level.code} (${ALL_LESSONS.filter(lesson => lesson.level === level.code).length})`
+                }))
+            ];
             container.innerHTML = pills.map(p => `
-                <button onclick="setLevelFilter('${p.code}')" class="px-2 py-1 rounded-lg text-xs font-bold transition ${selectedLevelFilter === p.code ? 'bg-navy-900 text-gold-400 dark:bg-amber-500 dark:text-navy-950 shadow-sm' : 'bg-slate-200/70 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-300 dark:hover:bg-slate-700'}">
+                <button type="button" aria-pressed="${selectedLevelFilter === p.code}" onclick="setLevelFilter('${p.code}')" class="px-2.5 py-1.5 rounded-lg text-xs font-bold transition ${selectedLevelFilter === p.code ? 'bg-navy-900 text-gold-400 dark:bg-amber-500 dark:text-navy-950 shadow-sm' : 'bg-slate-200/70 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-300 dark:hover:bg-slate-700'}">
                     ${p.label}
                 </button>
             `).join('');
@@ -978,6 +1627,27 @@
 
         function filterLessons() {
             renderSidebarLessons();
+        }
+
+        function keepActiveLessonVisible() {
+            const listContainer = document.getElementById('lessons-list');
+            const activeLesson = listContainer.querySelector('[aria-current="page"]');
+            if (!activeLesson) return;
+
+            const listBounds = listContainer.getBoundingClientRect();
+            const lessonBounds = activeLesson.getBoundingClientRect();
+            const margin = 8;
+            if (lessonBounds.top < listBounds.top + margin) {
+                listContainer.scrollTop -= listBounds.top + margin - lessonBounds.top;
+            } else if (lessonBounds.bottom > listBounds.bottom - margin) {
+                listContainer.scrollTop += lessonBounds.bottom - listBounds.bottom + margin;
+            }
+        }
+
+        function clearLessonSearch() {
+            document.getElementById('search-input').value = '';
+            renderSidebarLessons();
+            document.getElementById('search-input').focus();
         }
 
         function renderSidebarLessons() {
@@ -1007,7 +1677,7 @@
                                     <span class="px-1.5 py-0.5 rounded text-white font-en text-[11px] ${lvl.color}">${lvl.code}</span>
                                     <span>${lvl.nameAr}</span>
                                 </span>
-                                <span class="text-[10px] font-en text-slate-500 dark:text-slate-400">${lvl.nameEn}</span>
+                                <span class="text-[10px] font-en text-slate-500 dark:text-slate-400" dir="ltr">${levelLessons.length} درسًا</span>
                             </div>
                             <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-1 leading-relaxed">${lvl.goalAr}</p>
                         </div>
@@ -1015,9 +1685,9 @@
                             ${levelLessons.map(lesson => {
                                 const isActive = lesson.id === currentLessonId;
                                 return `
-                                    <button onclick="selectLesson(${lesson.id})" class="w-full text-right p-2.5 rounded-xl transition flex items-start gap-2.5 border ${isActive ? 'bg-navy-900 text-white border-gold-400 shadow-md dark:bg-amber-500/15 dark:border-amber-400' : 'bg-white dark:bg-navy-900/60 hover:bg-slate-100 dark:hover:bg-navy-850 border-transparent text-slate-700 dark:text-slate-200'}">
-                                        <span class="font-en text-xs font-bold px-2 py-1 rounded-lg shrink-0 ${isActive ? 'bg-amber-500 text-navy-950' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'}">
-                                            ${String(lesson.id).padStart(2, '0')}
+                                    <button type="button" ${isActive ? 'aria-current="page"' : ''} aria-label="الدرس ${lesson.code}: ${lesson.title_ar} — ${lesson.title_en}" onclick="selectLesson(${lesson.id})" class="w-full text-right p-2.5 rounded-xl transition flex items-start gap-2.5 border ${isActive ? 'bg-navy-900 text-white border-gold-400 shadow-md dark:bg-amber-500/15 dark:border-amber-400' : 'bg-white dark:bg-navy-900/60 hover:bg-slate-100 dark:hover:bg-navy-850 border-transparent text-slate-700 dark:text-slate-200'}">
+                                        <span class="lesson-code font-en font-bold px-2 py-1 rounded-lg shrink-0 ${isActive ? 'bg-amber-500 text-navy-950' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'}" dir="ltr">
+                                            ${lesson.code}
                                         </span>
                                         <div class="min-w-0 flex-1">
                                             <div class="font-en text-xs font-semibold truncate ${isActive ? 'text-gold-400' : 'text-navy-900 dark:text-white'}">${lesson.title_en}</div>
@@ -1031,36 +1701,91 @@
                 `;
             });
 
-            listContainer.innerHTML = html || `<div class="text-center py-8 text-sm text-slate-400">لا توجد دروس مطابقة للبحث.</div>`;
+            listContainer.innerHTML = html || `
+                <div class="text-center py-8 px-3 text-sm text-slate-500 dark:text-slate-400">
+                    <p>لا توجد دروس مطابقة.</p>
+                    <button type="button" onclick="clearLessonSearch()" class="mt-3 px-3 py-2 rounded-lg bg-slate-200 dark:bg-slate-800 font-bold">مسح البحث</button>
+                </div>
+            `;
         }
 
-        function selectLesson(id) {
+        function updateLessonNavigation() {
+            const lessonIndex = ALL_LESSONS.findIndex(lesson => lesson.id === currentLessonId);
+            const previousButton = document.getElementById('prev-lesson-btn');
+            const nextButton = document.getElementById('next-lesson-btn');
+            const progress = document.querySelector('.lesson-progress-track');
+            const position = lessonIndex + 1;
+
+            previousButton.disabled = lessonIndex <= 0;
+            nextButton.disabled = lessonIndex < 0 || lessonIndex >= ALL_LESSONS.length - 1;
+            document.getElementById('lesson-progress-label').textContent = `الدرس ${position} من ${ALL_LESSONS.length}`;
+            progress.setAttribute('aria-valuemax', String(ALL_LESSONS.length));
+            progress.setAttribute('aria-valuenow', String(position));
+            document.getElementById('lesson-progress-value').style.width =
+                `${ALL_LESSONS.length ? (position / ALL_LESSONS.length) * 100 : 0}%`;
+        }
+
+        function selectLesson(id, options = {}) {
+            const lesson = ALL_LESSONS.find(item => item.id === id);
+            if (!lesson) {
+                showToast("تعذر العثور على الدرس المطلوب.", "⚠️");
+                return;
+            }
+            if (options.fromSequence) {
+                selectedLevelFilter = 'ALL';
+                document.getElementById('search-input').value = '';
+                renderLevelPills();
+            }
             currentLessonId = id;
+            currentTab = 'overview';
             revealAllAnswers = false;
             updateAnswersButtonUI();
+            updateLessonNavigation();
             renderSidebarLessons();
+            if (options.fromSequence) keepActiveLessonVisible();
             renderCurrentLesson();
             document.getElementById('main-content').scrollTop = 0;
-            // إغلاق القائمة الجانبية في الجوال
-            const sidebar = document.getElementById('sidebar');
-            if (!sidebar.classList.contains('translate-x-full') && window.innerWidth < 1024) {
-                sidebar.classList.add('translate-x-full');
-            }
+            closeMobileSidebar();
         }
 
         function prevLesson() {
-            if (currentLessonId > 1) selectLesson(currentLessonId - 1);
+            const index = ALL_LESSONS.findIndex(lesson => lesson.id === currentLessonId);
+            if (index > 0) selectLesson(ALL_LESSONS[index - 1].id, { fromSequence: true });
             else showToast("أنت في الدرس الأول بالفعل.", "ℹ️");
         }
 
         function nextLesson() {
-            if (currentLessonId < ALL_LESSONS.length) selectLesson(currentLessonId + 1);
+            const index = ALL_LESSONS.findIndex(lesson => lesson.id === currentLessonId);
+            if (index >= 0 && index < ALL_LESSONS.length - 1) {
+                selectLesson(ALL_LESSONS[index + 1].id, { fromSequence: true });
+            }
             else showToast("لقد وصلت إلى نهاية المنهج (الدرس 120)!", "🎉");
         }
 
         function setTab(tab) {
+            if (!lessonTabDefinitions().some(item => item.id === tab)) return;
             currentTab = tab;
             renderCurrentLesson();
+        }
+
+        function handleLessonTabKeys(event) {
+            const tab = event.target.closest('[role="tab"]');
+            if (!tab) return;
+            const tabs = lessonTabDefinitions();
+            const currentIndex = tabs.findIndex(item => item.id === currentTab);
+            const isRtl = getComputedStyle(tab.parentElement).direction === 'rtl';
+            let nextIndex = currentIndex;
+
+            if (event.key === 'Home') nextIndex = 0;
+            else if (event.key === 'End') nextIndex = tabs.length - 1;
+            else if (event.key === 'ArrowLeft') nextIndex += isRtl ? 1 : -1;
+            else if (event.key === 'ArrowRight') nextIndex += isRtl ? -1 : 1;
+            else return;
+
+            event.preventDefault();
+            nextIndex = (nextIndex + tabs.length) % tabs.length;
+            setTab(tabs[nextIndex].id);
+            document.getElementById(`lesson-tab-${tabs[nextIndex].id}`).focus();
         }
 
         function lessonTabDefinitions() {
@@ -1081,6 +1806,8 @@
             const lesson = ALL_LESSONS.find(l => l.id === currentLessonId) || ALL_LESSONS[0];
             const lvlInfo = CEFR_LEVELS.find(l => l.code === lesson.level) || CEFR_LEVELS[0];
             document.getElementById('header-lesson-badge').textContent = lesson.code;
+            document.getElementById('course-lesson-count').textContent = `${ALL_LESSONS.length} درسًا تفاعليًا`;
+            updateLessonNavigation();
 
             const tabs = lessonTabDefinitions();
 
@@ -1148,7 +1875,7 @@
                         <div class="bg-white dark:bg-navy-900 rounded-2xl p-5 sm:p-6 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
                             <div class="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-3">
                                 <h3 class="text-lg font-bold text-navy-900 dark:text-gold-400">💬 الحوار التفاعلي المباشر (Interactive Dialogue)</h3>
-                                <span class="text-xs text-slate-500">انقر على أي جملة لسماع النطق الصحيح</span>
+                                <span class="text-xs text-slate-500">استخدم زر 🔊 بجانب الجملة لسماع نطقها</span>
                             </div>
 
                             <div class="space-y-4">
@@ -1170,9 +1897,9 @@
                                                         </button>
                                                     </div>
                                                 </div>
-                                                <p onclick="speakText('${escapeQuotes(line.text_en)}')" class="font-en text-lg sm:text-xl font-semibold text-navy-900 dark:text-white cursor-pointer hover:text-amber-600 dark:hover:text-gold-400 transition focus-scale-text">
-                                                    ${line.text_en}
-                                                </p>
+                                                <button type="button" onclick="speakText('${escapeQuotes(line.text_en)}')" class="course-text-action course-text-action-block font-en text-lg sm:text-xl font-semibold text-navy-900 dark:text-white hover:text-amber-600 dark:hover:text-gold-400 transition focus-scale-text" aria-label="استمع إلى الجملة: ${line.text_en}">
+                                                    <span>${line.text_en}</span><span aria-hidden="true">🔊</span>
+                                                </button>
                                                 ${showPhonetic && line.phonetic_ar ? `<p class="text-xs sm:text-sm text-sky-700 dark:text-sky-300 font-semibold mt-1.5">🗣️ النطق: ${line.phonetic_ar}</p>` : ''}
                                                 ${showArabic ? `<p class="text-sm text-slate-600 dark:text-slate-300 mt-1.5 pt-1.5 border-t border-slate-200/60 dark:border-slate-700/60">${line.text_ar}</p>` : ''}
                                             </div>
@@ -1248,17 +1975,17 @@
                     <div class="space-y-4">
                         <div class="flex items-center justify-between">
                             <h3 class="text-lg font-bold text-navy-900 dark:text-gold-400">🗂️ بطاقات المفردات التفاعلية (Vocabulary Flashcards)</h3>
-                            <span class="text-xs text-slate-500">انقر على البطاقة لسماع نطق الكلمة والمثال</span>
+                            <span class="text-xs text-slate-500">استخدم أزرار الاستماع المخصصة للكلمة والمثال</span>
                         </div>
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                             ${lesson.vocabulary.map(v => `
                                 <div class="lesson-card bg-white dark:bg-navy-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 shadow-sm hover:border-amber-400 transition flex flex-col justify-between group">
                                     <div>
                                         <div class="flex items-center justify-between gap-2 mb-2">
-                                            <h4 onclick="speakText('${escapeQuotes(v.word)}')" class="font-en text-2xl font-extrabold text-navy-900 dark:text-white cursor-pointer group-hover:text-amber-600 dark:group-hover:text-gold-400 transition">
+                                            <h4 class="font-en text-2xl font-extrabold text-navy-900 dark:text-white group-hover:text-amber-600 dark:group-hover:text-gold-400 transition">
                                                 ${v.word}
                                             </h4>
-                                            <button onclick="speakText('${escapeQuotes(v.word)}')" class="p-2.5 rounded-xl bg-navy-900 text-gold-400 hover:bg-amber-500 hover:text-navy-950 transition shadow-sm" title="استمع للكلمة">
+                                            <button type="button" onclick="speakText('${escapeQuotes(v.word)}')" class="p-2.5 rounded-xl bg-navy-900 text-gold-400 hover:bg-amber-500 hover:text-navy-950 transition shadow-sm" title="استمع للكلمة" aria-label="استمع للكلمة ${v.word}">
                                                 🔊
                                             </button>
                                         </div>
@@ -1269,10 +1996,10 @@
                                     </div>
                                     <div class="pt-3 border-t border-slate-100 dark:border-slate-800">
                                         <div class="flex items-center justify-between gap-2">
-                                            <p onclick="speakText('${escapeQuotes(v.example_en)}')" class="font-en text-sm sm:text-base font-medium text-slate-700 dark:text-slate-200 cursor-pointer hover:underline focus-scale-text">
+                                            <p class="font-en text-sm sm:text-base font-medium text-slate-700 dark:text-slate-200 focus-scale-text">
                                                 "${v.example_en}"
                                             </p>
-                                            <button onclick="speakText('${escapeQuotes(v.example_en)}')" class="text-xs text-slate-400 hover:text-amber-500 shrink-0">🔊 مثال</button>
+                                            <button type="button" onclick="speakText('${escapeQuotes(v.example_en)}')" class="text-xs text-slate-400 hover:text-amber-500 shrink-0" aria-label="استمع إلى مثال ${v.word}">🔊 مثال</button>
                                         </div>
                                         ${showArabic ? `<p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">${v.example_ar}</p>` : ''}
                                     </div>
@@ -1330,8 +2057,8 @@
                                                     <p class="font-en font-bold text-base sm:text-lg text-navy-900 dark:text-white focus-scale-text">${idx + 1}. ${q.q_en}</p>
                                                     ${showArabic ? `<p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">${q.q_ar}</p>` : ''}
                                                 </div>
-                                                <button onclick="revealSingleAnswer('${qKey}')" class="px-3 py-1.5 rounded-lg bg-amber-500/20 text-amber-700 dark:text-gold-400 border border-amber-500/30 text-xs font-bold hover:bg-amber-500 hover:text-navy-950 transition shrink-0">
-                                                    ${isRevealed ? '✓ الإجابة' : 'كشف الإجابة'}
+                                                <button type="button" aria-expanded="${Boolean(isRevealed)}" ${revealAllAnswers ? 'disabled' : ''} onclick="revealSingleAnswer('${qKey}')" class="px-3 py-1.5 rounded-lg bg-amber-500/20 text-amber-700 dark:text-gold-400 border border-amber-500/30 text-xs font-bold hover:bg-amber-500 hover:text-navy-950 transition shrink-0">
+                                                    ${revealAllAnswers ? 'الإجابة ظاهرة' : isRevealed ? 'إخفاء الإجابة' : 'كشف الإجابة'}
                                                 </button>
                                             </div>
                                             ${isRevealed ? `
@@ -1359,7 +2086,7 @@
                         <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
                             <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 dark:border-slate-800 pb-3">
                                 <h3 class="text-lg font-bold text-navy-900 dark:text-gold-400">✍️ التمارين التفاعلية المباشرة (Interactive Exercises)</h3>
-                                <button onclick="toggleAllAnswers()" class="px-3.5 py-1.5 rounded-xl bg-navy-900 text-gold-400 text-xs font-bold hover:opacity-90">
+                                <button type="button" aria-pressed="${revealAllAnswers}" onclick="toggleAllAnswers()" class="px-3.5 py-1.5 rounded-xl bg-navy-900 text-gold-400 text-xs font-bold hover:opacity-90">
                                     ${revealAllAnswers ? 'إخفاء جميع الإجابات' : 'كشف جميع الإجابات والشرح'}
                                 </button>
                             </div>
@@ -1368,7 +2095,15 @@
                                 ${lesson.exercises.map((ex, idx) => {
                                     const exKey = `ex-${lesson.id}-${idx}`;
                                     const selectedOpt = userAnswers[exKey];
-                                    const showResult = revealAllAnswers || selectedOpt !== undefined;
+                                    const fillState = selectedOpt && typeof selectedOpt === 'object' ? selectedOpt : null;
+                                    const fillAnswerRevealed = revealAllAnswers ||
+                                        selectedOpt === true ||
+                                        fillState?.revealed === true ||
+                                        (fillState?.submitted && fillState?.isCorrect);
+                                    const showResult = revealAllAnswers ||
+                                        (ex.type === 'mcq' && selectedOpt !== undefined) ||
+                                        (ex.type === 'fill' && (selectedOpt === true || fillState?.submitted || fillState?.revealed));
+                                    const fillAnswer = fillDrafts[exKey] ?? (fillState?.value || '');
 
                                     return `
                                         <div class="lesson-card p-5 rounded-2xl bg-slate-50 dark:bg-navy-850 border border-slate-200 dark:border-slate-700 space-y-3">
@@ -1378,7 +2113,7 @@
                                                     <p class="font-en text-base sm:text-lg font-bold text-navy-900 dark:text-white focus-scale-text">${ex.question_en}</p>
                                                     ${showArabic ? `<p class="text-sm text-slate-600 dark:text-slate-300 mt-1">${ex.question_ar}</p>` : ''}
                                                 </div>
-                                                <button onclick="speakText('${escapeQuotes(ex.question_en)}')" class="p-2 rounded-lg bg-slate-200 dark:bg-slate-700 text-xs shrink-0">🔊</button>
+                                                <button type="button" onclick="speakText('${escapeQuotes(ex.question_en)}')" class="p-2 rounded-lg bg-slate-200 dark:bg-slate-700 text-xs shrink-0" aria-label="استمع إلى نص التمرين ${idx + 1}">🔊</button>
                                             </div>
 
                                             ${ex.type === 'mcq' ? `
@@ -1393,7 +2128,7 @@
                                                             }
                                                         }
                                                         return `
-                                                            <button onclick="submitMcqAnswer('${exKey}', '${escapeQuotes(opt)}', '${escapeQuotes(ex.answer)}')" class="p-3 rounded-xl border text-left font-en text-base transition flex items-center justify-between ${btnStyle}">
+                                                            <button type="button" aria-pressed="${selectedOpt === opt}" onclick="submitMcqAnswer('${exKey}', '${escapeQuotes(opt)}', '${escapeQuotes(ex.answer)}')" class="p-3 rounded-xl border text-left font-en text-base transition flex items-center justify-between ${btnStyle}" dir="ltr">
                                                                 <span>${opt}</span>
                                                                 ${showResult && opt === ex.answer ? '<span>✓</span>' : ''}
                                                                 ${showResult && opt === selectedOpt && opt !== ex.answer ? '<span>✕</span>' : ''}
@@ -1403,16 +2138,25 @@
                                                 </div>
                                             ` : `
                                                 <div class="pt-1">
-                                                    <button onclick="revealSingleAnswer('${exKey}')" class="px-4 py-2 rounded-xl bg-amber-500 text-navy-950 font-bold text-xs sm:text-sm hover:bg-amber-400 transition">
-                                                        ${showResult ? '✓ الإجابة النموذجية ظاهرة' : 'اضغط لكشف الإجابة النموذجية'}
-                                                    </button>
+                                                    <label class="sr-only" for="fill-${exKey}">اكتب إجابتك باللغة الإنجليزية</label>
+                                                    <div class="flex flex-col sm:flex-row gap-2">
+                                                        <input id="fill-${exKey}" type="text" dir="ltr" autocomplete="off" value="${escapeHtml(fillAnswer)}" oninput="updateFillDraft('${exKey}', this.value)" onkeydown="handleFillKeydown(event, '${exKey}', '${escapeQuotes(ex.answer)}')" class="fill-answer-input font-en" placeholder="Type your answer..." aria-describedby="fill-help-${exKey}">
+                                                        <button type="button" onclick="submitFillAnswer('${exKey}', '${escapeQuotes(ex.answer)}')" class="px-4 py-2 rounded-xl bg-navy-900 text-gold-400 font-bold text-sm hover:bg-amber-500 hover:text-navy-950 transition">تحقق</button>
+                                                    </div>
+                                                    <div id="fill-help-${exKey}" class="flex flex-wrap items-center gap-3 mt-2">
+                                                        <span class="text-xs text-slate-500">اكتب الإجابة ثم اضغط «تحقق».</span>
+                                                        <button type="button" aria-expanded="${Boolean(fillAnswerRevealed)}" ${revealAllAnswers ? 'disabled' : ''} onclick="revealSingleAnswer('${exKey}')" class="text-xs font-bold text-amber-700 dark:text-gold-400 hover:underline">
+                                                            ${revealAllAnswers ? 'الإجابة ظاهرة' : fillAnswerRevealed ? 'إخفاء الإجابة النموذجية' : 'إظهار الإجابة النموذجية'}
+                                                        </button>
+                                                    </div>
                                                 </div>
                                             `}
 
                                             ${showResult ? `
-                                                <div class="p-3.5 rounded-xl bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-300 dark:border-emerald-800 text-sm space-y-1">
-                                                    <div class="font-bold text-emerald-800 dark:text-emerald-300 font-en">Correct Answer: ${ex.answer}</div>
-                                                    <div class="text-emerald-900 dark:text-emerald-200">💡 الشرح التربوي: ${ex.explanation_ar}</div>
+                                                <div class="p-3.5 rounded-xl ${fillState?.isCorrect === false ? 'bg-rose-50 dark:bg-rose-950/30 border-rose-300 dark:border-rose-800' : 'bg-emerald-50 dark:bg-emerald-950/30 border-emerald-300 dark:border-emerald-800'} border text-sm space-y-1" role="status" aria-live="polite">
+                                                    ${fillState?.submitted ? `<div class="font-en text-slate-700 dark:text-slate-200">Your answer: ${escapeHtml(fillState.value)}</div>` : ''}
+                                                    ${fillState?.submitted ? `<div class="font-bold ${fillState.isCorrect ? 'text-emerald-800 dark:text-emerald-300' : 'text-rose-800 dark:text-rose-300'}" dir="rtl">${fillState.isCorrect ? 'إجابة صحيحة، أحسنت!' : 'إجابة غير صحيحة. راجع الإجابة النموذجية أو حاول مجدداً.'}</div>` : ''}
+                                                    ${(fillAnswerRevealed || ex.type === 'mcq') ? `<div class="font-bold text-emerald-800 dark:text-emerald-300" dir="rtl"><span>الإجابة النموذجية: </span><bdi dir="ltr" class="font-en">${escapeHtml(ex.answer)}</bdi></div><div class="text-emerald-900 dark:text-emerald-200" dir="rtl">💡 الشرح التربوي: ${ex.explanation_ar}</div>` : ''}
                                                 </div>
                                             ` : ''}
                                         </div>
@@ -1447,7 +2191,7 @@
                                 ⏱️ ${lesson.duration}
                             </span>
                         </div>
-                        <button onclick="speakText('${escapeQuotes(lesson.title_en)}')" class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-navy-850 hover:bg-amber-500 hover:text-navy-950 text-xs font-bold transition flex items-center gap-1.5">
+                        <button type="button" onclick="speakText('${escapeQuotes(lesson.title_en)}')" class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-navy-850 hover:bg-amber-500 hover:text-navy-950 text-xs font-bold transition flex items-center gap-1.5" aria-label="استمع إلى عنوان الدرس">
                             <span>🔊</span> نطق عنوان الدرس
                         </button>
                     </div>
@@ -1457,21 +2201,25 @@
                     <h2 class="text-lg sm:text-xl font-bold text-amber-600 dark:text-gold-400 mt-1" dir="rtl">
                         ${lesson.title_ar}
                     </h2>
+                    <span class="inline-flex mt-3 px-3 py-1.5 rounded-lg bg-amber-500/10 text-amber-800 dark:text-gold-400 text-xs font-bold sm:hidden" dir="ltr">⏱️ ${lesson.duration}</span>
                 </section>
 
                 <nav class="lesson-tabs no-print" role="tablist" aria-label="أقسام الدرس">
                     ${tabs.map(t => `
-                        <button type="button" role="tab" aria-selected="${currentTab === t.id}" onclick="setTab('${t.id}')" class="lesson-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition flex items-center gap-2 border ${currentTab === t.id ? 'bg-navy-900 text-gold-400 border-gold-400 shadow-md dark:bg-amber-500 dark:text-navy-950 dark:border-amber-400' : 'bg-white dark:bg-navy-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-navy-850'}">
+                        <button id="lesson-tab-${t.id}" type="button" role="tab" aria-controls="lesson-tabpanel" aria-selected="${currentTab === t.id}" tabindex="${currentTab === t.id ? '0' : '-1'}" onclick="setTab('${t.id}')" class="lesson-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition flex items-center gap-2 border ${currentTab === t.id ? 'bg-navy-900 text-gold-400 border-gold-400 shadow-md dark:bg-amber-500 dark:text-navy-950 dark:border-amber-400' : 'bg-white dark:bg-navy-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-navy-850'}">
                             <span>${t.icon}</span>
                             <span>${t.label}</span>
                         </button>
                     `).join('')}
                 </nav>
 
-                <section class="lesson-content-card lesson-card bg-white dark:bg-navy-900 rounded-2xl p-4 sm:p-6 border border-slate-200 dark:border-slate-800 shadow-sm" role="tabpanel" dir="rtl">
+                <section id="lesson-tabpanel" class="lesson-content-card lesson-card bg-white dark:bg-navy-900 rounded-2xl p-4 sm:p-6 border border-slate-200 dark:border-slate-800 shadow-sm" role="tabpanel" aria-labelledby="lesson-tab-${currentTab}" tabindex="0" dir="rtl">
                     ${tabContentHtml}
                 </section>
             `;
+            document.querySelectorAll('#lesson-container button:not([type])').forEach(button => {
+                button.type = 'button';
+            });
         }
 
         function preparePrintableLesson() {
@@ -1527,8 +2275,39 @@
         }
 
         function revealSingleAnswer(key) {
-            userAnswers[key] = !userAnswers[key];
+            const currentAnswer = userAnswers[key];
+            if (currentAnswer && typeof currentAnswer === 'object') {
+                userAnswers[key] = { ...currentAnswer, revealed: !currentAnswer.revealed };
+            } else {
+                userAnswers[key] = !currentAnswer;
+            }
             renderCurrentLesson();
+        }
+
+        function updateFillDraft(key, value) {
+            fillDrafts[key] = value;
+        }
+
+        function submitFillAnswer(key, expected) {
+            const value = (fillDrafts[key] || '').trim();
+            if (!value) {
+                showToast("اكتب إجابتك أولاً.", "✏️");
+                document.getElementById(`fill-${key}`).focus();
+                return;
+            }
+
+            const normalize = text => String(text).toLowerCase().replace(/[.!?,;:'"“”]/g, '').replace(/\s+/g, ' ').trim();
+            const isCorrect = normalize(value) === normalize(expected);
+            userAnswers[key] = { type: 'fill', value, submitted: true, isCorrect };
+            showToast(isCorrect ? "إجابة صحيحة! أحسنت 👏" : "ليست مطابقة تمامًا؛ راجع الإجابة أو جرّب مرة أخرى.", isCorrect ? "✅" : "↩️");
+            renderCurrentLesson();
+        }
+
+        function handleFillKeydown(event, key, expected) {
+            if (event.key === 'Enter') {
+                event.preventDefault();
+                submitFillAnswer(key, expected);
+            }
         }
 
         function toggleAllAnswers() {
@@ -1582,6 +2361,7 @@
         function toggleFocusMode() {
             isFocusMode = !isFocusMode;
             document.body.classList.toggle('focus-mode', isFocusMode);
+            if (isFocusMode) closeMobileSidebar();
             const btn = document.getElementById('focus-mode-btn');
             btn.setAttribute('aria-pressed', String(isFocusMode));
             if (isFocusMode) {
@@ -1603,8 +2383,19 @@
         }
 
         function toggleMobileSidebar() {
-            const sidebar = document.getElementById('sidebar');
-            sidebar.classList.toggle('translate-x-full');
+            const isOpen = document.body.classList.toggle('sidebar-open');
+            const button = document.getElementById('mobile-menu-btn');
+            document.getElementById('sidebar-scrim').setAttribute('aria-hidden', String(!isOpen));
+            button.setAttribute('aria-expanded', String(isOpen));
+            button.setAttribute('aria-label', isOpen ? 'إغلاق فهرس الدروس' : 'فتح فهرس الدروس');
+        }
+
+        function closeMobileSidebar() {
+            document.body.classList.remove('sidebar-open');
+            document.getElementById('sidebar-scrim').setAttribute('aria-hidden', 'true');
+            const button = document.getElementById('mobile-menu-btn');
+            button.setAttribute('aria-expanded', 'false');
+            button.setAttribute('aria-label', 'فتح فهرس الدروس');
         }
 
         // دعم استيراد ملف JSON خارجي إذا رغب الأستاذ بتحديث أو دمج بيانات إضافية
@@ -1624,7 +2415,9 @@
                             map.set(id, { ...existing, ...item, id });
                         });
                         ALL_LESSONS = Array.from(map.values()).sort((a, b) => a.id - b.id);
+                        renderLevelPills();
                         renderSidebarLessons();
+                        updateLessonNavigation();
                         renderCurrentLesson();
                         showToast(`تم دمج ${incomingLessons.length} درس من ملف JSON بنجاح!`, "📂");
                     } else {
@@ -1639,6 +2432,16 @@
 
         function escapeQuotes(str) {
             return String(str || '').replace(/'/g, "\\'").replace(/"/g, '&quot;');
+        }
+
+        function escapeHtml(value) {
+            return String(value ?? '').replace(/[&<>"']/g, character => ({
+                '&': '&amp;',
+                '<': '&lt;',
+                '>': '&gt;',
+                '"': '&quot;',
+                "'": '&#39;'
+            })[character]);
         }
 
         let toastTimeout;
