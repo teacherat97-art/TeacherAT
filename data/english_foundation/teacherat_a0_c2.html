@@ -36,10 +36,30 @@
         }
     </script>
     <style>
+        :root {
+            --course-ink: #080705;
+            --course-brown: #2c1c10;
+            --course-gold: #d7a52d;
+            --course-gold-bright: #f2cf6a;
+            --course-border: rgba(215, 165, 45, .34);
+        }
         body {
             font-family: 'Cairo', sans-serif;
             overflow-x: hidden;
             direction: rtl;
+        }
+        .course-page {
+            background: #fffaf0 !important;
+            color: #211a12 !important;
+        }
+        html.dark .course-page {
+            background: var(--course-ink) !important;
+            color: #f5efe4 !important;
+        }
+        .course-header {
+            background: linear-gradient(135deg, rgba(9, 8, 6, .98), rgba(44, 28, 16, .96));
+            border-bottom: 1px solid var(--course-border);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, .28);
         }
         .font-en {
             font-family: 'Inter', sans-serif;
@@ -77,15 +97,22 @@
             font-size: .95rem;
             line-height: 1.2;
         }
+        .course-brand-title span:nth-child(2) {
+            color: var(--course-gold-bright);
+        }
         .course-toolbar {
             display: grid;
             gap: .75rem;
             margin-bottom: 1.25rem;
             padding: 1rem;
-            border: 1px solid #dbe2ea;
+            border: 1px solid var(--course-border);
             border-radius: 1rem;
-            background: #fff;
+            background: #fffdf8;
             box-shadow: 0 1px 3px rgb(15 23 42 / 7%);
+        }
+        html.dark .course-toolbar {
+            background: #13100d;
+            border-color: var(--course-border);
         }
         .lesson-navigation {
             display: grid;
@@ -93,10 +120,17 @@
             align-items: center;
             gap: .75rem;
             padding-bottom: .75rem;
-            border-bottom: 1px solid #e2e8f0;
+            border-bottom: 1px solid var(--course-border);
         }
         .lesson-navigation button {
-            min-height: 40px;
+            min-height: 44px;
+            white-space: nowrap;
+            border: 1px solid var(--course-border);
+            background: linear-gradient(135deg, var(--course-brown), #17100a);
+            color: #f7f8fb;
+        }
+        .lesson-navigation button:hover {
+            border-color: var(--course-gold-bright);
         }
         .lesson-navigation button:last-child {
             justify-self: end;
@@ -112,8 +146,23 @@
         }
         .view-options > button,
         .view-options > details > summary {
-            min-height: 42px;
+            min-height: 46px;
             justify-content: center;
+            border: 1px solid var(--course-border);
+            border-radius: 14px;
+            background: var(--course-brown);
+            color: #f7f8fb;
+            line-height: 1.35;
+            text-align: center;
+        }
+        .view-options > button[aria-pressed="true"] {
+            background: linear-gradient(135deg, #b97816, var(--course-gold), var(--course-gold-bright));
+            color: #17100a;
+            border-color: var(--course-gold-bright);
+        }
+        .view-options > button:hover,
+        .view-options > details > summary:hover {
+            border-color: var(--course-gold-bright);
         }
         .advanced-tools {
             position: relative;
@@ -146,6 +195,18 @@
             break-inside: avoid;
             page-break-inside: avoid;
         }
+        #print-lesson-container {
+            display: none;
+        }
+        .print-section-title {
+            margin: 1rem 0 .75rem;
+            padding-bottom: .35rem;
+            border-bottom: 1px solid var(--course-border);
+            color: var(--course-brown);
+            font-size: 1rem;
+            break-after: avoid;
+            page-break-after: avoid;
+        }
         .objective-list {
             padding-inline: 0;
             list-style: none;
@@ -157,8 +218,18 @@
             .lesson-navigation {
                 gap: .4rem;
             }
+            .lesson-navigation button {
+                padding-inline: .5rem;
+                font-size: .75rem;
+            }
             .view-options {
                 grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .view-options > button,
+            .view-options > details > summary {
+                min-height: 48px;
+                padding: .55rem .4rem;
+                font-size: .75rem;
             }
             .course-brand-title {
                 font-size: .78rem;
@@ -257,38 +328,68 @@
                 padding: 0 !important;
                 margin: 0 !important;
             }
+            #lesson-container {
+                display: none !important;
+            }
+            #print-lesson-container {
+                display: block !important;
+                width: 100% !important;
+                max-width: none !important;
+                padding: 0 !important;
+                margin: 0 !important;
+                direction: rtl;
+            }
             #lesson-container .lesson-card,
+            #print-lesson-container .lesson-card,
             #lesson-container [class*="rounded-2xl"],
-            #lesson-container [class*="rounded-3xl"] {
+            #print-lesson-container [class*="rounded-2xl"],
+            #lesson-container [class*="rounded-3xl"],
+            #print-lesson-container [class*="rounded-3xl"] {
                 color: #111827 !important;
                 background: #fff !important;
                 border-color: #cbd5e1 !important;
                 box-shadow: none !important;
+            }
+            #lesson-container .lesson-card,
+            #print-lesson-container .lesson-card {
                 break-inside: avoid;
                 page-break-inside: avoid;
             }
-            #lesson-container .lesson-card * {
+            #lesson-container .lesson-card *,
+            #print-lesson-container .lesson-card * {
                 color: #111827 !important;
             }
-            #lesson-container .lesson-content-card {
+            #lesson-container .lesson-content-card,
+            #print-lesson-container .lesson-content-card {
                 padding: 0 !important;
                 border: 0 !important;
                 break-inside: auto !important;
                 page-break-inside: auto !important;
             }
             #lesson-container .objective-list li,
+            #print-lesson-container .objective-list li,
             #lesson-container tr,
-            #lesson-container .lesson-card {
+            #print-lesson-container tr {
                 break-inside: avoid;
                 page-break-inside: avoid;
             }
             #lesson-container .font-en,
-            #lesson-container [dir="ltr"] {
+            #lesson-container [dir="ltr"],
+            #print-lesson-container .font-en,
+            #print-lesson-container [dir="ltr"] {
                 direction: ltr !important;
                 unicode-bidi: isolate;
             }
-            #lesson-container [dir="rtl"] {
+            #lesson-container [dir="rtl"],
+            #print-lesson-container [dir="rtl"] {
                 direction: rtl !important;
+            }
+            .print-lesson-section {
+                break-inside: auto;
+                page-break-inside: auto;
+            }
+            .print-section-title {
+                color: #2c1c10 !important;
             }
             a {
                 color: inherit !important;
@@ -297,9 +398,9 @@
         }
     </style>
 </head>
-<body dir="rtl" class="bg-slate-50 text-slate-800 dark:bg-navy-950 dark:text-slate-100 transition-colors duration-300 flex flex-col h-screen overflow-hidden">
+<body dir="rtl" class="course-page bg-slate-50 text-slate-800 dark:bg-navy-950 dark:text-slate-100 transition-colors duration-300 flex flex-col h-screen overflow-hidden">
 
-    <header id="course-header" class="bg-navy-900 text-white border-b border-navy-850 shadow-lg z-30 shrink-0 no-print">
+    <header id="course-header" class="course-header text-white z-30 shrink-0 no-print">
         <div class="max-w-full mx-auto px-3 sm:px-5 py-2.5 flex items-center justify-between gap-3">
             <div class="course-brand">
                 <button id="mobile-menu-btn" onclick="toggleMobileSidebar()" class="lg:hidden p-2 rounded-lg bg-navy-850 hover:bg-slate-800 text-gold-400">
@@ -355,19 +456,19 @@
                         <button onclick="nextLesson()" class="px-3 py-2 rounded-lg bg-navy-900 text-white hover:bg-slate-700 text-sm font-bold">التالي ←</button>
                     </div>
                     <div class="view-options" aria-label="خيارات العرض">
-                        <button id="toggle-ar-btn" onclick="toggleArabic()" class="px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-emerald-600/20 border-emerald-500/40 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-600/30">
+                        <button id="toggle-ar-btn" type="button" aria-pressed="true" aria-label="تبديل الترجمة العربية" onclick="toggleArabic()" class="px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-emerald-600/20 border-emerald-500/40 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-600/30">
                             <span>ع</span><span>الترجمة: ظاهرة</span>
                         </button>
-                        <button id="toggle-phonetic-btn" onclick="togglePhonetic()" class="px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-sky-600/20 border-sky-500/40 text-sky-700 dark:text-sky-300 hover:bg-sky-600/30">
+                        <button id="toggle-phonetic-btn" type="button" aria-pressed="true" aria-label="تبديل النطق العربي" onclick="togglePhonetic()" class="px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-sky-600/20 border-sky-500/40 text-sky-700 dark:text-sky-300 hover:bg-sky-600/30">
                             <span>🗣️</span><span>النطق العربي: ظاهر</span>
                         </button>
-                        <button id="toggle-answers-btn" onclick="toggleAllAnswers()" class="px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-slate-800 border-slate-600 text-slate-200 hover:bg-slate-700">
+                        <button id="toggle-answers-btn" type="button" aria-pressed="false" aria-label="إظهار أو إخفاء الإجابات" onclick="toggleAllAnswers()" class="px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-slate-800 border-slate-600 text-slate-200 hover:bg-slate-700">
                             <span>👁️</span><span>إظهار الإجابات</span>
                         </button>
-                        <button id="focus-mode-btn" onclick="toggleFocusMode()" class="px-3 py-2 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-l from-amber-500 to-yellow-500 text-navy-950 shadow-md hover:brightness-110 transition flex items-center gap-1.5">
+                        <button id="focus-mode-btn" type="button" aria-pressed="false" onclick="toggleFocusMode()" class="px-3 py-2 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-l from-amber-500 to-yellow-500 text-navy-950 shadow-md hover:brightness-110 transition flex items-center gap-1.5">
                             <span>وضع العرض للتلميذ</span>
                         </button>
-                        <button onclick="toggleDarkMode()" title="تبديل الإضاءة (نهاري / ليلي)" class="px-3 py-2 rounded-xl bg-navy-850 hover:bg-slate-700 border border-slate-700 text-gold-400 font-bold">
+                        <button id="theme-mode-btn" type="button" aria-pressed="false" onclick="toggleDarkMode()" title="تبديل الإضاءة (نهاري / ليلي)" class="px-3 py-2 rounded-xl bg-navy-850 hover:bg-slate-700 border border-slate-700 text-gold-400 font-bold">
                             <span id="theme-icon">🌙</span><span>المظهر</span>
                         </button>
                         <details class="advanced-tools teacher-only">
@@ -384,6 +485,7 @@
                 <div id="lesson-container" class="pb-20" dir="rtl">
                 <!-- يتم حقن محتوى الدرس هنا -->
                 </div>
+                <div id="print-lesson-container" aria-label="نسخة الطباعة الكاملة للدرس"></div>
             </div>
         </main>
     </div>
@@ -961,6 +1063,17 @@
             renderCurrentLesson();
         }
 
+        function lessonTabDefinitions() {
+            return [
+                { id: 'overview', label: 'نظرة عامة', icon: '🎯' },
+                { id: 'dialogue', label: 'التمهيد والحوار', icon: '💬' },
+                { id: 'grammar', label: 'القواعد والصوتيات', icon: '📐' },
+                { id: 'vocab', label: 'المفردات', icon: '🗂️' },
+                { id: 'reading', label: 'القراءة', icon: '📖' },
+                { id: 'exercises', label: 'التمارين', icon: '✍️' }
+            ];
+        }
+
         // ==========================================
         // 6. بناء واجهة الدرس التفاعلي والتبويبات الـ 6
         // ==========================================
@@ -969,14 +1082,7 @@
             const lvlInfo = CEFR_LEVELS.find(l => l.code === lesson.level) || CEFR_LEVELS[0];
             document.getElementById('header-lesson-badge').textContent = lesson.code;
 
-            const tabs = [
-                { id: 'overview', label: 'نظرة عامة', icon: '🎯' },
-                { id: 'dialogue', label: 'التمهيد والحوار', icon: '💬' },
-                { id: 'grammar', label: 'القواعد والصوتيات', icon: '📐' },
-                { id: 'vocab', label: 'المفردات', icon: '🗂️' },
-                { id: 'reading', label: 'القراءة', icon: '📖' },
-                { id: 'exercises', label: 'التمارين', icon: '✍️' }
-            ];
+            const tabs = lessonTabDefinitions();
 
             let tabContentHtml = '';
 
@@ -985,7 +1091,7 @@
                 tabContentHtml = `
                     <div class="space-y-6 animate-fadeIn">
                         <!-- ملاحظة الأستاذ (تختفي تلقائياً في وضع العرض للتلميذ) -->
-                        <div class="teacher-only bg-amber-50 dark:bg-amber-950/30 border-r-4 border-amber-500 p-4 rounded-2xl shadow-sm">
+                        <div class="lesson-card teacher-only bg-amber-50 dark:bg-amber-950/30 border-r-4 border-amber-500 p-4 rounded-2xl shadow-sm">
                             <div class="flex items-center gap-2 text-amber-800 dark:text-gold-400 font-bold text-sm mb-1">
                                 <span>👨‍🏫 ملاحظة خاصة بالأستاذ (تُخفى تلقائياً عند تفعيل وضع العرض للتلميذ):</span>
                             </div>
@@ -993,7 +1099,7 @@
                         </div>
 
                         <!-- أهداف الدرس -->
-                        <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 shadow-sm">
+                        <div class="lesson-card bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 shadow-sm">
                             <h3 class="text-lg font-bold text-navy-900 dark:text-gold-400 mb-4 flex items-center gap-2">
                                 <span>🎯</span>
                                 <span>أهداف الدرس التعليمية (Learning Objectives)</span>
@@ -1009,7 +1115,7 @@
                         </div>
 
                         <!-- بطاقة المستوى -->
-                        <div class="bg-gradient-to-l from-navy-900 to-navy-850 text-white rounded-2xl p-5 flex flex-wrap items-center justify-between gap-4 border border-slate-700">
+                        <div class="lesson-card bg-gradient-to-l from-navy-900 to-navy-850 text-white rounded-2xl p-5 flex flex-wrap items-center justify-between gap-4 border border-slate-700">
                             <div>
                                 <span class="text-xs text-gold-400 font-bold">إطار الكفاءة اللغوية للمستوى <bdi dir="ltr" class="font-en">${lvlInfo.code}</bdi> (${lvlInfo.nameAr})</span>
                                 <p class="text-sm text-slate-200 mt-1">${lvlInfo.goalAr}</p>
@@ -1027,7 +1133,7 @@
                 tabContentHtml = `
                     <div class="space-y-6">
                         <!-- سؤال التمهيد (Warm-up) -->
-                        <div class="bg-sky-50 dark:bg-sky-950/30 border border-sky-200 dark:border-sky-800/60 rounded-2xl p-5">
+                        <div class="lesson-card bg-sky-50 dark:bg-sky-950/30 border border-sky-200 dark:border-sky-800/60 rounded-2xl p-5">
                             <div class="flex items-center justify-between mb-2">
                                 <span class="text-xs font-bold uppercase tracking-wider text-sky-700 dark:text-sky-400">🔥 سؤال التمهيد والتنشيط (Warm-Up)</span>
                                 <button onclick="speakText('${escapeQuotes(lesson.warmup_en)}')" class="px-3 py-1 rounded-lg bg-sky-600 text-white text-xs font-bold hover:bg-sky-500 flex items-center gap-1">
@@ -1050,7 +1156,7 @@
                                     const isTeacher = line.speaker.toLowerCase() === 'teacher';
                                     return `
                                         <div class="flex flex-col ${isTeacher ? 'items-start' : 'items-end'}">
-                                            <div class="max-w-2xl w-full rounded-2xl p-4 border transition hover:shadow-md ${isTeacher ? 'bg-slate-50 dark:bg-navy-850 border-slate-200 dark:border-slate-700 rounded-tr-none' : 'bg-amber-50/70 dark:bg-amber-950/25 border-amber-200 dark:border-amber-800/50 rounded-tl-none'}">
+                                            <div class="lesson-card max-w-2xl w-full rounded-2xl p-4 border transition hover:shadow-md ${isTeacher ? 'bg-slate-50 dark:bg-navy-850 border-slate-200 dark:border-slate-700 rounded-tr-none' : 'bg-amber-50/70 dark:bg-amber-950/25 border-amber-200 dark:border-amber-800/50 rounded-tl-none'}">
                                                 <div class="flex items-center justify-between mb-1.5">
                                                     <span class="text-xs font-bold px-2.5 py-0.5 rounded-full ${isTeacher ? 'bg-navy-900 text-gold-400' : 'bg-amber-500 text-navy-950'}">
                                                         ${isTeacher ? '👨‍🏫 الأستاذ (Teacher)' : '🎓 المتعلم (Learner)'}
@@ -1123,7 +1229,7 @@
                         </div>
 
                         <!-- بطاقة الصوتيات (Phonics & Pronunciation) -->
-                        <div class="bg-purple-50 dark:bg-purple-950/30 border border-purple-200 dark:border-purple-800/60 rounded-2xl p-5">
+                        <div class="lesson-card bg-purple-50 dark:bg-purple-950/30 border border-purple-200 dark:border-purple-800/60 rounded-2xl p-5">
                             <h4 class="font-bold text-purple-900 dark:text-purple-300 flex items-center gap-2 mb-2">
                                 <span>🎙️</span>
                                 <span>ملاحظة الصوتيات والنطق السليم (Phonics & Pronunciation)</span>
@@ -1146,7 +1252,7 @@
                         </div>
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                             ${lesson.vocabulary.map(v => `
-                                <div class="bg-white dark:bg-navy-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 shadow-sm hover:border-amber-400 transition flex flex-col justify-between group">
+                                <div class="lesson-card bg-white dark:bg-navy-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 shadow-sm hover:border-amber-400 transition flex flex-col justify-between group">
                                     <div>
                                         <div class="flex items-center justify-between gap-2 mb-2">
                                             <h4 onclick="speakText('${escapeQuotes(v.word)}')" class="font-en text-2xl font-extrabold text-navy-900 dark:text-white cursor-pointer group-hover:text-amber-600 dark:group-hover:text-gold-400 transition">
@@ -1198,12 +1304,12 @@
                                 </div>
                             </div>
 
-                            <p class="font-en text-lg sm:text-xl leading-loose text-slate-800 dark:text-slate-100 bg-slate-50/80 dark:bg-navy-850/60 p-5 rounded-2xl border border-slate-200/60 dark:border-slate-700/60 focus-scale-text">
+                            <p class="lesson-card font-en text-lg sm:text-xl leading-loose text-slate-800 dark:text-slate-100 bg-slate-50/80 dark:bg-navy-850/60 p-5 rounded-2xl border border-slate-200/60 dark:border-slate-700/60 focus-scale-text">
                                 ${lesson.reading.passage_en}
                             </p>
 
                             ${showArabic ? `
-                                <div class="p-4 rounded-xl bg-emerald-50/60 dark:bg-emerald-950/20 border border-emerald-200/60 dark:border-emerald-800/40">
+                                <div class="lesson-card p-4 rounded-xl bg-emerald-50/60 dark:bg-emerald-950/20 border border-emerald-200/60 dark:border-emerald-800/40">
                                     <span class="text-xs font-bold text-emerald-700 dark:text-emerald-400 block mb-1">الترجمة العربية للنص:</span>
                                     <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">${lesson.reading.passage_ar}</p>
                                 </div>
@@ -1218,7 +1324,7 @@
                                     const qKey = `read-${lesson.id}-${idx}`;
                                     const isRevealed = revealAllAnswers || userAnswers[qKey];
                                     return `
-                                        <div class="p-4 rounded-xl bg-slate-50 dark:bg-navy-850 border border-slate-200 dark:border-slate-700">
+                                        <div class="lesson-card p-4 rounded-xl bg-slate-50 dark:bg-navy-850 border border-slate-200 dark:border-slate-700">
                                             <div class="flex items-start justify-between gap-3">
                                                 <div>
                                                     <p class="font-en font-bold text-base sm:text-lg text-navy-900 dark:text-white focus-scale-text">${idx + 1}. ${q.q_en}</p>
@@ -1265,7 +1371,7 @@
                                     const showResult = revealAllAnswers || selectedOpt !== undefined;
 
                                     return `
-                                        <div class="p-5 rounded-2xl bg-slate-50 dark:bg-navy-850 border border-slate-200 dark:border-slate-700 space-y-3">
+                                        <div class="lesson-card p-5 rounded-2xl bg-slate-50 dark:bg-navy-850 border border-slate-200 dark:border-slate-700 space-y-3">
                                             <div class="flex items-start justify-between gap-2">
                                                 <div>
                                                     <span class="inline-block px-2 py-0.5 rounded bg-navy-900 text-gold-400 font-en text-xs font-bold mb-1">Exercise ${idx + 1}</span>
@@ -1316,7 +1422,7 @@
                         </div>
 
                         <!-- قسم الواجب المنزلي (Homework) -->
-                        <div class="bg-gradient-to-l from-navy-900 to-navy-850 text-white rounded-2xl p-6 border border-gold-400/40 shadow-lg">
+                        <div class="lesson-card bg-gradient-to-l from-navy-900 to-navy-850 text-white rounded-2xl p-6 border border-gold-400/40 shadow-lg">
                             <div class="flex items-center gap-2.5 text-gold-400 font-bold text-lg mb-2">
                                 <span>🏠</span>
                                 <span>الواجب المنزلي والتطبيق العملي (Homework Assignment)</span>
@@ -1330,7 +1436,7 @@
             // تجميع رأس الدرس والتبويبات مع المحتوى
             document.getElementById('lesson-container').innerHTML = `
                 <!-- بطاقة عنوان الدرس -->
-                <section class="lesson-card bg-white dark:bg-navy-900 rounded-3xl p-5 sm:p-7 border border-slate-200 dark:border-slate-800 shadow-sm mb-6" aria-label="رأس الدرس" dir="rtl">
+                <section class="lesson-heading-card lesson-card bg-white dark:bg-navy-900 rounded-3xl p-5 sm:p-7 border border-slate-200 dark:border-slate-800 shadow-sm mb-6" aria-label="رأس الدرس" dir="rtl">
                     <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
                         <div class="flex items-center gap-2">
                             <span class="px-3 py-1 rounded-xl text-white font-en font-extrabold text-sm ${lvlInfo.color}" dir="ltr">${lesson.code}</span>
@@ -1368,6 +1474,44 @@
             `;
         }
 
+        function preparePrintableLesson() {
+            const printContainer = document.getElementById('print-lesson-container');
+            const originalTab = currentTab;
+            let headingHtml = '';
+            const sectionHtml = [];
+
+            try {
+                lessonTabDefinitions().forEach(tab => {
+                    currentTab = tab.id;
+                    renderCurrentLesson();
+
+                    const lessonContainer = document.getElementById('lesson-container');
+                    const heading = lessonContainer.querySelector('.lesson-heading-card');
+                    const content = lessonContainer.querySelector('.lesson-content-card');
+                    if (!heading || !content) {
+                        throw new Error('Unable to build the complete printable lesson.');
+                    }
+
+                    if (!headingHtml) headingHtml = heading.outerHTML;
+                    sectionHtml.push(`
+                        <section class="print-lesson-section" dir="rtl">
+                            <h2 class="print-section-title">${tab.icon} ${tab.label}</h2>
+                            ${content.outerHTML}
+                        </section>
+                    `);
+                });
+            } finally {
+                currentTab = originalTab;
+                renderCurrentLesson();
+            }
+
+            printContainer.innerHTML = headingHtml + sectionHtml.join('');
+        }
+
+        function clearPrintableLesson() {
+            document.getElementById('print-lesson-container').innerHTML = '';
+        }
+
         // ==========================================
         // 7. دوال التفاعل وأزرار التحكم السريع
         // ==========================================
@@ -1396,24 +1540,26 @@
 
         function updateAnswersButtonUI() {
             const btn = document.getElementById('toggle-answers-btn');
+            btn.setAttribute('aria-pressed', String(revealAllAnswers));
             if (revealAllAnswers) {
                 btn.className = "px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-amber-500/20 border-amber-500 text-gold-400";
-                btn.innerHTML = `<span>🙈</span><span class="hidden md:inline">إخفاء الإجابات</span>`;
+                btn.innerHTML = `<span>🙈</span><span>إخفاء الإجابات</span>`;
             } else {
                 btn.className = "px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-slate-800 border-slate-600 text-slate-200 hover:bg-slate-700";
-                btn.innerHTML = `<span>👁️</span><span class="hidden md:inline">إظهار الإجابات</span>`;
+                btn.innerHTML = `<span>👁️</span><span>إظهار الإجابات</span>`;
             }
         }
 
         function toggleArabic() {
             showArabic = !showArabic;
             const btn = document.getElementById('toggle-ar-btn');
+            btn.setAttribute('aria-pressed', String(showArabic));
             if (showArabic) {
                 btn.className = "px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-emerald-600/20 border-emerald-500/40 text-emerald-300 hover:bg-emerald-600/30";
-                btn.innerHTML = `<span>ع</span><span class="hidden md:inline">الترجمة: ظاهرة</span>`;
+                btn.innerHTML = `<span>ع</span><span>الترجمة: ظاهرة</span>`;
             } else {
                 btn.className = "px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-slate-800 border-slate-600 text-slate-400 hover:bg-slate-700";
-                btn.innerHTML = `<span>ع</span><span class="hidden md:inline">الترجمة: مخفية</span>`;
+                btn.innerHTML = `<span>ع</span><span>الترجمة: مخفية</span>`;
             }
             renderCurrentLesson();
             showToast(showArabic ? "تم إظهار الترجمة العربية" : "تم إخفاء الترجمة لاختبار فهم التلميذ", "🌐");
@@ -1422,12 +1568,13 @@
         function togglePhonetic() {
             showPhonetic = !showPhonetic;
             const btn = document.getElementById('toggle-phonetic-btn');
+            btn.setAttribute('aria-pressed', String(showPhonetic));
             if (showPhonetic) {
                 btn.className = "px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-sky-600/20 border-sky-500/40 text-sky-300 hover:bg-sky-600/30";
-                btn.innerHTML = `<span>🗣️</span><span class="hidden md:inline">النطق العربي: ظاهر</span>`;
+                btn.innerHTML = `<span>🗣️</span><span>النطق العربي: ظاهر</span>`;
             } else {
                 btn.className = "px-2.5 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-slate-800 border-slate-600 text-slate-400 hover:bg-slate-700";
-                btn.innerHTML = `<span>🗣️</span><span class="hidden md:inline">النطق العربي: مخفي</span>`;
+                btn.innerHTML = `<span>🗣️</span><span>النطق العربي: مخفي</span>`;
             }
             renderCurrentLesson();
         }
@@ -1436,6 +1583,7 @@
             isFocusMode = !isFocusMode;
             document.body.classList.toggle('focus-mode', isFocusMode);
             const btn = document.getElementById('focus-mode-btn');
+            btn.setAttribute('aria-pressed', String(isFocusMode));
             if (isFocusMode) {
                 btn.innerHTML = `<span>🔙</span><span>إنهاء وضع العرض</span>`;
                 btn.className = "px-3 py-2 rounded-xl text-xs sm:text-sm font-bold bg-rose-600 text-white shadow-md hover:bg-rose-500 transition flex items-center gap-1.5";
@@ -1450,6 +1598,7 @@
         function toggleDarkMode() {
             const isDark = document.documentElement.classList.toggle('dark');
             document.getElementById('theme-icon').textContent = isDark ? '☀️' : '🌙';
+            document.getElementById('theme-mode-btn').setAttribute('aria-pressed', String(isDark));
             showToast(isDark ? "تم تفعيل الوضع الليلي المريح للعين" : "تم تفعيل الوضع النهاري الناصع", isDark ? "🌙" : "☀️");
         }
 
@@ -1505,6 +1654,8 @@
         }
 
         // تشغيل التطبيق عند التحميل
+        window.addEventListener('beforeprint', preparePrintableLesson);
+        window.addEventListener('afterprint', clearPrintableLesson);
         window.addEventListener('DOMContentLoaded', initApp);
     </script>
 </body>
