@@ -78,6 +78,14 @@ class StudentProfile(db.Model):
 
     # Example: primary_1 / primary_2 / middle_1 / secondary_3 / bem / bac
     grade = db.Column(db.String(50), nullable=False)
+    enrollment_track = db.Column(
+        db.String(30),
+        default="school_year",
+        server_default=db.text("'school_year'"),
+        nullable=False,
+    )
+    school_year = db.Column(db.String(50), nullable=True, index=True)
+    english_level = db.Column(db.String(2), nullable=True)
     # Secondary stream id (nullable for primary/middle).
     stream_id = db.Column(db.String(100), nullable=True)
 
@@ -463,6 +471,49 @@ class BoardItem(db.Model):
     is_active = db.Column(db.Boolean, default=True, nullable=False)
     expires_at = db.Column(db.DateTime, nullable=True)
     created_at = db.Column(db.DateTime, default=datetime.utcnow, nullable=False)
+
+
+class ScheduleSlot(db.Model):
+    __tablename__ = "schedule_slot"
+    __table_args__ = (
+        db.CheckConstraint("day_of_week >= 0 AND day_of_week <= 6", name="ck_schedule_slot_day"),
+        db.CheckConstraint("lesson_type IN ('group', 'individual')", name="ck_schedule_slot_type"),
+        db.CheckConstraint(
+            "(lesson_type = 'group' AND school_year IS NOT NULL AND student_names IS NULL) OR "
+            "(lesson_type = 'individual' AND school_year IS NULL AND student_names IS NOT NULL)",
+            name="ck_schedule_slot_audience",
+        ),
+    )
+
+    id = db.Column(db.Integer, primary_key=True)
+    slot_key = db.Column(db.String(80), unique=True, nullable=False)
+    day_of_week = db.Column(db.Integer, nullable=False, index=True)
+    start_time = db.Column(db.String(5), nullable=False)
+    lesson_type = db.Column(db.String(20), nullable=False, index=True)
+    school_year = db.Column(db.String(50), nullable=True, index=True)
+    student_names = db.Column(db.String(300), nullable=True)
+    # Explicit binding for individual lessons. Null for group lessons and for
+    # legacy rows that are still resolved by name matching.
+    student_profile_id = db.Column(
+        db.Integer,
+        db.ForeignKey(
+            "student_profile.id",
+            ondelete="SET NULL",
+            name="fk_schedule_slot_student_profile",
+        ),
+        nullable=True,
+        index=True,
+    )
+    notes = db.Column(db.Text, nullable=True)
+    is_active = db.Column(db.Boolean, default=True, nullable=False, index=True)
+    created_at = db.Column(db.DateTime, default=datetime.utcnow, nullable=False)
+
+    student = db.relationship(
+        "StudentProfile",
+        foreign_keys=[student_profile_id],
+        backref="schedule_slots",
+    )
+
 
 # ============================================================
 # Educational content tree (TeacherAT v2)

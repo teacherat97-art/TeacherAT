@@ -1,0 +1,95 @@
+{% extends "base.html" %}
+{% set title = "إدارة مواعيد الحصص" %}
+{% block content %}
+<section class="page-hero"><div><h1>إدارة مواعيد الحصص</h1><p>أضف مواعيد الدروس الجماعية والفردية أو حدّثها وأوقف عرضها عند الحاجة.</p></div></section>
+<section class="section ta-schedule-admin">
+  {% if error %}<p class="error-message" role="alert">{{ error }}</p>{% endif %}
+  <div class="panel">
+    <h2>إضافة موعد</h2>
+    <form method="POST" class="ta-schedule-admin-form">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <input type="hidden" name="action" value="create">
+      <label>اليوم
+        <select class="text-answer" name="day_of_week" required>
+          {% for day in schedule_days %}<option value="{{ loop.index0 }}">{{ day }}</option>{% endfor %}
+        </select>
+      </label>
+      <label>الوقت
+        <input class="text-answer" type="time" name="start_time" required>
+      </label>
+      <label>النوع
+        <select class="text-answer" name="lesson_type" required>
+          <option value="group">جماعي</option><option value="individual">فردي</option>
+        </select>
+      </label>
+      <label>السنة (للجماعي)
+        <select class="text-answer" name="school_year">
+          <option value="">اختر السنة</option>
+          {% for grade, label in schedule_grades %}<option value="{{ grade }}">{{ label }} ({{ grade }})</option>{% endfor %}
+        </select>
+      </label>
+      <label>التلميذ المسجل (للفردي)
+        <select class="text-answer" name="student_profile_id">
+          <option value="">بدون ربط</option>
+          {% for student in students %}<option value="{{ student.id }}">{{ student.full_name }}</option>{% endfor %}
+        </select>
+      </label>
+      <label>اسم أو أسماء التلاميذ (للفردي)
+        <input class="text-answer" name="student_names" maxlength="300" placeholder="افصل الأسماء بفاصلة">
+      </label>
+      <label>ملاحظات
+        <textarea class="text-answer" name="notes" rows="2" maxlength="1000"></textarea>
+      </label>
+      <label class="ta-schedule-active"><input type="checkbox" name="is_active" checked> موعد معروض</label>
+      <button class="btn primary" type="submit">إضافة الموعد</button>
+    </form>
+  </div>
+
+  <h2>المواعيد الحالية</h2>
+  {% for slot in slots %}
+  <article class="panel ta-schedule-admin-slot">
+    <form method="POST" class="ta-schedule-admin-form">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <input type="hidden" name="action" value="update">
+      <input type="hidden" name="slot_id" value="{{ slot.id }}">
+      <label>اليوم
+        <select class="text-answer" name="day_of_week" required>
+          {% for day in schedule_days %}<option value="{{ loop.index0 }}" {% if slot.day_of_week == loop.index0 %}selected{% endif %}>{{ day }}</option>{% endfor %}
+        </select>
+      </label>
+      <label>الوقت
+        <input class="text-answer" type="time" name="start_time" value="{{ slot.start_time }}" required>
+      </label>
+      <label>النوع
+        <select class="text-answer" name="lesson_type" required>
+          <option value="group" {% if slot.lesson_type == "group" %}selected{% endif %}>جماعي</option>
+          <option value="individual" {% if slot.lesson_type == "individual" %}selected{% endif %}>فردي</option>
+        </select>
+      </label>
+      <label>السنة (للجماعي)
+        <select class="text-answer" name="school_year">
+          <option value="">اختر السنة</option>
+          {% for grade, label in schedule_grades %}<option value="{{ grade }}" {% if slot.school_year == grade %}selected{% endif %}>{{ label }} ({{ grade }})</option>{% endfor %}
+        </select>
+      </label>
+      <label>التلميذ المسجل (للفردي)
+        <select class="text-answer" name="student_profile_id">
+          <option value="">بدون ربط</option>
+          {% for student in students %}<option value="{{ student.id }}" {% if slot.student_profile_id == student.id %}selected{% endif %}>{{ student.full_name }}</option>{% endfor %}
+        </select>
+      </label>
+      <label>أسماء التلاميذ (للفردي)
+        <input class="text-answer" name="student_names" maxlength="300" value="{{ slot.student_names or '' }}">
+      </label>
+      <label>ملاحظات
+        <textarea class="text-answer" name="notes" rows="2" maxlength="1000">{{ slot.notes or '' }}</textarea>
+      </label>
+      <label class="ta-schedule-active"><input type="checkbox" name="is_active" {% if slot.is_active %}checked{% endif %}> موعد معروض</label>
+      <button class="btn primary" type="submit">حفظ التعديل</button>
+    </form>
+  </article>
+  {% else %}
+  <div class="panel"><p>لا توجد مواعيد مسجلة.</p></div>
+  {% endfor %}
+</section>
+{% endblock %}

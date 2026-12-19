@@ -536,6 +536,66 @@ label{display:block;margin:12px 0 7px;color:#ede6db;font-weight:800}
 .ta-student-dashboard-card .ta-eyebrow{margin-bottom:5px}
 .ta-student-dashboard-card h2{margin:7px 0 8px}
 .ta-student-dashboard-card p{color:#e6ded2}
+.ta-registration-panel{max-width:760px;margin-inline:auto}
+.ta-registration-tracks,.ta-registration-fields{min-width:0;margin:20px 0;padding:18px;border:1px solid rgba(242,207,106,.35);border-radius:18px;background:#1a1510}
+.ta-registration-tracks legend{padding:0 8px;color:#f2cf6a;font-weight:900}
+.ta-registration-track-option{display:flex;align-items:flex-start;gap:12px;margin:8px 0;padding:14px;border:1px solid rgba(242,207,106,.2);border-radius:14px;background:#241b13;cursor:pointer}
+.ta-registration-track-option input{margin-top:5px;accent-color:#f2cf6a}
+.ta-registration-track-option strong,.ta-registration-track-option small{display:block}
+.ta-registration-track-option small,.ta-registration-help{margin-top:4px;color:#e6ded2}
+.ta-registration-fields:disabled{display:none}
+.ta-registration-fields label{display:block;margin-bottom:8px;color:#fff7e8;font-weight:800}
+.ta-registration-fields select,.ta-registration-panel input.text-answer{margin-bottom:14px}
+/* TeacherAT weekly timetable — solid surfaces, high contrast, RTL first */
+.ta-schedule-panel{border-color:rgba(242,207,106,.55);background:linear-gradient(150deg,#2a1d12,#14110d);color:#fff7e8;backdrop-filter:none}
+.ta-schedule-panel:before{display:none}
+.ta-schedule-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:18px;flex-wrap:wrap}
+.ta-schedule-heading h2{margin:5px 0 0;color:#fff7e8;font-size:clamp(1.35rem,3vw,2rem)}
+.ta-schedule-subtitle{margin:8px 0 0;max-width:52ch;color:#f2e9da;font-size:.95rem;line-height:1.8}
+.ta-schedule-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.ta-schedule-count{display:inline-flex;align-items:center;padding:5px 11px;border:1px solid rgba(242,207,106,.42);border-radius:999px;background:#211a13;color:#ffeec2;font-size:.82rem;font-weight:900}
+.ta-schedule-list{display:grid;gap:18px}
+.ta-schedule-day{display:grid;gap:10px;padding-top:14px;border-top:1px solid rgba(242,207,106,.18)}
+.ta-schedule-day:first-child{padding-top:0;border-top:0}
+.ta-schedule-day-label{display:flex;align-items:center;gap:10px;margin:0;color:#f2cf6a;font-size:1rem;font-weight:900;letter-spacing:.01em}
+.ta-schedule-day-label:before{content:"";flex:0 0 auto;width:10px;height:10px;border-radius:3px;background:#f2cf6a;box-shadow:0 0 0 4px rgba(242,207,106,.14)}
+.ta-schedule-row{display:grid;grid-template-columns:minmax(92px,auto) minmax(0,1fr);gap:16px;align-items:center;padding:14px 16px;border:1px solid rgba(242,207,106,.30);border-radius:14px;background:#241d16;color:#fff7e8;transition:border-color .2s ease,background .2s ease}
+.ta-schedule-row:hover,.ta-schedule-row:focus-within{border-color:rgba(242,207,106,.62);background:#2c2318}
+.ta-schedule-time{display:flex;align-items:center;justify-content:center;padding-inline-end:16px;border-inline-end:1px solid rgba(242,207,106,.26)}
+.ta-schedule-time strong{color:#ffe9a8;font-size:1.06rem;font-weight:900;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.ta-schedule-details{display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:#fff7e8}
+.ta-schedule-details strong{color:#ffffff}
+.ta-schedule-details small{flex-basis:100%;color:#f0e8db;line-height:1.7}
+.ta-schedule-badge{display:inline-flex;align-items:center;gap:4px;width:max-content;padding:5px 11px;border:1px solid;border-radius:999px;font-size:.82rem;font-weight:900;line-height:1.6}
+.ta-schedule-group{border-color:#2f9c63;background:#0f4a2c;color:#d9ffe9}
+.ta-schedule-individual{border-color:#4a86dd;background:#14375f;color:#e6f0ff}
+.ta-schedule-track{border-color:#d8b25a;background:#3a2a12;color:#ffeec2}
+.ta-schedule-empty{margin:0;padding:16px;border:1px solid rgba(242,207,106,.28);border-radius:14px;background:#241d16;color:#fff7e8;line-height:1.9}
+.ta-link-suggest{margin:14px 0 0;padding:16px;border:1px solid rgba(242,207,106,.32);border-radius:16px;background:#241d16;color:#fff7e8}
+.ta-link-suggest-title{margin:0 0 12px;color:#f2cf6a;font-size:.95rem;font-weight:900}
+.ta-link-suggest-list{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.ta-link-suggest-item{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 12px;border:1px solid rgba(242,207,106,.24);border-radius:12px;background:#1c1710}
+.ta-link-suggest-item strong{color:#ffe9a8;font-variant-numeric:tabular-nums}
+.ta-link-suggest-name{color:#f0e8db;font-size:.9rem}
+.ta-link-suggest-warn{flex:1 1 220px;color:#ffd7a8;font-size:.85rem;font-weight:800}
+.ta-link-suggest-form{margin:0;margin-inline-start:auto}
+@media print{
+  .ta-schedule-panel{background:#fff!important;border:1px solid #8a8a8a!important;box-shadow:none!important;color:#111!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .ta-schedule-panel h2,.ta-schedule-panel .ta-schedule-subtitle,.ta-schedule-panel .ta-schedule-day-label,.ta-schedule-panel .ta-schedule-details strong,.ta-schedule-panel .ta-schedule-empty{color:#111!important}
+  .ta-schedule-panel .ta-schedule-count{border-color:#555!important;background:#fff!important;color:#111!important}
+  .ta-schedule-panel .ta-schedule-day{border-top-color:#bbb!important;padding-top:10px}
+  .ta-schedule-panel .ta-schedule-day-label:before{background:#111!important;box-shadow:none!important}
+  .ta-schedule-panel .ta-schedule-list{display:block}
+  .ta-schedule-panel .ta-schedule-row{border:1px solid #bbb!important;background:#fff!important;break-inside:avoid;page-break-inside:avoid;margin-bottom:6px}
+  .ta-schedule-panel .ta-schedule-time{border-inline-end-color:#bbb!important}
+  .ta-schedule-panel .ta-schedule-time strong,.ta-schedule-panel .ta-schedule-details small{color:#111!important}
+  .ta-schedule-panel .ta-schedule-badge{border:1px solid #555!important;background:#fff!important;color:#111!important}
+}
+.ta-schedule-admin-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:end}
+.ta-schedule-admin-form label{display:grid;gap:6px;color:#fff7e8;font-weight:800}
+.ta-schedule-admin-form .ta-schedule-active{display:flex;align-items:center;gap:8px}
+.ta-schedule-admin-form input[type=checkbox]{accent-color:#f2cf6a}
+.ta-schedule-admin-slot{border-color:rgba(242,207,106,.3)}
 
 @media (max-width:1180px){
   .ta-release-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -556,6 +616,15 @@ label{display:block;margin:12px 0 7px;color:#ede6db;font-weight:800}
   .ta-home-level-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:640px){
+  .ta-schedule-heading{align-items:flex-start;flex-direction:column}
+  .ta-schedule-meta{width:100%}
+  .ta-schedule-row{grid-template-columns:1fr;gap:10px}
+  .ta-schedule-time{justify-content:flex-start;padding-inline-end:0;padding-bottom:8px;border-inline-end:0;border-bottom:1px dashed rgba(242,207,106,.26)}
+  .ta-schedule-admin-form{grid-template-columns:1fr}
+  .ta-link-suggest-item{align-items:flex-start}
+  .ta-link-suggest-warn{flex-basis:100%}
+  .ta-link-suggest-form{width:100%;margin-inline-start:0}
+  .ta-link-suggest-form .btn{width:100%}
   .ta-hero,.ta-section,.ta-anchor-index,.ta-final-cta{width:min(100% - 36px,720px)}
   .ta-hero{padding-top:34px;gap:28px}
   .ta-hero h1{font-size:clamp(2.55rem,13vw,4rem)}

@@ -54,9 +54,11 @@
             <a href="{{ url_for('admin_payments') }}">المالية</a>
             <a href="{{ url_for('admin_teachers') }}">طلبات الأساتذة</a>
             <a href="{{ url_for('admin_interactive_board') }}">إدارة اللوحة التفاعلية</a>
+            <a href="{{ url_for('admin_schedules') }}">مواعيد الحصص</a>
             <a href="{{ url_for('admin_system_status') }}">حالة النظام</a>
             {% elif current_user.role == "teacher" %}
             <a href="{{ url_for('teacher_dashboard') }}">لوحة الأستاذ</a>
+            <a href="{{ url_for('admin_schedules') }}">مواعيد الحصص</a>
             {% elif current_user.role == "student" %}
             <a href="{{ url_for('student_dashboard') }}">لوحة التلميذ</a>
             {% endif %}

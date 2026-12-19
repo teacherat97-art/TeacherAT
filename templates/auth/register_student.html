@@ -1,28 +1,104 @@
 {% extends "base.html" %}
+{% set title = "تسجيل تلميذ جديد" %}
+{% set chosen_track = selected_track or "school_year" %}
+{% set chosen_grade = selected_grade or "primary_1" %}
 {% block content %}
-<section class="page-hero"><div><h1>تسجيل تلميذ جديد</h1><p>اختر السنة الدراسية فقط. BEM تابعة للرابعة متوسط، وBAC تابعة للثالثة ثانوي.</p></div></section>
-<section class="section"><div class="panel" style="max-width:760px;margin:auto;">
-{% if error %}<p class="error-message">{{ error }}</p>{% endif %}
+<section class="page-hero"><div><h1>تسجيل تلميذ جديد</h1><p>اختر المسار المناسب؛ يمكن تعلم الإنجليزية بالمستويات دون تحديد سنة دراسية.</p></div></section>
+<section class="section"><div class="panel ta-registration-panel">
+{% if error %}<p class="error-message" role="alert">{{ error }}</p>{% endif %}
 <form method="POST">
-<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
-<label>الاسم الكامل</label><input type="text" name="full_name" class="text-answer" required><br><br>
-<label>السنة الدراسية</label>
-<select name="grade" class="text-answer" required>
-  <optgroup label="الابتدائي">
-    <option value="primary_1">الأولى ابتدائي</option><option value="primary_2">الثانية ابتدائي</option><option value="primary_3">الثالثة ابتدائي</option><option value="primary_4">الرابعة ابتدائي</option><option value="primary_5">الخامسة ابتدائي</option>
-  </optgroup>
-  <optgroup label="المتوسط">
-    <option value="middle_1">الأولى متوسط</option><option value="middle_2">الثانية متوسط</option><option value="middle_3">الثالثة متوسط</option><option value="middle_4">الرابعة متوسط - شهادة التعليم المتوسط BEM</option>
-  </optgroup>
-  <optgroup label="الثانوي">
-    <option value="secondary_1_science_tech">1 ثانوي - علوم وتكنولوجيا</option><option value="secondary_1_letters">1 ثانوي - آداب</option>
-    <option value="secondary_2_experimental_science">2 ثانوي - علوم تجريبية</option><option value="secondary_2_mathematics">2 ثانوي - رياضيات</option><option value="secondary_2_technical_math">2 ثانوي - تقني رياضي</option><option value="secondary_2_management_economy">2 ثانوي - تسيير واقتصاد</option><option value="secondary_2_letters_philosophy">2 ثانوي - آداب وفلسفة</option><option value="secondary_2_foreign_languages">2 ثانوي - لغات أجنبية</option>
-    <option value="secondary_3_experimental_science">3 ثانوي - علوم تجريبية / بكالوريا</option><option value="secondary_3_mathematics">3 ثانوي - رياضيات / بكالوريا</option><option value="secondary_3_technical_math">3 ثانوي - تقني رياضي / بكالوريا</option><option value="secondary_3_management_economy">3 ثانوي - تسيير واقتصاد / بكالوريا</option><option value="secondary_3_letters_philosophy">3 ثانوي - آداب وفلسفة / بكالوريا</option><option value="secondary_3_foreign_languages">3 ثانوي - لغات أجنبية / بكالوريا</option>
-  </optgroup>
-</select><br><br>
-<label>اسم ولي الأمر</label><input type="text" name="parent_name" class="text-answer" required><br><br>
-<label>البريد الإلكتروني</label><input type="email" name="email" class="text-answer" autocomplete="email" required><p style="margin-top:6px;color:#ccc;">يُستخدم لتسجيل الدخول واسترجاع كلمة المرور.</p><br>
-<label>رقم هاتف ولي الأمر (اختياري)</label><input type="tel" name="parent_phone" class="text-answer" autocomplete="tel"><br><br>
-<label>كلمة المرور</label><input type="password" name="password" class="text-answer" required><br><br>
-<button type="submit" class="btn primary">إنشاء الحساب</button>
-</form></div></section>{% endblock %}
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  <label for="student-full-name">الاسم الكامل</label>
+  <input id="student-full-name" type="text" name="full_name" class="text-answer" autocomplete="name" required>
+
+  <fieldset class="ta-registration-tracks">
+    <legend>مسار التسجيل</legend>
+    <label class="ta-registration-track-option">
+      <input type="radio" name="enrollment_track" value="school_year" {% if chosen_track == "school_year" %}checked{% endif %}>
+      <span><strong>مسار السنوات الدراسية</strong><small>اختر المستوى الدراسي الحالي.</small></span>
+    </label>
+    <label class="ta-registration-track-option">
+      <input type="radio" name="enrollment_track" value="english_levels" {% if chosen_track == "english_levels" %}checked{% endif %}>
+      <span><strong>تعلّم اللغة الإنجليزية بالمستويات</strong><small>مسار مستقل لا يحتاج إلى سنة دراسية.</small></span>
+    </label>
+  </fieldset>
+
+  <fieldset id="school-year-fields" class="ta-registration-fields">
+    <label for="student-grade">السنة الدراسية</label>
+    <select id="student-grade" name="grade" class="text-answer">
+      <optgroup label="الابتدائي">
+        <option value="primary_1" {% if chosen_grade == "primary_1" %}selected{% endif %}>الأولى ابتدائي</option>
+        <option value="primary_2" {% if chosen_grade == "primary_2" %}selected{% endif %}>الثانية ابتدائي</option>
+        <option value="primary_3" {% if chosen_grade == "primary_3" %}selected{% endif %}>الثالثة ابتدائي</option>
+        <option value="primary_4" {% if chosen_grade == "primary_4" %}selected{% endif %}>الرابعة ابتدائي</option>
+        <option value="primary_5" {% if chosen_grade == "primary_5" %}selected{% endif %}>الخامسة ابتدائي</option>
+      </optgroup>
+      <optgroup label="المتوسط">
+        <option value="middle_1" {% if chosen_grade == "middle_1" %}selected{% endif %}>الأولى متوسط</option>
+        <option value="middle_2" {% if chosen_grade == "middle_2" %}selected{% endif %}>الثانية متوسط</option>
+        <option value="middle_3" {% if chosen_grade == "middle_3" %}selected{% endif %}>الثالثة متوسط</option>
+        <option value="middle_4" {% if chosen_grade == "middle_4" %}selected{% endif %}>الرابعة متوسط - شهادة التعليم المتوسط BEM</option>
+      </optgroup>
+      <optgroup label="الثانوي">
+        <option value="secondary_1_science_tech" {% if chosen_grade == "secondary_1_science_tech" %}selected{% endif %}>1 ثانوي - علوم وتكنولوجيا</option>
+        <option value="secondary_1_letters" {% if chosen_grade == "secondary_1_letters" %}selected{% endif %}>1 ثانوي - آداب</option>
+        <option value="secondary_2_experimental_science" {% if chosen_grade == "secondary_2_experimental_science" %}selected{% endif %}>2 ثانوي - علوم تجريبية</option>
+        <option value="secondary_2_mathematics" {% if chosen_grade == "secondary_2_mathematics" %}selected{% endif %}>2 ثانوي - رياضيات</option>
+        <option value="secondary_2_technical_math" {% if chosen_grade == "secondary_2_technical_math" %}selected{% endif %}>2 ثانوي - تقني رياضي</option>
+        <option value="secondary_2_management_economy" {% if chosen_grade == "secondary_2_management_economy" %}selected{% endif %}>2 ثانوي - تسيير واقتصاد</option>
+        <option value="secondary_2_letters_philosophy" {% if chosen_grade == "secondary_2_letters_philosophy" %}selected{% endif %}>2 ثانوي - آداب وفلسفة</option>
+        <option value="secondary_2_foreign_languages" {% if chosen_grade == "secondary_2_foreign_languages" %}selected{% endif %}>2 ثانوي - لغات أجنبية</option>
+        <option value="secondary_3_experimental_science" {% if chosen_grade == "secondary_3_experimental_science" %}selected{% endif %}>3 ثانوي - علوم تجريبية / بكالوريا</option>
+        <option value="secondary_3_mathematics" {% if chosen_grade == "secondary_3_mathematics" %}selected{% endif %}>3 ثانوي - رياضيات / بكالوريا</option>
+        <option value="secondary_3_technical_math" {% if chosen_grade == "secondary_3_technical_math" %}selected{% endif %}>3 ثانوي - تقني رياضي / بكالوريا</option>
+        <option value="secondary_3_management_economy" {% if chosen_grade == "secondary_3_management_economy" %}selected{% endif %}>3 ثانوي - تسيير واقتصاد / بكالوريا</option>
+        <option value="secondary_3_letters_philosophy" {% if chosen_grade == "secondary_3_letters_philosophy" %}selected{% endif %}>3 ثانوي - آداب وفلسفة / بكالوريا</option>
+        <option value="secondary_3_foreign_languages" {% if chosen_grade == "secondary_3_foreign_languages" %}selected{% endif %}>3 ثانوي - لغات أجنبية / بكالوريا</option>
+      </optgroup>
+    </select>
+  </fieldset>
+
+  <fieldset id="english-level-fields" class="ta-registration-fields">
+    <label for="english-level">المستوى الإنجليزي (اختياري)</label>
+    <select id="english-level" name="english_level" class="text-answer">
+      {% for level in ["A0", "A1", "A2", "B1", "B2", "C1", "C2"] %}
+      <option value="{{ level }}" {% if (selected_english_level or "A0") == level %}selected{% endif %}>{{ level }}</option>
+      {% endfor %}
+    </select>
+    <p class="ta-registration-help">إن لم تحدد مستواك تُسجّل في المستوى A0 ويُحدَّد لك لاحقاً.</p>
+  </fieldset>
+
+  <label for="parent-name">اسم ولي الأمر</label>
+  <input id="parent-name" type="text" name="parent_name" class="text-answer" autocomplete="name" required>
+  <label for="student-email">البريد الإلكتروني</label>
+  <input id="student-email" type="email" name="email" class="text-answer" autocomplete="email" required>
+  <p class="ta-registration-help">يُستخدم لتسجيل الدخول واسترجاع كلمة المرور.</p>
+  <label for="parent-phone">رقم هاتف ولي الأمر (اختياري)</label>
+  <input id="parent-phone" type="tel" name="parent_phone" class="text-answer" autocomplete="tel">
+  <label for="student-password">كلمة المرور</label>
+  <input id="student-password" type="password" name="password" class="text-answer" autocomplete="new-password" minlength="8" required>
+  <button type="submit" class="btn primary">إنشاء الحساب</button>
+</form>
+</div></section>
+<script>
+(() => {
+  const schoolFields = document.getElementById("school-year-fields");
+  const englishFields = document.getElementById("english-level-fields");
+  const gradeSelect = document.getElementById("student-grade");
+  const englishSelect = document.getElementById("english-level");
+  const trackInputs = document.querySelectorAll('input[name="enrollment_track"]');
+
+  function updateTrackFields() {
+    const selectedTrack = document.querySelector('input[name="enrollment_track"]:checked');
+    const englishTrack = selectedTrack && selectedTrack.value === "english_levels";
+    schoolFields.disabled = englishTrack;
+    englishFields.disabled = !englishTrack;
+    gradeSelect.required = !englishTrack;
+    if (!englishSelect.value) englishSelect.value = "A0";
+  }
+
+  trackInputs.forEach((input) => input.addEventListener("change", updateTrackFields));
+  updateTrackFields();
+})();
+</script>
+{% endblock %}

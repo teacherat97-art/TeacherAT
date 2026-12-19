@@ -20,13 +20,15 @@ from email.message import EmailMessage
 from urllib.parse import quote
 from dotenv import load_dotenv
 from werkzeug.utils import secure_filename
-from sqlalchemy import text, or_
+from sqlalchemy import text, or_, inspect
+from sqlalchemy.dialects.postgresql import insert as postgresql_insert
+from sqlalchemy.dialects.sqlite import insert as sqlite_insert
 from itsdangerous import URLSafeTimedSerializer, BadSignature, SignatureExpired
 
 from flask import Flask, render_template, request, redirect, url_for, send_file, abort, session, jsonify
 from flask_login import LoginManager, current_user, login_required, login_user, logout_user
 
-from models import db, User, StudentProfile, TeacherProfile, Course, Enrollment, ZoomMeeting, SubscriptionRequest, ContentGrade, ContentStream, ContentSubject, ContentTerm, ContentUnit, ContentLesson, LessonFile, ContentDeletionRequest, PasswordResetRequest, BoardItem, AccessRule, AccessUsage, PreservedLessonEntitlement, EducationalAccessRequest, PeakRaceActivationCode
+from models import db, User, StudentProfile, TeacherProfile, Course, Enrollment, ZoomMeeting, SubscriptionRequest, ContentGrade, ContentStream, ContentSubject, ContentTerm, ContentUnit, ContentLesson, LessonFile, ContentDeletionRequest, PasswordResetRequest, BoardItem, ScheduleSlot, AccessRule, AccessUsage, PreservedLessonEntitlement, EducationalAccessRequest, PeakRaceActivationCode
 from db_config import database_uri
 from security_utils import configure_security
 from storage_service import save_private_upload, read_private_reference, delete_private_reference, StorageError, storage_status
@@ -454,9 +456,205 @@ def ensure_database_schema_compatibility() -> None:
         logger.exception("Failed to ensure database schema compatibility")
 
 
+SCHEDULE_DAY_LABELS = ("السبت", "الأحد", "الإثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة")
+SCHEDULE_GRADE_CHOICES = (
+    ("3AP", "الثالثة ابتدائي"),
+    ("4AP", "الرابعة ابتدائي"),
+    ("5AP", "الخامسة ابتدائي"),
+    ("1MS", "الأولى متوسط"),
+    ("2MS", "الثانية متوسط"),
+    ("3MS", "الثالثة متوسط"),
+    ("4MS", "الرابعة متوسط"),
+)
+SCHEDULE_GRADES = {grade for grade, _ in SCHEDULE_GRADE_CHOICES}
+SCHEDULE_GRADE_LABELS = dict(SCHEDULE_GRADE_CHOICES)
+ENGLISH_LEVELS = {"A0", "A1", "A2", "B1", "B2", "C1", "C2"}
+
+
+def ensure_enrollment_schedule_schema(engine):
+    if not inspect(engine).has_table("student_profile"):
+        return
+
+    existing_columns = {
+        column["name"] for column in inspect(engine).get_columns("student_profile")
+    }
+    column_definitions = {
+        "enrollment_track": "VARCHAR(30) NOT NULL DEFAULT 'school_year'",
+        "school_year": "VARCHAR(50)",
+        "english_level": "VARCHAR(2)",
+    }
+    with engine.begin() as connection:
+        for column_name, definition in column_definitions.items():
+            if column_name in existing_columns:
+                continue
+            if engine.dialect.name == "postgresql":
+                connection.exec_driver_sql(
+                    f"ALTER TABLE student_profile ADD COLUMN IF NOT EXISTS {column_name} {definition}"
+                )
+            else:
+                connection.exec_driver_sql(
+                    f"ALTER TABLE student_profile ADD COLUMN {column_name} {definition}"
+                )
+        connection.exec_driver_sql(
+            "UPDATE student_profile SET school_year = grade "
+            "WHERE enrollment_track = 'school_year' AND school_year IS NULL"
+        )
+
+
+def ensure_schedule_slot_schema(engine):
+    """Add the explicit student binding to an existing schedule_slot table."""
+    inspector = inspect(engine)
+    if not inspector.has_table("schedule_slot"):
+        return
+
+    existing_columns = {column["name"] for column in inspector.get_columns("schedule_slot")}
+    with engine.begin() as connection:
+        if "student_profile_id" not in existing_columns:
+            if engine.dialect.name == "postgresql":
+                connection.exec_driver_sql(
+                    "ALTER TABLE schedule_slot "
+                    "ADD COLUMN IF NOT EXISTS student_profile_id INTEGER"
+                )
+            else:
+                connection.exec_driver_sql(
+                    "ALTER TABLE schedule_slot ADD COLUMN student_profile_id INTEGER"
+                )
+        connection.exec_driver_sql(
+            "CREATE INDEX IF NOT EXISTS ix_schedule_slot_student_profile_id "
+            "ON schedule_slot (student_profile_id)"
+        )
+
+    if engine.dialect.name != "postgresql":
+        return
+    existing_foreign_keys = {
+        fk.get("name") for fk in inspect(engine).get_foreign_keys("schedule_slot")
+    }
+    if "fk_schedule_slot_student_profile" not in existing_foreign_keys:
+        with engine.begin() as connection:
+            connection.exec_driver_sql(
+                "ALTER TABLE schedule_slot ADD CONSTRAINT fk_schedule_slot_student_profile "
+                "FOREIGN KEY (student_profile_id) REFERENCES student_profile(id) "
+                "ON DELETE SET NULL"
+            )
+
+
+LEGACY_SEED_SCHEDULE_NOTES = (
+    "نُقل إلى هذا الموعد من الأحد 18:00 حسب الجدول النهائي.",
+    "نُقل إلى هذا الموعد من الأحد 17:00 حسب الجدول النهائي.",
+    "نُقل إلى هذا الموعد من الجمعة 18:00 حسب التصحيح النهائي.",
+    "موعد مؤكد دون تغيير.",
+)
+
+
+def default_schedule_rows():
+    """The final weekly timetable announced by the teacher.
+
+    Rows are the single source of truth for the student schedule surfaces. They
+    carry no free-text notes so a student card shows the slot only; the
+    administrator can add a note later from /admin/schedules.
+    """
+    rows = []
+
+    def add(key, day, time, lesson_type, school_year=None, student_names=None, notes=None):
+        rows.append({
+            "slot_key": key,
+            "day_of_week": day,
+            "start_time": time,
+            "lesson_type": lesson_type,
+            "school_year": school_year,
+            "student_names": student_names,
+            "notes": notes,
+            "is_active": True,
+            "created_at": datetime.utcnow(),
+        })
+
+    group_slots = (
+        ("sat-0900-2ms", 0, "09:00", "2MS"),
+        ("sat-1400-5ap", 0, "14:00", "5AP"),
+        ("sat-1800-1ms", 0, "18:00", "1MS"),
+        ("mon-1800-3ap", 2, "18:00", "3AP"),
+        ("tue-1400-4ap", 3, "14:00", "4AP"),
+        ("tue-1500-4ms", 3, "15:00", "4MS"),
+        ("tue-1600-3ms", 3, "16:00", "3MS"),
+        ("tue-1700-5ap", 3, "17:00", "5AP"),
+        ("wed-1700-1ms", 4, "17:00", "1MS"),
+        ("wed-1800-3ap", 4, "18:00", "3AP"),
+        ("thu-1700-4ap", 5, "17:00", "4AP"),
+        ("thu-1800-4ms", 5, "18:00", "4MS"),
+        ("fri-1000-2ms", 6, "10:00", "2MS"),
+        ("fri-1700-3ms", 6, "17:00", "3MS"),
+    )
+    for key, day, time, school_year in group_slots:
+        add(f"group-{key}", day, time, "group", school_year=school_year)
+
+    individual_slots = (
+        ("sat-1000", 0, "10:00", "زكريا"),
+        ("sat-1100", 0, "11:00", "مريم، معاذ، يسرى"),
+        ("sat-1700", 0, "17:00", "فدوى"),
+        ("sat-1900", 0, "19:00", "هبة، ماريا"),
+        ("sun-1700", 1, "17:00", "زاهر"),
+        ("sun-1800", 1, "18:00", "آدم، أنس"),
+        ("sun-1900", 1, "19:00", "حمزة"),
+        ("mon-1700", 2, "17:00", "فدوى"),
+        ("mon-1900", 2, "19:00", "يحيى"),
+        ("tue-1800", 3, "18:00", "زكريا"),
+        ("wed-1900", 4, "19:00", "يحيى"),
+        ("thu-1900", 5, "19:00", "هبة، ماريا"),
+        ("fri-1400", 6, "14:00", "آدم، أنس"),
+        ("fri-1800", 6, "18:00", "زاهر"),
+        ("fri-1900", 6, "19:00", "حمزة"),
+    )
+    for key, day, time, student_names in individual_slots:
+        add(f"individual-{key}", day, time, "individual", student_names=student_names)
+    return rows
+
+
+def clear_legacy_seed_schedule_notes(engine):
+    """Drop the editorial notes written by earlier seed runs.
+
+    Only the exact legacy strings are cleared, so notes typed by an
+    administrator are never touched and no appointment is modified.
+    """
+    table = ScheduleSlot.__table__
+    if not inspect(engine).has_table(table.name):
+        return
+    with engine.begin() as connection:
+        connection.execute(
+            table.update()
+            .where(table.c.notes.in_(LEGACY_SEED_SCHEDULE_NOTES))
+            .values(notes=None)
+        )
+
+
+def seed_default_schedule_slots(engine):
+    rows = default_schedule_rows()
+    table = ScheduleSlot.__table__
+    clear_legacy_seed_schedule_notes(engine)
+    if engine.dialect.name == "postgresql":
+        statement = postgresql_insert(table).values(rows).on_conflict_do_nothing(
+            index_elements=["slot_key"]
+        )
+    elif engine.dialect.name == "sqlite":
+        statement = sqlite_insert(table).values(rows).on_conflict_do_nothing(
+            index_elements=["slot_key"]
+        )
+    else:
+        with engine.begin() as connection:
+            existing_keys = set(connection.execute(db.select(table.c.slot_key)).scalars())
+            missing_rows = [row for row in rows if row["slot_key"] not in existing_keys]
+            if missing_rows:
+                connection.execute(table.insert(), missing_rows)
+        return
+    with engine.begin() as connection:
+        connection.execute(statement)
+
+
 with app.app_context():
     db.create_all()
     ensure_database_schema_compatibility()
+    ensure_enrollment_schedule_schema(db.engine)
+    ensure_schedule_slot_schema(db.engine)
+    seed_default_schedule_slots(db.engine)
 
 
 PASSWORD_RESET_TOKEN_MAX_AGE = int(os.getenv("PASSWORD_RESET_TOKEN_MAX_AGE", "3600"))
@@ -1566,7 +1764,11 @@ def teacher_grade_list(teacher):
 
 def grade_display_name(grade_id):
     grade = ContentGrade.query.filter_by(grade_id=grade_id).first()
-    return grade.name_ar if grade else grade_id
+    if grade:
+        return grade.name_ar
+    # Timetable grades keep a readable Arabic label even before the content tree
+    # is seeded, so a raw code such as "5AP" never reaches the interface.
+    return SCHEDULE_GRADE_LABELS.get(str(grade_id or "").strip(), grade_id)
 
 
 def subject_display_name(subject_id):
@@ -2838,6 +3040,211 @@ def board_items_for_current_viewer():
     return query.order_by(BoardItem.created_at.desc()).all()
 
 
+SCHEDULE_PARTICIPANT_SPLIT_RE = re.compile(r"[,،;؛/+]|\s+and\s+", re.IGNORECASE)
+
+
+def schedule_participant_names(slot):
+    raw = slot.student_names or ""
+    names = (normalize_text(part) for part in SCHEDULE_PARTICIPANT_SPLIT_RE.split(raw))
+    return [name for name in names if name]
+
+
+def schedule_name_tokens(name):
+    """Name words, plus the word behind an attached Arabic conjunction.
+
+    "هبة وماريا" keeps "وماريا" as one word, so "ماريا" is added as an alias.
+    Words shorter than four characters are left untouched to keep names such as
+    "وليد" intact.
+    """
+    tokens = set(name.split())
+    for token in list(tokens):
+        if len(token) >= 4 and token.startswith("و"):
+            tokens.add(token[1:])
+    return tokens
+
+
+def student_matches_schedule_slot(student, slot):
+    """Bind an individual slot to the registered student by name.
+
+    The timetable lists participants by name, so the comparison uses the
+    normalized name: a full-name match, or a shared name word ("زكريا" matches
+    "زكريا محمد" and "هبة وماريا").
+    """
+    full_name = normalize_text(getattr(student, "full_name", "") or "")
+    if not full_name:
+        return False
+    name_tokens = schedule_name_tokens(full_name)
+    for participant in schedule_participant_names(slot):
+        if participant == full_name:
+            return True
+        if schedule_name_tokens(participant) & name_tokens:
+            return True
+    return False
+
+
+def schedule_slots_for_student(student):
+    if not student:
+        return []
+
+    track = getattr(student, "enrollment_track", "school_year")
+    school_year = getattr(student, "school_year", None)
+    if track == "school_year" and school_year:
+        return (
+            ScheduleSlot.query
+            .filter_by(
+                is_active=True,
+                lesson_type="group",
+                school_year=normalize_student_grade(school_year),
+            )
+            .order_by(ScheduleSlot.day_of_week, ScheduleSlot.start_time)
+            .all()
+        )
+
+    individual_slots = (
+        ScheduleSlot.query
+        .filter_by(is_active=True, lesson_type="individual")
+        .order_by(ScheduleSlot.day_of_week, ScheduleSlot.start_time)
+        .all()
+    )
+
+    student_id = getattr(student, "id", None)
+    visible_slots = []
+    for slot in individual_slots:
+        if slot.student_profile_id is not None:
+            # An explicit binding always wins over name matching.
+            if slot.student_profile_id == student_id:
+                visible_slots.append(slot)
+        elif student_matches_schedule_slot(student, slot):
+            visible_slots.append(slot)
+    return visible_slots
+
+
+_SCHEDULE_SLOT_LINKS_READY = False
+
+
+def matching_students_for_slot(slot, students=None):
+    """Registered students whose names match the participants of an individual slot."""
+    pool = students if students is not None else StudentProfile.query.all()
+    return [student for student in pool if student_matches_schedule_slot(student, slot)]
+
+
+def unlinked_individual_slots():
+    return (
+        ScheduleSlot.query
+        .filter(
+            ScheduleSlot.lesson_type == "individual",
+            ScheduleSlot.is_active.is_(True),
+            ScheduleSlot.student_profile_id.is_(None),
+        )
+        .order_by(ScheduleSlot.day_of_week, ScheduleSlot.start_time)
+        .all()
+    )
+
+
+def link_individual_slots_to_students():
+    """Bind unlinked individual slots to a student record once, when unambiguous.
+
+    A slot is linked only when exactly one registered student matches the
+    participant names. Ambiguous or unmatched rows stay unlinked and keep being
+    resolved by name at read time.
+    """
+    students = [
+        student for student in StudentProfile.query.all()
+        if student_uses_individual_schedule(student)
+    ]
+    if not students:
+        return 0
+
+    linked = 0
+    for slot in unlinked_individual_slots():
+        candidates = matching_students_for_slot(slot, students)
+        if len(candidates) == 1:
+            slot.student_profile_id = candidates[0].id
+            linked += 1
+    if linked:
+        db.session.commit()
+    return linked
+
+
+def student_uses_individual_schedule(student):
+    """True when the individual lessons are part of this learner's timetable."""
+    if not student:
+        return False
+    return not (
+        getattr(student, "enrollment_track", "school_year") == "school_year"
+        and getattr(student, "school_year", None)
+    )
+
+
+def link_student_to_individual_slots(student, commit=True):
+    """Attach a freshly registered student to the lessons listed under their name.
+
+    Called right after the account is stored, so a new learner sees their
+    individual lessons on the first dashboard visit instead of waiting for the
+    next restart. A slot is linked only when this student is its single name
+    match, so two learners sharing a first name never take each other's lesson.
+    """
+    if student is None or getattr(student, "id", None) is None:
+        return 0
+
+    if not student_uses_individual_schedule(student):
+        # Learners on the school-year track only see the timetable of their year.
+        return 0
+
+    students = StudentProfile.query.all()
+    linked = 0
+    for slot in unlinked_individual_slots():
+        candidates = matching_students_for_slot(slot, students)
+        if len(candidates) == 1 and candidates[0].id == student.id:
+            slot.student_profile_id = student.id
+            linked += 1
+    if linked and commit:
+        db.session.commit()
+    return linked
+
+
+def ensure_schedule_slot_links():
+    """Run the backfill once, on the first request of the process."""
+    global _SCHEDULE_SLOT_LINKS_READY
+    if _SCHEDULE_SLOT_LINKS_READY:
+        return
+    _SCHEDULE_SLOT_LINKS_READY = True
+    try:
+        link_individual_slots_to_students()
+    except Exception:
+        db.session.rollback()
+
+
+@app.before_request
+def _backfill_schedule_slot_links():
+    if request.endpoint == "static":
+        return
+    ensure_schedule_slot_links()
+
+
+def can_manage_schedules():
+    if not current_user.is_authenticated:
+        return False
+    return current_user.role == "admin" or bool(
+        current_user.role == "teacher" and teacher_required()
+    )
+
+
+def schedule_slots_for_current_viewer():
+    if not current_user.is_authenticated:
+        return []
+    if current_user.role == "student":
+        return schedule_slots_for_student(current_user.student_profile)
+    if can_manage_schedules():
+        return (
+            ScheduleSlot.query
+            .filter_by(is_active=True)
+            .order_by(ScheduleSlot.day_of_week, ScheduleSlot.start_time)
+            .all()
+        )
+    return []
+
+
 @app.route("/interactive-board")
 def interactive_board():
     items = board_items_for_current_viewer()
@@ -2848,7 +3255,15 @@ def interactive_board():
         "highlight": [i for i in items if i.item_type == "highlight"],
         "challenge": [i for i in items if i.item_type == "challenge"],
     }
-    return render_template("interactive_board.html", grouped=grouped, alpha_state="guide")
+    return render_template(
+        "interactive_board.html",
+        grouped=grouped,
+        schedule_slots=schedule_slots_for_current_viewer(),
+        schedule_day_labels=SCHEDULE_DAY_LABELS,
+        grade_display_name=grade_display_name,
+        can_manage_schedules=can_manage_schedules(),
+        alpha_state="guide",
+    )
 
 
 @app.route("/admin/access-offers", methods=["GET", "POST"])
@@ -2990,6 +3405,126 @@ def admin_delete_board_item(item_id):
     db.session.delete(item)
     db.session.commit()
     return redirect(url_for("admin_interactive_board"))
+
+
+def validated_schedule_slot_form():
+    try:
+        day_of_week = int(request.form.get("day_of_week", ""))
+    except ValueError:
+        return None, "اختر يوماً صالحاً."
+    if not 0 <= day_of_week < len(SCHEDULE_DAY_LABELS):
+        return None, "اليوم المحدد غير صالح."
+
+    start_time = request.form.get("start_time", "").strip()
+    try:
+        datetime.strptime(start_time, "%H:%M")
+    except ValueError:
+        return None, "أدخل الوقت بصيغة ساعة:دقيقة."
+
+    lesson_type = request.form.get("lesson_type", "").strip()
+    if lesson_type == "group":
+        school_year = normalize_student_grade(request.form.get("school_year", "").strip())
+        if school_year not in SCHEDULE_GRADES:
+            return None, "اختر سنة دراسية مدعومة للحصة الجماعية."
+        student_names = None
+        student_profile_id = None
+    elif lesson_type == "individual":
+        school_year = None
+        student_names = request.form.get("student_names", "").strip()
+        student_profile_id = None
+        raw_student_id = request.form.get("student_profile_id", "").strip()
+        if raw_student_id:
+            try:
+                linked_student = db.session.get(StudentProfile, int(raw_student_id))
+            except (TypeError, ValueError):
+                linked_student = None
+            if not linked_student:
+                return None, "التلميذ المحدد غير موجود."
+            student_profile_id = linked_student.id
+            if not student_names:
+                student_names = linked_student.full_name
+        if not student_names or len(student_names) > 300:
+            return None, "أدخل اسم التلميذ أو التلاميذ للحصة الفردية (بحد أقصى 300 حرف)."
+    else:
+        return None, "نوع الحصة المحدد غير صالح."
+
+    notes = request.form.get("notes", "").strip()
+    if len(notes) > 1000:
+        return None, "يجب ألا تتجاوز الملاحظات 1000 حرف."
+    return {
+        "day_of_week": day_of_week,
+        "start_time": start_time,
+        "lesson_type": lesson_type,
+        "school_year": school_year,
+        "student_names": student_names,
+        "student_profile_id": student_profile_id,
+        "notes": notes or None,
+    }, None
+
+
+@app.route("/admin/schedules", methods=["GET", "POST"])
+@login_required
+def admin_schedules():
+    if not can_manage_schedules():
+        return render_template(
+            "404.html",
+            message="إدارة المواعيد متاحة للإدارة والأساتذة فقط.",
+            alpha_state="try_again",
+        ), 403
+
+    students = StudentProfile.query.order_by(StudentProfile.full_name.asc()).all()
+
+    if request.method == "POST":
+        action = request.form.get("action", "").strip()
+        if action in {"create", "update"}:
+            values, error = validated_schedule_slot_form()
+            if error:
+                slots = ScheduleSlot.query.order_by(
+                    ScheduleSlot.day_of_week, ScheduleSlot.start_time
+                ).all()
+                return render_template(
+                    "admin/schedules.html",
+                    slots=slots,
+                    students=students,
+                    schedule_days=SCHEDULE_DAY_LABELS,
+                    schedule_grades=SCHEDULE_GRADE_CHOICES,
+                    error=error,
+                    alpha_state="try_again",
+                ), 400
+
+            if action == "create":
+                slot = ScheduleSlot(slot_key=f"admin-{secrets.token_hex(16)}")
+                db.session.add(slot)
+            else:
+                try:
+                    slot_id = int(request.form.get("slot_id", ""))
+                except ValueError:
+                    return render_template(
+                        "404.html", message="معرّف الموعد غير صالح.", alpha_state="try_again"
+                    ), 400
+                slot = ScheduleSlot.query.get_or_404(slot_id)
+
+            for field, value in values.items():
+                setattr(slot, field, value)
+            slot.is_active = request.form.get("is_active") == "on"
+            db.session.commit()
+        else:
+            return render_template(
+                "404.html", message="إجراء إدارة الموعد غير صالح.", alpha_state="try_again"
+            ), 400
+        return redirect(url_for("admin_schedules"))
+
+    slots = ScheduleSlot.query.order_by(
+        ScheduleSlot.day_of_week, ScheduleSlot.start_time
+    ).all()
+    return render_template(
+        "admin/schedules.html",
+        slots=slots,
+        students=students,
+        schedule_days=SCHEDULE_DAY_LABELS,
+        schedule_grades=SCHEDULE_GRADE_CHOICES,
+        alpha_state="guide",
+    )
 
 
 @app.route("/teacher/interactive-board/note", methods=["POST"])
@@ -3389,13 +3924,74 @@ def admin_users():
     if not admin_required():
         return render_template("404.html", message="ليست لديك صلاحية لفتح هذه الصفحة.", alpha_state="try_again"), 403
     users = User.query.order_by(User.created_at.desc()).all()
+
+    # Suggest the individual lessons that still match a learner by name but are
+    # not bound to any account yet, so the administrator can attach them in one
+    # click instead of editing the timetable row by row.
+    learnable_students = [
+        user.student_profile
+        for user in users
+        if user.student_profile and student_uses_individual_schedule(user.student_profile)
+    ]
+    schedule_suggestions = {}
+    slot_match_counts = {}
+    if learnable_students:
+        for slot in unlinked_individual_slots():
+            matches = matching_students_for_slot(slot, learnable_students)
+            if not matches:
+                continue
+            slot_match_counts[slot.id] = len(matches)
+            for student_profile in matches:
+                schedule_suggestions.setdefault(student_profile.user_id, []).append(slot)
+
     return render_template(
         "admin/users.html",
         users=users,
+        schedule_suggestions=schedule_suggestions,
+        slot_match_counts=slot_match_counts,
+        schedule_day_labels=SCHEDULE_DAY_LABELS,
         primary_admin_id=primary_admin_user_id(),
         can_manage_admin_roles=current_user_is_primary_admin(),
         alpha_state="guide",
     )
+
+
+@app.route("/admin/users/<int:user_id>/link-schedule/<int:slot_id>", methods=["POST"])
+@login_required
+def admin_link_schedule_slot(user_id, slot_id):
+    if not admin_required():
+        return render_template(
+            "404.html", message="ليست لديك صلاحية لفتح هذه الصفحة.", alpha_state="try_again"
+        ), 403
+
+    user = db.session.get(User, user_id)
+    student = user.student_profile if user else None
+    if not student:
+        return render_template(
+            "404.html", message="هذا المستخدم ليس تلميذاً.", alpha_state="try_again"
+        ), 404
+
+    slot = db.session.get(ScheduleSlot, slot_id)
+    if not slot or slot.lesson_type != "individual" or not slot.is_active:
+        return render_template(
+            "404.html", message="الموعد المحدد غير متاح للربط.", alpha_state="try_again"
+        ), 404
+    if slot.student_profile_id and slot.student_profile_id != student.id:
+        return render_template(
+            "404.html",
+            message="الموعد مرتبط بتلميذ آخر. عدّل الربط من صفحة مواعيد الحصص.",
+            alpha_state="try_again",
+        ), 400
+    if not student_matches_schedule_slot(student, slot):
+        return render_template(
+            "404.html",
+            message="اسم التلميذ لا يطابق الأسماء المكتوبة في هذا الموعد.",
+            alpha_state="try_again",
+        ), 400
+
+    slot.student_profile_id = student.id
+    db.session.commit()
+    return redirect(url_for("admin_users"))
 
 
 @app.route("/admin/user/<int:user_id>/toggle", methods=["POST"])
@@ -3689,29 +4285,57 @@ def register_student():
             return render_template("auth/register_student.html", error="تمت محاولات تسجيل كثيرة. انتظر قليلًا ثم أعد المحاولة.", alpha_state="try_again"), 429
         record_rate_event("register_student", 30 * 60)
         full_name = request.form.get("full_name", "").strip()
+        enrollment_track = request.form.get("enrollment_track", "school_year").strip() or "school_year"
         raw_grade = request.form.get("grade", "").strip()
-        grade = normalize_student_grade(raw_grade)
-        stream_id = normalize_student_stream(raw_grade)
+        english_level = request.form.get("english_level", "").strip().upper()
         parent_name = request.form.get("parent_name", "").strip()
         email = normalize_email(request.form.get("email", ""))
         parent_phone = normalize_algerian_phone(request.form.get("parent_phone", ""))
         password = request.form.get("password", "")
 
-        if not all([full_name, grade, parent_name, email, password]):
-            return render_template("auth/register_student.html", error="يرجى ملء جميع الحقول المطلوبة، بما فيها البريد الإلكتروني.", alpha_state="try_again")
+        def registration_error(message):
+            return render_template(
+                "auth/register_student.html",
+                error=message,
+                selected_track=enrollment_track,
+                selected_grade=raw_grade,
+                selected_english_level=english_level,
+                alpha_state="try_again",
+            )
+
+        if not all([full_name, parent_name, email, password]):
+            return registration_error("يرجى ملء جميع الحقول المطلوبة، بما فيها البريد الإلكتروني.")
         if not valid_email(email):
-            return render_template("auth/register_student.html", error="يرجى إدخال بريد إلكتروني صالح.", alpha_state="try_again")
-        if raw_grade not in STUDENT_REGISTRATION_GRADES:
-            return render_template("auth/register_student.html", error="السنة الدراسية المختارة غير صالحة.", alpha_state="try_again")
+            return registration_error("يرجى إدخال بريد إلكتروني صالح.")
+        if enrollment_track not in {"school_year", "english_levels"}:
+            return registration_error("مسار التسجيل المحدد غير صالح.")
+
+        if enrollment_track == "school_year":
+            if raw_grade not in STUDENT_REGISTRATION_GRADES:
+                return registration_error("السنة الدراسية المختارة غير صالحة.")
+            grade = normalize_student_grade(raw_grade)
+            school_year = grade
+            english_level = None
+            stream_id = normalize_student_stream(raw_grade)
+        else:
+            # The level is optional: A0 is the agreed starting point when the
+            # learner does not pick one, and the record keeps no school year.
+            english_level = english_level or "A0"
+            if english_level not in ENGLISH_LEVELS:
+                return registration_error("اختر مستوى صالحاً من A0 إلى C2.")
+            grade = f"english_foundation_{english_level.lower()}"
+            school_year = None
+            stream_id = None
+
         if len(password) < 8:
-            return render_template("auth/register_student.html", error="كلمة المرور يجب أن تكون 8 أحرف على الأقل.", alpha_state="try_again")
+            return registration_error("كلمة المرور يجب أن تكون 8 أحرف على الأقل.")
 
         conditions = [db.func.lower(User.email) == email]
         if parent_phone:
             conditions.append(User.phone.in_(phone_lookup_values(parent_phone)))
         existing_user = User.query.filter(or_(*conditions)).first()
         if existing_user:
-            return render_template("auth/register_student.html", error="يوجد حساب مسجل بهذا البريد الإلكتروني أو رقم الهاتف.", alpha_state="try_again")
+            return registration_error("يوجد حساب مسجل بهذا البريد الإلكتروني أو رقم الهاتف.")
 
         user = User(role="student", email=email, phone=parent_phone or None, is_active_account=True)
         user.set_password(password)
@@ -3720,6 +4344,9 @@ def register_student():
             user=user,
             full_name=full_name,
             grade=grade,
+            enrollment_track=enrollment_track,
+            school_year=school_year,
+            english_level=english_level,
             stream_id=stream_id,
             parent_name=parent_name,
             parent_phone=parent_phone or "",
@@ -3730,11 +4357,25 @@ def register_student():
         db.session.add(student)
         db.session.commit()
 
+        # Attach the individual lessons already listed under this name so the
+        # learner's first dashboard visit shows them. A failure here must never
+        # undo a successful registration.
+        try:
+            link_student_to_individual_slots(student)
+        except Exception:
+            db.session.rollback()
+
         clear_rate_events("register_student")
         login_user(user)
         return redirect(url_for("home"))
 
-    return render_template("auth/register_student.html", alpha_state="welcome")
+    return render_template(
+        "auth/register_student.html",
+        selected_track="school_year",
+        selected_grade="",
+        selected_english_level="A0",
+        alpha_state="welcome",
+    )
 
 
 @app.route("/register/teacher", methods=["GET", "POST"])
@@ -5900,7 +6541,10 @@ def teacher_create_zoom_meeting(course_id):
 def student_tool_subscription():
     if current_user.role != "student" or not current_user.student_profile:
         return render_template("404.html", message="هذه الصفحة خاصة بالتلاميذ.", alpha_state="try_again"), 403
-    return redirect(url_for("educational_access_payment", grade_id=normalize_student_grade(current_user.student_profile.grade)))
+    student = current_user.student_profile
+    if getattr(student, "enrollment_track", "school_year") == "english_levels":
+        return redirect(url_for("english_foundation_curriculum"))
+    return redirect(url_for("educational_access_payment", grade_id=normalize_student_grade(student.grade)))
 
 
 @app.route("/student/dashboard")
@@ -5914,6 +6558,8 @@ def student_dashboard():
         ), 403
 
     student = current_user.student_profile
+    schedule_slots = schedule_slots_for_student(student) if student else []
+    student_access_grade = normalize_student_grade(student.grade) if student else None
     courses = student_matching_courses(student)
     foundation_courses = Course.query.filter(Course.grade.in_(foundation_grade_ids())).order_by(Course.created_at.desc()).all()
 
@@ -5953,6 +6599,8 @@ def student_dashboard():
     return render_template(
         "student/dashboard.html",
         student=student,
+        schedule_slots=schedule_slots,
+        schedule_day_labels=SCHEDULE_DAY_LABELS,
         courses=courses,
         foundation_courses=foundation_courses,
         meetings=meetings,
@@ -5967,8 +6615,8 @@ def student_dashboard():
         subject_display_name=subject_display_name,
         teacher_at_student_grade_code=teacher_at_grade_code(student.grade) if student else None,
         teacher_at_student_release=teacher_at_release_for_grade(student.grade) if student else None,
-        educational_access=active_educational_access(current_user, normalize_student_grade(student.grade)) if student else None,
-        educational_pending=pending_educational_access(current_user, normalize_student_grade(student.grade)) if student else None,
+        educational_access=active_educational_access(current_user, student_access_grade) if student_access_grade else None,
+        educational_pending=pending_educational_access(current_user, student_access_grade) if student_access_grade else None,
         alpha_state="guide"
     )
 

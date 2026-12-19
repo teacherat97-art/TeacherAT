@@ -1,0 +1,34 @@
+{# Weekly timetable rows shared by the student dashboard and the interactive board.
+   Expects: schedule_slots, schedule_day_labels, grade_display_name in context. #}
+{% set viewer_can_manage = current_user.is_authenticated and current_user.role in ["admin", "teacher"] %}
+<div class="ta-schedule-list">
+  {% for day_index in range(7) %}
+    {% set day_slots = schedule_slots | selectattr("day_of_week", "equalto", day_index) | list %}
+    {% if day_slots %}
+    <section class="ta-schedule-day" aria-labelledby="schedule-day-{{ day_index }}">
+      <h3 class="ta-schedule-day-label" id="schedule-day-{{ day_index }}">{{ schedule_day_labels[day_index] }}</h3>
+      {% for slot in day_slots %}
+      <article class="ta-schedule-row">
+        <div class="ta-schedule-time">
+          <strong dir="ltr">{{ slot.start_time }}</strong>
+        </div>
+        <div class="ta-schedule-details">
+          {% if slot.lesson_type == "group" %}
+            <span class="ta-schedule-badge ta-schedule-group">جماعي</span>
+            <strong>{{ grade_display_name(slot.school_year) }}</strong>
+          {% else %}
+            <span class="ta-schedule-badge ta-schedule-individual">فردي</span>
+            {% if viewer_can_manage and slot.student_names %}
+              <strong>{{ slot.student_names }}</strong>
+            {% else %}
+              <strong>حصتك الفردية</strong>
+            {% endif %}
+          {% endif %}
+          {% if slot.notes %}<small>{{ slot.notes }}</small>{% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </section>
+    {% endif %}
+  {% endfor %}
+</div>

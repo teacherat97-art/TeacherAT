@@ -1,13 +1,89 @@
 {% extends "base.html" %}
 {% set title = "اللوحة التفاعلية | TeacherAT" %}
 {% block content %}
-<style>.board-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.board-card{padding:24px;border-radius:24px;border:1px solid rgba(214,173,96,.28);background:rgba(255,255,255,.75)}.board-card small{opacity:.7}.board-card p{line-height:1.9}@media(max-width:800px){.board-grid{grid-template-columns:1fr}}</style>
-<section class="page-hero"><div><span class="lesson-label">كل جديد في مكان واحد</span><h1>اللوحة التفاعلية</h1><p>جدولك، ملاحظات الأساتذة، التنبيهات والتحديات المناسبة لمستواك.</p><div class="hero-actions"><a class="btn primary" href="{{ url_for('educational_games') }}">الألعاب التعليمية</a><a class="btn ghost" href="{{ url_for('tool') }}">اختبر نفسك</a></div></div></section>
-<section class="section"><div class="board-grid">
-{% set sections=[('schedule','🗓️ جدول وتغييرات التوقيت'),('announcement','📢 الإعلانات'),('teacher_note','✏️ ملاحظات الأساتذة'),('highlight','⭐ أبرز ما في الأسبوع'),('challenge','🏆 التحديات والمسابقات')] %}
-{% for key,label in sections %}
-<div class="board-card"><h2>{{ label }}</h2>
-{% if grouped[key] %}{% for item in grouped[key] %}<article><h3>{{ item.title }}</h3>{% if item.body %}<p>{{ item.body }}</p>{% endif %}<small>{% if item.author_name %}{{ item.author_name }} · {% endif %}{{ item.created_at.strftime('%Y-%m-%d') }}</small>{% if item.link_url %}<p><a class="btn ghost" href="{{ item.link_url }}">فتح الرابط</a></p>{% endif %}</article>{% if not loop.last %}<hr>{% endif %}{% endfor %}{% else %}<p>لا يوجد جديد في هذا القسم حالياً.</p>{% endif %}
-</div>{% endfor %}
-</div></section>
+<style>
+  .board-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .board-card{padding:24px;border-radius:24px;border:1px solid rgba(242,207,106,.38);background:linear-gradient(155deg,#432a17,#110e0b);color:#fff7e8}
+  .board-card h2,.board-card h3{color:#f2cf6a}
+  .board-card small{color:#e6ded2}
+  .board-card p{line-height:1.9}
+  @media(max-width:800px){.board-grid{grid-template-columns:1fr}}
+</style>
+<section class="page-hero">
+  <div>
+    <span class="lesson-label">كل جديد في مكان واحد</span>
+    <h1>اللوحة التفاعلية</h1>
+    <p>جدولك، ملاحظات الأساتذة، التنبيهات والتحديات المناسبة لمستواك.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="{{ url_for('educational_games') }}">الألعاب التعليمية</a>
+      <a class="btn ghost" href="{{ url_for('tool') }}">اختبر نفسك</a>
+      {% if can_manage_schedules %}
+      <a class="btn ghost" href="{{ url_for('admin_schedules') }}">إدارة مواعيد الحصص</a>
+      {% endif %}
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="panel ta-schedule-panel">
+    <div class="ta-schedule-heading">
+      <div>
+        <span class="ta-eyebrow">البرنامج الأسبوعي</span>
+        <h2>مواعيد الحصص</h2>
+        <p class="ta-schedule-subtitle">
+          {% if not current_user.is_authenticated %}
+            المواعيد الأسبوعية للدروس الجماعية والفردية.
+          {% elif current_user.role in ["admin", "teacher"] %}
+            كل المواعيد النشطة، الجماعية والفردية.
+          {% else %}
+            المواعيد المرتبطة بمستواك الدراسي أو المسجلة باسمك.
+          {% endif %}
+        </p>
+      </div>
+      <div class="ta-schedule-meta">
+        {% if not current_user.is_authenticated %}
+        {% elif current_user.role in ["admin", "teacher"] %}
+          <span class="ta-schedule-badge ta-schedule-track">جميع المواعيد</span>
+        {% elif current_user.role == "student" and current_user.student_profile and current_user.student_profile.enrollment_track == "english_levels" %}
+          <span class="ta-schedule-badge ta-schedule-track">الإنجليزية بالمستويات <span dir="ltr">({{ current_user.student_profile.english_level }})</span></span>
+        {% elif current_user.role == "student" and current_user.student_profile and current_user.student_profile.school_year %}
+          <span class="ta-schedule-badge ta-schedule-group">حصص جماعية</span>
+        {% else %}
+          <span class="ta-schedule-badge ta-schedule-individual">حصص فردية</span>
+        {% endif %}
+        {% if schedule_slots %}<span class="ta-schedule-count">عدد الحصص: {{ schedule_slots|length }}</span>{% endif %}
+      </div>
+    </div>
+    {% if schedule_slots %}
+    {% include "partials/schedule_list.html" %}
+    {% elif not current_user.is_authenticated %}
+    <p class="ta-schedule-empty">سجّل الدخول لعرض جدول المستوى والحصص الفردية المخصصة لك.</p>
+    {% elif current_user.role == "student" and current_user.student_profile and (current_user.student_profile.enrollment_track == "english_levels" or not current_user.student_profile.school_year) %}
+    <p class="ta-schedule-empty">لا توجد حصة فردية مرتبطة بالاسم المسجل. يرجى التواصل مع الإدارة لتأكيد موعدك.</p>
+    {% else %}
+    <p class="ta-schedule-empty">لا توجد حالياً مواعيد منشورة للمستوى المسجل.</p>
+    {% endif %}
+  </div>
+
+  <div class="board-grid">
+    {% set sections=[('schedule','🗓️ تغييرات التوقيت'),('announcement','📢 الإعلانات'),('teacher_note','✏️ ملاحظات الأساتذة'),('highlight','⭐ أبرز ما في الأسبوع'),('challenge','🏆 التحديات والمسابقات')] %}
+    {% for key,label in sections %}
+    <div class="board-card">
+      <h2>{{ label }}</h2>
+      {% if grouped[key] %}
+        {% for item in grouped[key] %}
+        <article>
+          <h3>{{ item.title }}</h3>
+          {% if item.body %}<p>{{ item.body }}</p>{% endif %}
+          <small>{% if item.author_name %}{{ item.author_name }} · {% endif %}{{ item.created_at.strftime('%Y-%m-%d') }}</small>
+          {% if item.link_url %}<p><a class="btn ghost" href="{{ item.link_url }}">فتح الرابط</a></p>{% endif %}
+        </article>
+        {% if not loop.last %}<hr>{% endif %}
+        {% endfor %}
+      {% else %}
+      <p>لا يوجد جديد في هذا القسم حالياً.</p>
+      {% endif %}
+    </div>
+    {% endfor %}
+  </div>
+</section>
 {% endblock %}
