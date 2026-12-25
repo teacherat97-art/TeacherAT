@@ -3750,8 +3750,8 @@ SCHOOL_STRUCTURE_FILE = BASE_DIR / "teacherat_algeria_school_structure.json"
 # Marketing badges for public pages. Only grade 3AP-4MS English is complete.
 LESSONS_READY_GRADE_IDS = SCHOOL_SUBSCRIPTION_SCOPES
 LESSONS_SOON_LABEL = "قريبًا"
-LESSONS_COMING_LABEL = "يُجهّز قريبًا"
-LESSONS_COMPLETE_LABEL = "مكتملة"
+LESSONS_COMING_LABEL = "قريبًا"
+LESSONS_COMPLETE_LABEL = "مكتمل"
 
 
 def load_school_structure():
@@ -3814,9 +3814,8 @@ def _is_english_subject(subject_name: str) -> bool:
 def build_lessons_hub():
     """Build the public Lessons page data (grades 1AP -> BAC with subjects).
 
-    Only English in 3AP-4MS carries the "مكتملة" badge. Everything else is a
-    marketing status ("قريبًا" / "يُجهّز قريبًا") and never links to the
-    ready English subscription.
+    Only English in 3AP-4MS carries the "مكتمل" badge. Everything else is a
+    marketing status ("قريبًا") and never links to the ready English subscription.
     """
     structure = load_school_structure()
     structure_meta = _structure_grade_meta(structure)
@@ -3834,8 +3833,10 @@ def build_lessons_hub():
                 "name": name,
                 "is_english": is_english,
                 "ready": ready,
-                "status_label": LESSONS_COMPLETE_LABEL if ready else (LESSONS_SOON_LABEL if is_english else LESSONS_SOON_LABEL),
+                "status_label": LESSONS_COMPLETE_LABEL if ready else LESSONS_SOON_LABEL,
             })
+        # Grade-level subjects are always shown; any grade can be opened
+        # regardless of whether its content is complete or announced as "قريبًا".
         row = {
             "grade_id": grade_id,
             "name_ar": grade_data.get("name_ar") or grade_id,
@@ -3845,7 +3846,7 @@ def build_lessons_hub():
             "subjects": subjects,
             "english_ready": grade_id in LESSONS_READY_GRADE_IDS,
             "has_english": any(item["is_english"] for item in subjects),
-            "status_label": LESSONS_COMING_LABEL,
+            "status_label": LESSONS_COMPLETE_LABEL if grade_id in LESSONS_READY_GRADE_IDS else LESSONS_SOON_LABEL,
             "is_student_grade": grade_id == student_grade,
         }
         if extra:
@@ -5813,11 +5814,11 @@ def _lesson_content_access_denied(grade_id: str):
     if not current_user.is_authenticated:
         return render_template(
             "page.html",
-            title="هذه الدروس تحتاج اشتراكًا",
+            title="دروس هذا المستوى بين يديك",
             content=(
-                "سجّل الدخول ثم اشترك في مسار الإنجليزية بالمستويات A0-C2 (1000 دج) لفتح هذا المحتوى."
+                "سجّل الدخول لفتح دورة اللغة الإنجليزية بالمستويات A0–C2 وبدء التعلم."
                 if is_cefr
-                else f"سجّل الدخول ثم اشترك في مستوى {grade_id} (1000 دج) لفتح دروس وأدوات وألعاب هذا المستوى."
+                else f"سجّل الدخول لفتح دروس مستوى {grade_id} والتدرب على أدواته وألعابه."
             ),
             action_url=url_for("login"),
             action_label="تسجيل الدخول",
@@ -5874,13 +5875,27 @@ def _canonical_lesson_requires_scope(grade_id: str) -> str:
 
 
 @app.route("/lesson-content/<grade_id>")
-@login_required
 def lesson_content_grade(grade_id: str):
+    grade_id = normalize_student_grade(grade_id)
+    is_cefr = is_foundation_grade(grade_id)
+    supported = (grade_id in LESSON_CONTENT_GRADES) or (is_cefr and bool(foundation_grade_ids()))
+    if not supported:
+        return render_template(
+            "lessons_soon.html",
+            grade_id=grade_id,
+            alpha_state="guide",
+        )
     denied = _lesson_content_access_denied(grade_id)
     if denied:
         return denied
     index = load_lesson_content_index(grade_id)
-    return render_template("lesson_content_index.html", index=index, grade_id=normalize_student_grade(grade_id), alpha_state="guide")
+    if not index:
+        return render_template(
+            "lessons_soon.html",
+            grade_id=grade_id,
+            alpha_state="guide",
+        )
+    return render_template("lesson_content_index.html", index=index, grade_id=grade_id, alpha_state="guide")
 
 
 @app.route("/lesson-content")

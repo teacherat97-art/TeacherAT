@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% set title = "دروس " ~ grade_id ~ " | TeacherAT" %}
+{% block content %}
+<section class="page-hero">
+  <div>
+    <span class="lesson-label">{{ grade_id }}</span>
+    <h1>دروس {{ grade_id }} قريبًا</h1>
+    <p>نعمل على تجهيز دروس هذا المستوى لتصل إليك بأفضل جودة. تابعنا قريبًا.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="panel">
+    <h2>هل تبحث عن شيء آخر؟</h2>
+    <p>استعرض باقي المستويات والدروس المتاحة الآن، أو اكتشف دورة اللغة الإنجليزية بالمستويات.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="{{ url_for('lessons_hub') }}">العودة إلى الدروس</a>
+      <a class="btn ghost" href="{{ url_for('courses') }}">استكشاف الدورات</a>
+    </div>
+  </div>
+</section>
+{% endblock %}
