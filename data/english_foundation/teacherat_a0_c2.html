@@ -174,19 +174,6 @@
         .view-options > details > summary:hover {
             border-color: var(--course-gold-bright);
         }
-        .advanced-tools {
-            position: relative;
-        }
-        .advanced-tools[open] {
-            grid-column: 1 / -1;
-        }
-        .advanced-tools-content {
-            padding: .75rem;
-            margin-top: .5rem;
-            border: 1px solid #334155;
-            border-radius: .75rem;
-            background: #0f1c36;
-        }
         .lesson-tabs {
             display: flex;
             gap: .5rem;
@@ -386,14 +373,11 @@
         ::-webkit-scrollbar-thumb:hover {
             background: rgba(217, 119, 6, 0.7);
         }
-        /* وضع العرض للتلميذ (Focus Mode) */
+        /* وضع التركيز للقراءة والشرح (Focus Mode) */
         body.focus-mode #sidebar {
             display: none !important;
         }
         body.focus-mode #mobile-menu-btn {
-            display: none !important;
-        }
-        body.focus-mode .teacher-only {
             display: none !important;
         }
         body.focus-mode #main-content {
@@ -443,7 +427,6 @@
             .course-toolbar,
             .lesson-tabs,
             #toast-box,
-            .teacher-only,
             button,
             input,
             select,
@@ -613,7 +596,7 @@
                             <span>👁️</span><span>إظهار الإجابات</span>
                         </button>
                         <button id="focus-mode-btn" type="button" aria-pressed="false" onclick="toggleFocusMode()" class="px-3 py-2 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-l from-amber-500 to-yellow-500 text-navy-950 shadow-md hover:brightness-110 transition flex items-center gap-1.5">
-                            <span>وضع العرض للتلميذ</span>
+                            <span>وضع التركيز</span>
                         </button>
                         <button id="theme-mode-btn" type="button" aria-pressed="false" onclick="toggleDarkMode()" title="تبديل الإضاءة (نهاري / ليلي)" class="px-3 py-2 rounded-xl bg-navy-850 hover:bg-slate-700 border border-slate-700 text-gold-400 font-bold">
                             <span id="theme-icon">🌙</span><span>المظهر</span>
@@ -621,15 +604,6 @@
                         <button id="print-lesson-btn" type="button" onclick="window.print()" class="px-3 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-600 text-white font-bold" aria-label="طباعة الدرس أو حفظه بصيغة PDF">
                             🖨️ طباعة / PDF
                         </button>
-                        <details class="advanced-tools teacher-only">
-                            <summary class="cursor-pointer p-2 rounded-xl bg-navy-850 hover:bg-slate-700 border border-slate-700 text-slate-200 text-xs font-bold">أدوات المعلم</summary>
-                            <div class="advanced-tools-content">
-                                <label title="استيراد ملف JSON مخصص للمنهج" class="cursor-pointer block text-xs text-slate-200">
-                                    استيراد ملف JSON للدروس
-                                    <input type="file" accept=".json" onchange="handleJsonUpload(event)" class="block w-full mt-2 text-xs">
-                                </label>
-                            </div>
-                        </details>
                     </div>
                 </section>
                 <div id="lesson-container" class="pb-20" dir="rtl">
@@ -674,31 +648,31 @@
                     "السؤال عن الحال والرد بطريقة مهذبة وطبيعية.",
                     "التعريف بالاسم والبلد بأسلوب بسيط وواضح."
                 ],
-                teacher_note_ar: "ابدأ الحصة بابتسامة ونطق بطيء وواضح. اطلب من التلميذ تكرار كل تحية 3 مرات مع تمثيل الموقف.",
+                teacher_note_ar: "نصيحة: ابدأ بالتحية بابتسامة ونطق بطيء وواضح، وكرّر كل تحية ثلاث مرات مع تمثيل الموقف أمام نفسك.",
                 warmup_en: "Look at the two people meeting for the first time. How do we say 'Marhaban' in English?",
                 warmup_ar: "انظر إلى شخصين يلتقيان لأول مرة. كيف نقول 'مرحباً' باللغة الإنجليزية؟",
                 dialogue: [
-                    { speaker: "Teacher", text_en: "Hello! Good morning. My name is Adam. What is your name?", phonetic_ar: "هيلو! غود مورنينغ. ماي نيم إز آدم. وات إز يور نيم؟", text_ar: "مرحباً! صباح الخير. اسمي آدم. ما اسمك؟" },
-                    { speaker: "Learner", text_en: "Good morning, Adam! My name is Sara. Nice to meet you.", phonetic_ar: "غود مورنينغ، آدم! ماي نيم إز سارة. نايس تو ميت يو.", text_ar: "صباح الخير يا آدم! اسمي سارة. تشرفت بلقائك." },
-                    { speaker: "Teacher", text_en: "Nice to meet you too, Sara. How are you today?", phonetic_ar: "نايس تو ميت يو تو، سارة. هاو آر يو توداي؟", text_ar: "تشرفت بلقائك أيضاً يا سارة. كيف حالك اليوم؟" },
-                    { speaker: "Learner", text_en: "I am fine, thank you. And you?", phonetic_ar: "آي آم فاين، ثانك يو. آند يو؟", text_ar: "أنا بخير، شكراً لك. وأنت؟" },
-                    { speaker: "Teacher", text_en: "I am great, thanks! Where are you from?", phonetic_ar: "آي آم غريت، ثانكس! وير آر يو فروم؟", text_ar: "أنا رائع، شكراً! من أين أنتِ؟" },
-                    { speaker: "Learner", text_en: "I am from Algeria.", phonetic_ar: "آي آم فروم ألجيريا.", text_ar: "أنا من الجزائر." }
+                    { speaker: "SpeakerA", text_en: "Hello! Good morning. My name is Adam. What is your name?", phonetic_ar: "هيلو! غود مورنينغ. ماي نيم إز آدم. وات إز يور نيم؟", text_ar: "مرحباً! صباح الخير. اسمي آدم. ما اسمك؟" },
+                    { speaker: "SpeakerB", text_en: "Good morning, Adam! My name is Sara. Nice to meet you.", phonetic_ar: "غود مورنينغ، آدم! ماي نيم إز سارة. نايس تو ميت يو.", text_ar: "صباح الخير يا آدم! اسمي سارة. تشرفت بلقائك." },
+                    { speaker: "SpeakerA", text_en: "Nice to meet you too, Sara. How are you today?", phonetic_ar: "نايس تو ميت يو تو، سارة. هاو آر يو توداي؟", text_ar: "تشرفت بلقائك أيضاً يا سارة. كيف حالك اليوم؟" },
+                    { speaker: "SpeakerB", text_en: "I am fine, thank you. And you?", phonetic_ar: "آي آم فاين، ثانك يو. آند يو؟", text_ar: "أنا بخير، شكراً لك. وأنت؟" },
+                    { speaker: "SpeakerA", text_en: "I am great, thanks! Where are you from?", phonetic_ar: "آي آم غريت، ثانكس! وير آر يو فروم؟", text_ar: "أنا رائع، شكراً! من أين أنتِ؟" },
+                    { speaker: "SpeakerB", text_en: "I am from Algeria.", phonetic_ar: "آي آم فروم ألجيريا.", text_ar: "أنا من الجزائر." }
                 ],
                 grammar: {
                     topic_en: "Verb 'To Be' (am / is / are) & Subject Pronouns",
                     topic_ar: "فعل الكينونة (يكون) وضمائر الفاعل الأساسية",
                     explanation_ar: "في اللغة الإنجليزية، نستخدم فعل الكينونة (am / is / are) للتعريف بالاسم والصفة والحالة، لأن الجملة الإنجليزية لا تخلو من فعل.",
                     table: [
-                        { col1: "I am (I'm)", col2: "I am a student.", col3: "أنا أكون طالباً." },
-                        { col1: "You are (You're)", col2: "You are welcome.", col3: "أنت مرحب بك." },
+                        { col1: "I am (I'm)", col2: "I am a student.", col3: "أنا طالب." },
+                        { col1: "You are (You're)", col2: "You are welcome.", col3: "مرحباً بك." },
                         { col1: "He / She is", col2: "She is from Algiers.", col3: "هي من الجزائر العاصمة." }
                     ],
                     phonics_ar: "صوت الحرف H في (Hello / How) يُنطق كالهاء الخفيفة في العربية، بينما (th) في (Thank you) يُنطق كالثاء بإخراج طرف اللسان."
                 },
                 vocabulary: [
                     { word: "Hello", phonetic_ar: "هيلو", meaning_ar: "مرحباً", example_en: "Hello, my friend!", example_ar: "مرحباً يا صديقي!" },
-                    { word: "Good morning", phonetic_ar: "غود مورنينغ", meaning_ar: "صباح الخير", example_en: "Good morning, teacher.", example_ar: "صباح الخير يا أستاذ." },
+                    { word: "Good morning", phonetic_ar: "غود مورنينغ", meaning_ar: "صباح الخير", example_en: "Good morning, Mr. Sam.", example_ar: "صباح الخير يا سيد سام." },
                     { word: "Name", phonetic_ar: "نيم", meaning_ar: "اسم", example_en: "My name is Karim.", example_ar: "اسمي كريم." },
                     { word: "Nice to meet you", phonetic_ar: "نايس تو ميت يو", meaning_ar: "تشرفت بلقائك", example_en: "Nice to meet you, Omar.", example_ar: "تشرفت بلقائك يا عمر." },
                     { word: "Thank you", phonetic_ar: "ثانك يو", meaning_ar: "شكراً لك", example_en: "Thank you very much.", example_ar: "شكراً جزيلاً لك." },
@@ -711,7 +685,9 @@
                     passage_ar: "مرحباً! اسمي لينا. عمري عشرون عاماً. أنا من وهران. اليوم هو أول يوم لي في نادي اللغة الإنجليزية. ألتقي بأستاذي الجديد، السيد سام. إنه لطيف جداً. أقول: 'مساء الخير، سيد سام!' يبتسم ويقول: 'مرحباً بك في TeacherAT يا لينا!'",
                     questions: [
                         { q_en: "Where is Lina from?", q_ar: "من أين لينا؟", ans_en: "She is from Oran.", ans_ar: "هي من وهران." },
-                        { q_en: "Who is Lina's new teacher?", q_ar: "من هو أستاذ لينا الجديد؟", ans_en: "Mr. Sam.", ans_ar: "السيد سام." }
+                        { q_en: "Who is Lina's new teacher?", q_ar: "من هو أستاذ لينا الجديد؟", ans_en: "Mr. Sam.", ans_ar: "السيد سام." },
+                        { q_en: "How old is Lina?", q_ar: "كم عمر لينا؟", ans_en: "She is twenty years old.", ans_ar: "عمرها عشرون عاماً." },
+                        { q_en: "How is Mr. Sam described?", q_ar: "كيف يُوصف السيد سام؟", ans_en: "He is very kind.", ans_ar: "إنه لطيف جداً." }
                     ]
                 },
                 exercises: [
@@ -732,14 +708,37 @@
                         explanation_ar: "الضمير (I) يأخذ دائماً فعل الكينونة (am)."
                     },
                     {
+                        type: "mcq",
+                        question_en: "What do you say when you meet someone for the first time?",
+                        question_ar: "ماذا تقول عندما تقابل شخصاً لأول مرة؟",
+                        options: ["Nice to meet you.", "Good night.", "See you later.", "How much is it?"],
+                        answer: "Nice to meet you.",
+                        explanation_ar: "عبارة (Nice to meet you) تُستخدم عند اللقاء الأول."
+                    },
+                    {
+                        type: "mcq",
+                        question_en: "Choose the correct reply: 'How are you?' — '_____'",
+                        question_ar: "اختر الرد المناسب: 'كيف حالك؟' — '_____'",
+                        options: ["I'm fine, thank you.", "My name is Ali.", "I am from Oran.", "Good morning."],
+                        answer: "I'm fine, thank you.",
+                        explanation_ar: "الرد على (How are you?) يكون بحالة الشخص مثل (I'm fine)."
+                    },
+                    {
                         type: "fill",
                         question_en: "How do you reply to 'Nice to meet you'?",
                         question_ar: "كيف ترد على عبارة 'تشرفت بلقائك'؟",
                         answer: "Nice to meet you too.",
                         explanation_ar: "نضيف كلمة (too) في نهاية الجملة بمعنى 'أيضاً'."
+                    },
+                    {
+                        type: "fill",
+                        question_en: "Complete: 'I am _____ Oran.' (preposition)",
+                        question_ar: "أكمل بحرف الجر الصحيح: 'أنا _____ وهران.'",
+                        answer: "from",
+                        explanation_ar: "نستخدم (from) للتعبير عن البلد أو المدينة: I am from Oran."
                     }
                 ],
-                homework_ar: "سجّل مقطعاً صوتياً قصيراً (30 ثانية) تُلقي فيه التحية وتُعرّف بنفسك وبلدك باللغة الإنجليزية."
+                homework_ar: "سجّل مقطعاً صوتياً قصيراً (30 ثانية) تُلقي فيه التحية وتُعرّف بنفسك وبلدك باللغة الإنجليزية، ثم اكتب 3 حوارات قصيرة مع صديق تستخدم فيها (Hello / Good morning / Nice to meet you / Thank you)."
             },
             {
                 id: 2, code: "A0-L02", level: "A0",
@@ -751,14 +750,14 @@
                     "التمييز بين الحروف المتحركة (Vowels) والحروف الساكنة (Consonants).",
                     "تهجئة الاسم الشخصي بوضوح عند السؤال (How do you spell your name?)."
                 ],
-                teacher_note_ar: "ركّز على الحروف التي يخلط فيها المتعلمون العرب مثل: P/B و V/F و G/J و C/S.",
+                teacher_note_ar: "نصيحة: لاحظ أن بعض الحروف تبدو متشابهة في النطق، مثل P/B و V/F و G/J و C/S، وتدرّب على نطقها ببطء.",
                 warmup_en: "How many letters are in the English alphabet? Can you name three letters?",
                 warmup_ar: "كم عدد الحروف في الأبجدية الإنجليزية؟ هل يمكنك تسمية ثلاثة حروف؟",
                 dialogue: [
-                    { speaker: "Teacher", text_en: "Welcome back! Today we learn the alphabet. Can you spell your name?", phonetic_ar: "ويلكام باك! توداي وي ليرن ذي ألفابيت. كان يو سبيل يور نيم؟", text_ar: "مرحباً بعودتك! اليوم نتعلم الأبجدية. هل يمكنك تهجئة اسمك؟" },
-                    { speaker: "Learner", text_en: "Yes! My name is Tariq: T - A - R - I - Q.", phonetic_ar: "يس! ماي نيم إز طارق: تي - إي - آر - آي - كيو.", text_ar: "نعم! اسمي طارق: T - A - R - I - Q." },
-                    { speaker: "Teacher", text_en: "Excellent! What about your city?", phonetic_ar: "إكسيلنت! وات أباوت يور سيتي؟", text_ar: "ممتاز! ماذا عن مدينتك؟" },
-                    { speaker: "Learner", text_en: "S - E - T - I - F. Setif!", phonetic_ar: "إس - إي - تي - آي - إف. سطيف!", text_ar: "S - E - T - I - F. سطيف!" }
+                    { speaker: "SpeakerA", text_en: "Welcome back! Today we learn the alphabet. Can you spell your name?", phonetic_ar: "ويلكام باك! توداي وي ليرن ذي ألفابيت. كان يو سبيل يور نيم؟", text_ar: "مرحباً بعودتك! اليوم نتعلم الأبجدية. هل يمكنك تهجئة اسمك؟" },
+                    { speaker: "SpeakerB", text_en: "Yes! My name is Tariq: T - A - R - I - Q.", phonetic_ar: "يس! ماي نيم إز طارق: تي - إي - آر - آي - كيو.", text_ar: "نعم! اسمي طارق: T - A - R - I - Q." },
+                    { speaker: "SpeakerA", text_en: "Excellent! What about your city?", phonetic_ar: "إكسيلنت! وات أباوت يور سيتي؟", text_ar: "ممتاز! ماذا عن مدينتك؟" },
+                    { speaker: "SpeakerB", text_en: "S - E - T - I - F. Setif!", phonetic_ar: "إس - إي - تي - آي - إف. سطيف!", text_ar: "S - E - T - I - F. سطيف!" }
                 ],
                 grammar: {
                     topic_en: "Vowels (A, E, I, O, U) & Articles (a / an)",
@@ -779,35 +778,67 @@
                     { word: "Apple", phonetic_ar: "آبل", meaning_ar: "تفاحة", example_en: "I eat an apple.", example_ar: "أنا آكل تفاحة." },
                     { word: "Book", phonetic_ar: "بوك", meaning_ar: "كتاب", example_en: "This is a good book.", example_ar: "هذا كتاب جيد." }
                 ],
-                reading: {
-                    title_en: "At the Hotel Reception",
-                    title_ar: "في استقبال الفندق",
-                    passage_en: "A tourist arrives at a hotel in Algiers. The receptionist asks: 'Good evening, sir. What is your name?' The tourist says: 'My name is David Brown.' The receptionist asks: 'How do you spell Brown?' David says: 'B - R - O - W - N.' The receptionist says: 'Thank you, Mr. Brown. Here is your key.'",
-                    passage_ar: "يصل سائح إلى فندق في الجزائر العاصمة. يسأل موظف الاستقبال: 'مساء الخير سيدي. ما اسمك؟' يقول السائح: 'اسمي ديفيد براون.' يسأل الموظف: 'كيف تتهجى براون؟' يقول ديفيد: 'B - R - O - W - N.' يقول الموظف: 'شكراً لك سيد براون. تفضل مفتاحك.'",
-                    questions: [
-                        { q_en: "What is the tourist's last name?", q_ar: "ما هو اسم عائلة السائح؟", ans_en: "Brown.", ans_ar: "براون." },
-                        { q_en: "Where is the hotel?", q_ar: "أين يقع الفندق؟", ans_en: "In Algiers.", ans_ar: "في الجزائر العاصمة." }
-                    ]
-                },
-                exercises: [
-                    {
-                        type: "mcq",
-                        question_en: "Which letter is a VOWEL?",
-                        question_ar: "أي من هذه الحروف هو حرف متحرك (Vowel)؟",
-                        options: ["B", "E", "K", "T"],
-                        answer: "E",
-                        explanation_ar: "الحروف المتحركة الخمسة هي: A, E, I, O, U."
-                    },
-                    {
-                        type: "mcq",
-                        question_en: "Choose the right article: 'It is _____ orange.'",
-                        question_ar: "اختر الأداة الصحيحة: 'إنها _____ برتقالة.'",
-                        options: ["a", "an", "are", "is"],
-                        answer: "an",
-                        explanation_ar: "كلمة (orange) تبدأ بصوت متحرك (O) لذا نستخدم (an)."
-                    }
-                ],
-                homework_ar: "اكتب أسماء 5 أفراد من عائلتك بالحروف الإنجليزية وتدرّب على تهجئتها بصوت مرتفع."
+                                reading: {
+                                    title_en: "At the Hotel Reception",
+                                    title_ar: "في استقبال الفندق",
+                                    passage_en: "A tourist arrives at a hotel in Algiers. The receptionist asks: 'Good evening, sir. What is your name?' The tourist says: 'My name is David Brown.' The receptionist asks: 'How do you spell Brown?' David says: 'B - R - O - W - N.' The receptionist says: 'Thank you, Mr. Brown. Here is your key.'",
+                                    passage_ar: "يصل سائح إلى فندق في الجزائر العاصمة. يسأل موظف الاستقبال: 'مساء الخير سيدي. ما اسمك؟' يقول السائح: 'اسمي ديفيد براون.' يسأل الموظف: 'كيف تتهجى براون؟' يقول ديفيد: 'B - R - O - W - N.' يقول الموظف: 'شكراً لك سيد براون. تفضل مفتاحك.'",
+                                    questions: [
+                                        { q_en: "What is the tourist's last name?", q_ar: "ما هو اسم عائلة السائح؟", ans_en: "Brown.", ans_ar: "براون." },
+                                        { q_en: "Where is the hotel?", q_ar: "أين يقع الفندق؟", ans_en: "In Algiers.", ans_ar: "في الجزائر العاصمة." },
+                                        { q_en: "How does David spell his last name?", q_ar: "كيف يتهجى ديفيد اسم عائلته؟", ans_en: "B - R - O - W - N.", ans_ar: "B - R - O - W - N." },
+                                        { q_en: "What does the receptionist give David?", q_ar: "ماذا يعطي موظف الاستقبال ديفيد؟", ans_en: "His key.", ans_ar: "مفتاحه." }
+                                    ]
+                                },
+                                exercises: [
+                                    {
+                                        type: "mcq",
+                                        question_en: "Which letter is a VOWEL?",
+                                        question_ar: "أي من هذه الحروف هو حرف متحرك (Vowel)؟",
+                                        options: ["B", "E", "K", "T"],
+                                        answer: "E",
+                                        explanation_ar: "الحروف المتحركة الخمسة هي: A, E, I, O, U."
+                                    },
+                                    {
+                                        type: "mcq",
+                                        question_en: "Choose the right article: 'It is _____ orange.'",
+                                        question_ar: "اختر الأداة الصحيحة: 'إنها _____ برتقالة.'",
+                                        options: ["a", "an", "are", "is"],
+                                        answer: "an",
+                                        explanation_ar: "كلمة (orange) تبدأ بصوت متحرك (O) لذا نستخدم (an)."
+                                    },
+                                    {
+                                        type: "mcq",
+                                        question_en: "Choose the right article: 'It is _____ book.'",
+                                        question_ar: "اختر الأداة الصحيحة: 'إنه _____ كتاب.'",
+                                        options: ["a", "an", "the", "are"],
+                                        answer: "a",
+                                        explanation_ar: "كلمة (book) تبدأ بصوت ساكن (B) لذا نستخدم (a)."
+                                    },
+                                    {
+                                        type: "mcq",
+                                        question_en: "How many letters are there in the English alphabet?",
+                                        question_ar: "كم عدد الحروف في الأبجدية الإنجليزية؟",
+                                        options: ["26", "24", "28", "30"],
+                                        answer: "26",
+                                        explanation_ar: "الأبجدية الإنجليزية تحتوي على 26 حرفاً: 5 متحركة و21 ساكناً."
+                                    },
+                                    {
+                                        type: "fill",
+                                        question_en: "Write the missing letter: A, B, C, D, ____, F.",
+                                        question_ar: "اكتب الحرف الناقص: A, B, C, D, ____, F.",
+                                        answer: "E",
+                                        explanation_ar: "ترتيب الحروف: A B C D E F."
+                                    },
+                                    {
+                                        type: "fill",
+                                        question_en: "Spell the word in English: كتاب = ____",
+                                        question_ar: "تهجّ الكلمة بالإنجليزية: كتاب = ____",
+                                        answer: "book",
+                                        explanation_ar: "كتاب بالإنجليزية تُكتب book."
+                                    }
+                                ],
+                                homework_ar: "اكتب أسماء 5 أفراد من عائلتك بالحروف الإنجليزية وتدرّب على تهجئتها بصوت مرتفع، ثم أضف 5 كلمات جديدة تبدأ بحرف متحرك و5 كلمات تبدأ بحرف ساكن مع (a / an)."
             }
         ];
 
@@ -1139,21 +1170,21 @@
         ];
 
         const TOPIC_SCENARIOS = [
-            { match: /food|restaurant|shopping|clothes|diet|nutrition/i, placeEn: "a local market", placeAr: "سوق محلي", detailEn: "A customer compares two choices, asks a clear question, and explains a preference.", detailAr: "يقارن أحد الزبائن بين خيارين، ويسأل سؤالاً واضحاً، ثم يشرح تفضيله." },
-            { match: /travel|airport|hotel|transport|direction|town|city|house|furniture|architecture/i, placeEn: "a travel information desk", placeAr: "مكتب استعلامات السفر", detailEn: "A visitor asks for practical information, checks the details, and confirms the next step.", detailAr: "يطلب زائر معلومات عملية، ويتحقق من التفاصيل، ثم يؤكد الخطوة التالية." },
-            { match: /job|career|business|negotiat|workplace|leadership|executive|economy|entrepreneur/i, placeEn: "a team meeting", placeAr: "اجتماع فريق عمل", detailEn: "Colleagues compare proposals, support a recommendation with reasons, and agree on an action.", detailAr: "يقارن الزملاء بين مقترحات، ويدعمون توصية بالأسباب، ويتفقون على إجراء." },
-            { match: /technology|smartphone|social media|artificial intelligence|media|science|bioethics|space/i, placeEn: "a classroom workshop", placeAr: "ورشة صفية", detailEn: "Learners examine a claim, check its source, and explain what the evidence can and cannot prove.", detailAr: "يفحص المتعلمون ادعاءً، ويتحققون من مصدره، ويوضحون ما يمكن للدليل إثباته وما لا يمكنه إثباته." },
-            { match: /environment|climate|sustainability|urbanization|renewable|global economy/i, placeEn: "a community planning session", placeAr: "جلسة تخطيط مجتمعية", detailEn: "Residents identify a local challenge, compare possible solutions, and justify one practical choice.", detailAr: "يحدد السكان تحدياً محلياً، ويقارنون الحلول الممكنة، ويبررون اختياراً عملياً." },
-            { match: /culture|tradition|art|movie|book|literature|philosophy|history|dialect|humor|satire/i, placeEn: "a museum discussion", placeAr: "نقاش في متحف", detailEn: "Visitors interpret an exhibit, distinguish observation from opinion, and support an interpretation.", detailAr: "يفسر الزوار معروضاً، ويميزون الملاحظة من الرأي، ويدعمون تفسيرهم." },
-            { match: /education|learning|academic|essay|report|email|writing|language|grammar|rhetorical|discourse|register/i, placeEn: "a seminar", placeAr: "ندوة تعليمية", detailEn: "A learner presents an idea, gives a relevant example, and responds to a follow-up question.", detailAr: "يعرض متعلم فكرة، ويقدم مثالاً مناسباً، ثم يجيب عن سؤال متابعة." },
-            { match: /number|phone|\bage\b|color|shape|classroom|family|nationalit|adjective|action verbs|demonstrative|possessive|days|months|calendar/i, placeEn: "a language classroom", placeAr: "قسم لتعلم اللغة", detailEn: "Pairs identify familiar objects, exchange short questions, and use the new words in complete sentences.", detailAr: "يتعرف المتعلمون في أزواج على أشياء مألوفة، ويتبادلون أسئلة قصيرة، ويوظفون الكلمات الجديدة في جمل كاملة." },
-            { match: /daily routine|hobbies|sports|health|fitness|weather|calendar|telling the time|frequency|adverbs of manner/i, placeEn: "a student's everyday routine", placeAr: "روتين متعلم يومي", detailEn: "A learner describes a typical day, explains one choice, and compares it with a healthy or practical alternative.", detailAr: "يصف متعلم يوماً معتاداً، ويوضح أحد خياراته، ثم يقارنه بخيار صحي أو عملي." },
-            { match: /review|benchmark|assessment|capstone|consolidation|mastery/i, placeEn: "a course review workshop", placeAr: "ورشة مراجعة للمنهج", detailEn: "Learners rotate through short tasks, apply skills from the level, and identify one strength and one next step.", detailAr: "ينتقل المتعلمون بين مهام قصيرة، ويوظفون مهارات المستوى، ثم يحددون نقطة قوة وخطوة تالية." },
-            { match: /opinion|agreement|disagreement|linking words|contrast|cause|phrasal|idiomatic|collocation|lexical precision|synonym|connotation/i, placeEn: "a language discussion group", placeAr: "حلقة نقاش لغوية", detailEn: "Participants share a viewpoint, choose precise expressions, and support or politely challenge an idea.", detailAr: "يعرض المشاركون وجهة نظر، ويختارون تعابير دقيقة، ويدعمون فكرة أو يناقشونها بأدب." },
-            { match: /psychology|mindset|emotional intelligence|behavioral economics|decision-making/i, placeEn: "a case-study workshop", placeAr: "ورشة دراسة حالة", detailEn: "Learners examine a short case, distinguish evidence from assumption, and explain a possible decision.", detailAr: "يفحص المتعلمون حالة قصيرة، ويميزون الدليل من الافتراض، ثم يشرحون قراراً محتملاً." },
-            { match: /geopolitics|diplomacy|international relations|law|justice|human rights|governance|mediation/i, placeEn: "a policy forum", placeAr: "منتدى سياسات", detailEn: "Participants compare perspectives, clarify a key term, and present a reasoned recommendation.", detailAr: "يقارن المشاركون وجهات النظر، ويوضحون مصطلحاً أساسياً، ثم يقدمون توصية معللة." },
-            { match: /countable|uncountable|quantifier|how much|how many|present|past|future|perfect|conditional|modal|passive|clause|question|reported|tense|comparative|superlative|gerund|infinitive|subjunctive|inversion|ellipsis|fronting|tag|pronoun|preposition|wish|regret/i, placeEn: "a guided grammar workshop", placeAr: "ورشة تطبيقية للقواعد", detailEn: "Learners compare two sentence patterns, identify the clue in the context, and explain why one form fits.", detailAr: "يقارن المتعلمون بين نمطين للجملة، ويحددون القرينة في السياق، ثم يشرحون سبب ملاءمة إحدى الصيغ." },
-            { match: /./, placeEn: "a guided classroom activity", placeAr: "نشاط صفي موجّه", detailEn: "Learners describe a familiar situation, choose a suitable expression, and explain their choice.", detailAr: "يصف المتعلمون موقفاً مألوفاً، ويختارون تعبيراً مناسباً، ثم يشرحون اختيارهم." }
+            { match: /food|restaurant|shopping|clothes|diet|nutrition/i, placeEn: "a local market", placeAr: "سوق محلي", detailEn: "You compare two choices, ask a clear question, and explain your preference.", detailAr: "تقارن بين خيارين، وتسأل سؤالاً واضحاً، ثم تشرح ما تفضّله." },
+            { match: /travel|airport|hotel|transport|direction|town|city|house|furniture|architecture/i, placeEn: "a travel information desk", placeAr: "مكتب استعلامات السفر", detailEn: "You ask for practical information, check the details, and confirm the next step.", detailAr: "تطلب معلومات عملية، وتتحقق من التفاصيل، ثم تتأكد من الخطوة التالية." },
+            { match: /job|career|business|negotiat|workplace|leadership|executive|economy|entrepreneur/i, placeEn: "a team meeting", placeAr: "اجتماع فريق عمل", detailEn: "You compare proposals, support a recommendation with reasons, and agree on an action.", detailAr: "تقارن بين مقترحات، وتدعم توصية بالأسباب، وتتفق على خطوة عملية." },
+            { match: /technology|smartphone|social media|artificial intelligence|media|science|bioethics|space/i, placeEn: "a classroom workshop", placeAr: "ورشة صفية", detailEn: "You examine a claim, check its source, and explain what the evidence can and cannot prove.", detailAr: "تفحص ادعاءً، وتتحقق من مصدره، وتوضح ما يمكن للدليل إثباته وما لا يمكنه إثباته." },
+            { match: /environment|climate|sustainability|urbanization|renewable|global economy/i, placeEn: "a community planning session", placeAr: "جلسة تخطيط مجتمعية", detailEn: "You identify a local challenge, compare possible solutions, and justify one practical choice.", detailAr: "تحدد تحدياً محلياً، وتقارن الحلول الممكنة، وتبرر اختياراً عملياً." },
+            { match: /culture|tradition|art|movie|book|literature|philosophy|history|dialect|humor|satire/i, placeEn: "a museum discussion", placeAr: "نقاش في متحف", detailEn: "You interpret an exhibit, distinguish observation from opinion, and support your interpretation.", detailAr: "تفسّر معروضاً، وتميز الملاحظة من الرأي، وتدعم تفسيرك." },
+            { match: /education|learning|academic|essay|report|email|writing|language|grammar|rhetorical|discourse|register/i, placeEn: "a small study group", placeAr: "مجموعة دراسة صغيرة", detailEn: "You present an idea, give a relevant example, and answer a follow-up question.", detailAr: "تعرض فكرة، وتقدم مثالاً مناسباً، ثم تجيب عن سؤال متابعة." },
+            { match: /number|phone|\bage\b|color|shape|classroom|family|nationalit|adjective|action verbs|demonstrative|possessive|days|months|calendar/i, placeEn: "a language classroom", placeAr: "قسم لتعلم اللغة", detailEn: "You name familiar objects, exchange short questions, and use the new words in complete sentences.", detailAr: "تسمّي أشياء مألوفة، وتتبادل أسئلة قصيرة، وتوظف الكلمات الجديدة في جمل كاملة." },
+            { match: /daily routine|hobbies|sports|health|fitness|weather|calendar|telling the time|frequency|adverbs of manner/i, placeEn: "a student's everyday routine", placeAr: "روتين يومي للتلميذ", detailEn: "You describe a typical day, explain one choice, and compare it with a healthy or practical alternative.", detailAr: "تصف يوماً معتاداً، وتوضح أحد خياراتك، ثم تقارنه بخيار صحي أو عملي." },
+            { match: /review|benchmark|assessment|capstone|consolidation|mastery/i, placeEn: "a revision session", placeAr: "جلسة مراجعة", detailEn: "You move through short tasks, apply skills from the level, and identify one strength and one next step.", detailAr: "تنتقل بين مهام قصيرة، وتوظف مهارات المستوى، ثم تحدد نقطة قوة وخطوة تالية." },
+            { match: /opinion|agreement|disagreement|linking words|contrast|cause|phrasal|idiomatic|collocation|lexical precision|synonym|connotation/i, placeEn: "a friendly discussion group", placeAr: "حلقة نقاش ودية", detailEn: "You share a viewpoint, choose precise expressions, and support or politely challenge an idea.", detailAr: "تعبر عن وجهة نظرك، وتختار تعابير دقيقة، وتدعم فكرة أو تناقشها بأدب." },
+            { match: /psychology|mindset|emotional intelligence|behavioral economics|decision-making/i, placeEn: "a case-study workshop", placeAr: "ورشة دراسة حالة", detailEn: "You examine a short case, distinguish evidence from assumption, and explain a possible decision.", detailAr: "تفحص حالة قصيرة، وتميز الدليل من الافتراض، ثم تشرح قراراً محتملاً." },
+            { match: /geopolitics|diplomacy|international relations|law|justice|human rights|governance|mediation/i, placeEn: "a public forum", placeAr: "منتدى عام", detailEn: "You compare perspectives, clarify a key term, and present a reasoned recommendation.", detailAr: "تقارن وجهات النظر، وتوضح مصطلحاً أساسياً، ثم تقدم توصية معللة." },
+            { match: /countable|uncountable|quantifier|how much|how many|present|past|future|perfect|conditional|modal|passive|clause|question|reported|tense|comparative|superlative|gerund|infinitive|subjunctive|inversion|ellipsis|fronting|tag|pronoun|preposition|wish|regret/i, placeEn: "a grammar practice session", placeAr: "جلسة تدريب على القواعد", detailEn: "You compare two sentence patterns, identify the clue in the context, and explain why one form fits.", detailAr: "تقارن بين نمطين للجملة، وتحدد القرينة في السياق، ثم تشرح سبب ملاءمة إحدى الصيغ." },
+            { match: /./, placeEn: "a guided practice activity", placeAr: "نشاط تدريبي موجّه", detailEn: "You describe a familiar situation, choose a suitable expression, and explain your choice.", detailAr: "تصف موقفاً مألوفاً، وتختار تعبيراً مناسباً، ثم تشرح اختيارك." }
         ];
 
         function getTopicVocabulary(item) {
@@ -1167,8 +1198,8 @@
                     word,
                     phonetic_ar,
                     meaning_ar,
-                    example_en: `Learners use ${word} in the context of ${item.en}.`,
-                    example_ar: `يوظف المتعلمون التعبير «${word}» في سياق ${item.ar}.`
+                    example_en: `I use "${word}" when I talk about ${item.en}.`,
+                    example_ar: `أستخدم التعبير «${word}» عندما أتحدث عن ${item.ar}.`
                 };
             });
         }
@@ -1469,6 +1500,8 @@
             const scenario = getTopicScenario(item);
             const model = getGrammarPracticeModel(item);
             const vocabulary = getTopicVocabulary(item);
+            const distractorWords = vocabulary.slice(1, 4).map(word => word.word);
+            const targetWord = vocabulary[1] || vocabulary[0];
 
             return {
                 id: item.id,
@@ -1479,17 +1512,17 @@
                 duration: ['B2', 'C1', 'C2'].includes(item.level) ? "60 mins" : "50 mins",
                 objectives_ar: [
                     `أشرح الفكرة الأساسية في درس «${item.ar}» بكلماتي.`,
-                    `أوظف المثال «${model.example_en}» في موقف تواصلي مناسب.`,
+                    `أوظف المثال «${model.example_en}» في حوار قصير.`,
                     `أستخدم مفردات الدرس لشرح رأيي أو الإجابة عن سؤال متابعة.`
                 ],
-                teacher_note_ar: `ابدأ من موقف «${scenario.placeAr}»، واطلب من المتعلم صياغة المثال «${model.example_en}» ثم تبرير اختياره. صحح البنية والمعنى معاً.`,
-                warmup_en: `${scenario.detailEn} How would you discuss "${item.en}" in this situation?`,
-                warmup_ar: `${scenario.detailAr} كيف تناقش موضوع «${item.ar}» في هذا الموقف؟`,
+                teacher_note_ar: `نصيحة: تخيّل نفسك في ${scenario.placeAr}. اقرأ المثال «${model.example_en}» بصوت عالٍ، ثم حاول تكوين جملة جديدة بالبنية نفسها، وفسّر لماذا اخترتها.`,
+                warmup_en: `${scenario.detailEn} How would you talk about "${item.en}" in this situation?`,
+                warmup_ar: `${scenario.detailAr} كيف تتحدث عن موضوع «${item.ar}» في هذا الموقف؟`,
                 dialogue: [
-                    { speaker: "Teacher", text_en: `Let's discuss ${item.en}. How would you express this idea: "${model.example_en}"?`, text_ar: `لنتحدث عن ${item.ar}. كيف تعبّر عن هذه الفكرة: «${model.example_ar}»؟` },
-                    { speaker: "Learner", text_en: model.example_en, text_ar: model.example_ar },
-                    { speaker: "Teacher", text_en: `Good. Which detail from the situation supports your answer?`, text_ar: "جيد. ما التفصيل في الموقف الذي يدعم إجابتك؟" },
-                    { speaker: "Learner", text_en: `${scenario.detailEn} That is why this example fits the topic.`, text_ar: `${scenario.detailAr} لذلك يناسب هذا المثال موضوع الدرس.` }
+                    { speaker: "SpeakerA", text_en: `Let's talk about ${item.en}. Can you say this idea in your own words?`, phonetic_ar: "", text_ar: `لنتحدث عن ${item.ar}. هل تستطيع قول هذه الفكرة بأسلوبك؟` },
+                    { speaker: "SpeakerB", text_en: model.example_en, phonetic_ar: "", text_ar: model.example_ar },
+                    { speaker: "SpeakerA", text_en: `Good. Which detail from the situation supports your answer?`, phonetic_ar: "", text_ar: `جيد. ما التفصيل في الموقف الذي يدعم إجابتك؟` },
+                    { speaker: "SpeakerB", text_en: `${scenario.detailEn} That is why this example fits the topic.`, phonetic_ar: "", text_ar: `${scenario.detailAr} لذلك يناسب هذا المثال موضوع الدرس.` }
                 ],
                 grammar: {
                     topic_en: model.topic_en,
@@ -1498,7 +1531,7 @@
                     table: [
                         { col1: "النمط", col2: model.example_en, col3: model.example_ar },
                         { col1: "السؤال", col2: model.question_en, col3: model.question_ar },
-                        { col1: "سياق الدرس", col2: `We are discussing ${item.en}.`, col3: `نناقش موضوع ${item.ar}.` }
+                        { col1: "الأخطاء الشائعة", col2: `Check the verb form and the word order in: ${model.question_en}`, col3: `راجع صيغة الفعل وترتيب الكلمات في: ${model.question_ar}` }
                     ],
                     phonics_ar: `اقرأ المثال «${model.example_en}» ببطء، ثم أعده بسرعة طبيعية مع نبر الكلمات المهمة ووضوح النهايات.`
                 },
@@ -1506,39 +1539,54 @@
                 reading: {
                     title_en: `A practical case: ${item.en}`,
                     title_ar: `موقف تطبيقي: ${item.ar}`,
-                    passage_en: `At ${scenario.placeEn}, ${scenario.detailEn} The learners connect the situation to ${item.en}. They practise the sentence "${model.example_en}" and explain why its structure and meaning fit the context. Each learner then gives one supporting detail and one clear conclusion.`,
-                    passage_ar: `في ${scenario.placeAr}، ${scenario.detailAr} يربط المتعلمون الموقف بموضوع ${item.ar}. ويتدربون على الجملة «${model.example_ar}» ويوضحون ملاءمة تركيبها ومعناها للسياق. ثم يقدم كل متعلم تفصيلاً داعماً وخلاصة واضحة.`,
+                    passage_en: `At ${scenario.placeEn}, ${scenario.detailEn} You read a short situation about ${item.en}. You try the sentence "${model.example_en}" and explain why its structure and meaning fit the situation. Then you add one supporting detail and one clear conclusion of your own.`,
+                    passage_ar: `في ${scenario.placeAr}، ${scenario.detailAr} تقرأ موقفاً قصيراً عن ${item.ar}. تجرّب الجملة «${model.example_ar}» وتوضح لماذا يناسب تركيبها ومعناها الموقف. ثم تضيف تفصيلاً داعماً وخلاصة واضحة من عندك.`,
                     questions: [
-                        { q_en: "Which sentence do the learners practise?", q_ar: "ما الجملة التي يتدرب عليها المتعلمون؟", ans_en: model.example_en, ans_ar: model.example_ar },
-                        { q_en: "Where does the practical discussion take place?", q_ar: "أين يجري النقاش التطبيقي؟", ans_en: `At ${scenario.placeEn}.`, ans_ar: `في ${scenario.placeAr}.` }
+                        { q_en: `Which sentence do you practise for "${item.en}"?`, q_ar: `ما الجملة التي تتدرب عليها في درس «${item.ar}»؟`, ans_en: model.example_en, ans_ar: model.example_ar },
+                        { q_en: `Where does the conversation about "${item.en}" take place?`, q_ar: `أين يجري الحوار الخاص بموضوع «${item.ar}»؟`, ans_en: `At ${scenario.placeEn}.`, ans_ar: `في ${scenario.placeAr}.` }
                     ]
                 },
                 exercises: [
                     {
                         type: "mcq",
-                        question_en: model.question_en,
-                        question_ar: model.question_ar,
+                        question_en: `[${item.en}] ${model.question_en}`,
+                        question_ar: `[${item.ar}] ${model.question_ar}`,
                         options: model.options,
                         answer: model.answer,
                         explanation_ar: model.explanation_ar
                     },
                     {
                         type: "mcq",
-                        question_en: `Which word means "${vocabulary[0].meaning_ar}"?`,
-                        question_ar: `ما الكلمة التي تعني «${vocabulary[0].meaning_ar}»؟`,
+                        question_en: `Which word means "${vocabulary[0].meaning_ar}" (topic: ${item.en})?`,
+                        question_ar: `ما الكلمة التي تعني «${vocabulary[0].meaning_ar}» (موضوع: ${item.ar})؟`,
                         options: vocabulary.slice(0, 4).map(word => word.word),
                         answer: vocabulary[0].word,
                         explanation_ar: `كلمة ${vocabulary[0].word} تعني «${vocabulary[0].meaning_ar}».`
                     },
                     {
+                        type: "mcq",
+                        question_en: `Choose the best word for "${item.en}": "___ helps me add a clear detail about ${item.ar}."`,
+                        question_ar: `اختر الكلمة المناسبة لموضوع «${item.ar}»: "___ تساعدني على إضافة تفصيل واضح."`,
+                        options: [targetWord.word, ...distractorWords.slice(0, 3)],
+                        answer: targetWord.word,
+                        explanation_ar: `كلمة ${targetWord.word} تعني «${targetWord.meaning_ar}»، وهي مناسبة لإضافة تفصيل في هذا الدرس.`
+                    },
+                    {
                         type: "fill",
-                        question_en: model.fill_question_en,
-                        question_ar: model.fill_question_ar,
+                        question_en: `[${item.en}] ${model.fill_question_en}`,
+                        question_ar: `[${item.ar}] ${model.fill_question_ar}`,
                         answer: model.fill_answer,
                         explanation_ar: model.explanation_ar
+                    },
+                    {
+                        type: "fill",
+                        question_en: `Write one sentence in English using "${vocabulary[2] ? vocabulary[2].word : vocabulary[0].word}" (${item.en}).`,
+                        question_ar: `اكتب جملة واحدة بالإنجليزية تستخدم فيها «${vocabulary[2] ? vocabulary[2].word : vocabulary[0].word}» (${item.ar}).`,
+                        answer: vocabulary[2] ? vocabulary[2].example_en : vocabulary[0].example_en,
+                        explanation_ar: `استخدم الكلمة «${vocabulary[2] ? vocabulary[2].word : vocabulary[0].word}» داخل جملة واضحة، وتأكد من مطابقة الفعل للفاعل.`
                     }
                 ],
-                homework_ar: `اكتب فقرة من 5 إلى 8 أسطر عن «${item.ar}». استخدم المثال «${model.example_en}» وثلاث كلمات من المفردات، ثم أضف رأياً أو نتيجة تدعمها بتفصيل.`
+                homework_ar: `اكتب فقرة من 6 إلى 10 أسطر عن «${item.ar}». استخدم المثال «${model.example_en}» وثلاث كلمات من المفردات، ثم أضف رأياً أو نتيجة تدعمها بتفصيل.`
             };
         }
 
@@ -1817,10 +1865,10 @@
             if (currentTab === 'overview') {
                 tabContentHtml = `
                     <div class="space-y-6 animate-fadeIn">
-                        <!-- ملاحظة الأستاذ (تختفي تلقائياً في وضع العرض للتلميذ) -->
-                        <div class="lesson-card teacher-only bg-amber-50 dark:bg-amber-950/30 border-r-4 border-amber-500 p-4 rounded-2xl shadow-sm">
+                        <!-- نصيحة عملية موجّهة مباشرة إلى التلميذ -->
+                        <div class="lesson-card bg-amber-50 dark:bg-amber-950/30 border-r-4 border-amber-500 p-4 rounded-2xl shadow-sm">
                             <div class="flex items-center gap-2 text-amber-800 dark:text-gold-400 font-bold text-sm mb-1">
-                                <span>👨‍🏫 ملاحظة خاصة بالأستاذ (تُخفى تلقائياً عند تفعيل وضع العرض للتلميذ):</span>
+                                <span>💡 نصيحة للنجاح في هذا الدرس:</span>
                             </div>
                             <p class="text-sm text-amber-900/90 dark:text-amber-100/90 leading-relaxed">${lesson.teacher_note_ar}</p>
                         </div>
@@ -1848,7 +1896,7 @@
                                 <p class="text-sm text-slate-200 mt-1">${lvlInfo.goalAr}</p>
                             </div>
                             <button onclick="setTab('dialogue')" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-950 font-bold text-sm transition shadow-md">
-                                ابدأ الشرح مع التلميذ ←
+                                ابدأ الدرس ←
                             </button>
                         </div>
                     </div>
@@ -1880,13 +1928,15 @@
 
                             <div class="space-y-4">
                                 ${lesson.dialogue.map(line => {
-                                    const isTeacher = line.speaker.toLowerCase() === 'teacher';
+                                    const rawSpeaker = String(line.speaker || '').toLowerCase();
+                                    const isFirst = rawSpeaker === 'spealera' || rawSpeaker === 'teacher' || rawSpeaker === 'a';
+                                    const speakerLabel = isFirst ? '🗣️ Speaker A' : '🎧 Speaker B';
                                     return `
-                                        <div class="flex flex-col ${isTeacher ? 'items-start' : 'items-end'}">
-                                            <div class="lesson-card max-w-2xl w-full rounded-2xl p-4 border transition hover:shadow-md ${isTeacher ? 'bg-slate-50 dark:bg-navy-850 border-slate-200 dark:border-slate-700 rounded-tr-none' : 'bg-amber-50/70 dark:bg-amber-950/25 border-amber-200 dark:border-amber-800/50 rounded-tl-none'}">
+                                        <div class="flex flex-col ${isFirst ? 'items-start' : 'items-end'}">
+                                            <div class="lesson-card max-w-2xl w-full rounded-2xl p-4 border transition hover:shadow-md ${isFirst ? 'bg-slate-50 dark:bg-navy-850 border-slate-200 dark:border-slate-700 rounded-tr-none' : 'bg-amber-50/70 dark:bg-amber-950/25 border-amber-200 dark:border-amber-800/50 rounded-tl-none'}">
                                                 <div class="flex items-center justify-between mb-1.5">
-                                                    <span class="text-xs font-bold px-2.5 py-0.5 rounded-full ${isTeacher ? 'bg-navy-900 text-gold-400' : 'bg-amber-500 text-navy-950'}">
-                                                        ${isTeacher ? '👨‍🏫 الأستاذ (Teacher)' : '🎓 المتعلم (Learner)'}
+                                                    <span class="text-xs font-bold px-2.5 py-0.5 rounded-full ${isFirst ? 'bg-navy-900 text-gold-400' : 'bg-amber-500 text-navy-950'}">
+                                                        ${speakerLabel}
                                                     </span>
                                                     <div class="flex items-center gap-1.5">
                                                         <button onclick="speakText('${escapeQuotes(line.text_en)}', 0.72)" title="نطق بطيء للتدريب" class="px-2 py-1 rounded-lg bg-slate-200/80 dark:bg-slate-700 text-xs font-bold hover:bg-amber-400 hover:text-navy-950 transition">
@@ -2341,7 +2391,7 @@
                 btn.innerHTML = `<span>ع</span><span>الترجمة: مخفية</span>`;
             }
             renderCurrentLesson();
-            showToast(showArabic ? "تم إظهار الترجمة العربية" : "تم إخفاء الترجمة لاختبار فهم التلميذ", "🌐");
+            showToast(showArabic ? "تم إظهار الترجمة العربية" : "تم إخفاء الترجمة لاختبار الفهم", "🌐");
         }
 
         function togglePhonetic() {
@@ -2365,13 +2415,13 @@
             const btn = document.getElementById('focus-mode-btn');
             btn.setAttribute('aria-pressed', String(isFocusMode));
             if (isFocusMode) {
-                btn.innerHTML = `<span>🔙</span><span>إنهاء وضع العرض</span>`;
+                btn.innerHTML = `<span>🔙</span><span>إنهاء وضع التركيز</span>`;
                 btn.className = "px-3 py-2 rounded-xl text-xs sm:text-sm font-bold bg-rose-600 text-white shadow-md hover:bg-rose-500 transition flex items-center gap-1.5";
-                showToast("تم تفعيل وضع العرض للتلميذ: أُخفيت القوائم وملاحظات الأستاذ وكُبّر الخط.", "🖥️");
+                showToast("تم تفعيل وضع التركيز: أُخفيت القائمة وكُبّر الخط لتسهيل القراءة.", "🎯");
             } else {
-                btn.innerHTML = `<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"></path></svg><span>وضع العرض للتلميذ</span>`;
+                btn.innerHTML = `<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"></path></svg><span>وضع التركيز</span>`;
                 btn.className = "px-3 py-2 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-l from-amber-500 to-yellow-500 text-navy-950 shadow-md hover:brightness-110 transition flex items-center gap-1.5";
-                showToast("تمت العودة إلى وضع الأستاذ الكامل.", "👨‍🏫");
+                showToast("تمت العودة إلى العرض العادي.", "✨");
             }
         }
 
@@ -2396,38 +2446,6 @@
             const button = document.getElementById('mobile-menu-btn');
             button.setAttribute('aria-expanded', 'false');
             button.setAttribute('aria-label', 'فتح فهرس الدروس');
-        }
-
-        // دعم استيراد ملف JSON خارجي إذا رغب الأستاذ بتحديث أو دمج بيانات إضافية
-        function handleJsonUpload(event) {
-            const file = event.target.files[0];
-            if (!file) return;
-            const reader = new FileReader();
-            reader.onload = function(e) {
-                try {
-                    const parsed = JSON.parse(e.target.result);
-                    const incomingLessons = Array.isArray(parsed) ? parsed : (parsed.lessons || []);
-                    if (incomingLessons.length > 0) {
-                        const map = new Map(ALL_LESSONS.map(l => [l.id, l]));
-                        incomingLessons.forEach((item, index) => {
-                            const id = item.id || item.lesson_number || (index + 1);
-                            const existing = map.get(id) || {};
-                            map.set(id, { ...existing, ...item, id });
-                        });
-                        ALL_LESSONS = Array.from(map.values()).sort((a, b) => a.id - b.id);
-                        renderLevelPills();
-                        renderSidebarLessons();
-                        updateLessonNavigation();
-                        renderCurrentLesson();
-                        showToast(`تم دمج ${incomingLessons.length} درس من ملف JSON بنجاح!`, "📂");
-                    } else {
-                        showToast("لم يتم العثور على مصفوفة دروس صالحة في الملف.", "⚠️");
-                    }
-                } catch (err) {
-                    showToast("حدث خطأ أثناء قراءة ملف JSON.", "❌");
-                }
-            };
-            reader.readAsText(file);
         }
 
         function escapeQuotes(str) {

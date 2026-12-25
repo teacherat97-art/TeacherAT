@@ -140,9 +140,9 @@
     <p>تابع التدريب على نفس الدرس من خلال الموردين المرتبطين به.</p>
     <div class="hero-actions">
       <a class="btn primary" href="{{ url_for('quiz_page', grade_id=grade.grade_id, subject_id=subject.subject_id, term_id=term.term_id, unit_id=unit.unit_id, lesson_id=lesson.lesson_id) }}">الأداة التعليمية لهذا الدرس<br><small>Educational Tool</small></a>
-      {% if lesson_games_url %}<a class="btn primary" href="{{ lesson_games_url }}">الألعاب التعليمية لهذا الدرس<br><small>Educational Games</small></a>{% else %}<span class="btn ghost" aria-disabled="true">الألعاب التعليمية لهذا الدرس<br><small>غير متاحة لهذا الدرس حاليًا</small></span>{% endif %}
+      {% if lesson_games_url %}<a class="btn primary" href="{{ lesson_games_url }}">الألعاب التعليمية لهذا الدرس<br><small>Educational Games</small></a>{% else %}<span class="btn ghost" aria-disabled="true">الألعاب التعليمية لهذا الدرس<br><small>تُجهّز قريبًا</small></span>{% endif %}
     </div>
-    {% if not lesson_games_url %}<p style="opacity:.8;font-size:.9rem;margin-top:8px">ℹ️ لا توجد بيانات ألعاب لهذا الدرس تحديدًا بعد.</p>{% endif %}
+    {% if not lesson_games_url %}<p style="opacity:.8;font-size:.9rem;margin-top:8px">ℹ️ ألعاب هذا الدرس تُجهّز قريبًا.</p>{% endif %}
   </div>
 </section>
 

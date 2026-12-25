@@ -106,11 +106,11 @@
 </div>
 {% endif %}
 <div class="panel lc-cta" id="lesson-resources"><h2>أكمل تعلّم هذا الدرس</h2><p>راجع نفس الدرس عبر الأدوات والألعاب التعليمية المرتبطة به.</p><div class="hero-actions">
-{% if tool_url %}<a class="btn primary" href="{{ tool_url }}">الأداة التعليمية لهذا الدرس<br><small>Educational Tool</small></a>{% else %}<span class="btn ghost lc-unavailable" aria-disabled="true">الأداة التعليمية لهذا الدرس<br><small>غير متاحة لهذا الدرس حاليًا</small></span>{% endif %}
-{% if games_url %}<a class="btn primary" href="{{ games_url }}">الألعاب التعليمية لهذا الدرس<br><small>Educational Games</small></a>{% else %}<span class="btn ghost lc-unavailable" aria-disabled="true">الألعاب التعليمية لهذا الدرس<br><small>غير متاحة لهذا الدرس حاليًا</small></span>{% endif %}
+{% if tool_url %}<a class="btn primary" href="{{ tool_url }}">الأداة التعليمية لهذا الدرس<br><small>Educational Tool</small></a>{% else %}<span class="btn ghost lc-unavailable" aria-disabled="true">الأداة التعليمية لهذا الدرس<br><small>تُجهّز قريبًا</small></span>{% endif %}
+{% if games_url %}<a class="btn primary" href="{{ games_url }}">الألعاب التعليمية لهذا الدرس<br><small>Educational Games</small></a>{% else %}<span class="btn ghost lc-unavailable" aria-disabled="true">الألعاب التعليمية لهذا الدرس<br><small>تُجهّز قريبًا</small></span>{% endif %}
 </div>
-{% if not games_url and not games_artifact_available %}<p class="lc-note">ℹ️ لم تُرفع بعد بيانات ألعاب لهذا الدرس تحديدًا (لا يوجد ملف في <code>data/games</code> أو <code>data/generated/lesson_builder</code>).</p>{% endif %}
-{% if not tool_url and not tool_artifact_available %}<p class="lc-note">ℹ️ لم تُرفع بعد بيانات الأداة التعليمية لهذا الدرس تحديدًا (لا يوجد ملف في <code>data/generated/lesson_builder</code>).</p>{% endif %}
+{% if not games_url and not games_artifact_available %}<p class="lc-note">ℹ️ ألعاب هذا الدرس تُجهّز قريبًا، تابعنا.</p>{% endif %}
+{% if not tool_url and not tool_artifact_available %}<p class="lc-note">ℹ️ أداة هذا الدرس تُجهّز قريبًا، تابعنا.</p>{% endif %}
 </div>
 {% if canonical_navigation %}<div class="hero-actions"><a class="btn ghost" href="{{ url_for('lesson_content_unit', grade_id=cur.level, term_id=cur.term.id, unit_id=cur.sequence_or_unit.id, section=cur.section.id) if cur.section else url_for('lesson_content_unit', grade_id=cur.level, term_id=cur.term.id, unit_id=cur.sequence_or_unit.id) }}">العودة إلى قائمة الدروس</a></div>{% elif legacy_lesson %}<div class="hero-actions"><a class="btn ghost" href="{{ url_for('content_unit_lessons', unit_id=legacy_lesson.unit_id) }}">العودة إلى قائمة الدروس</a></div>{% else %}<div class="hero-actions"><a class="btn ghost" href="{{ url_for('lesson_content_unit', grade_id=cur.level, term_id=cur.term.id, unit_id=cur.sequence_or_unit.id, section=cur.section.id) if cur.section else url_for('lesson_content_unit', grade_id=cur.level, term_id=cur.term.id, unit_id=cur.sequence_or_unit.id) }}">العودة إلى قائمة الدروس</a></div>{% endif %}
 </div></section>

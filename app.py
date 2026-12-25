@@ -3747,6 +3747,12 @@ def about():
 
 SCHOOL_STRUCTURE_FILE = BASE_DIR / "teacherat_algeria_school_structure.json"
 
+# Marketing badges for public pages. Only grade 3AP-4MS English is complete.
+LESSONS_READY_GRADE_IDS = SCHOOL_SUBSCRIPTION_SCOPES
+LESSONS_SOON_LABEL = "قريبًا"
+LESSONS_COMING_LABEL = "يُجهّز قريبًا"
+LESSONS_COMPLETE_LABEL = "مكتملة"
+
 
 def load_school_structure():
     if not SCHOOL_STRUCTURE_FILE.exists():
@@ -3757,139 +3763,170 @@ def load_school_structure():
         return {}
 
 
-def build_courses_hub():
-    """Build the single organized Lessons + Courses page data.
-
-    Sections:
-      1. English CEFR A0-C2 (separate 1000 DZD subscription).
-      2. School years 3AP-4MS (ready English lessons, each own 1000 DZD).
-      3. Other stages (1AP, 2AP, secondary): structure only, content pending.
-    """
-    structure = load_school_structure()
-    student_profile = None
-    if current_user.is_authenticated and getattr(current_user, "role", None) == "student":
-        student_profile = current_user.student_profile
-
-    active_scopes = active_educational_accesses(current_user) if current_user.is_authenticated else {}
-    is_admin = bool(current_user.is_authenticated and current_user.role == "admin")
-
-    def scope_state(scope):
-        if is_admin:
-            return {"active": True, "pending": False, "label": "صلاحية المدير"}
-        if scope in active_scopes:
-            return {"active": True, "pending": False, "label": "مفعّل في حسابك"}
-        if current_user.is_authenticated and pending_educational_access(current_user, scope):
-            return {"active": False, "pending": True, "label": "طلب قيد المراجعة"}
-        return {"active": False, "pending": False, "label": "غير مشترك"}
-
-    # ---- 1. English CEFR A0-C2 ----
-    cefr_state = scope_state(FOUNDATION_COURSE_ACCESS_ID)
-    cefr_levels = []
-    for level_code in ["A0", "A1", "A2", "B1", "B2", "C1", "C2"]:
-        cefr_levels.append({"code": level_code, "label": f"{level_code}", "has_lessons": False})
-    cefr_section = {
-        "scope": FOUNDATION_COURSE_ACCESS_ID,
-        "state": cefr_state,
-        "levels": cefr_levels,
-        "available": True,
-        "can_open": bool(is_admin or cefr_state["active"]),
-        "curriculum_url": url_for("english_foundation_curriculum") if (is_admin or cefr_state["active"]) else None,
-        "placement_url": url_for("english_placement_test"),
-        "subscribe_url": url_for("educational_access_payment", grade_id=FOUNDATION_COURSE_ACCESS_ID),
-        "locked_message": "مسار A0-C2 مستقل تمامًا، ولا يفتح دروس 3AP-4MS. الاشتراك فيه 1000 دج لمدة 31 يومًا.",
-    }
-
-    # ---- 2. School years 3AP-4MS (English lessons ready) ----
-    school_rows = []
-    for grade_id in SCHOOL_SUBSCRIPTION_SCOPES:
-        meta = CANONICAL_GRADE_META.get(grade_id, {})
-        index = load_lesson_content_index(grade_id) or {}
-        terms = index.get("terms") or []
-        unit_count = sum(len(term.get("units") or []) for term in terms)
-        lesson_count = sum(
-            len(unit.get("lessons") or [])
-            for term in terms
-            for unit in (term.get("units") or [])
-        )
-        state = scope_state(grade_id)
-        school_rows.append({
-            "grade_id": grade_id,
-            "name_ar": meta.get("name_ar") or grade_id,
-            "name_en": meta.get("name_en") or "",
-            "stage_key": meta.get("stage_key") or "",
-            "term_count": len(terms),
-            "unit_count": unit_count,
-            "lesson_count": lesson_count,
-            "has_content": lesson_count > 0,
-            "state": state,
-            "is_student_own_grade": bool(student_profile and normalize_student_grade(student_profile.grade) == grade_id),
-            "lessons_url": url_for("lesson_content_grade", grade_id=grade_id),
-            "subscribe_url": url_for("educational_access_payment", grade_id=grade_id),
-        })
-    school_section = {
-        "rows": school_rows,
-        "locked_message": "كل مستوى باشتراك مستقل 1000 دج يفتح دروس المستوى + أدواته + ألعابه فقط، ولا يفتح مسار A0-C2 ولا أي مستوى آخر.",
-    }
-
-    # ---- 3. Other stages (structure only, no content uploaded yet) ----
-    structure_meta = {}
+def _structure_grade_meta(structure):
+    meta = {}
     for stage in (structure.get("stages") or []):
         for grade in (stage.get("grades") or []):
-            structure_meta.setdefault(grade.get("grade_id"), grade)
+            meta.setdefault(str(grade.get("grade_id") or ""), grade)
+    return meta
 
-    def stage_block(stage_id, title, grade_ids, note):
-        rows = []
-        for grade_id in grade_ids:
-            grade_data = structure_meta.get(grade_id) or {}
-            subjects = []
-            seen = set()
-            for term in (grade_data.get("terms") or []):
-                for subject in (term.get("subjects") or []):
-                    name = subject.get("name_ar") if isinstance(subject, dict) else None
-                    if name and name not in seen:
-                        seen.add(name)
-                        subjects.append(name)
-            streams = []
-            stream_terms = set()
-            for stream in (grade_data.get("streams") or []):
-                streams.append(stream.get("name_ar") or stream.get("stream_id") or "")
-                for term in (stream.get("terms") or []):
-                    stream_terms.add(term.get("name_ar") or term.get("term_id") or "")
-            term_names = [term.get("name_ar") or term.get("term_id") for term in (grade_data.get("terms") or [])]
-            if not term_names and stream_terms:
-                term_names = sorted(stream_terms)
-            rows.append({
-                "grade_id": grade_id,
-                "name_ar": grade_data.get("name_ar") or grade_id,
-                "subjects": subjects,
-                "terms": term_names,
-                "streams": streams,
-                "content_status": "لم يُرفع محتوى الدروس بعد",
-            })
-        return {"stage_id": stage_id, "title": title, "note": note, "rows": rows}
 
-    other_sections = [
-        stage_block("primary_other", "الابتدائي — 1AP و 2AP", ["1AP", "2AP"], "الهيكل جاهز (المواد والفصول)، ومحتوى الدروس لم يُرفع بعد."),
-        stage_block("secondary", "الثانوي — 1AS إلى 3AS", ["1AS", "2AS", "3AS"], "الهيكل جاهز (الشعب والمواد والفصول)، ومحتوى الدروس لم يُرفع بعد."),
+def _subject_names_from_grade(grade_data):
+    """Collect subject names (Arabic) for one grade, including stream subjects."""
+    names = []
+    seen = set()
+    sources = list(grade_data.get("terms") or [])
+    for stream in (grade_data.get("streams") or []):
+        sources.extend(stream.get("terms") or [])
+    for term in sources:
+        for subject in (term.get("subjects") or []):
+            name = subject.get("name_ar") if isinstance(subject, dict) else None
+            if name and name not in seen:
+                seen.add(name)
+                names.append(name)
+    return names
+
+
+def _stream_names_from_grade(grade_data):
+    return [
+        stream.get("name_ar") or stream.get("stream_id") or ""
+        for stream in (grade_data.get("streams") or [])
     ]
 
+
+def _term_names_from_grade(grade_data):
+    terms = [term.get("name_ar") or term.get("term_id") for term in (grade_data.get("terms") or [])]
+    if not terms:
+        seen = set()
+        for stream in (grade_data.get("streams") or []):
+            for term in (stream.get("terms") or []):
+                name = term.get("name_ar") or term.get("term_id")
+                if name and name not in seen:
+                    seen.add(name)
+                    terms.append(name)
+    return terms
+
+
+def _is_english_subject(subject_name: str) -> bool:
+    return "الإنجليزية" in str(subject_name or "")
+
+
+def build_lessons_hub():
+    """Build the public Lessons page data (grades 1AP -> BAC with subjects).
+
+    Only English in 3AP-4MS carries the "مكتملة" badge. Everything else is a
+    marketing status ("قريبًا" / "يُجهّز قريبًا") and never links to the
+    ready English subscription.
+    """
+    structure = load_school_structure()
+    structure_meta = _structure_grade_meta(structure)
+    student_grade = None
+    if getattr(current_user, "is_authenticated", False) and getattr(current_user, "role", None) == "student" and getattr(current_user, "student_profile", None):
+        student_grade = normalize_student_grade(current_user.student_profile.grade)
+
+    def grade_row(grade_id, extra=None):
+        grade_data = structure_meta.get(grade_id) or {}
+        subjects = []
+        for name in _subject_names_from_grade(grade_data):
+            is_english = _is_english_subject(name)
+            ready = is_english and grade_id in LESSONS_READY_GRADE_IDS
+            subjects.append({
+                "name": name,
+                "is_english": is_english,
+                "ready": ready,
+                "status_label": LESSONS_COMPLETE_LABEL if ready else (LESSONS_SOON_LABEL if is_english else LESSONS_SOON_LABEL),
+            })
+        row = {
+            "grade_id": grade_id,
+            "name_ar": grade_data.get("name_ar") or grade_id,
+            "name_en": grade_data.get("name_en") or "",
+            "terms": _term_names_from_grade(grade_data),
+            "streams": _stream_names_from_grade(grade_data),
+            "subjects": subjects,
+            "english_ready": grade_id in LESSONS_READY_GRADE_IDS,
+            "has_english": any(item["is_english"] for item in subjects),
+            "status_label": LESSONS_COMING_LABEL,
+            "is_student_grade": grade_id == student_grade,
+        }
+        if extra:
+            row.update(extra)
+        return row
+
+    stage_defs = [
+        ("primary", "الابتدائي", "من السنة الأولى إلى السنة الخامسة ابتدائي", ["1AP", "2AP", "3AP", "4AP", "5AP"]),
+        ("middle", "المتوسط", "من السنة الأولى إلى السنة الرابعة متوسط", ["1MS", "2MS", "3MS", "4MS"]),
+        ("secondary", "الثانوي والبكالوريا", "من السنة الأولى ثانوي إلى البكالوريا", ["1AS", "2AS", "3AS"]),
+    ]
+    stages = []
+    for stage_id, title, description, grade_ids in stage_defs:
+        rows = [grade_row(grade_id) for grade_id in grade_ids]
+        stages.append({
+            "stage_id": stage_id,
+            "title": title,
+            "description": description,
+            "grades": rows,
+        })
+
     return {
-        "cefr": cefr_section,
-        "school": school_section,
-        "other_stages": other_sections,
+        "stages": stages,
+        "ready_grade_ids": list(LESSONS_READY_GRADE_IDS),
+        "complete_label": LESSONS_COMPLETE_LABEL,
+        "soon_label": LESSONS_SOON_LABEL,
+        "coming_label": LESSONS_COMING_LABEL,
+        "student_grade": student_grade,
+    }
+
+
+def build_courses_page():
+    """Build the independent Courses page data (English CEFR A0-C2)."""
+    active_scopes = active_educational_accesses(current_user) if getattr(current_user, "is_authenticated", False) else {}
+    is_admin = bool(getattr(current_user, "is_authenticated", False) and current_user.role == "admin")
+    state = {"active": False, "pending": False, "label": "ابدأ الآن"}
+    if is_admin:
+        state = {"active": True, "pending": False, "label": "مفتوح لك"}
+    elif FOUNDATION_COURSE_ACCESS_ID in active_scopes:
+        state = {"active": True, "pending": False, "label": "مفعّل في حسابك"}
+    elif current_user.is_authenticated and pending_educational_access(current_user, FOUNDATION_COURSE_ACCESS_ID):
+        state = {"active": False, "pending": True, "label": "طلبك قيد المراجعة"}
+    can_open = bool(is_admin or state["active"])
+    cefr_levels = []
+    level_meta = {
+        "A0": ("التمهيدي", "الحروف والتحيات والأرقام والتعريف بالنفس"),
+        "A1": ("المبتدئ", "المواقف اليومية والأسرة والوقت والتسوق"),
+        "A2": ("ما قبل المتوسط", "الماضي والخطط والسفر والصحة والمقارنات"),
+        "B1": ("المتوسط", "الآراء وسرد القصص والعمل والدراسة"),
+        "B2": ("فوق المتوسط", "النقاش والحجج والتكنولوجيا والشرط المتقدم"),
+        "C1": ("المتقدم", "الطلاقة الأكاديمية والتعابير الدقيقة وتحليل النصوص"),
+        "C2": ("الإتقان", "الفروق الدلالية والخطابة والنقد الأدبي"),
+    }
+    total_lessons = 0
+    for index, level_code in enumerate(["A0", "A1", "A2", "B1", "B2", "C1", "C2"], start=1):
+        name_ar, goal_ar = level_meta[level_code]
+        cefr_levels.append({"code": level_code, "name_ar": name_ar, "goal_ar": goal_ar, "order": index})
+        total_lessons += 15
+    return {
+        "scope": FOUNDATION_COURSE_ACCESS_ID,
+        "state": state,
+        "can_open": can_open,
+        "levels": cefr_levels,
+        "lesson_count": total_lessons,
+        "curriculum_url": url_for("english_foundation_curriculum") if can_open else None,
+        "placement_url": url_for("english_placement_test"),
+        "subscribe_url": url_for("educational_access_payment", grade_id=FOUNDATION_COURSE_ACCESS_ID),
         "price_dzd": CONTENT_SUBSCRIPTION_PRICE_DZD,
     }
 
 
 @app.route("/courses")
 def courses():
-    # One unified page for Lessons + Courses (replaces the old split between
-    # /courses and /lesson-content). Public: shows the structure and status.
-    return render_template(
-        "courses.html",
-        courses_hub=build_courses_hub(),
-        alpha_state="guide",
-    )
+    # Independent Courses page: the English CEFR A0-C2 course only.
+    return render_template("courses.html", courses_page=build_courses_page(), alpha_state="guide")
+
+
+@app.route("/lessons")
+def lessons_hub():
+    # Independent Lessons page: all levels 1AP -> BAC with their subjects.
+    return render_template("lessons.html", lessons_hub=build_lessons_hub(), alpha_state="guide")
 
 
 @app.route("/contact")
@@ -5294,9 +5331,9 @@ def learn_lesson(lesson_id):
 
     if not can_access_premium:
         return render_template(
-            "page.html", title="هذا الدرس خاص بصاحب المحتوى",
-            content="الدروس والدورات ليست ضمن اشتراك الأدوات والألعاب ولا ضمن التجربة المجانية.",
-            action_url=url_for("home") + "#free-trials", action_label="جرّب الأدوات والألعاب المجانية",
+            "page.html", title="هذا الدرس متاح ضمن الاشتراك",
+            content="هذا الدرس يُفتح باشتراك مستواه (1000 دج لمدة 31 يومًا). جرّب أيضًا الأدوات والألعاب المجانية من الصفحة الرئيسية.",
+            action_url=url_for("courses"), action_label="استعرض الدورات والاشتراكات",
             alpha_state="locked"
         ), 403
 
@@ -5378,8 +5415,8 @@ def admin_teacher_cv(teacher_id):
 @app.route("/content")
 @login_required
 def content_library():
-    # Unified page: /content now opens the single Lessons + Courses page.
-    return redirect(url_for("courses"))
+    # Content bookmarks open the public Lessons page (grades 1AP -> BAC).
+    return redirect(url_for("lessons_hub"))
 
 
 @app.route("/content/stage/<stage_key>")
@@ -5389,7 +5426,7 @@ def content_stage(stage_key):
     if not stage:
         return render_template("404.html", message="لم يتم العثور على المرحلة.", alpha_state="try_again"), 404
     if current_user.role == "student":
-        return redirect(url_for("courses"))
+        return redirect(url_for("lessons_hub"))
     grades = canonical_grade_rows_for_stage(stage_key) if stage_key in {"primary", "middle"} else ContentGrade.query.filter_by(stage_key=stage_key).order_by(ContentGrade.grade_order.asc(), ContentGrade.id.asc()).all()
     return render_template("content_stage.html", stage=stage, stage_key=stage_key, grades=grades, **content_admin_context(), alpha_state="guide")
 
@@ -5848,8 +5885,8 @@ def lesson_content_grade(grade_id: str):
 
 @app.route("/lesson-content")
 def lesson_content_home():
-    # One organized lessons page for both /courses and /lesson-content.
-    return courses()
+    # Legacy URL kept working: renders the independent Lessons page directly.
+    return render_template("lessons.html", lessons_hub=build_lessons_hub(), alpha_state="guide")
 
 
 @app.route("/lesson-content/<grade_id>/<term_id>/<unit_id>")
@@ -7044,9 +7081,9 @@ def student_dashboard():
 @login_required
 def student_teacher_content_payment(teacher_id):
     return render_template(
-        "page.html", title="اشتراك الدروس منفصل",
-        content="لم تعد صفحة الدروس والدورات جزءًا من اشتراك 1000 دج. هذا الاشتراك مخصص فقط للأدوات التعليمية والألعاب حسب المستوى.",
-        action_url=url_for("home"), action_label="العودة إلى الرئيسية", alpha_state="locked"
+        "page.html", title="اشتراك الدروس مستقل",
+        content="دروس السنة الدراسية تُفتح باشتراك مستقل (1000 دج) لمستواك الدراسي. راجع صفحة الدروس لاختيار مستواك.",
+        action_url=url_for("lessons_hub"), action_label="صفحة الدروس", alpha_state="locked"
     ), 403
 
 
@@ -7054,7 +7091,7 @@ def student_teacher_content_payment(teacher_id):
 @login_required
 def student_course_payment(course_id, subscription_type):
     if subscription_type == "content":
-        return render_template("page.html", title="اشتراك الدروس منفصل", content="اشتراك 1000 دج مخصص للأدوات التعليمية والألعاب فقط، وليس لدروس الأستاذ.", action_url=url_for("home"), action_label="العودة إلى الرئيسية", alpha_state="locked"), 403
+        return render_template("page.html", title="اشتراك الدروس مستقل", content="دروس المستوى الدراسي تُفتح باشتراك مستقل (1000 دج) من صفحة الدروس.", action_url=url_for("lessons_hub"), action_label="صفحة الدروس", alpha_state="locked"), 403
     if current_user.role != "student" or not current_user.student_profile:
         return render_template("404.html", message="هذه الصفحة خاصة بالتلاميذ.", alpha_state="try_again"), 403
 

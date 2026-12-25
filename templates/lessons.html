@@ -1,0 +1,99 @@
+{% extends "base.html" %}
+{% set title = "الدروس | TeacherAT" %}
+{% block content %}
+<style>
+.lhub{max-width:1120px;margin:auto;display:grid;gap:24px}
+.lhub-stage{display:grid;gap:14px}
+.lhub-stage-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+.lhub-stage-head h2{margin:0}
+.lhub-note{font-size:.92rem;opacity:.85;margin:0}
+.lhub-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.lhub-grade{display:flex;flex-direction:column;gap:10px;cursor:pointer}
+.lhub-grade[open]{border-color:rgba(214,168,43,.55)}
+.lhub-grade summary{list-style:none;cursor:pointer;display:flex;flex-direction:column;gap:6px}
+.lhub-grade summary::-webkit-details-marker{display:none}
+.lhub-grade-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.lhub-grade h3{margin:0;font-size:1.08rem}
+.lhub-badge{font-size:.75rem;padding:4px 11px;border-radius:999px;white-space:nowrap;font-weight:800}
+.lhub-badge.ready{border:1px solid rgba(46,160,67,.5);background:rgba(46,160,67,.14);color:inherit}
+.lhub-badge.soon{border:1px solid rgba(230,170,40,.5);background:rgba(230,170,40,.14);opacity:.9}
+.lhub-badge.coming{border:1px dashed rgba(148,163,184,.6);background:rgba(148,163,184,.12);opacity:.85}
+.lhub-subjects{display:grid;gap:7px;margin-top:6px;padding-top:10px;border-top:1px dashed rgba(214,168,43,.3)}
+.lhub-subject{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 10px;border-radius:12px;background:rgba(255,255,255,.045);font-size:.9rem}
+.lhub-subject.ready{background:rgba(46,160,67,.1);border:1px solid rgba(46,160,67,.28)}
+.lhub-subject .lhub-mini{font-size:.7rem;padding:2px 8px;border-radius:999px;border:1px solid rgba(148,163,184,.45);opacity:.85;white-space:nowrap}
+.lhub-hint{font-size:.8rem;opacity:.7}
+.lhub-links{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.lhub-links a{font-size:.78rem;padding:4px 10px;border-radius:10px;border:1px solid rgba(214,168,43,.35);background:rgba(214,168,43,.08);text-decoration:none;color:inherit}
+.lhub-links a:hover{border-color:rgba(214,168,43,.7)}
+.lhub-streams{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.lhub-streams span{font-size:.74rem;padding:3px 8px;border-radius:999px;background:rgba(255,255,255,.05)}
+@media(max-width:700px){.lhub-grid{grid-template-columns:1fr}}
+</style>
+
+<section class="page-hero">
+  <div>
+    <span class="lesson-label">الدروس</span>
+    <h1>الدروس حسب المستوى الدراسي</h1>
+    <p>اختر مستواك من <strong>السنة الأولى ابتدائي</strong> إلى <strong>البكالوريا</strong> لتظهر لك مواده. مادة اللغة الإنجليزية في المستويات <strong>3AP – 4MS</strong> <strong>مكتملة</strong>، أما بقية المواد والمستويات فهي <strong>قريبًا</strong> أو <strong>يُجهّز قريبًا</strong>.</p>
+  </div>
+</section>
+
+<section class="section">
+<div class="lhub">
+  {% for stage in lessons_hub.stages %}
+  <div class="lhub-stage">
+    <div class="lhub-stage-head">
+      <div>
+        <span class="lesson-label">الطور</span>
+        <h2>{{ stage.title }}</h2>
+        <p class="lhub-note">{{ stage.description }}</p>
+      </div>
+    </div>
+    <div class="lhub-grid">
+      {% for grade in stage.grades %}
+      <details class="card lhub-grade" {% if grade.is_student_grade %}open{% endif %}>
+        <summary>
+          <div class="lhub-grade-top">
+            <span class="lesson-label">{{ grade.grade_id }}</span>
+            {% if grade.is_student_grade %}<span class="lhub-badge ready">مستواك المسجّل</span>{% endif %}
+          </div>
+          <h3>{{ grade.name_ar }}</h3>
+          {% if grade.streams %}
+          <div class="lhub-streams">{% for stream in grade.streams %}<span>{{ stream }}</span>{% endfor %}</div>
+          {% endif %}
+          <div class="lhub-links">
+            {% if grade.english_ready %}
+            <a href="{{ url_for('lesson_content_grade', grade_id=grade.grade_id) }}">دروس الإنجليزية (مكتملة)</a>
+            {% endif %}
+            <span class="lhub-hint">اضغط لعرض المواد</span>
+          </div>
+        </summary>
+
+        <div class="lhub-subjects">
+          {% for subject in grade.subjects %}
+          <div class="lhub-subject {{ 'ready' if subject.ready else '' }}">
+            <span>{{ subject.name }}</span>
+            <span class="lhub-mini">{{ subject.status_label if subject.ready else lessons_hub.soon_label }}</span>
+          </div>
+          {% endfor %}
+          {% if grade.english_ready %}
+          <a class="btn primary" href="{{ url_for('lesson_content_grade', grade_id=grade.grade_id) }}">فتح دروس الإنجليزية — {{ grade.grade_id }}</a>
+          {% else %}
+          <span class="btn ghost" aria-disabled="true">{{ lessons_hub.coming_label }}</span>
+          {% endif %}
+        </div>
+      </details>
+      {% endfor %}
+    </div>
+  </div>
+  {% endfor %}
+
+  <div class="panel">
+    <h2>هل تبحث عن دورة اللغة الإنجليزية بالمستويات (A0–C2)؟</h2>
+    <p>مسار <strong>A0–C2</strong> موجود في صفحة <strong>الدورات</strong> المستقلة.</p>
+    <div class="hero-actions"><a class="btn primary" href="{{ url_for('courses') }}">الانتقال إلى صفحة الدورات</a></div>
+  </div>
+</div>
+</section>
+{% endblock %}

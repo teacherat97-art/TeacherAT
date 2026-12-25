@@ -1,147 +1,71 @@
 {% extends "base.html" %}
-{% set title = "الدروس والدورات | TeacherAT" %}
+{% set title = "الدورات | TeacherAT" %}
 {% block content %}
 <style>
-.chub{max-width:1120px;margin:auto;display:grid;gap:22px}
-.chub-section{display:grid;gap:14px}
-.chub-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
-.chub-head h2{margin:0}
-.chub-note{font-size:.92rem;opacity:.85;margin:0}
-.chub-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
-.chub-card{display:flex;flex-direction:column;gap:8px}
-.chub-tags{display:flex;gap:6px;flex-wrap:wrap}
-.chub-tag{font-size:.78rem;padding:4px 10px;border-radius:999px;border:1px solid rgba(214,168,43,.35);background:rgba(214,168,43,.08);white-space:nowrap}
-.chub-tag.ok{border-color:rgba(46,160,67,.45);background:rgba(46,160,67,.12)}
-.chub-tag.pending{border-color:rgba(230,170,40,.5);background:rgba(230,170,40,.14)}
-.chub-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
-.chub-muted{opacity:.68}
-.chub-struct{border:1px dashed rgba(214,168,43,.35);background:rgba(255,255,255,.02)}
-.chub-list{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
-.chub-list li{font-size:.82rem;padding:4px 9px;border-radius:10px;background:rgba(255,255,255,.05)}
-.chub-badge{display:inline-flex;align-items:center;gap:6px}
-@media(max-width:700px){.chub-actions .btn{width:100%}}
+.cpage{max-width:1120px;margin:auto;display:grid;gap:22px}
+.cpage-hero-card{display:grid;gap:14px}
+.cpage-tags{display:flex;flex-wrap:wrap;gap:7px}
+.cpage-tag{font-size:.8rem;padding:4px 11px;border-radius:999px;border:1px solid rgba(214,168,43,.35);background:rgba(214,168,43,.08)}
+.cpage-levels{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:14px}
+.cpage-level{display:flex;flex-direction:column;gap:6px}
+.cpage-level h3{margin:0;display:flex;align-items:center;gap:8px}
+.cpage-code{font-weight:800;padding:3px 10px;border-radius:10px;background:rgba(214,168,43,.16);border:1px solid rgba(214,168,43,.35);font-size:.85rem}
+.cpage-note{font-size:.92rem;opacity:.85;margin:0}
+.cpage-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.cpage-muted{opacity:.75}
+@media(max-width:700px){.cpage-actions .btn{width:100%}}
 </style>
 
 <section class="page-hero">
   <div>
-    <span class="lesson-label">الدروس + الدورات</span>
-    <h1>الدروس والدورات</h1>
-    <p>صفحة واحدة منظمة: مسار الإنجليزية بالمستويات <strong>A0–C2</strong>، والسنوات الدراسية من <strong>3AP</strong> إلى <strong>4MS</strong>، ثم أطوار أخرى جاهزة الهيكل فقط.</p>
-    <p class="chub-note">كل اشتراك قيمته <strong>{{ courses_hub.price_dzd }} دج</strong> لمدة 31 يومًا، ويفتح <strong>نطاقه المحدد فقط</strong> ولا يتسرّب إلى نطاق آخر.</p>
+    <span class="lesson-label">الدورات</span>
+    <h1>دورة اللغة الإنجليزية بالمستويات (A0–C2)</h1>
+    <p>دورة متكاملة من <strong>A0</strong> إلى <strong>C2</strong> وفق إطار CEFR: <strong>{{ courses_page.lesson_count }} درسًا تفاعليًا</strong> مع حوارات وقواعد ومفردات وقراءة وتمارين. اضغط على المستوى أو على زر الاشتراك لتفتح لك الدروس.</p>
   </div>
 </section>
 
 <section class="section">
-<div class="chub">
-
-  {# ============ 1. English CEFR A0-C2 ============ #}
-  {% set cefr = courses_hub.cefr %}
-  <div class="chub-section" id="cefr-a0-c2">
-    <div class="chub-head">
-      <div>
-        <span class="lesson-label">اشتراك مستقل — {{ courses_hub.price_dzd }} دج</span>
-        <h2>الإنجليزية بالمستويات (A0–C2)</h2>
-        <p class="chub-note">{{ cefr.locked_message }}</p>
-      </div>
-      <span class="chub-tag {{ 'ok' if cefr.state.active else ('pending' if cefr.state.pending else '') }}">{{ cefr.state.label }}</span>
-    </div>
-    <div class="chub-tags">
-      {% for level in cefr.levels %}<span class="chub-tag">{{ level.code }}</span>{% endfor %}
-    </div>
-    <div class="chub-actions">
-      {% if cefr.can_open %}
-        <a class="btn primary" href="{{ cefr.curriculum_url }}">فتح مسار A0–C2 الكامل</a>
-      {% elif cefr.state.pending %}
-        <span class="btn ghost" aria-disabled="true">طلب الاشتراك قيد المراجعة</span>
-      {% else %}
-        <a class="btn primary" href="{{ cefr.subscribe_url }}">الاشتراك في A0–C2 — {{ courses_hub.price_dzd }} دج</a>
-      {% endif %}
-      <a class="btn ghost" href="{{ cefr.placement_url }}">اختبار تحديد المستوى</a>
-    </div>
-  </div>
-
-  {# ============ 2. School years 3AP-4MS ============ #}
-  {% set school = courses_hub.school %}
-  <div class="chub-section" id="school-years">
-    <div class="chub-head">
-      <div>
-        <span class="lesson-label">اللغة الإنجليزية — دروس جاهزة</span>
-        <h2>السنوات الدراسية (3AP – 4MS)</h2>
-        <p class="chub-note">{{ school.locked_message }}</p>
-      </div>
-    </div>
-    <div class="chub-grid">
-      {% for row in school.rows %}
-      <div class="card magnetic chub-card">
-        <div class="chub-tags">
-          <span class="lesson-label">{{ row.grade_id }}</span>
-          {% if row.is_student_own_grade %}<span class="chub-tag ok">مستواك المسجّل</span>{% endif %}
-        </div>
-        <h3>{{ row.name_ar }}</h3>
-        {% if row.name_en %}<p dir="ltr" class="chub-note">{{ row.name_en }}</p>{% endif %}
-        <p class="chub-note">
-          {% if row.has_content %}
-            📘 {{ row.term_count }} فصل · {{ row.unit_count }} وحدة · {{ row.lesson_count }} درس إنجليزي
-          {% else %}
-            محتوى الدروس قيد الإعداد
-          {% endif %}
-        </p>
-        <div class="chub-tags">
-          <span class="chub-tag {{ 'ok' if row.state.active else ('pending' if row.state.pending else '') }}">{{ row.state.label }}</span>
-        </div>
-        <div class="chub-actions">
-          {% if row.state.active %}
-            <a class="btn primary" href="{{ row.lessons_url }}">فتح دروس {{ row.grade_id }}</a>
-          {% elif row.state.pending %}
-            <span class="btn ghost" aria-disabled="true">طلب {{ row.grade_id }} قيد المراجعة</span>
-          {% else %}
-            <a class="btn primary" href="{{ row.subscribe_url }}">الاشتراك في {{ row.grade_id }} — {{ courses_hub.price_dzd }} دج</a>
-            <a class="btn ghost" href="{{ row.lessons_url }}">معاينة الهيكل</a>
-          {% endif %}
-        </div>
-      </div>
+<div class="cpage">
+  <div class="card cpage-hero-card">
+    <div class="cpage-tags">
+      {% for level in courses_page.levels %}
+      <span class="cpage-tag">{{ level.code }}</span>
       {% endfor %}
     </div>
+    <p class="cpage-note">اشتراك مستقل بقيمة <strong>{{ courses_page.price_dzd }} دج</strong> لمدة 31 يومًا يفتح مسار A0–C2 كاملًا. هذا المسار منفصل عن دروس السنوات الدراسية (3AP–4MS).</p>
+    <div class="cpage-actions">
+      {% if courses_page.can_open %}
+        <a class="btn primary" href="{{ courses_page.curriculum_url }}">فتح دورة A0–C2 — ابدأ الدراسة</a>
+      {% elif courses_page.state.pending %}
+        <span class="btn ghost" aria-disabled="true">طلب الاشتراك قيد المراجعة</span>
+      {% else %}
+        <a class="btn primary" href="{{ courses_page.subscribe_url }}">الاشتراك في الدورة — {{ courses_page.price_dzd }} دج</a>
+      {% endif %}
+      <a class="btn ghost" href="{{ courses_page.placement_url }}">اختبار تحديد المستوى</a>
+    </div>
   </div>
 
-  {# ============ 3. Other stages: structure only ============ #}
-  <div class="chub-section" id="other-stages">
-    <div class="chub-head">
-      <div>
-        <span class="lesson-label">أطوار أخرى</span>
-        <h2>هياكل جاهزة — المحتوى لم يُرفع بعد</h2>
-        <p class="chub-note">أسماء المواد والفصول جاهزة للعرض فقط. محتوى الدروس لم يُرفع بعد، وغير مرتبط باشتراك الإنجليزية الجاهز.</p>
-      </div>
-    </div>
-    {% for stage in courses_hub.other_stages %}
-    <div class="chub-section">
-      <h3>{{ stage.title }}</h3>
-      <p class="chub-note">{{ stage.note }}</p>
-      <div class="chub-grid">
-        {% for row in stage.rows %}
-        <div class="card chub-card chub-struct">
-          <div class="chub-tags"><span class="lesson-label">{{ row.grade_id }}</span><span class="chub-tag pending">{{ row.content_status }}</span></div>
-          <h4>{{ row.name_ar }}</h4>
-          {% if row.terms %}
-          <p class="chub-note">الفصول:</p>
-          <ul class="chub-list">{% for term in row.terms %}<li>{{ term }}</li>{% endfor %}</ul>
-          {% endif %}
-          {% if row.subjects %}
-          <p class="chub-note">المواد:</p>
-          <ul class="chub-list">{% for subject in row.subjects %}<li>{{ subject }}</li>{% endfor %}</ul>
-          {% endif %}
-          {% if row.streams %}
-          <p class="chub-note">الشعب:</p>
-          <ul class="chub-list">{% for stream in row.streams %}<li>{{ stream }}</li>{% endfor %}</ul>
-          {% endif %}
-          <div class="chub-actions"><span class="btn ghost chub-muted" aria-disabled="true">المحتوى لم يُرفع بعد</span></div>
-        </div>
-        {% endfor %}
+  <div class="cpage-levels">
+    {% for level in courses_page.levels %}
+    <div class="card cpage-level">
+      <h3><span class="cpage-code">{{ level.code }}</span> {{ level.name_ar }}</h3>
+      <p class="cpage-note">{{ level.goal_ar }}</p>
+      <div class="cpage-actions">
+        {% if courses_page.can_open %}
+        <a class="btn primary" href="{{ courses_page.curriculum_url }}">ابدأ من {{ level.code }}</a>
+        {% else %}
+        <a class="btn ghost" href="{{ courses_page.subscribe_url }}">افتح المستوى</a>
+        {% endif %}
       </div>
     </div>
     {% endfor %}
   </div>
 
+  <div class="panel">
+    <h2>هل تبحث عن دروس المستويات الدراسية؟</h2>
+    <p>دروس السنوات الدراسية من <strong>1AP</strong> إلى <strong>البكالوريا</strong> موجودة في صفحة <strong>الدروس</strong> المستقلة.</p>
+    <div class="cpage-actions"><a class="btn ghost" href="{{ url_for('lessons_hub') }}">الانتقال إلى صفحة الدروس</a></div>
+  </div>
 </div>
 </section>
 {% endblock %}
