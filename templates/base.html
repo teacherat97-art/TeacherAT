@@ -18,15 +18,12 @@
       <div class="nav-primary">
         <a href="{{ url_for('home') }}">الرئيسية</a>
         <a href="{{ url_for('tool') }}">الأداة التعليمية</a>
-        <a href="{{ url_for('lesson_content_home') }}">الدروس</a>
+        <a href="{{ url_for('courses') }}">الدروس والدورات</a>
         <a href="{{ url_for('educational_games') }}">الألعاب</a>
         <details class="nav-dropdown">
           <summary class="nav-dropdown-toggle">المزيد</summary>
           <div class="nav-dropdown-menu">
             <a href="{{ url_for('teacher_at') }}">كراسة الدروس TeacherAT</a>
-            {% if current_user.is_authenticated and current_user.role in ["admin","teacher"] %}
-            <a href="{{ url_for('courses') }}">الدروس والدورات</a>
-            {% endif %}
             <a href="{{ url_for('free_lessons') }}">تجارب مجانية</a>
             <a href="{{ url_for('interactive_board') }}">اللوحة التفاعلية</a>
             <a href="{{ url_for('about') }}">من نحن</a>

@@ -32,7 +32,10 @@
   {% endif %}
 </div>
 {% if student.enrollment_track != "english_levels" %}
-<div class="panel"><h2>الأدوات التعليمية والألعاب</h2><p><strong>الاشتراك:</strong> 1000 دج / 31 يومًا لمستواك الدراسي فقط. لا يشمل الدروس والدورات الخاصة بالأساتذة.</p>{% if educational_access %}<span class="lesson-label">✅ الاشتراك مفعل</span><div class="hero-actions"><a class="btn primary" href="{{ url_for('tool') }}">الأداة التعليمية</a><a class="btn ghost" href="{{ url_for('educational_games') }}">الألعاب التعليمية</a></div>{% elif educational_pending %}<span class="lesson-label"> طلبك قيد المراجعة</span>{% else %}<a class="btn primary" href="{{ url_for('educational_access_payment', grade_id=student.grade) }}">اشترك بـ1000 دج</a>{% endif %}</div>
+<div class="panel"><h2>الدروس والأدوات والألعاب</h2><p><strong>الاشتراك:</strong> 1000 دج / 31 يومًا لمستواك الدراسي فقط يفتح دروس مستوى {{ student.grade }} وأدواته وألعابه، ولا يفتح مسار A0–C2 ولا أي مستوى آخر.</p>{% if educational_access %}<span class="lesson-label">✅ الاشتراك مفعل</span><div class="hero-actions"><a class="btn primary" href="{{ url_for('lesson_content_grade', grade_id=student.grade) }}">دروس مستواك</a><a class="btn ghost" href="{{ url_for('tool') }}">الأداة التعليمية</a><a class="btn ghost" href="{{ url_for('educational_games') }}">الألعاب التعليمية</a></div>{% elif educational_pending %}<span class="lesson-label"> طلبك قيد المراجعة</span>{% else %}<a class="btn primary" href="{{ url_for('educational_access_payment', grade_id=student.grade) }}">اشترك بـ1000 دج</a>{% endif %}</div>
+{% endif %}
+{% if student.enrollment_track == "english_levels" %}
+<div class="panel"><h2>الإنجليزية بالمستويات (A0–C2)</h2><p><strong>الاشتراك:</strong> 1000 دج / 31 يومًا يفتح مسار A0–C2 كاملًا، ولا يفتح مستويات 3AP–4MS.</p>{% if educational_access %}<span class="lesson-label">✅ الاشتراك مفعل</span><div class="hero-actions"><a class="btn primary" href="{{ url_for('english_foundation_curriculum') }}">فتح مسار A0–C2</a></div>{% elif educational_pending %}<span class="lesson-label"> طلبك قيد المراجعة</span>{% else %}<a class="btn primary" href="{{ url_for('educational_access_payment', grade_id='english_foundation_a0_c2') }}">اشترك بـ1000 دج</a>{% endif %}</div>
 {% endif %}
 <div class="panel ta-schedule-panel">
   <div class="ta-schedule-heading">

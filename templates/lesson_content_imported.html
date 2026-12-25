@@ -25,6 +25,15 @@
   {% for key, value in lesson_data.items() if key not in hidden_fields %}
   <div class="panel"><h2>{{ key.replace('_', ' ') }}</h2>{{ render_value(value) }}</div>
   {% endfor %}
+  <div class="panel" id="lesson-end-links">
+    <h2>روابط نهاية الدرس</h2>
+    <p>تابع التدريب على نفس الدرس من خلال الموردين المرتبطين به.</p>
+    <div class="hero-actions">
+      {% if lesson_tool_url %}<a class="btn primary" href="{{ lesson_tool_url }}">الأداة التعليمية لهذا الدرس<br><small>Educational Tool</small></a>{% else %}<span class="btn ghost" aria-disabled="true">الأداة التعليمية لهذا الدرس<br><small>غير متاحة لهذا الدرس حاليًا</small></span>{% endif %}
+      {% if lesson_games_url %}<a class="btn primary" href="{{ lesson_games_url }}">الألعاب التعليمية لهذا الدرس<br><small>Educational Games</small></a>{% else %}<span class="btn ghost" aria-disabled="true">الألعاب التعليمية لهذا الدرس<br><small>غير متاحة لهذا الدرس حاليًا</small></span>{% endif %}
+    </div>
+    {% if not lesson_tool_url and not lesson_games_url %}<p style="opacity:.8;font-size:.9rem;margin-top:8px">ℹ️ لم تُرفع بعد بيانات الأداة أو الألعاب لهذا الدرس تحديدًا.</p>{% endif %}
+  </div>
   <div class="hero-actions"><a class="btn ghost" href="{{ url_for('lesson_content_grade', grade_id=grade_id) }}">العودة إلى قائمة الدروس</a></div>
 </section>
 {% endblock %}

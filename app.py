@@ -1456,7 +1456,77 @@ def resolve_lesson_content_for_db_lesson(lesson) -> Optional[Dict[str, Any]]:
         return None
 
 
-def lesson_content_tool_url(payload: Dict[str, Any]) -> Optional[str]:
+ENGLISH_GAME_GRADE_MAP = {
+    "3AP": "grade3", "4AP": "grade4", "5AP": "grade5",
+    "1MS": "middle1", "2MS": "middle2", "3MS": "middle3", "4MS": "middle4",
+}
+
+
+def _english_games_catalog_disk_path(grade_id: str) -> Optional[Path]:
+    folder = ENGLISH_GAME_GRADE_MAP.get(normalize_student_grade(grade_id))
+    if not folder:
+        return None
+    return BASE_DIR / "data" / "games" / "english" / folder / "catalog.json"
+
+
+def english_game_lesson_exists(grade_id: str, lesson_id: str) -> bool:
+    """True only when the exact lesson exists in data/games for this grade."""
+    path = _english_games_catalog_disk_path(grade_id)
+    if not path or not path.exists():
+        return False
+    try:
+        payload = read_json(path)
+    except (json.JSONDecodeError, OSError):
+        return False
+    wanted = str(lesson_id or "").strip()
+    if not wanted:
+        return False
+    return any(str(item.get("lesson_id") or "").strip() == wanted for item in (payload.get("lessons") or []))
+
+
+def lesson_builder_artifact_path(grade_id: str, lesson_id: str, suffix: str) -> Optional[Path]:
+    """Find the Lesson Builder artifact (tool/games) for one exact lesson id."""
+    normalized_grade = normalize_student_grade(grade_id)
+    wanted = str(lesson_id or "").strip()
+    if not normalized_grade or not wanted:
+        return None
+    root = BASE_DIR / "data" / "generated" / "lesson_builder" / normalized_grade
+    if not root.is_dir():
+        return None
+    filename = f"{wanted}_{suffix}.json"
+    direct = root / filename
+    if direct.is_file():
+        return direct
+    for folder in sorted(root.iterdir()):
+        if folder.is_dir():
+            candidate = folder / filename
+            if candidate.is_file():
+                return candidate
+    return None
+
+
+def lesson_content_tool_url(payload: Dict[str, Any], grade_id: Optional[str] = None) -> Optional[str]:
+    """Tool link tied to the exact lesson id; hidden when the lesson does not exist."""
+    cur = (payload or {}).get("curriculum") or {}
+    term = cur.get("term") or {}
+    unit = cur.get("sequence_or_unit") or {}
+    lesson = cur.get("lesson") or {}
+    lesson_id = str(lesson.get("id") or "").strip()
+    level = normalize_student_grade(grade_id or cur.get("level") or "")
+    if not lesson_id or level not in ENGLISH_GAME_GRADE_MAP:
+        return None
+    code = teacher_at_grade_code(level)
+    if not code or not english_game_lesson_exists(level, lesson_id):
+        return None
+    if grade_id:
+        return url_for(
+            "lesson_page",
+            grade_id=code,
+            subject_id="english",
+            term_id=str(term.get("id") or "term1"),
+            unit_id=str(unit.get("id") or ""),
+            lesson_id=lesson_id,
+        )
     link = ((payload.get("lesson_links") or {}).get("educational_tool") or {})
     if not link.get("available"):
         return None
@@ -1466,14 +1536,17 @@ def lesson_content_tool_url(payload: Dict[str, Any]) -> Optional[str]:
         return None
 
 
-def lesson_content_games_url(payload: Dict[str, Any]) -> Optional[str]:
-    link = ((payload.get("lesson_links") or {}).get("educational_games") or {})
-    if not link.get("available"):
+def lesson_content_games_url(payload: Dict[str, Any], grade_id: Optional[str] = None) -> Optional[str]:
+    """Games link tied to the exact lesson id; hidden when the lesson has no game data."""
+    cur = (payload or {}).get("curriculum") or {}
+    lesson = cur.get("lesson") or {}
+    lesson_id = str(lesson.get("id") or "").strip()
+    level = normalize_student_grade(grade_id or cur.get("level") or "")
+    if not lesson_id or level not in ENGLISH_GAME_GRADE_MAP:
         return None
-    try:
-        return url_for("english_games", grade_id=link["grade_id"], lesson_id=link["lesson_id"])
-    except (KeyError, TypeError):
+    if not english_game_lesson_exists(level, lesson_id):
         return None
+    return url_for("english_games", grade_id=level, lesson_id=lesson_id)
 
 
 FREE_TRIAL_GRADES = ("3AP", "4AP", "5AP", "1MS", "2MS", "3MS", "4MS")
@@ -1733,12 +1806,14 @@ def require_grade_access(grade):
         return render_template("404.html", message="هذه الصفحة خاصة بصاحب المحتوى.", alpha_state="locked"), 403
     if current_user.role == "admin":
         return None
+    grade_id = normalize_student_grade(getattr(grade, "grade_id", ""))
     if current_user.role == "teacher":
         teacher = current_user.teacher_profile
-        grade_id = normalize_student_grade(getattr(grade, "grade_id", ""))
         allowed = {normalize_student_grade(x) for x in teacher_grade_list(teacher)} if teacher else set()
         if grade_id in allowed or is_foundation_grade(grade_id):
             return None
+    if current_user.role == "student" and user_has_school_grade_scope(current_user, grade_id):
+        return None
     return render_template("404.html", message="الدروس والدورات خاصة بالأستاذ صاحب المحتوى وليست ضمن اشتراك الأدوات والألعاب.", alpha_state="locked"), 403
 
 
@@ -1925,44 +2000,141 @@ def expire_due_educational_access():
     if changed:
         db.session.commit()
 
+# Subscription scopes accepted by EducationalAccessRequest.grade_id.
+# A school-year scope unlocks only its own grade (lessons + tool + games).
+# The CEFR scope unlocks the A0-C2 platform only and never mixes with grades.
+SCHOOL_SUBSCRIPTION_SCOPES = (
+    "3AP", "4AP", "5AP", "1MS", "2MS", "3MS", "4MS",
+)
+
+
+def is_school_subscription_scope(grade_id) -> bool:
+    return normalize_student_grade(grade_id) in SCHOOL_SUBSCRIPTION_SCOPES
+
+
+def is_cefr_subscription_scope(grade_id) -> bool:
+    return str(grade_id or "").strip().lower() == FOUNDATION_COURSE_ACCESS_ID
+
+
+def is_valid_subscription_scope(grade_id) -> bool:
+    return is_school_subscription_scope(grade_id) or is_cefr_subscription_scope(grade_id)
+
+
+def access_scope_for(target_id, enrollment_track=None):
+    """Resolve the single subscription scope that controls one content target.
+
+    Returns None when the target cannot be purchased (unknown level or
+    incomplete structure such as 1AP/2AP/secondary).
+    """
+    if enrollment_track == "english_levels":
+        return FOUNDATION_COURSE_ACCESS_ID
+    raw = str(target_id or "").strip()
+    if is_foundation_grade(raw) or raw.lower() == FOUNDATION_COURSE_ACCESS_ID:
+        return FOUNDATION_COURSE_ACCESS_ID
+    normalized = normalize_student_grade(raw)
+    if normalized in SCHOOL_SUBSCRIPTION_SCOPES:
+        return normalized
+    return None
+
+
 def active_educational_access(user, grade_id):
+    """Return the active entitlement for one exact scope.
+
+    Checks everything in strict scope isolation: a 3AP request never unlocks
+    4AP, and neither of them unlocks the A0-C2 platform (or the reverse).
+    """
     if not user or not getattr(user, "is_authenticated", False):
         return None
+    scope = access_scope_for(grade_id)
+    if not scope:
+        return None
     expire_due_educational_access()
-    grade_id = normalize_student_grade(grade_id)
     now = datetime.utcnow()
     req = (EducationalAccessRequest.query
-           .filter_by(user_id=user.id, grade_id=grade_id, status="active")
+           .filter_by(user_id=user.id, grade_id=scope, status="active")
            .filter((EducationalAccessRequest.expires_at == None) | (EducationalAccessRequest.expires_at >= now))
            .order_by(EducationalAccessRequest.expires_at.desc())
            .first())
-    if req:
-        return req
-    # Backward compatibility only: an already-active legacy student content
-    # subscription keeps Tools/Games access for that student's own grade until expiry.
+    return req or None
+
+
+def active_educational_accesses(user):
+    """All active entitlements of one user (one row per scope)."""
+    if not user or not getattr(user, "is_authenticated", False):
+        return {}
+    expire_due_educational_access()
+    now = datetime.utcnow()
+    rows = (EducationalAccessRequest.query
+            .filter_by(user_id=user.id, status="active")
+            .filter((EducationalAccessRequest.expires_at == None) | (EducationalAccessRequest.expires_at >= now))
+            .order_by(EducationalAccessRequest.expires_at.desc())
+            .all())
+    result = {}
+    for row in rows:
+        scope = access_scope_for(row.grade_id)
+        if scope and scope not in result:
+            result[scope] = row
+    return result
+
+
+def can_access_scope(user, scope) -> bool:
+    """Unified check used by lessons, tool, and games routes."""
+    if not user or not getattr(user, "is_authenticated", False):
+        return False
+    if user.role == "admin":
+        return True
+    return active_educational_access(user, scope) is not None
+
+
+def user_has_english_level_scope(user) -> bool:
+    if not user or not getattr(user, "is_authenticated", False):
+        return False
+    if user.role == "admin":
+        return True
     if user.role == "student" and user.student_profile:
-        student = user.student_profile
-        if normalize_student_grade(student.grade) == grade_id and has_any_active_content_subscription(student):
-            return SimpleNamespace(status="active", grade_id=grade_id, legacy=True, expires_at=None)
-    return None
+        profile = user.student_profile
+        if getattr(profile, "enrollment_track", None) == "english_levels":
+            return True
+        if is_foundation_grade(getattr(profile, "grade", "") or ""):
+            return True
+    if user.role == "teacher" and user.teacher_profile:
+        teacher = user.teacher_profile
+        return any(is_foundation_grade(item) for item in teacher_grade_list(teacher)) or getattr(teacher, "teaching_stage", None) == "foundation"
+    return False
+
+
+def user_has_school_grade_scope(user, grade_id) -> bool:
+    if not user or not getattr(user, "is_authenticated", False):
+        return False
+    if user.role == "admin":
+        return True
+    if user.role == "student" and user.student_profile:
+        return normalize_student_grade(user.student_profile.grade) == normalize_student_grade(grade_id)
+    if user.role == "teacher" and user.teacher_profile:
+        teacher = user.teacher_profile
+        return normalize_student_grade(grade_id) in {normalize_student_grade(x) for x in teacher_grade_list(teacher)}
+    return False
 
 def pending_educational_access(user, grade_id):
     if not user or not getattr(user, "is_authenticated", False):
         return None
+    scope = access_scope_for(grade_id)
+    if not scope:
+        return None
     return EducationalAccessRequest.query.filter_by(
-        user_id=user.id, grade_id=normalize_student_grade(grade_id), status="pending"
+        user_id=user.id, grade_id=scope, status="pending"
     ).order_by(EducationalAccessRequest.created_at.desc()).first()
 
 def user_can_subscribe_grade(user, grade_id):
-    grade_id = normalize_student_grade(grade_id)
+    scope = access_scope_for(grade_id)
     if not user or not getattr(user, "is_authenticated", False):
         return False
-    if grade_id == FOUNDATION_COURSE_ACCESS_ID:
-        return user.role in {"student", "teacher"}
-    if grade_id not in FREE_TRIAL_GRADES:
+    if not scope:
         return False
+    if scope == FOUNDATION_COURSE_ACCESS_ID:
+        return user.role in {"student", "teacher"}
     if user.role == "student":
-        return bool(user.student_profile and normalize_student_grade(user.student_profile.grade) == grade_id)
+        return bool(user.student_profile and normalize_student_grade(user.student_profile.grade) == scope)
     return user.role == "teacher"
 
 
@@ -2128,7 +2300,10 @@ def resource_access(resource_type, resource_key, grade_id, *, lesson_id=None, co
     if current_user.is_authenticated and current_user.role == "admin":
         return True, "admin"
     if current_user.is_authenticated and current_user.role in {"student", "teacher"}:
-        if active_educational_access(current_user, grade_id):
+        # Same unified rule as lessons: only the exact scope of this grade opens
+        # the tool/games, never a CEFR subscription and never another grade.
+        scope = access_scope_for(grade_id)
+        if scope and active_educational_access(current_user, scope):
             return True, "subscription"
         return False, "subscribe"
     return False, "register"
@@ -2144,7 +2319,7 @@ def resource_locked_page(reason, grade_id):
         ), 403
     return render_template(
         "page.html", title="هذا المحتوى يحتاج اشتراك السنة",
-        content=f"اشتراك TeacherAT بقيمة 1000 دج لمدة 31 يومًا يفتح الأدوات التعليمية والألعاب فقط لمستوى {grade_id}.",
+        content=f"اشتراك TeacherAT بقيمة 1000 دج لمدة 31 يومًا يفتح دروس وأدوات وألعاب اللغة الإنجليزية لمستوى {grade_id} فقط.",
         action_url=url_for("educational_access_payment", grade_id=grade_id), action_label="الاشتراك بـ1000 دج", alpha_state="locked"
     ), 403
 
@@ -2874,7 +3049,10 @@ def english_games(grade_id):
         return render_template("404.html", message="هذا المستوى غير متاح في ألعاب الإنجليزية حالياً.", alpha_state="try_again"), 404
 
     requested_lesson_id = str(request.args.get("lesson_id", "") or "").strip()
-    full_access = bool(current_user.is_authenticated and (current_user.role == "admin" or active_educational_access(current_user, grade_id)))
+    full_access = bool(
+        current_user.is_authenticated
+        and (current_user.role == "admin" or active_educational_access(current_user, grade_id))
+    )
     if requested_lesson_id:
         allowed, reason = resource_access("game", f"english:{grade_id}", grade_id, lesson_id=requested_lesson_id)
         if not allowed:
@@ -2884,9 +3062,14 @@ def english_games(grade_id):
         free_ids = set(free_trial_lesson_ids(grade_id, "game"))
         catalog = dict(catalog)
         catalog["lessons"] = [row for row in (catalog.get("lessons") or []) if str(row.get("lesson_id")) in free_ids]
+    requested_lesson_available = bool(
+        requested_lesson_id
+        and any(str(row.get("lesson_id") or "") == requested_lesson_id for row in (catalog.get("lessons") or []))
+    )
     return render_template(
         "games/english.html", grade_id=grade_id, access_reason="subscription" if full_access else "free_trial",
-        game_catalog=catalog, requested_lesson_id=requested_lesson_id, alpha_state="quiz"
+        game_catalog=catalog, requested_lesson_id=(requested_lesson_id if requested_lesson_available else ""),
+        requested_lesson_missing=bool(requested_lesson_id and not requested_lesson_available), alpha_state="quiz"
     )
 
 
@@ -3562,9 +3745,151 @@ def about():
     return render_template("about.html", alpha_state="welcome")
 
 
+SCHOOL_STRUCTURE_FILE = BASE_DIR / "teacherat_algeria_school_structure.json"
+
+
+def load_school_structure():
+    if not SCHOOL_STRUCTURE_FILE.exists():
+        return {}
+    try:
+        return read_json(SCHOOL_STRUCTURE_FILE) or {}
+    except (json.JSONDecodeError, OSError):
+        return {}
+
+
+def build_courses_hub():
+    """Build the single organized Lessons + Courses page data.
+
+    Sections:
+      1. English CEFR A0-C2 (separate 1000 DZD subscription).
+      2. School years 3AP-4MS (ready English lessons, each own 1000 DZD).
+      3. Other stages (1AP, 2AP, secondary): structure only, content pending.
+    """
+    structure = load_school_structure()
+    student_profile = None
+    if current_user.is_authenticated and getattr(current_user, "role", None) == "student":
+        student_profile = current_user.student_profile
+
+    active_scopes = active_educational_accesses(current_user) if current_user.is_authenticated else {}
+    is_admin = bool(current_user.is_authenticated and current_user.role == "admin")
+
+    def scope_state(scope):
+        if is_admin:
+            return {"active": True, "pending": False, "label": "صلاحية المدير"}
+        if scope in active_scopes:
+            return {"active": True, "pending": False, "label": "مفعّل في حسابك"}
+        if current_user.is_authenticated and pending_educational_access(current_user, scope):
+            return {"active": False, "pending": True, "label": "طلب قيد المراجعة"}
+        return {"active": False, "pending": False, "label": "غير مشترك"}
+
+    # ---- 1. English CEFR A0-C2 ----
+    cefr_state = scope_state(FOUNDATION_COURSE_ACCESS_ID)
+    cefr_levels = []
+    for level_code in ["A0", "A1", "A2", "B1", "B2", "C1", "C2"]:
+        cefr_levels.append({"code": level_code, "label": f"{level_code}", "has_lessons": False})
+    cefr_section = {
+        "scope": FOUNDATION_COURSE_ACCESS_ID,
+        "state": cefr_state,
+        "levels": cefr_levels,
+        "available": True,
+        "can_open": bool(is_admin or cefr_state["active"]),
+        "curriculum_url": url_for("english_foundation_curriculum") if (is_admin or cefr_state["active"]) else None,
+        "placement_url": url_for("english_placement_test"),
+        "subscribe_url": url_for("educational_access_payment", grade_id=FOUNDATION_COURSE_ACCESS_ID),
+        "locked_message": "مسار A0-C2 مستقل تمامًا، ولا يفتح دروس 3AP-4MS. الاشتراك فيه 1000 دج لمدة 31 يومًا.",
+    }
+
+    # ---- 2. School years 3AP-4MS (English lessons ready) ----
+    school_rows = []
+    for grade_id in SCHOOL_SUBSCRIPTION_SCOPES:
+        meta = CANONICAL_GRADE_META.get(grade_id, {})
+        index = load_lesson_content_index(grade_id) or {}
+        terms = index.get("terms") or []
+        unit_count = sum(len(term.get("units") or []) for term in terms)
+        lesson_count = sum(
+            len(unit.get("lessons") or [])
+            for term in terms
+            for unit in (term.get("units") or [])
+        )
+        state = scope_state(grade_id)
+        school_rows.append({
+            "grade_id": grade_id,
+            "name_ar": meta.get("name_ar") or grade_id,
+            "name_en": meta.get("name_en") or "",
+            "stage_key": meta.get("stage_key") or "",
+            "term_count": len(terms),
+            "unit_count": unit_count,
+            "lesson_count": lesson_count,
+            "has_content": lesson_count > 0,
+            "state": state,
+            "is_student_own_grade": bool(student_profile and normalize_student_grade(student_profile.grade) == grade_id),
+            "lessons_url": url_for("lesson_content_grade", grade_id=grade_id),
+            "subscribe_url": url_for("educational_access_payment", grade_id=grade_id),
+        })
+    school_section = {
+        "rows": school_rows,
+        "locked_message": "كل مستوى باشتراك مستقل 1000 دج يفتح دروس المستوى + أدواته + ألعابه فقط، ولا يفتح مسار A0-C2 ولا أي مستوى آخر.",
+    }
+
+    # ---- 3. Other stages (structure only, no content uploaded yet) ----
+    structure_meta = {}
+    for stage in (structure.get("stages") or []):
+        for grade in (stage.get("grades") or []):
+            structure_meta.setdefault(grade.get("grade_id"), grade)
+
+    def stage_block(stage_id, title, grade_ids, note):
+        rows = []
+        for grade_id in grade_ids:
+            grade_data = structure_meta.get(grade_id) or {}
+            subjects = []
+            seen = set()
+            for term in (grade_data.get("terms") or []):
+                for subject in (term.get("subjects") or []):
+                    name = subject.get("name_ar") if isinstance(subject, dict) else None
+                    if name and name not in seen:
+                        seen.add(name)
+                        subjects.append(name)
+            streams = []
+            stream_terms = set()
+            for stream in (grade_data.get("streams") or []):
+                streams.append(stream.get("name_ar") or stream.get("stream_id") or "")
+                for term in (stream.get("terms") or []):
+                    stream_terms.add(term.get("name_ar") or term.get("term_id") or "")
+            term_names = [term.get("name_ar") or term.get("term_id") for term in (grade_data.get("terms") or [])]
+            if not term_names and stream_terms:
+                term_names = sorted(stream_terms)
+            rows.append({
+                "grade_id": grade_id,
+                "name_ar": grade_data.get("name_ar") or grade_id,
+                "subjects": subjects,
+                "terms": term_names,
+                "streams": streams,
+                "content_status": "لم يُرفع محتوى الدروس بعد",
+            })
+        return {"stage_id": stage_id, "title": title, "note": note, "rows": rows}
+
+    other_sections = [
+        stage_block("primary_other", "الابتدائي — 1AP و 2AP", ["1AP", "2AP"], "الهيكل جاهز (المواد والفصول)، ومحتوى الدروس لم يُرفع بعد."),
+        stage_block("secondary", "الثانوي — 1AS إلى 3AS", ["1AS", "2AS", "3AS"], "الهيكل جاهز (الشعب والمواد والفصول)، ومحتوى الدروس لم يُرفع بعد."),
+    ]
+
+    return {
+        "cefr": cefr_section,
+        "school": school_section,
+        "other_stages": other_sections,
+        "price_dzd": CONTENT_SUBSCRIPTION_PRICE_DZD,
+    }
+
+
 @app.route("/courses")
 def courses():
-    return redirect(url_for("content_library"))
+    # One unified page for Lessons + Courses (replaces the old split between
+    # /courses and /lesson-content). Public: shows the structure and status.
+    return render_template(
+        "courses.html",
+        courses_hub=build_courses_hub(),
+        alpha_state="guide",
+    )
 
 
 @app.route("/contact")
@@ -5053,23 +5378,18 @@ def admin_teacher_cv(teacher_id):
 @app.route("/content")
 @login_required
 def content_library():
-    if current_user.role == "student":
-        return render_template(
-            "page.html", title="الدروس والدورات منفصلة عن الاشتراك",
-            content="اشتراك 1000 دج يخص الأدوات التعليمية والألعاب فقط. جرّب الأدوات والألعاب المجانية من الصفحة الرئيسية.",
-            action_url=url_for("home"), action_label="العودة إلى الرئيسية", alpha_state="locked"
-        ), 403
-    return render_template("content.html", **content_admin_context(), alpha_state="guide")
+    # Unified page: /content now opens the single Lessons + Courses page.
+    return redirect(url_for("courses"))
 
 
 @app.route("/content/stage/<stage_key>")
 @login_required
 def content_stage(stage_key):
-    if current_user.role == "student":
-        return redirect(url_for("content_library"))
     stage = stage_info(stage_key)
     if not stage:
         return render_template("404.html", message="لم يتم العثور على المرحلة.", alpha_state="try_again"), 404
+    if current_user.role == "student":
+        return redirect(url_for("courses"))
     grades = canonical_grade_rows_for_stage(stage_key) if stage_key in {"primary", "middle"} else ContentGrade.query.filter_by(stage_key=stage_key).order_by(ContentGrade.grade_order.asc(), ContentGrade.id.asc()).all()
     return render_template("content_stage.html", stage=stage, stage_key=stage_key, grades=grades, **content_admin_context(), alpha_state="guide")
 
@@ -5442,14 +5762,62 @@ def content_secondary_tracks(year_key):
 
 
 def _lesson_content_access_denied(grade_id: str):
+    """Unified gate for one grade's English lessons.
+
+    Allowed to: admin, a teacher owner, or any user whose *exact* scope
+    subscription (this grade, or the CEFR scope for A0-C2 levels) is active.
+    Other grades' subscriptions never leak here.
+    """
     grade_id = normalize_student_grade(grade_id)
-    if grade_id not in LESSON_CONTENT_GRADES or not lesson_content_available(grade_id):
+    is_cefr = is_foundation_grade(grade_id)
+    supported = (grade_id in LESSON_CONTENT_GRADES) or (is_cefr and bool(foundation_grade_ids()))
+    if not supported or (not is_cefr and not lesson_content_available(grade_id)):
         return render_template("404.html", message="محتوى الدروس غير متاح لهذا المستوى حالياً.", alpha_state="try_again"), 404
-    if not current_user.is_authenticated or current_user.role not in {"admin", "teacher"}:
-        return render_template("404.html", message="صفحة الدروس والدورات خاصة بالأساتذة أصحاب المحتوى.", alpha_state="locked"), 403
-    return None
+    if not current_user.is_authenticated:
+        return render_template(
+            "page.html",
+            title="هذه الدروس تحتاج اشتراكًا",
+            content=(
+                "سجّل الدخول ثم اشترك في مسار الإنجليزية بالمستويات A0-C2 (1000 دج) لفتح هذا المحتوى."
+                if is_cefr
+                else f"سجّل الدخول ثم اشترك في مستوى {grade_id} (1000 دج) لفتح دروس وأدوات وألعاب هذا المستوى."
+            ),
+            action_url=url_for("login"),
+            action_label="تسجيل الدخول",
+            alpha_state="locked",
+        ), 403
+    if current_user.role == "admin":
+        return None
+    if current_user.role == "teacher":
+        teacher = current_user.teacher_profile
+        scope_ok = bool(teacher and grade_id in {normalize_student_grade(x) for x in teacher_grade_list(teacher)})
+        if not is_cefr and scope_ok:
+            return None
+    scope = access_scope_for(grade_id)
+    if scope and active_educational_access(current_user, scope):
+        return None
+    if is_cefr:
+        content = "مسار الإنجليزية بالمستويات A0-C2 اشتراك مستقل بقيمة 1000 دج لمدة 31 يومًا."
+        action = url_for("educational_access_payment", grade_id=FOUNDATION_COURSE_ACCESS_ID)
+        label = "الاشتراك في A0-C2 بـ1000 دج"
+    else:
+        content = (
+            f"اشتراك مستوى {grade_id} (1000 دج) يفتح دروس هذا المستوى وأدواته وألعابه فقط، "
+            "ولا يفتح مسار A0-C2 ولا أي مستوى آخر."
+        )
+        action = url_for("educational_access_payment", grade_id=grade_id)
+        label = f"الاشتراك في {grade_id} بـ1000 دج"
+    return render_template(
+        "page.html",
+        title="هذا المحتوى يحتاج اشتراك مستواه",
+        content=content,
+        action_url=action,
+        action_label=label,
+        alpha_state="locked",
+    ), 403
 
 def can_access_canonical_lesson(grade_id: str, lesson_id: str, legacy_lesson=None):
+    """Single access rule for canonical lessons (grade scope or CEFR scope)."""
     grade_id = normalize_student_grade(grade_id)
     if current_user.is_authenticated and current_user.role == "admin":
         return True, "admin"
@@ -5457,7 +5825,15 @@ def can_access_canonical_lesson(grade_id: str, lesson_id: str, legacy_lesson=Non
         teacher = current_user.teacher_profile
         if teacher and legacy_lesson and legacy_lesson.teacher_id == teacher.id:
             return True, "owner"
-    return False, "private"
+    scope = access_scope_for(grade_id)
+    if scope and active_educational_access(current_user, scope):
+        return True, "subscription"
+    return False, "subscribe"
+
+
+def _canonical_lesson_requires_scope(grade_id: str) -> str:
+    """Return the scope id needed to open a canonical lesson."""
+    return access_scope_for(grade_id) or ""
 
 
 @app.route("/lesson-content/<grade_id>")
@@ -5472,14 +5848,8 @@ def lesson_content_grade(grade_id: str):
 
 @app.route("/lesson-content")
 def lesson_content_home():
-    grade_choices = []
-    for grade_id in sorted(LESSON_CONTENT_GRADES):
-        index = load_lesson_content_index(grade_id)
-        if index:
-            grade_choices.append(
-                (grade_id, index.get("grade_name_ar") or index.get("grade_name_en") or grade_id)
-            )
-    return render_template("lesson_content_levels.html", grade_choices=grade_choices)
+    # One organized lessons page for both /courses and /lesson-content.
+    return courses()
 
 
 @app.route("/lesson-content/<grade_id>/<term_id>/<unit_id>")
@@ -5589,18 +5959,33 @@ def lesson_content_page(grade_id: str, term_id: str, unit_id: str, lesson_id: st
                 grade_id, lesson_id, legacy_lesson
             )
             if not allowed:
+                scope = access_scope_for(grade_id) or FOUNDATION_COURSE_ACCESS_ID
                 return render_template(
                     "page.html",
-                    title="هذا الدرس خاص بصاحب المحتوى",
-                    content="الدروس والدورات خاصة بصاحب المحتوى وليست ضمن اشتراك الأدوات والألعاب. يمكنك تجربة أدوات وألعاب مجانية من الصفحة الرئيسية.",
-                    action_url=url_for("home") + "#free-trials",
-                    action_label="العودة إلى التجارب المجانية",
+                    title="هذا الدرس يحتاج اشتراك مستواه",
+                    content=(
+                        "مسار الإنجليزية بالمستويات A0-C2 اشتراك مستقل بقيمة 1000 دج، "
+                        "ولا يفتح مستويات 3AP-4MS أو العكس."
+                        if is_foundation_grade(normalize_student_grade(grade_id))
+                        else f"اشتراك مستوى {normalize_student_grade(grade_id)} (1000 دج) يفتح دروس هذا المستوى وأدواته وألعابه فقط، ولا يفتح مسار A0-C2."
+                    ),
+                    action_url=url_for("educational_access_payment", grade_id=scope),
+                    action_label="الاشتراك بـ1000 دج",
                     alpha_state="locked",
                 ), 403
             return render_template(
                 "lesson_content_imported.html",
                 lesson_data=imported_lesson,
                 grade_id=normalize_student_grade(grade_id),
+                lesson_tool_url=url_for(
+                    "lesson_page",
+                    grade_id=teacher_at_grade_code(normalize_student_grade(grade_id)) or normalize_student_grade(grade_id),
+                    subject_id="english",
+                    term_id=term_id,
+                    unit_id=unit_id,
+                    lesson_id=lesson_id,
+                ) if english_game_lesson_exists(grade_id, lesson_id) else None,
+                lesson_games_url=url_for("english_games", grade_id=normalize_student_grade(grade_id), lesson_id=lesson_id) if english_game_lesson_exists(grade_id, lesson_id) else None,
                 alpha_state="lesson",
             )
     if not payload:
@@ -5612,14 +5997,27 @@ def lesson_content_page(grade_id: str, term_id: str, unit_id: str, lesson_id: st
     legacy_lesson = find_db_lesson_for_canonical(normalize_student_grade(grade_id), cur, lesson_id)
     allowed, access_reason = can_access_canonical_lesson(grade_id, lesson_id, legacy_lesson)
     if not allowed:
+        scope = access_scope_for(grade_id) or FOUNDATION_COURSE_ACCESS_ID
         return render_template(
-            "page.html", title="هذا الدرس خاص بصاحب المحتوى",
-            content="الدروس والدورات خاصة بصاحب المحتوى وليست ضمن اشتراك الأدوات والألعاب. يمكنك تجربة أدوات وألعاب مجانية من الصفحة الرئيسية.",
-            action_url=url_for("home") + "#free-trials", action_label="العودة إلى التجارب المجانية", alpha_state="locked"
+            "page.html",
+            title="هذا الدرس يحتاج اشتراك مستواه",
+            content=(
+                "مسار الإنجليزية بالمستويات A0-C2 اشتراك مستقل بقيمة 1000 دج، ولا يفتح مستويات 3AP-4MS أو العكس."
+                if is_foundation_grade(normalize_student_grade(grade_id))
+                else f"اشتراك مستوى {normalize_student_grade(grade_id)} (1000 دج) يفتح دروس هذا المستوى وأدواته وألعابه فقط، ولا يفتح مسار A0-C2."
+            ),
+            action_url=url_for("educational_access_payment", grade_id=scope),
+            action_label="الاشتراك بـ1000 دج",
+            alpha_state="locked",
         ), 403
+    normalized_grade_id = normalize_student_grade(grade_id)
+    tool_url = lesson_content_tool_url(payload, normalized_grade_id)
+    games_url = lesson_content_games_url(payload, normalized_grade_id)
     return render_template(
         "lesson_content.html", lesson_content=payload,
-        tool_url=lesson_content_tool_url(payload), games_url=lesson_content_games_url(payload),
+        tool_url=tool_url, games_url=games_url,
+        tool_artifact_available=bool(lesson_builder_artifact_path(normalized_grade_id, lesson_id, "tool")),
+        games_artifact_available=bool(lesson_builder_artifact_path(normalized_grade_id, lesson_id, "games")),
         legacy_lesson=legacy_lesson,
         can_access_premium=legacy_lesson_resource_access(legacy_lesson) if legacy_lesson else False,
         allowed_legacy_file_ids=legacy_allowed_file_ids(legacy_lesson),
@@ -5638,9 +6036,12 @@ def grade_page(grade_id: str):
             alpha_state="try_again"
         ), 404
 
+    canonical_grade = normalize_student_grade(grade_id)
     return render_template(
         "grade.html",
         grade=grade,
+        canonical_grade_id=canonical_grade,
+        grade_tool_scope=access_scope_for(canonical_grade),
         alpha_state="guide"
     )
 
@@ -5733,9 +6134,17 @@ def lesson_page(grade_id: str, subject_id: str, term_id: str, unit_id: str, less
             alpha_state="try_again"
         ), 404
 
-    # Access has already been authorized by resource_access() above.
-    # Do not re-apply the legacy subscription-only gate, which would cancel valid free/trial access.
-
+    tool_scope = access_scope_for(grade_access_id)
+    games_url = None
+    if tool_scope and english_game_lesson_exists(tool_scope, lesson_id):
+        games_url = url_for("english_games", grade_id=tool_scope, lesson_id=lesson_id)
+    # Fallback: some canonical lesson ids differ from the catalog id (e.g. u1_l1).
+    # Resolve the canonical lesson by title/order so the end-of-lesson links still work.
+    canonical_payload = None
+    if tool_scope and (not games_url):
+        canonical_payload = resolve_lesson_content_for_db_lesson(lesson)
+        if canonical_payload:
+            games_url = lesson_content_games_url(canonical_payload, tool_scope)
     return render_template(
         "lesson.html",
         grade=grade,
@@ -5743,6 +6152,8 @@ def lesson_page(grade_id: str, subject_id: str, term_id: str, unit_id: str, less
         term=term,
         unit=unit,
         lesson=lesson,
+        lesson_games_url=games_url,
+        grade_tool_scope=tool_scope,
         alpha_state=lesson.get("alpha_state", "lesson"),
     )
 @app.route("/quiz/<grade_id>/<subject_id>/<term_id>/<unit_id>/<lesson_id>", methods=["GET", "POST"])
@@ -6596,6 +7007,12 @@ def student_dashboard():
             status="active"
         ).order_by(SubscriptionRequest.expires_at.asc()).all()
 
+    student_access_scope = None
+    if student:
+        student_access_scope = access_scope_for(
+            student.grade,
+            enrollment_track=getattr(student, "enrollment_track", "school_year"),
+        )
     return render_template(
         "student/dashboard.html",
         student=student,
@@ -6615,8 +7032,8 @@ def student_dashboard():
         subject_display_name=subject_display_name,
         teacher_at_student_grade_code=teacher_at_grade_code(student.grade) if student else None,
         teacher_at_student_release=teacher_at_release_for_grade(student.grade) if student else None,
-        educational_access=active_educational_access(current_user, student_access_grade) if student_access_grade else None,
-        educational_pending=pending_educational_access(current_user, student_access_grade) if student_access_grade else None,
+        educational_access=active_educational_access(current_user, student_access_scope) if student_access_scope else None,
+        educational_pending=pending_educational_access(current_user, student_access_scope) if student_access_scope else None,
         alpha_state="guide"
     )
 
@@ -6766,13 +7183,20 @@ def educational_access_payment(grade_id):
         if course_access:
             return render_template(
                 "page.html",
-                title="اشتراك الدورة مفعل",
-                content="دورة اللغة الإنجليزية من A0 إلى C2 مفتوحة في حسابك.",
+                title="اشتراك A0-C2 مفعل",
+                content="مسار الإنجليزية بالمستويات A0-C2 مفتوح في حسابك.",
                 action_url=url_for("english_foundation_curriculum"),
-                action_label="فتح الدورة",
+                action_label="فتح مسار A0-C2",
                 alpha_state="success",
             )
-        return render_template("page.html", title="اشتراكك مفعل", content=f"الأدوات التعليمية والألعاب لمستوى {grade_id} مفتوحة في حسابك.", action_url=url_for("tool"), action_label="فتح الأداة التعليمية", alpha_state="success")
+        return render_template(
+            "page.html",
+            title="اشتراكك مفعل",
+            content=f"دروس وأدوات وألعاب مستوى {grade_id} مفتوحة في حسابك.",
+            action_url=url_for("lesson_content_grade", grade_id=grade_id),
+            action_label="فتح دروس المستوى",
+            alpha_state="success",
+        )
     existing_pending = pending_educational_access(current_user, grade_id)
     if request.method == "POST":
         payment_note = request.form.get("payment_note", "").strip()
@@ -6794,9 +7218,9 @@ def educational_access_payment(grade_id):
             db.session.add(req)
         db.session.commit()
         content = (
-            "ستراجع الإدارة وصل الدفع. بعد الموافقة تُفتح دورة اللغة الإنجليزية من A0 إلى C2 لمدة 31 يومًا."
+            "ستراجع الإدارة وصل الدفع. بعد الموافقة يُفتح مسار الإنجليزية بالمستويات A0-C2 لمدة 31 يومًا، وهو لا يفتح مستويات 3AP-4MS."
             if course_access
-            else f"ستراجع الإدارة وصل الدفع. بعد الموافقة تُفتح الأدوات التعليمية والألعاب لمستوى {grade_id} لمدة 31 يومًا."
+            else f"ستراجع الإدارة وصل الدفع. بعد الموافقة تُفتح دروس وأدوات وألعاب مستوى {grade_id} لمدة 31 يومًا، دون مسار A0-C2."
         )
         return render_template("page.html", title="تم إرسال طلب الاشتراك", content=content, action_url=url_for("home"), action_label="العودة إلى الرئيسية", alpha_state="success")
     return render_template("payments/educational_access_payment.html", grade_id=grade_id, course_access=course_access, price=CONTENT_SUBSCRIPTION_PRICE_DZD, pending=existing_pending, alpha_state="guide")
@@ -6829,7 +7253,11 @@ def approve_educational_access(request_id):
     if not admin_required():
         return render_template("404.html", message="ليست لديك صلاحية.", alpha_state="try_again"), 403
     req = EducationalAccessRequest.query.get_or_404(request_id)
-    if req.status == "pending":
+    # Normalize to one canonical scope before activating so an old or malformed
+    # scope can never grant a different one (e.g. a school year opening A0-C2).
+    scope = access_scope_for(req.grade_id)
+    if req.status == "pending" and scope:
+        req.grade_id = scope
         req.status = "active"; req.starts_at = datetime.utcnow(); req.expires_at = req.starts_at + timedelta(days=SUBSCRIPTION_DURATION_DAYS); db.session.commit()
     return redirect(url_for("admin_subscriptions"))
 
