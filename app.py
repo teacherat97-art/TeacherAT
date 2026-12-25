@@ -1523,16 +1523,31 @@ def lesson_content_tool_url(payload: Dict[str, Any], grade_id: Optional[str] = N
     level = normalize_student_grade(grade_id or cur.get("level") or "")
     if not lesson_id or level not in ENGLISH_GAME_GRADE_MAP:
         return None
-    code = teacher_at_grade_code(level)
+    # lesson_page() resolves the grade from catalog.json, whose ids are
+    # grade3/grade4/grade5/1MS..4MS. Using the student-facing code (3AP..) here
+    # made the end-of-lesson Tool link 404 with "حدث خطأ".
+    code = catalog_grade_id_for(level)
     if not code or not english_game_lesson_exists(level, lesson_id):
         return None
     if grade_id:
+        # Resolve against the catalog tree, not the Lesson Content ids: a link
+        # that cannot resolve lands the student on the "حدث خطأ" page.
+        target = catalog_tool_target(
+            code,
+            "english",
+            str(term.get("id") or "term1"),
+            str(unit.get("id") or ""),
+            lesson_id,
+        )
+        if not target:
+            return None
+        term_id, unit_id = target
         return url_for(
             "lesson_page",
             grade_id=code,
             subject_id="english",
-            term_id=str(term.get("id") or "term1"),
-            unit_id=str(unit.get("id") or ""),
+            term_id=term_id,
+            unit_id=unit_id,
             lesson_id=lesson_id,
         )
     link = ((payload.get("lesson_links") or {}).get("educational_tool") or {})
@@ -2588,6 +2603,24 @@ def get_grade(grade_id: str) -> Optional[Dict[str, Any]]:
     )
 
 
+def catalog_grade_id_for(raw_grade: str) -> Optional[str]:
+    """Resolve the catalog.json grade id for a student grade code.
+
+    Catalog grade ids are "grade3"/"grade4"/"grade5"/"1MS".."4MS", while the
+    student-facing codes are "3AP"/"4AP"/"5AP"/"1MS".."4MS". Routes such as
+    lesson_page() look grades up by catalog id, so any URL handed to them must
+    use the catalog id and never the student-facing code.
+    """
+    wanted = normalize_student_grade(raw_grade)
+    if not wanted:
+        return None
+    for grade in get_grades():
+        grade_id = str(grade.get("grade_id") or "")
+        if grade_id and normalize_student_grade(grade_id) == wanted:
+            return grade_id
+    return None
+
+
 def get_subject(grade_id: str, subject_id: str) -> Optional[Dict[str, Any]]:
     grade = get_grade(grade_id)
 
@@ -2711,6 +2744,50 @@ def find_lesson(
         ),
         None,
     )
+
+
+def catalog_tool_lesson_exists(
+    grade_id: str,
+    subject_id: str,
+    term_id: str,
+    unit_id: str,
+    lesson_id: str,
+) -> bool:
+    """True only when lesson_page() can resolve this exact catalog path."""
+    if not (grade_id and subject_id and term_id and unit_id and lesson_id):
+        return False
+    unit = find_unit(grade_id, subject_id, term_id, unit_id)
+    if not unit:
+        return False
+    return find_lesson(unit, lesson_id) is not None
+
+
+def catalog_tool_target(
+    grade_id: str,
+    subject_id: str,
+    term_id: str,
+    unit_id: str,
+    lesson_id: str,
+) -> Optional[tuple]:
+    """Resolve the (term_id, unit_id) that actually holds this lesson in catalog.json.
+
+    Lesson Content keeps its own term ids (term1/term2/...), while some grades
+    group the identical units and lesson ids under a single catalog term (middle
+    school uses "curriculum"). Matching on the unit/lesson ids finds the real
+    container so the Tool link opens instead of hitting "حدث خطأ".
+    """
+    if catalog_tool_lesson_exists(grade_id, subject_id, term_id, unit_id, lesson_id):
+        return term_id, unit_id
+    if not (grade_id and subject_id and unit_id and lesson_id):
+        return None
+    for term in get_terms(grade_id, subject_id):
+        candidate_term_id = str(term.get("term_id") or "")
+        if not candidate_term_id or candidate_term_id == term_id:
+            continue
+        unit = find_unit(grade_id, subject_id, candidate_term_id, unit_id)
+        if unit and find_lesson(unit, lesson_id):
+            return candidate_term_id, unit_id
+    return None
 
 
 def is_free_lesson(lesson: Dict[str, Any]) -> bool:
@@ -6097,7 +6174,7 @@ def lesson_content_page(grade_id: str, term_id: str, unit_id: str, lesson_id: st
                 grade_id=normalize_student_grade(grade_id),
                 lesson_tool_url=url_for(
                     "lesson_page",
-                    grade_id=teacher_at_grade_code(normalize_student_grade(grade_id)) or normalize_student_grade(grade_id),
+                    grade_id=catalog_grade_id_for(normalize_student_grade(grade_id)) or normalize_student_grade(grade_id),
                     subject_id="english",
                     term_id=term_id,
                     unit_id=unit_id,
