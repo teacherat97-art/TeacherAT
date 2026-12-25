@@ -64,7 +64,7 @@ if not _secret_key:
     _secret_key = "local-development-only-change-me"
 app.config["SECRET_KEY"] = _secret_key
 # Vercel Functions have a request body limit. Keep server uploads below it.
-app.config["MAX_CONTENT_LENGTH"] = int(os.getenv("MAX_UPLOAD_BYTES", str(4 * 1024 * 1024)))
+app.config["MAX_CONTENT_LENGTH"] = int(os.getenv("MAX_UPLOAD_BYTES", str(8 * 1024 * 1024)))
 app.config["SQLALCHEMY_ENGINE_OPTIONS"] = {"pool_pre_ping": True}
 
 DATA_DIR = BASE_DIR / "data"
@@ -86,7 +86,15 @@ TEACHERAT_BENEFICIARY = os.getenv("TEACHERAT_BENEFICIARY", "ABDELBASSET BACHIRI"
 TEACHERAT_RIP = os.getenv("TEACHERAT_RIP", "00799999002263427694")
 TEACHERAT_WHATSAPP = os.getenv("TEACHERAT_WHATSAPP", "+213559462344")
 TEACHERAT_EMAIL = os.getenv("TEACHERAT_EMAIL", "abdelbassetbachiri@gmail.com")
-ALLOWED_PAYMENT_EXTENSIONS = {"jpg", "jpeg", "png", "pdf"}
+ALLOWED_PAYMENT_EXTENSIONS = {
+    "jpg", "jpeg", "png", "webp", "gif", "bmp",
+    "heic", "heif", "tif", "tiff",
+    "pdf", "doc", "docx", "txt",
+}
+BLOCKED_PAYMENT_EXTENSIONS = {
+    "exe", "bat", "cmd", "com", "scr", "msi", "ps1", "sh", "bash",
+    "py", "js", "vbs", "jar", "dll", "php", "html", "htm", "svg", "lnk",
+}
 
 # Public TeacherAT Windows notebook catalogue. This is presentation data only;
 # it deliberately does not introduce a product table or alter subscription logic.
@@ -2338,7 +2346,10 @@ def preserved_lesson_access(student, lesson):
 def allowed_payment_file(filename):
     if not filename or "." not in filename:
         return False
-    return filename.rsplit(".", 1)[1].lower() in ALLOWED_PAYMENT_EXTENSIONS
+    extension = filename.rsplit(".", 1)[1].lower()
+    if extension in BLOCKED_PAYMENT_EXTENSIONS:
+        return False
+    return extension in ALLOWED_PAYMENT_EXTENSIONS
 
 
 def upload_signature_is_valid(file_storage, allowed_kind):
@@ -2355,6 +2366,31 @@ def upload_signature_is_valid(file_storage, allowed_kind):
         return head.startswith(b"\xff\xd8\xff")
     if kind in {"png", "image_png"}:
         return head.startswith(b"\x89PNG\r\n\x1a\n")
+    if kind == "webp":
+        return len(head) >= 12 and head[:4] == b"RIFF" and head[8:12] == b"WEBP"
+    if kind == "gif":
+        return head.startswith(b"GIF87a") or head.startswith(b"GIF89a")
+    if kind == "bmp":
+        return head.startswith(b"BM")
+    if kind in {"heic", "heif"}:
+        return len(head) >= 12 and head[4:8] == b"ftyp"
+    if kind in {"tif", "tiff"}:
+        return head.startswith(b"II*\x00") or head.startswith(b"MM\x00*")
+    if kind == "docx":
+        return head.startswith(b"PK\x03\x04")
+    if kind == "doc":
+        return head.startswith(b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1") or head.startswith(b"PK\x03\x04")
+    if kind == "txt":
+        if b"\x00" in head:
+            return False
+        try:
+            head.decode("utf-8")
+        except UnicodeDecodeError:
+            try:
+                head.decode("cp1256")
+            except UnicodeDecodeError:
+                return False
+        return not head.lstrip().lower().startswith((b"<!doctype", b"<html", b"<script", b"<?php"))
     if kind == "mp4":
         return len(head) >= 12 and head[4:8] == b"ftyp"
     if kind == "mp3":
@@ -2376,7 +2412,17 @@ def trusted_payment_content_type(filename: str) -> str:
         "jpg": "image/jpeg",
         "jpeg": "image/jpeg",
         "png": "image/png",
+        "webp": "image/webp",
+        "gif": "image/gif",
+        "bmp": "image/bmp",
+        "heic": "image/heic",
+        "heif": "image/heif",
+        "tif": "image/tiff",
+        "tiff": "image/tiff",
         "pdf": "application/pdf",
+        "doc": "application/msword",
+        "docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "txt": "text/plain; charset=utf-8",
     }.get(extension, "application/octet-stream")
 
 
@@ -2813,6 +2859,24 @@ def correct_answers(questions: List[Dict[str, Any]], form_data: Dict[str, str]) 
     }
 
 
+def payment_upload_accept() -> str:
+    return ",".join("." + ext for ext in sorted(ALLOWED_PAYMENT_EXTENSIONS))
+
+
+def payment_upload_max_mb() -> int:
+    try:
+        return max(1, int(app.config.get("MAX_CONTENT_LENGTH") or 0) // (1024 * 1024))
+    except (TypeError, ValueError):
+        return 0
+
+
+def payment_upload_limit_message() -> str:
+    return (
+        f"تعذر حفظ الملف: حجم الملف أكبر من الحد المسموح ({payment_upload_max_mb()} ميغابايت). "
+        "يرجى ضغط الصورة أو رفع ملف أصغر ثم إعادة المحاولة."
+    )
+
+
 @app.context_processor
 def inject_global_context():
     return {
@@ -2822,6 +2886,8 @@ def inject_global_context():
         "LIVE_PRICE_LABEL": LIVE_PRICE_LABEL,
         "CONTENT_SUBSCRIPTION_PRICE_DZD": CONTENT_SUBSCRIPTION_PRICE_DZD,
         "LIVE_SUBSCRIPTION_PRICE_DZD": LIVE_SUBSCRIPTION_PRICE_DZD,
+        "PAYMENT_UPLOAD_ACCEPT": payment_upload_accept(),
+        "PAYMENT_UPLOAD_MAX_MB": payment_upload_max_mb(),
         "is_free_trial_item": is_free_trial_item,
         "active_educational_access": active_educational_access,
         "pending_educational_access": pending_educational_access,
@@ -7151,7 +7217,7 @@ def student_course_payment(course_id, subscription_type):
                 title=title,
                 price=price,
                 price_label=price_label,
-                error="يرجى رفع وصل دفع حقيقي بصيغة JPG أو PNG أو PDF فقط.",
+                error="يرجى رفع وصل دفع حقيقي بصيغة صورة أو PDF أو مستند نصي فقط.",
                 alpha_state="try_again"
             )
 
@@ -7162,8 +7228,8 @@ def student_course_payment(course_id, subscription_type):
                 "payment_proofs",
                 content_type=trusted_payment_content_type(original_name),
             )
-        except StorageError:
-            logger.exception("Payment proof upload failed")
+        except StorageError as exc:
+            logger.exception("Payment proof upload failed: %s", exc)
             return render_template(
                 "payments/payment_form.html",
                 course=course,
@@ -7255,12 +7321,12 @@ def educational_access_payment(grade_id):
         payment_reference = request.form.get("payment_reference", "").strip()
         proof_file = request.files.get("payment_proof")
         if not validate_payment_upload(proof_file):
-            return render_template("payments/educational_access_payment.html", grade_id=grade_id, course_access=course_access, price=CONTENT_SUBSCRIPTION_PRICE_DZD, error="يرجى رفع وصل دفع حقيقي بصيغة JPG أو PNG أو PDF فقط.", alpha_state="try_again")
+            return render_template("payments/educational_access_payment.html", grade_id=grade_id, course_access=course_access, price=CONTENT_SUBSCRIPTION_PRICE_DZD, error="يرجى رفع وصل دفع حقيقي بصيغة صورة أو PDF أو مستند نصي فقط.", alpha_state="try_again")
         original_name = secure_filename(proof_file.filename) or "payment-proof"
         try:
             proof_reference = save_private_upload(proof_file, "payment_proofs", content_type=trusted_payment_content_type(original_name))
-        except StorageError:
-            logger.exception("Educational access payment proof upload failed")
+        except StorageError as exc:
+            logger.exception("Educational access payment proof upload failed: %s", exc)
             return render_template("payments/educational_access_payment.html", grade_id=grade_id, course_access=course_access, price=CONTENT_SUBSCRIPTION_PRICE_DZD, error="تعذر حفظ وصل الدفع. تحقق من إعداد التخزين ثم أعد المحاولة.", alpha_state="try_again"), 503
         req = existing_pending or EducationalAccessRequest(user_id=current_user.id, grade_id=grade_id)
         req.status = "pending"; req.price_dzd = CONTENT_SUBSCRIPTION_PRICE_DZD
@@ -7534,7 +7600,7 @@ def bad_request(error):
 def upload_too_large(_error):
     return render_template(
         "404.html",
-        message="حجم الملف أكبر من الحد المسموح للرفع المباشر. الحد الحالي 4 ميغابايت تقريباً.",
+        message=payment_upload_limit_message(),
         alpha_state="try_again",
     ), 413
 

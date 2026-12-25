@@ -5,14 +5,18 @@
 ## متطلبات الإنتاج
 - Python 3.12 وFlask.
 - PostgreSQL عبر `DATABASE_URL`.
-- Vercel Blob خاص عبر `BLOB_READ_WRITE_TOKEN`.
+- Vercel Blob خاص، مع أحد خيارَي المصادقة:
+  - **OIDC (الموصى به للمتاجر المرتبطة حديثًا)**: عند ربط متجر Blob بمشروع Vercel تُضاف تلقائيًا `BLOB_STORE_ID` ويُحقن `VERCEL_OIDC_TOKEN` وقت التشغيل.
+  - **توكن يدوي**: `BLOB_READ_WRITE_TOKEN` (يُضاف عند اختياره أثناء الربط أو يدويًا في Environment Variables).
 - Google OAuth + Google Meet API للحصص المباشرة.
 - الدفع الحالي: تحويل RIP + رفع الوصل + مراجعة الإدارة.
 
 ## متغيرات البيئة الأساسية
 انسخ أسماء المتغيرات من `.env.example` إلى Vercel Environment Variables. لا ترفع ملف `.env` الحقيقي إلى Git أو ZIP عام.
 
-الأهم: `SECRET_KEY`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `DATABASE_URL`, `STORAGE_BACKEND=vercel_blob`, `BLOB_READ_WRITE_TOKEN`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GOOGLE_REDIRECT_URI`.
+الأهم: `SECRET_KEY`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `DATABASE_URL`, `STORAGE_BACKEND=vercel_blob`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GOOGLE_REDIRECT_URI`، إضافة إلى مصادقة Vercel Blob: إمّا `BLOB_READ_WRITE_TOKEN` أو (`BLOB_STORE_ID` + `VERCEL_OIDC_TOKEN` — والثاني يُحقن تلقائيًا من Vercel).
+
+حد رفع الملفات يتحكم به `MAX_UPLOAD_BYTES` (الافتراضي 8 ميغابايت = `8388608`، ويُعرض الحد تلقائيًا للمستخدم في نموذج الدفع وعند تجاوزه).
 
 السعر المعتمد للمحتوى هو 1000 دج/شهر، وللحصة المباشرة 2000 دج/شهر. الجمع بينهما = 3000 دج/شهر.
 
